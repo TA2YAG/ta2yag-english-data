@@ -1,7 +1,4 @@
 const QTIR_QUESTION_BANK = [
-  // ========================================================================
-  // A1 SEVİYESİ SORULAR — PAKET 6 (SORULAR: 26 - 30 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "INDIRECT",
@@ -247,9 +244,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When the main clause uses 'You are...', form the negative question tag with 'aren't you?'.",
     "expUA": "Коли головне речення містить 'You are...', заперечне розділове питання утворюється за допомогою 'aren't you?'."
   },
-  // ========================================================================
-  // A1 SEVİYESİ SORULAR — PAKET 7 (SORULAR: 31 - 35 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "REFLEXIVE",
@@ -495,9 +489,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "For indirect Yes/No questions without a question word, use 'Do you know + if + Subject + Verb' ('if he drinks tea').",
     "expUA": "Для непрямих загальних питань без питального слова використовується конструкція 'Do you know + if + Підмет + Дієслово' ('if he drinks tea')."
   },
-  // ========================================================================
-  // A1 SEVİYESİ SORULAR — PAKET 8 (SORULAR: 36 - 40 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "TAG",
@@ -743,9 +734,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'I don't know how much...', apply statement word order: 'the ticket is'.",
     "expUA": "Після 'I don't know how much...' застосовується прямий порядок слів: 'the ticket is'."
   },
-  // ========================================================================
-  // A1 SEVİYESİ SORULAR — PAKET 9 (SORULAR: 41 - 45 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "REFLEXIVE",
@@ -991,9 +979,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When the main clause uses 'He is...', form the negative question tag with 'isn't he?'.",
     "expUA": "Коли головне речення містить 'He is...', заперечне розділове питання утворюється за допомогою 'isn't he?'."
   },
-  // ========================================================================
-  // A1 SEVİYESİ SORULAR — PAKET 10 (SORULAR: 46 - 50 / A1 TAMAMLANDI!)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "REFLEXIVE",
@@ -1239,10 +1224,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive Present Simple verb sentences ('You study...') take the negative question tag 'don't you?'.",
     "expUA": "Стверджувальні дієслівні речення в Present Simple ('You study...') мають заперечний хвостик 'don't you?'."
   },
-  // --- 1. QUESTION TAGS (1 - 5) ---
-  // ========================================================================
-  // A1 SEVİYESİ SORULAR — PAKET 1 (SORULAR: 01 - 05 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "TAG",
@@ -1488,9 +1469,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun for the plural subject 'They' ends in '-selves': 'themselves'.",
     "expUA": "Зворотний займенник для множини 'They' закінчується на '-selves': 'themselves'."
   },
-  // ========================================================================
-  // A1 SEVİYESİ SORULAR — PAKET 2 (SORULAR: 06 - 10 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "INDIRECT",
@@ -1736,9 +1714,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun matching the plural subject 'We' ends in '-selves': 'ourselves'.",
     "expUA": "Зворотний займенник для множини 'We' закінчується на '-selves': 'ourselves'."
   },
-  // ========================================================================
-  // A1 SEVİYESİ SORULAR — PAKET 3 (SORULAR: 11 - 15 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "TAG",
@@ -1984,9 +1959,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "For indirect Yes/No questions without a question word, use 'Can you tell me + if + Subject + is + Adjective' ('if the museum is open').",
     "expUA": "Для непрямих загальних питань без питального слова використовується конструкція 'Can you tell me + if + Підмет + is + Прикметник' ('if the museum is open')."
   },
-  // ========================================================================
-  // A1 SEVİYESİ SORULAR — PAKET 4 (SORULAR: 16 - 20 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "REFLEXIVE",
@@ -2232,9 +2204,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun matching the singular subject 'You' is 'yourself'.",
     "expUA": "Зворотний займенник для однини 'You' — 'yourself'."
   },
-  // ========================================================================
-  // A1 SEVİYESİ SORULAR — PAKET 5 (SORULAR: 21 - 25 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "INDIRECT",
@@ -2725,7 +2694,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When the main clause uses the modal 'can', form the question tag directly with 'can't + subject' ('can't we?').",
     "expUA": "Якщо в головному реченні є модальне дієслово 'can', розділове питання утворюється за допомогою 'can't + підмет' ('can't we?')."
   },
-  // --- 2. INDIRECT QUESTIONS (6 - 10) ---
   {
     "level": "A1",
     "sentenceType": "INDIRECT",
@@ -2971,7 +2939,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In past-tense indirect questions, drop 'did' and use the V2 past form ('caught') in statement word order.",
     "expUA": "У непрямих питаннях минулого часу допоміжне 'did' опускається, а основне дієслово вживається у формі V2 ('caught') у прямому порядку слів."
   },
-  // --- 3. REFLEXIVE PRONOUNS (11 - 15) ---
   {
     "level": "A1",
     "sentenceType": "REFLEXIVE",
@@ -3217,9 +3184,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "With the subject 'I', use the reflexive pronoun 'myself' to show you did the action on your own.",
     "expUA": "Із займенником 'I' вживається зворотний займенник 'myself', щоб підкреслити самостійне виконання дії."
   },
-  // ========================================================================
-  // A2 SEVİYESİ SORULAR — PAKET 1 (SORULAR: 01 - 05 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -3465,9 +3429,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "For singular feminine subjects ('My aunt' / 'She'), use the reflexive pronoun 'herself'.",
     "expUA": "Для жіночого роду в однині ('My aunt' / 'She') вживається зворотний займенник 'herself'."
   },
-  // ========================================================================
-  // A2 SEVİYESİ SORULAR — PAKET 2 (SORULAR: 06 - 10 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -3713,9 +3674,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive Past Simple verb sentences ('My cousin sent...') take the negative tag 'didn't + pronoun' ('didn't he?').",
     "expUA": "Стверджувальні дієслівні речення в Past Simple ('My cousin sent...') мають заперечний хвостик 'didn't + займенник' ('didn't he?')."
   },
-  // ========================================================================
-  // A2 SEVİYESİ SORULAR — PAKET 3 (SORULAR: 11 - 15 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -3961,9 +3919,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When the main clause is negative in the Past Simple ('didn't forget'), the question tag must be positive ('did he?').",
     "expUA": "Коли головне речення заперечне в Past Simple ('didn't forget'), розділове питання має бути стверджувальним ('did he?')."
   },
-  // ========================================================================
-  // A2 SEVİYESİ SORULAR — PAKET 4 (SORULAR: 16 - 20 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "REFLEXIVE",
@@ -4209,9 +4164,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When the main clause is negative in the Present Simple ('doesn't drive'), the question tag must be positive ('does he?').",
     "expUA": "Коли головне речення заперечне в Present Simple ('doesn't drive'), розділове питання має бути стверджувальним ('does he?')."
   },
-  // ========================================================================
-  // A2 SEVİYESİ SORULAR — PAKET 5 (SORULAR: 21 - 25 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "REFLEXIVE",
@@ -4457,9 +4409,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive Past Simple verb sentences ('The guests liked...') take the negative tag 'didn't + pronoun' ('didn't they?').",
     "expUA": "Стверджувальні дієслівні речення в Past Simple ('The guests liked...') мають заперечний хвостик 'didn't + займенник' ('didn't they?')."
   },
-  // ========================================================================
-  // A2 SEVİYESİ SORULAR — PAKET 6 (SORULAR: 26 - 30 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -4705,9 +4654,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun matching the singular subject 'You' is 'yourself'.",
     "expUA": "Зворотний займенник для однини 'You' — 'yourself'."
   },
-  // ========================================================================
-  // A2 SEVİYESİ SORULAR — PAKET 7 (SORULAR: 31 - 35 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "TAG",
@@ -4953,9 +4899,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive sentences starting with 'I am' always take the exception question tag 'aren't I?'.",
     "expUA": "Стверджувальні речення з 'I am' за правилом винятку завжди мають розділове питання 'aren't I?'."
   },
-  // ========================================================================
-  // A2 SEVİYESİ SORULAR — PAKET 8 (SORULAR: 36 - 40 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "REFLEXIVE",
@@ -5201,9 +5144,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Suggestions starting with 'Let's...' always take the exception question tag 'shall we?'.",
     "expUA": "Пропозиції, що починаються з 'Let's...', за правилом винятку завжди мають розділове питання 'shall we?'."
   },
-  // ========================================================================
-  // A2 SEVİYESİ SORULAR — PAKET 9 (SORULAR: 41 - 45 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -5449,9 +5389,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun matching the plural subject 'We' ends in '-selves': 'ourselves'.",
     "expUA": "Зворотний займенник для множини 'We' закінчується на '-selves': 'ourselves'."
   },
-  // ========================================================================
-  // A2 SEVİYESİ SORULAR — PAKET 10 (SORULAR: 46 - 50 / A2 TAMAMLANDI!)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "REFLEXIVE",
@@ -5697,9 +5634,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Suggestions starting with 'Let's...' always take the exception question tag 'shall we?'.",
     "expUA": "Пропозиції, що починаються з 'Let's...', за правилом винятку завжди мають розділове питання 'shall we?'."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 1 (SORULAR: 01 - 05 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -5945,9 +5879,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive Past Simple verb sentences ('The mechanic noticed...') take the negative tag 'didn't + pronoun' ('didn't he?').",
     "expUA": "Стверджувальні дієслівні речення в Past Simple ('The mechanic noticed...') мають заперечний хвостик 'didn't + займенник' ('didn't he?')."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 2 (SORULAR: 06 - 10 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -6193,9 +6124,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun matching the plural subject 'Young people' (they) ends in '-selves': 'themselves'.",
     "expUA": "Зворотний займенник для множини 'Young people' (they) закінчується на '-selves': 'themselves'."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 3 (SORULAR: 11 - 15 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -6441,9 +6369,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun matching the plural subject 'We' ends in '-selves': 'ourselves'.",
     "expUA": "Зворотний займенник для множини 'We' закінчується на '-selves': 'ourselves'."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 4 (SORULAR: 16 - 20 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -6689,9 +6614,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive Present Simple verb sentences with 'The customer prefers...' take the negative tag 'doesn't she?'.",
     "expUA": "Стверджувальні дієслівні речення в Present Simple з 'The customer prefers...' мають заперечний хвостик 'doesn't she?'."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 5 (SORULAR: 21 - 25 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
@@ -6937,9 +6859,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When the main clause is negative in the Past Simple ('didn't complain'), the question tag must be positive ('did they?').",
     "expUA": "Коли головне речення заперечне в Past Simple ('didn't complain'), розділове питання має бути стверджувальним ('did they?')."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 6 (SORULAR: 26 - 30 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -7185,9 +7104,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive sentences starting with 'I am' always take the exception question tag 'aren't I?'.",
     "expUA": "Стверджувальні речення з 'I am' за правилом винятку завжди мають розділове питання 'aren't I?'."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 7 (SORULAR: 31 - 35 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
@@ -7433,9 +7349,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun matching the plural subject 'We' ends in '-selves': 'ourselves'.",
     "expUA": "Зворотний займенник для множини 'We' закінчується на '-selves': 'ourselves'."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 8 (SORULAR: 36 - 40 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -7681,9 +7594,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When the main clause is negative in the Present Simple ('doesn't drive'), the question tag must be positive ('does she?').",
     "expUA": "Коли головне речення заперечне в Present Simple ('doesn't drive'), розділове питання має бути стверджувальним ('does she?')."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 9 (SORULAR: 41 - 45 / HEDEF: 50)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
@@ -7929,9 +7839,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Suggestions starting with 'Let's...' always take the exception question tag 'shall we?'.",
     "expUA": "Пропозиції, що починаються з 'Let's...', за правилом винятку завжди мають розділове питання 'shall we?'."
   },
-  // ========================================================================
-  // B1 SEVİYESİ SORULAR — PAKET 10 (SORULAR: 46 - 50 / B1 TAMAMLANDI!)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -8177,9 +8084,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Because 'hardly' gives the sentence a negative meaning, the question tag must be positive ('does she?').",
     "expUA": "Оскільки прислівник 'hardly' надає реченню заперечного значення, розділове питання має бути стверджувальним ('does she?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 1: A1 QUESTION TAGS (SORULAR: 23 - 27 / 57)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "TAG",
@@ -8425,9 +8329,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive Present Simple verb sentences with 'We' ('We walk...') take the negative tag 'don't we?'.",
     "expUA": "Стверджувальні дієслівні речення в Present Simple з підметом 'We' ('We walk...') мають заперечний хвостик 'don't we?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 2: A1 QUESTION TAGS (SORULAR: 28 - 32 / 57)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "TAG",
@@ -8673,9 +8574,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When the main clause is negative in the Past Simple ('wasn't'), the question tag must be positive ('was it?').",
     "expUA": "Коли головне речення заперечне в Past Simple ('wasn't'), розділове питання має бути стверджувальним ('was it?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 3: A1 QUESTION TAGS (SORULAR: 33 - 37 / 57)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "TAG",
@@ -8921,9 +8819,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive clauses starting with 'We are...' take the negative question tag 'aren't we?'.",
     "expUA": "Стверджувальні речення з 'We are...' мають заперечний хвостик 'aren't we?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 4: A1 QUESTION TAGS (SORULAR: 38 - 42 / 57)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "TAG",
@@ -9169,9 +9064,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In American English, possessive sentences starting with 'I have...' take the Present Simple tag 'don't I?'.",
     "expUA": "В американській англійській присвійні речення з 'I have...' утворюють розділове питання за допомогою 'don't I?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 5: A1 QUESTION TAGS (SORULAR: 43 - 47 / 57)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "TAG",
@@ -9417,9 +9309,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive Present Simple verb sentences with 'They' ('They watch...') take the negative tag 'don't they?'.",
     "expUA": "Стверджувальні дієслівні речення в Present Simple з підметом 'They' ('They watch...') мають заперечний хвостик 'don't they?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 6: A1 QUESTION TAGS (SORULAR: 48 - 52 / 57)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "TAG",
@@ -9665,9 +9554,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive sentences starting with 'I am' always take the exception question tag 'aren't I?'.",
     "expUA": "Стверджувальні речення з 'I am' за правилом винятку завжди мають розділове питання 'aren't I?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 7: A1 QUESTION TAGS (SORULAR: 53 - 57 / 57 - TAMAMLANDI!)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "TAG",
@@ -9913,9 +9799,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive Present Simple verb sentences with 'We' ('We study...') take the negative tag 'don't we?'.",
     "expUA": "Стверджувальні дієслівні речення в Present Simple з підметом 'We' ('We study...') мають заперечний хвостик 'don't we?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 8: A1 INDIRECT QUESTIONS (SORULAR: 23 - 27 / 57)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "INDIRECT",
@@ -10161,9 +10044,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'Do you know...', use statement word order: 'why + plural subject + are' ('why they are here').",
     "expUA": "Після 'Do you know...' вживається прямий порядок слів: 'why + підмет у множині + are' ('why they are here')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 9: A1 INDIRECT QUESTIONS (SORULAR: 28 - 32 / 57)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "INDIRECT",
@@ -10409,9 +10289,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'Can you tell me...', drop 'do' and use statement word order: 'how + plural subject + V1' ('how they feel').",
     "expUA": "Після 'Can you tell me...' допоміжне 'do' опускається і використовується прямий порядок слів: 'how + підмет у множині + V1' ('how they feel')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 10: A1 INDIRECT QUESTIONS (SORULAR: 33 - 37 / 57)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "INDIRECT",
@@ -10657,9 +10534,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'Do you know...', use statement word order: 'why + Subject + is + adjective' ('why the room is cold').",
     "expUA": "Після 'Do you know...' вживається прямий порядок слів: 'why + Підмет + is + прикметник' ('why the room is cold')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 11: A1 INDIRECT QUESTIONS (SORULAR: 38 - 42 / 57)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "INDIRECT",
@@ -10905,9 +10779,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'Do you know...', drop 'does' and use statement word order: 'where + Subject + Verb(-es)' ('where Leo goes').",
     "expUA": "Після 'Do you know...' допоміжне 'does' опускається і використовується прямий порядок слів: 'where + Підмет + Дієслово(-es)' ('where Leo goes')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 12: A1 INDIRECT QUESTIONS (SORULAR: 43 - 47 / 57)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "INDIRECT",
@@ -11153,9 +11024,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'Can you tell me...', drop 'do' and use statement word order: 'why + plural subject + V1' ('why they run').",
     "expUA": "Після 'Can you tell me...' допоміжне 'do' опускається і використовується прямий порядок слів: 'why + підмет у множині + V1' ('why they run')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 13: A1 INDIRECT QUESTIONS (SORULAR: 48 - 52 / 57)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "INDIRECT",
@@ -11401,9 +11269,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'Can you tell me...', use statement word order: 'who + plural subject + are' ('who they are').",
     "expUA": "Після 'Can you tell me...' вживається прямий порядок слів: 'who + підмет у множині + are' ('who they are')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 14: A1 INDIRECT QUESTIONS (SORULAR: 53 - 57 / 57 - TAMAMLANDI!)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "INDIRECT",
@@ -11649,9 +11514,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'Do you know...', use statement word order: 'why + Subject + is + adjective' ('why he is happy').",
     "expUA": "Після 'Do you know...' вживається прямий порядок слів: 'why + Підмет + is + прикметник' ('why he is happy')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 15: A1 REFLEXIVE PRONOUNS (SORULAR: 22 - 26 / 56)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "REFLEXIVE",
@@ -11897,9 +11759,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun matching the singular subject 'You' is 'yourself'.",
     "expUA": "Зворотний займенник для однини 'You' — це 'yourself'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 16: A1 REFLEXIVE PRONOUNS (SORULAR: 27 - 31 / 56)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "REFLEXIVE",
@@ -12145,9 +12004,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun corresponding to the subject 'I' is 'myself'.",
     "expUA": "Зворотний займенник, що відповідає підмету 'I', — це 'myself'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 17: A1 REFLEXIVE PRONOUNS (SORULAR: 32 - 36 / 56)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "REFLEXIVE",
@@ -12393,9 +12249,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "For singular masculine subjects ('He'), use the reflexive pronoun 'himself'; 'hisself' does not exist.",
     "expUA": "Для чоловічого роду в однині ('He') вживається зворотний займенник 'himself'; форми 'hisself' не існує."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 18: A1 REFLEXIVE PRONOUNS (SORULAR: 37 - 41 / 56)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "REFLEXIVE",
@@ -12641,9 +12494,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun matching the singular subject 'You' is 'yourself'.",
     "expUA": "Зворотний займенник для однини 'You' — це 'yourself'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 19: A1 REFLEXIVE PRONOUNS (SORULAR: 42 - 46 / 56)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "REFLEXIVE",
@@ -12889,9 +12739,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun matching the plural subject 'They' ends in '-selves': 'themselves'.",
     "expUA": "Зворотний займенник для множини 'They' закінчується на '-selves': 'themselves'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 20: A1 REFLEXIVE PRONOUNS (SORULAR: 47 - 51 / 56)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "REFLEXIVE",
@@ -13137,9 +12984,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun matching the plural subject 'They' ends in '-selves': 'themselves'.",
     "expUA": "Зворотний займенник для множини 'They' закінчується на '-selves': 'themselves'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 21: A1 REFLEXIVE PRONOUNS (SORULAR: 52 - 56 / 56 - TAMAMLANDI!)
-  // ========================================================================
   {
     "level": "A1",
     "sentenceType": "REFLEXIVE",
@@ -13385,9 +13229,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive pronoun matching the singular subject 'You' is 'yourself'.",
     "expUA": "Зворотний займенник для однини 'You' — це 'yourself'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 22: A2 QUESTION TAGS (SORULAR: 18 - 22 / 57)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "TAG",
@@ -13633,9 +13474,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive sentences using the modal 'should' take the negative tag 'shouldn't + pronoun' ('shouldn't we?').",
     "expUA": "Стверджувальні речення з модальним дієсловом 'should' мають заперечний хвостик 'shouldn't + займенник' ('shouldn't we?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 23: A2 QUESTION TAGS (SORULAR: 23 - 27 / 57)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "TAG",
@@ -13881,9 +13719,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The obligation structure 'has to + V1' follows Present Simple rules and takes the negative tag 'doesn't he?'.",
     "expUA": "Конструкція повинності 'has to + V1' підпорядковується правилам Present Simple і має заперечний хвостик 'doesn't he?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 24: A2 QUESTION TAGS (SORULAR: 28 - 32 / 57)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "TAG",
@@ -14129,9 +13964,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In negative obligation sentences with 'don't have to', the main clause uses 'don't', so the tag is positive 'do we?'.",
     "expUA": "У заперечній конструкції відсутності повинності 'don't have to' головне речення містить 'don't', тому хвостик буде стверджувальним — 'do we?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 25: A2 QUESTION TAGS (SORULAR: 33 - 37 / 57)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "TAG",
@@ -14377,9 +14209,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive sentences with the modal 'can' take the negative contracted modal tag 'can't + pronoun' ('can't we?').",
     "expUA": "Стверджувальні речення з модальним дієсловом 'can' мають заперечний скорочений хвостик 'can't + займенник' ('can't we?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 26: A2 QUESTION TAGS (SORULAR: 38 - 42 / 57)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "TAG",
@@ -14625,9 +14454,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "'Nobody / No one' makes the main clause negative, so it takes a positive tag with the plural pronoun 'they' ('did they?').",
     "expUA": "'Nobody / No one' надає головному реченню заперечного значення, тому розділове питання є стверджувальним із займенником 'they' ('did they?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 27: A2 QUESTION TAGS (SORULAR: 43 - 47 / 57)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "TAG",
@@ -14873,9 +14699,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Negative past existential sentences with 'There wasn't' take the positive tag 'was there?'.",
     "expUA": "Заперечні речення минулого часу з 'There wasn't' мають стверджувальний хвостик 'was there?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 28: A2 QUESTION TAGS (SORULAR: 48 - 52 / 57)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "TAG",
@@ -15121,9 +14944,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Indefinite pronouns for people like 'Somebody' take the plural pronoun 'they' in the tag: 'didn't they?'.",
     "expUA": "Неозначені займенники для людей на кшталт 'Somebody' у розділовому питанні замінюються на 'they': 'didn't they?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 29: A2 QUESTION TAGS (SORULAR: 53 - 57 / 57 - TAMAMLANDI!)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "TAG",
@@ -15369,9 +15189,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive obligation sentences with the modal 'must' take the negative modal tag 'mustn't + pronoun' ('mustn't we?').",
     "expUA": "Стверджувальні речення повинності з модальним дієсловом 'must' мають заперечний хвостик 'mustn't + займенник' ('mustn't we?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 30: A2 INDIRECT QUESTIONS (SORULAR: 18 - 22 / 55)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -15617,9 +15434,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In indirect questions with 'be going to', use statement word order: 'what time + Subject + is going to + V1' ('what time the museum is going to open').",
     "expUA": "У непрямих питаннях із 'be going to' вживається прямий порядок слів: 'what time + Підмет + is going to + V1' ('what time the museum is going to open')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 31: A2 INDIRECT QUESTIONS (SORULAR: 23 - 27 / 55)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -15865,9 +15679,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In Future Simple indirect questions, use statement word order after the question word: 'Subject + will + V1' ('when the passengers will finish').",
     "expUA": "У непрямих питаннях у Future Simple після питального слова вживається прямий порядок слів: 'Підмет + will + V1' ('when the passengers will finish')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 32: A2 INDIRECT QUESTIONS (SORULAR: 28 - 32 / 55)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -16113,9 +15924,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When 'who' acts as the subject question word, follow it directly with 'will + base verb' ('who will guide the tour tomorrow').",
     "expUA": "Коли 'who' виступає питальним словом до підмета, після нього одразу вживається 'will + V1' ('who will guide the tour tomorrow')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 33: A2 INDIRECT QUESTIONS (SORULAR: 33 - 37 / 55)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -16361,9 +16169,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In indirect questions with the modal 'can', use statement word order after the question word: 'Subject + can + V1' ('where I can exchange foreign currency').",
     "expUA": "У непрямих питаннях із модальним дієсловом 'can' після питального слова вживається прямий порядок слів: 'Підмет + can + V1' ('where I can exchange foreign currency')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 34: A2 INDIRECT QUESTIONS (SORULAR: 38 - 42 / 55)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -16609,9 +16414,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In Present Simple indirect questions with 'have to', drop 'do' and use statement word order: 'when + Subject + have to + V1' ('when we have to check out').",
     "expUA": "У непрямих питаннях у Present Simple з 'have to' допоміжне 'do' опускається, і вживається прямий порядок слів: 'when + Підмет + have to + V1' ('when we have to check out')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 35: A2 INDIRECT QUESTIONS (SORULAR: 43 - 47 / 55)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -16857,9 +16659,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In indirect questions with the modal 'could', use statement word order after the question word: 'Subject + could + V1' ('how we could fix this broken lock').",
     "expUA": "У непрямих питаннях із модальним дієсловом 'could' після питального слова вживається прямий порядок слів: 'Підмет + could + V1' ('how we could fix this broken lock')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 36: A2 INDIRECT QUESTIONS (SORULAR: 48 - 52 / 55)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -17105,10 +16904,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "For indirect Yes/No questions with 'have to', drop 'do' and use statement word order: 'whether / if + Subject + have to + V1' ('whether we have to show').",
     "expUA": "Для непрямих загальних питань із 'have to' допоміжне 'do' опускається, і вживається прямий порядок слів: 'whether / if + Підмет + have to + V1' ('whether we have to show')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 37:
-  // A2 INDIRECT QUESTIONS (53 - 55 / 55 - TAMAMLANDI!) & A2 REFLEXIVE PRONOUNS (18 - 19 / 53)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "INDIRECT",
@@ -17354,9 +17149,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "'enjoy oneself' ('enjoy themselves') is a fixed reflexive verb phrase meaning to have a good time.",
     "expUA": "'enjoy oneself' ('enjoy themselves') — це сталий зворотний вираз зі значенням «добре провести час, розважитися»."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 38: A2 REFLEXIVE PRONOUNS (SORULAR: 20 - 24 / 53)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "REFLEXIVE",
@@ -17602,9 +17394,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Singular devices ('The smart heater' / 'it') take the reflexive pronoun 'itself' ('turned itself off') when performing an action automatically.",
     "expUA": "Неістоти та прилади в однині ('The smart heater' / 'it') вживаються зі зворотним займенником 'itself' ('turned itself off')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 39: A2 REFLEXIVE PRONOUNS (SORULAR: 25 - 29 / 53)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "REFLEXIVE",
@@ -17850,9 +17639,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive phrase 'take care of oneself' ('take care of myself') means to look after one's own needs.",
     "expUA": "Зворотний вираз 'take care of oneself' ('take care of myself') означає «подбати про самого себе»."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 40: A2 REFLEXIVE PRONOUNS (SORULAR: 30 - 34 / 53)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "REFLEXIVE",
@@ -18098,9 +17884,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In 'protect oneself' ('protect yourself'), when the subject ('You') is the person being protected, use the reflexive pronoun 'yourself'.",
     "expUA": "У конструкції 'protect oneself' ('protect yourself'), коли підмет ('You') захищає самого себе, вживається зворотний займенник 'yourself'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 41: A2 REFLEXIVE PRONOUNS (SORULAR: 35 - 39 / 53)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "REFLEXIVE",
@@ -18346,9 +18129,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive phrase 'promise oneself' ('promised ourselves') expresses making a promise to oneself, taking '-selves' to match 'We'.",
     "expUA": "Зворотний вираз 'promise oneself' ('promised ourselves') означає «пообіцяти самим собі» і має закінчення '-selves' відповідно до 'We'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 42: A2 REFLEXIVE PRONOUNS (SORULAR: 40 - 44 / 53)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "REFLEXIVE",
@@ -18594,9 +18374,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Singular animals ('The little kitten' / 'it') take the reflexive pronoun 'itself' when seeing their own reflection.",
     "expUA": "Тварини в однині ('The little kitten' / 'it') вживаються зі зворотним займенником 'itself', коли бачать власне відображення."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 43: A2 REFLEXIVE PRONOUNS (SORULAR: 45 - 49 / 53)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "REFLEXIVE",
@@ -18842,10 +18619,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "'behave oneself' ('behave yourselves') is a fixed reflexive expression that takes 'yourselves' when addressing a plural group ('Kids').",
     "expUA": "'behave oneself' ('behave yourselves') — це сталий зворотний вираз, який при звертанні до групи людей ('Kids') має форму 'yourselves'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 44:
-  // A2 REFLEXIVE PRONOUNS (50 - 53 / 53 - TAMAMLANDI!) & B1 QUESTION TAGS (1 / 58)
-  // ========================================================================
   {
     "level": "A2",
     "sentenceType": "REFLEXIVE",
@@ -19091,9 +18864,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In multi-word verb tenses ('has been designing'), the question tag always uses the first auxiliary verb: 'hasn't she?'.",
     "expUA": "У складних часових формах ('has been designing') розділове питання завжди будується за першим допоміжним дієсловом: 'hasn't she?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 45: B1 QUESTION TAGS (SORULAR: 2 - 6 / 58)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -19339,9 +19109,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "'Nothing' makes the clause negative and takes the singular pronoun 'it' in the tag: 'did it?'.",
     "expUA": "Підмет 'Nothing' робить речення заперечним і в розділовому питанні замінюється на 'it': 'did it?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 46: B1 QUESTION TAGS (SORULAR: 7 - 11 / 58)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -19587,9 +19354,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In negative past habit clauses with 'didn't use to + V1', the main verb uses 'didn't', so the tag is positive 'did we?'.",
     "expUA": "У заперечній конструкції минулої звички 'didn't use to + V1' головне речення містить 'didn't', тому хвостик є стверджувальним ('did we?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 47: B1 QUESTION TAGS (SORULAR: 12 - 16 / 58)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -19835,9 +19599,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Positive past habit sentences with 'used to + V1' follow Past Simple rules and take the negative tag 'didn't + pronoun' ('didn't she?').",
     "expUA": "Стверджувальні речення про минулу звичку з 'used to + V1' підпорядковуються правилам Past Simple і мають заперечний хвостик 'didn't + займенник' ('didn't she?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 48: B1 QUESTION TAGS (SORULAR: 17 - 21 / 58)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -20083,9 +19844,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In 'couldn't have + V3' structures, the first auxiliary is 'couldn't', so the tag uses 'could + pronoun' ('could he?').",
     "expUA": "У конструкції 'couldn't have + V3' першим допоміжним дієсловом є 'couldn't', тому хвостик утворюється з 'could + займенник' ('could he?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 49: B1 QUESTION TAGS (SORULAR: 22 - 26 / 58)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -20331,9 +20089,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In Past Continuous Passive sentences ('was being + V3'), 'was' is the first auxiliary verb, so a singular positive clause takes 'wasn't it?'.",
     "expUA": "У пасивному стані Past Continuous ('was being + V3') першим допоміжним дієсловом є 'was', тому стверджувальне речення в однині має хвостик 'wasn't it?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 50: B1 QUESTION TAGS (SORULAR: 27 - 31 / 58)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -20579,9 +20334,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In modern American English, positive sentences with 'ought to + V1' naturally take the negative tag 'shouldn't + pronoun' ('shouldn't we?').",
     "expUA": "У сучасній американській англійській стверджувальні речення з 'ought to + V1' зазвичай мають заперечний хвостик 'shouldn't + займенник' ('shouldn't we?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 51: B1 QUESTION TAGS (SORULAR: 32 - 36 / 58)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -20827,9 +20579,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In Future Perfect sentences ('will have + V3'), 'will' is the first auxiliary verb, so a positive clause takes 'won't + pronoun' ('won't we?').",
     "expUA": "У формі Future Perfect ('will have + V3') першим допоміжним дієсловом є 'will', тому стверджувальне речення має хвостик 'won't + займенник' ('won't we?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 52: B1 QUESTION TAGS (SORULAR: 37 - 41 / 58)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -21075,9 +20824,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In American English, past possibility with 'might have + V3' avoids 'mightn't' and instead takes the past auxiliary tag 'didn't + pronoun' ('didn't he?').",
     "expUA": "В американській англійській конструкція ймовірності в минулому 'might have + V3' уникає форми 'mightn't' і вживає хвостик минулого часу 'didn't + займенник' ('didn't he?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 53: B1 QUESTION TAGS (SORULAR: 42 - 46 / 58)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -21323,9 +21069,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When 'needn't + V1' is used as a negative modal auxiliary, its question tag uses the positive modal 'need + pronoun' ('need they?').",
     "expUA": "Коли 'needn't + V1' вживається як заперечне модальне дієслово, розділове питання утворюється зі стверджувальної форми 'need + займенник' ('need they?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 54: B1 QUESTION TAGS (SORULAR: 47 - 51 / 58)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -21571,9 +21314,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In causative 'get + object + V3' in the Present Simple ('gets ... calibrated'), 'gets' behaves like a regular action verb and takes 'doesn't he?'.",
     "expUA": "У каузативній конструкції 'get + додаток + V3' у Present Simple ('gets ... calibrated') дієслово 'gets' утворює хвостик за допомогою 'doesn't he?'."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 55: B1 QUESTION TAGS (SORULAR: 52 - 56 / 58)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -21819,10 +21559,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "Negative prohibition clauses with 'mustn't + V1' take the positive modal tag 'must + pronoun' ('must they?').",
     "expUA": "Заперечні речення заборони з модальним дієсловом 'mustn't + V1' мають стверджувальний хвостик 'must + займенник' ('must they?')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 56:
-  // B1 QUESTION TAGS (57 - 58 / 58 - TAMAMLANDI!) & B1 INDIRECT QUESTIONS (1 - 3 / 54)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "TAG",
@@ -22068,9 +21804,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'Could you clarify...', use statement word order in Past Perfect Passive: 'why + Subject + had been + V3' ('why the shipment had been delayed').",
     "expUA": "Після вступу 'Could you clarify...' у пасивному стані Past Perfect вживається прямий порядок слів: 'why + Підмет + had been + V3' ('why the shipment had been delayed')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 57: B1 INDIRECT QUESTIONS (SORULAR: 4 - 8 / 54)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -22316,9 +22049,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'Can you tell me...', Yes/No questions with a modal verb follow statement word order: 'if / whether + Subject + can + V1' ('if the supplier can guarantee').",
     "expUA": "Після вступу 'Can you tell me...' у непрямих загальних питаннях із модальним дієсловом вживається прямий порядок слів: 'if / whether + Підмет + can + V1' ('if the supplier can guarantee')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 58: B1 INDIRECT QUESTIONS (SORULAR: 9 - 13 / 54)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -22564,9 +22294,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After the formal opener 'I'd appreciate it if you could tell me...', use statement word order in Present Perfect: 'what + noun + Subject + have + V3' ('what adjustments the auditors have recommended').",
     "expUA": "Після офіційного вступу 'I'd appreciate it if you could tell me...' у Present Perfect вживається прямий порядок слів: 'what + іменник + Підмет + have + V3' ('what adjustments the auditors have recommended')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 59: B1 INDIRECT QUESTIONS (SORULAR: 14 - 18 / 54)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -22812,9 +22539,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'Can you tell me...', use Future Simple statement word order: 'when + Subject + will + V1' ('when the independent auditors will submit').",
     "expUA": "Після вступу 'Can you tell me...' у Future Simple вживається прямий порядок слів: 'when + Підмет + will + V1' ('when the independent auditors will submit')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 60: B1 INDIRECT QUESTIONS (SORULAR: 19 - 23 / 54)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -23060,9 +22784,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When 'which + noun' ('which department') acts as the subject of an indirect question, the word order remains unchanged: 'which department + might + V1' ('which department might sponsor').",
     "expUA": "Коли 'which + іменник' ('which department') виступає підметом непрямого питання, порядок слів залишається прямим: 'which department + might + V1' ('which department might sponsor')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 61: B1 INDIRECT QUESTIONS (SORULAR: 24 - 28 / 54)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -23308,9 +23029,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In 'I wonder...' clauses expressing uncertainty or alternatives, use statement word order: 'whether + Subject + should + V1' ('whether we should postpone').",
     "expUA": "У реченнях зі вступом 'I wonder...' для вираження сумніву чи вибору вживається прямий порядок слів: 'whether + Підмет + should + V1' ('whether we should postpone')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 62: B1 INDIRECT QUESTIONS (SORULAR: 29 - 33 / 54)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -23556,9 +23274,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When 'which + noun' ('which research institute') acts as the subject of an indirect question, the word order remains unchanged: 'which research institute + will + V1' ('will host').",
     "expUA": "Коли 'which + іменник' ('which research institute') виступає підметом непрямого питання, порядок слів залишається прямим: 'which research institute + will + V1' ('will host')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 63: B1 INDIRECT QUESTIONS (SORULAR: 34 - 38 / 54)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -23804,9 +23519,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When 'who' is the object of a past indirect question, remove 'did' and use statement word order: 'who + Subject + V2' ('who the selection committee chose').",
     "expUA": "Коли слово 'who' виступає додатком у непрямому питанні в минулому часі, 'did' опускається і вживається прямий порядок слів: 'who + Підмет + V2' ('who the selection committee chose')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 64: B1 INDIRECT QUESTIONS (SORULAR: 39 - 43 / 54)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -24052,9 +23764,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'I'd like to know...', use plural Past Simple Passive statement word order: 'where + Subject + were + V3' ('where the lost travel documents were kept').",
     "expUA": "Після вступу 'I'd like to know...' у пасивному стані Past Simple для множини вживається прямий порядок слів: 'where + Підмет + were + V3' ('where the lost travel documents were kept')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 65: B1 INDIRECT QUESTIONS (SORULAR: 44 - 48 / 54)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -24300,9 +24009,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After the polite opener 'I'd appreciate it if you could clarify...', place 'must' immediately after the subject: 'which + noun + Subject + must + V1' ('which travel documents passengers must show').",
     "expUA": "Після ввічливого вступу 'I'd appreciate it if you could clarify...' модальне дієслово 'must' ставиться одразу після підмета у прямому порядку слів: 'which + іменник + Підмет + must + V1' ('which travel documents passengers must show')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 66: B1 INDIRECT QUESTIONS (SORULAR: 49 - 53 / 54)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -24548,10 +24254,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "After 'I'm not sure...', use plural Past Continuous statement word order: 'why + Subject + were + V-ing' ('why the environmental inspectors were collecting').",
     "expUA": "Після вступу 'I'm not sure...' у Past Continuous для множини вживається прямий порядок слів: 'why + Підмет + were + V-ing' ('why the environmental inspectors were collecting')."
   },
-  // ========================================================================
-  // 500 HEDEFİ — GENİŞLETME PAKETİ 67 (FİNAL PAKETİ: 496 - 500 / 500):
-  // B1 INDIRECT QUESTIONS (54 / 54 - TAMAMLANDI!) & B1 REFLEXIVE PRONOUNS (1 - 4 / 53)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "INDIRECT",
@@ -24797,9 +24499,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive verb phrase 'familiarize oneself with...' takes the plural reflexive pronoun 'ourselves' when the subject is 'We'.",
     "expUA": "Зворотне дієслівне словосполучення 'familiarize oneself with...' із підметом 'We' вживається зі зворотним займенником множини 'ourselves'."
   },
-  // ========================================================================
-  // GENİŞLETME PAKETİ 68: B1 REFLEXIVE PRONOUNS (SORULAR: 5 - 9 / 53)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
@@ -25045,9 +24744,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When addressing a group ('You ... all'), the reflexive pronoun takes its plural form 'yourselves' ('pace yourselves').",
     "expUA": "Під час звертання до групи людей ('You ... all') зворотний займенник вживається у формі множини 'yourselves' ('pace yourselves')."
   },
-  // ========================================================================
-  // GENİŞLETME PAKETİ 69: B1 REFLEXIVE PRONOUNS (SORULAR: 10 - 14 / 53)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
@@ -25293,9 +24989,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "To emphasize a singular inanimate subject ('The heating system'), place the emphatic reflexive pronoun 'itself' immediately after it.",
     "expUA": "Щоб підсилити підмет-неістоту в однині ('The heating system'), одразу після нього ставиться зворотний займенник 'itself'."
   },
-  // ========================================================================
-  // GENİŞLETME PAKETİ 70: B1 REFLEXIVE PRONOUNS (SORULAR: 15 - 19 / 53)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
@@ -25541,9 +25234,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In the structure 'remind oneself to + V1', a singular male subject ('The lead auditor') takes the reflexive pronoun 'himself'.",
     "expUA": "У конструкції 'remind oneself to + V1' для підмета чоловічого роду в однині ('The lead auditor') вживається зворотний займенник 'himself'."
   },
-  // ========================================================================
-  // GENİŞLETME PAKETİ 71: B1 REFLEXIVE PRONOUNS (SORULAR: 20 - 24 / 53)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
@@ -25789,9 +25479,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "When a singular household device ('The smart thermostat') performs an action on itself ('updates itself'), use the reflexive pronoun 'itself'.",
     "expUA": "Коли побутовий пристрій в однині ('The smart thermostat') виконує дію щодо самого себе ('updates itself'), вживається 'itself'."
   },
-  // ========================================================================
-  // GENİŞLETME PAKETİ 72: B1 REFLEXIVE PRONOUNS (SORULAR: 25 - 29 / 53)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
@@ -26037,9 +25724,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "To emphasize a singular device or mechanism subject ('The filtration mechanism'), place the emphatic reflexive pronoun 'itself' right after it.",
     "expUA": "Щоб підсилити підмет-прилад або механізм в однині ('The filtration mechanism'), одразу після нього ставиться зворотний займенник 'itself'."
   },
-  // ========================================================================
-  // GENİŞLETME PAKETİ 73: B1 REFLEXIVE PRONOUNS (SORULAR: 30 - 34 / 53)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
@@ -26285,9 +25969,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In the phrase 'protect oneself against...', the first-person plural subject ('We') takes the reflexive pronoun 'ourselves'.",
     "expUA": "У виразі 'protect oneself against...' із підметом першої особи множини ('We') вживається зворотний займенник 'ourselves'."
   },
-  // ========================================================================
-  // GENİŞLETME PAKETİ 74: B1 REFLEXIVE PRONOUNS (SORULAR: 35 - 39 / 53)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
@@ -26533,9 +26214,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive verb phrase 'restrict oneself to...' takes 'yourself' when paired with the singular subject 'You' ('restrict yourself to').",
     "expUA": "Зворотне дієслівне словосполучення 'restrict oneself to...' із підметом в однині 'You' вживається у формі 'restrict yourself to'."
   },
-  // ========================================================================
-  // GENİŞLETME PAKETİ 75: B1 REFLEXIVE PRONOUNS (SORULAR: 40 - 44 / 53)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
@@ -26781,9 +26459,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "In the structure 'organize oneself into...', the first-person plural subject ('We') takes 'ourselves' ('organized ourselves into').",
     "expUA": "У конструкції 'organize oneself into...' із підметом першої особи множини ('We') вживається 'ourselves' ('organized ourselves into')."
   },
-  // ========================================================================
-  // GENİŞLETME PAKETİ 76: B1 REFLEXIVE PRONOUNS (SORULAR: 45 - 49 / 53)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
@@ -27029,9 +26704,6 @@ const QTIR_QUESTION_BANK = [
     "expEN": "The reflexive phrase 'position oneself as...' takes 'ourselves' when the subject is the first-person plural 'We' ('position ourselves as').",
     "expUA": "Зворотний вираз 'position oneself as...' із підметом першої особи множини 'We' вживається у формі 'position ourselves as'."
   },
-  // ========================================================================
-  // GENİŞLETME PAKETİ 77 (FİNAL PAKETİ): B1 REFLEXIVE PRONOUNS (SORULAR: 50 - 53 / 53)
-  // ========================================================================
   {
     "level": "B1",
     "sentenceType": "REFLEXIVE",
