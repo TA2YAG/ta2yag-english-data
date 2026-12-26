@@ -72567,5 +72567,349 @@ const PSCS_QUESTION_BANK = [
     "expTR": "'Possess' (sahip olmak / niteliği barındırmak) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'possesses' olarak çekimlenir.",
     "expEN": "'Possess' is a stative verb; it never takes -ing and uses 'possesses' with singular subjects in the Present Simple.",
     "expUA": "'Possess' (володіти / мати властивість) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'possesses'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Ağırlık ve Kapasite Ölçüsü (Stative Verb 'weigh')",
+    "tr": "Boş haldeki bu alüminyum kargo konteynerlerinin her biri yaklaşık iki ton geliyor.",
+    "ua": "Ко́жен із цих поро́жніх алюмі́нієвих ванта́жних конте́йнерів ва́жить бли́зько двох тонн.",
+    "uaPron": "KOjen iz tsıh poROJnih alyuMİniyevıh vanTAJnıh konTEYneriv VAjıt BLIZko dvoh tonn",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Each of these empty aluminum cargo containers weighs roughly two tons.",
+        "pron": "iiç ov diiz EMPti ıLUUmınım KAARgou kınTEYnırz veyz RAFli tuu tanz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Each of these empty aluminum cargo containers is weighing roughly two tons.",
+        "pron": "iiç ov diiz EMPti ıLUUmınım KAARgou kınTEYnırz iz VEYing RAFli tuu tanz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'weigh' fiili bir nesnenin sabit ağırlığını belirtirken durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "Each of these empty aluminum cargo containers weigh roughly two tons.",
+        "pron": "iiç ov diiz EMPti ıLUUmınım KAARgou kınTEYnırz vey RAFli tuu tanz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Each of...' ile başlayan özneler dilbilgisi açısından tekil ('it') sayıldığı için fiile '-s' takısı eklenmelidir (weighs)."
+      },
+      {
+        "en": "Each of these empty aluminum cargo containers is weighs roughly two tons.",
+        "pron": "iiç ov diiz EMPti ıLUUmınım KAARgou kınTEYnırz iz veyz RAFli tuu tanz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does each of these empty aluminum cargo containers weigh roughly two tons?",
+        "pron": "daz iiç ov diiz EMPti ıLUUmınım KAARgou kınTEYnırz vey RAFli tuu tanz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, ağırlık bilgisini veren olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Weigh' (ağırlığında olmak) sabit ölçü bildiren bir Stative Verb'dür; -ing almaz ve 'Each of...' tekil öznesiyle 'weighs' olarak çekimlenir.",
+    "expEN": "'Weigh' (to have a specific weight) is a stative verb; it never takes -ing and uses 'weighs' with singular 'Each of...' subjects.",
+    "expUA": "'Weigh' (важити) — дієслово стану без закінчення -ing; із підметом в однині ('Each of...') вживається форма 'weighs'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Boyut ve Sığma Uyumu (Stative Verb 'fit' Negative)",
+    "tr": "Bu uzun konferans masası üçüncü kattaki küçük toplantı odasına sığmıyor.",
+    "ua": "Цей до́вгий конфере́нц-стіл не вміща́ється в мале́ньку кімна́ту для нара́д на тре́тьому по́версі.",
+    "uaPron": "tsey DOVhıy konfeRENTS-stil ne vmişÇAyetsya v maLENku kimNAtu dlya naRAD na TREtyomu POversi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "This long conference table is not fitting into the small meeting room on the third floor.",
+        "pron": "dis long KANfırıns TEYbıl iz nat Fİting İNtu dı smool Mİİting ruum on dı θörd floor",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'fit' (sığmak / boyut olarak uymak) bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "This long conference table do not fit into the small meeting room on the third floor.",
+        "pron": "dis long KANfırıns TEYbıl duu nat fit İNtu dı smool Mİİting ruum on dı θörd floor",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'This long conference table' tekil özne ('it') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılmalıdır."
+      },
+      {
+        "en": "This long conference table does not fit into the small meeting room on the third floor.",
+        "pron": "dis long KANfırıns TEYbıl daz nat fit İNtu dı smool Mİİting ruum on dı θörd floor",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This long conference table does not fits into the small meeting room on the third floor.",
+        "pron": "dis long KANfırıns TEYbıl daz nat fits İNtu dı smool Mİİting ruum on dı θörd floor",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (fit)."
+      },
+      {
+        "en": "This long conference table not fits into the small meeting room on the third floor.",
+        "pron": "dis long KANfırıns TEYbıl nat fits İNtu dı smool Mİİting ruum on dı θörd floor",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'Fit' (sığmak / ölçü olarak uymak) fiziksel boyut bildiren bir Stative Verb'dür; -ing almaz ve tekil özneyle olumsuz hali 'does not fit' şeklindedir.",
+    "expEN": "'Fit' (to be the right size for a space) is a stative verb; it never takes -ing and uses 'does not fit' in the negative with singular subjects.",
+    "expUA": "'Fit' (вміщатися / підходити за розміром) — дієслово стану без закінчення -ing; заперечна форма в однині утворюється через 'does not fit'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - İyi Dilek ve Temenni (Stative Verb 'wish')",
+    "tr": "Bölge müdürü, emekli olan başmühendise yeni hayatında sağlık ve mutluluk diliyor.",
+    "ua": "Регіона́льний ме́неджер бажа́є головно́му інжене́рові, який вихо́дить на пе́нсію, здоро́в'я та ща́стя в ново́му житті́.",
+    "uaPron": "rehioNALnıy MEnejer baJAye holovNOmu injeNErovi, yaKIY vıHOdıt na PENsiyu, zdoROVya ta ŞÇAstya v noVOmu jıtTİ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The regional manager is wishing the retiring chief engineer health and happiness in his new life.",
+        "pron": "dı Rİİcınıl MEnıcır iz Vİşing dı riTAYıring çiif encıNİİR helθ end HEpinıs in hiz nyuu layf",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wish' (dilemek) iyi niyet ve duygu bildiren bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "The regional manager wish the retiring chief engineer health and happiness in his new life.",
+        "pron": "dı Rİİcınıl MEnıcır viş dı riTAYıring çiif encıNİİR helθ end HEpinıs in hiz nyuu layf",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The regional manager' tekil özne ('he/she') olduğu için Geniş Zamanda fiile '-es' takısı eklenmelidir (wishes)."
+      },
+      {
+        "en": "The regional manager is wishes the retiring chief engineer health and happiness in his new life.",
+        "pron": "dı Rİİcınıl MEnıcır iz Vİşız dı riTAYıring çiif encıNİİR helθ end HEpinıs in hiz nyuu layf",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'is' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Does the regional manager wish the retiring chief engineer health and happiness in his new life?",
+        "pron": "daz dı Rİİcınıl MEnıcır viş dı riTAYıring çiif encıNİİR helθ end HEpinıs in hiz nyuu layf",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, iyi dilek bildiren olumlu bir bildirim cümlesidir."
+      },
+      {
+        "en": "The regional manager wishes the retiring chief engineer health and happiness in his new life.",
+        "pron": "dı Rİİcınıl MEnıcır Vİşız dı riTAYıring çiif encıNİİR helθ end HEpinıs in hiz nyuu layf",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Wish' (dilemek) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle Present Simple'da 'wishes' olarak çekimlenir.",
+    "expEN": "'Wish' is a stative verb; it never takes -ing and uses 'wishes' with singular subjects in the Present Simple.",
+    "expUA": "'Wish' (бажати) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'wishes'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Borçlu Olma ve Çoğul Özne (Stative Verb 'owe')",
+    "tr": "Modern şehir hastaneleri, erken teşhis başarılarını gelişmiş tıbbi görüntüleme cihazlarına borçludur.",
+    "ua": "Суча́сні міські́ ліка́рні завдя́чують свої́ми у́спіхами в ра́нній діагно́стиці передови́м меди́чним при́ладам візуаліза́ції.",
+    "uaPron": "suÇASni misKİ liKARni zavDYAçuyut svoYİmı USpihamı v RANniy diahNOstıtsi peredoVIM meDIÇnım PRIładam vizualizATsiyi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Modern city hospitals are owing their early diagnosis success to advanced medical imaging devices.",
+        "pron": "MAdırn Sİti HAspıtılz aar OUing deır ÖÖRli dayıgNOUsıs sıkSES tu ıdVENST MEdikıl İMicıng diVAYsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'owe' (borçlu olmak / sayesinde başarmak) bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "Modern city hospitals owe their early diagnosis success to advanced medical imaging devices.",
+        "pron": "MAdırn Sİti HAspıtılz ou deır ÖÖRli dayıgNOUsıs sıkSES tu ıdVENST MEdikıl İMicıng diVAYsız",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Modern city hospitals owes their early diagnosis success to advanced medical imaging devices.",
+        "pron": "MAdırn Sİti HAspıtılz ouz deır ÖÖRli dayıgNOUsıs sıkSES tu ıdVENST MEdikıl İMicıng diVAYsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Modern city hospitals' çoğul özne ('they') olduğu için Geniş Zamanda fiile '-s' takısı eklenmez (owe)."
+      },
+      {
+        "en": "Modern city hospitals are owe their early diagnosis success to advanced medical imaging devices.",
+        "pron": "MAdırn Sİti HAspıtılz aar ou deır ÖÖRli dayıgNOUsıs sıkSES tu ıdVENST MEdikıl İMicıng diVAYsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman olumlu fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Do modern city hospitals owe their early diagnosis success to advanced medical imaging devices?",
+        "pron": "duu MAdırn Sİti HAspıtılz ou deır ÖÖRli dayıgNOUsıs sıkSES tu ıdVENST MEdikıl İMicıng diVAYsız",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle bir soru değil, olumlu bir bildirim cümlesidir."
+      }
+    ],
+    "expTR": "'Owe' (borçlu olmak) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul özneyle Present Simple'da yalın kullanılır ('owe').",
+    "expEN": "'Owe' is a stative verb; it never takes -ing and uses the base form ('owe') with plural subjects in the Present Simple.",
+    "expUA": "'Owe' (завдячувати) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'owe'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Var Olma ve Olumsuz Yapı (Stative Verb 'exist' Negative)",
+    "tr": "Bu eski kıyı kasabası ile kuzey adası arasında henüz doğrudan bir feribot seferi mevcut değil.",
+    "ua": "Прямо́го поро́много сполу́чення між цим стари́м прибере́жним місте́чком і півні́чним о́стровом ще не існує́.",
+    "uaPron": "pryaMOho poROMnoho spoLUçennya mij tsım staRIM prıbeREJnım misTEÇkom i pivNİÇnım OStrovom şçe ne isNUye",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "A direct ferry service between this old coastal town and the northern island is not existing yet.",
+        "pron": "ı dıREKT FEri SÖRvis biTVİİN dis ould KOUstıl taun end dı NOORdırn AYlınd iz nat igZİSting yet",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'exist' (mevcut olmak / var olmak) bir durum fiilidir (Stative Verb); 'yet' kelimesi olsa bile '-ing' almaz."
+      },
+      {
+        "en": "A direct ferry service between this old coastal town and the northern island do not exist yet.",
+        "pron": "ı dıREKT FEri SÖRvis biTVİİN dis ould KOUstıl taun end dı NOORdırn AYlınd duu nat igZİST yet",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'A direct ferry service' tekil özne ('it') olduğu için olumsuz yapıda 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "A direct ferry service between this old coastal town and the northern island does not exists yet.",
+        "pron": "ı dıREKT FEri SÖRvis biTVİİN dis ould KOUstıl taun end dı NOORdırn AYlınd daz nat igZİSTS yet",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does not' yardımcı fiilinden sonra ana fiil yalın kalır, '-s' takısı almaz (exist)."
+      },
+      {
+        "en": "A direct ferry service between this old coastal town and the northern island does not exist yet.",
+        "pron": "ı dıREKT FEri SÖRvis biTVİİN dis ould KOUstıl taun end dı NOORdırn AYlınd daz nat igZİST yet",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "A direct ferry service between this old coastal town and the northern island not exists yet.",
+        "pron": "ı dıREKT FEri SÖRvis biTVİİN dis ould KOUstıl taun end dı NOORdırn AYlınd nat igZİSTS yet",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zamanda olumsuz cümle kurarken 'does not' yardımcı fiili zorunludur."
+      }
+    ],
+    "expTR": "'Exist' (mevcut olmak) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle olumsuz hali 'does not exist' şeklindedir.",
+    "expEN": "'Exist' is a stative verb; it never takes -ing and uses 'does not exist' in the negative with singular subjects.",
+    "expUA": "'Exist' (існувати) — дієслово стану без закінчення -ing; заперечна форма в однині утворюється через 'does not exist'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Varsayma ve Soru (Stative Verb 'suppose' Yes/No)",
+    "tr": "Yatırımcılar, yeni enerji santralinin gelecek yıl tam kapasiteyle çalışacağını mı varsayıyor?",
+    "ua": "Чи припуска́ють інве́стори, що нова́ електроста́нція працюва́тиме на по́вну поту́жність насту́пного ро́ку?",
+    "uaPron": "çı prıpusKAyut inVEStorı, şço noVA elektroSTANtsiya pratsyuVAtıme na POVnu poTUJnist nasTUPnoho ROku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do investors suppose that the new power plant will operate at full capacity next year?",
+        "pron": "duu inVEStırz sıPOUZ det dı nyuu PAUır plent vil Apıreyt et ful kıPEsıti nekst yiır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are investors supposing that the new power plant will operate at full capacity next year?",
+        "pron": "aar inVEStırz sıPOUzing det dı nyuu PAUır plent vil Apıreyt et ful kıPEsıti nekst yiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'suppose' (varsaymak / sanmak) zihinsel bir durum fiilidir (Stative Verb); '-ing' takısı almaz."
+      },
+      {
+        "en": "Does investors suppose that the new power plant will operate at full capacity next year?",
+        "pron": "daz inVEStırz sıPOUZ det dı nyuu PAUır plent vil Apıreyt et ful kıPEsıti nekst yiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'investors' çoğul özne ('they') olduğu için soru başında 'Does' yerine 'Do' kullanılmalıdır."
+      },
+      {
+        "en": "Do investors supposes that the new power plant will operate at full capacity next year?",
+        "pron": "duu inVEStırz sıPOUzız det dı nyuu PAUır plent vil Apıreyt et ful kıPEsıti nekst yiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (suppose)."
+      },
+      {
+        "en": "Are investors suppose that the new power plant will operate at full capacity next year?",
+        "pron": "aar inVEStırz sıPOUZ det dı nyuu PAUır plent vil Apıreyt et ful kıPEsıti nekst yiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman fiil sorularında 'Are' değil 'Do' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "'Suppose' (varsaymak / sanmak) bir durum fiilidir (Stative Verb); -ing almaz ve çoğul öznelerle soru 'Do + çoğul özne + suppose?' kalıbıyla sorulur.",
+    "expEN": "'Suppose' is a stative verb; it never takes -ing and forms questions with plural subjects using 'Do + plural subject + suppose?'.",
+    "expUA": "'Suppose' (припускати) — дієслово стану без закінчення -ing; питання у множині ставиться за схемою 'Do + підмет + suppose?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiili - Bileşenleri Sorgulama (Stative Verb 'consist of' Wh-)",
+    "tr": "Acil durum tahliye kiti hangi temel güvenlik ekipmanlarından oluşuyor?",
+    "ua": "З яко́го основного споря́дження безпе́ки склада́ється аварі́йний евакуаці́йний набі́р?",
+    "uaPron": "z yaKOho osnovNOho spoRYADjennya bezPEkı sklaDAyetsya avaRİYnıy evakuatsİYnıy naBİR",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What essential safety equipment is the emergency evacuation kit consisting of?",
+        "pron": "vat iSENşıl SEYFti iKVİPmınt iz di iMÖRcınsi ivekyuEYşın kit kınSİSting ov",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'consist of' (-den oluşmak) bir durum fiilidir (Stative Verb); hiçbir zaman '-ing' takısı almaz."
+      },
+      {
+        "en": "What essential safety equipment do the emergency evacuation kit consist of?",
+        "pron": "vat iSENşıl SEYFti iKVİPmınt duu di iMÖRcınsi ivekyuEYşın kit kınSİST ov",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the emergency evacuation kit' tekil özne ('it') olduğu için 'do' yerine 'does' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What essential safety equipment does the emergency evacuation kit consists of?",
+        "pron": "vat iSENşıl SEYFti iKVİPmınt daz di iMÖRcınsi ivekyuEYşın kit kınSİSTS ov",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'does' yardımcı fiili varken ana fiil yalın kalır, '-s' takısı almaz (consist)."
+      },
+      {
+        "en": "What essential safety equipment does the emergency evacuation kit consist of?",
+        "pron": "vat iSENşıl SEYFti iKVİPmınt daz di iMÖRcınsi ivekyuEYşın kit kınSİST ov",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What essential safety equipment the emergency evacuation kit consists of?",
+        "pron": "vat iSENşıl SEYFti iKVİPmınt di iMÖRcınsi ivekyuEYşın kit kınSİSTS ov",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde özneden önce 'does' yardımcı fiili bulunmalıdır."
+      }
+    ],
+    "expTR": "'Consist of' (-den oluşmak) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle soru 'What ... does + özne + consist of?' kalıbıyla sorulur.",
+    "expEN": "'Consist of' is a stative verb; it never takes -ing and forms questions with singular subjects using 'What ... does + subject + consist of?'.",
+    "expUA": "'Consist of' (складатися з) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'What ... does + підмет + consist of?'."
   }
+
 ];
