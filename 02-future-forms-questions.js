@@ -81045,5 +81045,1475 @@ const FF_QUESTION_BANK = [
     "expEN": "Use 'When + do/does + subject + V1?' ('when do city tours start?') when asking about official tour start times.",
     "expUA": "Коли ми питаємо про офіційний час початку міських турів за програмою, вживається 'When + do/does + підмет + V1?'."
   },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - İskele Tarifesi Olumlu Cümle (Timetable Positive)",
+    "tr": "İskele tarifesine göre liman teknesi saat altıda kalkacak.",
+    "ua": "За ро́зкладом при́стані порто́вий ка́тер вируша́є о шо́стій годи́ні.",
+    "uaPron": "za ROZkladom PRIstani porTOvıy KAter vıruŞAye o ŞOStiy hoDIni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Pier timetable; the harbor boat leaves at six.",
+        "pron": "piır TAYMteybıl; dı HAARbır bout liivz et siks",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Pier timetable; the harbor boat will leave soon.",
+        "pron": "piır TAYMteybıl; dı HAARbır bout vil liiv suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi iskele tarifesine bağlı sabit kalkış saatlerinde tahmin bildiren 'will' yerine Geniş Zaman ('leaves') kullanılır."
+      },
+      {
+        "en": "Pier timetable; the harbor boat leave at six.",
+        "pron": "piır TAYMteybıl; dı HAARbır bout liiv et siks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the harbor boat') ile Geniş Zaman olumlu cümlede fiile '-s' ('leaves') takısı eklenmelidir."
+      },
+      {
+        "en": "Pier timetable; the harbor boat leaving at six.",
+        "pron": "piır TAYMteybıl; dı HAARbır bout Lİİving et siks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit tarife bildiren cümlede yardımcı fiilsiz '-ing' ('leaving') kullanımı dilbilgisi açısından yanlıştır."
+      },
+      {
+        "en": "Pier timetable; the harbor boat is leaving soon.",
+        "pron": "piır TAYMteybıl; dı HAARbır bout iz Lİİving suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel plan bildiren şimdiki zaman yerine resmi deniz ulaşım tarifesindeki kesin kalkış saati için Geniş Zaman ('leaves') gerekir."
+      }
+    ],
+    "expTR": "Resmi iskele, vapur veya tren tarifelerindeki sabit kalkış saatleri için gelecek anlamıyla Geniş Zaman ('leaves') kullanılır.",
+    "expEN": "Use the Present Simple ('leaves') for fixed departure times on an official pier timetable.",
+    "expUA": "Для фіксованого часу відправлення за офіційним розкладом пристані вживається Present Simple ('leaves')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Bilim Merkezi Saatleri Olumsuz Cümle (Hours Negative)",
+    "tr": "Ziyaret saatlerine göre bilim merkezi erken açılmayacak.",
+    "ua": "За гра́фіком науко́вий це́нтр не відчиня́ється ра́но вра́нці.",
+    "uaPron": "za HRAfikom nauKOvıy tsentr ne vidçıNYAyetsya RAno VRANtsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Visitor hours; the science center won't open early.",
+        "pron": "Vİzitır AUırz; dı SAYıns SENtır vount OUpın ÖRli",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi ziyaret saatleri çizelgesindeki sabit açılış kurallarında tahmin bildiren 'won't' yerine Geniş Zaman ('doesn't open') kullanılır."
+      },
+      {
+        "en": "Visitor hours; the science center doesn't open early.",
+        "pron": "Vİzitır AUırz; dı SAYıns SENtır DAzınt OUpın ÖRli",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Visitor hours; the science center don't open early.",
+        "pron": "Vİzitır AUırz; dı SAYıns SENtır dount OUpın ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the science center') ile olumsuz Geniş Zaman cümlesinde 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Visitor hours; the science center doesn't opens early.",
+        "pron": "Vİzitır AUırz; dı SAYıns SENtır DAzınt OUpınz ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra gelen ana fiil ('open') yalın halde kalmalı, '-s' almamalıdır."
+      },
+      {
+        "en": "Visitor hours; the science center isn't opening early.",
+        "pron": "Vİzitır AUırz; dı SAYıns SENtır İzınt OUpıning ÖRli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program bildiren şimdiki zaman yerine merkezin resmi açılış saatleri çizelgesi için Geniş Zaman ('doesn't open') gerekir."
+      }
+    ],
+    "expTR": "Bilim merkezi, müze veya sergi salonlarının ziyaret saatleri çizelgesindeki sabit açılış kuralları için olumsuz cümlede 'doesn't + V1' ('doesn't open') kullanılır.",
+    "expEN": "Use the negative Present Simple ('doesn't open') for fixed opening times in official visitor hours.",
+    "expUA": "Для фіксованого графіка відкриття наукового центру вживається заперечний Present Simple ('doesn't open')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Tören Çizelgesi Yes/No Sorusu (Schedule Yes/No)",
+    "tr": "Tören çizelgesine göre sokak gösterisi birazdan başlayacak mı?",
+    "ua": "За програ́мою ву́личне шо́у почина́ється за кі́лька хвили́н?",
+    "uaPron": "za proHRAmoyu VUlıçne şou poçıNAyetsya za KİLka hvıLIN",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Parade guide; will the street show start soon?",
+        "pron": "pəREYD gayd; vil dı striit şou staart suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi etkinlik çizelgesindeki sabit başlangıç saatini sorarken kişisel tahmin bildiren 'Will...?' yerine 'Does ... start?' kullanılır."
+      },
+      {
+        "en": "Parade guide; does the street show starts soon?",
+        "pron": "pəREYD gayd; daz dı striit şou staarts suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili kullanıldığında ana fiil ('start') yalın halde kalmalı, '-s' takısı almamalıdır."
+      },
+      {
+        "en": "Parade guide; does the street show start soon?",
+        "pron": "pəREYD gayd; daz dı striit şou staart suun",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Parade guide; do the street show start soon?",
+        "pron": "pəREYD gayd; duu dı striit şou staart suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the street show') ile Geniş Zaman sorusunda 'Do' değil 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Parade guide; is the street show starting soon?",
+        "pron": "pəREYD gayd; iz dı striit şou STAARting suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel plan bildiren şimdiki zaman sorusu yerine resmi tören çizelgesi için Geniş Zaman ('does ... start') gerekir."
+      }
+    ],
+    "expTR": "Festival, tören veya park çizelgelerindeki sabit gösteri saatlerini sorarken 'Does + tekil özne + V1?' ('does the street show start?') kalıbı kullanılır.",
+    "expEN": "Use 'Does + singular subject + V1?' ('does the street show start?') when asking about a scheduled street show.",
+    "expUA": "Коли ми питаємо про час початку вуличного шоу за програмою параду, вживається 'Does + підмет в однині + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Servis Tarifesi Olumsuz Soru (Negative Question)",
+    "tr": "Servis tarifesine göre gece otobüsü burada durmayacak mı?",
+    "ua": "За ро́зкладом нічни́й авто́бус ту́т не зупиня́ється вночі́?",
+    "uaPron": "za ROZkladom niçNIY avTObus tut ne zupıNYAyetsya vnoÇİ",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Shuttle schedule; won't the night bus stop here?",
+        "pron": "ŞAtıl SKEcuul; vount dı nayt bas stap hiır",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi servis tarifesindeki sabit durak bilgisini sorarken tahmin bildiren 'Won't...?' yerine 'Doesn't ... stop?' kullanılır."
+      },
+      {
+        "en": "Shuttle schedule; don't the night bus stop here?",
+        "pron": "ŞAtıl SKEcuul; dount dı nayt bas stap hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the night bus') ile olumsuz soruda 'Don't' değil 'Doesn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Shuttle schedule; isn't the night bus stopping here?",
+        "pron": "ŞAtıl SKEcuul; İzınt dı nayt bas STAping hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program soran şimdiki zaman yerine resmi servis durak çizelgesi için Geniş Zaman ('doesn't ... stop') gerekir."
+      },
+      {
+        "en": "Shuttle schedule; doesn't the night bus stop here?",
+        "pron": "ŞAtıl SKEcuul; DAzınt dı nayt bas stap hiır",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Shuttle schedule; doesn't the night bus stops here?",
+        "pron": "ŞAtıl SKEcuul; DAzınt dı nayt bas staps hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiilinden sonra gelen ana fiil ('stop') yalın halde kalmalı, '-s' almamalıdır."
+      }
+    ],
+    "expTR": "Resmi servis veya otobüs tarifesindeki sabit durak bilgisini olumsuz soruyla doğrularken 'Doesn't + tekil özne + V1?' ('doesn't the night bus stop?') yapısı kullanılır.",
+    "expEN": "Use 'Doesn't + singular subject + V1?' ('doesn't the night bus stop?') to confirm a scheduled shuttle stop.",
+    "expUA": "Для підтвердження зупинки нічного автобуса за офіційним розкладом у заперечному питанні вживається 'Doesn't + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Atölye Programı What Time Sorusu (Schedule Wh-)",
+    "tr": "Atölye programına göre resim dersleri saat kaçta başlayacak?",
+    "ua": "За програ́мою сту́дії уро́ки малюва́ння о ко́трій почина́ються?",
+    "uaPron": "za proHRAmoyu STUdiyi uROkı malyuVANnya o KOTriy poçıNAyutsya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Studio guide; what time will art classes begin?",
+        "pron": "STUUdiou gayd; vat taym vil aart KLEsiz biGİN",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi atölye çizelgesindeki sabit ders saatleri tarife bilgisidir; tahmin bildiren 'will' yerine 'do ... begin' kullanılır."
+      },
+      {
+        "en": "Studio guide; what time does art classes begin?",
+        "pron": "STUUdiou gayd; vat taym daz aart KLEsiz biGİN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('art classes') ile Wh- sorusunda 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Studio guide; what time are art classes beginning?",
+        "pron": "STUUdiou gayd; vat taym aar aart KLEsiz biGİning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel randevu bildiren şimdiki zaman yerine resmi kurs çizelgesi için Geniş Zaman ('do ... begin') gerekir."
+      },
+      {
+        "en": "Studio guide; what time art classes begin today?",
+        "pron": "STUUdiou gayd; vat taym aart KLEsiz biGİN tıDEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı Wh- soru cümlesinde özneden önce 'do' yardımcı fiili ('what time do art classes begin') yer almalıdır."
+      },
+      {
+        "en": "Studio guide; what time do art classes begin?",
+        "pron": "STUUdiou gayd; vat taym duu aart KLEsiz biGİN",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Resmi kurs, okul veya sanat atölyesi programlarındaki sabit başlangıç saatlerini sorarken 'What time + do/does + özne + V1?' ('what time do art classes begin?') kalıbı kullanılır.",
+    "expEN": "Use 'What time + do/does + subject + V1?' ('what time do art classes begin?') when asking about official studio class times.",
+    "expUA": "Коли ми питаємо про офіційний час початку уроків малювання за програмою студії, вживається 'What time + do/does + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Teleferik Saatleri Olumlu Cümle (Timetable Positive)",
+    "tr": "Tesis çizelgesine göre dağ teleferiği saat dokuzda açılacak.",
+    "ua": "За гра́фіком гірськи́й підйо́мник відчиня́ється о дев'я́тій годи́ні.",
+    "uaPron": "za HRAfikom hirsKIY pidYOMnık vidçıNYAyetsya o devYAtiy hoDIni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Lift schedule; the mountain lift opens at nine.",
+        "pron": "lift SKEcuul; dı MAUNtın lift OUpınz et nayn",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Lift schedule; the mountain lift will open soon.",
+        "pron": "lift SKEcuul; dı MAUNtın lift vil OUpın suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi tesis çizelgesine bağlı sabit açılış saatlerinde tahmin bildiren 'will' yerine Geniş Zaman ('opens') kullanılır."
+      },
+      {
+        "en": "Lift schedule; the mountain lift open at nine.",
+        "pron": "lift SKEcuul; dı MAUNtın lift OUpın et nayn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the mountain lift') ile Geniş Zaman olumlu cümlede fiile '-s' ('opens') takısı eklenmelidir."
+      },
+      {
+        "en": "Lift schedule; the mountain lift opening at nine.",
+        "pron": "lift SKEcuul; dı MAUNtın lift OUpıning et nayn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit çalışma saati bildiren cümlede yardımcı fiilsiz '-ing' ('opening') kullanımı dilbilgisi açısından yanlıştır."
+      },
+      {
+        "en": "Lift schedule; the mountain lift is opening soon.",
+        "pron": "lift SKEcuul; dı MAUNtın lift iz OUpıning suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel plan bildiren şimdiki zaman yerine resmi tesis açılış saatleri çizelgesi için Geniş Zaman ('opens') gerekir."
+      }
+    ],
+    "expTR": "Resmi kayak merkezi, teleferik veya park çizelgelerindeki sabit açılış saatleri için gelecek anlamıyla Geniş Zaman ('opens') kullanılır.",
+    "expEN": "Use the Present Simple ('opens') for fixed opening times on an official lift schedule.",
+    "expUA": "Для фіксованого часу відкриття за офіційним графіком підйомника вживається Present Simple ('opens')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Bilet Gişesi Saatleri Olumsuz Cümle (Hours Negative)",
+    "tr": "İstasyon saatlerine göre bilet gişesi erken kapanmayacak.",
+    "ua": "За гра́фіком квитко́ва ка́са не зачиня́ється ра́но вве́чері.",
+    "uaPron": "za HRAfikom kvıtKOva KAsa ne zaçıNYAyetsya RAno VVEçeri",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Station hours; the ticket desk won't close early.",
+        "pron": "STEYşın AUırz; dı Tİkıt desk vount klouz ÖRli",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi istasyon çalışma saatleri çizelgesindeki sabit kapanış kurallarında tahmin bildiren 'won't' yerine Geniş Zaman ('doesn't close') kullanılır."
+      },
+      {
+        "en": "Station hours; the ticket desk doesn't close early.",
+        "pron": "STEYşın AUırz; dı Tİkıt desk DAzınt klouz ÖRli",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Station hours; the ticket desk don't close early.",
+        "pron": "STEYşın AUırz; dı Tİkıt desk dount klouz ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the ticket desk') ile olumsuz Geniş Zaman cümlesinde 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Station hours; the ticket desk doesn't closes early.",
+        "pron": "STEYşın AUırz; dı Tİkıt desk DAzınt KLOUziz ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra gelen ana fiil ('close') yalın halde kalmalı, '-s' almamalıdır."
+      },
+      {
+        "en": "Station hours; the ticket desk isn't closing early.",
+        "pron": "STEYşın AUırz; dı Tİkıt desk İzınt KLOUzing ÖRli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program bildiren şimdiki zaman yerine gişenin resmi kapanış saatleri çizelgesi için Geniş Zaman ('doesn't close') gerekir."
+      }
+    ],
+    "expTR": "İstasyon gişesi, banka veya danışma masalarının çalışma saatleri çizelgesindeki sabit kapanış kuralları için olumsuz cümlede 'doesn't + V1' ('doesn't close') kullanılır.",
+    "expEN": "Use the negative Present Simple ('doesn't close') for fixed closing times in official station hours.",
+    "expUA": "Для фіксованого графіка закриття квиткової каси вживається заперечний Present Simple ('doesn't close')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Su Gösterisi Yes/No Sorusu (Schedule Yes/No)",
+    "tr": "Park programına göre su gösterisi birazdan başlayacak mı?",
+    "ua": "За програ́мою па́рку во́дне шо́у почина́ється за кі́лька хвили́н?",
+    "uaPron": "za proHRAmoyu PARku VODne şou poçıNAyetsya za KİLka hvıLIN",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Park guide; will the water show start soon?",
+        "pron": "paark gayd; vil dı VAAtır şou staart suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi park gösteri çizelgesindeki sabit başlangıç saatini sorarken kişisel tahmin bildiren 'Will...?' yerine 'Does ... start?' kullanılır."
+      },
+      {
+        "en": "Park guide; does the water show starts soon?",
+        "pron": "paark gayd; daz dı VAAtır şou staarts suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili kullanıldığında ana fiil ('start') yalın halde kalmalı, '-s' takısı almamalıdır."
+      },
+      {
+        "en": "Park guide; does the water show start soon?",
+        "pron": "paark gayd; daz dı VAAtır şou staart suun",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Park guide; do the water show start soon?",
+        "pron": "paark gayd; duu dı VAAtır şou staart suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the water show') ile Geniş Zaman sorusunda 'Do' değil 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Park guide; is the water show starting soon?",
+        "pron": "paark gayd; iz dı VAAtır şou STAARting suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel plan bildiren şimdiki zaman sorusu yerine resmi etkinlik çizelgesi için Geniş Zaman ('does ... start') gerekir."
+      }
+    ],
+    "expTR": "Eğlence parkı veya festival çizelgelerindeki sabit gösteri başlangıç saatlerini sorarken 'Does + tekil özne + V1?' ('does the water show start?') kalıbı kullanılır.",
+    "expEN": "Use 'Does + singular subject + V1?' ('does the water show start?') when asking about a scheduled water show.",
+    "expUA": "Коли ми питаємо про час початку водного шоу за програмою парку, вживається 'Does + підмет в однині + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Şehirlerarası Otobüs Tarifesi Olumsuz Soru (Negative Question)",
+    "tr": "Otobüs tarifesine göre gece otobüsü burada durmayacak mı?",
+    "ua": "За ро́зкладом нічни́й авто́бус ту́т не зупиня́ється вночі́?",
+    "uaPron": "za ROZkladom niçNIY avTObus tut ne zupıNYAyetsya vnoÇİ",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Coach timetable; won't the night coach stop here?",
+        "pron": "kouç TAYMteybıl; vount dı nayt kouç stap hiır",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi otobüs tarifesindeki sabit durak bilgisini sorarken tahmin bildiren 'Won't...?' yerine 'Doesn't ... stop?' kullanılır."
+      },
+      {
+        "en": "Coach timetable; don't the night coach stop here?",
+        "pron": "kouç TAYMteybıl; dount dı nayt kouç stap hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the night coach') ile olumsuz soruda 'Don't' değil 'Doesn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Coach timetable; isn't the night coach stopping here?",
+        "pron": "kouç TAYMteybıl; İzınt dı nayt kouç STAping hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program soran şimdiki zaman yerine resmi otobüs güzergah çizelgesi için Geniş Zaman ('doesn't ... stop') gerekir."
+      },
+      {
+        "en": "Coach timetable; doesn't the night coach stop here?",
+        "pron": "kouç TAYMteybıl; DAzınt dı nayt kouç stap hiır",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Coach timetable; doesn't the night coach stops here?",
+        "pron": "kouç TAYMteybıl; DAzınt dı nayt kouç staps hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiilinden sonra gelen ana fiil ('stop') yalın halde kalmalı, '-s' almamalıdır."
+      }
+    ],
+    "expTR": "Resmi şehirlerarası otobüs tarifesindeki sabit durak noktasını olumsuz soruyla doğrularken 'Doesn't + tekil özne + V1?' ('doesn't the night coach stop?') yapısı kullanılır.",
+    "expEN": "Use 'Doesn't + singular subject + V1?' ('doesn't the night coach stop?') to confirm a scheduled coach stop.",
+    "expUA": "Для підтвердження зупинки нічного автобуса за офіційним розкладом у заперечному питанні вживається 'Doesn't + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Gar Peron Tarifesi What Sorusu (Timetable Wh-)",
+    "tr": "Gar çizelgesine göre ekspres trenler hangi peronu kullanacak?",
+    "ua": "За ро́зкладом вокза́лу яку́ платфо́рму використо́вують експре́си?",
+    "uaPron": "za ROZkladom vokZAlu yaKU platFORmu vıkorısTOvuyut eksPREsı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Rail guide; what platform will express trains use?",
+        "pron": "reyl gayd; vat PLETfoorm vil iksPRES treynz yuuz",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi gar çizelgesindeki sabit peron ataması tarife bilgisidir; tahmin bildiren 'will' yerine 'do ... use' kullanılır."
+      },
+      {
+        "en": "Rail guide; what platform does express trains use?",
+        "pron": "reyl gayd; vat PLETfoorm daz iksPRES treynz yuuz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('express trains') ile Wh- sorusunda 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Rail guide; what platform are express trains using?",
+        "pron": "reyl gayd; vat PLETfoorm aar iksPRES treynz YUUzing",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program bildiren şimdiki zaman yerine resmi demiryolu peron çizelgesi için Geniş Zaman ('do ... use') gerekir."
+      },
+      {
+        "en": "Rail guide; what platform express trains use today?",
+        "pron": "reyl gayd; vat PLETfoorm iksPRES treynz yuuz tıDEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı Wh- soru cümlesinde özneden önce 'do' yardımcı fiili ('what platform do express trains use') yer almalıdır."
+      },
+      {
+        "en": "Rail guide; what platform do express trains use?",
+        "pron": "reyl gayd; vat PLETfoorm duu iksPRES treynz yuuz",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Resmi tren garı veya otogar çizelgelerindeki sabit peron numarasını sorarken 'What + isim + do/does + özne + V1?' ('what platform do express trains use?') kalıbı kullanılır.",
+    "expEN": "Use 'What + noun + do/does + subject + V1?' ('what platform do express trains use?') when asking about a scheduled train platform.",
+    "expUA": "Коли ми питаємо про офіційну платформу для експрес-потягів за розкладом, вживається 'What + іменник + do/does + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Vadi Treni Tarifesi Olumlu Cümle (Timetable Positive)",
+    "tr": "Tren rehberine göre vadi treni saat yedide kalkacak.",
+    "ua": "За ро́зкладом доли́нний по́тяг вируша́є о сьо́мій годи́ні.",
+    "uaPron": "za ROZkladom doLINnıy POtyah vıruŞAye o SYOmiy hoDIni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Train guide; the valley train leaves at seven.",
+        "pron": "treyn gayd; dı VEli treyn liivz et SEvın",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Train guide; the valley train will leave soon.",
+        "pron": "treyn gayd; dı VEli treyn vil liiv suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi tren tarifesine bağlı sabit kalkış saatlerinde tahmin bildiren 'will' yerine Geniş Zaman ('leaves') kullanılır."
+      },
+      {
+        "en": "Train guide; the valley train leave at seven.",
+        "pron": "treyn gayd; dı VEli treyn liiv et SEvın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the valley train') ile Geniş Zaman olumlu cümlede fiile '-s' ('leaves') takısı eklenmelidir."
+      },
+      {
+        "en": "Train guide; the valley train leaving at seven.",
+        "pron": "treyn gayd; dı VEli treyn Lİİving et SEvın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit tarife bildiren cümlede yardımcı fiilsiz '-ing' ('leaving') kullanımı dilbilgisi açısından yanlıştır."
+      },
+      {
+        "en": "Train guide; the valley train is leaving soon.",
+        "pron": "treyn gayd; dı VEli treyn iz Lİİving suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel plan bildiren şimdiki zaman yerine resmi demiryolu tarifesindeki kesin kalkış saati için Geniş Zaman ('leaves') gerekir."
+      }
+    ],
+    "expTR": "Resmi tren, tramvay veya otobüs tarifelerindeki sabit kalkış saatleri için gelecek anlamıyla Geniş Zaman ('leaves') kullanılır.",
+    "expEN": "Use the Present Simple ('leaves') for fixed departure times on an official train schedule.",
+    "expUA": "Для фіксованого часу відправлення за офіційним розкладом потяга вживається Present Simple ('leaves')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Açık Havuz Saatleri Olumsuz Cümle (Hours Negative)",
+    "tr": "Havuz saatlerine göre açık havuz erken açılmayacak.",
+    "ua": "За гра́фіком басе́йну відкри́тий басе́йн не відчиня́ється ра́но.",
+    "uaPron": "za HRAfikom baSEYnu vidKRItıy baSEYN ne vidçıNYAyetsya RAno",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Pool hours; the outdoor pool won't open early.",
+        "pron": "puul AUırz; dı AUTdoor puul vount OUpın ÖRli",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi çalışma saatleri çizelgesindeki sabit açılış kurallarında tahmin bildiren 'won't' yerine Geniş Zaman ('doesn't open') kullanılır."
+      },
+      {
+        "en": "Pool hours; the outdoor pool doesn't open early.",
+        "pron": "puul AUırz; dı AUTdoor puul DAzınt OUpın ÖRli",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Pool hours; the outdoor pool don't open early.",
+        "pron": "puul AUırz; dı AUTdoor puul dount OUpın ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the outdoor pool') ile olumsuz Geniş Zaman cümlesinde 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Pool hours; the outdoor pool doesn't opens early.",
+        "pron": "puul AUırz; dı AUTdoor puul DAzınt OUpınz ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra gelen ana fiil ('open') yalın halde kalmalı, '-s' almamalıdır."
+      },
+      {
+        "en": "Pool hours; the outdoor pool isn't opening early.",
+        "pron": "puul AUırz; dı AUTdoor puul İzınt OUpıning ÖRli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program bildiren şimdiki zaman yerine tesisin resmi açılış saatleri çizelgesi için Geniş Zaman ('doesn't open') gerekir."
+      }
+    ],
+    "expTR": "Yüzme havuzu, spor salonu veya parkların çalışma saatleri çizelgesindeki sabit açılış kuralları için olumsuz cümlede 'doesn't + V1' ('doesn't open') kullanılır.",
+    "expEN": "Use the negative Present Simple ('doesn't open') for fixed opening times in official pool hours.",
+    "expUA": "Для фіксованого графіка роботи відкритого басейну вживається заперечний Present Simple ('doesn't open')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Opera Gösterisi Yes/No Sorusu (Schedule Yes/No)",
+    "tr": "Opera programına göre opera gösterisi birazdan başlayacak mı?",
+    "ua": "За програ́мою о́перна виста́ва почина́ється за кі́лька хвили́н?",
+    "uaPron": "za proHRAmoyu Operna vısTAva poçıNAyetsya za KİLka hvıLIN",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Opera guide; will the opera show start soon?",
+        "pron": "Aprə gayd; vil dı Aprə şou staart suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi opera çizelgesindeki sabit başlangıç saatini sorarken kişisel tahmin bildiren 'Will...?' yerine 'Does ... start?' kullanılır."
+      },
+      {
+        "en": "Opera guide; does the opera show starts soon?",
+        "pron": "Aprə gayd; daz dı Aprə şou staarts suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili kullanıldığında ana fiil ('start') yalın halde kalmalı, '-s' takısı almamalıdır."
+      },
+      {
+        "en": "Opera guide; does the opera show start soon?",
+        "pron": "Aprə gayd; daz dı Aprə şou staart suun",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Opera guide; do the opera show start soon?",
+        "pron": "Aprə gayd; duu dı Aprə şou staart suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the opera show') ile Geniş Zaman sorusunda 'Do' değil 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Opera guide; is the opera show starting soon?",
+        "pron": "Aprə gayd; iz dı Aprə şou STAARting suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel plan bildiren şimdiki zaman sorusu yerine resmi sahne çizelgesi için Geniş Zaman ('does ... start') gerekir."
+      }
+    ],
+    "expTR": "Opera, tiyatro veya konser çizelgelerindeki sabit başlangıç saatlerini sorarken 'Does + tekil özne + V1?' ('does the opera show start?') kalıbı kullanılır.",
+    "expEN": "Use 'Does + singular subject + V1?' ('does the opera show start?') when asking about a scheduled opera performance.",
+    "expUA": "Коли ми питаємо про час початку оперної вистави за програмою, вживається 'Does + підмет в однині + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Ada Teknesi Tarifesi Olumsuz Soru (Negative Question)",
+    "tr": "Feribot tarifesine göre ada teknesi burada durmayacak mı?",
+    "ua": "За ро́зкладом о́стрівний ка́тер ту́т не зупиня́ється вде́нь?",
+    "uaPron": "za ROZkladom OStrivnıy KAter tut ne zupıNYAyetsya vden",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Ferry timetable; won't the island boat stop here?",
+        "pron": "FEri TAYMteybıl; vount dı AYlınd bout stap hiır",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi feribot tarifesindeki sabit iskele duraklarını sorarken tahmin bildiren 'Won't...?' yerine 'Doesn't ... stop?' kullanılır."
+      },
+      {
+        "en": "Ferry timetable; don't the island boat stop here?",
+        "pron": "FEri TAYMteybıl; dount dı AYlınd bout stap hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the island boat') ile olumsuz soruda 'Don't' değil 'Doesn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Ferry timetable; isn't the island boat stopping here?",
+        "pron": "FEri TAYMteybıl; İzınt dı AYlınd bout STAping hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program soran şimdiki zaman yerine resmi deniz ulaşım çizelgesi için Geniş Zaman ('doesn't ... stop') gerekir."
+      },
+      {
+        "en": "Ferry timetable; doesn't the island boat stop here?",
+        "pron": "FEri TAYMteybıl; DAzınt dı AYlınd bout stap hiır",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ferry timetable; doesn't the island boat stops here?",
+        "pron": "FEri TAYMteybıl; DAzınt dı AYlınd bout staps hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiilinden sonra gelen ana fiil ('stop') yalın halde kalmalı, '-s' almamalıdır."
+      }
+    ],
+    "expTR": "Resmi feribot veya tekne tarifesindeki sabit iskele durağını olumsuz soruyla doğrularken 'Doesn't + tekil özne + V1?' ('doesn't the island boat stop?') yapısı kullanılır.",
+    "expEN": "Use 'Doesn't + singular subject + V1?' ('doesn't the island boat stop?') to confirm a scheduled ferry stop.",
+    "expUA": "Для підтвердження зупинки острівного катера за офіційним розкладом у заперечному питанні вживається 'Doesn't + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Şehir Otobüsü Güzergahı Where Sorusu (Timetable Wh-)",
+    "tr": "Otobüs rehberine göre şehir otobüsleri sonra nerede duracak?",
+    "ua": "За ро́зкладом міські́ авто́буси да́лі де зупиня́ються вде́нь?",
+    "uaPron": "za ROZkladom misKİ avTObusı DAli de zupıNYAyutsya vden",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Bus guide; where will city buses stop next?",
+        "pron": "bas gayd; veer vil Sİti BAsız stap nekst",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi otobüs çizelgesindeki sabit durak noktaları tarife bilgisidir; tahmin bildiren 'will' yerine 'do ... stop' kullanılır."
+      },
+      {
+        "en": "Bus guide; where does city buses stop next?",
+        "pron": "bas gayd; veer daz Sİti BAsız stap nekst",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('city buses') ile Wh- sorusunda 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Bus guide; where are city buses stopping next?",
+        "pron": "bas gayd; veer aar Sİti BAsız STAping nekst",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program bildiren şimdiki zaman yerine resmi toplu taşıma güzergah çizelgesi için Geniş Zaman ('do ... stop') gerekir."
+      },
+      {
+        "en": "Bus guide; where city buses stop next tonight?",
+        "pron": "bas gayd; veer Sİti BAsız stap nekst tıNAYT",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı Wh- soru cümlesinde özneden önce 'do' yardımcı fiili ('where do city buses stop') yer almalıdır."
+      },
+      {
+        "en": "Bus guide; where do city buses stop next?",
+        "pron": "bas gayd; veer duu Sİti BAsız stap nekst",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Resmi şehir otobüsü veya tramvay çizelgelerindeki sabit durak noktalarını sorarken 'Where + do/does + özne + V1?' ('where do city buses stop?') kalıbı kullanılır.",
+    "expEN": "Use 'Where + do/does + subject + V1?' ('where do city buses stop?') when asking about scheduled bus stops.",
+    "expUA": "Коли ми питаємо про офіційні зупинки міських автобусів за розкладом, вживається 'Where + do/does + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Kayak Teleferiği Tarifesi Olumlu Cümle (Timetable Positive)",
+    "tr": "Dağ rehberine göre zirve teleferiği saat onda kalkacak.",
+    "ua": "За ро́зкладом гірськи́й фунікуле́р вируша́є о деся́тій годи́ні.",
+    "uaPron": "za ROZkladom hirsKIY funikuLER vıruŞAye o deSYAtiy hoDIni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Peak guide; the summit lift leaves at ten.",
+        "pron": "piik gayd; dı SAmıt lift liivz et ten",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Peak guide; the summit lift will leave soon.",
+        "pron": "piik gayd; dı SAmıt lift vil liiv suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi dağ tesisleri tarifesine bağlı sabit kalkış saatlerinde tahmin bildiren 'will' yerine Geniş Zaman ('leaves') kullanılır."
+      },
+      {
+        "en": "Peak guide; the summit lift leave at ten.",
+        "pron": "piik gayd; dı SAmıt lift liiv et ten",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the summit lift') ile Geniş Zaman olumlu cümlede fiile '-s' ('leaves') takısı eklenmelidir."
+      },
+      {
+        "en": "Peak guide; the summit lift leaving at ten.",
+        "pron": "piik gayd; dı SAmıt lift Lİİving et ten",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit tarife bildiren cümlede yardımcı fiilsiz '-ing' ('leaving') kullanımı dilbilgisi açısından yanlıştır."
+      },
+      {
+        "en": "Peak guide; the summit lift is leaving soon.",
+        "pron": "piik gayd; dı SAmıt lift iz Lİİving suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel plan bildiren şimdiki zaman yerine resmi tesis sefer çizelgesindeki kesin kalkış saati için Geniş Zaman ('leaves') gerekir."
+      }
+    ],
+    "expTR": "Resmi dağ teleferiği, tren veya otobüs tarifelerindeki sabit hareket saatleri için gelecek anlamıyla Geniş Zaman ('leaves') kullanılır.",
+    "expEN": "Use the Present Simple ('leaves') for fixed departure times on an official mountain lift timetable.",
+    "expUA": "Для фіксованого часу відправлення за офіційним розкладом підйомника вживається Present Simple ('leaves')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Oyuncak Müzesi Saatleri Olumsuz Cümle (Hours Negative)",
+    "tr": "Ziyaret saatlerine göre oyuncak müzesi erken açılmayacak.",
+    "ua": "За гра́фіком музе́й і́грашок не відчиня́ється ра́но вра́нці.",
+    "uaPron": "za HRAfikom muZEY İhraşok ne vidçıNYAyetsya RAno VRANtsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Museum hours; the toy museum won't open early.",
+        "pron": "myuuZİım AUırz; dı toy myuuZİım vount OUpın ÖRli",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi ziyaret saatleri çizelgesindeki sabit açılış kurallarında tahmin bildiren 'won't' yerine Geniş Zaman ('doesn't open') kullanılır."
+      },
+      {
+        "en": "Museum hours; the toy museum doesn't open early.",
+        "pron": "myuuZİım AUırz; dı toy myuuZİım DAzınt OUpın ÖRli",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Museum hours; the toy museum don't open early.",
+        "pron": "myuuZİım AUırz; dı toy myuuZİım dount OUpın ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the toy museum') ile olumsuz Geniş Zaman cümlesinde 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Museum hours; the toy museum doesn't opens early.",
+        "pron": "myuuZİım AUırz; dı toy myuuZİım DAzınt OUpınz ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra gelen ana fiil ('open') yalın halde kalmalı, '-s' almamalıdır."
+      },
+      {
+        "en": "Museum hours; the toy museum isn't opening early.",
+        "pron": "myuuZİım AUırz; dı toy myuuZİım İzınt OUpıning ÖRli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program bildiren şimdiki zaman yerine müzenin resmi açılış saatleri çizelgesi için Geniş Zaman ('doesn't open') gerekir."
+      }
+    ],
+    "expTR": "Oyuncak müzesi, sanat galerisi veya kütüphanelerin ziyaret saatleri çizelgesindeki sabit kurallar için olumsuz cümlede 'doesn't + V1' ('doesn't open') kullanılır.",
+    "expEN": "Use the negative Present Simple ('doesn't open') for fixed opening times in official museum hours.",
+    "expUA": "Для фіксованого графіка роботи музею іграшок вживається заперечний Present Simple ('doesn't open')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Belgesel Yayını Yes/No Sorusu (Broadcast Yes/No)",
+    "tr": "Yayın rehberine göre doğa belgeseli birazdan başlayacak mı?",
+    "ua": "За програ́мою фільм про приро́ду почина́ється за хвили́ну?",
+    "uaPron": "za proHRAmoyu film pro prıROdu poçıNAyetsya za hvıLInu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Channel guide; will the nature film start soon?",
+        "pron": "ÇEnıl gayd; vil dı NEYçır film staart suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi televizyon yayın akışındaki sabit başlangıç saatini sorarken kişisel tahmin bildiren 'Will...?' yerine 'Does ... start?' kullanılır."
+      },
+      {
+        "en": "Channel guide; does the nature film starts soon?",
+        "pron": "ÇEnıl gayd; daz dı NEYçır film staarts suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili kullanıldığında ana fiil ('start') yalın halde kalmalı, '-s' takısı almamalıdır."
+      },
+      {
+        "en": "Channel guide; does the nature film start soon?",
+        "pron": "ÇEnıl gayd; daz dı NEYçır film staart suun",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Channel guide; do the nature film start soon?",
+        "pron": "ÇEnıl gayd; duu dı NEYçır film staart suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the nature film') ile Geniş Zaman sorusunda 'Do' değil 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Channel guide; is the nature film starting soon?",
+        "pron": "ÇEnıl gayd; iz dı NEYçır film STAARting suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel plan bildiren şimdiki zaman sorusu yerine resmi yayın akışı çizelgesi için Geniş Zaman ('does ... start') gerekir."
+      }
+    ],
+    "expTR": "TV kanal rehberi veya sinema çizelgelerindeki sabit yayın başlangıç saatlerini sorarken 'Does + tekil özne + V1?' ('does the nature film start?') kalıbı kullanılır.",
+    "expEN": "Use 'Does + singular subject + V1?' ('does the nature film start?') when asking about a scheduled TV broadcast.",
+    "expUA": "Коли ми питаємо про час початку фільму за телепрограмою, вживається 'Does + підмет в однині + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Banliyö Treni Tarifesi Olumsuz Soru (Negative Question)",
+    "tr": "Tren tarifesine göre gece treni burada durmayacak mı?",
+    "ua": "За ро́зкладом нічни́й по́тяг ту́т не зупиня́ється вночі́?",
+    "uaPron": "za ROZkladom niçNIY POtyah tut ne zupıNYAyetsya vnoÇİ",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Rail schedule; won't the night train stop here?",
+        "pron": "reyl SKEcuul; vount dı nayt treyn stap hiır",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi demiryolu tarifesindeki sabit istasyon duraklarını sorarken tahmin bildiren 'Won't...?' yerine 'Doesn't ... stop?' kullanılır."
+      },
+      {
+        "en": "Rail schedule; don't the night train stop here?",
+        "pron": "reyl SKEcuul; dount dı nayt treyn stap hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the night train') ile olumsuz soruda 'Don't' değil 'Doesn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Rail schedule; isn't the night train stopping here?",
+        "pron": "reyl SKEcuul; İzınt dı nayt treyn STAping hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program soran şimdiki zaman yerine resmi tren durak çizelgesi için Geniş Zaman ('doesn't ... stop') gerekir."
+      },
+      {
+        "en": "Rail schedule; doesn't the night train stop here?",
+        "pron": "reyl SKEcuul; DAzınt dı nayt treyn stap hiır",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Rail schedule; doesn't the night train stops here?",
+        "pron": "reyl SKEcuul; DAzınt dı nayt treyn staps hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiilinden sonra gelen ana fiil ('stop') yalın halde kalmalı, '-s' almamalıdır."
+      }
+    ],
+    "expTR": "Resmi demiryolu tarifesindeki sabit istasyon durağını olumsuz soruyla doğrularken 'Doesn't + tekil özne + V1?' ('doesn't the night train stop?') yapısı kullanılır.",
+    "expEN": "Use 'Doesn't + singular subject + V1?' ('doesn't the night train stop?') to confirm a scheduled train stop.",
+    "expUA": "Для підтвердження зупинки нічного потяга за офіційним розкладом у заперечному питанні вживається 'Doesn't + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Dans Kursu Programı What Day Sorusu (Schedule Wh-)",
+    "tr": "Stüdyo programına göre dans dersleri hangi gün başlayacak?",
+    "ua": "За програ́мою сту́дії уро́ки та́нців в яки́й день почина́ються?",
+    "uaPron": "za proHRAmoyu STUdiyi uROkı TANtsiv v yaKIY den poçıNAyutsya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Studio guide; what day will dance classes start?",
+        "pron": "STUUdiou gayd; vat dey vil dens KLEsiz staart",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi stüdyo ders programındaki sabit başlangıç günü tarife bilgisidir; tahmin bildiren 'will' yerine 'do ... start' kullanılır."
+      },
+      {
+        "en": "Studio guide; what day does dance classes start?",
+        "pron": "STUUdiou gayd; vat dey daz dens KLEsiz staart",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('dance classes') ile Wh- sorusunda 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Studio guide; what day are dance classes starting?",
+        "pron": "STUUdiou gayd; vat dey aar dens KLEsiz STAARting",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel randevu bildiren şimdiki zaman yerine resmi kurs takvimi için Geniş Zaman ('do ... start') gerekir."
+      },
+      {
+        "en": "Studio guide; what day dance classes start soon?",
+        "pron": "STUUdiou gayd; vat dey dens KLEsiz staart suun",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı Wh- soru cümlesinde özneden önce 'do' yardımcı fiili ('what day do dance classes start') yer almalıdır."
+      },
+      {
+        "en": "Studio guide; what day do dance classes start?",
+        "pron": "STUUdiou gayd; vat dey duu dens KLEsiz staart",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Resmi dans stüdyosu, spor kulübü veya kurs takvimlerindeki sabit başlangıç gününü sorarken 'What day + do/does + özne + V1?' ('what day do dance classes start?') kalıbı kullanılır.",
+    "expEN": "Use 'What day + do/does + subject + V1?' ('what day do dance classes start?') when asking about a scheduled class start day.",
+    "expUA": "Коли ми питаємо про офіційний день початку уроків танців за програмою студії, вживається 'What day + do/does + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Su Kaydırağı Saatleri Olumlu Cümle (Hours Positive)",
+    "tr": "Tesis saatlerine göre büyük kaydırak saat onda açılacak.",
+    "ua": "За гра́фіком вели́ка гі́рка відчиня́ється о деся́тій годи́ні.",
+    "uaPron": "za HRAfikom veLIka HİRka vidçıNYAyetsya o deSYAtiy hoDIni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Slide hours; the big slide opens at ten.",
+        "pron": "slayd AUırz; dı big slayd OUpınz et ten",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Slide hours; the big slide will open soon.",
+        "pron": "slayd AUırz; dı big slayd vil OUpın suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi su parkı çalışma saatlerine bağlı sabit açılış zamanlarında tahmin bildiren 'will' yerine Geniş Zaman ('opens') kullanılır."
+      },
+      {
+        "en": "Slide hours; the big slide open at ten.",
+        "pron": "slayd AUırz; dı big slayd OUpın et ten",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the big slide') ile Geniş Zaman olumlu cümlede fiile '-s' ('opens') takısı eklenmelidir."
+      },
+      {
+        "en": "Slide hours; the big slide opening at ten.",
+        "pron": "slayd AUırz; dı big slayd OUpıning et ten",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit çalışma saati bildiren cümlede yardımcı fiilsiz '-ing' ('opening') kullanımı dilbilgisi açısından yanlıştır."
+      },
+      {
+        "en": "Slide hours; the big slide is opening soon.",
+        "pron": "slayd AUırz; dı big slayd iz OUpıning suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel plan bildiren şimdiki zaman yerine parkın resmi açılış saatleri çizelgesi için Geniş Zaman ('opens') gerekir."
+      }
+    ],
+    "expTR": "Su parkı, eğlence alanı veya tesislerin resmi açılış saatleri çizelgesindeki sabit zamanlar için gelecek anlamıyla Geniş Zaman ('opens') kullanılır.",
+    "expEN": "Use the Present Simple ('opens') for fixed opening times in official water slide hours.",
+    "expUA": "Для фіксованого часу відкриття гірки за офіційним графіком вживається Present Simple ('opens')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Postane Gişesi Saatleri Olumsuz Cümle (Hours Negative)",
+    "tr": "Çalışma saatlerine göre posta gişesi geç açılmayacak.",
+    "ua": "За гра́фіком пошто́ве віко́нце не відчиня́ється пі́зно вде́нь.",
+    "uaPron": "za HRAfikom poşTOve viKONtse ne vidçıNYAyetsya PİZno vden",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Post hours; the post desk won't open late.",
+        "pron": "poust AUırz; dı poust desk vount OUpın leyt",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi çalışma saatleri çizelgesindeki sabit açılış kurallarında tahmin bildiren 'won't' yerine Geniş Zaman ('doesn't open') kullanılır."
+      },
+      {
+        "en": "Post hours; the post desk doesn't open late.",
+        "pron": "poust AUırz; dı poust desk DAzınt OUpın leyt",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Post hours; the post desk don't open late.",
+        "pron": "poust AUırz; dı poust desk dount OUpın leyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the post desk') ile olumsuz Geniş Zaman cümlesinde 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Post hours; the post desk doesn't opens late.",
+        "pron": "poust AUırz; dı poust desk DAzınt OUpınz leyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra gelen ana fiil ('open') yalın halde kalmalı, '-s' almamalıdır."
+      },
+      {
+        "en": "Post hours; the post desk isn't opening late.",
+        "pron": "poust AUırz; dı poust desk İzınt OUpıning leyt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program bildiren şimdiki zaman yerine postanenin resmi mesai saatleri çizelgesi için Geniş Zaman ('doesn't open') gerekir."
+      }
+    ],
+    "expTR": "Postane, banka veya resmi kurum gişelerinin çalışma saatleri çizelgesindeki sabit kurallar için olumsuz cümlede 'doesn't + V1' ('doesn't open') kullanılır.",
+    "expEN": "Use the negative Present Simple ('doesn't open') for fixed opening times in official post office hours.",
+    "expUA": "Для фіксованого графіка роботи поштового відділення вживається заперечний Present Simple ('doesn't open')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Akvaryum Besleme Saati Yes/No Sorusu (Schedule Yes/No)",
+    "tr": "Ziyaret rehberine göre balık gösterisi birazdan başlayacak mı?",
+    "ua": "За програ́мою ри́бне шо́у почина́ється за кі́лька хвили́н?",
+    "uaPron": "za proHRAmoyu RIBne şou poçıNAyetsya za KİLka hvıLIN",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Tank guide; will the fish show start soon?",
+        "pron": "tengk gayd; vil dı fiş şou staart suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi akvaryum etkinlik çizelgesindeki sabit başlangıç saatini sorarken kişisel tahmin bildiren 'Will...?' yerine 'Does ... start?' kullanılır."
+      },
+      {
+        "en": "Tank guide; does the fish show starts soon?",
+        "pron": "tengk gayd; daz dı fiş şou staarts suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili kullanıldığında ana fiil ('start') yalın halde kalmalı, '-s' takısı almamalıdır."
+      },
+      {
+        "en": "Tank guide; does the fish show start soon?",
+        "pron": "tengk gayd; daz dı fiş şou staart suun",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Tank guide; do the fish show start soon?",
+        "pron": "tengk gayd; duu dı fiş şou staart suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the fish show') ile Geniş Zaman sorusunda 'Do' değil 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Tank guide; is the fish show starting soon?",
+        "pron": "tengk gayd; iz dı fiş şou STAARting suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel plan bildiren şimdiki zaman sorusu yerine resmi akvaryum gösteri çizelgesi için Geniş Zaman ('does ... start') gerekir."
+      }
+    ],
+    "expTR": "Akvaryum, hayvanat bahçesi veya park çizelgelerindeki sabit gösteri başlangıç saatlerini sorarken 'Does + tekil özne + V1?' ('does the fish show start?') kalıbı kullanılır.",
+    "expEN": "Use 'Does + singular subject + V1?' ('does the fish show start?') when asking about a scheduled aquarium show.",
+    "expUA": "Коли ми питаємо про час початку рибного шоу за програмою акваріума, вживається 'Does + підмет в однині + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Gece Servisi Tarifesi Olumsuz Soru (Negative Question)",
+    "tr": "Servis rehberine göre geç otobüs bu gece kalkmayacak mı?",
+    "ua": "За ро́зкладом пі́зній авто́бус сього́дні вночі́ не вируша́є?",
+    "uaPron": "za ROZkladom PİZniy avTObus syoHODni vnoÇİ ne vıruŞAye",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Shuttle guide; won't the late bus leave tonight?",
+        "pron": "ŞAtıl gayd; vount dı leyt bas liiv tıNAYT",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi servis tarifesindeki sabit son sefer saatini sorarken tahmin bildiren 'Won't...?' yerine 'Doesn't ... leave?' kullanılır."
+      },
+      {
+        "en": "Shuttle guide; don't the late bus leave tonight?",
+        "pron": "ŞAtıl gayd; dount dı leyt bas liiv tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the late bus') ile olumsuz soruda 'Don't' değil 'Doesn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Shuttle guide; isn't the late bus leaving tonight?",
+        "pron": "ŞAtıl gayd; İzınt dı leyt bas Lİİving tıNAYT",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program soran şimdiki zaman yerine resmi servis sefer çizelgesi için Geniş Zaman ('doesn't ... leave') gerekir."
+      },
+      {
+        "en": "Shuttle guide; doesn't the late bus leave tonight?",
+        "pron": "ŞAtıl gayd; DAzınt dı leyt bas liiv tıNAYT",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Shuttle guide; doesn't the late bus leaves tonight?",
+        "pron": "ŞAtıl gayd; DAzınt dı leyt bas liivz tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiilinden sonra gelen ana fiil ('leave') yalın halde kalmalı, '-s' almamalıdır."
+      }
+    ],
+    "expTR": "Resmi servis veya otobüs tarifesindeki gece seferini olumsuz soruyla doğrularken 'Doesn't + tekil özne + V1?' ('doesn't the late bus leave?') yapısı kullanılır.",
+    "expEN": "Use 'Doesn't + singular subject + V1?' ('doesn't the late bus leave?') to confirm a scheduled late shuttle departure.",
+    "expUA": "Для підтвердження пізнього рейсу автобуса за офіційним розкладом у заперечному питанні вживається 'Doesn't + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Feribot Varış Zamanı When Sorusu (Timetable Wh-)",
+    "tr": "Feribot rehberine göre gece tekneleri buraya ne zaman varacak?",
+    "ua": "За ро́зкладом нічні́ катери́ сюди́ коли́ прибува́ють вночі́?",
+    "uaPron": "za ROZkladom niçNİ kateRI syuDI koLI prıbuVAyut vnoÇİ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Ferry guide; when will night boats arrive here?",
+        "pron": "FEri gayd; ven vil nayt bouts əRAYV hiır",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi feribot tarifesindeki sabit varış saatleri tarife bilgisidir; tahmin bildiren 'will' yerine 'do ... arrive' kullanılır."
+      },
+      {
+        "en": "Ferry guide; when does night boats arrive here?",
+        "pron": "FEri gayd; ven daz nayt bouts əRAYV hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('night boats') ile Wh- sorusunda 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Ferry guide; when are night boats arriving here?",
+        "pron": "FEri gayd; ven aar nayt bouts əRAYving hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program bildiren şimdiki zaman yerine resmi deniz ulaşım tarifesi için Geniş Zaman ('do ... arrive') gerekir."
+      },
+      {
+        "en": "Ferry guide; when night boats arrive here tonight?",
+        "pron": "FEri gayd; ven nayt bouts əRAYV hiır tıNAYT",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı Wh- soru cümlesinde özneden önce 'do' yardımcı fiili ('when do night boats arrive') yer almalıdır."
+      },
+      {
+        "en": "Ferry guide; when do night boats arrive here?",
+        "pron": "FEri gayd; ven duu nayt bouts əRAYV hiır",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Resmi feribot veya liman tarifelerindeki sabit varış zamanını sorarken 'When + do/does + özne + V1?' ('when do night boats arrive?') kalıbı kullanılır.",
+    "expEN": "Use 'When + do/does + subject + V1?' ('when do night boats arrive?') when asking about scheduled boat arrival times.",
+    "expUA": "Коли ми питаємо про офіційний час прибуття нічних катерів за розкладом, вживається 'When + do/does + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Sera Bahçesi Saatleri Olumlu Cümle (Hours Positive)",
+    "tr": "Ziyaret rehberine göre cam sera saat onda açılacak.",
+    "ua": "За гра́фіком скляна́ оранжере́я відчиня́ється о деся́тій годи́ні.",
+    "uaPron": "za HRAfikom sklyaNA oranjeREya vidçıNYAyetsya o deSYAtiy hoDIni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Garden guide; the glass house opens at ten.",
+        "pron": "GAARdın gayd; dı gles haus OUpınz et ten",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Garden guide; the glass house will open soon.",
+        "pron": "GAARdın gayd; dı gles haus vil OUpın suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi ziyaret saatlerine bağlı sabit açılış zamanlarında tahmin bildiren 'will' yerine Geniş Zaman ('opens') kullanılır."
+      },
+      {
+        "en": "Garden guide; the glass house open at ten.",
+        "pron": "GAARdın gayd; dı gles haus OUpın et ten",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the glass house') ile Geniş Zaman olumlu cümlede fiile '-s' ('opens') takısı eklenmelidir."
+      },
+      {
+        "en": "Garden guide; the glass house opening at ten.",
+        "pron": "GAARdın gayd; dı gles haus OUpıning et ten",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sabit çalışma saati bildiren cümlede yardımcı fiilsiz '-ing' ('opening') kullanımı dilbilgisi açısından yanlıştır."
+      },
+      {
+        "en": "Garden guide; the glass house is opening soon.",
+        "pron": "GAARdın gayd; dı gles haus iz OUpıning suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel plan bildiren şimdiki zaman yerine seranın resmi açılış saatleri çizelgesi için Geniş Zaman ('opens') gerekir."
+      }
+    ],
+    "expTR": "Botanik bahçesi, sera veya müzelerin resmi açılış saatleri çizelgesindeki sabit zamanlar için gelecek anlamıyla Geniş Zaman ('opens') kullanılır.",
+    "expEN": "Use the Present Simple ('opens') for fixed opening times in an official botanical garden guide.",
+    "expUA": "Для фіксованого часу відкриття оранжереї за офіційним графіком вживається Present Simple ('opens')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Nöbetçi Eczane Saatleri Olumsuz Cümle (Hours Negative)",
+    "tr": "Çalışma saatlerine göre gece eczanesi erken kapanmayacak.",
+    "ua": "За гра́фіком нічна́ апте́ка не зачиня́ється ра́но вве́чері.",
+    "uaPron": "za HRAfikom niçNA apTEka ne zaçıNYAyetsya RAno VVEçeri",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Shop hours; the night pharmacy won't close early.",
+        "pron": "şap AUırz; dı nayt FAARmısi vount klouz ÖRli",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi çalışma saatleri çizelgesindeki sabit kapanış kurallarında tahmin bildiren 'won't' yerine Geniş Zaman ('doesn't close') kullanılır."
+      },
+      {
+        "en": "Shop hours; the night pharmacy doesn't close early.",
+        "pron": "şap AUırz; dı nayt FAARmısi DAzınt klouz ÖRli",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Shop hours; the night pharmacy don't close early.",
+        "pron": "şap AUırz; dı nayt FAARmısi dount klouz ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the night pharmacy') ile olumsuz Geniş Zaman cümlesinde 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Shop hours; the night pharmacy doesn't opens early.",
+        "pron": "şap AUırz; dı nayt FAARmısi DAzınt OUpınz ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra gelen ana fiil ('open') yalın halde kalmalı, '-s' almamalıdır."
+      },
+      {
+        "en": "Shop hours; the night pharmacy isn't closing early.",
+        "pron": "şap AUırz; dı nayt FAARmısi İzınt KLOUzing ÖRli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program bildiren şimdiki zaman yerine eczanenin resmi kapanış saatleri çizelgesi için Geniş Zaman ('doesn't close') gerekir."
+      }
+    ],
+    "expTR": "Eczane, market veya dükkanların çalışma saatleri çizelgesindeki sabit kapanış kuralları için olumsuz cümlede 'doesn't + V1' ('doesn't close') kullanılır.",
+    "expEN": "Use the negative Present Simple ('doesn't close') for fixed closing times in official pharmacy hours.",
+    "expUA": "Для фіксованого графіка закриття нічної аптеки вживається заперечний Present Simple ('doesn't close')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Buz Gösterisi Yes/No Sorusu (Schedule Yes/No)",
+    "tr": "Pist programına göre buz gösterisi birazdan başlayacak mı?",
+    "ua": "За програ́мою ковза́нки льодове́ шо́у почина́ється за хвили́ну?",
+    "uaPron": "za proHRAmoyu kovZANkı lyodoVE şou poçıNAyetsya za hvıLInu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Rink guide; will the ice show start soon?",
+        "pron": "ringk gayd; vil dı ays şou staart suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi buz pisti etkinlik çizelgesindeki sabit başlangıç saatini sorarken kişisel tahmin bildiren 'Will...?' yerine 'Does ... start?' kullanılır."
+      },
+      {
+        "en": "Rink guide; does the ice show starts soon?",
+        "pron": "ringk gayd; daz dı ays şou staarts suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Does' yardımcı fiili kullanıldığında ana fiil ('start') yalın halde kalmalı, '-s' takısı almamalıdır."
+      },
+      {
+        "en": "Rink guide; does the ice show start soon?",
+        "pron": "ringk gayd; daz dı ays şou staart suun",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Rink guide; do the ice show start soon?",
+        "pron": "ringk gayd; duu dı ays şou staart suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the ice show') ile Geniş Zaman sorusunda 'Do' değil 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Rink guide; is the ice show starting soon?",
+        "pron": "ringk gayd; iz dı ays şou STAARting suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel plan bildiren şimdiki zaman sorusu yerine resmi buz gösterisi çizelgesi için Geniş Zaman ('does ... start') gerekir."
+      }
+    ],
+    "expTR": "Buz pisti, sirk veya gösteri salonu çizelgelerindeki sabit seans saatlerini sorarken 'Does + tekil özne + V1?' ('does the ice show start?') kalıbı kullanılır.",
+    "expEN": "Use 'Does + singular subject + V1?' ('does the ice show start?') when asking about a scheduled ice show.",
+    "expUA": "Коли ми питаємо про час початку льодового шоу за програмою ковзанки, вживається 'Does + підмет в однині + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Sahil Teknesi Tarifesi Olumsuz Soru (Negative Question)",
+    "tr": "Tekne rehberine göre kıyı teknesi burada durmayacak mı?",
+    "ua": "За ро́зкладом берегови́й ка́тер ту́т не зупиня́ється вде́нь?",
+    "uaPron": "za ROZkladom berehoVIY KAter tut ne zupıNYAyetsya vden",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Boat guide; won't the coastal boat stop here?",
+        "pron": "bout gayd; vount dı KOUstıl bout stap hiır",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi deniz ulaşım tarifesindeki sabit iskele duraklarını sorarken tahmin bildiren 'Won't...?' yerine 'Doesn't ... stop?' kullanılır."
+      },
+      {
+        "en": "Boat guide; don't the coastal boat stop here?",
+        "pron": "bout gayd; dount dı KOUstıl bout stap hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('the coastal boat') ile olumsuz soruda 'Don't' değil 'Doesn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Boat guide; isn't the coastal boat stopping here?",
+        "pron": "bout gayd; İzınt dı KOUstıl bout STAping hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program soran şimdiki zaman yerine resmi tekne sefer çizelgesi için Geniş Zaman ('doesn't ... stop') gerekir."
+      },
+      {
+        "en": "Boat guide; doesn't the coastal boat stop here?",
+        "pron": "bout gayd; DAzınt dı KOUstıl bout stap hiır",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Boat guide; doesn't the coastal boat stops here?",
+        "pron": "bout gayd; DAzınt dı KOUstıl bout staps hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiilinden sonra gelen ana fiil ('stop') yalın halde kalmalı, '-s' almamalıdır."
+      }
+    ],
+    "expTR": "Resmi tekne veya feribot tarifesindeki sabit iskele durağını olumsuz soruyla doğrularken 'Doesn't + tekil özne + V1?' ('doesn't the coastal boat stop?') yapısı kullanılır.",
+    "expEN": "Use 'Doesn't + singular subject + V1?' ('doesn't the coastal boat stop?') to confirm a scheduled coastal boat stop.",
+    "expUA": "Для підтвердження зупинки берегового катера за офіційним розкладом у заперечному питанні вживається 'Doesn't + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_SIMPLE",
+    "category": "Present Simple - Havalimanı Çizelgesi Where Sorusu (Timetable Wh-)",
+    "tr": "Uçuş rehberine göre gece uçuşları burada nereye inecek?",
+    "ua": "За ро́зкладом нічні́ ре́йси ту́т де сіда́ють вночі́?",
+    "uaPron": "za ROZkladom niçNİ REYsı tut de siDAyut vnoÇİ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Airport guide; where will night flights land here?",
+        "pron": "EİRpoort gayd; veer vil nayt flayts lend hiır",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Resmi havalimanı uçuş çizelgesindeki sabit terminal ve iniş bölgesi tarife bilgisidir; tahmin bildiren 'will' yerine 'do ... land' kullanılır."
+      },
+      {
+        "en": "Airport guide; where does night flights land here?",
+        "pron": "EİRpoort gayd; veer daz nayt flayts lend hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('night flights') ile Wh- sorusunda 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Airport guide; where are night flights landing here?",
+        "pron": "EİRpoort gayd; veer aar nayt flayts LENding hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişisel program bildiren şimdiki zaman yerine resmi havalimanı uçuş tarifesi için Geniş Zaman ('do ... land') gerekir."
+      },
+      {
+        "en": "Airport guide; where night flights land here tonight?",
+        "pron": "EİRpoort gayd; veer nayt flayts lend hiır tıNAYT",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı Wh- soru cümlesinde özneden önce 'do' yardımcı fiili ('where do night flights land') yer almalıdır."
+      },
+      {
+        "en": "Airport guide; where do night flights land here?",
+        "pron": "EİRpoort gayd; veer duu nayt flayts lend hiır",
+        "tag": "Present Simple (Tarife)",
+        "tagClass": "kt-pressimple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Resmi havalimanı veya terminal çizelgelerindeki sabit iniş alanını sorarken 'Where + do/does + özne + V1?' ('where do night flights land?') kalıbı kullanılır.",
+    "expEN": "Use 'Where + do/does + subject + V1?' ('where do night flights land?') when asking about scheduled airport landing zones.",
+    "expUA": "Коли ми питаємо про офіційне місце посадки нічних рейсів за розкладом аеропорту, вживається 'Where + do/does + підмет + V1?'."
+  },
 
 ];
