@@ -68795,5 +68795,1475 @@ const FF_QUESTION_BANK = [
     "expEN": "Use 'When + are + subject + going to + V1?' ('when are you going to play?') when asking about a planned practice time.",
     "expUA": "Коли ми питаємо про запланований час гри на новій гітарі, вживається 'When + are + підмет + going to + V1?'."
   },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Önceden Verilmiş Karar (Prior Plan)",
+    "tr": "Taze limon aldık; yarın soğuk limonata yapacağız.",
+    "ua": "Ми купи́ли сві́жі лимо́ни; за́втра зро́бимо лимона́д.",
+    "uaPron": "mı kuPIlı SVİji lıMOnı; ZAVtra ZRObımo lımoNAD",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We bought lemons; we're going to make lemonade.",
+        "pron": "vii boot LEmınz; viır GOUing tu meyk LEmıneyd",
+        "tag": "going to (Önceden Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We bought lemons; we will make cold lemonade.",
+        "pron": "vii boot LEmınz; vii vil meyk kould LEmıneyd",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Limonlar önceden alındığı için limonata yapma kararı önceden verilmiştir; anlık kararları anlatan 'will' yerine 'going to' kullanılır."
+      },
+      {
+        "en": "We bought lemons; we're going make cold lemonade.",
+        "pron": "vii boot LEmınz; viır GOUing meyk kould LEmıneyd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' yapısından sonra ana fiilden ('make') önce 'to' edatı mutlaka yer almalıdır."
+      },
+      {
+        "en": "We bought lemons; we going to make lemonade.",
+        "pron": "vii boot LEmınz; vii GOUing tu meyk LEmıneyd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'we' öznesinden sonra yardımcı fiil 'are' ('we are going to') eksik bırakılmıştır."
+      },
+      {
+        "en": "We bought lemons; we make lemonade every summer.",
+        "pron": "vii boot LEmınz; vii meyk LEmıneyd EVri SAmır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('make') düzenli alışkanlığı anlatır; malzemesi önceden alınan gelecek planı için 'going to make' gerekir."
+      }
+    ],
+    "expTR": "Limonların önceden alınmış olması limonata yapma niyetinin önceden planlandığını gösterir; önceden verilmiş kararlarda 'be going to + V1' ('we're going to make') kullanılır.",
+    "expEN": "Buying the lemons beforehand shows a prior plan; use 'be going to + V1' ('we're going to make') for planned intentions.",
+    "expUA": "Купівля лимонів заздалегідь свідчить про попередній намір; для запланованих дій вживається 'be going to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
+    "tr": "Boş mürekkep; bu yazıcı şimdi sayfa basmayacak.",
+    "ua": "Поро́жній ка́ртридж; цей при́нтер за́раз не друкува́тиме.",
+    "uaPron": "poROJniy KARtrıdc; tsey PRINter ZAraz ne drukuVAtıme",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Empty ink; this printer won't print right now.",
+        "pron": "EMPti ingk; dis PRİNtır vount print rayt nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Mürekkebin bitmiş olması şu an gözle görülen fiziksel bir kanıttır; kişisel tahmin bildiren 'won't' yerine 'isn't going to' kullanılır."
+      },
+      {
+        "en": "Empty ink; this printer isn't going to print.",
+        "pron": "EMPti ingk; dis PRİNtır İzınt GOUing tu print",
+        "tag": "going to (Görsel Kanıt)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Empty ink; this printer isn't going print now.",
+        "pron": "EMPti ingk; dis PRİNtır İzınt GOUing print nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('print') önce 'to' edatı eksik bırakılmıştır."
+      },
+      {
+        "en": "Empty ink; this printer doesn't print right now.",
+        "pron": "EMPti ingk; dis PRİNtır DAzınt print rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't print') genel durumu anlatır; boş mürekkep kanıtına dayalı anlık öngörü için 'isn't going to print' gerekir."
+      },
+      {
+        "en": "Empty ink; this printer not going to print.",
+        "pron": "EMPti ingk; dis PRİNtır nat GOUing tu print",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'this printer' öznesinden sonra 'is not / isn't' yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Mürekkebin boş olması şu an gözle görülen somut bir kanıttır; mevcut kanıta dayalı olumsuz öngörülerde 'isn't going to + V1' ('isn't going to print') kullanılır.",
+    "expEN": "The empty ink is visible evidence right now; use 'isn't going to + V1' ('isn't going to print') for negative predictions based on present clues.",
+    "expUA": "Порожній картридж є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
+    "tr": "Elinde küçük kürek var; şimdi çukur mu kazacaksın?",
+    "ua": "Мале́нька лопа́та; ти за́раз копа́тимеш глибо́ку я́му?",
+    "uaPron": "maLENka loPAta; tı ZAraz koPAtımeş hlıBOku YAmu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Small spade; will you dig holes right now?",
+        "pron": "smool speyd; vil yuu dig houlz rayt nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Eldeki kürek mevcut bir niyeti gösterir; rica bildiren 'Will you...?' yerine 'Are you going to...?' kullanılır."
+      },
+      {
+        "en": "Small spade; are you going dig holes now?",
+        "pron": "smool speyd; aar yuu GOUing dig houlz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are you going' yapısından sonra ana fiilden ('dig') önce 'to' edatı mutlaka gelmelidir."
+      },
+      {
+        "en": "Small spade; are you going to dig holes?",
+        "pron": "smool speyd; aar yuu GOUing tu dig houlz",
+        "tag": "going to (Niyet / Kanıt)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Small spade; do you dig holes every spring?",
+        "pron": "smool speyd; duu yuu dig houlz EVri spring",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('do you dig') genel alışkanlığı sorar; eldeki küreğe bakarak mevcut niyeti sorarken 'are you going to dig' gerekir."
+      },
+      {
+        "en": "Small spade; you are going to dig holes?",
+        "pron": "smool speyd; yuu aar GOUing tu dig houlz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce yer almalıdır."
+      }
+    ],
+    "expTR": "Karşımızdaki kişinin elindeki küreğe bakarak mevcut niyetini sorarken 'Are + özne + going to + V1?' ('are you going to dig?') kalıbı kullanılır.",
+    "expEN": "Use 'Are + subject + going to + V1?' ('are you going to dig?') when asking about someone's intention based on visible clues.",
+    "expUA": "Коли ми питаємо про намір людини за наявною лопатою, вживається 'Are + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
+    "tr": "Dans ayakkabıları; kız kardeşin bugün dans etmeyecek mi?",
+    "ua": "Танцюва́льні ту́флі; хіба́ сестра́ не танцюва́тиме сього́дні?",
+    "uaPron": "tantsyuVALni TUFli; hiBA sesTRA ne tantsyuVAtıme syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Dance shoes; won't your sister dance inside today?",
+        "pron": "dens şuuz; vount yor SİStır dens inSAYD tıDEY",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Dans ayakkabılarının giyilmiş olması mevcut bir hazırlığı ve kanıtı gösterir; 'won't' yerine 'isn't ... going to' kullanılır."
+      },
+      {
+        "en": "Dance shoes; isn't your sister going dance today?",
+        "pron": "dens şuuz; İzınt yor SİStır GOUing dens tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('dance') önce 'to' edatı eksik bırakılmıştır."
+      },
+      {
+        "en": "Dance shoes; doesn't your sister dance inside daily?",
+        "pron": "dens şuuz; DAzınt yor SİStır dens inSAYD DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... dance') genel alışkanlığı sorar; bugünkü dans planını doğrulamak için 'isn't ... going to' gerekir."
+      },
+      {
+        "en": "Dance shoes; isn't your sister going to dance?",
+        "pron": "dens şuuz; İzınt yor SİStır GOUing tu dens",
+        "tag": "going to (Önceden Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Dance shoes; your sister isn't going to dance?",
+        "pron": "dens şuuz; yor SİStır İzınt GOUing tu dens",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'isn't' yardımcı fiili özneden ('your sister') önce gelmelidir."
+      }
+    ],
+    "expTR": "Dans ayakkabılarının giyilmiş olmasına dayanarak planı olumsuz soruyla teyit ederken 'Isn't + özne + going to + V1?' ('isn't your sister going to dance?') yapısı kullanılır.",
+    "expEN": "Use 'Isn't + subject + going to + V1?' ('isn't your sister going to dance?') to confirm a prior plan supported by visible preparation.",
+    "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Plan ve Niyet How Sorusu (Intention Wh-)",
+    "tr": "Uzak şehir; oraya nasıl seyahat edeceksin?",
+    "ua": "Дале́ке мі́сто; як ти туди́ пої́деш?",
+    "uaPron": "daLEke MİSto; yak tı tuDI poYİdeş",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Far city; how will you travel there soon?",
+        "pron": "faar Sİti; hau vil yuu TREvıl deır suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Uzak şehre yapılan gezi hazırlığı mevcut bir seyahat planını gösterir; anlık karar bildiren 'will' yerine 'are you going to' kullanılır."
+      },
+      {
+        "en": "Far city; how are you going travel there?",
+        "pron": "faar Sİti; hau aar yuu GOUing TREvıl deır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('travel') önce 'to' edatı mutlaka yer almalıdır."
+      },
+      {
+        "en": "Far city; how do you travel there yearly?",
+        "pron": "faar Sİti; hau duu yuu TREvıl deır YİİRli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('how do you travel') genel ulaşım alışkanlığını sorar; planlanan geziye nasıl gidileceğini sormak için 'are you going to travel' gerekir."
+      },
+      {
+        "en": "Far city; how you going to travel there?",
+        "pron": "faar Sİti; hau yuu GOUing tu TREvıl deır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'are' yardımcı fiili ('how are you going to travel') eksik bırakılmıştır."
+      },
+      {
+        "en": "Far city; how are you going to travel?",
+        "pron": "faar Sİti; hau aar yuu GOUing tu TREvıl",
+        "tag": "going to (Niyet / Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Planlanan şehir gezisine bakarak karşı tarafın nasıl seyahat edeceğini sorarken 'How + are + özne + going to + V1?' ('how are you going to travel?') kalıbı kullanılır.",
+    "expEN": "Use 'How + are + subject + going to + V1?' ('how are you going to travel?') when asking about planned travel arrangements.",
+    "expUA": "Коли ми питаємо про запланований спосіб подорожі до міста, вживається 'How + are + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Önceden Verilmiş Karar (Prior Plan)",
+    "tr": "Taze peynir aldık; yarın sıcak sandviçler yapacağız.",
+    "ua": "Ми купи́ли сві́жий сир; за́втра зро́бимо гаря́чі бутербро́ди.",
+    "uaPron": "mı kuPIlı SVİjıy sır; ZAVtra ZRObımo haRYAçi buterBROdı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We bought cheese; we're going to make sandwiches.",
+        "pron": "vii boot çiiz; viır GOUing tu meyk SENDviçız",
+        "tag": "going to (Önceden Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We bought cheese; we will make warm sandwiches.",
+        "pron": "vii boot çiiz; vii vil meyk voorm SENDviçız",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Peynir önceden alındığı için sandviç yapma kararı önceden verilmiştir; anlık kararları anlatan 'will' yerine 'going to' kullanılır."
+      },
+      {
+        "en": "We bought cheese; we're going make warm sandwiches.",
+        "pron": "vii boot çiiz; viır GOUing meyk voorm SENDviçız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' yapısından sonra ana fiilden ('make') önce 'to' edatı mutlaka yer almalıdır."
+      },
+      {
+        "en": "We bought cheese; we going to make sandwiches.",
+        "pron": "vii boot çiiz; vii GOUing tu meyk SENDviçız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'we' öznesinden sonra yardımcı fiil 'are' ('we are going to') eksik bırakılmıştır."
+      },
+      {
+        "en": "We bought cheese; we make sandwiches every morning.",
+        "pron": "vii boot çiiz; vii meyk SENDviçız EVri MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('make') düzenli alışkanlığı anlatır; malzemesi önceden alınan gelecek planı için 'going to make' gerekir."
+      }
+    ],
+    "expTR": "Peynirin önceden alınmış olması sandviç yapma niyetinin önceden planlandığını gösterir; önceden verilmiş kararlarda 'be going to + V1' ('we're going to make') kullanılır.",
+    "expEN": "Buying the cheese beforehand shows a prior plan; use 'be going to + V1' ('we're going to make') for planned intentions.",
+    "expUA": "Купівля сиру заздалегідь свідчить про попередній намір; для запланованих дій вживається 'be going to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
+    "tr": "Boş kase; bu kedi şimdi süt içmeyecek.",
+    "ua": "Поро́жня ми́ска; цей кіт за́раз не пи́тиме молоко́.",
+    "uaPron": "poROJnya MISka; tsey kit ZAraz ne PItıme moloKO",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Empty bowl; this cat won't drink right now.",
+        "pron": "EMPti boul; dis ket vount dringk rayt nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kasenin boş olması şu an gözle görülen fiziksel bir kanıttır; kişisel tahmin bildiren 'won't' yerine 'isn't going to' kullanılır."
+      },
+      {
+        "en": "Empty bowl; this cat isn't going to drink.",
+        "pron": "EMPti boul; dis ket İzınt GOUing tu dringk",
+        "tag": "going to (Görsel Kanıt)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Empty bowl; this cat isn't going drink now.",
+        "pron": "EMPti boul; dis ket İzınt GOUing dringk nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('drink') önce 'to' edatı eksik bırakılmıştır."
+      },
+      {
+        "en": "Empty bowl; this cat doesn't drink right now.",
+        "pron": "EMPti boul; dis ket DAzınt dringk rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't drink') genel durumu anlatır; boş kase kanıtına dayalı anlık öngörü için 'isn't going to drink' gerekir."
+      },
+      {
+        "en": "Empty bowl; this cat not going to drink.",
+        "pron": "EMPti boul; dis ket nat GOUing tu dringk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'this cat' öznesinden sonra 'is not / isn't' yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Kasenin boş olması şu an gözle görülen somut bir kanıttır; mevcut kanıta dayalı olumsuz öngörülerde 'isn't going to + V1' ('isn't going to drink') kullanılır.",
+    "expEN": "The empty bowl is visible evidence right now; use 'isn't going to + V1' ('isn't going to drink') for negative predictions based on present clues.",
+    "expUA": "Порожня миска є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
+    "tr": "Elinde sıcak ütü var; gömlekleri mi ütüleyeceksin?",
+    "ua": "Гаря́ча пра́ска; ти за́раз прасува́тимеш сві́жі соро́чки?",
+    "uaPron": "haRYAça PRASka; tı ZAraz prasuVAtımeş SVİji soROÇkı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Hot iron; will you press shirts right now?",
+        "pron": "hat AYırn; vil yuu pres şörts rayt nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Eldeki sıcak ütü mevcut bir niyeti gösterir; rica bildiren 'Will you...?' yerine 'Are you going to...?' kullanılır."
+      },
+      {
+        "en": "Hot iron; are you going press shirts now?",
+        "pron": "hat AYırn; aar yuu GOUing pres şörts nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are you going' yapısından sonra ana fiilden ('press') önce 'to' edatı mutlaka gelmelidir."
+      },
+      {
+        "en": "Hot iron; are you going to press shirts?",
+        "pron": "hat AYırn; aar yuu GOUing tu pres şörts",
+        "tag": "going to (Niyet / Kanıt)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hot iron; do you press shirts every week?",
+        "pron": "hat AYırn; duu yuu pres şörts EVri viik",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('do you press') genel alışkanlığı sorar; eldeki ütüye bakarak mevcut niyeti sorarken 'are you going to press' gerekir."
+      },
+      {
+        "en": "Hot iron; you are going to press shirts?",
+        "pron": "hat AYırn; yuu aar GOUing tu pres şörts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce yer almalıdır."
+      }
+    ],
+    "expTR": "Karşımızdaki kişinin elindeki sıcak ütüye bakarak mevcut niyetini sorarken 'Are + özne + going to + V1?' ('are you going to press?') kalıbı kullanılır.",
+    "expEN": "Use 'Are + subject + going to + V1?' ('are you going to press?') when asking about someone's intention based on visible clues.",
+    "expUA": "Коли ми питаємо про намір людини за наявною праскою, вживається 'Are + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
+    "tr": "Okul çantası; erkek kardeşin bugün ders çalışmayacak mı?",
+    "ua": "Шкільни́й портфе́ль; хіба́ твій брат не вчи́тиметься сього́дні?",
+    "uaPron": "şkilNIY portFEL; hiBA tviy brat ne VÇItımetsya syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "School bag; won't your brother study inside today?",
+        "pron": "skuul beg; vount yor BRAdır STAdi inSAYD tıDEY",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Okul çantasının hazırlanmış olması mevcut bir hazırlığı ve kanıtı gösterir; 'won't' yerine 'isn't ... going to' kullanılır."
+      },
+      {
+        "en": "School bag; isn't your brother going study today?",
+        "pron": "skuul beg; İzınt yor BRAdır GOUing STAdi tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('study') önce 'to' edatı eksik bırakılmıştır."
+      },
+      {
+        "en": "School bag; doesn't your brother study inside daily?",
+        "pron": "skuul beg; DAzınt yor BRAdır STAdi inSAYD DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... study') genel alışkanlığı sorar; bugünkü ders çalışma planını doğrulamak için 'isn't ... going to' gerekir."
+      },
+      {
+        "en": "School bag; isn't your brother going to study?",
+        "pron": "skuul beg; İzınt yor BRAdır GOUing tu STAdi",
+        "tag": "going to (Önceden Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "School bag; your brother isn't going to study?",
+        "pron": "skuul beg; yor BRAdır İzınt GOUing tu STAdi",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'isn't' yardımcı fiili özneden ('your brother') önce gelmelidir."
+      }
+    ],
+    "expTR": "Okul çantasının hazırlanmış olmasına dayanarak planı olumsuz soruyla teyit ederken 'Isn't + özne + going to + V1?' ('isn't your brother going to study?') yapısı kullanılır.",
+    "expEN": "Use 'Isn't + subject + going to + V1?' ('isn't your brother going to study?') to confirm a prior plan supported by visible preparation.",
+    "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Plan ve Niyet Why Sorusu (Intention Wh-)",
+    "tr": "Eski koltuk; onu yarın neden boyayacaksın?",
+    "ua": "Старе́ крі́сло; чому́ ти за́втра фарбува́тимеш йо́го?",
+    "uaPron": "staRE KRİslo; çoMU tı ZAVtra farbuVAtımeş yoHO",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Old chair; why will you paint it tomorrow?",
+        "pron": "ould çeır; vay vil yuu peynt it tıMOrou",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Eski koltuğun boyanması önceden belirlenmiş bir yenileme planını gösterir; anlık karar bildiren 'will' yerine 'are you going to' kullanılır."
+      },
+      {
+        "en": "Old chair; why are you going paint it?",
+        "pron": "ould çeır; vay aar yuu GOUing peynt it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('paint') önce 'to' edatı mutlaka yer almalıdır."
+      },
+      {
+        "en": "Old chair; why do you paint old chairs?",
+        "pron": "ould çeır; vay duu yuu peynt ould çeırz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('why do you paint') genel alışkanlığı sorar; planlanan boyama niyetinin sebebini sormak için 'are you going to paint' gerekir."
+      },
+      {
+        "en": "Old chair; why you going to paint it?",
+        "pron": "ould çeır; vay yuu GOUing tu peynt it",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'are' yardımcı fiili ('why are you going to paint') eksik bırakılmıştır."
+      },
+      {
+        "en": "Old chair; why are you going to paint?",
+        "pron": "ould çeır; vay aar yuu GOUing tu peynt",
+        "tag": "going to (Niyet / Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Planlanan boyama eyleminin sebebini sorarken 'Why + are + özne + going to + V1?' ('why are you going to paint?') kalıbı kullanılır.",
+    "expEN": "Use 'Why + are + subject + going to + V1?' ('why are you going to paint?') when asking for the reason behind a planned action.",
+    "expUA": "Коли ми питаємо про причину запланованого фарбування, вживається 'Why + are + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Önceden Verilmiş Karar (Prior Plan)",
+    "tr": "Taze çilek aldık; yarın tatlı reçel yapacağız.",
+    "ua": "Ми купи́ли сві́жу полуни́цю; за́втра зва́римо соло́дке варе́ння.",
+    "uaPron": "mı kuPIlı SVİju poluNItsyu; ZAVtra ZVArımo soLODke vaRENnya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We bought berries; we're going to make jam.",
+        "pron": "vii boot BEriiz; viır GOUing tu meyk cem",
+        "tag": "going to (Önceden Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We bought berries; we will make sweet jam.",
+        "pron": "vii boot BEriiz; vii vil meyk sviit cem",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çilekler önceden alındığı için reçel yapma kararı önceden verilmiştir; anlık kararları anlatan 'will' yerine 'going to' kullanılır."
+      },
+      {
+        "en": "We bought berries; we're going make sweet jam.",
+        "pron": "vii boot BEriiz; viır GOUing meyk sviit cem",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' yapısından sonra ana fiilden ('make') önce 'to' edatı mutlaka yer almalıdır."
+      },
+      {
+        "en": "We bought berries; we going to make jam.",
+        "pron": "vii boot BEriiz; vii GOUing tu meyk cem",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'we' öznesinden sonra yardımcı fiil 'are' ('we are going to') eksik bırakılmıştır."
+      },
+      {
+        "en": "We bought berries; we make jam every summer.",
+        "pron": "vii boot BEriiz; vii meyk cem EVri SAmır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('make') düzenli alışkanlığı anlatır; malzemesi önceden alınan gelecek planı için 'going to make' gerekir."
+      }
+    ],
+    "expTR": "Meyvelerin önceden alınmış olması reçel yapma niyetinin önceden planlandığını gösterir; önceden verilmiş kararlarda 'be going to + V1' ('we're going to make') kullanılır.",
+    "expEN": "Buying the berries beforehand shows a prior plan; use 'be going to + V1' ('we're going to make') for planned intentions.",
+    "expUA": "Купівля ягід заздалегідь свідчить про попередній намір; для запланованих дій вживається 'be going to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
+    "tr": "Patlak lastik; bu araba şimdi hızlı gitmeyecek.",
+    "ua": "Проби́те ко́лесо; ця маши́на за́раз не пої́де.",
+    "uaPron": "proBIte KOleso; tsya maŞIna ZAraz ne poYİde",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Flat tire; this car won't drive right now.",
+        "pron": "flet TAYır; dis kaar vount drayv rayt nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Lastiğin patlak olması şu an gözle görülen fiziksel bir kanıttır; kişisel tahmin bildiren 'won't' yerine 'isn't going to' kullanılır."
+      },
+      {
+        "en": "Flat tire; this car isn't going to drive.",
+        "pron": "flet TAYır; dis kaar İzınt GOUing tu drayv",
+        "tag": "going to (Görsel Kanıt)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Flat tire; this car isn't going drive now.",
+        "pron": "flet TAYır; dis kaar İzınt GOUing drayv nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('drive') önce 'to' edatı eksik bırakılmıştır."
+      },
+      {
+        "en": "Flat tire; this car doesn't drive right now.",
+        "pron": "flet TAYır; dis kaar DAzınt drayv rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't drive') genel durumu anlatır; patlak lastik kanıtına dayalı anlık öngörü için 'isn't going to drive' gerekir."
+      },
+      {
+        "en": "Flat tire; this car not going to drive.",
+        "pron": "flet TAYır; dis kaar nat GOUing tu drayv",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'this car' öznesinden sonra 'is not / isn't' yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Lastiğin patlak olması şu an gözle görülen somut bir kanıttır; mevcut kanıta dayalı olumsuz öngörülerde 'isn't going to + V1' ('isn't going to drive') kullanılır.",
+    "expEN": "The flat tire is visible evidence right now; use 'isn't going to + V1' ('isn't going to drive') for negative predictions based on present clues.",
+    "expUA": "Пробите колесо є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
+    "tr": "Elinde uzun fırça var; ayakkabıları mı temizleyeceksin?",
+    "ua": "До́вга щі́тка; ти за́раз чи́ститимеш старі́ шкіряні́ ту́флі?",
+    "uaPron": "DOVha ŞÇİTka; tı ZAraz ÇIStıtımeş staRİ şkiryaNİ TUFli",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Long brush; will you clean shoes right now?",
+        "pron": "long braş; vil yuu kliin şuuz rayt nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Eldeki uzun fırça mevcut bir niyeti gösterir; rica bildiren 'Will you...?' yerine 'Are you going to...?' kullanılır."
+      },
+      {
+        "en": "Long brush; are you going clean shoes now?",
+        "pron": "long braş; aar yuu GOUing kliin şuuz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are you going' yapısından sonra ana fiilden ('clean') önce 'to' edatı mutlaka gelmelidir."
+      },
+      {
+        "en": "Long brush; are you going to clean shoes?",
+        "pron": "long braş; aar yuu GOUing tu kliin şuuz",
+        "tag": "going to (Niyet / Kanıt)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Long brush; do you clean shoes every day?",
+        "pron": "long braş; duu yuu kliin şuuz EVri dey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('do you clean') genel alışkanlığı sorar; eldeki fırçaya bakarak mevcut niyeti sorarken 'are you going to clean' gerekir."
+      },
+      {
+        "en": "Long brush; you are going to clean shoes?",
+        "pron": "long braş; yuu aar GOUing tu kliin şuuz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce yer almalıdır."
+      }
+    ],
+    "expTR": "Karşımızdaki kişinin elindeki fırçaya bakarak mevcut niyetini sorarken 'Are + özne + going to + V1?' ('are you going to clean?') kalıbı kullanılır.",
+    "expEN": "Use 'Are + subject + going to + V1?' ('are you going to clean?') when asking about someone's intention based on visible clues.",
+    "expUA": "Коли ми питаємо про намір людини за наявною щіткою, вживається 'Are + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
+    "tr": "Sıcak şapka; baban bugün dışarı çıkmayacak mı?",
+    "ua": "Те́пла ша́пка; хіба́ твій та́то не вихо́дитиме надві́р?",
+    "uaPron": "TEpla ŞAPka; hiBA tviy TAto ne vıHOdıtıme nadVİR",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Warm hat; won't your dad leave home today?",
+        "pron": "voorm het; vount yor ded liiv houm tıDEY",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıcak şapkanın giyilmiş olması mevcut bir hazırlığı ve kanıtı gösterir; 'won't' yerine 'isn't ... going to' kullanılır."
+      },
+      {
+        "en": "Warm hat; isn't your dad going leave today?",
+        "pron": "voorm het; İzınt yor ded GOUing liiv tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('leave') önce 'to' edatı eksik bırakılmıştır."
+      },
+      {
+        "en": "Warm hat; doesn't your dad leave home daily?",
+        "pron": "voorm het; DAzınt yor ded liiv houm DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... leave') genel alışkanlığı sorar; bugünkü dışarı çıkma planını doğrulamak için 'isn't ... going to' gerekir."
+      },
+      {
+        "en": "Warm hat; isn't your dad going to leave?",
+        "pron": "voorm het; İzınt yor ded GOUing tu liiv",
+        "tag": "going to (Önceden Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Warm hat; your dad isn't going to leave?",
+        "pron": "voorm het; yor ded İzınt GOUing tu liiv",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'isn't' yardımcı fiili özneden ('your dad') önce gelmelidir."
+      }
+    ],
+    "expTR": "Sıcak şapkanın giyilmiş olmasına dayanarak planı olumsuz soruyla teyit ederken 'Isn't + özne + going to + V1?' ('isn't your dad going to leave?') yapısı kullanılır.",
+    "expEN": "Use 'Isn't + subject + going to + V1?' ('isn't your dad going to leave?') to confirm a prior plan supported by visible preparation.",
+    "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Plan ve Niyet Where Sorusu (Intention Wh-)",
+    "tr": "Yeni lamba; onu odada nereye asacaksın?",
+    "ua": "Нова́ ла́мпа; куди́ ти пові́сиш її́ в кімна́ті?",
+    "uaPron": "noVA LAMpa; kuDI tı poVİsış yiYİ v kimNAti",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "New lamp; where will you hang it today?",
+        "pron": "nyuu lemp; veer vil yuu heng it tıDEY",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yeni lambanın alınmış olması mevcut bir asma planını gösterir; anlık karar bildiren 'will' yerine 'are you going to' kullanılır."
+      },
+      {
+        "en": "New lamp; where are you going hang it?",
+        "pron": "nyuu lemp; veer aar yuu GOUing heng it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('hang') önce 'to' edatı mutlaka yer almalıdır."
+      },
+      {
+        "en": "New lamp; where do you hang new lights?",
+        "pron": "nyuu lemp; veer duu yuu heng nyuu layts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('where do you hang') genel rutini sorar; yeni alınan lambanın nereye asılacağını sormak için 'are you going to hang' gerekir."
+      },
+      {
+        "en": "New lamp; where you going to hang it?",
+        "pron": "nyuu lemp; veer yuu GOUing tu heng it",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'are' yardımcı fiili ('where are you going to hang') eksik bırakılmıştır."
+      },
+      {
+        "en": "New lamp; where are you going to hang?",
+        "pron": "nyuu lemp; veer aar yuu GOUing tu heng",
+        "tag": "going to (Niyet / Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Yeni alınan lambaya bakarak karşı tarafın planladığı yeri sorarken 'Where + are + özne + going to + V1?' ('where are you going to hang?') kalıbı kullanılır.",
+    "expEN": "Use 'Where + are + subject + going to + V1?' ('where are you going to hang?') when asking about a planned spot for a new lamp.",
+    "expUA": "Коли ми питаємо про заплановане місце для нової лампи, вживається 'Where + are + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Önceden Verilmiş Karar (Prior Plan)",
+    "tr": "Konser biletlerini aldık; yarın canlı müzik dinleyeceğiz.",
+    "ua": "Ми купи́ли квитки́; за́втра слу́хатимемо живу́ му́зику.",
+    "uaPron": "mı kuPIlı kvıtKI; ZAVtra SLUhatımemo jıVU MUzıku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We bought concert tickets; we're going to listen.",
+        "pron": "vii boot KANsırt Tİkıts; viır GOUing tu Lİsın",
+        "tag": "going to (Önceden Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We bought concert tickets; we will listen tomorrow.",
+        "pron": "vii boot KANsırt Tİkıts; vii vil Lİsın tıMOrou",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Konser biletleri önceden alındığı için dinleme kararı önceden verilmiştir; anlık kararları anlatan 'will' yerine 'going to' kullanılır."
+      },
+      {
+        "en": "We bought concert tickets; we're going listen tomorrow.",
+        "pron": "vii boot KANsırt Tİkıts; viır GOUing Lİsın tıMOrou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' yapısından sonra ana fiilden ('listen') önce 'to' edatı mutlaka yer almalıdır."
+      },
+      {
+        "en": "We bought concert tickets; we going to listen.",
+        "pron": "vii boot KANsırt Tİkıts; vii GOUing tu Lİsın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'we' öznesinden sonra yardımcı fiil 'are' ('we are going to') eksik bırakılmıştır."
+      },
+      {
+        "en": "We bought concert tickets; we listen every Friday.",
+        "pron": "vii boot KANsırt Tİkıts; vii Lİsın EVri FRAYdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('listen') düzenli alışkanlığı anlatır; bileti önceden alınan gelecek planı için 'going to listen' gerekir."
+      }
+    ],
+    "expTR": "Konser biletlerinin önceden alınmış olması dinleme niyetinin önceden planlandığını gösterir; önceden verilmiş kararlarda 'be going to + V1' ('we're going to listen') kullanılır.",
+    "expEN": "Buying concert tickets beforehand shows a prior plan; use 'be going to + V1' ('we're going to listen') for planned intentions.",
+    "expUA": "Купівля квитків на концерт заздалегідь свідчить про попередній намір; для запланованих дій вживається 'be going to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
+    "tr": "Kırık tekerlek; bu oyuncak şimdi ilerlemeyecek.",
+    "ua": "Зла́мане ко́лесо; ця і́грашка за́раз не пої́де.",
+    "uaPron": "ZLAmane KOleso; tsya İHraşka ZAraz ne poYİde",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Broken wheel; this toy won't roll right now.",
+        "pron": "BROUkın viil; dis toy vount roul rayt nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekerleğin kırık olması şu an gözle görülen fiziksel bir kanıttır; kişisel tahmin bildiren 'won't' yerine 'isn't going to' kullanılır."
+      },
+      {
+        "en": "Broken wheel; this toy isn't going to roll.",
+        "pron": "BROUkın viil; dis toy İzınt GOUing tu roul",
+        "tag": "going to (Görsel Kanıt)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Broken wheel; this toy isn't going roll now.",
+        "pron": "BROUkın viil; dis toy İzınt GOUing roul nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('roll') önce 'to' edatı eksik bırakılmıştır."
+      },
+      {
+        "en": "Broken wheel; this toy doesn't roll right now.",
+        "pron": "BROUkın viil; dis toy DAzınt roul rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't roll') genel durumu anlatır; kırık tekerlek kanıtına dayalı anlık öngörü için 'isn't going to roll' gerekir."
+      },
+      {
+        "en": "Broken wheel; this toy not going to roll.",
+        "pron": "BROUkın viil; dis toy nat GOUing tu roul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'this toy' öznesinden sonra 'is not / isn't' yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Tekerleğin kırık olması şu an gözle görülen somut bir kanıttır; mevcut kanıta dayalı olumsuz öngörülerde 'isn't going to + V1' ('isn't going to roll') kullanılır.",
+    "expEN": "The broken wheel is visible evidence right now; use 'isn't going to + V1' ('isn't going to roll') for negative predictions based on present clues.",
+    "expUA": "Зламане колесо є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
+    "tr": "Elinde temiz havlu var; ellerini mi kurulayacaksın?",
+    "ua": "Чи́стий рушни́к; ти за́раз ви́треш мо́крі ру́ки?",
+    "uaPron": "ÇIStıy ruşNIK; tı ZAraz VItreş MOkri RUkı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Clean towel; will you dry hands right now?",
+        "pron": "kliin TAUıl; vil yuu dray hendz rayt nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Eldeki temiz havlu mevcut bir niyeti gösterir; rica bildiren 'Will you...?' yerine 'Are you going to...?' kullanılır."
+      },
+      {
+        "en": "Clean towel; are you going dry hands now?",
+        "pron": "kliin TAUıl; aar yuu GOUing dray hendz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are you going' yapısından sonra ana fiilden ('dry') önce 'to' edatı mutlaka gelmelidir."
+      },
+      {
+        "en": "Clean towel; are you going to dry hands?",
+        "pron": "kliin TAUıl; aar yuu GOUing tu dray hendz",
+        "tag": "going to (Niyet / Kanıt)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Clean towel; do you dry hands every time?",
+        "pron": "kliin TAUıl; duu yuu dray hendz EVri taym",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('do you dry') genel alışkanlığı sorar; eldeki havluya bakarak mevcut niyeti sorarken 'are you going to dry' gerekir."
+      },
+      {
+        "en": "Clean towel; you are going to dry hands?",
+        "pron": "kliin TAUıl; yuu aar GOUing tu dray hendz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce yer almalıdır."
+      }
+    ],
+    "expTR": "Karşımızdaki kişinin elindeki temiz havluya bakarak mevcut niyetini sorarken 'Are + özne + going to + V1?' ('are you going to dry?') kalıbı kullanılır.",
+    "expEN": "Use 'Are + subject + going to + V1?' ('are you going to dry?') when asking about someone's intention based on visible clues.",
+    "expUA": "Коли ми питаємо про намір людини за наявним рушником, вживається 'Are + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
+    "tr": "Yüzme gözlüğü; erkek kardeşin bugün denizde yüzmeyecek mi?",
+    "ua": "Окуля́ри для пла́вання; хіба́ брат не пла́ватиме сього́дні?",
+    "uaPron": "okuLYArı dlya PLAvannya; hiBA brat ne PLAvatıme syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Swim goggles; won't your brother swim outside today?",
+        "pron": "svim GAgılz; vount yor BRAdır svim autSAYD tıDEY",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yüzme gözlüğünün takılmış olması mevcut bir hazırlığı ve kanıtı gösterir; 'won't' yerine 'isn't ... going to' kullanılır."
+      },
+      {
+        "en": "Swim goggles; isn't your brother going swim today?",
+        "pron": "svim GAgılz; İzınt yor BRAdır GOUing svim tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('swim') önce 'to' edatı eksik bırakılmıştır."
+      },
+      {
+        "en": "Swim goggles; doesn't your brother swim outside daily?",
+        "pron": "svim GAgılz; DAzınt yor BRAdır svim autSAYD DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... swim') genel alışkanlığı sorar; bugünkü yüzme planını doğrulamak için 'isn't ... going to' gerekir."
+      },
+      {
+        "en": "Swim goggles; isn't your brother going to swim?",
+        "pron": "svim GAgılz; İzınt yor BRAdır GOUing tu svim",
+        "tag": "going to (Önceden Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Swim goggles; your brother isn't going to swim?",
+        "pron": "svim GAgılz; yor BRAdır İzınt GOUing tu svim",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'isn't' yardımcı fiili özneden ('your brother') önce gelmelidir."
+      }
+    ],
+    "expTR": "Yüzme gözlüğünün hazırlanmış olmasına dayanarak planı olumsuz soruyla teyit ederken 'Isn't + özne + going to + V1?' ('isn't your brother going to swim?') yapısı kullanılır.",
+    "expEN": "Use 'Isn't + subject + going to + V1?' ('isn't your brother going to swim?') to confirm a prior plan supported by visible preparation.",
+    "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Plan ve Niyet Who Sorusu (Intention Wh-)",
+    "tr": "İki fincan; bugün kiminle buluşacaksın?",
+    "ua": "Дві ча́шки; з ким ти сього́дні зустрі́нешся?",
+    "uaPron": "dvi ÇAŞkı; z kım tı syoHODni zusTRİneşsya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Two cups; who will you meet right now?",
+        "pron": "tuu kaps; huu vil yuu miit rayt nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "İki fincanın hazırlanmış olması mevcut bir buluşma planını gösterir; anlık karar bildiren 'will' yerine 'are you going to' kullanılır."
+      },
+      {
+        "en": "Two cups; who are you going meet today?",
+        "pron": "tuu kaps; huu aar yuu GOUing miit tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('meet') önce 'to' edatı mutlaka yer almalıdır."
+      },
+      {
+        "en": "Two cups; who do you meet every morning?",
+        "pron": "tuu kaps; huu duu yuu miit EVri MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('who do you meet') genel rutini sorar; iki fincan hazırlığına bakarak kiminle buluşulacağını sormak için 'are you going to meet' gerekir."
+      },
+      {
+        "en": "Two cups; who you going to meet today?",
+        "pron": "tuu kaps; huu yuu GOUing tu miit tıDEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'are' yardımcı fiili ('who are you going to meet') eksik bırakılmıştır."
+      },
+      {
+        "en": "Two cups; who are you going to meet?",
+        "pron": "tuu kaps; huu aar yuu GOUing tu miit",
+        "tag": "going to (Niyet / Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Hazırlanan iki fincana bakarak karşı tarafın planladığı misafiri sorarken 'Who + are + özne + going to + V1?' ('who are you going to meet?') kalıbı kullanılır.",
+    "expEN": "Use 'Who + are + subject + going to + V1?' ('who are you going to meet?') when asking about a planned guest supported by visible clues.",
+    "expUA": "Коли ми питаємо про запланованого гостя за двома чашками, вживається 'Who + are + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Önceden Verilmiş Karar (Prior Plan)",
+    "tr": "Uçak bileti aldık; yarın Londra'ya uçacağız.",
+    "ua": "Ми купи́ли авіаквитки́; за́втра полетимо́ до Ло́ндона.",
+    "uaPron": "mı kuPIlı aviakvıtKI; ZAVtra poletıMO do LONdona",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We bought flight tickets; we're going to fly.",
+        "pron": "vii boot flayt Tİkıts; viır GOUing tu flay",
+        "tag": "going to (Önceden Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We bought flight tickets; we will fly tomorrow.",
+        "pron": "vii boot flayt Tİkıts; vii vil flay tıMOrou",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Uçak biletleri önceden alındığı için uçuş kararı önceden verilmiştir; anlık kararları anlatan 'will' yerine 'going to' kullanılır."
+      },
+      {
+        "en": "We bought flight tickets; we're going fly tomorrow.",
+        "pron": "vii boot flayt Tİkıts; viır GOUing flay tıMOrou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' yapısından sonra ana fiilden ('fly') önce 'to' edatı mutlaka yer almalıdır."
+      },
+      {
+        "en": "We bought flight tickets; we going to fly.",
+        "pron": "vii boot flayt Tİkıts; vii GOUing tu flay",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'we' öznesinden sonra yardımcı fiil 'are' ('we are going to') eksik bırakılmıştır."
+      },
+      {
+        "en": "We bought flight tickets; we fly every summer.",
+        "pron": "vii boot flayt Tİkıts; vii flay EVri SAmır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('fly') düzenli alışkanlığı anlatır; bileti önceden alınan gelecek planı için 'going to fly' gerekir."
+      }
+    ],
+    "expTR": "Uçak biletlerinin önceden alınmış olması uçuş niyetinin önceden planlandığını gösterir; önceden verilmiş kararlarda 'be going to + V1' ('we're going to fly') kullanılır.",
+    "expEN": "Buying flight tickets beforehand shows a prior plan; use 'be going to + V1' ('we're going to fly') for planned intentions.",
+    "expUA": "Купівля авіаквитків заздалегідь свідчить про попередній намір; для запланованих дій вживається 'be going to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
+    "tr": "Kilitli kapı; bu mağaza şimdi açılmayacak.",
+    "ua": "Зачи́нені две́рі; цей магази́н за́раз не відчи́ниться.",
+    "uaPron": "zaÇIneni DVEri; tsey mahaZIN ZAraz ne vidÇInıtsya",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Locked door; this shop won't open right now.",
+        "pron": "lakt door; dis şap vount OUpın rayt nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kapının kilitli olması şu an gözle görülen fiziksel bir kanıttır; kişisel tahmin bildiren 'won't' yerine 'isn't going to' kullanılır."
+      },
+      {
+        "en": "Locked door; this shop isn't going to open.",
+        "pron": "lakt door; dis şap İzınt GOUing tu OUpın",
+        "tag": "going to (Görsel Kanıt)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Locked door; this shop isn't going open now.",
+        "pron": "lakt door; dis şap İzınt GOUing OUpın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('open') önce 'to' edatı eksik bırakılmıştır."
+      },
+      {
+        "en": "Locked door; this shop doesn't open right now.",
+        "pron": "lakt door; dis şap DAzınt OUpın rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't open') genel çalışma düzenini anlatır; kilitli kapı kanıtına dayalı anlık öngörü için 'isn't going to open' gerekir."
+      },
+      {
+        "en": "Locked door; this shop not going to open.",
+        "pron": "lakt door; dis şap nat GOUing tu OUpın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'this shop' öznesinden sonra 'is not / isn't' yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Kapının kilitli olması şu an gözle görülen somut bir kanıttır; mevcut kanıta dayalı olumsuz öngörülerde 'isn't going to + V1' ('isn't going to open') kullanılır.",
+    "expEN": "The locked door is visible evidence right now; use 'isn't going to + V1' ('isn't going to open') for negative predictions based on present clues.",
+    "expUA": "Зачинені двері є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
+    "tr": "Elinde boş bardak var; şimdi su mu içeceksin?",
+    "ua": "Поро́жня скля́нка; ти за́раз пи́тимеш холо́дну во́ду?",
+    "uaPron": "poROJnya SKLYANka; tı ZAraz PItımeş hoLODnu VOdu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Empty glass; will you drink water right now?",
+        "pron": "EMPti gles; vil yuu dringk VOtır rayt nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Eldeki boş bardak mevcut bir niyeti gösterir; rica bildiren 'Will you...?' yerine 'Are you going to...?' kullanılır."
+      },
+      {
+        "en": "Empty glass; are you going drink water now?",
+        "pron": "EMPti gles; aar yuu GOUing dringk VOtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are you going' yapısından sonra ana fiilden ('drink') önce 'to' edatı mutlaka gelmelidir."
+      },
+      {
+        "en": "Empty glass; are you going to drink water?",
+        "pron": "EMPti gles; aar yuu GOUing tu dringk VOtır",
+        "tag": "going to (Niyet / Kanıt)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Empty glass; do you drink water every hour?",
+        "pron": "EMPti gles; duu yuu dringk VOtır EVri AUır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('do you drink') genel alışkanlığı sorar; eldeki bardağa bakarak mevcut niyeti sorarken 'are you going to drink' gerekir."
+      },
+      {
+        "en": "Empty glass; you are going to drink water?",
+        "pron": "EMPti gles; yuu aar GOUing tu dringk VOtır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce yer almalıdır."
+      }
+    ],
+    "expTR": "Karşımızdaki kişinin elindeki boş bardağa bakarak mevcut niyetini sorarken 'Are + özne + going to + V1?' ('are you going to drink?') kalıbı kullanılır.",
+    "expEN": "Use 'Are + subject + going to + V1?' ('are you going to drink?') when asking about someone's intention based on visible clues.",
+    "expUA": "Коли ми питаємо про намір людини за порожньою склянкою, вживається 'Are + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
+    "tr": "Pijamalarını giydi; kız kardeşin bugün erken uyumayacak mı?",
+    "ua": "Те́пла піжа́ма; хіба́ сестра́ не спа́тиме сього́дні?",
+    "uaPron": "TEpla piJAma; hiBA sesTRA ne SPAtıme syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Warm pajamas; won't your sister sleep inside today?",
+        "pron": "voorm pıCAAmız; vount yor SİStır sliip inSAYD tıDEY",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Pijamaların giyilmiş olması mevcut bir hazırlığı ve kanıtı gösterir; 'won't' yerine 'isn't ... going to' kullanılır."
+      },
+      {
+        "en": "Warm pajamas; isn't your sister going sleep today?",
+        "pron": "voorm pıCAAmız; İzınt yor SİStır GOUing sliip tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('sleep') önce 'to' edatı eksik bırakılmıştır."
+      },
+      {
+        "en": "Warm pajamas; doesn't your sister sleep inside daily?",
+        "pron": "voorm pıCAAmız; DAzınt yor SİStır sliip inSAYD DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... sleep') genel alışkanlığı sorar; bugünkü uyuma planını doğrulamak için 'isn't ... going to' gerekir."
+      },
+      {
+        "en": "Warm pajamas; isn't your sister going to sleep?",
+        "pron": "voorm pıCAAmız; İzınt yor SİStır GOUing tu sliip",
+        "tag": "going to (Önceden Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Warm pajamas; your sister isn't going to sleep?",
+        "pron": "voorm pıCAAmız; yor SİStır İzınt GOUing tu sliip",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'isn't' yardımcı fiili özneden ('your sister') önce gelmelidir."
+      }
+    ],
+    "expTR": "Pijamaların giyilmiş olmasına dayanarak planı olumsuz soruyla teyit ederken 'Isn't + özne + going to + V1?' ('isn't your sister going to sleep?') yapısı kullanılır.",
+    "expEN": "Use 'Isn't + subject + going to + V1?' ('isn't your sister going to sleep?') to confirm a prior plan supported by visible preparation.",
+    "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Plan ve Niyet Where Sorusu (Intention Wh-)",
+    "tr": "Yeni çiçeğin var; onu evde nereye koyacaksın?",
+    "ua": "Нова́ кві́тка; куди́ ти поста́виш її́ вдо́ма?",
+    "uaPron": "noVA KVİTka; kuDI tı poSTAvış yiYİ VDOma",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "New flower; where will you put it today?",
+        "pron": "nyuu FLAUır; veer vil yuu put it tıDEY",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yeni çiçeğin alınmış olması mevcut bir yerleştirme planını gösterir; anlık karar bildiren 'will' yerine 'are you going to' kullanılır."
+      },
+      {
+        "en": "New flower; where are you going put it?",
+        "pron": "nyuu FLAUır; veer aar yuu GOUing put it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('put') önce 'to' edatı mutlaka yer almalıdır."
+      },
+      {
+        "en": "New flower; where do you put new plants?",
+        "pron": "nyuu FLAUır; veer duu yuu put nyuu plents",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('where do you put') genel rutini sorar; yeni alınan çiçeğin nereye konacağını sormak için 'are you going to put' gerekir."
+      },
+      {
+        "en": "New flower; where you going to put it?",
+        "pron": "nyuu FLAUır; veer yuu GOUing tu put it",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'are' yardımcı fiili ('where are you going to put') eksik bırakılmıştır."
+      },
+      {
+        "en": "New flower; where are you going to put?",
+        "pron": "nyuu FLAUır; veer aar yuu GOUing tu put",
+        "tag": "going to (Niyet / Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Yeni alınan çiçeğe bakarak karşı tarafın planladığı yeri sorarken 'Where + are + özne + going to + V1?' ('where are you going to put?') kalıbı kullanılır.",
+    "expEN": "Use 'Where + are + subject + going to + V1?' ('where are you going to put?') when asking about a planned spot for a new flower.",
+    "expUA": "Коли ми питаємо про заплановане місце для нової квітки, вживається 'Where + are + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Önceden Verilmiş Karar (Prior Plan)",
+    "tr": "Pazardan taze balık aldık; akşam balık pişireceğiz.",
+    "ua": "Ми купи́ли сві́жу ри́бу; вве́чері посма́жимо ри́бу.",
+    "uaPron": "mı kuPIlı SVİju RIbu; VVEçeri poSMAjımo RIbu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We bought fish; we're going to cook fish.",
+        "pron": "vii boot fiş; viır GOUing tu kuk fiş",
+        "tag": "going to (Önceden Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We bought fish; we will cook fresh fish.",
+        "pron": "vii boot fiş; vii vil kuk freş fiş",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Balık önceden alındığı için pişirme kararı önceden verilmiştir; anlık kararları anlatan 'will' yerine 'going to' kullanılır."
+      },
+      {
+        "en": "We bought fish; we're going cook fresh fish.",
+        "pron": "vii boot fiş; viır GOUing kuk freş fiş",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' yapısından sonra ana fiilden ('cook') önce 'to' edatı mutlaka yer almalıdır."
+      },
+      {
+        "en": "We bought fish; we going to cook fish.",
+        "pron": "vii boot fiş; vii GOUing tu kuk fiş",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'we' öznesinden sonra yardımcı fiil 'are' ('we are going to') eksik bırakılmıştır."
+      },
+      {
+        "en": "We bought fish; we cook fish every Friday.",
+        "pron": "vii boot fiş; vii kuk fiş EVri FRAYdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('cook') düzenli alışkanlığı anlatır; malzemesi önceden alınan gelecek planı için 'going to cook' gerekir."
+      }
+    ],
+    "expTR": "Balığın önceden alınmış olması pişirme niyetinin önceden planlandığını gösterir; önceden verilmiş kararlarda 'be going to + V1' ('we're going to cook') kullanılır.",
+    "expEN": "Buying the fish beforehand shows a prior plan; use 'be going to + V1' ('we're going to cook') for planned intentions.",
+    "expUA": "Купівля риби заздалегідь свідчить про попередній намір; для запланованих дій вживається 'be going to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
+    "tr": "Kuru bulutlar; bugün şehirde kar yağmayacak.",
+    "ua": "Сухі́ хма́ри; сього́дні в мі́сті не сніжи́тиме.",
+    "uaPron": "suHİ HMArı; syoHODni v MİSti ne sniJItıme",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Dry clouds; it won't snow in town today.",
+        "pron": "dray klaudz; it vount snou in taun tıDEY",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kuru bulutların görünmesi şu an gözle görülen fiziksel bir kanıttır; kişisel tahmin bildiren 'won't' yerine 'isn't going to' kullanılır."
+      },
+      {
+        "en": "Dry clouds; it isn't going to snow today.",
+        "pron": "dray klaudz; it İzınt GOUing tu snou tıDEY",
+        "tag": "going to (Görsel Kanıt)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Dry clouds; it isn't going snow in town.",
+        "pron": "dray klaudz; it İzınt GOUing snou in taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('snow') önce 'to' edatı eksik bırakılmıştır."
+      },
+      {
+        "en": "Dry clouds; it doesn't snow in town today.",
+        "pron": "dray klaudz; it DAzınt snou in taun tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't snow') genel doğa olayını anlatır; kuru bulut kanıtına dayalı bugünkü öngörü için 'isn't going to snow' gerekir."
+      },
+      {
+        "en": "Dry clouds; it not going to snow today.",
+        "pron": "dray klaudz; it nat GOUing tu snou tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'it' öznesinden sonra 'is not / isn't' yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Kuru bulutların görünmesi şu an gözle görülen somut bir kanıttır; mevcut kanıta dayalı olumsuz öngörülerde 'isn't going to + V1' ('isn't going to snow') kullanılır.",
+    "expEN": "Dry clouds are visible evidence right now; use 'isn't going to + V1' ('isn't going to snow') for negative predictions based on present clues.",
+    "expUA": "Сухі хмари є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
+    "tr": "Büyük bıçak; şimdi ekmek mi keseceksin?",
+    "ua": "Вели́кий ніж; ти за́раз рі́затимеш сві́жий хліб?",
+    "uaPron": "veLIkıy nij; tı ZAraz Rİzatımeş SVİjıy hlib",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Big knife; will you slice bread right now?",
+        "pron": "big nayf; vil yuu slays bred rayt nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Eldeki büyük bıçak mevcut bir niyeti gösterir; rica bildiren 'Will you...?' yerine 'Are you going to...?' kullanılır."
+      },
+      {
+        "en": "Big knife; are you going slice bread now?",
+        "pron": "big nayf; aar yuu GOUing slays bred nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are you going' yapısından sonra ana fiilden ('slice') önce 'to' edatı mutlaka gelmelidir."
+      },
+      {
+        "en": "Big knife; are you going to slice bread?",
+        "pron": "big nayf; aar yuu GOUing tu slays bred",
+        "tag": "going to (Niyet / Kanıt)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Big knife; do you slice bread every morning?",
+        "pron": "big nayf; duu yuu slays bred EVri MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('do you slice') genel alışkanlığı sorar; eldeki bıçağa bakarak mevcut niyeti sorarken 'are you going to slice' gerekir."
+      },
+      {
+        "en": "Big knife; you are going to slice bread?",
+        "pron": "big nayf; yuu aar GOUing tu slays bred",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce yer almalıdır."
+      }
+    ],
+    "expTR": "Karşımızdaki kişinin elindeki büyük bıçağa bakarak mevcut niyetini sorarken 'Are + özne + going to + V1?' ('are you going to slice?') kalıbı kullanılır.",
+    "expEN": "Use 'Are + subject + going to + V1?' ('are you going to slice?') when asking about someone's intention based on visible clues.",
+    "expUA": "Коли ми питаємо про намір людини за наявним ножем, вживається 'Are + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
+    "tr": "Büyük şapka; annen bugün bahçede oturmayacak mı?",
+    "ua": "Вели́кий капелю́х; хіба́ ма́ма не сиді́тиме в садку́?",
+    "uaPron": "veLIkıy kapeLYUH; hiBA MAma ne sıDİtıme v sadKU",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Big hat; won't your mom sit outside today?",
+        "pron": "big het; vount yor mam sit autSAYD tıDEY",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Güneş şapkasının takılmış olması mevcut bir hazırlığı ve kanıtı gösterir; 'won't' yerine 'isn't ... going to' kullanılır."
+      },
+      {
+        "en": "Big hat; isn't your mom going sit today?",
+        "pron": "big het; İzınt yor mam GOUing sit tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('sit') önce 'to' edatı eksik bırakılmıştır."
+      },
+      {
+        "en": "Big hat; doesn't your mom sit outside daily?",
+        "pron": "big het; DAzınt yor mam sit autSAYD DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... sit') genel alışkanlığı sorar; bugünkü dışarıda oturma planını doğrulamak için 'isn't ... going to' gerekir."
+      },
+      {
+        "en": "Big hat; isn't your mom going to sit?",
+        "pron": "big het; İzınt yor mam GOUing tu sit",
+        "tag": "going to (Önceden Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Big hat; your mom isn't going to sit?",
+        "pron": "big het; yor mam İzınt GOUing tu sit",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'isn't' yardımcı fiili özneden ('your mom') önce gelmelidir."
+      }
+    ],
+    "expTR": "Büyük şapkanın takılmış olmasına dayanarak planı olumsuz soruyla teyit ederken 'Isn't + özne + going to + V1?' ('isn't your mom going to sit?') yapısı kullanılır.",
+    "expEN": "Use 'Isn't + subject + going to + V1?' ('isn't your mom going to sit?') to confirm a prior plan supported by visible preparation.",
+    "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "GOING_TO",
+    "category": "going to - Plan ve Niyet When Sorusu (Intention Wh-)",
+    "tr": "Yeni defter; onu ne zaman kullanacaksın?",
+    "ua": "Нови́й зо́шит; коли́ ти користува́тимешся ним?",
+    "uaPron": "noVIY ZOşit; koLI tı korıstuVAtımeşsya nım",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "New notebook; when will you use it soon?",
+        "pron": "nyuu NOUTbuk; ven vil yuu yuuz it suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yeni defterin alınmış olması mevcut bir kullanım planını gösterir; anlık karar bildiren 'will' yerine 'are you going to' kullanılır."
+      },
+      {
+        "en": "New notebook; when are you going use it?",
+        "pron": "nyuu NOUTbuk; ven aar yuu GOUing yuuz it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'going' sözcüğünden sonra ana fiilden ('use') önce 'to' edatı mutlaka yer almalıdır."
+      },
+      {
+        "en": "New notebook; when do you use notebooks daily?",
+        "pron": "nyuu NOUTbuk; ven duu yuu yuuz NOUTbuks DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('when do you use') genel rutini sorar; yeni alınan defterin ne zaman kullanılacağını sormak için 'are you going to use' gerekir."
+      },
+      {
+        "en": "New notebook; when you going to use it?",
+        "pron": "nyuu NOUTbuk; ven yuu GOUing tu yuuz it",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'are' yardımcı fiili ('when are you going to use') eksik bırakılmıştır."
+      },
+      {
+        "en": "New notebook; when are you going to use?",
+        "pron": "nyuu NOUTbuk; ven aar yuu GOUing tu yuuz",
+        "tag": "going to (Niyet / Plan)",
+        "tagClass": "kt-going",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Yeni alınan deftere bakarak karşı tarafın planladığı kullanım zamanını sorarken 'When + are + özne + going to + V1?' ('when are you going to use?') kalıbı kullanılır.",
+    "expEN": "Use 'When + are + subject + going to + V1?' ('when are you going to use?') when asking about a planned time to use a new notebook.",
+    "expUA": "Коли ми питаємо про запланований час використання нового зошита, вживається 'When + are + підмет + going to + V1?'."
+  },
 
 ];
