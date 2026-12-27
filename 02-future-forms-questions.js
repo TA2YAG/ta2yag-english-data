@@ -61445,5 +61445,495 @@ const FF_QUESTION_BANK = [
     "expEN": "Use 'What + are + subject + going to + V1?' ('what are you going to change?') when asking about a planned action supported by present clues.",
     "expUA": "Коли ми питаємо про заплановану дію за наявними ознаками на ліжку, вживається 'What + are + підмет + going to + V1?'."
   },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_CONT",
+    "category": "Present Continuous (Future) - Biletli Akvaryum Gezisi Düzenlemesi (Fixed Arrangement)",
+    "tr": "Deniz altı tüneli biletlerimizi dün internetten aldık ve saatimizi ayırttık; yarın öğleden sonra şehir akvaryumunu geziyoruz.",
+    "ua": "Ми купи́ли квитки́ до підво́дного туне́лю вчо́ра онла́йн і забронюва́ли час; за́втра пі́сля обі́ду ми відві́дуємо міськи́й аква́ріум.",
+    "uaPron": "mı kuPIlı kvıtKI do pidVODnoho tuNElyu VÇOra onLAYN i zabronyuVAli ças; ZAVtra PİSlya oBİdu mı vidVİduyemo misKIY akVArium",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We bought our underwater tunnel tickets online yesterday and reserved our time slot; we are visiting the city aquarium tomorrow afternoon.",
+        "pron": "vii boot aur AndırVOtır TAnıl Tİkıts onLAYN end riZÖRVD aur taym slat; vii aar Vİziting dı Sİti ıKVERiım tıMOrou eftırNUUN",
+        "tag": "Present Continuous (Biletli Plan)",
+        "tagClass": "kt-pres",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We bought our underwater tunnel tickets online yesterday and reserved our time slot; we will visit the city aquarium tomorrow afternoon.",
+        "pron": "vii boot aur AndırVOtır TAnıl Tİkıts onLAYN end riZÖRVD aur taym slat; vii vil Vİzit dı Sİti ıKVERiım tıMOrou eftırNUUN",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Biletler internetten alınıp giriş saati ayrıldığı için kesinleşmiş bir etkinlik düzenlemesi vardır; anlık karar bildiren 'will' yerine Present Continuous ('are visiting') kullanılır."
+      },
+      {
+        "en": "We bought our underwater tunnel tickets online yesterday and reserved our time slot; we are visit the city aquarium tomorrow afternoon.",
+        "pron": "vii boot aur AndırVOtır TAnıl Tİkıts onLAYN end riZÖRVD aur taym slat; vii aar Vİzit dı Sİti ıKVERiım tıMOrou eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Present Continuous yapısında 'are' yardımcı fiilinden sonra ana fiil yalın halde değil '-ing' ekiyle ('visiting') kullanılır."
+      },
+      {
+        "en": "We bought our underwater tunnel tickets online yesterday and reserved our time slot; we visiting the city aquarium tomorrow afternoon.",
+        "pron": "vii boot aur AndırVOtır TAnıl Tİkıts onLAYN end riZÖRVD aur taym slat; vii Vİziting dı Sİti ıKVERiım tıMOrou eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'we' öznesinden sonra yardımcı fiil 'are' ('we are visiting') eksik bırakılmıştır."
+      },
+      {
+        "en": "We bought our underwater tunnel tickets online yesterday and reserved our time slot; we visited the city aquarium tomorrow afternoon.",
+        "pron": "vii boot aur AndırVOtır TAnıl Tİkıts onLAYN end riZÖRVD aur taym slat; vii Vİzıtıd dı Sİti ıKVERiım tıMOrou eftırNUUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tomorrow afternoon' (yarın öğleden sonra) gelecek zaman bildirdiği için geçmiş zaman fiili ('visited') kullanılamaz."
+      }
+    ],
+    "expTR": "Biletlerin internetten alınmış ve saatin ayrılmış olması kesinleşmiş gelecek düzenlemelerini gösterir; bu bağlamda Present Continuous ('we are visiting') kullanılır.",
+    "expEN": "Buying the tickets online and reserving a time slot shows a fixed future arrangement; use the Present Continuous ('we are visiting') in this context.",
+    "expUA": "Купівля квитків онлайн і бронювання часу свідчать про чітку домовленість на майбутнє; у такому контексті вживається Present Continuous ('we are visiting')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_CONT",
+    "category": "Present Continuous (Future) - Olumsuz Tiyatro ve Etkinlik Düzenlemesi (Negative Arrangement)",
+    "tr": "Tiyatro gişesi az önce mesaj gönderdi ve akşam gösterisini iptal etti; teyzem bu cuma akşamı müzikal izlemeyecek.",
+    "ua": "Театра́льна ка́са що́йно надісла́ла повідо́млення і скасува́ла вечі́рню виста́ву; моя́ ті́тка не диви́тиметься мю́зикл цієї́ п'я́тниці вве́чері.",
+    "uaPron": "teatRALna KAsa ŞÇOYno nadısLAla poviDOMlennya i skasuVAla veÇİRnyu vıSTAvu; moYA TİTka ne dıVItımetsya MYUzıkl tsiYEyi P'YATnıtsi VVEçeri",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The theater box office just sent a message and canceled the evening show; my aunt won't watch the musical this Friday evening.",
+        "pron": "dı Θİıtır baks Ofis cast sent ı MEsıc end KENsıld di İİVning şou; may ent vount vaç dı MYUUzıkıl dis FRAYdey İİVning",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tiyatro gişesinin mesaj atıp gösteriyi iptal etmesi kesinleşmiş program değişikliğini gösterir; anlık karar bildiren 'won't' yerine Present Continuous ('isn't watching') tercih edilir."
+      },
+      {
+        "en": "The theater box office just sent a message and canceled the evening show; my aunt isn't watching the musical this Friday evening.",
+        "pron": "dı Θİıtır baks Ofis cast sent ı MEsıc end KENsıld di İİVning şou; may ent İzınt VAçing dı MYUUzıkıl dis FRAYdey İİVning",
+        "tag": "Present Continuous (Kesin Takvim)",
+        "tagClass": "kt-pres",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The theater box office just sent a message and canceled the evening show; my aunt isn't watch the musical this Friday evening.",
+        "pron": "dı Θİıtır baks Ofis cast sent ı MEsıc end KENsıld di İİVning şou; may ent İzınt vaç dı MYUUzıkıl dis FRAYdey İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'isn't' yardımcı fiilinden sonra ana fiil yalın halde değil '-ing' ekiyle ('watching') kullanılmalıdır."
+      },
+      {
+        "en": "The theater box office just sent a message and canceled the evening show; my aunt doesn't watch the musical this Friday evening.",
+        "pron": "dı Θİıtır baks Ofis cast sent ı MEsıc end KENsıld di İİVning şou; may ent DAzınt vaç dı MYUUzıkıl dis FRAYdey İİVning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't watch') genel alışkanlıkları anlatır; iptal edilen bu cuma akşamki özel gösteri takvimi için 'isn't watching' gerekir."
+      },
+      {
+        "en": "The theater box office just sent a message and canceled the evening show; my aunt not watching the musical this Friday evening.",
+        "pron": "dı Θİıtır baks Ofis cast sent ı MEsıc end KENsıld di İİVning şou; may ent nat VAçing dı MYUUzıkıl dis FRAYdey İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'my aunt' öznesinden sonra 'is not / isn't' yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "İptal edilen bir gösteri takvimini bildirirken kesinleşmiş gelecek düzenlemeleri için olumsuz Present Continuous ('isn't watching') kullanılır.",
+    "expEN": "Use the negative Present Continuous ('isn't watching') when stating a canceled show on a personal schedule.",
+    "expUA": "Для повідомлення про скасовану виставу в особистому розкладі на майбутнє вживається заперечна форма Present Continuous ('isn't watching')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_CONT",
+    "category": "Present Continuous (Future) - Yüzme Havuzu Rezervasyonu Yes/No Sorusu (Arrangement Question)",
+    "tr": "Dün spor merkezinden kulvar ayırttın; yarın sabah saat sekizde antrenörünle yüzme antrenmanı yapacak mısın?",
+    "ua": "Ти забронюва́в дорі́жку в спорти́вному це́нтрі вчо́ра; ти трену́єшся з пла́вання зі свої́м тре́нером за́втра о восьмій ра́нку?",
+    "uaPron": "tı zabronyuVAV doRİJku v sporTIVnomu TSENtri VÇOra; tı treNUyeşsya z PLAvannya zi svoYİM TREnerom ZAVtra o VOSmiy RANku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "You booked a lane at the sports center yesterday; will you practice swimming with your coach at eight tomorrow morning?",
+        "pron": "yuu bukt ı leyn et dı spoorts SENtır YEStırdey; vil yuu PREKtis SVİming viΘ yor kouç et eyt tıMOrou MOORning",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Havuzda kulvar ayırtıldığı için karşılıklı ayarlanmış kesin bir antrenman düzenlemesi vardır; rica bildiren 'Will you...?' yerine Present Continuous ('Are you practicing...?') kullanılır."
+      },
+      {
+        "en": "You booked a lane at the sports center yesterday; are you practice swimming with your coach at eight tomorrow morning?",
+        "pron": "yuu bukt ı leyn et dı spoorts SENtır YEStırdey; aar yuu PREKtis SVİming viΘ yor kouç et eyt tıMOrou MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are you' soru yapısında ana fiil yalın halde ('practice') değil '-ing' ekiyle ('practicing') kullanılır."
+      },
+      {
+        "en": "You booked a lane at the sports center yesterday; are you practicing swimming with your coach at eight tomorrow morning?",
+        "pron": "yuu bukt ı leyn et dı spoorts SENtır YEStırdey; aar yuu PREKtising SVİming viΘ yor kouç et eyt tıMOrou MOORning",
+        "tag": "Present Continuous (Kesin Antrenman)",
+        "tagClass": "kt-pres",
+        "whyNotTR": ""
+      },
+      {
+        "en": "You booked a lane at the sports center yesterday; do you practice swimming with your coach at eight tomorrow morning?",
+        "pron": "yuu bukt ı leyn et dı spoorts SENtır YEStırdey; duu yuu PREKtis SVİming viΘ yor kouç et eyt tıMOrou MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('do you practice') düzenli alışkanlıkları sorar; yarın saat sekizdeki rezervasyonlu antrenmanı sormak için 'are you practicing' gerekir."
+      },
+      {
+        "en": "You booked a lane at the sports center yesterday; you are practicing swimming with your coach at eight tomorrow morning?",
+        "pron": "yuu bukt ı leyn et dı spoorts SENtır YEStırdey; yuu aar PREKtising SVİming viΘ yor kouç et eyt tıMOrou MOORning",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce yer almalıdır."
+      }
+    ],
+    "expTR": "Havuz kulvarı ayırtılmış kesinleşmiş bir antrenman düzenlemesini sorarken 'Are + özne + V-ing?' ('are you practicing?') yapısı kullanılır.",
+    "expEN": "Use 'Are + subject + V-ing?' ('are you practicing?') when asking about a swim session with a booked pool lane.",
+    "expUA": "Коли ми питаємо про тренування із заброньованою доріжкою в басейні, вживається 'Are + підмет + V-ing?' ('are you practicing?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_CONT",
+    "category": "Present Continuous (Future) - Olumsuz Ulaşım ve Tren Düzenlemesi Sorusu (Negative Arrangement Question)",
+    "tr": "Yataklı tren bileti cüzdanında duruyor; amcan yarın gece gece treniyle Ankara'ya gitmeyecek mi?",
+    "ua": "Квито́к на нічни́й по́їзд лежи́ть у йо́го гаманці́; хіба́ твій дя́дько не ї́де нічни́м по́їздом до Анкари́ за́втра вве́чері?",
+    "uaPron": "kvıTOK na niçNIY POyizd leJIT u yoHO hamanTSİ; hiBA tviy DYADko ne Yİde niçNIM POyizdom do ankaRI ZAVtra VVEçeri",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "His sleeper train ticket is in his wallet; won't your uncle travel to Ankara on the night train tomorrow night?",
+        "pron": "hiz SLİİpır treyn Tİkıt iz in hiz VAlıt; vount yor ANGkıl TREvıl tu ANGkıra on dı nayt treyn tıMOrou nayt",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tren bileti cüzdanında olduğu için kesinleşmiş bir yolculuk düzenlemesi vardır; 'won't' yerine Present Continuous ('isn't ... traveling') kullanılır."
+      },
+      {
+        "en": "His sleeper train ticket is in his wallet; isn't your uncle travel to Ankara on the night train tomorrow night?",
+        "pron": "hiz SLİİpır treyn Tİkıt iz in hiz VAlıt; İzınt yor ANGkıl TREvıl tu ANGkıra on dı nayt treyn tıMOrou nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'isn't' yardımcı fiilinden sonra ana fiil yalın halde ('travel') değil '-ing' ekiyle ('traveling') kullanılmalıdır."
+      },
+      {
+        "en": "His sleeper train ticket is in his wallet; doesn't your uncle travel to Ankara on the night train tomorrow night?",
+        "pron": "hiz SLİİpır treyn Tİkıt iz in hiz VAlıt; DAzınt yor ANGkıl TREvıl tu ANGkıra on dı nayt treyn tıMOrou nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... travel') genel alışkanlıkları sorar; yarın geceki biletli tren yolculuğunu doğrulamak için 'isn't ... traveling' gerekir."
+      },
+      {
+        "en": "His sleeper train ticket is in his wallet; isn't your uncle traveling to Ankara on the night train tomorrow night?",
+        "pron": "hiz SLİİpır treyn Tİkıt iz in hiz VAlıt; İzınt yor ANGkıl TREvıling tu ANGkıra on dı nayt treyn tıMOrou nayt",
+        "tag": "Present Continuous (Biletli Plan)",
+        "tagClass": "kt-pres",
+        "whyNotTR": ""
+      },
+      {
+        "en": "His sleeper train ticket is in his wallet; your uncle isn't traveling to Ankara on the night train tomorrow night?",
+        "pron": "hiz SLİİpır treyn Tİkıt iz in hiz VAlıt; yor ANGkıl İzınt TREvıling tu ANGkıra on dı nayt treyn tıMOrou nayt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'isn't' yardımcı fiili özneden ('your uncle') önce gelmelidir."
+      }
+    ],
+    "expTR": "Bileti alınmış kesinleşmiş bir tren yolculuğunu olumsuz soruyla doğrularken 'Isn't + özne + V-ing?' ('isn't your uncle traveling?') yapısı kullanılır.",
+    "expEN": "Use 'Isn't + subject + V-ing?' ('isn't your uncle traveling?') to confirm a ticketed train journey in a negative question.",
+    "expUA": "Для уточнення запланованої подорожі поїздом із квитком в заперечному питанні вживається 'Isn't + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_CONT",
+    "category": "Present Continuous (Future) - Takvim Düzenlemesi Who Sorusu (Arrangement Wh-)",
+    "tr": "Bütün misafir listesini dün onayladınız; yarın öğleden sonra havaalanından büyükbabanı kim karşılıyor?",
+    "ua": "Ви затвердили весь спи́сок госте́й учо́ра; хто зустріча́є твого́ дідуся́ в аеропорту́ за́втра пі́сля обі́ду?",
+    "uaPron": "vı zatVERdılı ves SPIsok hoSTEY uÇOra; hto zustriÇAye tvoHO diduSYA v aeroporTU ZAVtra PİSlya oBİdu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "You confirmed the whole guest list yesterday; who will pick up your grandfather from the airport tomorrow afternoon?",
+        "pron": "yuu kınFÖRMD dı houl gest list YEStırdey; huu vil pik ap yor GRENDfadır from di EİRpoort tıMOrou eftırNUUN",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Program dün kesinleştirilip görev paylaşımı yapıldığı için kesinleşmiş bir karşılama düzenlemesi vardır; anlık karar bildiren 'will' yerine Present Continuous ('is picking up') kullanılır."
+      },
+      {
+        "en": "You confirmed the whole guest list yesterday; who is pick up your grandfather from the airport tomorrow afternoon?",
+        "pron": "yuu kınFÖRMD dı houl gest list YEStırdey; huu iz pik ap yor GRENDfadır from di EİRpoort tıMOrou eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'who is' soru yapısında ana fiil yalın halde ('pick') değil '-ing' ekiyle ('picking') kullanılmalıdır."
+      },
+      {
+        "en": "You confirmed the whole guest list yesterday; who picks up your grandfather from the airport tomorrow afternoon?",
+        "pron": "yuu kınFÖRMD dı houl gest list YEStırdey; huu piks ap yor GRENDfadır from di EİRpoort tıMOrou eftırNUUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('who picks up') düzenli rutinleri sorar; yarın öğleden sonraki kesinleşmiş karşılama görevini sormak için 'is picking up' gerekir."
+      },
+      {
+        "en": "You confirmed the whole guest list yesterday; who picking up your grandfather from the airport tomorrow afternoon?",
+        "pron": "yuu kınFÖRMD dı houl gest list YEStırdey; huu Pİking ap yor GRENDfadır from di EİRpoort tıMOrou eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'who' öznesinden sonra yardımcı fiil 'is' ('who is picking up') eksik bırakılmıştır."
+      },
+      {
+        "en": "You confirmed the whole guest list yesterday; who is picking up your grandfather from the airport tomorrow afternoon?",
+        "pron": "yuu kınFÖRMD dı houl gest list YEStırdey; huu iz Pİking ap yor GRENDfadır from di EİRpoort tıMOrou eftırNUUN",
+        "tag": "Present Continuous (Kesin Görev)",
+        "tagClass": "kt-pres",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Önceden kesinleştirilmiş bir havaalanı karşılama düzenlemesinde kimin görevli olduğunu sorarken 'Who + is + V-ing?' ('who is picking up?') yapısı kullanılır.",
+    "expEN": "Use 'Who + is + V-ing?' ('who is picking up?') when asking who is assigned to a confirmed airport pickup.",
+    "expUA": "Коли ми питаємо, хто саме зустрічає в аеропорту за затвердженим планом, вживається 'Who + is + V-ing?' ('who is picking up?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_CONT",
+    "category": "Present Continuous (Future) - Biletli Doğa Parkı ve Teleferik Düzenlemesi (Fixed Arrangement)",
+    "tr": "Teleferik biletlerimizi dün internetten aldık ve sabah seferini ayırttık; yarın sabah dağ zirvesine çıkıyoruz.",
+    "ua": "Ми купи́ли квитки́ на кана́тну доро́гу вчо́ра онла́йн і забронюва́ли ра́нковий рейс; за́втра вра́нці ми підніма́ємося на верши́ну гори́.",
+    "uaPron": "mı kuPIlı kvıtKI na kaNATnu doROhu VÇOra onLAYN i zabronyuVAli RANkovıy reys; ZAVtra VRANtsi mı pidniMAyemosya na verŞInu hoRI",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We bought our cable car tickets online yesterday and reserved the morning ride; we are going up to the mountain peak tomorrow morning.",
+        "pron": "vii boot aur KEYbıl kaar Tİkıts onLAYN end riZÖRVD dı MOORning rayd; vii aar GOUing ap tu dı MAUNtın piik tıMOrou MOORning",
+        "tag": "Present Continuous (Biletli Plan)",
+        "tagClass": "kt-pres",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We bought our cable car tickets online yesterday and reserved the morning ride; we will go up to the mountain peak tomorrow morning.",
+        "pron": "vii boot aur KEYbıl kaar Tİkıts onLAYN end riZÖRVD dı MOORning rayd; vii vil gou ap tu dı MAUNtın piik tıMOrou MOORning",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Teleferik biletleri alınıp sabah seferi ayrıldığı için kesinleşmiş bir gezi düzenlemesi vardır; anlık karar bildiren 'will' yerine Present Continuous ('are going up') kullanılır."
+      },
+      {
+        "en": "We bought our cable car tickets online yesterday and reserved the morning ride; we are go up to the mountain peak tomorrow morning.",
+        "pron": "vii boot aur KEYbıl kaar Tİkıts onLAYN end riZÖRVD dı MOORning rayd; vii aar gou ap tu dı MAUNtın piik tıMOrou MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Present Continuous yapısında 'are' yardımcı fiilinden sonra ana fiil yalın halde değil '-ing' ekiyle ('going') kullanılır."
+      },
+      {
+        "en": "We bought our cable car tickets online yesterday and reserved the morning ride; we going up to the mountain peak tomorrow morning.",
+        "pron": "vii boot aur KEYbıl kaar Tİkıts onLAYN end riZÖRVD dı MOORning rayd; vii GOUing ap tu dı MAUNtın piik tıMOrou MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'we' öznesinden sonra yardımcı fiil 'are' ('we are going up') eksik bırakılmıştır."
+      },
+      {
+        "en": "We bought our cable car tickets online yesterday and reserved the morning ride; we went up to the mountain peak tomorrow morning.",
+        "pron": "vii boot aur KEYbıl kaar Tİkıts onLAYN end riZÖRVD dı MOORning rayd; vii vent ap tu dı MAUNtın piik tıMOrou MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tomorrow morning' (yarın sabah) gelecek zaman bildirdiği için geçmiş zaman fiili ('went') kullanılamaz."
+      }
+    ],
+    "expTR": "Teleferik biletlerinin internetten alınmış ve sabah seferinin ayrılmış olması kesinleşmiş gelecek düzenlemelerini gösterir; bu bağlamda Present Continuous ('we are going up') kullanılır.",
+    "expEN": "Buying the cable car tickets online and reserving the morning ride shows a fixed future arrangement; use the Present Continuous ('we are going up') in this context.",
+    "expUA": "Купівля квитків онлайн і бронювання ранкового рейсу свідчать про чітку домовленість на майбутнє; у такому контексті вживається Present Continuous ('we are going up')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_CONT",
+    "category": "Present Continuous (Future) - Olumsuz Müze ve Sergi Düzenlemesi (Negative Arrangement)",
+    "tr": "Müze yönetimi az önce duyuru yayınladı ve gece turunu iptal etti; rehberimiz bu cumartesi akşamı ziyaretçilere sarayı gezdirmeyecek.",
+    "ua": "Адміністра́ція музе́ю що́йно опублікува́ла оголо́шення і скасува́ла нічну́ екску́рсію; наш гід не проводи́тиме екску́рсію пала́цом для відві́дувачів цієї́ субо́ти вве́чері.",
+    "uaPron": "adminiSTRAtsiya muZEyu ŞÇOYno opublikuVAla ohoLOşennya i skasuVAla niçNU ekSKURsiyu; naş hid ne provoDItıme ekSKURsiyu paLAtsom dlya vidVİduvaçiv tsiYEyi suBOtı VVEçeri",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The museum management just posted an announcement and canceled the night tour; our guide won't show visitors around the palace this Saturday evening.",
+        "pron": "dı myuuZİım MEnıcmınt cast POUstıd en ıNAUNSmınt end KENsıld dı nayt tuur; aur gayd vount şou Vİzıtırz ıRAUND dı PElıs dis SEtırdey İİVning",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Müze yönetiminin gece turunu iptal etmesi kesinleşmiş program değişikliğini gösterir; anlık karar bildiren 'won't' yerine Present Continuous ('isn't showing') tercih edilir."
+      },
+      {
+        "en": "The museum management just posted an announcement and canceled the night tour; our guide isn't showing visitors around the palace this Saturday evening.",
+        "pron": "dı myuuZİım MEnıcmınt cast POUstıd en ıNAUNSmınt end KENsıld dı nayt tuur; aur gayd İzınt ŞOUing Vİzıtırz ıRAUND dı PElıs dis SEtırdey İİVning",
+        "tag": "Present Continuous (Kesin Takvim)",
+        "tagClass": "kt-pres",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The museum management just posted an announcement and canceled the night tour; our guide isn't show visitors around the palace this Saturday evening.",
+        "pron": "dı myuuZİım MEnıcmınt cast POUstıd en ıNAUNSmınt end KENsıld dı nayt tuur; aur gayd İzınt şou Vİzıtırz ıRAUND dı PElıs dis SEtırdey İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'isn't' yardımcı fiilinden sonra ana fiil yalın halde değil '-ing' ekiyle ('showing') kullanılmalıdır."
+      },
+      {
+        "en": "The museum management just posted an announcement and canceled the night tour; our guide doesn't show visitors around the palace this Saturday evening.",
+        "pron": "dı myuuZİım MEnıcmınt cast POUstıd en ıNAUNSmınt end KENsıld dı nayt tuur; aur gayd DAzınt şou Vİzıtırz ıRAUND dı PElıs dis SEtırdey İİVning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't show') genel rutinleri anlatır; iptal edilen bu cumartesi akşamki özel gece turu takvimi için 'isn't showing' gerekir."
+      },
+      {
+        "en": "The museum management just posted an announcement and canceled the night tour; our guide not showing visitors around the palace this Saturday evening.",
+        "pron": "dı myuuZİım MEnıcmınt cast POUstıd en ıNAUNSmınt end KENsıld dı nayt tuur; aur gayd nat ŞOUing Vİzıtırz ıRAUND dı PElıs dis SEtırdey İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'our guide' öznesinden sonra 'is not / isn't' yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "İptal edilen bir rehberli tur takvimini bildirirken kesinleşmiş gelecek düzenlemeleri için olumsuz Present Continuous ('isn't showing') kullanılır.",
+    "expEN": "Use the negative Present Continuous ('isn't showing') when stating a canceled guided tour on a schedule.",
+    "expUA": "Для повідомлення про скасовану екскурсію в розкладі на майбутнє вживається заперечна форма Present Continuous ('isn't showing')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_CONT",
+    "category": "Present Continuous (Future) - Tekne Turu Rezervasyonu Yes/No Sorusu (Arrangement Question)",
+    "tr": "Dün limandan tekne bileti ayırttınız; yarın öğleden sonra saat üçte körfezde yelkenli turuna katılacak mısın?",
+    "ua": "Ви забронюва́ли квитки́ на чо́вен у порту́ вчо́ра; ти вируша́єш на прогу́лянку під вітри́лами в зато́ці за́втра о тре́тій дня?",
+    "uaPron": "vı zabronyuVAli kvıtKI na ÇOven u porTU VÇOra; tı vıruŞAyeş na proHUlyanku pid viTRIlamı v zaTOtsi ZAVtra o TREtiy dnya",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "You reserved boat tickets at the harbor yesterday; will you take a sailing tour in the bay at three tomorrow afternoon?",
+        "pron": "yuu riZÖRVD bout Tİkıts et dı HAARbır YEStırdey; vil yuu teyk ı SEYling tuur in dı bey et Θrii tıMOrou eftırNUUN",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Limandan tekne bileti ayırtıldığı için karşılıklı ayarlanmış kesin bir tur düzenlemesi vardır; rica bildiren 'Will you...?' yerine Present Continuous ('Are you taking...?') kullanılır."
+      },
+      {
+        "en": "You reserved boat tickets at the harbor yesterday; are you take a sailing tour in the bay at three tomorrow afternoon?",
+        "pron": "yuu riZÖRVD bout Tİkıts et dı HAARbır YEStırdey; aar yuu teyk ı SEYling tuur in dı bey et Θrii tıMOrou eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are you' soru yapısında ana fiil yalın halde ('take') değil '-ing' ekiyle ('taking') kullanılır."
+      },
+      {
+        "en": "You reserved boat tickets at the harbor yesterday; are you taking a sailing tour in the bay at three tomorrow afternoon?",
+        "pron": "yuu riZÖRVD bout Tİkıts et dı HAARbır YEStırdey; aar yuu TEYking ı SEYling tuur in dı bey et Θrii tıMOrou eftırNUUN",
+        "tag": "Present Continuous (Biletli Tur)",
+        "tagClass": "kt-pres",
+        "whyNotTR": ""
+      },
+      {
+        "en": "You reserved boat tickets at the harbor yesterday; do you take a sailing tour in the bay at three tomorrow afternoon?",
+        "pron": "yuu riZÖRVD bout Tİkıts et dı HAARbır YEStırdey; duu yuu teyk ı SEYling tuur in dı bey et Θrii tıMOrou eftırNUUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('do you take') düzenli alışkanlıkları sorar; yarın saat üçteki rezervasyonlu tekne turunu sormak için 'are you taking' gerekir."
+      },
+      {
+        "en": "You reserved boat tickets at the harbor yesterday; you are taking a sailing tour in the bay at three tomorrow afternoon?",
+        "pron": "yuu riZÖRVD bout Tİkıts et dı HAARbır YEStırdey; yuu aar TEYking ı SEYling tuur in dı bey et Θrii tıMOrou eftırNUUN",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce yer almalıdır."
+      }
+    ],
+    "expTR": "Bileti ayırtılmış kesinleşmiş bir tekne turunu sorarken 'Are + özne + V-ing?' ('are you taking?') yapısı kullanılır.",
+    "expEN": "Use 'Are + subject + V-ing?' ('are you taking?') when asking about a future boat tour with reserved tickets.",
+    "expUA": "Коли ми питаємо про прогулянку на човні із заброньованими квитками, вживається 'Are + підмет + V-ing?' ('are you taking?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_CONT",
+    "category": "Present Continuous (Future) - Olumsuz Tiyatro ve Opera Düzenlemesi Sorusu (Negative Arrangement Question)",
+    "tr": "Opera biletleri masasının üzerinde duruyor; ablan bu pazar akşamı şehir operasındaki gösteriye gitmeyecek mi?",
+    "ua": "Квитки́ в о́перу лежа́ть на її́ столі́; хіба́ твоя́ ста́рша сестра́ не йде на виста́ву в міські́й о́пері цієї́ неді́лі вве́чері?",
+    "uaPron": "kvıtKI v Operu leJAT na yiYİ stoLİ; hiBA tvoYA STARşa sesTRA ne yde na vıSTAvu v misKİY Operi tsiYEyi neDİli VVEçeri",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "The opera tickets are on her desk; won't your older sister attend the show at the city opera house this Sunday evening?",
+        "pron": "di Apıra Tİkıts aar on hör desk; vount yor OULdır SİStır ıTEND dı şou et dı Sİti Apıra haus dis SANdey İİVning",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Opera biletleri alındığı için kesinleşmiş bir etkinlik düzenlemesi vardır; 'won't' yerine Present Continuous ('isn't ... attending') kullanılır."
+      },
+      {
+        "en": "The opera tickets are on her desk; isn't your older sister attend the show at the city opera house this Sunday evening?",
+        "pron": "di Apıra Tİkıts aar on hör desk; İzınt yor OULdır SİStır ıTEND dı şou et dı Sİti Apıra haus dis SANdey İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'isn't' yardımcı fiilinden sonra ana fiil yalın halde ('attend') değil '-ing' ekiyle ('attending') kullanılmalıdır."
+      },
+      {
+        "en": "The opera tickets are on her desk; doesn't your older sister attend the show at the city opera house this Sunday evening?",
+        "pron": "di Apıra Tİkıts aar on hör desk; DAzınt yor OULdır SİStır ıTEND dı şou et dı Sİti Apıra haus dis SANdey İİVning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... attend') genel alışkanlıkları sorar; bu pazar akşamki biletli opera gösterisini doğrulamak için 'isn't ... attending' gerekir."
+      },
+      {
+        "en": "The opera tickets are on her desk; isn't your older sister attending the show at the city opera house this Sunday evening?",
+        "pron": "di Apıra Tİkıts aar on hör desk; İzınt yor OULdır SİStır ıTENding dı şou et dı Sİti Apıra haus dis SANdey İİVning",
+        "tag": "Present Continuous (Biletli Plan)",
+        "tagClass": "kt-pres",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The opera tickets are on her desk; your older sister isn't attending the show at the city opera house this Sunday evening?",
+        "pron": "di Apıra Tİkıts aar on hör desk; yor OULdır SİStır İzınt ıTENding dı şou et dı Sİti Apıra haus dis SANdey İİVning",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'isn't' yardımcı fiili özneden ('your older sister') önce gelmelidir."
+      }
+    ],
+    "expTR": "Biletleri hazır olan kesinleşmiş bir opera gösterisini olumsuz soruyla doğrularken 'Isn't + özne + V-ing?' ('isn't your older sister attending?') yapısı kullanılır.",
+    "expEN": "Use 'Isn't + subject + V-ing?' ('isn't your older sister attending?') to confirm a ticketed opera show in a negative question.",
+    "expUA": "Для уточнення запланованої оперної вистави з квитками в заперечному питанні вживається 'Isn't + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "PRES_CONT",
+    "category": "Present Continuous (Future) - Takvim Düzenlemesi What Time Sorusu (Arrangement Wh-)",
+    "tr": "Fotoğraf stüdyosundan dün randevu aldınız; yarın sabah aile fotoğraflarını saat kaçta çektiriyorsunuz?",
+    "ua": "Ви записа́лися до фотосту́дії вчо́ра; о ко́трій годи́ні ви ро́бите сіме́йні фотогра́фії за́втра вра́нці?",
+    "uaPron": "vı zapıSAlısya do fotoSTUdiyi VÇOra; o KOtriy hoDİni vı RObıte siMEYni fotohRAfiyi ZAVtra VRANtsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "You booked an appointment at the photo studio yesterday; what time will you take the family photos tomorrow morning?",
+        "pron": "yuu bukt en ıPOYNTmınt et dı FOUtou STUUdiou YEStırdey; vat taym vil yuu teyk dı FEMıli FOUtouz tıMOrou MOORning",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fotoğraf stüdyosundan randevu dün alındığı için kesinleşmiş bir takvim düzenlemesi vardır; anlık karar veya tahmin bildiren 'will' yerine Present Continuous ('are you taking') kullanılır."
+      },
+      {
+        "en": "You booked an appointment at the photo studio yesterday; what time are you take the family photos tomorrow morning?",
+        "pron": "yuu bukt en ıPOYNTmınt et dı FOUtou STUUdiou YEStırdey; vat taym aar yuu teyk dı FEMıli FOUtouz tıMOrou MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are you' soru yapısında ana fiil yalın halde ('take') değil '-ing' ekiyle ('taking') kullanılmalıdır."
+      },
+      {
+        "en": "You booked an appointment at the photo studio yesterday; what time do you take the family photos tomorrow morning?",
+        "pron": "yuu bukt en ıPOYNTmınt et dı FOUtou STUUdiou YEStırdey; vat taym duu yuu teyk dı FEMıli FOUtouz tıMOrou MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('what time do you take') düzenli alışkanlıkları sorar; yarın sabahki kesin stüdyo randevusunun saatini sormak için 'are you taking' gerekir."
+      },
+      {
+        "en": "You booked an appointment at the photo studio yesterday; what time you are taking the family photos tomorrow morning?",
+        "pron": "yuu bukt en ıPOYNTmınt et dı FOUtou STUUdiou YEStırdey; vat taym yuu aar TEYking dı FEMıli FOUtouz tıMOrou MOORning",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'are' yardımcı fiili 'you' öznesinden önce ('what time are you taking') yer almalıdır."
+      },
+      {
+        "en": "You booked an appointment at the photo studio yesterday; what time are you taking the family photos tomorrow morning?",
+        "pron": "yuu bukt en ıPOYNTmınt et dı FOUtou STUUdiou YEStırdey; vat taym aar yuu TEYking dı FEMıli FOUtouz tıMOrou MOORning",
+        "tag": "Present Continuous (Kesin Randevu)",
+        "tagClass": "kt-pres",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Önceden alınmış bir fotoğraf stüdyosu randevusunun saatini sorarken 'What time + are + özne + V-ing?' ('what time are you taking?') yapısı kullanılır.",
+    "expEN": "Use 'What time + are + subject + V-ing?' ('what time are you taking?') when asking about a booked photo studio appointment.",
+    "expUA": "Коли ми питаємо про час підтвердженого запису у фотостудії, вживається 'What time + are + підмет + V-ing?' ('what time are you taking?')."
+  },
 
 ];
