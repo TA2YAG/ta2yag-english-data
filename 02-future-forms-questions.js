@@ -49,7 +49,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних рішень та пропозицій допомоги в момент мовлення вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Karar (Instant Decision)",
     "tr": "Menüdeki bu taze portakal suyu harika görünüyor; bir bardak sipariş edeceğim.",
@@ -147,7 +147,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для обіцянок і запевнень заперечна форма майбутнього часу утворюється за допомогою 'won't (will not) + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin Wh- Sorusu (Prediction Wh-)",
     "tr": "Sence maçtan sonra arkadaşlarımız nerede buluşacaklar?",
@@ -196,7 +196,7 @@ const FF_QUESTION_BANK = [
     "expUA": "З виразами особистої думки та прогнозу, як-от 'I think / Do you think', використовується 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin (Evidence-based Prediction)",
     "tr": "Gökyüzündeki şu kara bulutlara bak! Yakında yağmur yağacak.",
@@ -245,7 +245,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів, заснованих на видимих або наявних доказах, вживається 'am/is/are going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "GOING_TO",
     "category": "be going to - Önceden Düşünülmüş Niyet (Prior Intention)",
     "tr": "Kardeşim bu yaz İspanya'da yeni bir sahil kasabası keşfetmeyi planlıyor (keşfedecek).",
@@ -294,7 +294,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для намірів і цілей, вирішених до моменту мовлення, вживається 'be going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet (Negative Intention)",
     "tr": "Biz bu hafta sonu şehir dışına araba sürmeyeceğiz; evde dinleneceğiz.",
@@ -343,7 +343,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Заперечення з 'be going to' утворюється за допомогою 'am not / isn't / aren't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu (Intention Wh-)",
     "tr": "Arkadaşın spor salonundan sonra ne pişirecek?",
@@ -392,7 +392,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'be going to' будуються за схемою: 'Питальне слово + am/is/are + Підмет + going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Yolculuk Planı (Fixed Plan)",
     "tr": "Yarın sabah Ankara'ya ilk uçakla uçuyoruz; biletlerimiz hazır.",
@@ -539,7 +539,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для скасованих або чітко узгоджених заперечних планів на майбутнє вживається 'am not / isn't / aren't + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Misafir Planı (Fixed Arrangement)",
     "tr": "Kuzenim bu cuma akşamı havaalanından bizim eve geliyor.",
@@ -686,7 +686,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про офіційний розклад транспорту, використовуємо 'What time + does/do + підмет + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Olumsuz Resmi Program (Negative Schedule)",
     "tr": "Yarın müzedeki özel sergi saat ondan önce açılmıyor.",
@@ -784,7 +784,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запланованих за офіційним календарем подій (курсів, іспитів, концертів) вживається Present Simple (starts)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım ve 'Because' Bağlacı (Instant Offer)",
     "tr": "Bavulun çok ağır olduğu için taksi durağına kadar onu senin için ben taşıyacağım.",
@@ -833,7 +833,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних пропозицій допомоги в момент мовлення вживається 'will + V1' ('I will carry')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'So' Bağlacı (Evidence & Intention)",
     "tr": "Gökyüzünde kara bulutlar toplanıyor, bu yüzden yürüyüşten önce yanımıza şemsiye alacağız.",
@@ -882,7 +882,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після сполучника 'so' для наміру, заснованого на видимих доказах, вживається 'am/is/are going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'When' Bağlacı (Timetable)",
     "tr": "Sabah feribotu limandan saat sekizde kalktığında ilk durağa yarım saat içinde ulaşır.",
@@ -931,7 +931,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні розклади поромів, поїздів і автобусів передаються через Present Simple ('leaves ... arrives') зі сполучником 'when'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'Because' Bağlacı (Negative Intention)",
     "tr": "Yarın yağmur yağacağı için arkadaşlarımız açık hava spor sahasında futbol oynamayacaklar.",
@@ -980,7 +980,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для намірів, від яких вирішили відмовитися заздалегідь, у множині вживається 'aren't going to + V1' ('aren't going to play')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Uçak pistte durduğunda sence yolcular bagajlarını hangi kapıdan teslim alacaklar?",
@@ -1029,7 +1029,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення за допомогою 'do you think' після підрядного речення з 'when', вживається 'will + V1' ('will collect')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Yeni şehre vardığınızda otelinize yerleştikten sonra ilk olarak nereyi keşfedeceksiniz?",
@@ -1078,7 +1078,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про плани подорожі зі сполучником 'after', вживається схема 'Where + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın sabahki uçağa binmeden önce havaalanı kafesinde kiminle kahvaltı yapıyorsun?",
@@ -1127,7 +1127,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлені зустрічі чи сніданок перед рейсом зі сполучником 'before' вживається Present Continuous ('Who are you having ... with?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Önceden Düşünülmüş Niyet ve 'Because' Bağlacı (Prior Intention)",
     "tr": "Daniel düzenli yüzmeye başlamak istediği için bu hafta sonu yeni bir spor çantası satın alacak.",
@@ -1176,7 +1176,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь обдуманих особистих намірів, причина яких пояснюється через 'because', вживається 'is going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Pasaport kontrolünden geçtikten sonra yolcular uçak kapısının önünde sıraya giriyorlar.",
@@ -1225,7 +1225,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для чітко визначених етапів подорожі зі сполучником 'after' вживається Present Continuous ('are lining up')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'So' Bağlacı (Negative Intention)",
     "tr": "Güneş çok parlak ve sıcak, bu yüzden kız kardeşim şapkası olmadan sahilde yürümeyecek.",
@@ -1274,7 +1274,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для заперечного наміру на основі видимих умов в однині вживається 'isn't going to + V1' ('isn't going to walk')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Olumsuz Resmi Tarife ve 'Before' Bağlacı (Negative Timetable)",
     "tr": "Havaalanı servis otobüsü sabah saat beşten önce terminalden hareket etmiyor.",
@@ -1323,7 +1323,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечення офіційного розкладу шатлів чи автобусів в однині вживається 'doesn't + V1' ('doesn't leave')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'If' Bağlacı (Prediction Wh-)",
     "tr": "Şiddetli rüzgâr devam ederse sence uçuşumuz neden gecikecek?",
@@ -1372,7 +1372,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про прогноз на майбутнє за допомогою 'why do you think' у реченні з 'if', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Arkadaşların hafta sonu yeni şehri gezdiklerinde hangi müzeyi ziyaret edecekler?",
@@ -1421,7 +1421,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри під час екскурсії зі сполучником 'when', вживається схема 'Which museum + are + your friends + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'After' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın sabahki antrenmanı bitirdikten sonra antrenörünle nerede buluşuyorsun?",
@@ -1470,7 +1470,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлені зустрічі зі сполучником 'after' вживається Present Continuous ('Where are you meeting ...?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'When' Bağlacı (Timetable Wh-)",
     "tr": "Hızlı tren sahil istasyonuna vardığında peronda ne kadar süre bekliyor?",
@@ -1519,7 +1519,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість стоянки за офіційним розкладом поїздів зі сполучником 'when', вживається схема 'How long + does + підмет в однині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'When' Bağlacı (Instant Offer)",
     "tr": "Yol arkadaşın havaalanında biletini bulamadığında ona danışma masasında yardım edeceksin.",
@@ -1568,7 +1568,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для спонтанної пропозиції допомоги в несподіваній ситуації зі сполучником 'when' вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'Because' Bağlacı (Evidence-based Prediction)",
     "tr": "Kaldırım taşları tamamen ıslak ve kaygan olduğu için koşucular parkta düşecekler.",
@@ -1617,7 +1617,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів на основі видимих доказів, пояснених через 'because', вживається 'are going to + V1' ('are going to fall')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Olumsuz Plan ve 'Because' Bağlacı (Negative Arrangement)",
     "tr": "Yolcu uçağı teknik kontrol nedeniyle rötar yaptığı için şoförümüz bu akşam otele erken dönmüyor.",
@@ -1666,7 +1666,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених змін у розкладі на сьогоднішній вечір ('tonight') зі сполучником 'because' вживається 'isn't + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Konser bittikten sonra sence izleyiciler şehir merkezine nasıl dönecekler?",
@@ -1715,7 +1715,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення за допомогою 'how do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'Because' Bağlacı (Intention Wh-)",
     "tr": "Kardeşin maraton yarışına katılmak istediği için bu ay ne tür bir egzersiz yapacak?",
@@ -1764,7 +1764,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри на майбутнє, причина яких пояснюється через 'because', вживається 'What kind of ... + is + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'When' Bağlacı (Fixed Plan Wh-)",
     "tr": "Meslektaşların yarın akşam Roma'ya vardıklarında hangi otelde kalıyorlar?",
@@ -1813,7 +1813,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про заброньоване проживання в готелі зі сполучником 'when' вживається Present Continuous ('Which hotel are your colleagues staying at?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Gece uçuşu indikten sonra terminalden şehir merkezine giden ilk metro saat kaçta kalkıyor?",
@@ -1862,7 +1862,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відправлення першого потяга метро за розкладом зі сполучником 'after', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'So' Bağlacı (Instant Offer)",
     "tr": "Garson sıcak kahveyi masaya döktü, bu yüzden hemen temiz peçete getireceğim.",
@@ -1911,7 +1911,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для миттєвих рішень у момент мовлення як реакції на раптову ситуацію зі сполучником 'so' вживається 'will + V1' ('I will bring')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'Because' Bağlacı (Evidence-based Prediction)",
     "tr": "Mutfak fırınından yoğun duman çıktığı için şefin yeni keki yanacak.",
@@ -1960,7 +1960,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів на основі видимих доказів у теперішньому, пояснених через 'because', вживається 'is going to + V1' ('is going to burn')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'Before' Bağlacı (Fixed Arrangement)",
     "tr": "Akşam yemeği için deniz kenarındaki restorana gitmeden önce çiçekçiden taze çiçek alıyoruz.",
@@ -2009,7 +2009,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для чітких особистих планів, поєднаних сполучником 'before', вживається Present Continuous ('are picking up')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'After' Bağlacı (Timetable)",
     "tr": "Müzik festivali bittikten sonra son şehir içi otobüs meydandan gece on ikide kalkıyor.",
@@ -2058,7 +2058,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційний розклад відправлення автобусів передається через Present Simple ('ends ... departs') в обох частинах зі сполучником 'after'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Olumsuz Plan ve 'As' Bağlacı (Negative Arrangement)",
     "tr": "Şehir stadyumunda bakım çalışmaları yapıldığı için takımımız bu pazar orada antrenman yapmıyor.",
@@ -2107,7 +2107,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених скасувань тренувань на 'this Sunday' (цієї неділі) зі сполучником 'as' вживається 'isn't + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'So' Bağlacı (Intention Wh-)",
     "tr": "Mutfak dolapları çok eskidi, bu yüzden ebeveynlerin gelecek ay evi nasıl yenileyecekler?",
@@ -2156,7 +2156,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри ремонту зі сполучником 'so', вживається схема 'How + are + підмет у множині + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Because' Bağlacı (Fixed Plan Wh-)",
     "tr": "Müşterilerle önemli bir toplantısı olduğu için müdürümüz yarın sabah Berlin'e hangi uçakla uçuyor?",
@@ -2205,7 +2205,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про заброньовані авіарейси зі сполучником 'because' вживається Present Continuous ('which flight is our manager taking')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'Before' Bağlacı (Timetable Wh-)",
     "tr": "Kütüphane akşam saat sekizde kapanmadan önce bilgi masası saat kaçta hizmet vermeyi durduruyor?",
@@ -2254,7 +2254,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про години роботи сервісної стійки за розкладом зі сполучником 'before', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Karar ve 'If' Bağlacı (Instant Decision)",
     "tr": "Bilet gişesinde uzun bir sıra görürsek biletlerimizi telefonumuzdan çevrimiçi alacağız.",
@@ -2303,7 +2303,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для миттєвого рішення, викликаного умовою з 'if', вживається 'will + V1' ('we will buy')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Önceden Düşünülmüş Niyet ve 'Because' Bağlacı (Prior Intention)",
     "tr": "Gezi rehberi bu sakin sahil kasabasını önerdiği için arkadaşlarımız yazın orada kamp yapacaklar.",
@@ -2352,7 +2352,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь вирішених намірів літнього кемпінгу, пояснених через 'because', вживається 'are going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Uçağımız piste indikten sonra kuzenim bizi geliş terminalinde karşılıyor.",
@@ -2401,7 +2401,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених домовленостей про зустріч в аеропорту зі сполучником 'after' вживається Present Continuous ('is meeting')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'So' Bağlacı (Negative Intention)",
     "tr": "Spor çantasının fermuarı bozuk, bu yüzden atlet bu akşamki koşuya o çantayı götürmeyecek.",
@@ -2450,7 +2450,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для заперечного наміру, заснованого на наявному факті, в однині вживається 'isn't going to + V1' ('isn't going to take')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'Before' Bağlacı (Intention Wh-)",
     "tr": "Yarın sabah dağ yürüyüşüne başlamadan önce sırt çantana hangi malzemeleri koyacaksın?",
@@ -2499,7 +2499,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри підготовки перед походом зі сполучником 'before', вживається схема 'Which supplies + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'After' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın akşamki tiyatro oyunundan sonra arkadaşlarınla hangi kafede oturuyorsunuz?",
@@ -2548,7 +2548,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлені зустрічі в кафе після вистави зі сполучником 'after' вживається Present Continuous ('Which cafe are you sitting at?')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'Before' Bağlacı (Timetable Wh-)",
     "tr": "Akşam treni son durağa varmadan önce bilet kontrolü saat kaçta başlıyor?",
@@ -2597,7 +2597,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час перевірки квитків за офіційним розкладом поїзда зі сполучником 'before', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Niyet ve 'Because' Bağlacı (Evidence & Intention)",
     "tr": "Açık tenis kortu artık tamamen kuruduğu için Clara ve antrenörü antrenman seanslarına başlayacaklar.",
@@ -2646,7 +2646,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для намірів, викликаних видимими умовами в теперішньому, зі сполучником 'because' вживається 'are going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'When' Bağlacı (Timetable)",
     "tr": "Bölgesel tren sınır kasabasına vardığında pasaport kontrolü için on beş dakika duruyor.",
@@ -2695,7 +2695,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційний розклад поїздів і тривалість зупинок на кордоні передаються через Present Simple ('reaches ... stops') зі сполучником 'when'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'So' Bağlacı (Negative Intention)",
     "tr": "Yemek katındaki oturma alanı tamamen dolu, bu yüzden Emily öğle yemeğini orada yemeyecek.",
@@ -2744,7 +2744,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для заперечного наміру на основі наявних обставин в однині вживається 'isn't going to + V1' ('isn't going to eat')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'If' Bağlacı (Prediction Wh-)",
     "tr": "Akşam feribotu yoğun sis nedeniyle iptal edilirse sence yolcular anakaraya nasıl ulaşacaklar?",
@@ -2793,7 +2793,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'how do you think' у реченні з 'if', вживається 'will + V1' ('will reach')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonra Viyana uçuşuna binmeden önce ebeveynlerin hangi kapıdan ayrılıyorlar?",
@@ -2842,7 +2842,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про підтверджений виліт батьків зі сполучником 'before' вживається Present Continuous ('Which gate are your parents leaving from?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Tiyatro gösterisi bittikten sonra son havaalanı ekspres otobüsü merkez meydandan saat kaçta kalkıyor?",
@@ -2891,7 +2891,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відправлення останнього експрес-автобуса за розкладом зі сполучником 'after', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'When' Bağlacı (Instant Offer)",
     "tr": "Eski şehirde haritanı kaybettiğinde telefonumdan sana doğru yolu göstereceğim.",
@@ -2940,7 +2940,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для миттєвої пропозиції допомоги в ситуації зі сполучником 'when' вживається 'will + V1' ('I will show')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'So' Bağlacı (Evidence-based Prediction)",
     "tr": "Şu an trafik bayağı yoğun, bu yüzden havaalanı otobüsü terminale biraz geç varacak.",
@@ -2989,7 +2989,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для прогнозу на основі видимих заторів на дорозі в однині вживається 'is going to + V1' ('is going to arrive')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Müzik dersimiz bittikten sonra arkadaşlarımla meydandaki kafede birer kahve içiyoruz.",
@@ -3038,7 +3038,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовлених зустрічей із друзями зі сполучником 'after' вживається Present Continuous ('are grabbing')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Sıcak hava dalgası hafta sonu kıyıya ulaştığında sence turistler en çok hangi plaja gidecekler?",
@@ -3087,7 +3087,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which beach do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Sabah uçağı indikten sonra gümrük ve bagaj teslim bölümü kaç dakika içinde açılıyor?",
@@ -3136,7 +3136,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відкриття зони видачі багажу за розкладом аеропорту зі сполучником 'after', вживається схема 'In how many minutes + does + підмет в однині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'When' Bağlacı (Timetable)",
     "tr": "Sinema salonunda fragmanlar bittiğinde ana film tam saat dokuzda başlıyor.",
@@ -3185,7 +3185,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційний розклад кіносеансів передається через Present Simple ('finish ... starts') зі сполучником 'when'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Anlık Karar ve 'If' Bağlacı (Negative Instant Decision)",
     "tr": "Kiralık bisikletlerin lastikleri inikse onları almayacağız; sahil boyunca yürümeyi tercih edeceğiz.",
@@ -3234,7 +3234,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних миттєвих рішень, прийнятих на місці через умову з 'if', вживається 'won't + V1' ('won't take')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Yeni eczane mahallede açıldığında sence en çok hangi ürünleri satacak?",
@@ -3283,7 +3283,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which products do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'Before' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu kamp gezisine çıkmadan önce süpermarketten neler satın alacaksınız?",
@@ -3332,7 +3332,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри покупок перед поїздкою зі сполучником 'before', вживається схема 'What + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'After' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki yüzme yarışından sonra spor kulübü üyeleri nerede kutlama yapıyorlar?",
@@ -3381,7 +3381,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлене святкування після змагань зі сполучником 'after' вживається Present Continuous ('Where are ... celebrating?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'When' Bağlacı (Instant Offer)",
     "tr": "Yol arkadaşının telefon şarjı uçakta bittiğinde ona kendi taşınabilir şarj cihazını vereceksin.",
@@ -3430,7 +3430,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для спонтанної пропозиції допомоги в ситуації зі сполучником 'when' вживається 'will + V1' ('you will lend')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'So' Bağlacı (Negative Intention)",
     "tr": "Gece feribotu biletleri tamamen tükendi, bu yüzden yolcular bu akşam adaya geçmeyecekler.",
@@ -3479,7 +3479,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для заперечного наміру на основі наявних обставин у множині вживається 'aren't going to + V1' ('aren't going to cross')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Olumsuz Plan ve 'Because' Bağlacı (Negative Arrangement)",
     "tr": "Spor salonu eğitmeni yarın şehir dışındaki bir seminere katıldığı için sabah yoga dersi vermiyor.",
@@ -3528,7 +3528,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених скасувань занять на завтра зі сполучником 'because' вживається 'isn't + V-ing' ('isn't teaching')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Yeni sahil parkı gelecek ay açıldıktan sonra sence aileler hafta sonları orada ne yapacaklar?",
@@ -3577,7 +3577,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'what do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'When' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonra tren garına vardığınızda bagajlarınızı kime teslim ediyorsunuz?",
@@ -3626,7 +3626,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену передачу багажу на вокзалі зі сполучником 'when' вживається Present Continuous ('Who are you handing ... over to?')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'Before' Bağlacı (Timetable Wh-)",
     "tr": "Akşam feribotu limandan ayrılmadan önce araç yükleme rampası saat kaçta kapanıyor?",
@@ -3675,7 +3675,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття рампи за розкладом порома зі сполучником 'before', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Kitapçıdaki imza günü bittikten sonra arkadaşlarımızla köşedeki pastanede buluşuyoruz.",
@@ -3724,7 +3724,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовлених зустрічей із друзями зі сполучником 'after' вживається Present Continuous ('are meeting')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Akşam treni dağ kasabasından ayrılmadan önce istasyon kafesi tam saat yedide kapanıyor.",
@@ -3773,7 +3773,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційний графік закриття вокзального кафе передається через Present Simple ('departs ... closes') зі сполучником 'before'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Anlık Karar ve 'Because' Bağlacı (Negative Instant Decision)",
     "tr": "Müzik salonundaki ses sistemi bozuk olduğu için bugün prova yapmayacağız; yarın sabah tekrar deneyeceğiz.",
@@ -3822,7 +3822,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних спонтанних рішень, прийнятих на місці через проблему зі сполучником 'because', вживається 'won't + V1' ('won't rehearse')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Akşam yemeğini bitirdikten sonra misafirlerin bahçede ne tür bir oyun oynayacaklar?",
@@ -3871,7 +3871,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри вечірніх розваг зі сполучником 'after', вживається схема 'What kind of game + are + підмет у множині + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın akşamki konsere gitmeden önce sınıf arkadaşların hangi restoranda akşam yemeği yiyorlar?",
@@ -3920,7 +3920,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену вечерю перед концертом зі сполучником 'before' вживається Present Continuous ('Which restaurant are your classmates having dinner at?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'When' Bağlacı (Timetable Wh-)",
     "tr": "Sabah banliyö treni merkez gara vardığında peron kapıları saat kaçta açılıyor?",
@@ -3969,7 +3969,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відкриття виходів на платформу за розкладом у множині зі сполучником 'when', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'If' Bağlacı (Instant Offer)",
     "tr": "Eski şehir sokaklarında yolunu kaybedersen sana canlı konumumu hemen göndereceğim.",
@@ -4018,7 +4018,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для миттєвої пропозиції допомоги в несподіваній ситуації зі сполучником 'if' вживається 'will + V1' ('I will send')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'Because' Bağlacı (Evidence-based Prediction)",
     "tr": "Bilet kuyruğu terminal kapısının dışına kadar uzandığı için yolcular sabah feribotunu kaçıracaklar.",
@@ -4067,7 +4067,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів на основі видимих доказів у теперішньому, пояснених через 'because', вживається 'are going to + V1' ('are going to miss')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Sahil yolundaki sabah koşumuzu bitirdikten sonra arkadaşlarımızla liman kafesinde kahve içiyoruz.",
@@ -4116,7 +4116,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовлених зустрічей із друзями зі сполучником 'after' вживається Present Continuous ('are grabbing')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'Because' Bağlacı (Negative Intention)",
     "tr": "Sırt çantası oldukça ağır olduğu için Clara öğleden sonra eski kaleye yürümeyecek.",
@@ -4165,7 +4165,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних намірів щодо прогулянки, причина яких пояснюється через 'because', в однині вживається 'isn't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Yolcular pasaport kontrolünden geçtiğinde sence valizlerini hangi bagaj bandından teslim alacaklar?",
@@ -4214,7 +4214,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which baggage belt do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Yeni şehirdeki otelinize yerleştikten sonra akşam yemeği için nerede yerel lezzetler deneyeceksiniz?",
@@ -4263,7 +4263,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри скуштувати місцеву кухню зі сполучником 'after', вживається схема 'Where + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın sabahki hızlı trene binmeden önce istasyon kafesinde kiminle kahve içiyorsun?",
@@ -4312,7 +4312,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч на каву перед поїздом зі сполучником 'before' вживається Present Continuous ('Who are you having coffee with?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'Before' Bağlacı (Timetable Wh-)",
     "tr": "Sanat müzesi akşam saat altıda kapanmadan önce sesli rehber masası saat kaçta kapanıyor?",
@@ -4361,7 +4361,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття стійки аудіогідів за графіком музею зі сполучником 'before', вживається схема 'What time + does + підмет в однині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'Because' Bağlacı (Evidence-based Prediction)",
     "tr": "Gökyüzünde kalın kara bulutlar hızla yaklaştığı için açık hava konseri erken bitecek.",
@@ -4410,7 +4410,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів на основі видимих погодних доказів, пояснених через 'because', вживається 'is going to + V1' ('is going to end')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'So' Bağlacı (Negative Intention)",
     "tr": "Bisiklet kaskını evde unuttuğu için Lucas bu akşamki sahil turuna katılmayacak.",
@@ -4459,7 +4459,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для заперечного наміру на основі наявної ситуації в однині вживається 'isn't going to + V1' ('isn't going to join')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Olumsuz Plan ve 'As' Bağlacı (Negative Arrangement)",
     "tr": "Mutfak şefi yarın yeni menü hazırladığı için restoranımız öğle yemeği servisi yapmıyor.",
@@ -4508,7 +4508,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених скасувань обслуговування на завтра зі сполучником 'as' вживається 'isn't + V-ing' ('isn't serving')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Maçın hakemi son düdüğü çaldıktan sonra sence taraftarlar stadyumdan ne kadar hızlı ayrılacaklar?",
@@ -4557,7 +4557,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'how fast do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu botanik parkını ziyaret ettiğinizde hangi nadir çiçekleri fotoğraflayacaksınız?",
@@ -4606,7 +4606,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри сфотографувати квіти під час прогулянки зі сполучником 'when', вживається схема 'Which rare flowers + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki uçuşuna check-in yapmadan önce yol arkadaşınla hangi kapıda buluşuyorsun?",
@@ -4655,7 +4655,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч в аеропорту перед реєстрацією зі сполучником 'before' вживається Present Continuous ('Which gate are you meeting ... at?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'When' Bağlacı (Timetable Wh-)",
     "tr": "Sabah banliyö treni liman istasyonuna vardığında bilet kontrol makineleri saat kaçta açılıyor?",
@@ -4704,7 +4704,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час увімкнення автоматів перевірки квитків за розкладом у множині зі сполучником 'when', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'So' Bağlacı (Evidence-based Prediction)",
     "tr": "Mutfak tezgahındaki buz küpleri hızla eriyor, bu yüzden soğuk içecekler yakında ısınacak.",
@@ -4753,7 +4753,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для прогнозу на основі видимих доказів у множині вживається 'are going to + V1' ('are going to get')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Akşam yemeğinden sonra arkadaşlarımızla limandaki açık hava sinemasında bir film izliyoruz.",
@@ -4802,7 +4802,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовлених планів перегляду фільму зі сполучником 'after' вживається Present Continuous ('are watching')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Sabah feribotu adadan ayrılmadan önce bilet gişesi seferden on dakika önce kapanıyor.",
@@ -4851,7 +4851,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційний розклад порома та роботи каси передається через Present Simple ('leaves ... closes') зі сполучником 'before'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Hızlı feribot adaya ulaştığında sence ziyaretçiler ilk olarak hangi tarihi yapıyı gezecekler?",
@@ -4900,7 +4900,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which historic building do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'After' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki uçak yolculuğundan sonra otel lobisinde kiminle buluşuyorsunuz?",
@@ -4949,7 +4949,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у лобі готелю після рейсу зі сполучником 'after' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'Before' Bağlacı (Timetable Wh-)",
     "tr": "Akşam treni merkez istasyondan hareket etmeden önce bilet kontrol görevlileri kapıları saat kaçta kapatıyor?",
@@ -4998,7 +4998,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття виходів на посадку за розкладом у множині зі сполучником 'before', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Sabah yüzme antrenmanını bitirdikten sonra sporcular kulüp restoranında birlikte kahvaltı yapıyorlar.",
@@ -5047,7 +5047,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовленого спільного сніданку зі сполучником 'after' вживається Present Continuous ('are having')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Gece uçuşu kalktıktan sonra sence kabin ekibi yolculara sıcak içecekleri ne zaman servis edecek?",
@@ -5096,7 +5096,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'when do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu dağ kulübesine yerleştikten sonra yürüyüşçüler ilk olarak hangi patikayı keşfedecekler?",
@@ -5145,7 +5145,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри дослідження маршруту зі сполучником 'after', вживається схема 'Which trail + are + підмет у множині + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın sabahki feribot yolculuğundan önce arkadaşların liman meydanında kiminle buluşuyorlar?",
@@ -5194,7 +5194,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч на портовій площі перед рейсом зі сполучником 'before' вживається Present Continuous ('Who are your friends meeting...?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'When' Bağlacı (Timetable Wh-)",
     "tr": "Sabah şehirlerarası otobüs merkezi terminale vardığında peron görevlileri bagaj kapaklarını saat kaçta açıyor?",
@@ -5243,7 +5243,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відкриття багажних відсіків за розкладом термінала у множині зі сполучником 'when', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'When' Bağlacı (Instant Offer)",
     "tr": "Müşteri havaalanındaki bilet makinesinde hata mesajı aldığında ona hemen yardım edeceksin.",
@@ -5292,7 +5292,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для спонтанної пропозиції допомоги в ситуації зі сполучником 'when' вживається 'will + V1' ('you will help')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'Because' Bağlacı (Evidence-based Prediction)",
     "tr": "Koşu ayakkabısının bağcığı çözüldüğü için atlet parkurda tökezleyecek.",
@@ -5341,7 +5341,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів на основі видимих доказів у теперішньому, пояснених через 'because', вживається 'is going to + V1' ('is going to trip')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava tiyatrosu gösterisi bittikten sonra sence izleyiciler en çok hangi kafeye gidecekler?",
@@ -5390,7 +5390,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which cafe do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu sahil kasabasına ulaştığınızda deniz kenarında hangi su sporunu deneyeceksiniz?",
@@ -5439,7 +5439,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри спробувати водний вид спорту зі сполучником 'when', вживається схема 'Which water sport + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki trene binmeden önce istasyon meydanında kiminle öğle yemeği yiyorsun?",
@@ -5488,7 +5488,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлений обід перед поїздом зі сполучником 'before' вживається Present Continuous ('Who are you having lunch with?')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Sabah otobüsü geldikten sonra öğretmenler okul kapısını saat kaçta açıyor?",
@@ -5537,7 +5537,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відкриття школи за розкладом у множині зі сполучником 'after', вживається 'What time + do + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Akşam yemeğinden sonra komşularımızla limandaki açık hava sahnesinde caz konseri dinliyoruz.",
@@ -5586,7 +5586,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовлених планів відвідування концерту зі сполучником 'after' вживається Present Continuous ('are attending')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Sabah hızlı treni başkentten ayrılmadan önce peron bilgi ekranları yolculuk numarasını gösteriyor.",
@@ -5635,7 +5635,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційний розклад поїздів і робота табло на платформі передаються через Present Simple ('departs ... display') зі сполучником 'before'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Yemek festivali meydanda başladığında sence ziyaretçiler ilk olarak hangi standı deneyecekler?",
@@ -5684,7 +5684,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which stall do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu dağ kulübesinde kahvaltı yaptıktan sonra hangi göle doğru yürüyeceksiniz?",
@@ -5733,7 +5733,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри прогулянки до озера зі сполучником 'after', вживається схема 'Which lake + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki uçuşuna binmeden önce terminal kafesinde kiminle buluşuyorsun?",
@@ -5782,7 +5782,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у кафе термінала перед рейсом зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Akşam filmi bittikten sonra garsonlar kafeyi saat kaçta kapatıyor?",
@@ -5831,7 +5831,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття кафе за розкладом у множині зі сполучником 'after', вживається 'What time + do + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'If' Bağlacı (Instant Offer)",
     "tr": "Müşteri havaalanı danışma bankosunda biniş kartını yazdıramazsa görevli ona yedek bir kopya basacak.",
@@ -5880,7 +5880,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для миттєвої пропозиції допомоги в несподіваній ситуації зі сполучником 'if' вживається 'will + V1' ('the clerk will print')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Akşam yemeği festivali bittikten sonra sence ziyaretçiler sahil meydanından nasıl ayrılacaklar?",
@@ -5929,7 +5929,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'how do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki müze turuna başlamadan önce giriş salonunda kiminle buluşuyorsun?",
@@ -5978,7 +5978,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у музеї перед екскурсією зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Gece şehirlerarası otobüsü ana terminalden ayrılmadan önce peron görevlileri biletleri kontrol ediyor.",
@@ -6027,7 +6027,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні відправлення автобусів і процедури на терміналі передаються через Present Simple ('leaves ... check') зі сполучником 'before'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Anlık Karar ve 'Because' Bağlacı (Negative Instant Decision)",
     "tr": "Çömlek atölyesindeki tüm çalışma tezgâhları dolu olduğu için bugün kil şekillendirmeyeceğiz; yarın sabah geleceğiz.",
@@ -6076,7 +6076,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних спонтанних рішень, прийнятих на місці через причину зі сполучником 'because', вживається 'won't + V1' ('won't shape')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu fotoğraf yürüyüşünü bitirdikten sonra çektiğiniz manzara fotoğraflarını nerede sergileyeceksiniz?",
@@ -6125,7 +6125,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри виставити фотографії після прогулянки зі сполучником 'after', вживається схема 'Where + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki deniz uçağına binmeden önce iskele kafesinde kiminle sohbet ediyorsun?",
@@ -6174,7 +6174,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у кафе на пірсі перед польотом зі сполучником 'before' вживається Present Continuous ('Who are you chatting with?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Akşam şehirlerarası otobüsü ana terminale vardıktan sonra bilet ofisi görevlileri gişeleri saat kaçta kapatıyor?",
@@ -6223,7 +6223,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття касових віконець за розкладом термінала у множині зі сполучником 'after', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Olumsuz Plan ve 'As' Bağlacı (Negative Arrangement)",
     "tr": "Müzik okulu salonunda yarın piyano yarışması düzenlendiği için koro ekibimiz orada prova yapmıyor.",
@@ -6272,7 +6272,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених скасувань репетицій на завтра зі сполучником 'as' вживається 'isn't + V-ing' ('isn't rehearsing')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'When' Bağlacı (Prediction Wh-)",
     "tr": "Yeni sahil müzesi gelecek ay kapılarını açtığında sence ziyaretçiler ilk olarak hangi sergi salonunu gezecekler?",
@@ -6321,7 +6321,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which exhibition hall do you think' після підрядного речення з 'when', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'After' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu orman yürüyüşünü tamamladıktan sonra kamp ateşinin yanında ne pişireceksiniz?",
@@ -6370,7 +6370,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри приготування їжі після походу зі сполучником 'after', вживається схема 'What + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki ekspres trene binmeden önce istasyon restoranında kiminle öğle yemeği yiyorsun?",
@@ -6419,7 +6419,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлений обід у вокзальному ресторані перед поїздом зі сполучником 'before' вживається Present Continuous ('Who are you having lunch with?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Gece feribotu adaya yanaştıktan sonra liman görevlileri yolcu çıkış kapılarını saat kaçta kapatıyor?",
@@ -6468,7 +6468,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття вихідних воріт для пасажирів за розкладом порту у множині зі сполучником 'after', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki kitap okuma kulübüne katılmadan önce kütüphane bahçesinde kiminle buluşuyorsun?",
@@ -6517,7 +6517,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у саду бібліотеки перед клубом зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi ve 'If' Bağlacı (Instant Offer)",
     "tr": "Müşteri fırın kasasında temassız kartını okutamazsa kasiyer ödemeyi hemen nakit olarak alacak.",
@@ -6566,7 +6566,7 @@ const FF_QUESTION_BANK = [
     "expUA": "У головному реченні для миттєвого рішення у відповідь на несподівану ситуацію зі сполучником 'if' вживається 'will + V1' ('will accept')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Müzik provasını tamamladıktan sonra grup üyeleri sahil restoranında birlikte akşam yemeği yiyorlar.",
@@ -6615,7 +6615,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь домовленої спільної вечері зі сполучником 'after' вживається Present Continuous ('are having')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava caz festivali bittikten sonra sence izleyiciler liman meydanından nasıl dönecekler?",
@@ -6664,7 +6664,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'how do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki resim sergisine gitmeden önce müze kafesinde kiminle kahve içiyorsun?",
@@ -6713,7 +6713,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч на каву в музейному кафе перед виставкою зі сполучником 'before' вживається Present Continuous ('Who are you having coffee with?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Akşam banliyö treni son istasyona vardıktan sonra peron görevlileri bilet gişelerini saat kaçta kapatıyor?",
@@ -6762,7 +6762,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття квиткових кас за розкладом вокзалу у множині зі сполучником 'after', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'So' Bağlacı (Evidence-based Prediction)",
     "tr": "Mutfak penceresinin dışındaki termometre sıfırın altını gösteriyor, bu yüzden bahçe yolundaki su birikintileri donacak.",
@@ -6811,7 +6811,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для прогнозу на основі видимих доказів у теперішньому в множині вживається 'are going to + V1' ('are going to freeze')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Akşam şehirlerarası treni sınır istasyonundan hareket etmeden önce pasaport memurları kimlikleri kontrol ediyor.",
@@ -6860,7 +6860,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні відправлення поїздів і процедури на станції передаються через Present Simple ('leaves ... check') зі сполучником 'before'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava kitap fuarı meydanda sona erdikten sonra sence ziyaretçiler en çok hangi kafeye gidecekler?",
@@ -6909,7 +6909,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which cafe do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki denizaltı müzesi turuna katılmadan önce liman kafesinde kiminle buluşuyorsun?",
@@ -6958,7 +6958,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у портовому кафе перед екскурсією зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Kanıtlı Tahmin ve 'Because' Bağlacı (Evidence-based Prediction)",
     "tr": "Kalın fırtına bulutları güneşi tamamen kapattığı için hava sıcaklığı hızla düşecek.",
@@ -7007,7 +7007,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для прогнозів на основі видимих погодних ознак, пояснених через 'because', вживається 'is going to + V1' ('is going to drop')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesinleşmiş Plan ve 'After' Bağlacı (Fixed Arrangement)",
     "tr": "Sahil otelinden çıkış işlemlerini tamamladıktan sonra gezginler eski limana taksiyle gidiyorlar.",
@@ -7056,7 +7056,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заздалегідь узгоджених поїздок на таксі зі сполучником 'after' вживається Present Continuous ('are taking')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Olumsuz Niyet ve 'So' Bağlacı (Negative Intention)",
     "tr": "Dağ patikası çok dik ve kayalık, bu yüzden kız kardeşim yeni beyaz spor ayakkabılarını giymeyecek.",
@@ -7105,7 +7105,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'so' для заперечного наміру через умови маршруту в однині вживається 'isn't going to + V1' ('isn't going to wear')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Olumsuz Plan ve 'Because' Bağlacı (Negative Arrangement)",
     "tr": "Şehir orkestrası ana salonda prova yaptığı için tiyatro kulübü yarın öğleden sonra orada çalışmıyor.",
@@ -7154,7 +7154,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для підтверджених скасувань репетиції на завтрашній день зі сполучником 'because' вживається 'isn't + V-ing' ('isn't rehearsing')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'Before' Bağlacı (Intention Wh-)",
     "tr": "Prag'a giden gece trenine binmeden önce istasyon fırınından hangi atıştırmalıkları satın alacaksın?",
@@ -7203,7 +7203,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри купити перекуси перед поїздом зі сполучником 'before', вживається схема 'What snacks + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'After' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın sabah parktaki yoga dersinden sonra köşedeki kafede kiminle kahvaltı yapıyorsun?",
@@ -7252,7 +7252,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлений сніданок у кафе після заняття з йоги зі сполучником 'after' вживається Present Continuous ('Who are you having breakfast with?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'Before' Bağlacı (Timetable Wh-)",
     "tr": "Akşam kıyı feribotu ana limandan hareket etmeden önce mürettebat biniş köprüsünü saat kaçta kaldırıyor?",
@@ -7301,7 +7301,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час підняття посадкового містка за розкладом порома у множині зі сполучником 'before', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Akşam bölgesel treni dağ kasabasından ayrılmadan önce peron görevlileri bekleme odası kapılarını kilitliyor.",
@@ -7350,7 +7350,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні відправлення поїздів і графік закриття вокзалу передаються через Present Simple ('departs ... lock') зі сполучником 'before'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki denizaltı turuna katılmadan önce liman meydanında kiminle buluşuyorsun?",
@@ -7399,7 +7399,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч на портовій площі перед екскурсією зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'When' Bağlacı (Timetable Wh-)",
     "tr": "Sabah şehirlerarası treni sınır istasyonuna vardığında gümrük görevlileri kontrol gişelerini saat kaçta açıyor?",
@@ -7448,7 +7448,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час відкриття контрольних віконець за розкладом прикордонної станції у множині зі сполучником 'when', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Akşam kıyı feribotu anakaradan ayrılmadan önce liman güvenlik görevlileri araç geçiş kapılarını kapatıyor.",
@@ -7497,7 +7497,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні відправлення порома та графік закриття воріт порту передаються через Present Simple ('leaves ... close') зі сполучником 'before'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava yemek pazarı meydanda kapandıktan sonra sence ziyaretçiler sahil yoluna nasıl dönecekler?",
@@ -7546,7 +7546,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'how do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu sahil parkına ulaştığınızda deniz kenarında hangi spor etkinliklerine katılacaksınız?",
@@ -7595,7 +7595,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри взяти участь у спортивних заходах зі сполучником 'when', вживається схема 'Which sports activities + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın filmden önce kafede kiminle kahve içiyorsun?",
@@ -7644,7 +7644,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч на каву зі сполучником 'before' вживається Present Continuous."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Akşam kıyı feribotu anakaraya yanaştıktan sonra gümrük görevlileri kontrol kapılarını saat kaçta kapatıyor?",
@@ -7693,7 +7693,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття контрольних воріт за розкладом порту у множині зі сполучником 'after', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Akşam şehirlerarası treni merkez istasyondan kalkmadan önce peron görevlileri bilet kontrol turnikelerini kapatıyor.",
@@ -7742,7 +7742,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні відправлення поїздів і графік закриття турнікетів передаються через Present Simple ('leaves ... close') зі сполучником 'before'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava sokak sanatları festivali meydanda bittikten sonra sence ziyaretçiler akşam yemeği için nereye gidecekler?",
@@ -7791,7 +7791,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'where do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu dağ yaylasına ulaştığınızda manzara noktasında hangi fotoğrafları çekeceksiniz?",
@@ -7840,7 +7840,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри зробити фотографії на оглядовому майданчику зі сполучником 'when', вживається схема 'Which photos + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki botanik bahçesi turuna katılmadan önce giriş kapısında kiminle buluşuyorsun?",
@@ -7889,7 +7889,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч біля вхідних воріт перед екскурсією зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Akşam kıyı feribotu ada iskelesine yanaştıktan sonra liman görevlileri bilet gişelerini saat kaçta kapatıyor?",
@@ -7938,7 +7938,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття квиткових кас за розкладом порту у множині зі сполучником 'after', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife ve 'Before' Bağlacı (Timetable)",
     "tr": "Akşam şehirlerarası treni merkez istasyondan kalkmadan önce peron görevlileri bekleme salonu ışıklarını kapatıyor.",
@@ -7987,7 +7987,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Офіційні відправлення поїздів і графік закриття вокзалу передаються через Present Simple ('departs ... turn off') зі сполучником 'before'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava çiçek festivali meydanda sona erdikten sonra sence ziyaretçiler en çok hangi bahçeyi gezecekler?",
@@ -8036,7 +8036,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which garden do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu dağ kulübesine ulaştığınızda bahçe ocağında hangi yemekleri pişireceksiniz?",
@@ -8085,7 +8085,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри приготування страв зі сполучником 'when', вживається схема 'Which dishes + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğle yemeğinden önce parkta kiminle yürüyorsun?",
@@ -8134,7 +8134,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену прогулянку в парку зі сполучником 'before' вживається Present Continuous."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki yelken yarışını izlemeden önce yat limanı kafesinde kiminle buluşuyorsun?",
@@ -8183,7 +8183,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч у кафе яхт-клубу перед регатою зі сполучником 'before' вживається Present Continuous ('Who are you meeting...?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Gece şehirlerarası otobüsü merkez terminale vardıktan sonra peron görevlileri danışma gişelerini saat kaçta kapatıyor?",
@@ -8232,7 +8232,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати про час закриття інформаційних віконець за розкладом термінала у множині зі сполучником 'after', вживається схема 'What time + do + підмет у множині + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Tahmin Wh- Sorusu ve 'After' Bağlacı (Prediction Wh-)",
     "tr": "Açık hava el sanatları pazarı meydanda sona erdikten sonra sence ziyaretçiler en çok hangi sokağı gezecekler?",
@@ -8281,7 +8281,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про припущення на майбутнє за допомогою 'which street do you think' після підрядного речення з 'after', вживається 'will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu dağ şelalesine ulaştığınızda seyir terasında hangi hatıra eşyalarını satın alacaksınız?",
@@ -8330,7 +8330,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри купити сувеніри біля водоспаду зі сполучником 'when', вживається схема 'Which souvenirs + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki deniz feneri turuna katılmadan önce liman kafesinde kiminle kahvaltı yapıyorsun?",
@@ -8379,7 +8379,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлений сніданок у портовому кафе перед екскурсією зі сполучником 'before' вживається Present Continuous ('Who are you having breakfast with?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "be going to - Niyet Wh- Sorusu ve 'When' Bağlacı (Intention Wh-)",
     "tr": "Hafta sonu botanik parkına ulaştığınızda sera bahçesinde hangi tropikal bitkileri fotoğraflayacaksınız?",
@@ -8428,7 +8428,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про наміри сфотографувати тропічні рослини зі сполучником 'when', вживається схема 'Which tropical plants + are + you + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous - Kesin Plan Wh- Sorusu ve 'Before' Bağlacı (Fixed Plan Wh-)",
     "tr": "Yarın öğleden sonraki tarih müzesi turuna katılmadan önce müze bahçesinde kiminle kahve içiyorsun?",
@@ -8477,7 +8477,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч на каву в саду музею перед екскурсією зі сполучником 'before' вживається Present Continuous ('Who are you having coffee with?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_SIMPLE",
     "category": "Present Simple - Resmi Tarife Wh- Sorusu ve 'After' Bağlacı (Timetable Wh-)",
     "tr": "Gece hızlı treni merkez istasyona vardıktan sonra peron görevlileri danışma bankolarını saat kaçta kapatıyor?",
@@ -52724,7 +52724,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для запитань про домовлену зустріч біля вокзалу перед клінікою вживається Present Continuous."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Pencere açık ve hava soğuk; onu şimdi kapatacağım.",
@@ -52969,7 +52969,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про миттєвий вибір напою чи страви в кафе, вживається схема 'What + will + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin When Sorusu (Prediction Wh-)",
     "tr": "Sence bugün yağmur ne zaman dinecek?",
@@ -53018,7 +53018,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про особистий прогноз за допомогою 'When do you think', далі вживається 'підмет + will + V1' ('the rain will stop')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin Where Sorusu (Prediction Wh-)",
     "tr": "Sence takımımız maçtan sonra nerede kutlama yapacak?",
@@ -53214,7 +53214,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних рішень про покупку, прийнятих на місці в магазині чи пекарні, вживається 'will + V1' ('will buy')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Anahtarların yere düştü! Onları senin için yerden alacağım.",
@@ -53459,7 +53459,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про миттєвий вибір страви з меню в ресторані, вживається схема 'What + will + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin When Sorusu (Prediction Wh-)",
     "tr": "Sence okul otobüsü ne zaman gelecek?",
@@ -53704,7 +53704,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Щоб запитати, скільки коштуватимуть покупки на касі, вживається конструкція 'How much + will + підмет + cost?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Çok susamış görünüyorsun! Sana bir bardak soğuk su getireceğim.",
@@ -53851,7 +53851,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли запитуємо про миттєвий вибір у кафе чи кондитерській, вживається схема 'What + will + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Karar (Instant Decision)",
     "tr": "Bu gömlek çok pahalı; bunun yerine raftaki yeşil tişörtü alacağım.",
@@ -53900,7 +53900,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних рішень про покупку, прийнятих у момент мовлення, вживається конструкція 'will + V1' ('I will buy')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Söz ve Güvence (Negative Promise)",
     "tr": "Endişelenme anne, akşam yemeğinden önce kurabiyeleri yemeyeceğim.",
@@ -54047,7 +54047,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Заперечні питання про майбутнє, що виражають очікування чи здивування, будуються за схемою 'Won't + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin Where Sorusu (Prediction Wh-)",
     "tr": "Sence turistler bu öğleden sonra şehir merkezinde nerede öğle yemeği yiyecek?",
@@ -54096,7 +54096,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'Where do you think' (як ти думаєш, де) для вираження припущення вживається 'підмет + will + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Alışveriş poşetin çok ağır görünüyor; kapıyı senin için hemen açacağım.",
@@ -54145,7 +54145,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних пропозицій допомоги, зроблених у момент мовлення, вживається конструкція 'will + V1' ('I will open')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Anlık Karar (Negative Instant Decision)",
     "tr": "Saat çok geç oldu, bu yüzden bu gece kahve içmeyeceğim; bitki çayı sipariş edeceğim.",
@@ -54341,7 +54341,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'Which ... do you think' (як ти думаєш, який...) для вираження припущення про майбутнє вживається 'will + V1' ('will win')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Karar (Instant Decision)",
     "tr": "Bak, yere biraz süt döküldü! Mutfaktan hemen kağıt havlu getireceğim.",
@@ -54390,7 +54390,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних реакцій та миттєвих рішень, прийнятих у момент мовлення, вживається конструкція 'will + V1' ('I will get')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Söz ve Güvence (Negative Promise)",
     "tr": "Bana güvenebilirsin, bu sırrı sınıftaki hiç kimseye söylemeyeceğim.",
@@ -54537,7 +54537,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Заперечні питання про майбутнє, що виражають очікування чи здивування, будуються за схемою 'Won't + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin Who Sorusu (Prediction Wh-)",
     "tr": "Sence bu geceki doğum günü partisine pastayı kim getirecek?",
@@ -54586,7 +54586,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'Who do you think' (як ти думаєш, хто) для вираження припущення про майбутнє вживається 'will + V1' ('will bring')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Şemsiyeni evde unutmuşsun ve dışarıda yağmur yağıyor; seni arabamla eve bırakacağım.",
@@ -54635,7 +54635,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних пропозицій допомоги, зроблених у момент мовлення, вживається конструкція 'will + V1' ('I will drive')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Anlık Karar (Negative Instant Decision)",
     "tr": "Bu çorba çok tuzlu; bu yüzden onu yemeyeceğim, yerine taze salata sipariş edeceğim.",
@@ -54684,7 +54684,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних миттєвих рішень, прийнятих у момент мовлення, вживається 'won't (will not) + V1' ('won't eat')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Nazik Rica Yes/No Sorusu (Polite Request)",
     "tr": "Lütfen otobüs durağında beklerken çantama bir dakika göz kulak olacak mısın?",
@@ -54782,7 +54782,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Заперечні питання про майбутнє, що виражають очікування чи здивування, будуються за схемою 'Won't + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin When Sorusu (Prediction Wh-)",
     "tr": "Sence büyükannen ve büyükbaban bu akşam köyden ne zaman dönecek?",
@@ -54831,7 +54831,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'When do you think' (як ти думаєш, коли) для вираження припущення про майбутнє вживається 'підмет + will + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Telefonunun şarjı çok düşük görünüyor; sana hemen şarj aletimi ödünç vereceğim.",
@@ -54929,7 +54929,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечної обіцянки зі словом 'I promise' використовується конструкція 'won't (will not) + V1' ('won't be')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Nazik Rica Yes/No Sorusu (Polite Request)",
     "tr": "Lütfen oturma odasındaki müziğin sesini biraz kısacak mısın?",
@@ -55027,7 +55027,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Заперечні питання про майбутнє, що виражають очікування чи здивування, будуються за схемою 'Won't + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin What Sorusu (Prediction Wh-)",
     "tr": "Sence en yakın arkadaşın yarınki müze gezisinden sonra ne söyleyecek?",
@@ -55076,7 +55076,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'What do you think' (як ти думаєш, що) для вираження припущення про майбутнє вживається 'підмет + will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Ellerin market poşetleriyle dolu; senin için ön kapının kilidini hemen açacağım.",
@@ -55125,7 +55125,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних пропозицій допомоги, зроблених у момент мовлення, вживається конструкція 'will + V1' ('I will unlock')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Anlık Karar (Negative Instant Decision)",
     "tr": "Asansör bugün bozuk, bu yüzden burada beklemeyeceğim; merdivenlerden çıkacağım.",
@@ -55174,7 +55174,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних миттєвих рішень, прийнятих у момент мовлення, вживається 'won't (will not) + V1' ('won't wait')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Nazik Rica Yes/No Sorusu (Polite Request)",
     "tr": "Ellerim ıslak; lütfen benim için mutfağın ışığını açacak mısın?",
@@ -55321,7 +55321,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'How do you think' (як ти думаєш, як) для вираження припущення про майбутнє вживається 'підмет + will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Karar (Instant Decision)",
     "tr": "Buzdolabında hiç süt kalmamış; hemen köşedeki markete gidip bir şişe alacağım.",
@@ -55370,7 +55370,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних рішень про покупку, прийнятих у момент мовлення, вживається конструкція 'will + V1' ('I will go')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Söz ve Güvence (Negative Promise)",
     "tr": "Merak etme baba, bugün öğleden sonra yeni gözlüğünü tekrar evde unutmayacağım.",
@@ -55419,7 +55419,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечної обіцянки та запевнення використовується конструкція 'won't (will not) + V1' ('won't forget')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Nazik Rica Yes/No Sorusu (Polite Request)",
     "tr": "Lütfen kedimiz balkona çıkmasın diye kapıyı sıkıca kapatacak mısın?",
@@ -55566,7 +55566,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'Why do you think' (як ти думаєш, чому) для вираження припущення про майбутнє вживається 'підмет + will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Üst raftaki kavanoza yetişemiyorsun; senin için onu hemen indireceğim.",
@@ -55615,7 +55615,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних пропозицій допомоги, зроблених у момент мовлення, вживається конструкція 'will + V1' ('I will get')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Anlık Karar (Negative Instant Decision)",
     "tr": "Dışarıda rüzgar çok soğuk; bu akşam balkonda oturmayacağım, içeride kitap okuyacağım.",
@@ -55811,7 +55811,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'What time do you think' (як ти думаєш, о котрій годині) для вираження припущення про майбутнє вживається 'підмет + will + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Güneş gözlüğünü arabada unutmuşsun; sana hemen yedek gözlüğümü vereceğim.",
@@ -55909,7 +55909,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечної обіцянки та запевнення використовується конструкція 'won't (will not) + V1' ('won't talk')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Nazik Rica Yes/No Sorusu (Polite Request)",
     "tr": "Lütfen kütüphaneden dönerken benim için iki ekmek alacak mısın?",
@@ -56007,7 +56007,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Заперечні питання про майбутнє, що виражають очікування чи здивування, будуються за схемою 'Won't + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin When Sorusu (Prediction Wh-)",
     "tr": "Sence küçük kardeşin doğum günü hediyesini yarın sabah ne zaman açacak?",
@@ -56056,7 +56056,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'When do you think' (як ти думаєш, коли) для вираження припущення про майбутнє вживається 'підмет + will + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Valizin çok ağır görünüyor; taksi durağına kadar senin için onu ben taşıyacağım.",
@@ -56105,7 +56105,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних пропозицій допомоги, зроблених у момент мовлення, вживається конструкція 'will + V1' ('I will carry')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Anlık Karar (Negative Instant Decision)",
     "tr": "Bu ayakkabılar bana çok dar; bunları almayacağım, mağazada başka bir çift deneyeceğim.",
@@ -56154,7 +56154,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних миттєвих рішень, прийнятих у момент мовлення, вживається 'won't (will not) + V1' ('won't buy')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Nazik Rica Yes/No Sorusu (Polite Request)",
     "tr": "Ben alışveriş listesini yazarken lütfen çaydanlığı kontrol edecek misin?",
@@ -56301,7 +56301,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'Where do you think' (як ти думаєш, де) для вираження припущення про майбутнє вживається 'підмет + will + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Anahtarlarını kaldırıma düşürdün; senin için onları hemen toplayacağım.",
@@ -56350,7 +56350,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних пропозицій допомоги, зроблених у момент мовлення, вживається конструкція 'will + V1' ('I will pick')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Söz ve Güvence (Negative Promise)",
     "tr": "Merak etme, bebek oturma odasında uyurken hiç ses çıkarmayacağım.",
@@ -56399,7 +56399,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечної обіцянки та запевнення використовується конструкція 'won't (will not) + V1' ('won't make')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Nazik Rica Yes/No Sorusu (Polite Request)",
     "tr": "Ben ayakkabı bağcıklarımı bağlarken lütfen şemsiyemi bir saniye tutacak mısın?",
@@ -56497,7 +56497,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Заперечні питання про майбутнє, що виражають очікування чи здивування, будуються за схемою 'Won't + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin Which Sorusu (Prediction Wh-)",
     "tr": "Sence arkadaşların bu akşam sinemada hangi filmi izleyecek?",
@@ -56546,7 +56546,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'Which movie do you think' (як ти думаєш, який фільм) для вираження припущення про майбутнє вживається 'підмет + will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Cüzdanını kasanın yanında düşürdün; senin için onu hemen yerden alacağım.",
@@ -56595,7 +56595,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних пропозицій допомоги, зроблених у момент мовлення, вживається конструкція 'will + V1' ('I will pick')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Söz ve Güvence (Negative Promise)",
     "tr": "Endişelenme, bu akşam köpeğe masadan hiç tatlı vermeyeceğim.",
@@ -56644,7 +56644,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечної обіцянки та запевнення використовується конструкція 'won't (will not) + V1' ('won't give')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Nazik Rica Yes/No Sorusu (Polite Request)",
     "tr": "Ben alışveriş torbalarını yerleştirirken lütfen süt şişelerini buzdolabına koyacak mısın?",
@@ -56693,7 +56693,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you put?')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Tahmin Olumsuz Soru (Negative Prediction Question)",
     "tr": "Kız kardeşin bu güneşli öğleden sonra parkta yeni bisikletini sürmeyecek mi?",
@@ -56742,7 +56742,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Заперечні питання про майбутнє, що виражають очікування чи здивування, будуються за схемою 'Won't + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin Who Sorusu (Prediction Wh-)",
     "tr": "Sence bu hafta sonu mahalledeki fırından taze kurabiyeleri kim alacak?",
@@ -56791,7 +56791,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'Who do you think' (як ти думаєш, хто) для вираження припущення про майбутнє вживається 'will + V1' ('will buy')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Anlık Karar (Instant Decision)",
     "tr": "Bu çanta seyahatim için çok küçük; bunun yerine vitrindeki büyük sırt çantasını alacağım.",
@@ -56840,7 +56840,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних рішень про покупку, прийнятих у момент мовлення, вживається конструкція 'will + V1' ('I will buy')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Söz ve Güvence (Negative Promise)",
     "tr": "Merak etme, bu akşam yatmadan önce sosyal medyada vakit geçirmeyeceğim.",
@@ -56987,7 +56987,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Заперечні питання про майбутнє, що виражають очікування чи здивування, будуються за схемою 'Won't + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin Where Sorusu (Prediction Wh-)",
     "tr": "Sence öğrenciler yarın öğleden sonra yeni müze sergisi için nerede buluşacak?",
@@ -57036,7 +57036,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'Where do you think' (як ти думаєш, де) для вираження припущення про майбутнє вживається 'підмет + will + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Küçük oğlun ayakkabısını bağlayamıyor; senin için bağcıklarını hemen bağlayacağım.",
@@ -57085,7 +57085,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних пропозицій допомоги, зроблених у момент мовлення, вживається конструкція 'will + V1' ('I will tie')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Anlık Karar (Negative Instant Decision)",
     "tr": "Bu pasta çok şekerli görünüyor; bu yüzden bir dilim yemeyeceğim, yerine taze çilek alacağım.",
@@ -57134,7 +57134,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних миттєвих рішень, прийнятих у момент мовлення, вживається 'won't (will not) + V1' ('won't eat')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "WILL",
     "category": "will - Nazik Rica Yes/No Sorusu (Polite Request)",
     "tr": "Ben balkondaki çiçekleri sularken lütfen çorbayı ocakta karıştıracak mısın?",
@@ -57232,7 +57232,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Заперечні питання про майбутнє, що виражають очікування чи здивування, будуються за схемою 'Won't + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin What Sorusu (Prediction Wh-)",
     "tr": "Sence annen yarın akşam misafirler için ne pişirecek?",
@@ -57281,7 +57281,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'What do you think' (як ти думаєш, що) для вираження припущення про майбутнє вживається 'підмет + will + V1'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Anlık Yardım Teklifi (Instant Offer)",
     "tr": "Menü sadece İtalyanca; senin için yemekleri hemen tercüme edeceğim.",
@@ -57330,7 +57330,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для спонтанних пропозицій допомоги, зроблених у момент мовлення, вживається конструкція 'will + V1' ('I will translate')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Olumsuz Söz ve Güvence (Negative Promise)",
     "tr": "Merak etme, bu akşam ödevimi bitirene kadar televizyon izlemeyeceğim.",
@@ -57379,7 +57379,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечної обіцянки та запевнення використовується конструкція 'won't (will not) + V1' ('won't watch')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Nazik Rica Yes/No Sorusu (Polite Request)",
     "tr": "Lütfen kargocu geldiğinde benim için kapıyı açacak mısın?",
@@ -57477,7 +57477,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Заперечні питання про майбутнє, що виражають очікування чи здивування, будуються за схемою 'Won't + підмет + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "WILL",
     "category": "will - Kişisel Tahmin Where Sorusu (Prediction Wh-)",
     "tr": "Sence turistler bu öğleden sonra eski şehirde nerede fotoğraf çekecek?",
@@ -57526,7 +57526,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Після 'Where do you think' (як ти думаєш, де) для вираження припущення про майбутнє вживається 'підмет + will + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Niyet (Prior Plan)",
     "tr": "Boya kutularını ve fırçaları dün aldık; bu cumartesi oturma odasını açık maviye boyayacağız.",
@@ -57575,7 +57575,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля матеріалів заздалегідь свідчить про попередній намір; для запланованих дій вживається 'be going to + V1' ('we are going to paint')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Tahmin (Visible Evidence)",
     "tr": "Gökyüzü tamamen masmavi ve hiç bulut yok; bugün yağmur yağmayacak.",
@@ -57624,7 +57624,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних прогнозів, що ґрунтуються на очевидних доказах зараз (відсутність хмар), вживається 'isn't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde sırt çantan ve spor ayakkabıların var; bu öğleden sonra spor salonuna mı gideceksin?",
@@ -57673,7 +57673,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини, спираючись на очевидні ознаки зараз, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Biletlerini geçen hafta aldı; ablan yarın akşamki konsere katılmayacak mı?",
@@ -57722,7 +57722,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні використовується конструкція 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet What Sorusu (Intention Wh-)",
     "tr": "Bütün malzemeleri tezgaha hazırladın; akşam yemeği için ne pişireceksin?",
@@ -57771,7 +57771,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про заплановану дію за наявними ознаками, вживається 'What + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Öngörü (Visible Evidence)",
     "tr": "Dikkat et! Küçük kardeşin bardaktaki suyu masanın kenarına çok yakın koydu; su dökülecek.",
@@ -57820,7 +57820,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Склянка на самому краю столу є очевидним доказом зараз; для прогнозів на основі видимих доказів вживається 'be going to + V1' ('is going to spill')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Olumsuz Karar (Negative Prior Plan)",
     "tr": "Yarın sabah dişçi randevusu olduğu için teyzem bizimle kahvaltıya gelmeyecek.",
@@ -57869,7 +57869,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для заперечних планів, відомих заздалегідь через інший запис, вживається 'isn't going to + V1' ('isn't going to join')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Mutfak masasında un, yumurta ve süt var; bugün doğum günü pastası mı yapacaksın?",
@@ -57918,7 +57918,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками на столі, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Kramponlarını ve formasını çantasına koydu; oğlun bu öğleden sonra futbol antrenmanına katılmayacak mı?",
@@ -57967,7 +57967,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet Where Sorusu (Intention Wh-)",
     "tr": "Çadırlarınızı ve uyku tulumlarınızı arabaya yüklediniz; bu hafta sonu nerede kamp yapacaksınız?",
@@ -58016,7 +58016,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про заплановане місце за наявними ознаками, вживається 'Where + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Toprak saksıları ve çiçek tohumlarını dün aldık; yarın sabah balkona kırmızı sardunyalar ekeceğiz.",
@@ -58065,7 +58065,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля горщиків та насіння заздалегідь свідчить про попередній намір; для запланованих дій вживається 'be going to + V1' ('we are going to plant')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, kedi kasesindeki tüm mamayı az önce bitirdi; akşam yemeğinden önce tekrar yemek istemeyecek.",
@@ -58114,7 +58114,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Порожня миска є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde kamera ve yedek piller var; bugün okul festivalinde fotoğraf mı çekeceksin?",
@@ -58163,7 +58163,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками зараз, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Boyalarını ve tuvalini masaya kurdu; kız kardeşin bu öğleden sonra manzara resmi yapmayacak mı?",
@@ -58212,7 +58212,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet When Sorusu (Intention Wh-)",
     "tr": "Temizlik kovasını ve süngerleri hazırladın; mutfak dolaplarını ne zaman sileceksin?",
@@ -58261,7 +58261,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про запланований час дії за наявними ознаками, вживається 'When + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Dün kırtasiyeden renkli defterler ve kalemler aldım; bu akşam yeni İspanyolca kursuma başlayacağım.",
@@ -58310,7 +58310,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля зошитів та ручок учора свідчить про попередній намір; для запланованих дій вживається 'am going to + V1' ('I am going to start')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, okul otobüsü sokağın köşesini çoktan döndü; onu şimdi yakalamayacağız.",
@@ -58359,7 +58359,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Те, що автобус уже повернув за ріг, є очевидним доказом зараз; для заперечних прогнозів вживається 'aren't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde zarf ve renkli pullar var; bugün büyükannene bir kartpostal mı göndereceksin?",
@@ -58408,7 +58408,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками в руках, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Mayosunu ve güneş kremini plaj çantasına koydu; kuzenin yarın sabah denizde yüzmeyecek mi?",
@@ -58457,7 +58457,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet How Sorusu (Intention Wh-)",
     "tr": "Bütün hediye paketlerini ve kurdeleleri masaya çıkardın; kutuları nasıl süsleyeceksin?",
@@ -58506,7 +58506,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про запланований спосіб дії за наявними ознаками, вживається 'How + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Dün bahçe mağazasından yeni eldivenler ve fidanlar aldık; bu pazar arka bahçeye domates dikeceğiz.",
@@ -58555,7 +58555,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля рукавичок та саджанців учора свідчить про попередній намір; для запланованих дій вживається 'be going to + V1' ('we are going to plant')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, su ısıtıcısının fişi çekili ve tamamen soğuk; su yakında kaynamayacak.",
@@ -58604,7 +58604,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Вимкнений і холодний чайник є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Önlüğünde un var ve tezgahta taze elmalar duruyor; bugün elmalı turta mı yapacaksın?",
@@ -58653,7 +58653,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками на кухні, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Kalın ceketini ve yürüyüş botlarını çantasına koydu; kuzenin yarınki doğa yürüyüşüne katılmayacak mı?",
@@ -58702,7 +58702,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet Which Sorusu (Intention Wh-)",
     "tr": "Sehpanın üzerine üç şehir haritası koydun; bu hafta sonu hangi müzeyi ziyaret edeceksin?",
@@ -58751,7 +58751,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про запланований вибір за наявними ознаками, вживається 'Which ... + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Dün büyük bir bavul ve kalın kazaklar aldık; gelecek ay kuzenlerimizi Oslo'da ziyaret edeceğiz.",
@@ -58800,7 +58800,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля валізи та светрів учора свідчить про попередній намір; для запланованих дій вживається 'be going to + V1' ('we are going to visit')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, telefonun ekranı tamamen siyah ve batarya boş; telefon şimdi açılmayacak.",
@@ -58849,7 +58849,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Чорний екран і розряджена батарея є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde tornavida ve yeni raf parçaları var; bugün yatak odasına bir kitaplık mı kuracaksın?",
@@ -58898,7 +58898,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками в руках, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Not defterlerini ve ders kitaplarını masaya açtı; erkek kardeşin bu akşam tarih sınavına çalışmayacak mı?",
@@ -58947,7 +58947,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet Why Sorusu (Intention Wh-)",
     "tr": "Oturma odasındaki bütün eski sandalyeleri koridora taşıdınız; salonu neden boşaltacaksınız?",
@@ -58996,7 +58996,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про причину запланованої дії за наявними ознаками, вживається 'Why + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Dün iki yeni raket ve tenis topları aldık; bu pazar sabahı spor kulübünde tenis oynayacağız.",
@@ -59045,7 +59045,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля ракеток і тенісних м'ячів учора свідчить про попередній намір; для запланованих дій вживається 'be going to + V1' ('we are going to play')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, güneş iyice açtı ve sıcaklık yükseliyor; bahçedeki kar uzun süre kalmayacak.",
@@ -59094,7 +59094,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Яскраве сонце та підвищення температури є очевидними доказами зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde olta ve solucan kutusu var; bugün öğleden sonra gölde balık mı tutacaksın?",
@@ -59143,7 +59143,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками в руках, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Kaskını ve dizliklerini koridora koydu; kız kardeşin bu akşam paten pistinde kaymayacak mı?",
@@ -59192,7 +59192,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet What Time Sorusu (Intention Wh-)",
     "tr": "Bütün müzik listesini ve hoparlörleri hazırladın; doğum günü partisini saat kaçta başlatacaksın?",
@@ -59241,7 +59241,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про запланований час початку за наявними ознаками, вживається 'What time + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Niyet (Prior Plan)",
     "tr": "Abim bütün yıl para biriktirdi ve bir model seçti; gelecek hafta yeni bir elektro gitar alacak.",
@@ -59290,7 +59290,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Те, що він збирав гроші весь рік і вибрав модель, свідчить про попередній намір; для запланованих дій вживається 'is going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, fırının ışıkları kapalı ve kapısı kilitli; fırın bugün açılmayacak.",
@@ -59339,7 +59339,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Вимкнене світло та замкнені двері є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Anne ve baban büyük koliler hazırladı ve bir nakliye kamyonu çağırdı; bu hafta sonu yeni bir daireye mi taşınacaklar?",
@@ -59388,7 +59388,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про план за наявними ознаками підготовки, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Bu sabah taze limon, nane ve şeker aldı; amcan piknik için soğuk limonata yapmayacak mı?",
@@ -59437,7 +59437,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності інгредієнтів вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet Where Sorusu (Intention Wh-)",
     "tr": "Ahşap bir kuş evi ve küçük bir merdiven aldın; kuş evini bahçede nereye asacaksın?",
@@ -59486,7 +59486,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про заплановане місце за наявними ознаками, вживається 'Where + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Dün yeni koşu ayakkabıları ve bir kronometre aldım; yarın sabah parkta beş kilometre koşacağım.",
@@ -59535,7 +59535,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля кросівок та секундоміра учора свідчить про попередній намір; для запланованих дій вживається 'am going to + V1' ('I am going to run')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, sokak kedisi çoktan bahçe duvarının üzerinden atladı; şimdi kutudaki sütünü içmeyecek.",
@@ -59584,7 +59584,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Те, що кіт уже перестрибнув через огорожу, є очевидним доказом зараз; для заперечних прогнозів вживається 'isn't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde bir makas ve renkli kağıtlar var; bugün küçük yeğenin için kağıt uçaklar mı yapacaksın?",
@@ -59633,7 +59633,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками в руках, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Taze ekmekleri ve peynirleri piknik sepetine yerleştirdi; teyzen bu öğleden sonra göl kenarında öğle yemeği yemeyecek mi?",
@@ -59682,7 +59682,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності кошика вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet What Sorusu (Intention Wh-)",
     "tr": "Kütüphane masasına beş tane kalın ansiklopedi yığdın; bu öğleden sonra hangi konu hakkında yazı yazacaksın?",
@@ -59731,7 +59731,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про заплановану тему за наявними ознаками на столі, вживається 'What + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Dün eski bir ahşap masa ve zımpara kağıdı aldım; bu hafta sonu garajda masayı yenileyeceğim.",
@@ -59780,7 +59780,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля столу та наждачного паперу учора свідчить про попередній намір; для запланованих дій вживається 'am going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, kütüphanedeki bütün sandalyeler dolu ve dışarıda uzun bir sıra var; bugün içeride boş masa bulamayacağız.",
@@ -59829,7 +59829,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Зайняті стільці та довга черга надворі є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'aren't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde bir sulama kabı ve küçük bir kürek var; bugün öğleden sonra çiçek tarhındaki yabani otları mı temizleyeceksin?",
@@ -59878,7 +59878,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками в руках, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Yün ipliklerini ve örgü şişlerini koltuğa koydu; büyükannen bu akşam yeni bir atkı örmeyecek mi?",
@@ -59927,7 +59927,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet Which Sorusu (Intention Wh-)",
     "tr": "Mutfak masasına dört farklı makarna paketi çıkardın; bu akşam hangi yemeği hazırlayacaksın?",
@@ -59976,7 +59976,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про запланований вибір за наявними ознаками на столі, вживається 'Which ... + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Dün yeni un, maya ve büyük bir fırın tepsisi aldık; bu pazar sabahı çocuklar için ev yapımı pizza yapacağız.",
@@ -60025,7 +60025,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля борошна, дріжджів та дека учора свідчить про попередній намір; для запланованих дій вживається 'be going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, postacı sokağın sonundaki apartmanlara yürüdü; bugün bizim kapımıza mektup bırakmayacak.",
@@ -60074,7 +60074,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Те, що листоноша пішов у кінець вулиці, є очевидним доказом зараз; для заперечних прогнозів вживається 'isn't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde dikiş iğnesi ve renkli düğmeler var; bugün eski ceketini mi onaracaksın?",
@@ -60123,7 +60123,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками в руках, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Taze çilekleri ve kremayı buzdolabına koydu; ablan bu akşamki misafirler için meyveli tatlı yapmayacak mı?",
@@ -60172,7 +60172,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності інгредієнтів вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet How Sorusu (Intention Wh-)",
     "tr": "Bütün yeni kitapları ve dergileri halının üzerine dizdin; bu öğleden sonra kitaplığı nasıl düzenleyeceksin?",
@@ -60221,7 +60221,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про запланований спосіб дії за наявними ознаками на килимі, вживається 'How + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Dün kırtasiyeden renkli kartonlar ve yapıştırıcı aldık; bu öğleden sonra oturma odasında büyük bir doğum günü afişi yapacağız.",
@@ -60270,7 +60270,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля картону та клею учора свідчить про попередній намір; для запланованих дій вживається 'be going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, sokak lambaları erken yandı ve bulvar neredeyse boş; bu akşam burada trafik sıkışıklığı olmayacak.",
@@ -60319,7 +60319,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Майже порожній бульвар є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'there isn't going to be'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde bir çaydanlık ve taze nane yaprakları var; bugün misafirler için bitki çayı mı demleyeceksin?",
@@ -60368,7 +60368,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками в руках, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Paltosunu ve atkısını şimdiden giydi; baban bu akşam köpeği mahallede yürüyüşe çıkarmayacak mı?",
@@ -60417,7 +60417,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet When Sorusu (Intention Wh-)",
     "tr": "Bütün kirli tabakları ve bardakları lavabonun yanına topladın; bulaşıkları ne zaman yıkayacaksın?",
@@ -60466,7 +60466,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про запланований час дії за наявними ознаками біля раковини, вживається 'When + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Dün evcil hayvan dükkanından büyük bir cam akvaryum ve renkli çakıl taşları aldık; bu akşam çocuklar için iki küçük japon balığı getireceğiz.",
@@ -60515,7 +60515,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля акваріума та камінців учора свідчить про попередній намір; для запланованих дій вживається 'be going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, güneş çok sıcak ve dondurma şimdiden eriyor; külah beş dakika bile dayanmayacak.",
@@ -60564,7 +60564,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Те, що морозиво вже тане, є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde bir mezura ve uzun beyaz kumaş var; bugün yatak odası pencereleri için yeni perdeler mi dikeceksin?",
@@ -60613,7 +60613,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками в руках, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Sıcak çay termosunu ve sandviçleri sırt çantasına koydu; dayın yarın sabahki dağ gezisine katılmayacak mı?",
@@ -60662,7 +60662,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet Which Sorusu (Intention Wh-)",
     "tr": "Oturma odasındaki sehpaya üç farklı kutu oyunu ve atıştırmalıklar koydun; bu akşam kuzenlerinle hangi oyunu oynayacaksın?",
@@ -60711,7 +60711,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про запланований вибір за наявними ознаками на столику, вживається 'Which ... + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Dün kırtasiyeden yeni bir suluboya seti ve kalın resim kağıtları aldım; bu hafta sonu balkon masasında kuş resimleri yapacağım.",
@@ -60760,7 +60760,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля акварелі та паперу учора свідчить про попередній намір; для запланованих дій вживається 'am going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, küçük kardeşinin oyuncak arabasının pilleri tamamen bitti; araba şimdi hareket etmeyecek.",
@@ -60809,7 +60809,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Сілі батарейки є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde sıcak süt sürahisi ve bir kakao paketi var; bugün çocuklar için sıcak çikolata mı yapacaksın?",
@@ -60858,7 +60858,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками в руках, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Çizmelerini ve yağmurluğunu ön kapının yanına çıkardı; büyükbaban bu sabah bahçedeki sebzeleri sulamayacak mı?",
@@ -60907,7 +60907,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet Why Sorusu (Intention Wh-)",
     "tr": "Oturma odasındaki bütün kitapları büyük karton kutulara doldurdun; bu kutuları neden tavan arasına taşıyacaksın?",
@@ -60956,7 +60956,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про причину запланованої дії за наявними ознаками, вживається 'Why + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Dün yeni kamp fenerleri ve kalın uyku tulumları aldık; gelecek hafta sonu ulusal parkta yıldızları izleyeceğiz.",
@@ -61005,7 +61005,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля похідних ліхтарів та спальних мішків учора свідчить про попередній намір; для запланованих дій вживається 'be going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, deniz suyu çok soğuk ve sahilde hiç kimse yüzmüyor; çocukların bugün denize girmeyecek.",
@@ -61054,7 +61054,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Крижана вода та порожній пляж є очевидними доказами зараз; для заперечних прогнозів на основі видимих доказів вживається 'aren't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde taze fesleğen demeti ve domates sosu kavanozu var; bugün öğle yemeği için İtalyan makarnası mı pişireceksin?",
@@ -61103,7 +61103,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками в руках, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Bütün yeni kelimeleri renkli kartlara yazdı; kız kardeşin bu akşam İngilizce sınavına çalışmayacak mı?",
@@ -61152,7 +61152,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності карток вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet Where Sorusu (Intention Wh-)",
     "tr": "Üç tane yeni fotoğraf çerçevesi ve küçük çiviler aldın; bu çerçeveleri oturma odasında nereye asacaksın?",
@@ -61201,7 +61201,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про заплановане місце за наявними ознаками, вживається 'Where + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Önceden Verilmiş Karar ve Hazırlık (Prior Plan)",
     "tr": "Dün marketten taze ceviz, bal ve yulaf aldık; yarın sabah kahvaltıda sıcak granola kaseleri hazırlayacağız.",
@@ -61250,7 +61250,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля інгредієнтів учора свідчить про попередній намір; для запланованих дій вживається 'be going to + V1' ('we are going to prepare')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Görsel Kanıta Dayalı Olumsuz Öngörü (Visible Evidence)",
     "tr": "Bak, sokak köpeği karnını doyurdu ve şimdi kulübesinde uyuyor; bütün öğleden sonra havlamayacak.",
@@ -61299,7 +61299,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Те, що собака наївся і спить, є очевидним доказом зараз; для заперечних прогнозів на основі видимих доказів вживається 'isn't going to + V1'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet Yes/No Sorusu (Intention Yes/No Question)",
     "tr": "Elinde bir kalem ve boş bir doğum günü kartı var; bugün arkadaşına kısa bir mesaj mı yazacaksın?",
@@ -61348,7 +61348,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про намір людини за наявними ознаками в руках, вживається 'Are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Niyet ve Kanıt Olumsuz Soru (Negative Question)",
     "tr": "Bütün yeni tohumları ve küçük küreğini bahçe masasına koydu; annen bu sabah saksılara fesleğen ekmeyecek mi?",
@@ -61397,7 +61397,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення попереднього плану в заперечному питанні за наявності підготовки вживається 'Isn't + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "GOING_TO",
     "category": "going to - Plan ve Niyet What Sorusu (Intention Wh-)",
     "tr": "Bütün temiz çarşafları ve yastık kılıflarını yatağın üzerine çıkardın; bu öğleden sonra yatak odasında ne değiştireceksin?",
@@ -61446,7 +61446,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про заплановану дію за наявними ознаками на ліжку, вживається 'What + are + підмет + going to + V1?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous (Future) - Biletli Akvaryum Gezisi Düzenlemesi (Fixed Arrangement)",
     "tr": "Deniz altı tüneli biletlerimizi dün internetten aldık ve saatimizi ayırttık; yarın öğleden sonra şehir akvaryumunu geziyoruz.",
@@ -61495,7 +61495,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля квитків онлайн і бронювання часу свідчать про чітку домовленість на майбутнє; у такому контексті вживається Present Continuous ('we are visiting')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous (Future) - Olumsuz Tiyatro ve Etkinlik Düzenlemesi (Negative Arrangement)",
     "tr": "Tiyatro gişesi az önce mesaj gönderdi ve akşam gösterisini iptal etti; teyzem bu cuma akşamı müzikal izlemeyecek.",
@@ -61544,7 +61544,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для повідомлення про скасовану виставу в особистому розкладі на майбутнє вживається заперечна форма Present Continuous ('isn't watching')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous (Future) - Yüzme Havuzu Rezervasyonu Yes/No Sorusu (Arrangement Question)",
     "tr": "Dün spor merkezinden kulvar ayırttın; yarın sabah saat sekizde antrenörünle yüzme antrenmanı yapacak mısın?",
@@ -61593,7 +61593,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про тренування із заброньованою доріжкою в басейні, вживається 'Are + підмет + V-ing?' ('are you practicing?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous (Future) - Olumsuz Ulaşım ve Tren Düzenlemesi Sorusu (Negative Arrangement Question)",
     "tr": "Yataklı tren bileti cüzdanında duruyor; amcan yarın gece gece treniyle Ankara'ya gitmeyecek mi?",
@@ -61642,7 +61642,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення запланованої подорожі поїздом із квитком в заперечному питанні вживається 'Isn't + підмет + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous (Future) - Takvim Düzenlemesi Who Sorusu (Arrangement Wh-)",
     "tr": "Bütün misafir listesini dün onayladınız; yarın öğleden sonra havaalanından büyükbabanı kim karşılıyor?",
@@ -61691,7 +61691,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо, хто саме зустрічає в аеропорту за затвердженим планом, вживається 'Who + is + V-ing?' ('who is picking up?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous (Future) - Biletli Doğa Parkı ve Teleferik Düzenlemesi (Fixed Arrangement)",
     "tr": "Teleferik biletlerimizi dün internetten aldık ve sabah seferini ayırttık; yarın sabah dağ zirvesine çıkıyoruz.",
@@ -61740,7 +61740,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Купівля квитків онлайн і бронювання ранкового рейсу свідчать про чітку домовленість на майбутнє; у такому контексті вживається Present Continuous ('we are going up')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous (Future) - Olumsuz Müze ve Sergi Düzenlemesi (Negative Arrangement)",
     "tr": "Müze yönetimi az önce duyuru yayınladı ve gece turunu iptal etti; rehberimiz bu cumartesi akşamı ziyaretçilere sarayı gezdirmeyecek.",
@@ -61789,7 +61789,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для повідомлення про скасовану екскурсію в розкладі на майбутнє вживається заперечна форма Present Continuous ('isn't showing')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous (Future) - Tekne Turu Rezervasyonu Yes/No Sorusu (Arrangement Question)",
     "tr": "Dün limandan tekne bileti ayırttınız; yarın öğleden sonra saat üçte körfezde yelkenli turuna katılacak mısın?",
@@ -61838,7 +61838,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Коли ми питаємо про прогулянку на човні із заброньованими квитками, вживається 'Are + підмет + V-ing?' ('are you taking?')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous (Future) - Olumsuz Tiyatro ve Opera Düzenlemesi Sorusu (Negative Arrangement Question)",
     "tr": "Opera biletleri masasının üzerinde duruyor; ablan bu pazar akşamı şehir operasındaki gösteriye gitmeyecek mi?",
@@ -61887,7 +61887,7 @@ const FF_QUESTION_BANK = [
     "expUA": "Для уточнення запланованої оперної вистави з квитками в заперечному питанні вживається 'Isn't + підмет + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PRES_CONT",
     "category": "Present Continuous (Future) - Takvim Düzenlemesi What Time Sorusu (Arrangement Wh-)",
     "tr": "Fotoğraf stüdyosundan dün randevu aldınız; yarın sabah aile fotoğraflarını saat kaçta çektiriyorsunuz?",
@@ -61934,6 +61934,5 @@ const FF_QUESTION_BANK = [
     "expTR": "Önceden alınmış bir fotoğraf stüdyosu randevusunun saatini sorarken 'What time + are + özne + V-ing?' ('what time are you taking?') yapısı kullanılır.",
     "expEN": "Use 'What time + are + subject + V-ing?' ('what time are you taking?') when asking about a booked photo studio appointment.",
     "expUA": "Коли ми питаємо про час підтвердженого запису у фотостудії, вживається 'What time + are + підмет + V-ing?' ('what time are you taking?')."
-  },
-
+  }
 ];
