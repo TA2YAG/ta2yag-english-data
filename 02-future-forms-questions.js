@@ -61934,5 +61934,2946 @@ const FF_QUESTION_BANK = [
     "expTR": "Önceden alınmış bir fotoğraf stüdyosu randevusunun saatini sorarken 'What time + are + özne + V-ing?' ('what time are you taking?') yapısı kullanılır.",
     "expEN": "Use 'What time + are + subject + V-ing?' ('what time are you taking?') when asking about a booked photo studio appointment.",
     "expUA": "Коли ми питаємо про час підтвердженого запису у фотостудії, вживається 'What time + are + підмет + V-ing?' ('what time are you taking?')."
-  }
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar (Spontaneous Decision)",
+    "tr": "Kapı çalıyor; şimdi ben açacağım.",
+    "ua": "Хтось сту́кає у две́рі; я за́раз відчиню́.",
+    "uaPron": "htos STUkaye u DVErı; ya ZAraz vidçıNYU",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Someone is knocking; I will open it.",
+        "pron": "SAMvan iz NAking; ay vil OUpın it",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Someone is knocking; I am opening it.",
+        "pron": "SAMvan iz NAking; ay em OUpıning it",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kapı o an çaldığı için konuşma anında verilen anlık bir karar vardır; önceden ayarlanmış takvim planlarını anlatan Present Continuous ('am opening') yerine 'will' kullanılır."
+      },
+      {
+        "en": "Someone is knocking; I will to open it.",
+        "pron": "SAMvan iz NAking; ay vil tu OUpın it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz; fiil doğrudan yalın halde ('open') gelir."
+      },
+      {
+        "en": "Someone is knocking; I will opens it.",
+        "pron": "SAMvan iz NAking; ay vil OUpınz it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiile '-s' takısı eklenmez; yalın hal ('open') kullanılır."
+      },
+      {
+        "en": "Someone is knocking; I opened it now.",
+        "pron": "SAMvan iz NAking; ay OUpınd it nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kapı şu an çalmaktadır ve eylem henüz gerçekleşmemiştir; geçmiş zaman ('opened') yerine 'will open' gerekir."
+      }
+    ],
+    "expTR": "Kapının çalması üzerine konuşma anında verilen anlık kararlarda (spontaneous decisions) 'will + V1' ('I will open') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will open') for spontaneous decisions made at the moment of speaking.",
+    "expUA": "Для спонтанних рішень, прийнятих у момент мовлення, вживається 'will + V1' ('I will open')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Kişisel Tahmin Olumsuz (Personal Prediction)",
+    "tr": "Bence yarın bu şehirde yağmur yağmayacak.",
+    "ua": "Я ду́маю, за́втра в цьо́му мі́сті не дощи́тиме.",
+    "uaPron": "ya DUmaju, ZAVtra v TSYOmu MİSti ne doşÇItıme",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I think it isn't raining there tomorrow.",
+        "pron": "ay Θingk it İzınt REYning deır tıMOrou",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I think' ifadesi kişisel bir tahmini gösterir; hava durumu gibi insan dışındaki kişisel tahminlerde kesin randevu zamanı ('isn't raining') değil 'won't' kullanılır."
+      },
+      {
+        "en": "I think it won't rain in this city.",
+        "pron": "ay Θingk it vount reyn in dis Sİti",
+        "tag": "will (Kişisel Tahmin)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I think it won't to rain in town.",
+        "pron": "ay Θingk it vount tu reyn in taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'won't' ('will not') yardımcı fiilinden sonra 'to' edatı gelmez; fiil yalın halde ('rain') kullanılır."
+      },
+      {
+        "en": "I think it doesn't rain in this city.",
+        "pron": "ay Θingk it DAzınt reyn in dis Sİti",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't rain') genel doğa olaylarını anlatır; 'I think' ile başlayan geleceğe yönelik kişisel tahmin için 'won't rain' gerekir."
+      },
+      {
+        "en": "I think it not will rain in town.",
+        "pron": "ay Θingk it nat vil reyn in taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuzluk eki 'not', 'will' yardımcı fiilinden önce değil sonra ('will not / won't') yer almalıdır."
+      }
+    ],
+    "expTR": "Somut bir görsel kanıt olmadan 'I think' gibi ifadelerle yapılan kişisel gelecek tahminlerinde 'will / won't + V1' ('won't rain') kullanılır.",
+    "expEN": "Use 'will / won't + V1' ('won't rain') for personal future predictions with 'I think' when there is no physical evidence.",
+    "expUA": "Для особистих прогнозів зі словами 'I think' без очевидних доказів вживається 'will / won't + V1' ('won't rain')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Rica Yes/No Sorusu (Polite Request)",
+    "tr": "Burası çok sıcak; pencereyi açar mısın?",
+    "ua": "Тут ду́же спеко́тно; ти відчи́ниш вікно́?",
+    "uaPron": "tut DUje speKOTno; tı vidÇInış vikNO",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "It's very hot; are you opening windows?",
+        "pron": "its VEri hat; aar yuu OUpıning VİNdouz",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Odanın sıcak olması üzerine o an yapılan bir rica söz konusudur; önceden ayarlanmış planları soran Present Continuous ('are you opening') yerine 'Will you...?' kullanılır."
+      },
+      {
+        "en": "It's very hot; will you to open it?",
+        "pron": "its VEri hat; vil yuu tu OUpın it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Will you' soru yapısında ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('open') yer almalıdır."
+      },
+      {
+        "en": "It's very hot; will you open the window?",
+        "pron": "its VEri hat; vil yuu OUpın dı VİNdou",
+        "tag": "will (Rica / İstek)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "It's very hot; do you open the window?",
+        "pron": "its VEri hat; duu yuu OUpın dı VİNdou",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('Do you open...?') genel alışkanlıkları sorar; o anki sıcak hava nedeniyle ricada bulunmak için 'Will you open...?' gerekir."
+      },
+      {
+        "en": "It's very hot; you will open the window?",
+        "pron": "its VEri hat; yuu vil OUpın dı VİNdou",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('Will you open...?') gelmelidir."
+      }
+    ],
+    "expTR": "Bir kimseden o an bir şey yapmasını rica ederken 'Will + özne + V1?' ('Will you open...?') soru kalıbı kullanılır.",
+    "expEN": "Use 'Will + subject + V1?' ('Will you open...?') to make a polite request at the moment of speaking.",
+    "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you open...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Söz ve Güvence Olumsuz Soru (Promise / Assurance Negative Question)",
+    "tr": "Merak etme, arkadaşın sırrımızı saklamayacak mı?",
+    "ua": "Не хвилю́йся, хіба́ твій друг не збереже́ таємни́цю?",
+    "uaPron": "ne hvıLYUYsya, hiBA tviy drug ne zbereJE tayemNItsyu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't worry; isn't your friend keeping our secret?",
+        "pron": "dount VÖri; İzınt yor frend Kİİping aur Sİİkrıt",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bir söz veya güvenceyi teyit ederken takvim düzenlemesi bildiren Present Continuous ('isn't ... keeping') yerine 'Won't' kullanılır."
+      },
+      {
+        "en": "Don't worry; won't your friend to keep it?",
+        "pron": "dount VÖri; vount yor frend tu kiip it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil 'to' edatı olmadan yalın halde ('keep') kullanılmalıdır."
+      },
+      {
+        "en": "Don't worry; doesn't your friend keep the secret?",
+        "pron": "dount VÖri; DAzınt yor frend kiip dı Sİİkrıt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... keep') genel alışkanlığı sorar; geleceğe dair söz ve güvence teyidi için 'Won't ... keep' gerekir."
+      },
+      {
+        "en": "Don't worry; won't your friend keep the secret?",
+        "pron": "dount VÖri; vount yor frend kiip dı Sİİkrıt",
+        "tag": "will (Söz / Güvence)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't worry; your friend won't keep the secret?",
+        "pron": "dount VÖri; yor frend vount kiip dı Sİİkrıt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'won't' yardımcı fiili özneden ('your friend') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Söz ve güvence anlamı taşıyan olumsuz sorularda 'Won't + özne + V1?' ('Won't your friend keep...?') yapısı kullanılır.",
+    "expEN": "Use 'Won't + subject + V1?' ('Won't your friend keep...?') in negative questions expressing reassurance or a promise.",
+    "expUA": "У заперечних питаннях зі значенням обіцянки чи запевнення вживається 'Won't + підмет + V1?' ('Won't your friend keep...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Teklif ve Seçim What Sorusu (Spontaneous Offer Wh-)",
+    "tr": "Yorgun görünüyorsun; şimdi ne içeceksin?",
+    "ua": "Ти вигляда́єш вто́мленим; що ти за́раз ви́п'єш?",
+    "uaPron": "tı vıhlyaDAyeş VTOMlenım; şço tı ZAraz VIp'yeş",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "You look tired; what are you drinking now?",
+        "pron": "yuu luk TAYırd; vat aar yuu DRİNGking nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kişinin yorgun görünmesi üzerine o an yapılan bir ikram ve anlık seçim sorusudur; önceden ayarlanmış planları soran Present Continuous ('are you drinking') yerine 'will you drink' kullanılır."
+      },
+      {
+        "en": "You look tired; what will you to drink?",
+        "pron": "yuu luk TAYırd; vat vil yuu tu dringk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('drink') gelir."
+      },
+      {
+        "en": "You look tired; what do you drink now?",
+        "pron": "yuu luk TAYırd; vat duu yuu dringk nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('what do you drink') genel içecek alışkanlığını sorar; o anki anlık kararı sormak için 'what will you drink' gerekir."
+      },
+      {
+        "en": "You look tired; what you will drink now?",
+        "pron": "yuu luk TAYırd; vat yuu vil dringk nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('what will you drink') yer almalıdır."
+      },
+      {
+        "en": "You look tired; what will you drink now?",
+        "pron": "yuu luk TAYırd; vat vil yuu dringk nau",
+        "tag": "will (Anlık Seçim)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anındaki duruma göre karşı tarafın anlık kararını sorarken 'What + will + özne + V1?' ('what will you drink?') kalıbı kullanılır.",
+    "expEN": "Use 'What + will + subject + V1?' ('what will you drink?') when asking for someone's spontaneous decision at the moment.",
+    "expUA": "Коли ми питаємо про спонтанне рішення співрозмовника в момент мовлення, вживається 'What + will + підмет + V1?' ('what will you drink?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar ve Teklif (Spontaneous Offer)",
+    "tr": "Bu kutular ağır; şimdi sana yardım edeceğim.",
+    "ua": "Ці коро́бки важкі́; я за́раз допоможу́ тобі́.",
+    "uaPron": "tsi koROBkı vajKİ; ya ZAraz dopomoJU toBİ",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "These boxes are heavy; I will help you.",
+        "pron": "diiz BAKsız aar HEvi; ay vil help yuu",
+        "tag": "will (Anlık Teklif)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "These boxes are heavy; I am helping you.",
+        "pron": "diiz BAKsız aar HEvi; ay em HELping yuu",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kutuların ağır olduğu görülünce konuşma anında sunulan anlık bir yardım teklifi vardır; önceden ayarlanmış takvim planlarını anlatan Present Continuous ('am helping') yerine 'will' kullanılır."
+      },
+      {
+        "en": "These boxes are heavy; I will to help.",
+        "pron": "diiz BAKsız aar HEvi; ay vil tu help",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz; ana fiil doğrudan yalın halde ('help') gelir."
+      },
+      {
+        "en": "These boxes are heavy; I will helps you.",
+        "pron": "diiz BAKsız aar HEvi; ay vil helps yuu",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiile '-s' takısı eklenmez; yalın hal ('help') kullanılır."
+      },
+      {
+        "en": "These boxes are heavy; I helped you now.",
+        "pron": "diiz BAKsız aar HEvi; ay helpt yuu nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardım henüz yapılmamıştır ve konuşma anında teklif edilmektedir; geçmiş zaman ('helped') yerine 'will help' gerekir."
+      }
+    ],
+    "expTR": "Ağır kutuları görünce konuşma anında yapılan anlık tekliflerde (spontaneous offers) 'will + V1' ('I will help') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will help') for spontaneous offers made at the moment of speaking.",
+    "expUA": "Для спонтанних пропозицій допомоги в момент мовлення вживається 'will + V1' ('I will help')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Kişisel Tahmin Olumsuz (Personal Prediction)",
+    "tr": "Bence bu maçı rakip takım kazanmayacak.",
+    "ua": "Я ду́маю, кома́нда суперника не ви́грає цей матч.",
+    "uaPron": "ya DUmaju, koMANda suPERnıka ne VIhraye tsey matç",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I think that team isn't winning today.",
+        "pron": "ay Θingk det tiim İzınt Vİning tıDEY",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I think' ifadesi kişisel tahmini gösterir; maç sonucu gibi kesinleşmemiş kişisel tahminlerde takvim planı bildiren Present Continuous ('isn't winning') yerine 'won't' kullanılır."
+      },
+      {
+        "en": "I think that team won't win the match.",
+        "pron": "ay Θingk det vount vin dı meç",
+        "tag": "will (Kişisel Tahmin)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I think that team won't to win today.",
+        "pron": "ay Θingk det vount tu vin tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'won't' ('will not') yardımcı fiilinden sonra 'to' edatı gelmez; fiil yalın halde ('win') kullanılır."
+      },
+      {
+        "en": "I think that team doesn't win the match.",
+        "pron": "ay Θingk det DAzınt vin dı meç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't win') genel alışkanlıkları anlatır; 'I think' ile yapılan geleceğe yönelik kişisel tahmin için 'won't win' gerekir."
+      },
+      {
+        "en": "I think that team not will win today.",
+        "pron": "ay Θingk det nat vil vin tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuzluk eki 'not', 'will' yardımcı fiilinden önce değil sonra ('will not / won't') yer almalıdır."
+      }
+    ],
+    "expTR": "Somut bir kanıt olmadan 'I think' gibi ifadelerle yapılan kişisel gelecek tahminlerinde 'will / won't + V1' ('won't win') kullanılır.",
+    "expEN": "Use 'will / won't + V1' ('won't win') for personal future predictions with 'I think' when there is no concrete evidence.",
+    "expUA": "Для особистих прогнозів зі словами 'I think' без очевидних доказів вживається 'will / won't + V1' ('won't win')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Rica Yes/No Sorusu (Polite Request)",
+    "tr": "Tuzluk çok uzakta; tuzu bana uzatır mısın?",
+    "ua": "Сільни́чка ду́же дале́ко; ти передаси́ сіль?",
+    "uaPron": "silNIÇka DUje daLEko; tı peredaSI sil",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "It's far away; are you passing salt?",
+        "pron": "its faar ıVEY; aar yuu PEsing soolt",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Masada o an yapılan bir rica söz konusudur; önceden ayarlanmış planları soran Present Continuous ('are you passing') yerine 'Will you...?' kullanılır."
+      },
+      {
+        "en": "It's far away; will you to pass?",
+        "pron": "its faar ıVEY; vil yuu tu pes",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Will you' soru yapısında ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('pass') yer almalıdır."
+      },
+      {
+        "en": "It's far away; will you pass the salt?",
+        "pron": "its faar ıVEY; vil yuu pes dı soolt",
+        "tag": "will (Rica / İstek)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "It's far away; do you pass the salt?",
+        "pron": "its faar ıVEY; duu yuu pes dı soolt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('Do you pass...?') genel alışkanlıkları sorar; masada o an ricada bulunmak için 'Will you pass...?' gerekir."
+      },
+      {
+        "en": "It's far away; you will pass the salt?",
+        "pron": "its faar ıVEY; yuu vil pes dı soolt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('Will you pass...?') gelmelidir."
+      }
+    ],
+    "expTR": "Bir kimseden o an bir şey yapmasını rica ederken 'Will + özne + V1?' ('Will you pass...?') soru kalıbı kullanılır.",
+    "expEN": "Use 'Will + subject + V1?' ('Will you pass...?') to make a polite request at the moment of speaking.",
+    "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you pass...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Söz ve Güvence Olumsuz Soru (Promise / Assurance Negative Question)",
+    "tr": "Üzülme, oğlun bu dersi kaçırmayacak mı?",
+    "ua": "Не засму́чуйся, хіба́ твій син не пропу́стить уро́к?",
+    "uaPron": "ne zasMUçuysya, hiBA tviy sın ne proPUStıt uROK",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't be sad; isn't your son missing class?",
+        "pron": "dount bii sed; İzınt yor san Mİsing kles",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geleceğe dair bir güvenceyi teyit ederken takvim düzenlemesi bildiren Present Continuous ('isn't ... missing') yerine 'Won't' kullanılır."
+      },
+      {
+        "en": "Don't be sad; won't your son to miss?",
+        "pron": "dount bii sed; vount yor san tu mis",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil 'to' edatı olmadan yalın halde ('miss') kullanılmalıdır."
+      },
+      {
+        "en": "Don't be sad; doesn't your son miss class?",
+        "pron": "dount bii sed; DAzınt yor san mis kles",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... miss') genel alışkanlığı sorar; geleceğe dair güvence teyidi için 'Won't ... miss' gerekir."
+      },
+      {
+        "en": "Don't be sad; won't your son miss class?",
+        "pron": "dount bii sed; vount yor san mis kles",
+        "tag": "will (Söz / Güvence)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't be sad; your son won't miss class?",
+        "pron": "dount bii sed; yor san vount mis kles",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'won't' yardımcı fiili özneden ('your son') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Söz ve güvence anlamı taşıyan olumsuz sorularda 'Won't + özne + V1?' ('Won't your son miss...?') yapısı kullanılır.",
+    "expEN": "Use 'Won't + subject + V1?' ('Won't your son miss...?') in negative questions expressing reassurance.",
+    "expUA": "У заперечних питаннях зі значенням запевнення вживається 'Won't + підмет + V1?' ('Won't your son miss...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar Where Sorusu (Spontaneous Decision Wh-)",
+    "tr": "Yağmur başlıyor; şimdi nerede bekleyeceğiz?",
+    "ua": "Почина́ється дощ; де ми за́раз чека́тимемо?",
+    "uaPron": "poçıNAyetsya doşç; de mı ZAraz çeKAtımemo",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "It is raining; where are we waiting now?",
+        "pron": "it iz REYning; veer aar vii VEYting nau",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yağmurun o an başlaması üzerine verilen anlık bir karar sorusudur; önceden ayarlanmış planları soran Present Continuous ('are we waiting') yerine 'will we wait' kullanılır."
+      },
+      {
+        "en": "It is raining; where will we to wait?",
+        "pron": "it iz REYning; veer vil vii tu veyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('wait') gelir."
+      },
+      {
+        "en": "It is raining; where do we wait now?",
+        "pron": "it iz REYning; veer duu vii veyt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('where do we wait') genel alışkanlığı sorar; o anki anlık kararı sormak için 'where will we wait' gerekir."
+      },
+      {
+        "en": "It is raining; where we will wait now?",
+        "pron": "it iz REYning; veer vii vil veyt nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'will' yardımcı fiili 'we' öznesinden önce ('where will we wait') yer almalıdır."
+      },
+      {
+        "en": "It is raining; where will we wait now?",
+        "pron": "it iz REYning; veer vil vii veyt nau",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anındaki duruma göre o an verilecek kararı sorarken 'Where + will + özne + V1?' ('where will we wait?') kalıbı kullanılır.",
+    "expEN": "Use 'Where + will + subject + V1?' ('where will we wait?') when asking for a spontaneous decision at the moment.",
+    "expUA": "Коли ми питаємо про спонтанне рішення в момент мовлення, вживається 'Where + will + підмет + V1?' ('where will we wait?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar (Spontaneous Decision)",
+    "tr": "Telefon çalıyor; şimdi ben cevap vereceğim.",
+    "ua": "Телефо́н дзво́нить; я за́раз відпові́м на дзвіно́к.",
+    "uaPron": "teleFON DZVOnıt; ya ZAraz vidpoVİM na dzviNOK",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The phone is ringing; I will answer.",
+        "pron": "dı foun iz RİNGing; ay vil ENsır",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The phone is ringing; I am answering.",
+        "pron": "dı foun iz RİNGing; ay em ENsıring",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Telefon o an çaldığı için konuşma anında verilen anlık bir karar vardır; önceden ayarlanmış takvim planlarını anlatan Present Continuous ('am answering') yerine 'will' kullanılır."
+      },
+      {
+        "en": "The phone is ringing; I will to answer.",
+        "pron": "dı foun iz RİNGing; ay vil tu ENsır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz; ana fiil doğrudan yalın halde ('answer') gelir."
+      },
+      {
+        "en": "The phone is ringing; I will answers it.",
+        "pron": "dı foun iz RİNGing; ay vil ENsırz it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiile '-s' takısı eklenmez; yalın hal ('answer') kullanılır."
+      },
+      {
+        "en": "The phone is ringing; I answered it now.",
+        "pron": "dı foun iz RİNGing; ay ENsırd it nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Telefon şu an çalmaktadır ve cevap henüz verilmemiştir; geçmiş zaman ('answered') yerine 'will answer' gerekir."
+      }
+    ],
+    "expTR": "Telefonun çalması üzerine konuşma anında verilen anlık kararlarda (spontaneous decisions) 'will + V1' ('I will answer') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will answer') for spontaneous decisions made at the moment of speaking.",
+    "expUA": "Для спонтанних рішень, прийнятих у момент мовлення, вживається 'will + V1' ('I will answer')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Kişisel Tahmin Olumsuz (Personal Prediction)",
+    "tr": "Bence yeni kafe bugün erken kapanmayacak.",
+    "ua": "Я ду́маю, нове́ кафе́ сього́дні не закри́ється ра́но.",
+    "uaPron": "ya DUmaju, noVE kaFE syoHODni ne zaKRIyetsya RAno",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I think the new cafe isn't closing.",
+        "pron": "ay Θingk dı nyuu keFEY İzınt KLOUzing",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I think' ifadesi kişisel bir tahmini gösterir; kesinleşmemiş kişisel gelecek tahminlerinde takvim planı bildiren Present Continuous ('isn't closing') yerine 'won't' kullanılır."
+      },
+      {
+        "en": "I think the new cafe won't close.",
+        "pron": "ay Θingk dı nyuu keFEY vount klouz",
+        "tag": "will (Kişisel Tahmin)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I think the cafe won't to close.",
+        "pron": "ay Θingk dı keFEY vount tu klouz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'won't' ('will not') yardımcı fiilinden sonra 'to' edatı gelmez; fiil yalın halde ('close') kullanılır."
+      },
+      {
+        "en": "I think the new cafe doesn't close.",
+        "pron": "ay Θingk dı nyuu keFEY DAzınt klouz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't close') genel rutini anlatır; 'I think' ile başlayan geleceğe yönelik kişisel tahmin için 'won't close' gerekir."
+      },
+      {
+        "en": "I think the new cafe not close.",
+        "pron": "ay Θingk dı nyuu keFEY nat klouz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gelecek zaman olumsuz cümlede 'won't' ('will not') yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Somut bir kanıt olmadan 'I think' gibi ifadelerle yapılan kişisel gelecek tahminlerinde 'will / won't + V1' ('won't close') kullanılır.",
+    "expEN": "Use 'will / won't + V1' ('won't close') for personal future predictions with 'I think' when there is no concrete evidence.",
+    "expUA": "Для особистих прогнозів зі словами 'I think' без очевидних доказів вживається 'will / won't + V1' ('won't close')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Rica Yes/No Sorusu (Polite Request)",
+    "tr": "Oda çok karanlık; ışığı açar mısın?",
+    "ua": "У кімна́ті ду́же те́мно; ти ввімкне́ш сві́тло?",
+    "uaPron": "u kimNAti DUje TEMno; tı vvimkNEŞ SVİTlo",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "It is dark; are you turning lights?",
+        "pron": "it iz daark; aar yuu TÖRning layts",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Odanın karanlık olması üzerine o an yapılan bir rica söz konusudur; önceden ayarlanmış planları soran Present Continuous ('are you turning') yerine 'Will you...?' kullanılır."
+      },
+      {
+        "en": "It's dark; will you to turn on?",
+        "pron": "its daark; vil yuu tu törn on",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Will you' soru yapısında ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('turn') yer almalıdır."
+      },
+      {
+        "en": "It's dark; will you turn the light?",
+        "pron": "its daark; vil yuu törn dı layt",
+        "tag": "will (Rica / İstek)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "It's dark; do you turn the light?",
+        "pron": "its daark; duu yuu törn dı layt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('Do you turn...?') genel alışkanlıkları sorar; karanlık odada o an ricada bulunmak için 'Will you turn...?' gerekir."
+      },
+      {
+        "en": "It's dark; you will turn the light?",
+        "pron": "its daark; yuu vil törn dı layt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('Will you turn...?') gelmelidir."
+      }
+    ],
+    "expTR": "Bir kimseden o an bir şey yapmasını rica ederken 'Will + özne + V1?' ('Will you turn...?') soru kalıbı kullanılır.",
+    "expEN": "Use 'Will + subject + V1?' ('Will you turn...?') to make a polite request at the moment of speaking.",
+    "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you turn...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Söz ve Güvence Olumsuz Soru (Promise / Assurance Negative Question)",
+    "tr": "Sakin ol, kız kardeşin geç kalmayacak mı?",
+    "ua": "Заспоко́йся, хіба́ твоя́ сестра́ не при́йде вча́сно?",
+    "uaPron": "zaspoKOysya, hiBA tvoYA sesTRA ne PRIYde VÇASno",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Stay calm; isn't your sister arriving soon?",
+        "pron": "stey kaam; İzınt yor SİStır ıRAYving suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geleceğe dair bir güvenceyi teyit ederken takvim düzenlemesi bildiren Present Continuous ('isn't ... arriving') yerine 'Won't' kullanılır."
+      },
+      {
+        "en": "Stay calm; won't your sister to come?",
+        "pron": "stey kaam; vount yor SİStır tu kam",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil 'to' edatı olmadan yalın halde ('come') kullanılmalıdır."
+      },
+      {
+        "en": "Stay calm; doesn't your sister come soon?",
+        "pron": "stey kaam; DAzınt yor SİStır kam suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... come') genel alışkanlığı sorar; geleceğe dair güvence teyidi için 'Won't ... come' gerekir."
+      },
+      {
+        "en": "Stay calm; won't your sister come soon?",
+        "pron": "stey kaam; vount yor SİStır kam suun",
+        "tag": "will (Söz / Güvence)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Stay calm; your sister won't come soon?",
+        "pron": "stey kaam; yor SİStır vount kam suun",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'won't' yardımcı fiili özneden ('your sister') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Söz ve güvence anlamı taşıyan olumsuz sorularda 'Won't + özne + V1?' ('Won't your sister come...?') yapısı kullanılır.",
+    "expEN": "Use 'Won't + subject + V1?' ('Won't your sister come...?') in negative questions expressing reassurance.",
+    "expUA": "У заперечних питаннях зі значенням запевнення вживається 'Won't + підмет + V1?' ('Won't your sister come...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar Who Sorusu (Spontaneous Decision Wh-)",
+    "tr": "Yemek hazır; şimdi tabakları kim taşıyacak?",
+    "ua": "Ї́жа гото́ва; хто за́раз понесе́ тарілки́?",
+    "uaPron": "Yİja hoTOva; hto ZAraz poneSE tarilKI",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Dinner is ready; who is carrying plates?",
+        "pron": "Dİnır iz REdi; huu iz KEriing pleyts",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yemeğin o an hazır olması üzerine verilen anlık görev paylaşımı sorusudur; önceden ayarlanmış planları soran Present Continuous ('is carrying') yerine 'will carry' kullanılır."
+      },
+      {
+        "en": "Dinner is ready; who will to carry?",
+        "pron": "Dİnır iz REdi; huu vil tu KEri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('carry') gelir."
+      },
+      {
+        "en": "Dinner is ready; who carries the plates?",
+        "pron": "Dİnır iz REdi; huu KEriiz dı pleyts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('who carries') genel alışkanlığı sorar; o anki anlık yardımı sormak için 'who will carry' gerekir."
+      },
+      {
+        "en": "Dinner is ready; who carry the plates?",
+        "pron": "Dİnır iz REdi; huu KEri dı pleyts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gelecek zaman sorusunda 'will' yardımcı fiili ('who will carry') eksik bırakılmıştır."
+      },
+      {
+        "en": "Dinner is ready; who will carry plates?",
+        "pron": "Dİnır iz REdi; huu vil KEri pleyts",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anındaki duruma göre o an kimin yardım edeceğini sorarken 'Who + will + V1?' ('who will carry?') kalıbı kullanılır.",
+    "expEN": "Use 'Who + will + V1?' ('who will carry?') when asking who will step in at the moment of speaking.",
+    "expUA": "Коли ми питаємо, хто саме допоможе в момент мовлення, вживається 'Who + will + V1?' ('who will carry?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar (Spontaneous Decision)",
+    "tr": "Süt bitti; şimdi markete ben gideceğim.",
+    "ua": "Молоко́ закінчи́лося; я за́раз піду́ в магази́н.",
+    "uaPron": "moloKO zakinÇIlosya; ya ZAraz piDU v mahaZİN",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The milk is finished; I will go.",
+        "pron": "dı milk iz Fİnişt; ay vil gou",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The milk is finished; I am going.",
+        "pron": "dı milk iz Fİnişt; ay em GOUing",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sütün bittiği o an fark edilince konuşma anında verilen anlık bir karar vardır; önceden ayarlanmış takvim planlarını anlatan Present Continuous ('am going') yerine 'will' kullanılır."
+      },
+      {
+        "en": "The milk is finished; I will to go.",
+        "pron": "dı milk iz Fİnişt; ay vil tu gou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz; ana fiil doğrudan yalın halde ('go') gelir."
+      },
+      {
+        "en": "The milk is finished; I will goes now.",
+        "pron": "dı milk iz Fİnişt; ay vil gouz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiile '-es' takısı eklenmez; yalın hal ('go') kullanılır."
+      },
+      {
+        "en": "The milk is finished; I went right now.",
+        "pron": "dı milk iz Fİnişt; ay vent rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Markete henüz gidilmemiştir ve karar konuşma anında verilmektedir; geçmiş zaman ('went') yerine 'will go' gerekir."
+      }
+    ],
+    "expTR": "Sütün bittiğini görünce konuşma anında verilen anlık kararlarda (spontaneous decisions) 'will + V1' ('I will go') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will go') for spontaneous decisions made at the moment of speaking.",
+    "expUA": "Для спонтанних рішень, прийнятих у момент мовлення, вживається 'will + V1' ('I will go')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Kişisel Tahmin Olumsuz (Personal Prediction)",
+    "tr": "Bence bu zor testi herkes geçmeyecek.",
+    "ua": "Я ду́маю, цей складни́й тест не скла́дуть усі́.",
+    "uaPron": "ya DUmaju, tsey skladNIY test ne sklaDUT uSİ",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I think everyone isn't passing this test.",
+        "pron": "ay Θingk EVrivan İzınt PEsing dis test",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I think' ifadesi kişisel bir tahmini gösterir; sınav sonucu gibi kesinleşmemiş kişisel gelecek tahminlerinde takvim planı bildiren Present Continuous ('isn't passing') yerine 'won't' kullanılır."
+      },
+      {
+        "en": "I think everyone won't pass this test.",
+        "pron": "ay Θingk EVrivan vount pes dis test",
+        "tag": "will (Kişisel Tahmin)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I think everyone won't to pass it.",
+        "pron": "ay Θingk EVrivan vount tu pes it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'won't' ('will not') yardımcı fiilinden sonra 'to' edatı gelmez; fiil yalın halde ('pass') kullanılır."
+      },
+      {
+        "en": "I think everyone doesn't pass this test.",
+        "pron": "ay Θingk EVrivan DAzınt pes dis test",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't pass') genel durumu anlatır; 'I think' ile başlayan geleceğe yönelik kişisel tahmin için 'won't pass' gerekir."
+      },
+      {
+        "en": "I think everyone not pass this test.",
+        "pron": "ay Θingk EVrivan nat pes dis test",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gelecek zaman olumsuz cümlede 'won't' ('will not') yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Somut bir kanıt olmadan 'I think' gibi ifadelerle yapılan kişisel gelecek tahminlerinde 'will / won't + V1' ('won't pass') kullanılır.",
+    "expEN": "Use 'will / won't + V1' ('won't pass') for personal future predictions with 'I think' when there is no concrete evidence.",
+    "expUA": "Для особистих прогнозів зі словами 'I think' без очевидних доказів вживається 'will / won't + V1' ('won't pass')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Rica Yes/No Sorusu (Polite Request)",
+    "tr": "Müzik çok yüksek; sesini kısar mısın?",
+    "ua": "Му́зика ду́же гучна́; ти зро́биш її́ тихі́ше?",
+    "uaPron": "MUzıka DUje huçNA; tı ZRObış yiYİ tıHİşe",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The music is loud; are you lowering?",
+        "pron": "dı MYUUzik iz laud; aar yuu LOUıring",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Müziğin o an yüksek olması üzerine yapılan bir rica söz konusudur; önceden ayarlanmış planları soran Present Continuous ('are you lowering') yerine 'Will you...?' kullanılır."
+      },
+      {
+        "en": "The music is loud; will you to lower?",
+        "pron": "dı MYUUzik iz laud; vil yuu tu LOUır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Will you' soru yapısında ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('lower') yer almalıdır."
+      },
+      {
+        "en": "The music is loud; will you lower it?",
+        "pron": "dı MYUUzik iz laud; vil yuu LOUır it",
+        "tag": "will (Rica / İstek)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The music is loud; do you lower it?",
+        "pron": "dı MYUUzik iz laud; duu yuu LOUır it",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('Do you lower...?') genel alışkanlıkları sorar; gürültü nedeniyle o an ricada bulunmak için 'Will you lower...?' gerekir."
+      },
+      {
+        "en": "The music is loud; you will lower it?",
+        "pron": "dı MYUUzik iz laud; yuu vil LOUır it",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('Will you lower...?') gelmelidir."
+      }
+    ],
+    "expTR": "Bir kimseden o an bir şey yapmasını rica ederken 'Will + özne + V1?' ('Will you lower...?') soru kalıbı kullanılır.",
+    "expEN": "Use 'Will + subject + V1?' ('Will you lower...?') to make a polite request at the moment of speaking.",
+    "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you lower...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Söz ve Güvence Olumsuz Soru (Promise / Assurance Negative Question)",
+    "tr": "Korkma, yeni komşumuz bize yardım etmeyecek mi?",
+    "ua": "Не бі́йся, хіба́ наш нови́й сусі́д не допомо́же нам?",
+    "uaPron": "ne BİYsya, hiBA naş noVIY suSİD ne dopoMOje nam",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't fear; isn't our neighbor helping us?",
+        "pron": "dount fiır; İzınt aur NEYbır HELping as",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geleceğe dair bir güvenceyi teyit ederken takvim düzenlemesi bildiren Present Continuous ('isn't ... helping') yerine 'Won't' kullanılır."
+      },
+      {
+        "en": "Don't fear; won't our neighbor to help?",
+        "pron": "dount fiır; vount aur NEYbır tu help",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil 'to' edatı olmadan yalın halde ('help') kullanılmalıdır."
+      },
+      {
+        "en": "Don't fear; doesn't our neighbor help us?",
+        "pron": "dount fiır; DAzınt aur NEYbır help as",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... help') genel alışkanlığı sorar; geleceğe dair güvence teyidi için 'Won't ... help' gerekir."
+      },
+      {
+        "en": "Don't fear; won't our neighbor help us?",
+        "pron": "dount fiır; vount aur NEYbır help as",
+        "tag": "will (Söz / Güvence)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't fear; our neighbor won't help us?",
+        "pron": "dount fiır; aur NEYbır vount help as",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'won't' yardımcı fiili özneden ('our neighbor') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Söz ve güvence anlamı taşıyan olumsuz sorularda 'Won't + özne + V1?' ('Won't our neighbor help...?') yapısı kullanılır.",
+    "expEN": "Use 'Won't + subject + V1?' ('Won't our neighbor help...?') in negative questions expressing reassurance.",
+    "expUA": "У заперечних питаннях зі значенням запевнення вживається 'Won't + підмет + V1?' ('Won't our neighbor help...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar When Sorusu (Spontaneous Decision Wh-)",
+    "tr": "İş bitti; şimdi onu ne zaman kontrol edeceksin?",
+    "ua": "Робо́та гото́ва; коли́ ти за́раз переві́риш її́?",
+    "uaPron": "roBOta hoTOva; koLI tı ZAraz pereVİrış yiYİ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "It is done; when are you checking?",
+        "pron": "it iz dan; ven aar yuu ÇEking",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "İşin o an bitmesi üzerine sorulan anlık bir kontrol sorusudur; önceden ayarlanmış takvim planlarını soran Present Continuous ('are you checking') yerine 'will you check' kullanılır."
+      },
+      {
+        "en": "It is done; when will you to check?",
+        "pron": "it iz dan; ven vil yuu tu çek",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('check') gelir."
+      },
+      {
+        "en": "It is done; when do you check it?",
+        "pron": "it iz dan; ven duu yuu çek it",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('when do you check') genel alışkanlığı sorar; o anki anlık kararı sormak için 'when will you check' gerekir."
+      },
+      {
+        "en": "It is done; when you will check it?",
+        "pron": "it iz dan; ven yuu vil çek it",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('when will you check') yer almalıdır."
+      },
+      {
+        "en": "It is done; when will you check it?",
+        "pron": "it iz dan; ven vil yuu çek it",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anındaki duruma göre karşı tarafın anlık kararını sorarken 'When + will + özne + V1?' ('when will you check?') kalıbı kullanılır.",
+    "expEN": "Use 'When + will + subject + V1?' ('when will you check?') when asking for someone's spontaneous decision at the moment.",
+    "expUA": "Коли ми питаємо про спонтанне рішення співрозмовника в момент мовлення, вживається 'When + will + підмет + V1?' ('when will you check?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar (Spontaneous Decision)",
+    "tr": "Ekmek bitti; şimdi fırına ben koşacağım.",
+    "ua": "Хліб закінчи́вся; я за́раз збі́гаю в пека́рню.",
+    "uaPron": "hlib zakinÇIVsya; ya ZAraz ZBİhayu v peKARnyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The bread is gone; I will run.",
+        "pron": "dı bred iz gon; ay vil ran",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The bread is gone; I am running.",
+        "pron": "dı bred iz gon; ay em RAning",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Ekmeğin bittiği o an fark edilince konuşma anında verilen anlık bir karar vardır; önceden ayarlanmış takvim planlarını anlatan Present Continuous ('am running') yerine 'will' kullanılır."
+      },
+      {
+        "en": "The bread is gone; I will to run.",
+        "pron": "dı bred iz gon; ay vil tu ran",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz; ana fiil doğrudan yalın halde ('run') gelir."
+      },
+      {
+        "en": "The bread is gone; I will runs now.",
+        "pron": "dı bred iz gon; ay vil ranz nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiile '-s' takısı eklenmez; yalın hal ('run') kullanılır."
+      },
+      {
+        "en": "The bread is gone; I ran right now.",
+        "pron": "dı bred iz gon; ay ren rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fırına henüz gidilmemiştir ve karar konuşma anında verilmektedir; geçmiş zaman ('ran') yerine 'will run' gerekir."
+      }
+    ],
+    "expTR": "Ekmeğin bittiğini görünce konuşma anında verilen anlık kararlarda (spontaneous decisions) 'will + V1' ('I will run') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will run') for spontaneous decisions made at the moment of speaking.",
+    "expUA": "Для спонтанних рішень, прийнятих у момент мовлення, вживається 'will + V1' ('I will run')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Kişisel Tahmin Olumsuz (Personal Prediction)",
+    "tr": "Bence bu soğuk günde otobüs gelmeyecek.",
+    "ua": "Я ду́маю, цьо́го холо́дного дня авто́бус не при́йде.",
+    "uaPron": "ya DUmaju, TSYOho hoLODnoho dnya avTObus ne PRIYde",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I think the bus isn't coming today.",
+        "pron": "ay Θingk dı bas İzınt KAming tıDEY",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I think' ifadesi kişisel bir tahmini gösterir; kesinleşmemiş kişisel gelecek tahminlerinde takvim düzenlemesi bildiren Present Continuous ('isn't coming') yerine 'won't' kullanılır."
+      },
+      {
+        "en": "I think the bus won't come today.",
+        "pron": "ay Θingk dı bas vount kam tıDEY",
+        "tag": "will (Kişisel Tahmin)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I think the bus won't to come.",
+        "pron": "ay Θingk dı bas vount tu kam",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'won't' ('will not') yardımcı fiilinden sonra 'to' edatı gelmez; fiil yalın halde ('come') kullanılır."
+      },
+      {
+        "en": "I think the bus doesn't come today.",
+        "pron": "ay Θingk dı bas DAzınt kam tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't come') genel tarifeyi anlatır; 'I think' ile başlayan geleceğe yönelik kişisel tahmin için 'won't come' gerekir."
+      },
+      {
+        "en": "I think the bus not come today.",
+        "pron": "ay Θingk dı bas nat kam tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gelecek zaman olumsuz cümlede 'won't' ('will not') yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Somut bir kanıt olmadan 'I think' gibi ifadelerle yapılan kişisel gelecek tahminlerinde 'will / won't + V1' ('won't come') kullanılır.",
+    "expEN": "Use 'will / won't + V1' ('won't come') for personal future predictions with 'I think' when there is no concrete evidence.",
+    "expUA": "Для особистих прогнозів зі словами 'I think' без очевидних доказів вживається 'will / won't + V1' ('won't come')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Rica Yes/No Sorusu (Polite Request)",
+    "tr": "Çantam çok ağır; kapıyı bana tutar mısın?",
+    "ua": "Моя́ су́мка важка́; ти потрима́єш мені́ две́рі?",
+    "uaPron": "moYA SUMka vajKA; tı potrIMAyeş meNİ DVErı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My bag is heavy; are you holding?",
+        "pron": "may beg iz HEvi; aar yuu HOULding",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çantanın ağır olması üzerine o an yapılan bir rica söz konusudur; önceden ayarlanmış planları soran Present Continuous ('are you holding') yerine 'Will you...?' kullanılır."
+      },
+      {
+        "en": "My bag is heavy; will you to hold?",
+        "pron": "may beg iz HEvi; vil yuu tu hould",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Will you' soru yapısında ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('hold') yer almalıdır."
+      },
+      {
+        "en": "My bag is heavy; will you hold it?",
+        "pron": "may beg iz HEvi; vil yuu hould it",
+        "tag": "will (Rica / İstek)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My bag is heavy; do you hold it?",
+        "pron": "may beg iz HEvi; duu yuu hould it",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('Do you hold...?') genel alışkanlıkları sorar; o anki durum nedeniyle ricada bulunmak için 'Will you hold...?' gerekir."
+      },
+      {
+        "en": "My bag is heavy; you will hold it?",
+        "pron": "may beg iz HEvi; yuu vil hould it",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('Will you hold...?') gelmelidir."
+      }
+    ],
+    "expTR": "Bir kimseden o an bir şey yapmasını rica ederken 'Will + özne + V1?' ('Will you hold...?') soru kalıbı kullanılır.",
+    "expEN": "Use 'Will + subject + V1?' ('Will you hold...?') to make a polite request at the moment of speaking.",
+    "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you hold...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Söz ve Güvence Olumsuz Soru (Promise / Assurance Negative Question)",
+    "tr": "Endişelenme, amcan bize sözünü unutmayacak mı?",
+    "ua": "Не хвилю́йся, хіба́ твій дя́дько не забу́де обіця́нку?",
+    "uaPron": "ne hvıLYUYsya, hiBA tviy DYADko ne zaBUde obiTSYANku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't worry; isn't your uncle forgetting his promise?",
+        "pron": "dount VÖri; İzınt yor ANGkıl fırGEting hiz PRAmis",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geleceğe dair bir güvenceyi teyit ederken takvim düzenlemesi bildiren Present Continuous ('isn't ... forgetting') yerine 'Won't' kullanılır."
+      },
+      {
+        "en": "Don't worry; won't your uncle to forget?",
+        "pron": "dount VÖri; vount yor ANGkıl tu fırGET",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil 'to' edatı olmadan yalın halde ('forget') kullanılmalıdır."
+      },
+      {
+        "en": "Don't worry; doesn't your uncle forget promises?",
+        "pron": "dount VÖri; DAzınt yor ANGkıl fırGET PRAmisız",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... forget') genel alışkanlığı sorar; geleceğe dair güvence teyidi için 'Won't ... forget' gerekir."
+      },
+      {
+        "en": "Don't worry; won't your uncle forget promises?",
+        "pron": "dount VÖri; vount yor ANGkıl fırGET PRAmisız",
+        "tag": "will (Söz / Güvence)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't worry; your uncle won't forget promises?",
+        "pron": "dount VÖri; yor ANGkıl vount fırGET PRAmisız",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'won't' yardımcı fiili özneden ('your uncle') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Söz ve güvence anlamı taşıyan olumsuz sorularda 'Won't + özne + V1?' ('Won't your uncle forget...?') yapısı kullanılır.",
+    "expEN": "Use 'Won't + subject + V1?' ('Won't your uncle forget...?') in negative questions expressing reassurance.",
+    "expUA": "У заперечних питаннях зі значенням запевнення вживається 'Won't + підмет + V1?' ('Won't your uncle forget...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar Where Sorusu (Spontaneous Decision Wh-)",
+    "tr": "Otobüs kaçtı; şimdi nereye yürüyerek gideceğiz?",
+    "ua": "Авто́бус пішо́в; куди́ ми за́раз пі́демо пі́шки?",
+    "uaPron": "avTObus piŞOV; kuDI mı ZAraz Pİdemo PİŞkı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The bus left; where are we walking?",
+        "pron": "dı bas left; veer aar vii VOking",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Otobüsün o an kaçması üzerine sorulan anlık bir karar sorusudur; önceden ayarlanmış takvim planlarını soran Present Continuous ('are we walking') yerine 'will we walk' kullanılır."
+      },
+      {
+        "en": "The bus left; where will we to walk?",
+        "pron": "dı bas left; veer vil vii tu vook",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('walk') gelir."
+      },
+      {
+        "en": "The bus left; where do we walk now?",
+        "pron": "dı bas left; veer duu vii vook nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('where do we walk') genel alışkanlığı sorar; o anki anlık kararı sormak için 'where will we walk' gerekir."
+      },
+      {
+        "en": "The bus left; where we will walk now?",
+        "pron": "dı bas left; veer vii vil vook nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'will' yardımcı fiili 'we' öznesinden önce ('where will we walk') yer almalıdır."
+      },
+      {
+        "en": "The bus left; where will we walk now?",
+        "pron": "dı bas left; veer vil vii vook nau",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anındaki duruma göre o an verilecek kararı sorarken 'Where + will + özne + V1?' ('where will we walk?') kalıbı kullanılır.",
+    "expEN": "Use 'Where + will + subject + V1?' ('where will we walk?') when asking for a spontaneous decision at the moment.",
+    "expUA": "Коли ми питаємо про спонтанне рішення в момент мовлення, вживається 'Where + will + підмет + V1?' ('where will we walk?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar (Spontaneous Decision)",
+    "tr": "Su şişem boş; şimdi mutfaktan su dolduracağım.",
+    "ua": "Моя́ пля́шка поро́жня; я за́раз наллю́ води́ з ку́хні.",
+    "uaPron": "moYA PLYAŞka poROJnya; ya ZAraz nalLYU voDI z KUHni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My bottle is empty; I will fill.",
+        "pron": "may BAtıl iz EMPti; ay vil fil",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My bottle is empty; I am filling.",
+        "pron": "may BAtıl iz EMPti; ay em Fİling",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şişenin boş olduğu o an fark edilince konuşma anında verilen anlık bir karar vardır; önceden ayarlanmış takvim planlarını anlatan Present Continuous ('am filling') yerine 'will' kullanılır."
+      },
+      {
+        "en": "My bottle is empty; I will to fill.",
+        "pron": "may BAtıl iz EMPti; ay vil tu fil",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz; ana fiil doğrudan yalın halde ('fill') gelir."
+      },
+      {
+        "en": "My bottle is empty; I will fills it.",
+        "pron": "may BAtıl iz EMPti; ay vil filz it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiile '-s' takısı eklenmez; yalın hal ('fill') kullanılır."
+      },
+      {
+        "en": "My bottle is empty; I filled it now.",
+        "pron": "may BAtıl iz EMPti; ay fild it nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şişe henüz doldurulmamıştır ve karar konuşma anında verilmektedir; geçmiş zaman ('filled') yerine 'will fill' gerekir."
+      }
+    ],
+    "expTR": "Su şişesinin boş olduğunu görünce konuşma anında verilen anlık kararlarda (spontaneous decisions) 'will + V1' ('I will fill') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will fill') for spontaneous decisions made at the moment of speaking.",
+    "expUA": "Для спонтанних рішень, прийнятих у момент мовлення, вживається 'will + V1' ('I will fill')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Kişisel Tahmin Olumsuz (Personal Prediction)",
+    "tr": "Bence bu pahalı restoran bugün dolmayacak.",
+    "ua": "Я ду́маю, цей дороги́й рестора́н сього́дні не заповниться.",
+    "uaPron": "ya DUmaju, tsey doroHIY restoRAN syoHODni ne zaPOVnıtsya",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I think that expensive cafe isn't filling.",
+        "pron": "ay Θingk det ikSPENsiv keFEY İzınt Fİling",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I think' ifadesi kişisel bir tahmini gösterir; kesinleşmemiş kişisel gelecek tahminlerinde takvim planı bildiren Present Continuous ('isn't filling') yerine 'won't' kullanılır."
+      },
+      {
+        "en": "I think that expensive place won't fill.",
+        "pron": "ay Θingk det ikSPENsiv pleys vount fil",
+        "tag": "will (Kişisel Tahmin)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I think that expensive place won't to fill.",
+        "pron": "ay Θingk det ikSPENsiv pleys vount tu fil",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'won't' ('will not') yardımcı fiilinden sonra 'to' edatı gelmez; fiil yalın halde ('fill') kullanılır."
+      },
+      {
+        "en": "I think that expensive place doesn't fill.",
+        "pron": "ay Θingk det ikSPENsiv pleys DAzınt fil",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't fill') genel rutini anlatır; 'I think' ile başlayan geleceğe yönelik kişisel tahmin için 'won't fill' gerekir."
+      },
+      {
+        "en": "I think that expensive place not fill.",
+        "pron": "ay Θingk det ikSPENsiv pleys nat fil",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gelecek zaman olumsuz cümlede 'won't' ('will not') yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Somut bir kanıt olmadan 'I think' gibi ifadelerle yapılan kişisel gelecek tahminlerinde 'will / won't + V1' ('won't fill') kullanılır.",
+    "expEN": "Use 'will / won't + V1' ('won't fill') for personal future predictions with 'I think' when there is no concrete evidence.",
+    "expUA": "Для особистих прогнозів зі словами 'I think' без очевидних доказів вживається 'will / won't + V1' ('won't fill')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Rica Yes/No Sorusu (Polite Request)",
+    "tr": "Çay çok sıcak; bana soğuk su verir misin?",
+    "ua": "Чай ду́же гаря́чий; ти даси́ мені́ холо́дної води́?",
+    "uaPron": "çay DUje haRYAçıy; tı daSI meNİ hoLODnoyi voDI",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The tea is hot; are you giving water?",
+        "pron": "dı tii iz hat; aar yuu Gİving VOtır",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çayın sıcak olması üzerine o an yapılan bir rica söz konusudur; önceden ayarlanmış planları soran Present Continuous ('are you giving') yerine 'Will you...?' kullanılır."
+      },
+      {
+        "en": "The tea is hot; will you to give?",
+        "pron": "dı tii iz hat; vil yuu tu giv",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Will you' soru yapısında ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('give') yer almalıdır."
+      },
+      {
+        "en": "The tea is hot; will you give water?",
+        "pron": "dı tii iz hat; vil yuu giv VOtır",
+        "tag": "will (Rica / İstek)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The tea is hot; do you give water?",
+        "pron": "dı tii iz hat; duu yuu giv VOtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('Do you give...?') genel alışkanlıkları sorar; o anki durum nedeniyle ricada bulunmak için 'Will you give...?' gerekir."
+      },
+      {
+        "en": "The tea is hot; you will give water?",
+        "pron": "dı tii iz hat; yuu vil giv VOtır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('Will you give...?') gelmelidir."
+      }
+    ],
+    "expTR": "Bir kimseden o an bir şey yapmasını rica ederken 'Will + özne + V1?' ('Will you give...?') soru kalıbı kullanılır.",
+    "expEN": "Use 'Will + subject + V1?' ('Will you give...?') to make a polite request at the moment of speaking.",
+    "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you give...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Söz ve Güvence Olumsuz Soru (Promise / Assurance Negative Question)",
+    "tr": "Merak etme, teyzen hediyeyi getirmeyi unutmayacak mı?",
+    "ua": "Не хвилю́йся, хіба́ твоя́ ті́тка не принесе́ подару́нок?",
+    "uaPron": "ne hvıLYUYsya, hiBA tvoYA TİTka ne prıneSE podaRUnok",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't worry; isn't your aunt bringing a gift?",
+        "pron": "dount VÖri; İzınt yor ent BRİNGing ı gift",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geleceğe dair bir güvenceyi teyit ederken takvim düzenlemesi bildiren Present Continuous ('isn't ... bringing') yerine 'Won't' kullanılır."
+      },
+      {
+        "en": "Don't worry; won't your aunt to bring?",
+        "pron": "dount VÖri; vount yor ent tu bring",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil 'to' edatı olmadan yalın halde ('bring') kullanılmalıdır."
+      },
+      {
+        "en": "Don't worry; doesn't your aunt bring gifts?",
+        "pron": "dount VÖri; DAzınt yor ent bring gifts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... bring') genel alışkanlığı sorar; geleceğe dair güvence teyidi için 'Won't ... bring' gerekir."
+      },
+      {
+        "en": "Don't worry; won't your aunt bring gifts?",
+        "pron": "dount VÖri; vount yor ent bring gifts",
+        "tag": "will (Söz / Güvence)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't worry; your aunt won't bring gifts?",
+        "pron": "dount VÖri; yor ent vount bring gifts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'won't' yardımcı fiili özneden ('your aunt') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Söz ve güvence anlamı taşıyan olumsuz sorularda 'Won't + özne + V1?' ('Won't your aunt bring...?') yapısı kullanılır.",
+    "expEN": "Use 'Won't + subject + V1?' ('Won't your aunt bring...?') in negative questions expressing reassurance.",
+    "expUA": "У заперечних питаннях зі значенням запевнення вживається 'Won't + підмет + V1?' ('Won't your aunt bring...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar How Sorusu (Spontaneous Decision Wh-)",
+    "tr": "Anahtar kayboldu; şimdi içeri nasıl gireceğiz?",
+    "ua": "Ключ загуби́вся; як ми за́раз уві́йдемо всере́дину?",
+    "uaPron": "klyuç zahuBIVsya; yak mı ZAraz uVİYdemo vseREdınu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The key is lost; how are we entering?",
+        "pron": "dı kii iz lost; hau aar vii ENtıring",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Anahtarın o an kaybolması üzerine sorulan anlık bir çözüm sorusudur; önceden ayarlanmış takvim planlarını soran Present Continuous ('are we entering') yerine 'will we enter' kullanılır."
+      },
+      {
+        "en": "It is lost; how will we to enter?",
+        "pron": "it iz lost; hau vil vii tu ENtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('enter') gelir."
+      },
+      {
+        "en": "The key is lost; how do we enter now?",
+        "pron": "dı kii iz lost; hau duu vii ENtır nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('how do we enter') genel yöntemi sorar; o anki anlık çözümü sormak için 'how will we enter' gerekir."
+      },
+      {
+        "en": "The key is lost; how we will enter now?",
+        "pron": "dı kii iz lost; hau vii vil ENtır nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'will' yardımcı fiili 'we' öznesinden önce ('how will we enter') yer almalıdır."
+      },
+      {
+        "en": "The key is lost; how will we enter now?",
+        "pron": "dı kii iz lost; hau vil vii ENtır nau",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anındaki duruma göre o an bulunacak çözümü sorarken 'How + will + özne + V1?' ('how will we enter?') kalıbı kullanılır.",
+    "expEN": "Use 'How + will + subject + V1?' ('how will we enter?') when asking for a spontaneous solution at the moment.",
+    "expUA": "Коли ми питаємо про спонтанне рішення в момент мовлення, вживається 'How + will + підмет + V1?' ('how will we enter?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar (Spontaneous Decision)",
+    "tr": "Kahve döküldü; şimdi masayı ben sileceğim.",
+    "ua": "Ка́ва розлила́ся; я за́раз ви́тру стіл.",
+    "uaPron": "KAva rozlıLAsya; ya ZAraz VItru stil",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The coffee spilled; I will wipe it.",
+        "pron": "dı KOfi spild; ay vil vayp it",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The coffee spilled; I am wiping it.",
+        "pron": "dı KOfi spild; ay em VAYping it",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kahvenin döküldüğü o an fark edilince konuşma anında verilen anlık bir karar vardır; önceden ayarlanmış takvim planlarını anlatan Present Continuous ('am wiping') yerine 'will' kullanılır."
+      },
+      {
+        "en": "The coffee spilled; I will to wipe.",
+        "pron": "dı KOfi spild; ay vil tu vayp",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz; ana fiil doğrudan yalın halde ('wipe') gelir."
+      },
+      {
+        "en": "The coffee spilled; I will wipes it.",
+        "pron": "dı KOfi spild; ay vil vayps it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiile '-s' takısı eklenmez; yalın hal ('wipe') kullanılır."
+      },
+      {
+        "en": "The coffee spilled; I wiped it now.",
+        "pron": "dı KOfi spild; ay vaypt it nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Masa henüz silinmemiştir ve karar konuşma anında verilmektedir; geçmiş zaman ('wiped') yerine 'will wipe' gerekir."
+      }
+    ],
+    "expTR": "Kahvenin döküldüğünü görünce konuşma anında verilen anlık kararlarda (spontaneous decisions) 'will + V1' ('I will wipe') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will wipe') for spontaneous decisions made at the moment of speaking.",
+    "expUA": "Для спонтанних рішень, прийнятих у момент мовлення, вживається 'will + V1' ('I will wipe')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Kişisel Tahmin Olumsuz (Personal Prediction)",
+    "tr": "Bence küçük bebek bu çorbayı içmeyecek.",
+    "ua": "Я ду́маю, мале́ньке немовля́ не ї́стиме цей суп.",
+    "uaPron": "ya DUmaju, maLENke nemovLYA ne YİStıme tsey sup",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I think the little baby isn't eating.",
+        "pron": "ay Θingk dı Lİtıl BEYbi İzınt İİting",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I think' ifadesi kişisel bir tahmini gösterir; kesinleşmemiş kişisel gelecek tahminlerinde takvim planı bildiren Present Continuous ('isn't eating') yerine 'won't' kullanılır."
+      },
+      {
+        "en": "I think the little baby won't eat.",
+        "pron": "ay Θingk dı Lİtıl BEYbi vount iit",
+        "tag": "will (Kişisel Tahmin)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I think the little baby won't to eat.",
+        "pron": "ay Θingk dı Lİtıl BEYbi vount tu iit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'won't' ('will not') yardımcı fiilinden sonra 'to' edatı gelmez; fiil yalın halde ('eat') kullanılır."
+      },
+      {
+        "en": "I think the little baby doesn't eat.",
+        "pron": "ay Θingk dı Lİtıl BEYbi DAzınt iit",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't eat') genel alışkanlığı anlatır; 'I think' ile başlayan geleceğe yönelik kişisel tahmin için 'won't eat' gerekir."
+      },
+      {
+        "en": "I think the little baby not eat.",
+        "pron": "ay Θingk dı Lİtıl BEYbi nat iit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gelecek zaman olumsuz cümlede 'won't' ('will not') yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Somut bir kanıt olmadan 'I think' gibi ifadelerle yapılan kişisel gelecek tahminlerinde 'will / won't + V1' ('won't eat') kullanılır.",
+    "expEN": "Use 'will / won't + V1' ('won't eat') for personal future predictions with 'I think' when there is no concrete evidence.",
+    "expUA": "Для особистих прогнозів зі словами 'I think' без очевидних доказів вживається 'will / won't + V1' ('won't eat')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Rica Yes/No Sorusu (Polite Request)",
+    "tr": "Ellerim çok ıslak; havluyu bana verir misin?",
+    "ua": "Мої́ ру́ки ду́же мо́крі; ти подаси́ мені́ рушни́к?",
+    "uaPron": "moYİ RUkı DUje MOkri; tı podaSI meNİ ruşNIK",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My hands are wet; are you passing?",
+        "pron": "may hendz aar vet; aar yuu PEsing",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Ellerin ıslak olması üzerine o an yapılan bir rica söz konusudur; önceden ayarlanmış planları soran Present Continuous ('are you passing') yerine 'Will you...?' kullanılır."
+      },
+      {
+        "en": "My hands are wet; will you to pass?",
+        "pron": "may hendz aar vet; vil yuu tu pes",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Will you' soru yapısında ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('pass') yer almalıdır."
+      },
+      {
+        "en": "My hands are wet; will you pass towels?",
+        "pron": "may hendz aar vet; vil yuu pes TAUılz",
+        "tag": "will (Rica / İstek)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My hands are wet; do you pass towels?",
+        "pron": "may hendz aar vet; duu yuu pes TAUılz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('Do you pass...?') genel alışkanlıkları sorar; o anki durum nedeniyle ricada bulunmak için 'Will you pass...?' gerekir."
+      },
+      {
+        "en": "My hands are wet; you will pass towels?",
+        "pron": "may hendz aar vet; yuu vil pes TAUılz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('Will you pass...?') gelmelidir."
+      }
+    ],
+    "expTR": "Bir kimseden o an bir şey yapmasını rica ederken 'Will + özne + V1?' ('Will you pass...?') soru kalıbı kullanılır.",
+    "expEN": "Use 'Will + subject + V1?' ('Will you pass...?') to make a polite request at the moment of speaking.",
+    "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you pass...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Söz ve Güvence Olumsuz Soru (Promise / Assurance Negative Question)",
+    "tr": "Üzülme, baban bizi eve götürmeyecek mi?",
+    "ua": "Не суму́й, хіба́ твій та́то не відвезе́ нас додо́му?",
+    "uaPron": "ne suMUY, hiBA tviy TAto ne vidveZE nas doDOmu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't be sad; isn't your dad driving us?",
+        "pron": "dount bii sed; İzınt yor ded DRAYving as",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geleceğe dair bir güvenceyi teyit ederken takvim düzenlemesi bildiren Present Continuous ('isn't ... driving') yerine 'Won't' kullanılır."
+      },
+      {
+        "en": "Don't be sad; won't your dad to drive?",
+        "pron": "dount bii sed; vount yor ded tu drayv",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil 'to' edatı olmadan yalın halde ('drive') kullanılmalıdır."
+      },
+      {
+        "en": "Don't be sad; doesn't your dad drive us?",
+        "pron": "dount bii sed; DAzınt yor ded drayv as",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... drive') genel alışkanlığı sorar; geleceğe dair güvence teyidi için 'Won't ... drive' gerekir."
+      },
+      {
+        "en": "Don't be sad; won't your dad drive us?",
+        "pron": "dount bii sed; vount yor ded drayv as",
+        "tag": "will (Söz / Güvence)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't be sad; your dad won't drive us?",
+        "pron": "dount bii sed; yor ded vount drayv as",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'won't' yardımcı fiili özneden ('your dad') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Söz ve güvence anlamı taşıyan olumsuz sorularda 'Won't + özne + V1?' ('Won't your dad drive...?') yapısı kullanılır.",
+    "expEN": "Use 'Won't + subject + V1?' ('Won't your dad drive...?') in negative questions expressing reassurance.",
+    "expUA": "У заперечних питаннях зі значенням запевнення вживається 'Won't + підмет + V1?' ('Won't your dad drive...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar Where Sorusu (Spontaneous Decision Wh-)",
+    "tr": "Sandalye kırık; şimdi konuğumuz nerede oturacak?",
+    "ua": "Стіле́ць злама́ний; де за́раз сиді́тиме наш гість?",
+    "uaPron": "stiLETS zlaMAnıy; de ZAraz sıDİtıme naş hist",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The chair is broken; where is he sitting?",
+        "pron": "dı çeır iz BROUkın; veer iz hii Sİting",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sandalyenin kırık olduğu o an görülünce sorulan anlık bir çözüm sorusudur; önceden ayarlanmış takvim planlarını soran Present Continuous ('is he sitting') yerine 'will he sit' kullanılır."
+      },
+      {
+        "en": "It is broken; where will he to sit?",
+        "pron": "it iz BROUkın; veer vil hii tu sit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('sit') gelir."
+      },
+      {
+        "en": "The chair is broken; where does he sit?",
+        "pron": "dı çeır iz BROUkın; veer daz hii sit",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('where does he sit') genel alışkanlığı sorar; o anki kırık sandalye durumuna göre anlık çözümü sormak için 'where will he sit' gerekir."
+      },
+      {
+        "en": "The chair is broken; where he will sit?",
+        "pron": "dı çeır iz BROUkın; veer hii vil sit",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'will' yardımcı fiili 'he' öznesinden önce ('where will he sit') yer almalıdır."
+      },
+      {
+        "en": "The chair is broken; where will he sit?",
+        "pron": "dı çeır iz BROUkın; veer vil hii sit",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anındaki duruma göre o an bulunacak çözümü sorarken 'Where + will + özne + V1?' ('where will he sit?') kalıbı kullanılır.",
+    "expEN": "Use 'Where + will + subject + V1?' ('where will he sit?') when asking for a spontaneous solution at the moment.",
+    "expUA": "Коли ми питаємо про спонтанне рішення в момент мовлення, вживається 'Where + will + підмет + V1?' ('where will he sit?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar (Spontaneous Decision)",
+    "tr": "Telefonum kapandı; şimdi onu şarja takacağım.",
+    "ua": "Мій телефо́н ви́мкнувся; я за́раз заря́джу його́.",
+    "uaPron": "miy teleFON VIMknuvsya; ya ZAraz zarYAdju yoHO",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My phone died; I will charge it.",
+        "pron": "may foun dayd; ay vil çaarc it",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My phone died; I am charging it.",
+        "pron": "may foun dayd; ay em ÇAARcing it",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Telefonun kapandığı o an fark edilince konuşma anında verilen anlık bir karar vardır; önceden ayarlanmış takvim planlarını anlatan Present Continuous ('am charging') yerine 'will' kullanılır."
+      },
+      {
+        "en": "My phone died; I will to charge.",
+        "pron": "may foun dayd; ay vil tu çaarc",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz; ana fiil doğrudan yalın halde ('charge') gelir."
+      },
+      {
+        "en": "My phone died; I will charges it.",
+        "pron": "may foun dayd; ay vil ÇAARcız it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiile '-s' takısı eklenmez; yalın hal ('charge') kullanılır."
+      },
+      {
+        "en": "My phone died; I charged it now.",
+        "pron": "may foun dayd; ay çaarct it nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Telefon henüz şarja takılmamıştır ve karar konuşma anında verilmektedir; geçmiş zaman ('charged') yerine 'will charge' gerekir."
+      }
+    ],
+    "expTR": "Telefonun kapandığını görünce konuşma anında verilen anlık kararlarda (spontaneous decisions) 'will + V1' ('I will charge') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will charge') for spontaneous decisions made at the moment of speaking.",
+    "expUA": "Для спонтанних рішень, прийнятих у момент мовлення, вживається 'will + V1' ('I will charge')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Kişisel Tahmin Olumsuz (Personal Prediction)",
+    "tr": "Bence bu uzun film erken bitmeyecek.",
+    "ua": "Я ду́маю, цей до́вгий фільм не закі́нчиться ра́но.",
+    "uaPron": "ya DUmaju, tsey DOVhıy film ne zaKİNçıtsya RAno",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I think this movie isn't ending soon.",
+        "pron": "ay Θingk dis MUUvi İzınt ENding suun",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I think' ifadesi kişisel bir tahmini gösterir; kesinleşmemiş kişisel gelecek tahminlerinde takvim planı bildiren Present Continuous ('isn't ending') yerine 'won't' kullanılır."
+      },
+      {
+        "en": "I think this movie won't end soon.",
+        "pron": "ay Θingk dis MUUvi vount end suun",
+        "tag": "will (Kişisel Tahmin)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I think this movie won't to end.",
+        "pron": "ay Θingk dis MUUvi vount tu end",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'won't' ('will not') yardımcı fiilinden sonra 'to' edatı gelmez; fiil yalın halde ('end') kullanılır."
+      },
+      {
+        "en": "I think this movie doesn't end soon.",
+        "pron": "ay Θingk dis MUUvi DAzınt end suun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't end') genel durumu anlatır; 'I think' ile başlayan geleceğe yönelik kişisel tahmin için 'won't end' gerekir."
+      },
+      {
+        "en": "I think this movie not end soon.",
+        "pron": "ay Θingk dis MUUvi nat end suun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gelecek zaman olumsuz cümlede 'won't' ('will not') yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Somut bir kanıt olmadan 'I think' gibi ifadelerle yapılan kişisel gelecek tahminlerinde 'will / won't + V1' ('won't end') kullanılır.",
+    "expEN": "Use 'will / won't + V1' ('won't end') for personal future predictions with 'I think' when there is no concrete evidence.",
+    "expUA": "Для особистих прогнозів зі словами 'I think' без очевидних доказів вживається 'will / won't + V1' ('won't end')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Rica Yes/No Sorusu (Polite Request)",
+    "tr": "Yerler çok ıslak; burada biraz bekler misin?",
+    "ua": "Підло́га мо́кра; ти почека́єш тут тро́хи?",
+    "uaPron": "pidLOha MOkra; tı poçeKAyeş tut TROhı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The floor is wet; are you waiting?",
+        "pron": "dı floor iz vet; aar yuu VEYting",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yerin ıslak olması üzerine o an yapılan bir rica söz konusudur; önceden ayarlanmış planları soran Present Continuous ('are you waiting') yerine 'Will you...?' kullanılır."
+      },
+      {
+        "en": "The floor is wet; will you to wait?",
+        "pron": "dı floor iz vet; vil yuu tu veyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Will you' soru yapısında ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('wait') yer almalıdır."
+      },
+      {
+        "en": "The floor is wet; will you wait here?",
+        "pron": "dı floor iz vet; vil yuu veyt hiır",
+        "tag": "will (Rica / İstek)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The floor is wet; do you wait here?",
+        "pron": "dı floor iz vet; duu yuu veyt hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('Do you wait...?') genel alışkanlıkları sorar; o anki durum nedeniyle ricada bulunmak için 'Will you wait...?' gerekir."
+      },
+      {
+        "en": "The floor is wet; you will wait here?",
+        "pron": "dı floor iz vet; yuu vil veyt hiır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('Will you wait...?') gelmelidir."
+      }
+    ],
+    "expTR": "Bir kimseden o an bir şey yapmasını rica ederken 'Will + özne + V1?' ('Will you wait...?') soru kalıbı kullanılır.",
+    "expEN": "Use 'Will + subject + V1?' ('Will you wait...?') to make a polite request at the moment of speaking.",
+    "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you wait...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Söz ve Güvence Olumsuz Soru (Promise / Assurance Negative Question)",
+    "tr": "Sakin ol, kız kardeşin sessiz kalmayacak mı?",
+    "ua": "Будь спокі́йний, хіба́ твоя́ сестра́ не мовча́тиме?",
+    "uaPron": "bud spoKİYnıy, hiBA tvoYA sesTRA ne movÇAtıme",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Be calm; isn't your sister staying quiet?",
+        "pron": "bii kaam; İzınt yor SİStır STEYing KVAYıt",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geleceğe dair bir güvenceyi teyit ederken takvim düzenlemesi bildiren Present Continuous ('isn't ... staying') yerine 'Won't' kullanılır."
+      },
+      {
+        "en": "Be calm; won't your sister to stay?",
+        "pron": "bii kaam; vount yor SİStır tu stey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil 'to' edatı olmadan yalın halde ('stay') kullanılmalıdır."
+      },
+      {
+        "en": "Be calm; doesn't your sister stay quiet?",
+        "pron": "bii kaam; DAzınt yor SİStır stey KVAYıt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... stay') genel alışkanlığı sorar; geleceğe dair güvence teyidi için 'Won't ... stay' gerekir."
+      },
+      {
+        "en": "Be calm; won't your sister stay quiet?",
+        "pron": "bii kaam; vount yor SİStır stey KVAYıt",
+        "tag": "will (Söz / Güvence)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Be calm; your sister won't stay quiet?",
+        "pron": "bii kaam; yor SİStır vount stey KVAYıt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'won't' yardımcı fiili özneden ('your sister') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Söz ve güvence anlamı taşıyan olumsuz sorularda 'Won't + özne + V1?' ('Won't your sister stay...?') yapısı kullanılır.",
+    "expEN": "Use 'Won't + subject + V1?' ('Won't your sister stay...?') in negative questions expressing reassurance.",
+    "expUA": "У заперечних питаннях зі значенням запевнення вживається 'Won't + підмет + V1?' ('Won't your sister stay...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar What Sorusu (Spontaneous Decision Wh-)",
+    "tr": "Onlar çok aç; şimdi ne pişireceksin?",
+    "ua": "Вони́ голо́дні; що ти за́раз приготу́єш?",
+    "uaPron": "voNI hoLODni; şço tı ZAraz prıhoTUyeş",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "They are hungry; what are you cooking?",
+        "pron": "dey aar HANGgri; vat aar yuu KUking",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Misafirlerin o an aç olması üzerine sorulan anlık bir karar sorusudur; önceden ayarlanmış takvim planlarını soran Present Continuous ('are you cooking') yerine 'will you cook' kullanılır."
+      },
+      {
+        "en": "They are hungry; what will you to cook?",
+        "pron": "dey aar HANGgri; vat vil yuu tu kuk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('cook') gelir."
+      },
+      {
+        "en": "They are hungry; what do you cook now?",
+        "pron": "dey aar HANGgri; vat duu yuu kuk nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('what do you cook') genel alışkanlığı sorar; o anki anlık kararı sormak için 'what will you cook' gerekir."
+      },
+      {
+        "en": "They are hungry; what you will cook now?",
+        "pron": "dey aar HANGgri; vat yuu vil kuk nau",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('what will you cook') yer almalıdır."
+      },
+      {
+        "en": "They are hungry; what will you cook now?",
+        "pron": "dey aar HANGgri; vat vil yuu kuk nau",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anındaki duruma göre karşı tarafın anlık kararını sorarken 'What + will + özne + V1?' ('what will you cook?') kalıbı kullanılır.",
+    "expEN": "Use 'What + will + subject + V1?' ('what will you cook?') when asking for someone's spontaneous decision at the moment.",
+    "expUA": "Коли ми питаємо про спонтанне рішення співрозмовника в момент мовлення, вживається 'What + will + підмет + V1?' ('what will you cook?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar (Spontaneous Decision)",
+    "tr": "Kalemim yere düştü; şimdi onu ben alacağım.",
+    "ua": "Моя́ ру́чка впа́ла; я за́раз підніму́ її́.",
+    "uaPron": "moYA RUÇka VPAla; ya ZAraz pidniMU yiYİ",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My pen dropped; I will get it.",
+        "pron": "may pen drapt; ay vil get it",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My pen dropped; I am getting it.",
+        "pron": "may pen drapt; ay em GEting it",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalemin düştüğü o an görülünce konuşma anında verilen anlık bir karar vardır; önceden ayarlanmış takvim planlarını anlatan Present Continuous ('am getting') yerine 'will' kullanılır."
+      },
+      {
+        "en": "My pen dropped; I will to get.",
+        "pron": "may pen drapt; ay vil tu get",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz; ana fiil doğrudan yalın halde ('get') gelir."
+      },
+      {
+        "en": "My pen dropped; I will gets it.",
+        "pron": "may pen drapt; ay vil gets it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiile '-s' takısı eklenmez; yalın hal ('get') kullanılır."
+      },
+      {
+        "en": "My pen dropped; I got it now.",
+        "pron": "may pen drapt; ay gat it nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalem henüz yerden alınmamıştır ve karar konuşma anında verilmektedir; geçmiş zaman ('got') yerine 'will get' gerekir."
+      }
+    ],
+    "expTR": "Kalemin düştüğünü görünce konuşma anında verilen anlık kararlarda (spontaneous decisions) 'will + V1' ('I will get') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will get') for spontaneous decisions made at the moment of speaking.",
+    "expUA": "Для спонтанних рішень, прийнятих у момент мовлення, вживається 'will + V1' ('I will get')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Kişisel Tahmin Olumsuz (Personal Prediction)",
+    "tr": "Bence kız kardeşim bu sıcak çorbayı sevmeyecek.",
+    "ua": "Я ду́маю, мої́й сестрі́ не сподо́бається цей суп.",
+    "uaPron": "ya DUmaju, moYİY sesTRİ ne spoDObayetsya tsey sup",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I think my sister isn't liking soup.",
+        "pron": "ay Θingk may SİStır İzınt LAYking suup",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I think' ifadesi kişisel bir tahmini gösterir; hem kişisel gelecek tahminlerinde hem de 'like' gibi durum fiillerinde Present Continuous yerine 'won't' kullanılır."
+      },
+      {
+        "en": "I think my sister won't like soup.",
+        "pron": "ay Θingk may SİStır vount layk suup",
+        "tag": "will (Kişisel Tahmin)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I think my sister won't to like.",
+        "pron": "ay Θingk may SİStır vount tu layk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'won't' ('will not') yardımcı fiilinden sonra 'to' edatı gelmez; fiil yalın halde ('like') kullanılır."
+      },
+      {
+        "en": "I think my sister doesn't like soup.",
+        "pron": "ay Θingk may SİStır DAzınt layk suup",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't like') genel sevgi veya nefreti anlatır; henüz tadılmamış yemek için geleceğe yönelik kişisel tahminde 'won't like' gerekir."
+      },
+      {
+        "en": "I think my sister not like soup.",
+        "pron": "ay Θingk may SİStır nat layk suup",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gelecek zaman olumsuz cümlede 'won't' ('will not') yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Somut bir kanıt olmadan 'I think' gibi ifadelerle yapılan kişisel gelecek tahminlerinde 'will / won't + V1' ('won't like') kullanılır.",
+    "expEN": "Use 'will / won't + V1' ('won't like') for personal future predictions with 'I think' when there is no concrete evidence.",
+    "expUA": "Для особистих прогнозів зі словами 'I think' без очевидних доказів вживається 'will / won't + V1' ('won't like')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Rica Yes/No Sorusu (Polite Request)",
+    "tr": "İçerisi çok soğuk; lütfen kapıyı kapatır mısın?",
+    "ua": "Тут ду́же хо́лодно; ти зачи́ниш две́рі?",
+    "uaPron": "tut DUje HOlodno; tı zaÇInış DVErı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "It's cold; are you closing the door?",
+        "pron": "its kould; aar yuu KLOUzing dı door",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Havanın soğuk olması üzerine o an yapılan bir rica söz konusudur; önceden ayarlanmış planları soran Present Continuous ('are you closing') yerine 'Will you...?' kullanılır."
+      },
+      {
+        "en": "It's cold; will you to close it?",
+        "pron": "its kould; vil yuu tu klouz it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Will you' soru yapısında ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('close') yer almalıdır."
+      },
+      {
+        "en": "It's cold; will you close the door?",
+        "pron": "its kould; vil yuu klouz dı door",
+        "tag": "will (Rica / İstek)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "It's cold; do you close the door?",
+        "pron": "its kould; duu yuu klouz dı door",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('Do you close...?') genel alışkanlıkları sorar; soğuk hava nedeniyle o an ricada bulunmak için 'Will you close...?' gerekir."
+      },
+      {
+        "en": "It's cold; you will close the door?",
+        "pron": "its kould; yuu vil klouz dı door",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('Will you close...?') gelmelidir."
+      }
+    ],
+    "expTR": "Bir kimseden o an bir şey yapmasını rica ederken 'Will + özne + V1?' ('Will you close...?') soru kalıbı kullanılır.",
+    "expEN": "Use 'Will + subject + V1?' ('Will you close...?') to make a polite request at the moment of speaking.",
+    "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you close...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Söz ve Güvence Olumsuz Soru (Promise / Assurance Negative Question)",
+    "tr": "Merak etme, annen bizi yarın aramayacak mı?",
+    "ua": "Не хвилю́йся, хіба́ твоя́ ма́ма не зателефону́є нам?",
+    "uaPron": "ne hvıLYUYsya, hiBA tvoYA MAma ne zaтелеfoNUye nam",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't worry; isn't your mom calling us?",
+        "pron": "dount VÖri; İzınt yor mam KOOling as",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geleceğe dair bir güvenceyi teyit ederken takvim düzenlemesi bildiren Present Continuous ('isn't ... calling') yerine 'Won't' kullanılır."
+      },
+      {
+        "en": "Don't worry; won't your mom to call?",
+        "pron": "dount VÖri; vount yor mam tu kool",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil 'to' edatı olmadan yalın halde ('call') kullanılmalıdır."
+      },
+      {
+        "en": "Don't worry; doesn't your mom call us?",
+        "pron": "dount VÖri; DAzınt yor mam kool as",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... call') genel alışkanlığı sorar; geleceğe dair güvence teyidi için 'Won't ... call' gerekir."
+      },
+      {
+        "en": "Don't worry; won't your mom call us?",
+        "pron": "dount VÖri; vount yor mam kool as",
+        "tag": "will (Söz / Güvence)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't worry; your mom won't call us?",
+        "pron": "dount VÖri; yor mam vount kool as",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'won't' yardımcı fiili özneden ('your mom') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Söz ve güvence anlamı taşıyan olumsuz sorularda 'Won't + özne + V1?' ('Won't your mom call...?') yapısı kullanılır.",
+    "expEN": "Use 'Won't + subject + V1?' ('Won't your mom call...?') in negative questions expressing reassurance.",
+    "expUA": "У заперечних питаннях зі значенням запевнення вживається 'Won't + підмет + V1?' ('Won't your mom call...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar Who Sorusu (Spontaneous Decision Wh-)",
+    "tr": "Poşetler çok ağır; şimdi kim yardım edecek?",
+    "ua": "Паке́ти ду́же важкі́; хто за́раз допомо́же?",
+    "uaPron": "paKEtı DUje vajKİ; hto ZAraz dopoMOje",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The bags are heavy; who is helping?",
+        "pron": "dı begz aar HEvi; huu iz HELping",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Poşetlerin ağır olması üzerine o an yöneltilen anlık yardım sorusudur; önceden ayarlanmış takvim planlarını soran Present Continuous ('is helping') yerine 'will help' kullanılır."
+      },
+      {
+        "en": "The bags are heavy; who will to help?",
+        "pron": "dı begz aar HEvi; huu vil tu help",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('help') gelir."
+      },
+      {
+        "en": "The bags are heavy; who helps us now?",
+        "pron": "dı begz aar HEvi; huu helps as nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('who helps') genel durumu sorar; o anki anlık yardımı sormak için 'who will help' gerekir."
+      },
+      {
+        "en": "The bags are heavy; who help us now?",
+        "pron": "dı begz aar HEvi; huu help as nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gelecek zaman sorusunda 'will' yardımcı fiili ('who will help') eksik bırakılmıştır."
+      },
+      {
+        "en": "The bags are heavy; who will help now?",
+        "pron": "dı begz aar HEvi; huu vil help nau",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anındaki duruma göre o an kimin yardım edeceğini sorarken 'Who + will + V1?' ('who will help?') kalıbı kullanılır.",
+    "expEN": "Use 'Who + will + V1?' ('who will help?') when asking who will step in at the moment of speaking.",
+    "expUA": "Коли ми питаємо, хто саме допоможе в момент мовлення, вживається 'Who + will + V1?' ('who will help?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar (Spontaneous Decision)",
+    "tr": "Bu masa çok kirli; şimdi onu ben sileceğim.",
+    "ua": "Цей стіл ду́же брудни́й; я за́раз ви́тру його́.",
+    "uaPron": "tsey stil DUje brudNIY; ya ZAraz VItru yoHO",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "This table is dirty; I will clean it.",
+        "pron": "dis TEYbıl iz DÖRti; ay vil kliin it",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This table is dirty; I am cleaning it.",
+        "pron": "dis TEYbıl iz DÖRti; ay em KLİİning it",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Masanın kirli olduğu o an fark edilince konuşma anında verilen anlık bir karar vardır; önceden ayarlanmış takvim planlarını anlatan Present Continuous ('am cleaning') yerine 'will' kullanılır."
+      },
+      {
+        "en": "The table is dirty; I will to clean.",
+        "pron": "dı TEYbıl iz DÖRti; ay vil tu kliin",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz; ana fiil doğrudan yalın halde ('clean') gelir."
+      },
+      {
+        "en": "The table is dirty; I will cleans it.",
+        "pron": "dı TEYbıl iz DÖRti; ay vil kliinz it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiile '-s' takısı eklenmez; yalın hal ('clean') kullanılır."
+      },
+      {
+        "en": "The table is dirty; I cleaned it now.",
+        "pron": "dı TEYbıl iz DÖRti; ay kliind it nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Masa henüz silinmemiştir ve karar konuşma anında verilmektedir; geçmiş zaman ('cleaned') yerine 'will clean' gerekir."
+      }
+    ],
+    "expTR": "Masanın kirli olduğunu görünce konuşma anında verilen anlık kararlarda (spontaneous decisions) 'will + V1' ('I will clean') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will clean') for spontaneous decisions made at the moment of speaking.",
+    "expUA": "Для спонтанних рішень, прийнятих у момент мовлення, вживається 'will + V1' ('I will clean')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Kişisel Tahmin Olumsuz (Personal Prediction)",
+    "tr": "Bence bu pahalı saat uzun süre çalışmayacak.",
+    "ua": "Я ду́маю, цей дороги́й го́динник до́вго не працюва́тиме.",
+    "uaPron": "ya DUmaju, tsey doroHIY hoDINnık DOVho ne pratsyuVAtıme",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I think that expensive watch isn't working long.",
+        "pron": "ay Θingk det ikSPENsiv vaç İzınt VÖRking long",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I think' ifadesi kişisel bir tahmini gösterir; kesinleşmemiş kişisel gelecek tahminlerinde takvim planı bildiren Present Continuous ('isn't working') yerine 'won't' kullanılır."
+      },
+      {
+        "en": "I think that expensive watch won't work long.",
+        "pron": "ay Θingk det ikSPENsiv vaç vount vörk long",
+        "tag": "will (Kişisel Tahmin)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I think that expensive watch won't to work.",
+        "pron": "ay Θingk det ikSPENsiv vaç vount tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'won't' ('will not') yardımcı fiilinden sonra 'to' edatı gelmez; fiil yalın halde ('work') kullanılır."
+      },
+      {
+        "en": "I think that expensive watch doesn't work long.",
+        "pron": "ay Θingk det ikSPENsiv vaç DAzınt vörk long",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't work') genel durumu anlatır; 'I think' ile başlayan geleceğe yönelik kişisel tahmin için 'won't work' gerekir."
+      },
+      {
+        "en": "I think that expensive watch not work long.",
+        "pron": "ay Θingk det ikSPENsiv vaç nat vörk long",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gelecek zaman olumsuz cümlede 'won't' ('will not') yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Somut bir kanıt olmadan 'I think' gibi ifadelerle yapılan kişisel gelecek tahminlerinde 'will / won't + V1' ('won't work') kullanılır.",
+    "expEN": "Use 'will / won't + V1' ('won't work') for personal future predictions with 'I think' when there is no concrete evidence.",
+    "expUA": "Для особистих прогнозів зі словами 'I think' без очевидних доказів вживається 'will / won't + V1' ('won't work')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Rica Yes/No Sorusu (Polite Request)",
+    "tr": "Ellerim dolu; lütfen kapıyı bana açar mısın?",
+    "ua": "У ме́не за́йняті ру́ки; ти відчи́ниш мені́ две́рі?",
+    "uaPron": "u MEne ZAYnyati RUkı; tı vidÇInış meNİ DVErı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My hands are full; are you opening it?",
+        "pron": "may hendz aar ful; aar yuu OUpıning it",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Ellerin dolu olması üzerine o an yapılan bir rica söz konusudur; önceden ayarlanmış planları soran Present Continuous ('are you opening') yerine 'Will you...?' kullanılır."
+      },
+      {
+        "en": "My hands are full; will you to open?",
+        "pron": "may hendz aar ful; vil yuu tu OUpın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Will you' soru yapısında ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('open') yer almalıdır."
+      },
+      {
+        "en": "My hands are full; will you open it?",
+        "pron": "may hendz aar ful; vil yuu OUpın it",
+        "tag": "will (Rica / İstek)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My hands are full; do you open it?",
+        "pron": "may hendz aar ful; duu yuu OUpın it",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('Do you open...?') genel alışkanlıkları sorar; o anki durum nedeniyle ricada bulunmak için 'Will you open...?' gerekir."
+      },
+      {
+        "en": "My hands are full; you will open it?",
+        "pron": "may hendz aar ful; yuu vil OUpın it",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('Will you open...?') gelmelidir."
+      }
+    ],
+    "expTR": "Bir kimseden o an bir şey yapmasını rica ederken 'Will + özne + V1?' ('Will you open...?') soru kalıbı kullanılır.",
+    "expEN": "Use 'Will + subject + V1?' ('Will you open...?') to make a polite request at the moment of speaking.",
+    "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you open...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Söz ve Güvence Olumsuz Soru (Promise / Assurance Negative Question)",
+    "tr": "Üzülme, baban bugün erken gelmeyecek mi?",
+    "ua": "Не суму́й, хіба́ твій та́то не при́йде ра́но?",
+    "uaPron": "ne suMUY, hiBA tviy TAto ne PRIYde RAno",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't be sad; isn't your dad arriving early?",
+        "pron": "dount bii sed; İzınt yor ded ıRAYving ÖRli",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geleceğe dair bir güvenceyi teyit ederken takvim düzenlemesi bildiren Present Continuous ('isn't ... arriving') yerine 'Won't' kullanılır."
+      },
+      {
+        "en": "Don't be sad; won't your dad to arrive?",
+        "pron": "dount bii sed; vount yor ded tu ıRAYV",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil 'to' edatı olmadan yalın halde ('arrive') kullanılmalıdır."
+      },
+      {
+        "en": "Don't be sad; doesn't your dad arrive early?",
+        "pron": "dount bii sed; DAzınt yor ded ıRAYV ÖRli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... arrive') genel alışkanlığı sorar; geleceğe dair güvence teyidi için 'Won't ... arrive' gerekir."
+      },
+      {
+        "en": "Don't be sad; won't your dad arrive early?",
+        "pron": "dount bii sed; vount yor ded ıRAYV ÖRli",
+        "tag": "will (Söz / Güvence)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't be sad; your dad won't arrive early?",
+        "pron": "dount bii sed; yor ded vount ıRAYV ÖRli",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'won't' yardımcı fiili özneden ('your dad') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Söz ve güvence anlamı taşıyan olumsuz sorularda 'Won't + özne + V1?' ('Won't your dad arrive...?') yapısı kullanılır.",
+    "expEN": "Use 'Won't + subject + V1?' ('Won't your dad arrive...?') in negative questions expressing reassurance.",
+    "expUA": "У заперечних питаннях зі значенням запевнення вживається 'Won't + підмет + V1?' ('Won't your dad arrive...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar How Sorusu (Spontaneous Decision Wh-)",
+    "tr": "Otobüs kaçtı; şimdi eve nasıl döneceğiz?",
+    "ua": "Авто́бус пої́хав; як ми за́раз поверне́мося додо́му?",
+    "uaPron": "avTObus poYİhav; yak mı ZAraz poverNEmosya doDOmu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The bus left; how are we going home?",
+        "pron": "dı bas left; hau aar vii GOUing houm",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Otobüsün o an kaçması üzerine sorulan anlık bir çözüm sorusudur; önceden ayarlanmış takvim planlarını soran Present Continuous ('are we going') yerine 'will we go' kullanılır."
+      },
+      {
+        "en": "The bus left; how will we to go?",
+        "pron": "dı bas left; hau vil vii tu gou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('go') gelir."
+      },
+      {
+        "en": "The bus left; how do we go home?",
+        "pron": "dı bas left; hau duu vii gou houm",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('how do we go') genel ulaşım alışkanlığını sorar; o anki anlık çözümü sormak için 'how will we go' gerekir."
+      },
+      {
+        "en": "The bus left; how we will go home?",
+        "pron": "dı bas left; hau vii vil gou houm",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'will' yardımcı fiili 'we' öznesinden önce ('how will we go') yer almalıdır."
+      },
+      {
+        "en": "The bus left; how will we go home?",
+        "pron": "dı bas left; hau vil vii gou houm",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anındaki duruma göre o an bulunacak çözümü sorarken 'How + will + özne + V1?' ('how will we go?') kalıbı kullanılır.",
+    "expEN": "Use 'How + will + subject + V1?' ('how will we go?') when asking for a spontaneous solution at the moment.",
+    "expUA": "Коли ми питаємо про спонтанне рішення в момент мовлення, вживається 'How + will + підмет + V1?' ('how will we go?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar ve Teklif (Spontaneous Offer)",
+    "tr": "Kapı zili çalıyor; şimdi kapıyı ben açacağım.",
+    "ua": "Дзво́нить у две́рі; я за́раз відчиню́ две́рі.",
+    "uaPron": "DZVOnıt u DVErı; ya ZAraz vidçıNYU DVErı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The bell rings; I will open doors.",
+        "pron": "dı bel ringz; ay vil OUpın doorz",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The bell rings; I am opening doors.",
+        "pron": "dı bel ringz; ay em OUpıning doorz",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Zilin çalması üzerine konuşma anında verilen anlık bir karar vardır; önceden ayarlanmış takvim planlarını anlatan Present Continuous ('am opening') yerine 'will' kullanılır."
+      },
+      {
+        "en": "The bell rings; I will to open.",
+        "pron": "dı bel ringz; ay vil tu OUpın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz; ana fiil doğrudan yalın halde ('open') gelir."
+      },
+      {
+        "en": "The bell rings; I will opens it.",
+        "pron": "dı bel ringz; ay vil OUpınz it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiile '-s' takısı eklenmez; yalın hal ('open') kullanılır."
+      },
+      {
+        "en": "The bell rings; I opened it now.",
+        "pron": "dı bel ringz; ay OUpınd it nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kapı henüz açılmamıştır ve karar konuşma anında verilmektedir; geçmiş zaman ('opened') yerine 'will open' gerekir."
+      }
+    ],
+    "expTR": "Zilin çaldığını duyunca konuşma anında verilen anlık kararlarda (spontaneous decisions) 'will + V1' ('I will open') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will open') for spontaneous decisions made at the moment of speaking.",
+    "expUA": "Для спонтанних рішень, прийнятих у момент мовлення, вживається 'will + V1' ('I will open')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Kişisel Tahmin Olumsuz (Personal Prediction)",
+    "tr": "Bence yeni köpeğimiz gece yüksek sesle havlamayacak.",
+    "ua": "Я ду́маю, наш нови́й соба́ка не га́вкатиме вночі́.",
+    "uaPron": "ya DUmaju, naş noVIY soBAka ne HAVkatıme vnoÇİ",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I think our new puppy isn't barking.",
+        "pron": "ay Θingk aur nyuu PApi İzınt BAARking",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I think' ifadesi kişisel bir tahmini gösterir; kesinleşmemiş kişisel gelecek tahminlerinde takvim planı bildiren Present Continuous ('isn't barking') yerine 'won't' kullanılır."
+      },
+      {
+        "en": "I think our new puppy won't bark.",
+        "pron": "ay Θingk aur nyuu PApi vount baark",
+        "tag": "will (Kişisel Tahmin)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I think our puppy won't to bark.",
+        "pron": "ay Θingk aur PApi vount tu baark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'won't' ('will not') yardımcı fiilinden sonra 'to' edatı gelmez; fiil yalın halde ('bark') kullanılır."
+      },
+      {
+        "en": "I think our new puppy doesn't bark.",
+        "pron": "ay Θingk aur nyuu PApi DAzınt baark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't bark') genel durumu anlatır; 'I think' ile başlayan geleceğe yönelik kişisel tahmin için 'won't bark' gerekir."
+      },
+      {
+        "en": "I think our new puppy not bark.",
+        "pron": "ay Θingk aur nyuu PApi nat baark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gelecek zaman olumsuz cümlede 'won't' ('will not') yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Somut bir kanıt olmadan 'I think' gibi ifadelerle yapılan kişisel gelecek tahminlerinde 'will / won't + V1' ('won't bark') kullanılır.",
+    "expEN": "Use 'will / won't + V1' ('won't bark') for personal future predictions with 'I think' when there is no concrete evidence.",
+    "expUA": "Для особистих прогнозів зі словами 'I think' без очевидних доказів вживається 'will / won't + V1' ('won't bark')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Rica Yes/No Sorusu (Polite Request)",
+    "tr": "Pencere açık; lütfen kazağımı bana uzatır mısın?",
+    "ua": "Вікно́ відчи́нене; ти подаси́ мені́ мій све́тр?",
+    "uaPron": "vikNO vidÇInene; tı podaSI meNİ miy SVETR",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The window is open; are you passing?",
+        "pron": "dı VİNdou iz OUpın; aar yuu PEsing",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Pencerenin açık olması üzerine o an yapılan bir rica söz konusudur; önceden ayarlanmış planları soran Present Continuous ('are you passing') yerine 'Will you...?' kullanılır."
+      },
+      {
+        "en": "The window is open; will you to?",
+        "pron": "dı VİNdou iz OUpın; vil yuu tu",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Will you' soru yapısında ana fiilden önce 'to' edatı kullanılmaz ve ana fiil ('pass') eksik bırakılamaz."
+      },
+      {
+        "en": "The window is open; will you pass?",
+        "pron": "dı VİNdou iz OUpın; vil yuu pes",
+        "tag": "will (Rica / İstek)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The window is open; do you pass?",
+        "pron": "dı VİNdou iz OUpın; duu yuu pes",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('Do you pass...?') genel alışkanlıkları sorar; o anki durum nedeniyle ricada bulunmak için 'Will you pass...?' gerekir."
+      },
+      {
+        "en": "The window is open; you will pass?",
+        "pron": "dı VİNdou iz OUpın; yuu vil pes",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('Will you pass...?') gelmelidir."
+      }
+    ],
+    "expTR": "Bir kimseden o an bir şey yapmasını rica ederken 'Will + özne + V1?' ('Will you pass...?') soru kalıbı kullanılır.",
+    "expEN": "Use 'Will + subject + V1?' ('Will you pass...?') to make a polite request at the moment of speaking.",
+    "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you pass...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Söz ve Güvence Olumsuz Soru (Promise / Assurance Negative Question)",
+    "tr": "Korkma, ablan bize yardım etmeyi bırakmayacak mı?",
+    "ua": "Не бі́йся, хіба́ твоя́ сестра́ не допомо́же нам?",
+    "uaPron": "ne BİYsya, hiBA tvoYA sesTRA ne dopoMOje nam",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't fear; isn't your sister helping us?",
+        "pron": "dount fiır; İzınt yor SİStır HELping as",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geleceğe dair bir güvenceyi teyit ederken takvim düzenlemesi bildiren Present Continuous ('isn't ... helping') yerine 'Won't' kullanılır."
+      },
+      {
+        "en": "Don't fear; won't your sister to help?",
+        "pron": "dount fiır; vount yor SİStır tu help",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil 'to' edatı olmadan yalın halde ('help') kullanılmalıdır."
+      },
+      {
+        "en": "Don't fear; doesn't your sister help us?",
+        "pron": "dount fiır; DAzınt yor SİStır help as",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... help') genel alışkanlığı sorar; geleceğe dair güvence teyidi için 'Won't ... help' gerekir."
+      },
+      {
+        "en": "Don't fear; won't your sister help us?",
+        "pron": "dount fiır; vount yor SİStır help as",
+        "tag": "will (Söz / Güvence)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't fear; your sister won't help us?",
+        "pron": "dount fiır; yor SİStır vount help as",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'won't' yardımcı fiili özneden ('your sister') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Söz ve güvence anlamı taşıyan olumsuz sorularda 'Won't + özne + V1?' ('Won't your sister help...?') yapısı kullanılır.",
+    "expEN": "Use 'Won't + subject + V1?' ('Won't your sister help...?') in negative questions expressing reassurance.",
+    "expUA": "У заперечних питаннях зі значенням запевнення вживається 'Won't + підмет + V1?' ('Won't your sister help...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar Which Sorusu (Spontaneous Decision Wh-)",
+    "tr": "Hava çok sıcak; şimdi hangi içeceği alacaksın?",
+    "ua": "Надво́рі спеко́тно; яки́й напі́й ти за́раз ві́зьмеш?",
+    "uaPron": "nadVOri speKOTno; yaKIY naPİY tı ZAraz VİZmeş",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "It is hot; which drink are you buying?",
+        "pron": "it iz hat; viç dringk aar yuu BAYing",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Havanın sıcak olması üzerine o an sorulan anlık bir seçim sorusudur; önceden ayarlanmış takvim planlarını soran Present Continuous ('are you buying') yerine 'will you buy' kullanılır."
+      },
+      {
+        "en": "It is hot; which will you to buy?",
+        "pron": "it iz hat; viç vil yuu tu bay",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiilden önce 'to' edatı kullanılmaz; fiil yalın halde ('buy') gelir."
+      },
+      {
+        "en": "It is hot; which drink do you buy?",
+        "pron": "it iz hat; viç dringk duu yuu bay",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('which drink do you buy') genel alışkanlığı sorar; o anki sıcak havaya göre anlık seçimi sormak için 'will you buy' gerekir."
+      },
+      {
+        "en": "It is hot; which drink you will buy?",
+        "pron": "it iz hat; viç dringk yuu vil bay",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('which drink will you buy') yer almalıdır."
+      },
+      {
+        "en": "It is hot; which drink will you buy?",
+        "pron": "it iz hat; viç dringk vil yuu bay",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anındaki duruma göre karşı tarafın anlık seçimini sorarken 'Which + isim + will + özne + V1?' ('which drink will you buy?') kalıbı kullanılır.",
+    "expEN": "Use 'Which + noun + will + subject + V1?' ('which drink will you buy?') when asking for a spontaneous choice at the moment.",
+    "expUA": "Коли ми питаємо про спонтанний вибір у момент мовлення, вживається 'Which + іменник + will + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar (Spontaneous Decision)",
+    "tr": "Cam kırıldı; şimdi süpürgeyi ben getireceğim.",
+    "ua": "Скло розби́лося; я за́раз принесу́ ві́ник.",
+    "uaPron": "sklo rozBIlosya; ya ZAraz prıneSU Vİnık",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The glass broke; I will bring brooms.",
+        "pron": "dı gles brouk; ay vil bring bruumz",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The glass broke; I am bringing brooms.",
+        "pron": "dı gles brouk; ay em BRİNGing bruumz",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Camın kırıldığı o an fark edilince konuşma anında verilen anlık bir karar vardır; önceden ayarlanmış takvim planlarını anlatan Present Continuous ('am bringing') yerine 'will' kullanılır."
+      },
+      {
+        "en": "The glass broke; I will to bring.",
+        "pron": "dı gles brouk; ay vil tu bring",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz; ana fiil doğrudan yalın halde ('bring') gelir."
+      },
+      {
+        "en": "The glass broke; I will brings it.",
+        "pron": "dı gles brouk; ay vil bringz it",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra ana fiile '-s' takısı eklenmez; yalın hal ('bring') kullanılır."
+      },
+      {
+        "en": "The glass broke; I brought it now.",
+        "pron": "dı gles brouk; ay broot it nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Süpürge henüz getirilmemiştir ve karar konuşma anında verilmektedir; geçmiş zaman ('brought') yerine 'will bring' gerekir."
+      }
+    ],
+    "expTR": "Camın kırıldığını görünce konuşma anında verilen anlık kararlarda (spontaneous decisions) 'will + V1' ('I will bring') kullanılır.",
+    "expEN": "Use 'will + V1' ('I will bring') for spontaneous decisions made at the moment of speaking.",
+    "expUA": "Для спонтанних рішень, прийнятих у момент мовлення, вживається 'will + V1' ('I will bring')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Kişisel Tahmin Olumsuz (Personal Prediction)",
+    "tr": "Bence bu eski araba bugün çalışmayacak.",
+    "ua": "Я ду́маю, ця стара́ маши́на сього́дні не заведе́ться.",
+    "uaPron": "ya DUmaju, tsya staRA maŞIna syoHODni ne zaveDETsya",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I think that old car isn't starting.",
+        "pron": "ay Θingk det ould kaar İzınt STAARting",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I think' ifadesi kişisel bir tahmini gösterir; kesinleşmemiş kişisel gelecek tahminlerinde takvim planı bildiren Present Continuous ('isn't starting') yerine 'won't' kullanılır."
+      },
+      {
+        "en": "I think that old car won't start.",
+        "pron": "ay Θingk det ould kaar vount staart",
+        "tag": "will (Kişisel Tahmin)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I think that old car won't to.",
+        "pron": "ay Θingk det ould kaar vount tu",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'won't' ('will not') yardımcı fiilinden sonra 'to' edatı kullanılmaz ve ana fiil ('start') eksik bırakılamaz."
+      },
+      {
+        "en": "I think that old car doesn't start.",
+        "pron": "ay Θingk det ould kaar DAzınt staart",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't start') genel durumu anlatır; 'I think' ile başlayan geleceğe yönelik kişisel tahmin için 'won't start' gerekir."
+      },
+      {
+        "en": "I think that old car not start.",
+        "pron": "ay Θingk det ould kaar nat staart",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Gelecek zaman olumsuz cümlede 'won't' ('will not') yardımcı fiili eksik bırakılmıştır."
+      }
+    ],
+    "expTR": "Somut bir kanıt olmadan 'I think' gibi ifadelerle yapılan kişisel gelecek tahminlerinde 'will / won't + V1' ('won't start') kullanılır.",
+    "expEN": "Use 'will / won't + V1' ('won't start') for personal future predictions with 'I think' when there is no concrete evidence.",
+    "expUA": "Для особистих прогнозів зі словами 'I think' без очевидних доказів вживається 'will / won't + V1' ('won't start')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Rica Yes/No Sorusu (Polite Request)",
+    "tr": "Sokak çok gürültülü; lütfen televizyonu açar mısın?",
+    "ua": "На ву́лиці гу́чно; ти ввімкне́ш телеві́зор?",
+    "uaPron": "na VUlitsi HUÇno; tı vvimkNEŞ teleVİzor",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The street is loud; are you watching?",
+        "pron": "dı striit iz laud; aar yuu VAçing",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sokağın gürültülü olması üzerine o an yapılan bir rica söz konusudur; önceden ayarlanmış planları soran Present Continuous ('are you watching') yerine 'Will you...?' kullanılır."
+      },
+      {
+        "en": "The street is loud; will you to?",
+        "pron": "dı striit iz laud; vil yuu tu",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Will you' soru yapısında ana fiilden önce 'to' edatı kullanılmaz ve ana fiil ('turn on') eksik bırakılamaz."
+      },
+      {
+        "en": "The street is loud; will you turn?",
+        "pron": "dı striit iz laud; vil yuu törn",
+        "tag": "will (Rica / İstek)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The street is loud; do you turn?",
+        "pron": "dı striit iz laud; duu yuu törn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('Do you turn...?') genel alışkanlıkları sorar; gürültü nedeniyle o an ricada bulunmak için 'Will you turn...?' gerekir."
+      },
+      {
+        "en": "The street is loud; you will turn?",
+        "pron": "dı striit iz laud; yuu vil törn",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı soru cümlesinde 'will' yardımcı fiili 'you' öznesinden önce ('Will you turn...?') gelmelidir."
+      }
+    ],
+    "expTR": "Bir kimseden o an bir şey yapmasını rica ederken 'Will + özne + V1?' ('Will you turn...?') soru kalıbı kullanılır.",
+    "expEN": "Use 'Will + subject + V1?' ('Will you turn...?') to make a polite request at the moment of speaking.",
+    "expUA": "Для ввічливого прохання в момент мовлення вживається питальна форма 'Will + підмет + V1?' ('Will you turn...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Söz ve Güvence Olumsuz Soru (Promise / Assurance Negative Question)",
+    "tr": "Üzülme, kuzenin bizi yarın ziyaret etmeyecek mi?",
+    "ua": "Не суму́й, хіба́ твій кузе́н не відві́дає нас?",
+    "uaPron": "ne suMUY, hiBA tviy kuZEN ne vidVİdaye nas",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't be sad; isn't your cousin visiting us?",
+        "pron": "dount bii sed; İzınt yor KAzın Vİziting as",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geleceğe dair bir güvenceyi teyit ederken takvim düzenlemesi bildiren Present Continuous ('isn't ... visiting') yerine 'Won't' kullanılır."
+      },
+      {
+        "en": "Don't be sad; won't your cousin to visit?",
+        "pron": "dount bii sed; vount yor KAzın tu Vİzit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Won't' yardımcı fiilinden sonra ana fiil 'to' edatı olmadan yalın halde ('visit') kullanılmalıdır."
+      },
+      {
+        "en": "Don't be sad; doesn't your cousin visit us?",
+        "pron": "dount bii sed; DAzınt yor KAzın Vİzit as",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('doesn't ... visit') genel alışkanlığı sorar; geleceğe dair güvence teyidi için 'Won't ... visit' gerekir."
+      },
+      {
+        "en": "Don't be sad; won't your cousin visit us?",
+        "pron": "dount bii sed; vount yor KAzın Vİzit as",
+        "tag": "will (Söz / Güvence)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't be sad; your cousin won't visit us?",
+        "pron": "dount bii sed; yor KAzın vount Vİzit as",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kurallı olumsuz soru cümlesinde 'won't' yardımcı fiili özneden ('your cousin') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Söz ve güvence anlamı taşıyan olumsuz sorularda 'Won't + özne + V1?' ('Won't your cousin visit...?') yapısı kullanılır.",
+    "expEN": "Use 'Won't + subject + V1?' ('Won't your cousin visit...?') in negative questions expressing reassurance.",
+    "expUA": "У заперечних питаннях зі значенням запевнення вживається 'Won't + підмет + V1?' ('Won't your cousin visit...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "WILL",
+    "category": "will - Anlık Karar Where Sorusu (Spontaneous Decision Wh-)",
+    "tr": "Bavullar çok ağır; şimdi onları nereye koyacağız?",
+    "ua": "Валі́зи ду́же важкі́; куди́ ми за́раз їх поста́вимо?",
+    "uaPron": "vaLİzı DUje vajKİ; kuDI mı ZAraz poSTAvımo",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The bags are heavy; where are we putting?",
+        "pron": "dı begz aar HEvi; veer aar vii PUting",
+        "tag": "Bağlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bavulların ağır olması üzerine o an sorulan anlık bir çözüm sorusudur; önceden ayarlanmış takvim planlarını soran Present Continuous ('are we putting') yerine 'will we put' kullanılır."
+      },
+      {
+        "en": "The bags are heavy; where will we to?",
+        "pron": "dı begz aar HEvi; veer vil vii tu",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'will' yardımcı fiilinden sonra 'to' edatı kullanılmaz ve ana fiil ('put') eksik bırakılamaz."
+      },
+      {
+        "en": "The bags are heavy; where do we put?",
+        "pron": "dı begz aar HEvi; veer duu vii put",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geniş Zaman ('where do we put') genel alışkanlığı sorar; o anki duruma göre anlık çözümü sormak için 'where will we put' gerekir."
+      },
+      {
+        "en": "The bags are heavy; where we will put?",
+        "pron": "dı begz aar HEvi; veer vii vil put",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Wh- soru cümlesinde 'will' yardımcı fiili 'we' öznesinden önce ('where will we put') yer almalıdır."
+      },
+      {
+        "en": "The bags are heavy; where will we put?",
+        "pron": "dı begz aar HEvi; veer vil vii put",
+        "tag": "will (Anlık Karar)",
+        "tagClass": "kt-will",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anındaki duruma göre o an bulunacak çözümü sorarken 'Where + will + özne + V1?' ('where will we put?') kalıbı kullanılır.",
+    "expEN": "Use 'Where + will + subject + V1?' ('where will we put?') when asking for a spontaneous solution at the moment.",
+    "expUA": "Коли ми питаємо про спонтанне рішення в момент мовлення, вживається 'Where + will + підмет + V1?' ('where will we put?')."
+  },
+
 ];
