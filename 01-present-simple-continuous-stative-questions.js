@@ -1,6 +1,6 @@
 const PSCS_QUESTION_BANK = [
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Rutin (Present Simple Daily Routine)",
     "tr": "Her sabah saat yedide kahvaltı yaparım.",
@@ -49,7 +49,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоденні звички ('every morning') передаються за допомогою Present Simple ('eat')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Şu Anki Eylem (Present Continuous Now)",
     "tr": "Şu anda bahçede kitap okuyor.",
@@ -98,7 +98,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що відбуваються зараз ('now'), виражаються через Present Continuous ('is reading')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Sevme ve Beğeni (Stative Verb 'like')",
     "tr": "Erkek kardeşim sıcak çikolatayı çok sever.",
@@ -147,7 +147,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Like' (любити) — дієслово стану без закінчення '-ing'; в однині має форму 'likes'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma (Present Simple Questions)",
     "tr": "Onlar büyük bir şehirde mi yaşıyor?",
@@ -196,7 +196,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Запитання про постійне місце проживання із 'they' будується за схемою 'Do + they + дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
     "tr": "Çocuklar şu anda televizyon izlemiyor.",
@@ -490,7 +490,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Незмінні явища природи передаються за допомогою Present Simple ('rises')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Ulaşım ve Tarife (Present Simple)",
     "tr": "Ekspres tren her gün öğlen saat on ikide merkez istasyondan kalkar.",
@@ -539,7 +539,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для регулярних розкладів і щоденних дій використовується Present Simple. Для однини додається закінчення -s (leaves)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Anlık Eylem (Present Continuous)",
     "tr": "Bak! Büyük feribot şu anda limana yanaşıyor.",
@@ -588,7 +588,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для дій, що відбуваються прямо зараз у момент мовлення, вживається конструкція 'am / is / are + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Algı (Stative Verb)",
     "tr": "Sorunu şimdi açıkça anlıyorum, teşekkür ederim.",
@@ -637,7 +637,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' — це дієслово стану (Stative Verb). Навіть якщо йдеться про теперішній момент, воно не вживається із закінченням -ing."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Cümle (Present Simple Negative)",
     "tr": "Turistler hafta sonları bu küçük kafede kahvaltı yapmazlar.",
@@ -686,7 +686,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У Present Simple заперечення для множини утворюється за допомогою 'do not (don't) + початкова форма дієслова'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Wh- Sorusu (Present Continuous Wh-)",
     "tr": "Yolcular şu anda neden bekleme salonunda bekliyorlar?",
@@ -735,7 +735,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У Present Continuous спеціальні питання будуються за схемою: 'Питальне слово + am/is/are + Підмет + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İstek ve İhtiyaç (Stative Verb)",
     "tr": "Arkadaşım şu anda sıcak bir fincan çay istiyor.",
@@ -833,7 +833,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У Present Simple спеціальні питання з підметом в однині утворюються за формулою 'Where + does + підмет + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
     "tr": "Pilot şu anda uçuş planını değiştirmiyor.",
@@ -882,7 +882,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Заперечні речення в Present Continuous утворюються за допомогою 'am / is / are + not + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Bilgi ve Hatırlama (Stative Verb)",
     "tr": "Yeni havaalanının adresini biliyor musun?",
@@ -931,7 +931,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Know' — дієслово стану, яке не вживається із закінченням -ing. Питання утворюються за допомогою 'Do / Does'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sosyal Yaşam (Present Simple)",
     "tr": "Biz genellikle cuma günleri şehir merkezindeki yeni kafede buluşuruz.",
@@ -980,7 +980,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівники частотності, такі як 'usually', позначають регулярні звички і ставляться перед основним дієсловом у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Dinle / Bak İfadesi (Present Continuous)",
     "tr": "Dinle! Uçuş görevlisi önemli bir anons yapıyor.",
@@ -1078,7 +1078,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' — це дієслово стану, яке не вживається із закінченням -ing. Питання утворюються в Present Simple за допомогою 'do / does'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - İş Birliği ve Yardımlaşma (Present Simple)",
     "tr": "Ekip üyeleri yeni gelen meslektaşlarına her zaman yardım ederler.",
@@ -1127,7 +1127,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для загальних фактів і постійної поведінки використовується Present Simple. З підметом у множині дієслово залишається в початковій формі (help)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Şehir Keşfi (Present Continuous)",
     "tr": "Onlar şu anda eski şehrin tarihi sokaklarını keşfediyorlar.",
@@ -1274,7 +1274,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'usually' описує регулярні звички; спеціальні питання в Present Simple з підметом у множині утворюються за схемою 'Where + do + підмет + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Anlık Eylem (Present Continuous)",
     "tr": "Şu an havaalanında uçağımızı bekliyoruz ve birlikte kahve içiyoruz.",
@@ -1323,7 +1323,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дві паралельні дії, що відбуваються в момент мовлення ('right now'), передаються за допомогою Present Continuous: 'are waiting ... and drinking'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Bilgi ve Tanıma (Stative Verb)",
     "tr": "Eski dostum bu şehrin tüm güzel kafelerini çok iyi biliyor.",
@@ -1372,7 +1372,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Know' — це дієслово стану, тому воно ніколи не вживається із закінченням -ing і має форму 'knows' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz ve Alışkanlık (Present Simple Negative)",
     "tr": "Kardeşim hafta sonları erken uyanmayı sevmez, öğlene kadar uyur.",
@@ -1421,7 +1421,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З підметом в однині ('My brother / he') заперечення в Present Simple утворюється за допомогою 'does not + дієслово' ('does not like'), а ствердження — 'дієслово + -s' ('sleeps')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Wh- Sorusu (Present Continuous Wh-)",
     "tr": "Neden bavullarını şu an hazırlıyorsun, tren yarın sabah değil mi?",
@@ -1470,7 +1470,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про причину дії, яка відбувається прямо зараз ('right now'), використовується структура 'Why + are + you + V-ing' ('Why are you packing')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Wh- Sorusu ve Tercih (Stative Verb Wh-)",
     "tr": "Uzun bir yolculuk için hangi koltuğu tercih ediyorsun?",
@@ -1519,7 +1519,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' — дієслово стану, яке не вживається із закінченням -ing. Питання утворюється в Present Simple: 'Which seat do you prefer?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Genel Doğru ve Alışkanlık (Present Simple)",
     "tr": "Müzisyenler her konserden önce sahnede enstrümanlarını akort eder.",
@@ -1568,7 +1568,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для загальних фактів і повторюваних дій ('before every concert') використовується час Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
     "tr": "Şu anda yağmur yağmıyor, sahil boyunca rahatça yürüyebiliriz.",
@@ -1617,7 +1617,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб описати дію, яка не відбувається в момент мовлення ('right now'), використовується конструкція 'It is not (isn't) + V-ing' ('It is not raining')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Kavrama (Stative Verb)",
     "tr": "Bu yeni şarkının sözlerini şimdi çok daha iyi anlıyorum.",
@@ -1666,7 +1666,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' — дієслово стану. Навіть якщо йдеться про теперішній момент ('now'), воно не вживається із закінченням -ing ('I understand')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Tarife ve Wh- Sorusu (Present Simple Wh-)",
     "tr": "Şehir merkezine giden ekspres tren saat kaçta kalkıyor?",
@@ -1715,7 +1715,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про фіксований розклад поїздів, літаків чи автобусів використовується Present Simple: 'What time + does + підмет в однині + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Wh- Sorusu ve Kimlik/Sıklık (Present Simple Wh-)",
     "tr": "Bu sabah kafede öğrencilerle kim pratik yapıyor?",
@@ -1764,7 +1764,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається; у Present Simple дієслово отримує закінчення '-s/-es' (practices)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Anlık Eylem (Present Continuous)",
     "tr": "Şu anda müze girişinde biletlerimiz için sırada bekliyoruz.",
@@ -1813,7 +1813,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Зі словами 'right now' (прямо зараз) дія, що триває в момент мовлення, передається за допомогою Present Continuous: 'are waiting'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hatırlama (Stative Verb)",
     "tr": "Rehberimiz otelin adını şimdi çok net hatırlıyor.",
@@ -1911,7 +1911,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Регулярний графік роботи описується в Present Simple; заперечення для однини утворюється за допомогою 'does not + початкове дієслово' ('does not open')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Wh- Sorusu (Present Continuous Wh-)",
     "tr": "Yolcular şu anda kapıda kiminle konuşuyorlar?",
@@ -1960,7 +1960,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, з ким розмовляють прямо зараз ('right now'), вживається конструкція 'Who + are + підмет + V-ing + прийменник'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Wh- Sorusu ve İhtiyaç (Stative Verb Wh-)",
     "tr": "Yolculuk çantası için şimdi neye ihtiyacın var?",
@@ -2058,7 +2058,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для загальних фактів і повторюваних звичок ('after every workout') вживається час Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
     "tr": "Şef şu anda mutfakta çorba pişirmiyor, müşterilerle sohbet ediyor.",
@@ -2107,7 +2107,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або відбуваються прямо зараз ('right now'), передаються через Present Continuous: 'is not cooking' та 'is chatting'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İnanma ve Güven (Stative Verb)",
     "tr": "Ben senin bu sınavı kolayca geçeceğine inanıyorum.",
@@ -2156,7 +2156,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Believe' — дієслово стану, що виражає думку чи переконання, тому не вживається із закінченням -ing ('I believe')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Wh- Sorusu (Present Simple Wh-)",
     "tr": "Yolcular havaalanı servis otobüsüne nereden biniyorlar?",
@@ -2205,7 +2205,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про загальні факти та регулярні місця посадки використовується Present Simple: 'Where + do + підмет у множині + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Wh- Sorusu ve Ulaşım (Present Simple Wh-)",
     "tr": "Hızlı feribot değil, şehirler arası otobüs terminale ne zaman varıyor?",
@@ -2254,7 +2254,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про розклад прибуття транспорту використовується Present Simple: 'When + does + підмет в однині + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Anlık Eylem (Present Continuous)",
     "tr": "Görevli şu anda yolcuların biniş kartlarını kapıda kontrol ediyor.",
@@ -2303,7 +2303,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) дія в момент мовлення передається через Present Continuous: 'is checking'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Sevgi ve Beğeni (Stative Verb)",
     "tr": "Kuzenlerim bu küçük sahil kasabasındaki taze deniz ürünlerini çok seviyorlar.",
@@ -2352,7 +2352,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Love' — дієслово стану, що виражає почуття, тому не вживається із закінченням -ing і має форму 'love' у множині."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Cümle (Present Simple Negative)",
     "tr": "Yeni ekip arkadaşımız öğle molalarında genellikle kahve içmez.",
@@ -2401,7 +2401,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З підметом в однині заперечення в Present Simple будується за схемою 'does not + usually + початкове дієслово' ('does not usually drink')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Wh- Sorusu (Present Continuous Wh-)",
     "tr": "Mimarlar şu anda yeni kültür merkezinin planlarını nasıl inceliyorlar?",
@@ -2450,7 +2450,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У Present Continuous питання зі словом 'How' утворюється за схемою 'How + are + підмет у множині + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Wh- Sorusu ve Anlam (Stative Verb Wh-)",
     "tr": "İstasyondaki bu sarı işaret ne anlama geliyor?",
@@ -2499,7 +2499,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Mean' — дієслово стану, яке не вживається із закінченням -ing. Питання з підметом в однині ставиться за схемою 'What does + підмет + mean?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Genel Doğru ve Alışkanlık (Present Simple)",
     "tr": "Kütüphanedeki ziyaretçiler çalışma odalarında her zaman sessiz kalırlar.",
@@ -2597,7 +2597,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або відбуваються прямо зараз ('right now'), передаються через Present Continuous: 'is not running' та 'is explaining'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Sahiplik (Stative Verb)",
     "tr": "Bu yeni restoran şehir merkezinde çok geniş bir terasa sahip.",
@@ -2646,7 +2646,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли дієслово 'have' означає володіння, воно є дієсловом стану і не вживається із закінченням -ing; для однини використовується 'has'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Wh- Sorusu (Present Simple Wh-)",
     "tr": "Havaalanı danışma masası gün içinde kaç saat açık kalıyor?",
@@ -2695,7 +2695,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про регулярний графік роботи вживається Present Simple: 'How many hours a day + does + підмет в однині + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Tekil Özne ve Sıklık İfadesi (Present Simple)",
     "tr": "Kargo uçağı haftada iki kez kuzey adasına tıbbi malzeme taşır.",
@@ -2744,7 +2744,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'twice a week' (двічі на тиждень) вказує на регулярність. Для однини дієслова на приголосну + 'y' змінюються на '-ies' (carries)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Süreç (Present Continuous 'these days')",
     "tr": "Bu günlerde üniversite öğrencileri bilim fuarı için yeni bir robot tasarlıyorlar.",
@@ -2793,7 +2793,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'these days' (цими днями) описує тимчасовий процес, тому вживається Present Continuous ('are designing')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Olumsuz Sahiplik/Aidiyet (Stative Verb 'belong')",
     "tr": "Bu deri sırt çantası bana ait değil, sanırım diğer yolcunun.",
@@ -2842,7 +2842,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong' (належати) та 'think' (вважати) — дієслова стану, які не вживаються із закінченням -ing."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Never' ile Olumsuz Anlam (Present Simple)",
     "tr": "Deneyimli dağcılar pusula ve harita olmadan asla tırmanışa başlamazlar.",
@@ -2891,7 +2891,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'never' (ніколи) вже має заперечне значення, тому 'don't/doesn't' не вживається; ставиться перед дієсловом ('never start')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Evet/Hayır Sorusu (Present Continuous Yes/No)",
     "tr": "Şu anda kütüphanenin sessiz bölümünde tarih sınavına mı çalışıyorsun?",
@@ -2940,7 +2940,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальне питання про дію, що відбувається прямо зараз ('right now'), утворюється за схемою 'Am / Is / Are + Підмет + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Duyu ve Algı Fiili (Stative Verb 'smell')",
     "tr": "Fırından yeni çıkan bu tarçınlı kurabiyeler harika kokuyor!",
@@ -2989,7 +2989,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслова чуттів ('smell, taste, sound, look'), коли описують властивість предмета, є дієсловами стану і не мають закінчення -ing."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Bu küçük kitapçı pazar günleri yabancı dilde romanlar satar mı?",
@@ -3038,7 +3038,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З підметом в однині ('this small bookstore') загальні питання про регулярну діяльність будуються за схемою 'Does + Підмет + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Which' Nesne Sorusu (Present Continuous Wh-)",
     "tr": "Mühendisler şu anda laboratuvarda hangi yeni yazılımı test ediyorlar?",
@@ -3136,7 +3136,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Hate' (ненавидіти) — дієслово стану, яке не вживається із закінченням -ing. Питання в однині ставиться за схемою 'Why does + підмет + hate?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'How often' Sıklık Sorusu (Present Simple Wh-)",
     "tr": "Yazar yeni kitabının taslağını editörüne ne sıklıkla gönderir?",
@@ -3185,7 +3185,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питальний вираз 'How often' (як часто) завжди вживається з часом Present Simple ('How often + does + підмет в однині + початкове дієслово?')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Rarely' Sıklık Zarfı (Present Simple)",
     "tr": "Genç fotoğrafçılar yağmurlu havalarda nadiren açık havada çekim yapar.",
@@ -3234,7 +3234,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'rarely' (рідко) описує загальні звички і ставиться безпосередньо перед основним дієсловом у Present Simple ('rarely shoot')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Currently' ile Güncel Süreç (Present Continuous)",
     "tr": "Şu sıralar belediye işçileri tarihi taş köprüyü restore ediyorlar.",
@@ -3283,7 +3283,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Слово 'currently' (наразі) описує поточний процес, тому вживається Present Continuous ('are restoring')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İzlenim ve Görünüm (Stative Verb 'seem')",
     "tr": "Yeni uçuş rotası yolcular için çok daha rahat görünüyor.",
@@ -3332,7 +3332,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Seem' (здаватися) — дієслово стану. Навіть коли йдеться про теперішнє враження, воно не має закінчення -ing ('seems')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Whose' ile Özne Sorusu (Present Simple Wh-)",
     "tr": "Bu tasarım stüdyosunda kimin fikirleri genellikle daha çok dikkat çeker?",
@@ -3381,7 +3381,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли 'Whose + іменник у множині' є підметом, питання будується без 'do/does', а дієслово залишається в початковій формі ('attract')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Olumsuz Wh- Sorusu (Present Continuous Negative Wh-)",
     "tr": "Garsonlar şu anda neden yeni müşterilere menü dağıtmıyor?",
@@ -3430,7 +3430,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У Present Continuous заперечні спеціальні питання утворюються за схемою 'Why + isn't / aren't + Підмет + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Fiyat ve Değer Sorusu (Stative Verb 'cost')",
     "tr": "Hızlı tren için gidiş-dönüş bileti ne kadara mal oluyor?",
@@ -3479,7 +3479,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Cost' (коштувати) — дієслово стану, яке не вживається із закінченням -ing. Ціна запитується за схемою 'How much does + підмет + cost?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Do ... ever' Soru Kalıbı (Present Simple Yes/No)",
     "tr": "Gönüllüler hafta içi yerel festivalde turistlere hiç rehberlik eder mi?",
@@ -3528,7 +3528,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Конструкція 'Do / Does + Підмет + ever + початкове дієслово?' вживається в Present Simple для запитання, чи відбувається дія взагалі."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'This week' Geçici Durum (Present Continuous)",
     "tr": "Ana salon tadilatta olduğu için bu hafta kapalı kortta antrenman yapıyoruz.",
@@ -3577,7 +3577,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових змін у розкладі зі словами 'this week' вживається Present Continuous ('are practicing')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Tanıma ve Hafıza (Stative Verb 'recognize')",
     "tr": "Resepsiyon görevlisi eski misafiri sesinden hemen tanıyor.",
@@ -3626,7 +3626,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Recognize' (впізнавати) — дієслово стану, тому не вживається із закінченням -ing і має форму 'recognizes'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'What kind of' Wh- Sorusu (Present Simple Wh-)",
     "tr": "Bu dağ köyündeki fırınlar odun ateşinde ne tür ekmekler pişirir?",
@@ -3675,7 +3675,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У питаннях у Present Simple зі зворотом 'What kind of + іменник' порядок слів такий: 'What kind of + іменник + do/does + Підмет + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'How long does it take' Süre Sorusu (Present Simple Wh-)",
     "tr": "Havalimanı ekspres otobüsünün merkez tren istasyonuna ulaşması ne kadar sürer?",
@@ -3773,7 +3773,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'for the time being' (поки що / тимчасово) вказує на тимчасову ситуацію, тому вживається Present Continuous ('are working')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İçerik ve Oluşum (Stative Verb 'consist of')",
     "tr": "Bu geleneksel kahvaltı tabağı taze peynir, zeytin, domates ve sıcak ekmekten oluşuyor.",
@@ -3822,7 +3822,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Consist of' (складатися з) — дієслово стану, яке не вживається із закінченням -ing і має форму 'consists of' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Hardly ever' Sıklık Zarfı (Present Simple)",
     "tr": "Profesyonel yüzücüler yarışmalardan önce ağır yemekler neredeyse hiç yemezler.",
@@ -3871,7 +3871,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'hardly ever' (майже ніколи) має заперечне значення без 'don't/doesn't' і ставиться перед основним дієсловом ('hardly ever eat')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Nowadays' Değişen Trendler (Present Continuous)",
     "tr": "Günümüzde daha fazla genç gezgin kağıt bilet yerine dijital biniş kartı kullanıyor.",
@@ -3920,7 +3920,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Зі словом 'nowadays' (у наші дні) для опису нових тенденцій та змін вживається Present Continuous ('are using')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Tat ve Duyu Algısı (Stative Verb 'taste')",
     "tr": "Bu ev yapımı limonata taze nane yapraklarıyla ferahlatıcı bir tada sahip.",
@@ -3969,7 +3969,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли дієслово 'taste' описує смак їжі чи напою, воно є дієсловом стану, не має закінчення -ing і вживається у формі 'tastes'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Wh- Sorusu (Present Simple Negative Wh-)",
     "tr": "Hava güneşliyken neden metro yerine bisikletle işe gitmiyorsun?",
@@ -4018,7 +4018,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про звичку або зробити пропозицію, у Present Simple вживається конструкція 'Why don't + Підмет + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Watch out!' Uyarı Ünlemi (Present Continuous)",
     "tr": "Dikkat et! Hızlı bir elektrikli bisiklet arkandan yaklaşıyor.",
@@ -4067,7 +4067,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вигуки застереження на кшталт 'Watch out!' вказують на дію прямо зараз і вимагають Present Continuous ('is approaching')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Borç ve Yükümlülük (Stative Verb 'owe')",
     "tr": "Müşteri kasadaki kasiyere kahve ve sandviç için on iki dolar borçlu.",
@@ -4116,7 +4116,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Owe' (бути винним) — дієслово стану; воно не вживається із закінченням -ing і має форму 'owes' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Edatlı Wh- Sorusu (Present Simple Wh-)",
     "tr": "Gece treni merkez garda hangi perondan hareket ediyor?",
@@ -4263,7 +4263,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'grab coffee' (випити кави) дуже природний у розмовній мові; для дії, що відбувається сьогодні ('Today'), вживається 'are grabbing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Fikir Birliği ve Günlük İfade (Stative Verb 'agree')",
     "tr": "Seninle tamamen aynı fikirdeyim; trafik şu an bayağı yoğun, bu yüzden metroya binelim.",
@@ -4312,7 +4312,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Agree' (погоджуватися) — дієслово стану, яке не має закінчення -ing; також зверніть увагу на розмовний вираз 'traffic is pretty heavy'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Cümle ve 'Because' Bağlacı (Present Simple)",
     "tr": "Öğrenciler sınav günlerinde kahvaltıyı atlamazlar çünkü sabahları bayağı enerjiye ihtiyaç duyarlar.",
@@ -4410,7 +4410,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Ask for directions' (питати дорогу) — важлива розмовна фраза; з виразом 'at this very moment' вживається Present Continuous ('is asking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İzlenim ve 'Pretty good' İfadesi (Stative Verb 'sound')",
     "tr": "Sahildeki o yeni caz kulübü bayağı iyi geliyor kulağa; cuma akşamı oraya gidelim mi?",
@@ -4459,7 +4459,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Фраза 'sound pretty good' (звучить досить непогано) дуже поширена в розмовах; 'sound' — дієслово стану, тому не має закінчення -ing."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'When' Bağlaçlı Wh- Sorusu (Present Simple Wh-)",
     "tr": "Yabancı bir şehirde kaybolduğunda genellikle ne yaparsın?",
@@ -4557,7 +4557,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису поточної ситуації та дії, що з неї випливає ('so'), вживається Present Continuous ('is not blowing, so we are sitting')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Kapsam ve Evet/Hayır Sorusu (Stative Verb 'include')",
     "tr": "Bu gezi paketi müze giriş biletlerini ve öğle yemeğini de içeriyor mu?",
@@ -4606,7 +4606,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Include' (включати) — дієслово стану, яке не має закінчення -ing. Питання в однині будується за схемою 'Does + Підмет + include?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Whenever' Bağlacı ve Günlük İfade (Present Simple)",
     "tr": "Müzisyenler bu kafede ne zaman canlı müzik çalsa, içerisi bayağı kalabalık olur.",
@@ -4655,7 +4655,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Сполучник 'whenever' (щоразу, коли) поєднує повторювані події та вимагає вживання Present Simple в обох частинах ('play ... gets')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Kargo/Teslimat ve 'Before' Bağlacı (Present Simple)",
     "tr": "Kuryeler paketi kapıya bırakmadan önce genellikle alıcıyı telefonla arar.",
@@ -4753,7 +4753,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису поточної ситуації ('is dying') та миттєвої дії у відповідь ('am plugging') вживається Present Continuous."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Uyum ve Ölçü (Stative Verb 'fit')",
     "tr": "Bu yeni kışlık mont bana tam oluyor ama kolları biraz uzun.",
@@ -4851,7 +4851,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Сполучник 'unless' (якщо не) виражає загальні правила та умови; в обох частинах вживається Present Simple ('does not approve ... verify')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gişe/Ödeme ve 'Why' Sorusu (Present Continuous Wh-)",
     "tr": "Bilet gişesindeki görevli şu anda neden sadece nakit ödeme kabul ediyor?",
@@ -4900,7 +4900,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про причину дії прямо зараз ('right now'), вживається конструкція 'Why + is + підмет в однині + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İçerik ve Olumsuz Yapı (Stative Verb 'contain')",
     "tr": "Bu organik enerji barı hiç ilave şeker içermiyor, bu yüzden sporcular onu seçiyor.",
@@ -4949,7 +4949,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Contain' (містити) — дієслово стану, яке не вживається із закінченням -ing і має форму 'does not contain' у запереченні."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Banka İşlemi ve 'How much' Sorusu (Present Simple Wh-)",
     "tr": "Banka uluslararası para transferleri için her işlemden ne kadar komisyon keser?",
@@ -5047,7 +5047,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або відбуваються прямо зараз ('right now'), передаються через Present Continuous: 'is not talking' та 'is arranging'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ani Farkındalık (Stative Verb 'realize')",
     "tr": "Faturayı dikkatlice okuduğumda toplam tutarın yanlış olduğunu şimdi fark ediyorum.",
@@ -5096,7 +5096,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Realize' (усвідомлювати) — дієслово стану, тому не вживається із закінченням -ing і має форму 'I realize'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - İnternet/Teknik Durum Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "İnternet bağlantısı yoğun saatlerde her zaman bu kadar yavaş mı çalışır?",
@@ -5145,7 +5145,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З підметом в однині ('the internet connection') загальні питання про регулярну роботу утворюються за схемою 'Does + Підмет + always + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sinema Salonu ve 'As soon as' Bağlacı (Present Simple)",
     "tr": "Sinema salonunda ışıklar kararır kararmaz izleyiciler telefon ekranlarını kapatır.",
@@ -5243,7 +5243,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли дві дії тривають одночасно прямо зараз зі сполучником 'while', в обох частинах вживається Present Continuous ('are taping ... am labeling')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Hak Etme ve Değer (Stative Verb 'deserve')",
     "tr": "Üç ay boyunca her öğleden sonra çalıştıktan sonra genç dansçılar bu şampiyonluk kupasını gerçekten hak ediyor.",
@@ -5341,7 +5341,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У реченнях зі сполучником 'although' (хоча) прислівник 'seldom' (рідко) ставиться безпосередньо перед дієсловом ('seldom visit')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'What' Nesne Sorusu (Present Continuous Wh-)",
     "tr": "Teknisyenler bugün stadyumun ana girişinin üstüne ne kuruyorlar?",
@@ -5439,7 +5439,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Matter' (мати значення) — дієслово стану, яке не вживається із закінченням -ing; вираз 'It does not matter' дуже поширений у мовленні."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Why' Sorusu ve Mevsimsel Rutin (Present Simple Wh-)",
     "tr": "Kampüs servis otobüsü neden yalnızca ilkbaharda botanik bahçesinde durur?",
@@ -5488,7 +5488,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для повторюваних сезонних розкладів використовується Present Simple: 'Why + does + підмет в однині + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Olumsuz Cümle ve 'Because' Bağlacı (Present Continuous)",
     "tr": "Tur rehberi bugün megafon kullanmıyor çünkü grup oldukça küçük.",
@@ -5586,7 +5586,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Конструкція 'Do you mind if I...?' (чи не проти ти, якщо я...) дуже поширена в ввічливих проханнях; 'mind' — дієслово стану без -ing."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Which' Özne Sorusu ve Yön Tarifi (Present Simple Wh-)",
     "tr": "Sanayi bölgesinden geçmeden doğrudan ulusal parka hangi otoyol çıkar?",
@@ -5635,7 +5635,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли 'Which + іменник в однині' є підметом питання, 'does' не вживається, а до дієслова додається '-s' ('Which highway leads...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Edatlı Wh- Sorusu ve Doğa Yürüyüşü (Present Simple Wh-)",
     "tr": "Deneyimli doğa yürüyüşçüleri orman yürüyüşlerinde yedek pusulalarını hangi cepte taşır?",
@@ -5684,7 +5684,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У питаннях у Present Simple, що починаються з прийменника та мають підмет у множині, вживається схема 'In which + іменник + do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Postane İşlemi ve Anlık Eylem (Present Continuous)",
     "tr": "Postanedeki görevli şu anda kırılabilir etiketini büyük karton kutunun üzerine yapıştırıyor.",
@@ -5831,7 +5831,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У щоденному графіку роботи зі словом 'until' (до) для однини вживається 'does not + початкове дієслово' ('does not put')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Kayıp Bagaj Bürosu ve 'Which' Sorusu (Present Continuous Wh-)",
     "tr": "Kız kardeşin şu anda kayıp bagaj bürosunda hangi formu dolduruyor?",
@@ -5929,7 +5929,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Weigh' (важити) та 'need' (потребувати) — дієслова стану; вони не вживаються із закінченням -ing ('weighs ... do not need')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Once a month' Düzenli Buluşma (Present Simple)",
     "tr": "Kitap kulübü üyeleri yeni bir romanı tartışmak için ayda bir kez yerel bir kafede toplanır.",
@@ -5978,7 +5978,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'once a month' (раз на місяць) позначає регулярну дію і вимагає початкової форми дієслова ('gather') для множини."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Spor Salonu ve 'Instead' Bağlacı (Present Continuous)",
     "tr": "Bugün ağırlık kaldırmıyoruz; bunun yerine esneme ve denge egzersizleri yapıyoruz.",
@@ -6027,7 +6027,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису тимчасової зміни на сьогодні ('today') зі словом 'instead' (натомість) в обох частинах вживається Present Continuous."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Durum Fiili - Şüphe ve Kanaat (Stative Verb 'doubt')",
     "tr": "Gece yarısından önce varacağımızdan şüpheliyim çünkü tren şu an bayağı yavaş ilerliyor.",
@@ -6076,7 +6076,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Doubt' (сумніватися) — дієслово стану без закінчення -ing ('I doubt'), тоді як поточний повільний рух поїзда передається через 'is moving'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Otel Rutini ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Otel misafirleri kahvaltıdan sonra oda anahtarlarını genellikle resepsiyona mı bırakır?",
@@ -6223,7 +6223,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису поступових змін зі структурою 'get + вищий ступінь' вживається Present Continuous ('are getting ... is getting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Tercih Karşılaştırması (Stative Verb 'prefer ... to')",
     "tr": "Çoğu yolcu uzun gece uçuşlarında pencere kenarı koltuğu koridor koltuğuna tercih eder.",
@@ -6272,7 +6272,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У конструкції 'prefer A to B' (віддавати перевагу А перед Б) дієслово 'prefer' є дієсловом стану і не має закінчення -ing."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Nobody' Belirsiz Öznesi (Present Simple)",
     "tr": "Hafta sonları bu sakin botanik parkında kimse yüksek sesle müzik çalmaz.",
@@ -6321,7 +6321,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Займенник 'nobody' (ніхто) узгоджується з дієсловом в однині та вже має заперечне значення, тому вживається стверджувальна форма ('Nobody plays')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous Future)",
     "tr": "Kuzenim yarın sabah saat dokuzda Londra'dan gelen uçağı havaalanında karşılıyor.",
@@ -6370,7 +6370,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Заздалегідь заплановані особисті дії з точним часом і місцем ('at nine tomorrow morning') передаються через Present Continuous ('is meeting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görünüm ve Benzerlik (Stative Verb 'look like')",
     "tr": "Ufuktaki o küçük beyaz tekne eski bir balıkçı teknesine benziyor.",
@@ -6419,7 +6419,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Look like' (бути схожим на) — дієслово стану; воно не вживається із закінченням -ing і має форму 'looks like' в однині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Why' Sorusu ve Düzenli Mekanizma (Present Simple Wh-)",
     "tr": "Meydandaki bu tarihi saat kulesi her saat başı neden üç kez çalar?",
@@ -6566,7 +6566,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' залишається дієсловом стану і в запереченні; навіть зі словами 'right now' воно не має закінчення -ing ('does not remember')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Kış Rutini ve 'So' Bağlacı (Present Simple)",
     "tr": "Her kış yüksek dağ yolları buzlanır, bu yüzden yerel sürücüler araçlarına kar lastiği takar.",
@@ -6713,7 +6713,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Підготовча дія, що триває прямо зараз у момент мовлення, виражається через Present Continuous ('are adjusting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Takdir ve Minnettarlık (Stative Verb 'appreciate')",
     "tr": "Gönüllü doktorlar uzak köylere ücretsiz sağlık hizmeti götürdüğü için yerel aileler onların çabalarını gerçekten takdir ediyor.",
@@ -6762,7 +6762,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Appreciate' (цінувати) — дієслово стану; воно не вживається із закінченням -ing і має форму 'appreciate' у множині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Geniş Zaman - 'Even when' Bağlacı ve Olumsuz Yapı (Present Simple)",
     "tr": "Kış aylarında hava dondurucu olsa bile deneyimli denizciler sabah devriyesini iptal etmez.",
@@ -6811,7 +6811,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У регулярних обов'язках зі сполучником 'even when' (навіть коли) для множини вживається 'do not + початкове дієслово' ('do not cancel')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Sera Bahçesi ve 'Which' Sorusu (Present Continuous Wh-)",
     "tr": "Biyoloji öğrencileri şu anda sera bahçesinde hangi nadir bitki türlerini inceliyorlar?",
@@ -6909,7 +6909,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Suppose' (припускати / вважати) — дієслово стану, тому воно не вживається із закінченням -ing і має форму 'I suppose'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sonda Edatlı 'Where ... from' Sorusu (Present Simple Wh-)",
     "tr": "Meteoroloji uzmanları günlük hava tahminleri için uydu verilerini nereden toplar?",
@@ -7007,7 +7007,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису дії, яка не відбувається прямо зараз ('right now'), та її триваючої причини ('because ... still') в обох частинах вживається Present Continuous."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Eksiklik Bildirme ve 'So' Bağlacı (Stative Verb 'lack')",
     "tr": "Bu eski taş köprü geniş yaya kaldırımlarından yoksun, bu yüzden yayalar yan taraftaki ahşap geçidi kullanıyor.",
@@ -7056,7 +7056,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Lack' (бракувати / не мати) — дієслово стану, яке не вживається із закінченням -ing і має форму 'lacks' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Dönüşlü Zamir ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Kürek kulübü üyeleri yarışlardan önce teknelerini her zaman kendileri mi temizler ve cilalar?",
@@ -7154,7 +7154,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, чим зазвичай покривають предмет, у Present Simple вживається схема 'What + do/does + підмет + дієслово + додаток + with?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gözlemevi Ziyareti ve 'At present' (Present Continuous)",
     "tr": "Şu sıralar amatör gökbilimciler tepe gözlemevindeki büyük teleskobu ayarlıyorlar.",
@@ -7203,7 +7203,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'at present' (наразі / зараз) вказує на дію в момент мовлення і вимагає вживання Present Continuous ('are adjusting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma / Üyelik (Stative Verb 'belong to')",
     "tr": "Bu eski satranç tahtası yerel gençlik kulübüne ait, bu yüzden herkes onu dikkatle kullanıyor.",
@@ -7252,7 +7252,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану, яке не вживається із закінченням -ing і має форму 'belongs to' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Neither ... nor' ile Olumsuz Anlam (Present Simple)",
     "tr": "Ne trenin yemekli vagonu ne de istasyon kafesi gece yarısından sonra sıcak yemek servis eder.",
@@ -7301,7 +7301,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Конструкція 'Neither A nor B' (ні А, ні Б) вже має заперечне значення, тому вживається стверджувальна форма дієслова ('serves')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Kapalı Tırmanış Salonu ve 'Who' Sorusu (Present Continuous Wh-)",
     "tr": "Kapalı tırmanış salonunda güvenlik halatlarını şu anda kim kontrol ediyor?",
@@ -7399,7 +7399,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Realize' (усвідомлювати) та 'need' (потребувати) — дієслова стану без закінчення -ing ('realize ... need')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - İstasyon Emanet Dolabı ve 'How' Sorusu (Present Simple Wh-)",
     "tr": "Yolcular merkez gardaki elektronik bagaj dolaplarını nasıl açar ve kilitler?",
@@ -7448,7 +7448,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, як користуватися системою чи пристроєм, у Present Simple вживається схема 'How + do + підмет у множині + V1 + and + V1?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Kahve Kavurma ve 'Because' Bağlacı (Present Continuous)",
     "tr": "Barista şu anda taze kahve çekirdekleri kavuruyor, bu yüzden kafe harika kokuyor.",
@@ -7546,7 +7546,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли дієслово 'hold' означає місткість приміщення чи транспорту, воно є дієсловом стану без закінчення -ing ('holds')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Senfoni Orkestrası ve Olumsuz Yapı (Present Simple)",
     "tr": "Orkestra üyeleri şef işaret vermeden önce enstrümanlarını çalmaya başlamazlar.",
@@ -7644,7 +7644,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, як виконується стандартна дія, у Present Simple вживається схема 'How + do + підмет у множині + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Sokak Sanatı ve Anlık Eylem (Present Continuous)",
     "tr": "Bak! İki sokak sanatçısı kültür merkezinin dış duvarına renkli bir duvar resmi yapıyor.",
@@ -7693,7 +7693,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дія, що відбувається прямо на очах після вигуку 'Look!', передається через Present Continuous ('are painting')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Mülkiyet ve Sahiplik (Stative Verb 'own')",
     "tr": "Üniversite kampüsünün yakınındaki o samimi vegan fırının sahibi iki eski şeftir.",
@@ -7742,7 +7742,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Own' (володіти) — дієслово стану; воно не вживається із закінченням -ing і має форму 'own' у множині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'If' Genel Kural ve Olumsuz Yapı (Present Simple)",
     "tr": "Öğrenciler ödünç aldıkları ders kitaplarını zamanında iade ederse kütüphane herhangi bir gecikme ücreti almaz.",
@@ -7791,7 +7791,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У реченнях з 'If', що описують постійні правила та наслідки, в обох частинах вживається Present Simple ('return ... does not charge')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Mutfak ve 'What kind of' Sorusu (Present Continuous Wh-)",
     "tr": "Şef şu anda makarna yemeği için ne tür bir sos hazırlıyor?",
@@ -7889,7 +7889,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для поточної дії вживається Present Continuous ('am standing'), а для мимовільного сприйняття на слух — дієслово стану 'hear' ('do not hear')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Where' Sorusu ve 'When' Yan Cümlesi (Present Simple Wh-)",
     "tr": "Bisiklet sürücüleri şehir müzesini ziyaret ettiklerinde bisikletlerini nereye park eder?",
@@ -8036,7 +8036,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Forget' (забувати) — дієслово стану, тому зі словом 'often' воно не вживається із закінченням -ing і має форму 'often forget'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Dağ Teleferiği ve 'Why' Sorusu (Present Simple Wh-)",
     "tr": "Sırt boyunca sert rüzgârlar estiğinde dağ teleferiği neden çalışmayı durdurur?",
@@ -8085,7 +8085,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про загальні правила безпеки та повторювані погодні умови використовується Present Simple: 'Why + does + підмет в однині + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Deniz Akvaryumu ve 'What time' Sorusu (Present Simple Wh-)",
     "tr": "Deniz biyologları büyük akvaryumdaki deniz kaplumbağalarını her öğleden sonra saat kaçta besler?",
@@ -8134,7 +8134,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every afternoon' (щодня після обіду) описує регулярний розклад; питання у множині будується за схемою 'What time + do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Marangoz Atölyesi ve Anlık Eylem (Present Continuous)",
     "tr": "Marangoz şu anda atölyede meşe yemek masasının yüzeyini zımparalıyor.",
@@ -8232,7 +8232,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Suit' (личити) є дієсловом стану і ніколи не вживається із закінченням -ing; у Present Simple вживається форма 'suits'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Bisiklet Kiralama ve Olumsuz Yapı (Present Simple)",
     "tr": "İskelenin yakınındaki bisiklet kiralama dükkânı yağmurlu günlerde elektrikli skuter kiralamaz.",
@@ -8281,7 +8281,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для регулярних правил роботи у певну погоду ('on rainy days') для однини вживається 'does not + початкове дієслово' ('does not rent')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Arkeoloji Kazısı ve 'Which' Sorusu (Present Continuous Wh-)",
     "tr": "Arkeologlar şu anda kazı alanında hangi antik sikkeleri temizliyorlar?",
@@ -8330,7 +8330,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, що чистять прямо зараз ('right now'), вживається порядок слів 'Which + іменник + are + підмет у множині + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Aidiyet Sorusu (Stative Verb 'belong to' Wh-)",
     "tr": "Danışma masasının üzerindeki bu gümüş dolma kalem kime ait?",
@@ -8379,7 +8379,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, кому належить річ, вживається конструкція 'Who + does + предмет в однині + belong to?'; 'belong' не вживається з -ing."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Arıcılık Rutini ve 'Whenever' Bağlacı (Present Simple)",
     "tr": "Arıcılar kovanları ne zaman kontrol etseler özel koruyucu tulumlar giyerler.",
@@ -8477,7 +8477,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або тривають прямо зараз ('at the moment'), передаються через Present Continuous: 'are not asking' та 'is reading'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Mimari Benzerlik (Stative Verb 'resemble')",
     "tr": "Yeni konser salonu dışarıdan bakıldığında dev bir beyaz deniz kabuğuna benziyor.",
@@ -8526,7 +8526,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Resemble' (бути схожим / нагадувати) — дієслово стану, тому воно не вживається із закінченням -ing і має форму 'resembles'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Dijital Arşiv Erişimi ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Üniversite öğrencileri öğrenci kimlik numaralarıyla dijital arşive evden erişebiliyor mu?",
@@ -8673,7 +8673,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) спільна дія двох осіб у момент мовлення передається через Present Continuous ('are recording')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Hafıza ve Ezber (Stative Verb 'memorize' vs 'recall')",
     "tr": "Tur lideri grubun her üyesinin pasaport numarasını kolayca hatırlıyor.",
@@ -8722,7 +8722,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Recall' (пригадувати) — дієслово стану, тому воно не вживається із закінченням -ing і має форму 'recalls' в однині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Havaalanı Bagaj Bandı ve Olumsuz Yapı (Present Simple)",
     "tr": "Görevliler güvenlik taraması bitmeden önce bagaj teslim bandını çalıştırmazlar.",
@@ -8771,7 +8771,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У стандартних процедурах зі сполучником 'before' для множини вживається 'do not turn on', а для однини в підрядному реченні — 'finishes'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Satranç Turnuvası ve 'Why' Sorusu (Present Continuous Wh-)",
     "tr": "Hakem şu anda satranç saatini neden durduruyor ve oyuncuların hamle kâğıtlarını kontrol ediyor?",
@@ -8869,7 +8869,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслово 'look + прикметник' (виглядати якимось) є дієсловом стану без закінчення -ing і має форму 'look' у множині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Baharat Pazarı ve 'Where' Sorusu (Present Simple Wh-)",
     "tr": "Yerel aşçılar taze safran ve kakuleyi bu eski çarşıda hangi dükkândan satın alır?",
@@ -8967,7 +8967,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису тимчасового методу роботи сьогодні ('today') вживається 'is not measuring' для однини та 'are flying' для множини."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Şaşkınlık ve Beklenti (Stative Verb 'surprise')",
     "tr": "Bilet fiyatlarının bu hafta sonu bu kadar düşük olması hepimizi gerçekten şaşırtıyor.",
@@ -9016,7 +9016,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Surprise' (дивувати) — дієслово стану та емоційної реакції, тому не вживається із закінченням -ing ('It truly surprises all of us')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Hat Sanatı Atölyesi ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Hat sanatı öğrencileri kağıt üzerine mürekkeple yazmadan önce bambu kalemlerini kendileri mi yontar?",
@@ -9065,7 +9065,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У загальних питаннях про регулярні звички в майстерні з підметом у множині вживається схема 'Do + підмет + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Deniz Feneri ve 'Every night' Rutini (Present Simple)",
     "tr": "Kayalık burundaki eski deniz feneri gemilere yol göstermek için gece boyunca parlak bir ışık gönderir.",
@@ -9163,7 +9163,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "На відміну від мимовільного 'hear', активне 'listen to' (слухати) є дієсловом дії та вживається у формі 'is listening to' зі словами 'right now'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Değer ve Kıymet (Stative Verb 'be worth')",
     "tr": "Bu nadir antika cep saati koleksiyoncular için küçük bir servet değerinde.",
@@ -9310,7 +9310,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про кількість того, що роблять сьогодні ('today'), вживається схема 'How many + іменник у множині + are + підмет + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Koku ve Çay Evi (Stative Verb 'smell of')",
     "tr": "Bu sakin çay evi taze yasemin çiçekleri ve kavrulmuş badem kokuyor.",
@@ -9359,7 +9359,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслово 'smell of + іменник' (пахнути чимось) є дієсловом стану без закінчення -ing і вживається у формі 'smells of'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Bilet Okuyucu ve 'What happens' Sorusu (Present Simple Wh-)",
     "tr": "Yolcular metro turnikesinde süresi dolmuş bir bilet okuttuğunda ne olur?",
@@ -9506,7 +9506,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Як і 'need', дієслово 'require' (потребувати / вимагати) є дієсловом стану без закінчення -ing ('requires')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Dokuma Tezgâhı ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Yerel dokumacılar geleneksel kilimler için yün iplikleri doğal bitki kökleriyle mi boyar?",
@@ -9555,7 +9555,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У загальних питаннях про традиційні методи з підметом у множині вживається схема 'Do + підмет + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Arkeoloji Müzesi ve 'Every Tuesday' Rutini (Present Simple)",
     "tr": "Müze küratörleri her salı sabahı sergilenen tabloların nem seviyesini özel sensörlerle ölçer.",
@@ -9604,7 +9604,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every Tuesday morning' (щовівторка вранці) описує регулярну дію; для множини вживається Present Simple ('measure')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Çömlek Atölyesi ve Anlık Eylem (Present Continuous)",
     "tr": "Genç çömlekçi şu anda dönen çarkın üzerinde uzun bir kil sürahi şekillendiriyor.",
@@ -9653,7 +9653,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) дія, що триває в момент мовлення, для однини передається через 'is + V-ing' ('is shaping')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görünüm ve Tahmin (Stative Verb 'appear')",
     "tr": "Havaalanı çıkışındaki bilgi ekranı teknik bir güncelleme nedeniyle şu an kapalı görünüyor.",
@@ -9702,7 +9702,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Як і 'seem', дієслово 'appear' (здаватися / виглядати) є дієсловом стану без закінчення -ing ('appears')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Botanik Serası ve Olumsuz Kural (Present Simple)",
     "tr": "Bahçıvanlar güneş doğrudan cam çatıya vurduğunda tropikal bitkileri sulamazlar.",
@@ -9751,7 +9751,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У загальних правилах догляду зі сполучником 'when' для множини вживається 'do not water', а для однини в підрядному реченні — 'shines'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Maraton Hazırlığı ve 'Where' Sorusu (Present Continuous Wh-)",
     "tr": "Koşucular şu anda şehir meydanında ısınma hareketlerini tam olarak nerede yapıyorlar?",
@@ -9849,7 +9849,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Believe' (вірити) залишається дієсловом стану і в запереченні; воно не вживається із закінченням -ing ('do not believe')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Akşam Pazarı ve 'What time' Sorusu (Present Simple Wh-)",
     "tr": "Sahil kasabasındaki gece pazarı yaz aylarında saat kaçta kapanır?",
@@ -9947,7 +9947,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або тривають прямо зараз ('at the moment'), передаються через Present Continuous: 'is not using' та 'is playing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Tercih ve Alışveriş Kararı (Stative Verb 'prefer')",
     "tr": "Müşterilerin çoğu plastik poşet yerine yeniden kullanılabilir bez çantaları tercih ediyor çünkü daha dayanıklılar.",
@@ -10094,7 +10094,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every time' (щоразу) описує повторювані робочі дії; в обох частинах вживається Present Simple ('fits ... checks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Kargo Dağıtım Merkezi ve Anlık Eylem (Present Continuous)",
     "tr": "Depo çalışanları şu anda barkod okuyucularla sabah sevkiyatındaki kolileri tarıyorlar.",
@@ -10241,7 +10241,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису загальних правил і стандартної практики у множині вживається 'do not + початкове дієслово' ('do not use')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Tersane / Tekne Onarımı ve 'What' Sorusu (Present Continuous Wh-)",
     "tr": "Tekne ustaları bugün ahşap yelkenlinin güvertesine ne sürüyorlar?",
@@ -10290,7 +10290,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про роботу, яка триває сьогодні ('today'), вживається порядок слів 'What + are + підмет у множині + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İçerik / Kapsama (Stative Verb 'consist of' vs 'involve')",
     "tr": "Bu hafta sonu kampı harita okuma, düğüm atma ve gece yürüyüşü gibi pratik becerileri kapsıyor.",
@@ -10339,7 +10339,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Involve' (охоплювати / включати) є дієсловом стану без закінчення -ing і вживається у формі 'involves'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Uçuş Kontrol Listesi ve 'Who' Sorusu (Present Simple Wh-)",
     "tr": "Her uçuştan önce kokpitteki yakıt göstergelerini ve navigasyon ekranlarını kim kontrol eder?",
@@ -10437,7 +10437,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або тривають прямо зараз ('right now'), передаються через Present Continuous: 'is not replacing' та 'is only tightening'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görünüş ve Gün Batımı Manzarası (Stative Verb 'look' + Sıfat)",
     "tr": "Gökyüzü gün batımında sakin gölün üzerinde parlak turuncu ve mor görünüyor.",
@@ -10486,7 +10486,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Конструкція 'look + прикметник' (виглядати якимось) є дієсловом стану без закінчення -ing і вживається у формі 'looks'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Kütüphane Kartı ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Şehir kütüphanesi üyelere aynı anda beş adede kadar sesli kitap ödünç verir mi?",
@@ -10535,7 +10535,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про загальні правила закладу з підметом в однині вживається конструкція 'Does + підмет в однині + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Planetaryum Gösterisi ve 'What time' Sorusu (Present Simple Wh-)",
     "tr": "Gökyüzü gözlemevindeki yıldız gösterisi hafta sonları saat kaçta başlar?",
@@ -10633,7 +10633,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З вигуком 'Look!' та словами 'right now' дія, що відбувається в момент мовлення, для однини передається через 'is + V-ing' ('is applying')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Boyut ve Uzunluk Ölçüsü (Stative Verb 'measure')",
     "tr": "Bu yeni asma köprünün ana açıklığı tam bin iki yüz metre uzunluğunda.",
@@ -10682,7 +10682,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли дієслово 'measure' позначає постійний розмір чи довжину об'єкта, воно є дієсловом стану без закінчення -ing ('measures')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Mağara Keşfi ve 'Never' ile Kural (Present Simple)",
     "tr": "Deneyimli rehberler yedek el feneri olmadan hiçbir zaman karanlık mağaralara girmezler.",
@@ -10731,7 +10731,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'never' (ніколи) вже має заперечне значення; ставиться безпосередньо перед основним дієсловом без 'don't/doesn't' ('never enter')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Sokak Satrancı ve 'Where' Sorusu (Present Continuous Wh-)",
     "tr": "Satranç oyuncuları bugün turnuva masalarını şehir meydanının tam olarak neresine kuruyorlar?",
@@ -10780,7 +10780,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про точне місце встановлення сьогодні ('today'), вживається схема 'Where exactly + are + підмет у множині + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Tat ve Günlük İfade (Stative Verb 'taste')",
     "tr": "Bu yeni ekşi mayalı ekmek biraz ekşi ama taze tereyağıyla bayağı lezzetli.",
@@ -10829,7 +10829,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Taste' (мати смак) — дієслово стану без закінчення -ing і вживається у формі 'tastes' в однині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Tren Kondüktörü ve 'How many times' Sorusu (Present Simple Wh-)",
     "tr": "Kondüktör her ekspres seferinde yolcuların biletlerini kaç kez kontrol eder?",
@@ -10927,7 +10927,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або тривають прямо зараз ('at the moment'), передаються через Present Continuous: 'is not singing' та 'is replacing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Trafik İşareti ve Anlam Sorusu (Stative Verb 'mean' Wh-)",
     "tr": "Kavşaktaki yanıp sönen sarı ok sürücüler için ne anlama geliyor?",
@@ -10976,7 +10976,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Mean' (означати) — дієслово стану без закінчення -ing; питання в однині утворюється за схемою 'What does + підмет в однині + mean?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Dil Değişim Kulübü ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Dil değişim kulübü üyeleri çarşamba akşamları bu kitap kafede farklı dillerde pratik yapar mı?",
@@ -11025,7 +11025,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on Wednesday evenings' (щосереди ввечері) вказує на регулярність; питання у множині будується за схемою 'Do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Havalimanı Gümrüksüz Mağaza ve 'At which' Sorusu (Present Simple Wh-)",
     "tr": "Uluslararası yolcular uçağa binmeden önce gümrüksüz alışveriş paketlerini hangi kapıdan teslim alırlar?",
@@ -11123,7 +11123,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) дія, що відбувається в момент мовлення, для однини передається через 'is + V-ing' ('is shaping')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İçerik ve Bitki Çayı (Stative Verb 'contain')",
     "tr": "Bu dağ bitki çayı kurutulmuş papatya, yabani kekik ve hafif bir portakal kabuğu aroması içeriyor.",
@@ -11172,7 +11172,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Contain' (містити) є дієсловом стану без закінчення -ing і вживається у формі 'contains' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Metro İşletmesi ve Olumsuz Kural (Present Simple)",
     "tr": "Metro trenleri normal yolcu sefer saatlerinde merkez bakım deposunda durmazlar.",
@@ -11221,7 +11221,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису постійних правил роботи транспорту у множині вживається 'do not + початкове дієслово' ('do not stop')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Tiyatro Sahnesi ve 'Why' Sorusu (Present Continuous Wh-)",
     "tr": "Sahne ekibi üyeleri şu anda kadife perdeyi neden bu kadar yavaş indiriyorlar?",
@@ -11270,7 +11270,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про причину дії прямо зараз ('right now'), вживається схема 'Why + are + підмет у множині + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Gereklilik ve Belge Teslimi (Stative Verb 'need')",
     "tr": "Takım liderimizin cuma gününden önce seyahat sigortası formunun imzalı bir kopyasına ihtiyacı var.",
@@ -11319,7 +11319,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення -ing і вживається у формі 'needs' в однині."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Denizcilik ve 'How' Yöntem Sorusu (Present Simple Wh-)",
     "tr": "Deneyimli denizciler yoğun sabah sisinde dar kıyı kanallarında yönlerini nasıl bulurlar?",
@@ -11417,7 +11417,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису тимчасових змін на сьогодні ('today') зі словом 'instead' в обох частинах вживається Present Continuous ('is not baking ... is decorating')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Akustik Ses Kalitesi (Stative Verb 'sound' + Zarf/Sıfat)",
     "tr": "Akustik gitar bu küçük ahşap salonda olağanüstü sıcak ve berrak bir tını veriyor.",
@@ -11466,7 +11466,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслово 'sound + прикметник' (звучати якимось) є дієсловом стану без закінчення -ing і вживається у формі 'sounds'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Kelebek Evi ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Botanik serası hafta içi sabahları okul gruplarına tropikal kelebek evini açıyor mu?",
@@ -11515,7 +11515,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekday mornings' (у будні вранці) вказує на регулярний розклад; питання в однині будується за схемою 'Does + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Kayak Merkezi ve 'Where' Sorusu (Present Simple Wh-)",
     "tr": "Kayak eğitmenleri dağ derslerinden sonra çığ güvenlik ekipmanlarını nerede saklar?",
@@ -11564,7 +11564,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про регулярне місце зберігання спорядження з підметом у множині, вживається схема 'Where + do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Sokak Lezzetleri Festivali ve Anlık Eylem (Present Continuous)",
     "tr": "Sokak satıcısı şu anda aç festival ziyaretçileri için ızgarada taze mısır közlüyor.",
@@ -11613,7 +11613,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) дія приготування їжі в момент мовлення для однини передається через 'is + V-ing' ('is grilling')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görüş Birliği ve Takım Kararı (Stative Verb 'agree with')",
     "tr": "Tüm kulüp üyeleri yardım maçını erteleme konusunda kaptanın kararına katılıyor.",
@@ -11662,7 +11662,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Agree with' (погоджуватися з) — дієслово стану без закінчення -ing, яке вживається у формі 'agree with' у множині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Ciltçilik Atölyesi ve Olumsuz Yöntem (Present Simple)",
     "tr": "Geleneksel kitap ciltçileri asırlık deri ciltli kitapları restore ederken plastik yapıştırıcı kullanmazlar.",
@@ -11711,7 +11711,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису загальних професійних принципів у множині вживається 'do not + початкове дієслово' ('do not use ... restore')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Film Seti ve 'Which' Nesne Sorusu (Present Continuous Wh-)",
     "tr": "Görüntü yönetmeni şu anda dengeleyici düzeneğe hangi kamera lensini takıyor?",
@@ -11760,7 +11760,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, що прикріплюють прямо зараз ('right now'), вживається порядок слів 'Which + іменник + is + підмет в однині + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Güven ve Dağcılık Kuralı (Stative Verb 'trust' Negative)",
     "tr": "Deneyimli dağcılar barometreyi kontrol etmeden yüksek vadilerdeki ani açık gökyüzüne güvenmezler.",
@@ -11809,7 +11809,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Trust' (довіряти) — дієслово стану без закінчення -ing, яке вживається у формі 'do not trust' у множині."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Hava Trafik Kontrolü ve 'Why' Sorusu (Present Simple Wh-)",
     "tr": "Gece vardiyasındaki hava trafik kontrolörleri neden her iki saatte bir kısa molalar verir?",
@@ -11907,7 +11907,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису тимчасової практики сьогодні ('today') зі словом 'instead' в обох частинах вживається Present Continuous ('is not wrapping ... is using')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Tanıma ve Evet/Hayır Sorusu (Stative Verb 'recognize' Yes/No)",
     "tr": "Sergi salonunun girişinin yakınında duran uzun boylu mimarı tanıyor musun?",
@@ -11956,7 +11956,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Recognize' (впізнавати) — дієслово стану без закінчення -ing; питання із займенником 'you' ставиться в Present Simple ('Do you recognize...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Liman Kılavuzluğu ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Liman kılavuz kaptanları büyük yük gemileri dar boğaza girmeden önce gemiye çıkar mı?",
@@ -12005,7 +12005,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У загальних питаннях про морські процедури з підметом у множині вживається схема 'Do + підмет + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Nadir Kitap Bakımı ve 'How often' Sorusu (Present Simple Wh-)",
     "tr": "Nadir kitap koleksiyoncuları eski deri ciltleri nemden korumak için ne sıklıkla doğal balmumu sürer?",
@@ -12201,7 +12201,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису стандартних робочих процесів у множині вживається 'do not + початкове дієслово' ('do not load')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Tren Makinisti ve 'Why' Sorusu (Present Continuous Wh-)",
     "tr": "Tren makinisti şu anda istasyona yaklaşırken neden uyarı kornasını çalıyor?",
@@ -12250,7 +12250,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про причину дії прямо зараз ('right now'), вживається схема 'Why + is + підмет в однині + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Durum Fiili - İstek ve Hava Durumu (Stative Verb 'want')",
     "tr": "Çocuklar bugün dışarıda sağanak yağmur yağdığı için evde kutu oyunları oynamak istiyorlar.",
@@ -12446,7 +12446,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Know' (знати) — дієслово стану без закінчення -ing; питання в однині будується в Present Simple за схемою 'Does + підмет + know?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Orman İtfaiyesi ve 'Regularly' Zarfı (Present Simple Yes/No)",
     "tr": "Gönüllü itfaiyeciler yaz sıcakları başlamadan önce orman patikalarındaki kuru dalları düzenli olarak temizler mi?",
@@ -12495,7 +12495,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'regularly' (регулярно) вказує на повторювані щорічні обов'язки; питання у множині будується за схемою 'Do + підмет + regularly + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Saat Tamir Atölyesi ve 'How' Yöntem Sorusu (Present Simple Wh-)",
     "tr": "Usta saatçiler antika duvar saatlerinin pirinç dişlilerini zarar vermeden nasıl temizler?",
@@ -12593,7 +12593,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) дія, що триває в момент мовлення, для множини передається через 'are + V-ing' ('are picking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Şüphe ve Tahmin (Stative Verb 'suspect')",
     "tr": "Mimar, yağmur suyunun çatı oluklarındaki küçük bir çatlaktan sızdığından şüpheleniyor.",
@@ -12642,7 +12642,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Suspect' (підозрювати) — дієслово стану без закінчення -ing, яке вживається у формі 'suspects' в однині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Botanik Enstitüsü ve Olumsuz Süreç (Present Simple)",
     "tr": "Araştırmacılar tohumları nemli pamuk üzerinde filizlendirmeden önce derin saksılara ekmezler.",
@@ -12691,7 +12691,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису стандартних наукових процедур у множині вживається 'do not + початкове дієслово' ('do not plant')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Sahil İskelesi ve 'What' Nesne Sorusu (Present Continuous Wh-)",
     "tr": "Balıkçılar şu anda ahşap iskelede ağlarının içinden ne çıkarıyorlar?",
@@ -12740,7 +12740,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, що роблять прямо зараз ('right now'), вживається схема 'What + are + підмет у множині + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Sahiplik ve Koleksiyon (Stative Verb 'possess')",
     "tr": "Şehir arşivleri liman bölgesinin on dokuzuncu yüzyıldan kalma yüzlerce orijinal haritasına sahip.",
@@ -12789,7 +12789,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Possess' (володіти / мати) — дієслово стану без закінчення -ing, яке вживається у формі 'possess' у множині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Demiryolu Makasçısı ve 'When' Sorusu (Present Simple Wh-)",
     "tr": "İstasyon görevlileri gece boyunca yüksek hızlı ray hatlarını ne zaman kontrol eder?",
@@ -12985,7 +12985,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У загальних питаннях про стандартні процедури реставрації з підметом у множині вживається схема 'Do + підмет + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Geleneksel Çini Atölyesi ve 'In what order' Sorusu (Present Simple Wh-)",
     "tr": "Çini ustaları seramik karoları sırlamadan önce hangi sırayla kurutur ve zımparalar?",
@@ -13083,7 +13083,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) дія, що триває в момент мовлення, для однини передається через 'is + V-ing' ('is decorating')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Çoğul Özneli Fiyat Sorusu (Stative Verb 'cost' Wh-)",
     "tr": "Bölgesel yaban hayatı koruma alanı için yıllık giriş kartları ne kadara mal oluyor?",
@@ -13132,7 +13132,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Cost' (коштувати) — дієслово стану без закінчення -ing; ціна предметів у множині запитується за схемою 'How much + do + підмет + cost?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Milli Park Gözlem Kulesi ve 'Until' Bağlacı (Present Simple)",
     "tr": "Park korucusu sabah sisi dağılana kadar ahşap gözlem kulesini açmaz.",
@@ -13181,7 +13181,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У щоденних правилах безпеки зі сполучником 'until' (поки не) вживається 'does not open' у головному реченні та 'clears' у підрядному."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Doğa Yürüyüşü Rotası ve 'Which' Sorusu (Present Continuous Wh-)",
     "tr": "Park görevlileri bu sabah hangi dağ patikasını parlak turuncu bayraklarla işaretliyorlar?",
@@ -13230,7 +13230,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про роботу, яка триває цього ранку ('this morning'), вживається порядок слів 'Which + іменник + are + підмет у множині + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Dokunma Duyusu ve Kumaş Dokusu (Stative Verb 'feel' + Sıfat)",
     "tr": "Bu el dokuması keten masa örtüsü her yıkamadan sonra olağanüstü yumuşak bir his veriyor.",
@@ -13279,7 +13279,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслово 'feel + прикметник' (бути якимось на дотик) є дієсловом стану без закінчення -ing і вживається у формі 'feels'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Kıyı Feribotu ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Kıyı feribotu yüksek gelgit sırasında genellikle kuzey iskelesinden mi kalkar?",
@@ -13328,7 +13328,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З підметом в однині ('the coastal ferry') питання про регулярний розклад утворюються за схемою 'Does + підмет + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Demirci Atölyesi ve Olumsuz Eylem (Present Continuous)",
     "tr": "Demirci şu anda demir at nalı dövmüyor; ağır bahçe baltalarını biliyor.",
@@ -13377,7 +13377,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або тривають прямо зараз ('at the moment'), передаються через Present Continuous: 'is not forging' та 'is sharpening'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İnanç ve Kanaat (Stative Verb 'believe' Olumlu)",
     "tr": "Yerel arıcılar yabani lavanta balının boğaz ağrısını yatıştırmaya yardımcı olduğuna inanıyorlar.",
@@ -13426,7 +13426,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Believe' (вірити) — дієслово стану без закінчення -ing, яке вживається у формі 'believe' у множині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Which' Çoğul Özne Sorusu ve Bölgesel Trenler (Present Simple Wh-)",
     "tr": "Nehir vadisi boyunca uzanan her küçük köy istasyonunda hangi bölgesel trenler durur?",
@@ -13573,7 +13573,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) підготовка, що триває в момент мовлення, для збірного іменника в однині передається через 'is + V-ing' ('is inflating')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Çikolata Atölyesi ve Koku Niteliği (Stative Verb 'smell of')",
     "tr": "Bu butik çikolata dükkânı erimiş bitter kakao ve taze kavrulmuş fındık kokuyor.",
@@ -13720,7 +13720,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, для кого виконується дія прямо зараз ('right now'), вживається порядок 'Who + is + підмет в однині + V-ing + додаток + for?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Ağırlık Ölçüsü ve Meteoroloji Balonu (Stative Verb 'weigh')",
     "tr": "Bu yüksek irtifa hava durumu balonu hafif sensörleriyle birlikte yalnızca iki kilogram geliyor.",
@@ -14112,7 +14112,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Recognize' (впізнавати) та 'hear' (чути) — дієслова стану та сприйняття без закінчення -ing ('recognizes ... hears')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Arkeolojik Kazı Alanı ve Olumsuz Süreç (Present Simple)",
     "tr": "Kazı ekibi üyeleri buluntuları fotoğraflamadan önce antik çömlek parçalarını topraktan çıkarmazlar.",
@@ -14161,7 +14161,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису стандартних польових правил у множині вживається 'do not + початкове дієслово' ('do not remove')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Çiçek Bahçesi ve 'How many' Miktar Sorusu (Present Continuous Wh-)",
     "tr": "Bahçıvanlar bu sabah sera girişinin etrafına kaç tane beyaz ortanca fidanı dikiyorlar?",
@@ -14259,7 +14259,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення -ing, яке вживається у формі 'belong to' у множині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Botanik Bahçesi ve 'How' Bakım Sorusu (Present Simple Wh-)",
     "tr": "Bahçıvanlar soğuk kış gecelerinde genç narenciye ağaçlarını dondan nasıl korur?",
@@ -14357,7 +14357,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або тривають прямо зараз ('at the moment'), передаються через Present Continuous: 'is not turning on' та 'is testing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Borç ve Ödeme (Stative Verb 'owe')",
     "tr": "Yeni kiracı bu ayın su ve elektrik faturaları için ev sahibine altmış beş avro borçlu.",
@@ -14504,7 +14504,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У питаннях у Present Simple з прийменником і підметом у множині вживається схема 'Into which + іменник + do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Arkeoloji Açık Hava Müzesi ve Anlık Eylem (Present Continuous)",
     "tr": "Marangozlar şu anda ziyaretçiler için antik ahşap yel değirmeninin yelken kanatlarını onarıyorlar.",
@@ -14553,7 +14553,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) ремонтна дія в момент мовлення для множини передається через 'are + V-ing' ('are repairing')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Görünüş ve İzlenim (Stative Verb 'seem')",
     "tr": "Liman girişindeki yeni kırmızı şamandıra yoğun sabah sisinde bile oldukça parlak görünüyor.",
@@ -14602,7 +14602,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Seem' (здаватися / виглядати) — дієслово стану без закінчення -ing, яке вживається у формі 'seems' в однині."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Arşiv Kütüphanesi ve 'Without' ile Olumsuz Kural (Present Simple)",
     "tr": "Araştırmacılar beyaz pamuk eldiven takmadan nadir el yazmalarına dokunmazlar.",
@@ -14798,7 +14798,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питальний зворот 'How often' (як часто) для підмета в однині будується за схемою 'How often + does + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Botanik Kütüphanesi ve Olumsuz Eylem (Present Continuous)",
     "tr": "Kütüphaneci şu anda yeni kitapları ödünç vermiyor; eski bitki ansiklopedilerini katalogluyor.",
@@ -14896,7 +14896,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Appreciate' (цінувати) — дієслово стану без закінчення -ing, яке вживається у формі 'appreciate' у множині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Arıcılık Kooperatifi ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Yerel arıcılık kooperatifi kavanozları etiketlemeden önce her bal partisini saflık açısından test eder mi?",
@@ -14945,7 +14945,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про стандартні процедури контролю якості з підметом в однині вживається схема 'Does + підмет + дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Göçmen Kuşlar ve 'Through which' Sorusu (Present Simple Wh-)",
     "tr": "Göçmen kuşlar her sonbahar güneye doğru hangi dağ geçidinden uçar?",
@@ -14994,7 +14994,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every autumn' (щоосені) вказує на щорічний маршрут міграції; у множині вживається схема 'Through which + іменник + do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - İpek Dokuma Tezgâhı ve Anlık Eylem (Present Continuous)",
     "tr": "Dokuma ustası şu anda ahşap tezgâha renkli ipek iplikler geçiriyor.",
@@ -15043,7 +15043,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) дія, що триває в момент мовлення, для однини передається через 'is + V-ing' ('is threading')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Mimari Benzerlik ve Manzara (Stative Verb 'resemble')",
     "tr": "Körfezin üzerindeki kireçtaşı kayalığı feribot güvertesinden bakıldığında uyuyan bir deve benziyor.",
@@ -15092,7 +15092,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Resemble' (нагадувати / бути схожим) — дієслово стану без закінчення -ing, яке вживається у формі 'resembles' в однині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Derin Su Dalışı ve Olumsuz Kural (Present Simple)",
     "tr": "Derin su dalgıçları batık gemi enkazlarını keşfettikten sonra yüzeye hızlı bir şekilde çıkmazlar.",
@@ -15141,7 +15141,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису загальних правил безпеки у множині вживається 'do not + початкове дієслово' ('do not ascend')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Güneş Enerjisi Kurulumu ve 'How many' Sorusu (Present Continuous Wh-)",
     "tr": "Mühendisler bugün toplum merkezinin çatısına kaç tane güneş paneli kuruyorlar?",
@@ -15190,7 +15190,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про кількість того, що встановлюють сьогодні ('today'), вживається схема 'How many + іменник у множині + are + підмет + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İçerik ve Bileşenler (Stative Verb 'contain')",
     "tr": "Bu doğal kaplıca suyu yüksek oranda çözünmüş kükürt ve faydalı magnezyum içeriyor.",
@@ -15239,7 +15239,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Contain' (містити) — дієслово стану без закінчення -ing, яке вживається у формі 'contains' з незлічуваним підметом в однині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Bal İşleme ve 'At what temperature' Sorusu (Present Simple Wh-)",
     "tr": "Saf dağ balı cam kavanozlarda kaç derecede yavaşça kristalleşmeye başlar?",
@@ -15337,7 +15337,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або тривають прямо зараз ('at the moment'), передаються через Present Continuous: 'is not kneading' та 'is glazing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Aidiyet ve Çoğul Özne Sorusu (Stative Verb 'belong to' Yes/No)",
     "tr": "Kayıt kabinindeki yeni akustik paneller üniversitenin müzik bölümüne mi ait?",
@@ -15386,7 +15386,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення -ing; питання у множині будується в Present Simple за схемою 'Do + підмет + belong to?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Gezgin Arıcılık ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Gezgin arıcılar yaz sonuna doğru ahşap kovanlarını daha yüksek alpin çayırlarına taşır mı?",
@@ -15925,7 +15925,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'all year round' (цілий рік) вказує на постійний розклад; питання в однині будується за схемою 'Does + підмет + дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Posta Güvercinleri ve 'How far' Mesafe Sorusu (Present Simple Wh-)",
     "tr": "Eğitimli posta güvercinleri açık deniz üzerinde hiç dinlenmeden ne kadar uzağa uçar?",
@@ -16023,7 +16023,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) дія, що триває в момент мовлення, для множини передається через 'are + V-ing' ('are attaching')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Farklılık ve Özellik (Stative Verb 'differ from')",
     "tr": "Bu organik yaban mersini reçeli sıradan market reçellerinden farklılık gösteriyor çünkü hiç rafine şeker içermiyor.",
@@ -16170,7 +16170,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, який вид допомоги надають прямо зараз ('right now'), вживається порядок 'What kind of + іменник + are + підмет у множині + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Durum Fiili - Takdir ve Güncel Proje (Stative Verb 'deserve')",
     "tr": "Bu gönüllü mimarlar takdirimizi hak ediyor çünkü şu sıralar kırsal okullar için güneş enerjili kütüphaneler tasarlıyorlar.",
@@ -16219,7 +16219,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Deserve' (заслуговувати) — дієслово стану без закінчення -ing ('deserve'), тоді як поточний проєкт зі словом 'currently' передається через 'are currently designing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Buzul Tırmanışı ve 'Which type of' Sorusu (Present Simple Wh-)",
     "tr": "Deneyimli dağcılar dik buzullara tırmanırken botlarına hangi tür kramponları takarlar?",
@@ -16317,7 +16317,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або тривають прямо зараз ('right now'), передаються через Present Continuous: 'are not performing' та 'are untangling'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Olumsuz Tanıma ve Doğa Müzesi (Stative Verb 'recognize' Negative)",
     "tr": "Yeni müze gönüllüleri henüz tüm nadir mineral örneklerini isimleriyle tanımıyorlar.",
@@ -16366,7 +16366,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Recognize' (впізнавати) залишається дієсловом стану і в запереченні; воно не вживається із закінченням -ing ('do not recognize')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Yaban Hayatı Koruma ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Doğa korumacıları kar leoparlarını izlemek için yüksek kayalıklara hareket sensörlü kameralar yerleştirir mi?",
@@ -16415,7 +16415,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У загальних питаннях про методи дослідження та охорони природи з підметом у множині вживається схема 'Do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Geleneksel Şapka Atölyesi ve 'With which' Sorusu (Present Simple Wh-)",
     "tr": "Şapka ustaları keçe fötr şapkaları buharla şekillendirdikten sonra hangi ahşap kalıplarla ütüler?",
@@ -16562,7 +16562,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Consist of' (складатися з) — дієслово стану без закінчення -ing, яке вживається у формі 'consists of' в однині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Arkeoloji Deposu ve Olumsuz Kural (Present Simple)",
     "tr": "Arşiv görevlileri nem ölçümünü kaydetmeden önce antik parşömen kutularını depodan çıkarmazlar.",
@@ -16709,7 +16709,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Matter' (мати значення) — дієслово стану без закінчення -ing, яке вживається у формі 'always matters' в однині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Arkeolojik Kazı ve 'How deep' Ölçü Sorusu (Present Simple Wh-)",
     "tr": "Araştırmacılar antik liman duvarlarının temellerine ulaşmak için ne kadar derine kazarlar?",
@@ -16856,7 +16856,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Own' (володіти) — дієслово стану без закінчення -ing; з підметом в однині обидва дієслова ('owns' та 'teaches') вживаються у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Hava Gözlem İstasyonu ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Yüksek irtifa meteoroloji istasyonu her üç saatte bir rüzgâr hızını ve hava basıncını otomatik olarak kaydeder mi?",
@@ -16905,7 +16905,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every three hours' (кожні три години) вказує на регулярні вимірювання; питання в однині будується за схемою 'Does + підмет + прислівник + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Geleneksel Zeybek / Halk Dansı Provası ve 'Where' Sorusu (Present Simple Wh-)",
     "tr": "Halk dansları topluluğu üyeleri yaz festivalinden önce haftalık provalarını nerede yaparlar?",
@@ -16954,7 +16954,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про місце щотижневих занять з підметом у множині, у Present Simple вживається схема 'Where + do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Sahil Kayıkhanesi ve Anlık Eylem (Present Continuous)",
     "tr": "İki tekne ustası şu anda kıyı kayıkhanesinde ahşap küreklerin üzerine su geçirmez vernik sürüyor.",
@@ -17003,7 +17003,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) дія, що триває в момент мовлення, для множини передається через 'are + V-ing' ('are brushing')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görüş Birliği ve Koruma Planı (Stative Verb 'agree')",
     "tr": "Tüm köy sakinleri yaşlı zeytin ağaçlarının etrafındaki taş terasları koruma konusunda hemfikir.",
@@ -17101,7 +17101,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У загальних процедурах безпеки зі сполучником 'before' для множини вживається 'do not give', а для однини в підрядному реченні — 'steps'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Botanik Bahçesi Havuzu ve 'What' Nesne Sorusu (Present Continuous Wh-)",
     "tr": "Araştırmacılar şu anda taş havuzdaki su örneklerini hangi cihazla test ediyorlar?",
@@ -17150,7 +17150,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, яким приладом користуються прямо зараз ('right now'), вживається порядок 'With which + іменник + are + підмет у множині + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kütüphane Koleksiyonu (Stative Verb 'belong to')",
     "tr": "Bu eski astronomi haritaları artık üniversitenin merkez tarih müzesine ait.",
@@ -17199,7 +17199,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану; навіть зі словом 'now' (тепер) воно не вживається із закінченням -ing ('belong to')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Arkeoloji Kazısı ve 'What tools' Sorusu (Present Simple Wh-)",
     "tr": "Arkeologlar hassas kil tabletleri ortaya çıkarırken hangi özel el aletlerini kullanırlar?",
@@ -17297,7 +17297,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або тривають прямо зараз ('right now'), передаються через Present Continuous: 'are not pruning' та 'are covering'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Tercih ve Evet/Hayır Sorusu (Stative Verb 'prefer' Yes/No)",
     "tr": "Doğa yürüyüşçüleri uzun yayla yürüyüşlerinde plastik şişeler yerine hafif paslanmaz çelik mataraları mı tercih ederler?",
@@ -17346,7 +17346,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення -ing; питання у множині будується в Present Simple за схемою 'Do + підмет + prefer?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Deniz Feneri Bakımı ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Teknisyenler kış fırtınaları başlamadan önce kıyı fenerindeki acil durum jeneratörünü her sonbahar test eder mi?",
@@ -17395,7 +17395,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every autumn' (щоосені) вказує на щорічні перевірки; питання у множині будується за схемою 'Do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Geleneksel Zeytinyağı Sabunu ve 'How long' Süre Sorusu (Present Simple Wh-)",
     "tr": "Sabun ustaları el yapımı zeytinyağı kalıplarını paketlemeden önce ahşap raflarda ne kadar süre kurutur?",
@@ -17493,7 +17493,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) дія, що триває в момент мовлення, для множини передається через 'are + V-ing' ('are making')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İzlenim ve Görünüm (Stative Verb 'seem')",
     "tr": "Göl kenarındaki yeni ahşap gözlem iskelesi ilk bakışta bile oldukça sağlam görünüyor.",
@@ -17591,7 +17591,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису постійних правил для відвідувачів у множині вживається 'do not + початкове дієслово' ('do not bring')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Kıyı İskelesi ve 'What' Nesne Sorusu (Present Continuous Wh-)",
     "tr": "Liman işçileri şu anda küçük yük gemisinden ahşap kasalarla ne indiriyorlar?",
@@ -17689,7 +17689,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення -ing, яке вживається у формі 'needs' в однині."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Botanik Enstitüsü ve 'Which' Sorusu (Present Simple Wh-)",
     "tr": "Botanikçiler kurak iklim bitkilerini sulamak için hangi toplama tanklarından yağmur suyu alırlar?",
@@ -17787,7 +17787,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються або тривають прямо зараз ('right now'), передаються через Present Continuous: 'are not painting' та 'are rubbing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kıyı Müzesi (Stative Verb 'belong to' Tekil Özne)",
     "tr": "Liman girişindeki bu tarihi ahşap işaret kulesi artık denizcilik koruma vakfına ait.",
@@ -17836,7 +17836,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану; навіть зі словом 'now' (тепер) воно не вживається із закінченням -ing ('now belongs to')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Kelebek Koruma Alanı ve Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "Doğa gönüllüleri ilkbaharda tırtıllar yumurtadan çıkmadan önce parktaki nektar bitkilerini budar mı?",
@@ -17885,7 +17885,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'in spring' (навесні) вказує на щорічні роботи; питання у множині будується за схемою 'Do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - İş Rutini ve Sıklık Zarfı (Present Simple)",
     "tr": "Müdürümüz yeni projeleri tartışmak için genellikle pazartesi sabahları kısa bir toplantı yapar.",
@@ -17934,7 +17934,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Слова 'usually' та 'on Monday mornings' вказують на регулярний розклад; в однині вживається Present Simple ('usually holds')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Durum (Present Continuous 'this week')",
     "tr": "Kendi arabam tamirhanede olduğu için bu hafta işe metroyla gidiyorum.",
@@ -17983,7 +17983,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових ситуацій, що відбуваються 'this week' (цього тижня), вживається Present Continuous ('am taking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Fikir ve Kanaat (Stative Verb 'think' = believe)",
     "tr": "Bence bu restoran şehirdeki en iyi ev yapımı makarnayı yapıyor.",
@@ -18081,7 +18081,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З питанням 'How often' (як часто) для запитань про регулярні звички вживається схема 'How often + do + you + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Zihinsel Eylem Olarak 'Think' (Action Verb 'think about')",
     "tr": "Şu sıralar daha büyük bir daireye taşınmayı düşünüyoruz çünkü iki çocuğumuzun ayrı odalara ihtiyacı var.",
@@ -18130,7 +18130,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслово 'think about' (обмірковувати план) є дієсловом дії і вживається з '-ing' ('are thinking about'), а 'need' залишається у Present Simple ('need')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Sahiplik Olarak 'Have' (Stative Verb 'have')",
     "tr": "Yeni komşularımızın bahçede oynayan iki sevimli köpeği var.",
@@ -18179,7 +18179,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, воно є дієсловом стану і не вживається із закінченням '-ing' ('have')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Ulaşım Tarifeleri (Present Simple for Timetables)",
     "tr": "Havaalanına giden ekspres otobüs şehir merkezinden her yarım saatte bir kalkar.",
@@ -18228,7 +18228,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Фіксовані розклади руху автобусів, поїздів та літаків завжди передаються через Present Simple ('leaves')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Eylem Olarak 'Have' (Action Verb 'having lunch')",
     "tr": "Elif şu anda telefona cevap veremiyor çünkü müşterilerle öğle yemeği yiyor.",
@@ -18277,7 +18277,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли 'have' входить до виразу дії, як-от 'have lunch' (обідати), воно вживається з '-ing' ('is having')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Olumsuz İstek ve Plan (Stative Verb 'want' Negative)",
     "tr": "Çok yorgun olduğumuz için bu akşam dışarıda yemek yemek istemiyoruz; evde pizza sipariş edeceğiz.",
@@ -18326,7 +18326,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Want' (хотіти) — дієслово стану без закінчення '-ing'; у запереченні вживається Present Simple ('We do not want')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Genel Kurallar ve Olumsuz Yapı (Present Simple)",
     "tr": "Bu süpermarket kasada kredi kartı kabul eder ama nakit indirim kuponlarını kabul etmez.",
@@ -18424,7 +18424,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('leaves')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Konaklama (Present Continuous 'for a few weeks')",
     "tr": "Mert kendi dairesi boyanırken birkaç haftalığına kuzeninin yanında kalıyor.",
@@ -18522,7 +18522,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслова 'look' та 'seem' є дієсловами стану при описі зовнішності і не вживаються з '-ing' ('looks ... seems')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Süre (Present Simple Wh-)",
     "tr": "Evden ofise trenle gitmek genellikle ne kadar sürer?",
@@ -18571,7 +18571,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про стандартний час у дорозі в Present Simple використовується конструкція 'How long does it take...?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Eylem Olarak 'Look' (Action Verb 'looking for')",
     "tr": "Kerem şu anda her yerde arabasının yedek anahtarını arıyor ama bulamıyor.",
@@ -18620,7 +18620,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Look for' (шукати) є дієсловом дії, на відміну від дієслова стану 'look' (виглядати), тому вживається з '-ing' ('is looking for')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Bilmek ve Tanımak (Stative Verb 'know')",
     "tr": "Bu mahalledeki neredeyse herkes yerel fırının sahibini çok iyi tanıyor.",
@@ -18669,7 +18669,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Know' (знати) — дієслово стану без закінчення '-ing', а займенник 'everyone' завжди вимагає дієслова в однині ('knows')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Genel Gerçekler ve Olumsuz Yapı (Present Simple)",
     "tr": "Kaktüs bitkileri çok fazla suya ihtiyaç duymaz çünkü gövdelerinde nem depolarlar.",
@@ -18718,7 +18718,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальновідомі факти та закони природи завжди передаються через Present Simple ('do not need ... store')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Değişen Durumlar (Present Continuous for Changing Situations)",
     "tr": "Birçok insan plastik atıkları azaltmak için artık yeniden kullanılabilir şişeler kullanmaya başlıyor.",
@@ -18767,7 +18767,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для змінних звичок і сучасних тенденцій зі словом 'nowadays' (тепер / нині) вживається Present Continuous ('are starting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Tercih ve Karşılaştırma (Stative Verb 'prefer')",
     "tr": "Kız kardeşim gürültülü kafeler yerine sessiz kütüphanelerde ders çalışmayı tercih eder.",
@@ -18816,7 +18816,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення '-ing'; для порівняння використовується схема 'prefer + V-ing + to + іменник'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu (Present Simple Yes/No)",
     "tr": "İş arkadaşların öğle tatilinde seninle birlikte yürüyüşe çıkar mı?",
@@ -18865,7 +18865,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні звички з підметом у множині вживається схема 'Do + підмет + дієслово?' ('Do your coworkers go...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sıklık Zarfları ve Sosyal Hayat (Present Simple)",
     "tr": "Burak ve eşi hafta sonları genellikle arkadaşlarını akşam yemeğine davet eder.",
@@ -18914,7 +18914,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Слова 'usually' та 'on weekends' вказують на регулярні звички; у множині вживається Present Simple ('usually invite')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Mevsimsel ve Geçici Değişim (Present Continuous 'this month')",
     "tr": "Spor salonumuz daha iyi havalandırma ve yeni makineler eklemek için bu ay tadilat yapıyor.",
@@ -18963,7 +18963,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що тимчасово тривають протягом 'this month' (цього місяця), передаються через Present Continuous ('is renovating')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Tat ve Yemek Yorumu (Stative Verb 'taste')",
     "tr": "Bu taze domates çorbası harika kokuyor ve biraz fesleğenle tadı daha da güzel oluyor.",
@@ -19012,7 +19012,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Smell' та 'taste' є дієсловами стану при описі якостей їжі і не вживаються з '-ing' ('smells ... tastes')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışveriş (Present Simple Wh-)",
     "tr": "Haftalık alışverişiniz için taze sebze ve meyveleri genellikle nereden alırsınız?",
@@ -19061,7 +19061,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні місця покупок вживається Present Simple: 'Where + do + you + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Eylem Olarak 'Taste' (Action Verb 'tasting')",
     "tr": "Şef şu anda ocaktaki sosun yeterince tuzu olup olmadığını anlamak için tadına bakıyor.",
@@ -19110,7 +19110,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Taste' є дієсловом стану для опису смаку, але дієсловом дії, коли хтось куштує страву ('is tasting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Aidiyet ve Kayıp Eşya (Stative Verb 'belong to')",
     "tr": "Mavi sırt çantası ve bu dizüstü bilgisayar şarj aleti konferans salonundaki öğrencilere ait.",
@@ -19159,7 +19159,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; для двох предметів вживається форма множини ('belong to')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - İş Yeri Kuralları ve Olumsuz Yapı (Present Simple)",
     "tr": "Müşteri temsilcileri iş saatleri içinde kişisel telefonlarını masalarında kullanmazlar.",
@@ -19208,7 +19208,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису постійних робочих правил у множині вживається 'do not + початкове дієслово' ('do not use')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planları (Present Continuous for Future Arrangements)",
     "tr": "Yarın sabah diş hekimiyle buluşuyorum, bu yüzden ofise biraz geç geleceğim.",
@@ -19257,7 +19257,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли 'see' означає 'мати зустріч чи прийом', воно вживається у Present Continuous для запланованих дій у майбутньому ('am seeing')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Maliyet ve Bütçe (Stative Verb 'cost')",
     "tr": "Bu hafta sonu şehir merkezindeki bir otele rezervasyon yaptırmak bana düşündüğümden daha pahalıya mal oluyor.",
@@ -19306,7 +19306,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Cost' (коштувати) — дієслово стану без закінчення '-ing'; підмет-герундій ('Booking a hotel') вимагає однини ('costs')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Tekil Özne (Present Simple Yes/No)",
     "tr": "Mahallenizdeki halk kütüphanesi pazar öğleden sonraları açık kalır mı?",
@@ -19404,7 +19404,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every Sunday evening' (щонеділі ввечері) вказує на регулярну звичку; в однині вживається Present Simple ('video-calls')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Kurs ve Eğitim (Present Continuous 'this semester')",
     "tr": "Zeynep bu dönem akşamları yerel halk eğitim merkezinde İspanyolca kursu alıyor.",
@@ -19453,7 +19453,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасового навчання, що триває 'this semester' (цього семестру), вживається Present Continuous ('is taking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Anlama ve İletişim (Stative Verb 'understand')",
     "tr": "Turistler genellikle yavaş konuştuğunda yerel rehberi kolayca anlıyor.",
@@ -19502,7 +19502,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' (розуміти) — дієслово стану без закінчення '-ing'; у множині вживається форма 'understand'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Günlük Harcama (Present Simple Wh-)",
     "tr": "Her ay toplu taşıma biletlerine ne kadar para harcıyorsun?",
@@ -19551,7 +19551,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every month' (щомісяця) вказує на регулярні витрати; у Present Simple вживається схема 'How much + іменник + do + you + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı (Present Continuous for Future Arrangements)",
     "tr": "Bu cuma akşamı işten sonra eski lise arkadaşlarımla buluşuyorum.",
@@ -19600,7 +19600,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих особистих зустрічей на кшталт 'this Friday evening' вживається Present Continuous ('am meeting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hafıza ve Hatırlama (Stative Verb 'remember')",
     "tr": "Kaan tanıştığı neredeyse herkesin doğum gününü ve telefon numarasını hatırlar.",
@@ -19649,7 +19649,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'remembers'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Alışkanlıklar (Present Simple Negative)",
     "tr": "Ece ve kardeşi gece geç saatlerde kahve içmez çünkü uyuyamazlar.",
@@ -19698,7 +19698,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення постійних звичок у множині вживається 'do not + початкове дієслово' ('do not drink')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Sürekli Tekrarlanan Rahatsız Edici Durum (Present Continuous 'always')",
     "tr": "Küçük erkek kardeşim her zaman izin istemeden kulaklıklarımı alıyor ve bu beni gerçekten sinirlendiriyor.",
@@ -19747,7 +19747,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Present Continuous зі словом 'always' ('is always taking') вживається для опису дій, що постійно повторюються і дратують мовця."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İnanç ve Güven (Stative Verb 'believe')",
     "tr": "Müşterilerin çoğu bu yerel online mağazaya inanıyor çünkü kargoları her zaman zamanında teslim ediyor.",
@@ -19796,7 +19796,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Believe' (вірити) — дієслово стану без закінчення '-ing'; у множині вживається початкова форма 'believe'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Seyahat Rutini (Present Simple Yes/No)",
     "tr": "Komşularınız kış aylarında sık sık dağlara kayak yapmaya gider mi?",
@@ -19845,7 +19845,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Слова 'often' та 'during the winter months' запитують про сезонні звички; у множині вживається схема 'Do + підмет + often + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Ev Rutini ve Sıklık (Present Simple)",
     "tr": "Defne her akşam yatmadan önce ertesi günün çantasını hazırlar.",
@@ -19894,7 +19894,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every evening' (щовечора) вказує на регулярну звичку; в однині вживається Present Simple ('prepares')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İş Düzeni (Present Continuous 'for the next two weeks')",
     "tr": "Ofis ekibimiz önümüzdeki iki hafta boyunca evden çalışıyor çünkü binada bakım yapılıyor.",
@@ -19943,7 +19943,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Тимчасові зміни у графіку роботи ('for the next two weeks') передаються через Present Continuous ('is working ... are repairing')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İçerik ve Bileşen (Stative Verb 'contain')",
     "tr": "Bu taze meyve suyu hiç ilave şeker içermiyor ve kahvaltı için harika bir seçenek.",
@@ -20041,7 +20041,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про розклад роботи закладів вживається схема 'What time + does + підмет в однині + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Seyahat (Present Continuous for Future)",
     "tr": "Yarın sabah erken saatte Ankara'ya uçuyoruz, bu yüzden bu gece bavullarımızı hazırlıyoruz.",
@@ -20090,7 +20090,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для підтверджених планів подорожі ('tomorrow morning') і поточної підготовки вживається Present Continuous ('are flying ... are packing')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Ağırlık Ölçüsü (Stative Verb 'weigh')",
     "tr": "Bu el bagajı tam sekiz kilogram geliyor, bu yüzden uçağa ücretsiz binebilirsin.",
@@ -20139,7 +20139,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Weigh' (мати вагу) — дієслово стану без закінчення '-ing' ('weighs')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Hava Koşulları ve Alışkanlık (Present Simple)",
     "tr": "Bu kıyı kasabasında kışın nadiren kar yağar ama sık sık şiddetli rüzgâr eser.",
@@ -20188,7 +20188,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні кліматичні особливості зі словами 'rarely' та 'often' описуються у Present Simple ('snows' та 'blow')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Eylem Olarak 'Weigh' (Action Verb 'weighing')",
     "tr": "Havaalanı görevlisi şu anda bavulumu tartıyor çünkü biraz ağır görünüyor.",
@@ -20237,7 +20237,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Weigh' є дієсловом дії, коли хтось зважує багаж ('is weighing'), тоді як 'look' (виглядати) залишається дієсловом стану ('looks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Takdir ve Teşekkür (Stative Verb 'appreciate')",
     "tr": "Müşterilerimiz hızlı teknik desteğimizi ve net açıklamalarımızı gerçekten takdir ediyor.",
@@ -20384,7 +20384,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('checks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Yaşam Düzeni (Present Continuous 'until next month')",
     "tr": "Kardeşim yeni işinin yakınında bir daire bulana kadar gelecek aya kadar benimle yaşıyor.",
@@ -20433,7 +20433,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасового проживання ('until next month') вживається Present Continuous ('is living ... is looking for')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Uyum ve Kıyafet (Stative Verb 'fit')",
     "tr": "Bu koyu mavi ceket omuzlarıma tam oturuyor ama kolları biraz uzun.",
@@ -20531,7 +20531,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У питаннях про регулярні звички в їжі вживається схема 'What kind of + іменник + do + you + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Misafirlik (Present Continuous for Future)",
     "tr": "Bu cumartesi akşamı anne ve babam bize akşam yemeğine geliyor.",
@@ -20629,7 +20629,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Owe' (бути винним) — дієслово стану без закінчення '-ing' ('I still owe')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz İklim ve Doğa Gerçeği (Present Simple Negative)",
     "tr": "Bu bölgede yaz aylarında pek yağmur yağmaz, bu yüzden çiftçiler tarlalarını sulamak zorundadır.",
@@ -20678,7 +20678,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису сезонних погодних особливостей у запереченні вживається 'It does not + дієслово' ('It does not rain')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Sürekli Tekrarlanan Rahatsız Edici Durum (Present Continuous 'constantly')",
     "tr": "Ev arkadaşım sürekli bulaşıkları lavaboda bırakıyor ve bu beni gerçekten yoruyor.",
@@ -20727,7 +20727,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Present Continuous зі словом 'constantly' ('is constantly leaving') вживається для скарг на повторювані дратівливі звички."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görünüş ve Kanaat (Stative Verb 'appear')",
     "tr": "Yeni ekip üyesi oldukça sakin ve deneyimli görünüyor, bu yüzden bu görevi kolayca halledebilir.",
@@ -20874,7 +20874,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Слово 'usually' (зазвичай) вказує на регулярну звичку; в однині вживається Present Simple ('usually walks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İyileşme Süreci (Present Continuous 'this week')",
     "tr": "Dizini incittiği için futbol antrenörü bu hafta takımla birlikte koşmuyor.",
@@ -20923,7 +20923,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових винятків, що тривають 'this week' (цього тижня), вживається заперечна форма Present Continuous ('is not running')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Durum Fiili - Olumsuz İnanç ve Şüphe (Stative Verb 'believe' Negative)",
     "tr": "Mert toplantıya geç kaldığı için otobüsünün bozulduğuna inanmıyorum.",
@@ -20972,7 +20972,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Believe' (вірити) — дієслово стану без закінчення '-ing'; у запереченні вживається Present Simple ('I do not believe')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışkanlık (Present Simple Wh-)",
     "tr": "Büyükannen ve büyükbaban bahçelerindeki çiçekleri yazın ne sıklıkla sular?",
@@ -21021,7 +21021,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З питанням 'How often' (як часто) для регулярних звичок у множині вживається схема 'How often + do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Seyahat (Present Continuous for Future)",
     "tr": "Pazar öğleden sonra trenle İzmir'e gidiyoruz ve biletlerimizi çoktan aldık.",
@@ -21070,7 +21070,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для підтверджених планів подорожі ('on Sunday afternoon') вживається Present Continuous ('are traveling')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Fark Etme ve Algı (Stative Verb 'realize')",
     "tr": "Sürücülerin çoğu yağmurda yolların ne kadar kaygan olduğunu genellikle fark etmez.",
@@ -21119,7 +21119,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Realize' (усвідомлювати) — дієслово стану без закінчення '-ing'; у множині вживається 'do not usually realize'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Genel Kurallar ve Olumsuz Yapı (Present Simple)",
     "tr": "Müzeler pazartesi günleri ziyaretçi kabul etmez çünkü haftalık temizlik yapılır.",
@@ -21168,7 +21168,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярного тижневого розкладу ('on Mondays') у множині вживається 'do not + дієслово' ('do not welcome')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Eylem Olarak 'Feel' (Action Verb / Geçici Fiziksel His)",
     "tr": "Dün gece çok az uyuduğum için bugün kendimi biraz yorgun hissediyorum.",
@@ -21217,7 +21217,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслово 'feel' може вживатися у Present Continuous ('am feeling'), щоб підкреслити тимчасовий стан 'today' (сьогодні)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kütüphane (Stative Verb 'belong to' Tekil Özne)",
     "tr": "Masanın üzerindeki şu kalın İngilizce sözlük sınıf öğretmenimize ait.",
@@ -21266,7 +21266,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Eğitim (Present Simple Yes/No)",
     "tr": "Erkek kardeşin okuldan sonra her gün bilgisayarında ödev yapar mı?",
@@ -21315,7 +21315,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every day' (щодня) запитує про щоденні звички; питання в однині будується за схемою 'Does + підмет + дієслово (do)?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Sıklık Zarfı (Present Simple)",
     "tr": "Ali kahvaltı yapmadan önce her zaman bir bardak su içer.",
@@ -21364,7 +21364,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для регулярних щоденних звичок зі словом 'always' в однині вживається Present Simple ('always drinks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Öğrenme Süreci (Present Continuous 'this month')",
     "tr": "Ayşe bu ay babasıyla birlikte araba sürmeyi öğreniyor.",
@@ -21413,7 +21413,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасового навчання, що триває 'this month' (цього місяця), вживається Present Continuous ('is learning')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Sevgi ve Beğeni (Stative Verb 'love')",
     "tr": "Çocuklarımız uyumadan önce macera hikâyeleri okumayı çok seviyor.",
@@ -21609,7 +21609,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Mean' (означати) — дієслово стану без закінчення '-ing'; питання в однині будується за схемою 'What does + підмет + mean?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Aile Alışkanlığı (Present Simple Negative)",
     "tr": "Anne ve babam ailece akşam yemeği yerken televizyon izlemezler.",
@@ -21756,7 +21756,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Sound' (звучати / справляти враження) — дієслово стану без закінчення '-ing' ('sounds')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Okul Ulaşımı (Present Simple Yes/No)",
     "tr": "Kız kardeşin üniversiteye gitmek için sabah otobüsüne biner mi?",
@@ -21805,7 +21805,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні звички в однині вживається схема 'Does + підмет + дієслово?' ('Does your sister take...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Haftalık Rutin ve Sıklık (Present Simple)",
     "tr": "Eda taze meyve ve sebze almak için her çarşamba yerel pazara gider.",
@@ -21854,7 +21854,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every Wednesday' (щосереди) вказує на регулярну звичку; в однині вживається Present Simple ('goes')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İyileşme ve Değişiklik (Present Continuous 'this week')",
     "tr": "Dişi ağrıdığı için Tarık bu hafta hiç soğuk içecek içmiyor.",
@@ -21952,7 +21952,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; у множині вживається форма 'need'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Ulaşım (Present Simple Wh-)",
     "tr": "Her sabah şehir merkezindeki ofisine nasıl gidiyorsun?",
@@ -22001,7 +22001,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) запитує про щоденну дорогу на роботу; у Present Simple вживається схема 'How + do + you + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Hazırlık (Present Continuous)",
     "tr": "Şu anda konuşamam çünkü misafirler için akşam yemeği hazırlıyorum.",
@@ -22050,7 +22050,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для дій, що тривають прямо зараз ('right now') у момент мовлення, вживається Present Continuous ('am cooking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Sahip Olma ve Özellik (Stative Verb 'have')",
     "tr": "Yeni dairemizin şehir parkına bakan geniş ve güneşli bir balkonu var.",
@@ -22099,7 +22099,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Have' (мати) є дієсловом стану при описі характеристик приміщення і вживається у формі 'has' в однині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Alışkanlık ve Sağlık (Present Simple Negative)",
     "tr": "Selim çayına hiç şeker koymaz çünkü sade tadını daha çok sever.",
@@ -22148,7 +22148,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Слово 'never' (ніколи) вже заперечує дію без 'doesn't'; в однині до дієслова додається '-s' ('never puts')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Yarın öğleden sonra saat üçte yeni proje hakkında konuşmak için müdürle buluşuyorum.",
@@ -22197,7 +22197,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих ділових зустрічей на кшталт 'at three o'clock tomorrow afternoon' вживається Present Continuous ('am meeting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Tercih ve Ulaşım (Stative Verb 'prefer')",
     "tr": "Yağmurlu günlerde yürümek yerine toplu taşımayı kullanmayı tercih ederim.",
@@ -22246,7 +22246,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення '-ing'; для порівняння двох дій вживається схема 'prefer + V-ing + to + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Hafta Sonu Rutini (Present Simple Yes/No)",
     "tr": "Ailenle birlikte cumartesi sabahları parkta koşuya çıkar mısın?",
@@ -22295,7 +22295,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on Saturday mornings' (щосуботи вранці) запитує про регулярні звички; з 'you' вживається схема 'Do you + дієслово?' ('Do you go...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Alışkanlık ve Teknoloji (Present Simple)",
     "tr": "Merve her sabah kahvaltıdan önce telefonundaki haberleri okur.",
@@ -22344,7 +22344,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('reads')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Beslenme Alışkanlığı (Present Continuous 'this month')",
     "tr": "Sağlıklı kalmak için Deniz ve eşi bu ay hiç tatlı yemiyor.",
@@ -22393,7 +22393,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових змін, що тривають 'this month' (цього місяця), вживається заперечна форма Present Continuous ('are not eating')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Mülkiyet ve Sahiplik (Stative Verb 'own')",
     "tr": "Amcamız şehir merkezinin yakınında küçük ama çok popüler bir fırının sahibi.",
@@ -22442,7 +22442,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Own' (володіти) — дієслово стану без закінчення '-ing'; в однині вживається форма 'owns'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışkanlık (Present Simple Wh-)",
     "tr": "Komşuların evcil köpeklerini parkta ne sıklıkla gezdirir?",
@@ -22540,7 +22540,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуків на кшталт 'Listen!' для опису подій у момент мовлення вживається Present Continuous ('is playing')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Olumsuz Anlama ve İletişim (Stative Verb 'understand' Negative)",
     "tr": "Çok hızlı konuştuğu için bu yabancı filmi altyazısız anlamıyorum.",
@@ -22589,7 +22589,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' (розуміти) — дієслово стану без закінчення '-ing'; у запереченні вживається Present Simple ('I do not understand')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Genel Kurallar ve Olumsuz Yapı (Present Simple)",
     "tr": "Bu yerel kafe gece saat on birden sonra sıcak yemek servisi yapmaz.",
@@ -22638,7 +22638,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення постійних правил роботи закладів в однині вживається 'does not + дієслово' ('does not serve')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Etkinlik (Present Continuous for Future)",
     "tr": "Yarın akşam erkek kardeşimle birlikte şehir tiyatrosunda yeni bir oyun izliyoruz.",
@@ -22687,7 +22687,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих заходів на кшталт 'tomorrow evening' вживається Present Continuous ('are watching')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Hoşlanmama ve Rahatsızlık (Stative Verb 'hate')",
     "tr": "Sabah işe giderken kalabalık otobüslerde beklemekten gerçekten nefret ederim.",
@@ -22785,7 +22785,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні щоденні звички в однині вживається схема 'Does + підмет + дієслово?' ('Does your husband help...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Rutin ve Ulaşım (Present Simple)",
     "tr": "Tolga her sabah otobüsü beklerken sevdiği podcastleri dinler.",
@@ -22834,7 +22834,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('listens')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Sorumluluk (Present Continuous 'this week')",
     "tr": "Annem tatilde olduğu için bu hafta onun çiçeklerini ben suluyorum.",
@@ -22883,7 +22883,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових справ, що тривають 'this week' (цього тижня), вживається Present Continuous ('am watering')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hafıza ve Hatırlama (Stative Verb 'remember')",
     "tr": "Büyükbabam çocukluğundaki neredeyse her şarkının sözlerini hâlâ hatırlar.",
@@ -22932,7 +22932,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення '-ing', навіть зі словом 'still' ('still remembers')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Boş Zaman (Present Simple Wh-)",
     "tr": "Ailenle birlikte hafta sonları genellikle ne tür filmler izlersiniz?",
@@ -22981,7 +22981,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; у Present Simple вживається схема 'What kind of + іменник + do + you + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Çevre (Present Continuous)",
     "tr": "Şuraya bak! İki küçük kedi bahçe duvarının üzerinde güneşleniyor.",
@@ -23226,7 +23226,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Want' та 'prefer' — дієслова стану без закінчення '-ing', навіть зі словом 'tonight' ('want ... prefer')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve İş Hayatı (Present Simple Yes/No)",
     "tr": "İş arkadaşların toplantılardan önce notlarını her zaman kontrol eder mi?",
@@ -23324,7 +23324,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для регулярних щоденних звичок зі словом 'always' в однині вживається Present Simple ('always checks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Yaşam Düzeni (Present Continuous 'this month')",
     "tr": "Kız kardeşim stüdyo daire ararken bu ay bir arkadaşıyla aynı evi paylaşıyor.",
@@ -23471,7 +23471,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З питанням 'How often' (як часто) для регулярних звичок вживається схема 'How often + do + you + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Tamir (Present Continuous 'at the moment')",
     "tr": "Tamirci şu anda arabamın frenlerini kontrol ediyor.",
@@ -23520,7 +23520,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для дій, що тривають прямо зараз ('at the moment'), вживається Present Continuous ('is checking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Çoğul Özne (Stative Verb 'belong to')",
     "tr": "Kapının yanındaki şu iki mavi şemsiye misafirlerimize ait.",
@@ -23618,7 +23618,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярного графіка роботи в однині вживається 'does not + дієслово' ('does not open')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Karşılama (Present Continuous for Future)",
     "tr": "Yarın öğleden sonra annemle babamı tren istasyonundan alıyoruz.",
@@ -23961,7 +23961,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on Sunday mornings' (щонеділі вранці) запитує про регулярний час пробудження; вживається схема 'What time + do + you + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Ulaşım (Present Continuous 'right now')",
     "tr": "Acele et! Otobüs şu anda istasyondan kalkıyor.",
@@ -24059,7 +24059,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - İşletme Saatleri ve Olumsuz Yapı (Present Simple Negative)",
     "tr": "Mahallemizdeki süpermarket sabah saat sekizden önce açılmaz.",
@@ -24108,7 +24108,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярного часу відкриття магазинів в однині вживається 'does not + дієслово' ('does not open')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Akşam Yemeği (Present Continuous for Future)",
     "tr": "Bu akşam saat yedide komşularımızla birlikte akşam yemeği yiyoruz.",
@@ -24206,7 +24206,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; вживається у Present Simple ('I need')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Yaşam Yeri (Present Simple Yes/No)",
     "tr": "En iyi arkadaşın yeni tren istasyonunun yakınında mı yaşıyor?",
@@ -24451,7 +24451,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні дні тижня вживається схема 'Which day + do + you + usually + дієслово (do)?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Telefon Görüşmesi (Present Continuous)",
     "tr": "Bekle bir dakika! Şu anda çantamda araba anahtarlarımı arıyorum.",
@@ -24500,7 +24500,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуку 'Wait a minute!' зі словами 'right now' дія передається через Present Continuous ('am looking for')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Toplantı masasının üzerindeki şu siyah defter proje yöneticimize ait.",
@@ -24549,7 +24549,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Ulaşım Kuralları ve Olumsuz Yapı (Present Simple Negative)",
     "tr": "Gece otobüsleri gece yarısından sonra bu küçük mahalleye uğramaz.",
@@ -24598,7 +24598,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення постійних маршрутів транспорту у множині вживається 'do not + дієслово' ('do not stop')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Seyahat (Present Continuous for Future)",
     "tr": "Gelecek pazartesi sabahı iş toplantısı için İstanbul'a gidiyoruz.",
@@ -24696,7 +24696,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення '-ing'; в однині вживається форма 'usually prefers drinking'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Okul Rutini (Present Simple Yes/No)",
     "tr": "Kuzenlerin her yaz tatilinde büyükannenleri ziyaret eder mi?",
@@ -24745,7 +24745,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every summer' (щоліта) запитує про щорічні візити; у множині вживається схема 'Do + підмет + дієслово?' ('Do your cousins visit...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Haftalık Rutin ve Alışveriş (Present Simple)",
     "tr": "Hande her cumartesi sabahı taze ekmek ve peynir almak için mahalle fırınına uğrar.",
@@ -24794,7 +24794,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every Saturday morning' (щосуботи вранці) вказує на регулярну звичку; в однині вживається Present Simple ('stops by')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İyileşme ve Çalışma (Present Continuous 'this week')",
     "tr": "Sırtı ağrıdığı için Kerim bu hafta spor salonunda ağır ağırlıklar kaldırmıyor.",
@@ -24843,7 +24843,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових винятків, що тривають 'this week' (цього тижня), вживається заперечна форма Present Continuous ('is not lifting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görünüş ve Kanaat (Stative Verb 'look' + Sıfat)",
     "tr": "Yeni boyanan oturma odası geniş pencereleriyle çok daha aydınlık ve ferah görünüyor.",
@@ -24941,7 +24941,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні звички у множині вживається схема 'What + do + підмет + usually + дієслово (do)?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Ev İşi (Present Continuous 'right now')",
     "tr": "Şu anda mutfağa giremezsin çünkü annem yeni yıkanan yerleri kuruluyor.",
@@ -24990,7 +24990,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для дій, що тривають прямо зараз ('right now'), в однині вживається Present Continuous ('is drying')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Hafıza ve Tanıma (Stative Verb 'recognize')",
     "tr": "Aradan on yıl geçmesine rağmen eski sınıf arkadaşım sesimi telefonda hemen tanıyor.",
@@ -25088,7 +25088,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних сімейних правил у множині вживається 'do not + дієслово' ('do not stay')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Etkinlik (Present Continuous for Future)",
     "tr": "Bu pazar öğleden sonra arkadaşlarımızla birlikte sahil kenarında bisiklete biniyoruz.",
@@ -25137,7 +25137,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих заходів на кшталт 'this Sunday afternoon' вживається Present Continuous ('are riding')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Olumsuz İstek ve Plan (Stative Verb 'want' Negative)",
     "tr": "Hava çok soğuk olduğu için köpeğimiz bugün dışarıda uzun süre kalmak istemiyor.",
@@ -25186,7 +25186,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Want' (хотіти) — дієслово стану без закінчення '-ing'; для заперечення в однині вживається 'does not want'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Ev Rutini (Present Simple Yes/No)",
     "tr": "Annen sabah kahvaltısından sonra her gün çiçekleri sular mı?",
@@ -25284,7 +25284,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every Friday' (щоп'ятниці) вказує на регулярну звичку; в однині вживається Present Simple ('checks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Ulaşım Değişikliği (Present Continuous 'this week')",
     "tr": "Arabası bozuk olduğu için Ethan bu hafta işe otobüsle gidiyor.",
@@ -25529,7 +25529,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Nora öğleden sonra saat dörtten sonra kahve içmez.",
@@ -25774,7 +25774,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('cooks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İyileşme ve Günlük Hayat (Present Continuous 'this week')",
     "tr": "Midesi ağrıdığı için Mia bu hafta hiç baharatlı yemek yemiyor.",
@@ -25823,7 +25823,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових змін, що тривають 'this week' (цього тижня), вживається заперечна форма Present Continuous ('is not eating')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görünüş ve Kanaat (Stative Verb 'look' + Sıfat)",
     "tr": "Henry yeni saç kesimiyle çok genç ve enerjik görünüyor.",
@@ -25921,7 +25921,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні звички в однині вживається схема 'What kind of + іменник + does + підмет + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Ev İşi (Present Continuous 'right now')",
     "tr": "Şu anda bahçedeki gürültüyü duyamıyorum çünkü Nathan salonda elektrikli süpürge çalıştırıyor.",
@@ -26019,7 +26019,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Sofia akşamları evde ders çalışırken yüksek sesli müzik dinlemez.",
@@ -26068,7 +26068,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних звичок в однині вживається 'does not + дієслово' ('does not listen')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Eva ve kuzeni yarın öğleden sonra şehir müzesinde yeni bir sergi geziyor.",
@@ -26215,7 +26215,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Oliver help...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Rutin ve Ulaşım (Present Simple)",
     "tr": "Claire sabah dersine yetişmek için her gün evden saat yedide çıkar.",
@@ -26264,7 +26264,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every day' (щодня) вказує на щоденну звичку; в однині вживається Present Simple ('leaves')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Değişiklik ve Öğrenme (Present Continuous 'this month')",
     "tr": "Ben ve kız kardeşi bu ay akşamları online yemek pişirme dersleri alıyor.",
@@ -26313,7 +26313,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасового навчання, що триває 'this month' (цього місяця), вживається Present Continuous ('are taking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Görünüş ve Kanaat (Stative Verb 'seem')",
     "tr": "Ruby bu sabah çok mutlu görünüyor çünkü sınavından yüksek bir not aldı.",
@@ -26362,7 +26362,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Seem' (здаватися) — дієслово стану без закінчення '-ing', навіть зі словами 'this morning' ('seems')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışkanlık (Present Simple Wh-)",
     "tr": "Arthur haftalık alışverişi için yerel pazara genellikle ne zaman gider?",
@@ -26411,7 +26411,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про регулярний час покупок в однині вживається схема 'When + does + підмет + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Hazırlık (Present Continuous 'right now')",
     "tr": "Sessiz ol lütfen! Stella şu anda arka bahçedeki hamakta uyuyor.",
@@ -26460,7 +26460,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуку 'Be quiet!' зі словами 'right now' дія передається через Present Continuous ('is sleeping')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Masanın üzerindeki şu deri cüzdan misafirimiz Samuel'e ait.",
@@ -26509,7 +26509,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Elena hafta içi geceleri televizyon izlemez çünkü erken uyumayı sever.",
@@ -26558,7 +26558,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних вечірніх звичок в однині вживається 'does not + дієслово' ('does not watch')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Oscar ve arkadaşları yarın akşam şehir merkezinde yeni açılan restoranda akşam yemeği yiyor.",
@@ -26607,7 +26607,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих вечірніх зустрічей на кшталт 'tomorrow evening' вживається Present Continuous ('are having dinner')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Günlük Hayat (Stative Verb 'need')",
     "tr": "Victor'ın uzaktan çalışmak için daha hızlı bir internet bağlantısına ihtiyacı var.",
@@ -26656,7 +26656,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Okuma Alışkanlığı (Present Simple Yes/No)",
     "tr": "Lucy hafta sonları yerel gazeteyi online olarak okur mu?",
@@ -26705,7 +26705,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Lucy read...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Sıklık (Present Simple)",
     "tr": "Julia kahvaltı yapmadan önce her sabah bir fincan yeşil çay içer.",
@@ -26754,7 +26754,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('drinks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Çalışma Düzeni (Present Continuous 'this week')",
     "tr": "Ofis binası boyandığı için Max bu hafta evden çalışıyor.",
@@ -26803,7 +26803,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових змін у робочому графіку протягом 'this week' (цього тижня) вживається Present Continuous ('is working ... are painting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Fikir ve Görüş (Stative Verb 'think' = believe)",
     "tr": "Olivia köşedeki yeni kafenin şehirdeki en iyi kahveyi yaptığını düşünüyor.",
@@ -26852,7 +26852,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли 'think' виражає думку чи переконання, воно є дієсловом стану і в однині вживається у формі 'thinks'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Sıklık (Present Simple Wh-)",
     "tr": "Thomas ve erkek kardeşi büyükanne ve büyükbabalarını ne sıklıkla ziyaret eder?",
@@ -26901,7 +26901,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З питанням 'How often' (як часто) для регулярних звичок у множині вживається схема 'How often + do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Bekleme (Present Continuous 'right now')",
     "tr": "Şuraya bak! Sarah şu anda yağmurun altında otobüs durağında bekliyor.",
@@ -26999,7 +26999,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; у множині вживається форма 'belong to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Ulaşım Alışkanlığı (Present Simple Negative)",
     "tr": "Alice yağmurlu günlerde işe arabayla gitmez çünkü trafik çok yoğun olur.",
@@ -27048,7 +27048,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних звичок в однині вживається 'does not + дієслово' ('does not drive')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Seyahat (Present Continuous for Future)",
     "tr": "Kevin ve eşi kısa bir tatil için yarın sabah Roma'ya uçuyor.",
@@ -27195,7 +27195,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every evening' (щовечора) запитує про регулярні вечірні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does George walk...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Haftalık Rutin ve Alışveriş (Present Simple)",
     "tr": "Emma her cumartesi sabahı yerel fırından taze kruvasan alır.",
@@ -27244,7 +27244,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every Saturday morning' (щосуботи вранці) вказує на регулярну звичку; в однині вживається Present Simple ('buys')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İyileşme ve Günlük Hayat (Present Continuous 'this week')",
     "tr": "Dizini incittiği için Liam bu hafta işe bisikletle gitmiyor.",
@@ -27342,7 +27342,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Look' (виглядати) є дієсловом стану при описі зовнішності і не вживається з '-ing' ('looks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Süre (Present Simple Wh-)",
     "tr": "Daniel'ın sabahları evden ofise yürümesi genellikle ne kadar sürer?",
@@ -27391,7 +27391,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про стандартний час у дорозі в Present Simple використовується конструкція 'How long does it usually take + особа + to + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Hazırlık (Present Continuous 'right now')",
     "tr": "Şu anda telefona cevap veremez çünkü Clara mutfakta akşam yemeği hazırlıyor.",
@@ -27489,7 +27489,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Emily akşam yemeğinden sonra şekerli içecekler içmez çünkü sağlığına dikkat eder.",
@@ -27538,7 +27538,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних звичок в однині вживається 'does not + дієслово' ('does not drink')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Noah ve kuzeni bu cumartesi öğleden sonra şehir parkında piknik yapıyor.",
@@ -27783,7 +27783,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових занять, що тривають 'this week' (цього тижня), вживається Present Continuous ('is taking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Doku ve His (Stative Verb 'feel' + Sıfat)",
     "tr": "Bu kalın yün kazak soğuk kış günlerinde çok yumuşak ve rahat hissettiriyor.",
@@ -27881,7 +27881,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З питанням 'How often' (як часто) для регулярних звичок у множині вживається схема 'How often + do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Ev İşi (Present Continuous 'right now')",
     "tr": "Bak! Zoe şu anda ön bahçedeki ahşap çiti boyuyor.",
@@ -28028,7 +28028,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних звичок в однині вживається 'does not + дієслово' ('does not check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Etkinlik (Present Continuous for Future)",
     "tr": "Jack ve erkek kardeşi yarın akşam parkta canlı bir konsere katılıyor.",
@@ -28077,7 +28077,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих заходів на кшталт 'tomorrow evening' вживається Present Continuous ('are attending')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Çalışma (Stative Verb 'need')",
     "tr": "Mia'nın ödevini bitirmek için kafede sessiz bir köşeye ihtiyacı var.",
@@ -28126,7 +28126,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Ev Rutini (Present Simple Yes/No)",
     "tr": "Logan her pazar dairesindeki salon bitkilerini sular mı?",
@@ -28175,7 +28175,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every Sunday' (щонеділі) запитує про регулярні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Logan water...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Sıklık (Present Simple)",
     "tr": "Nick işe gitmeden önce her sabah yerel haberleri radyodan dinler.",
@@ -28224,7 +28224,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('listens')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Değişiklik ve Yaşam Düzeni (Present Continuous 'this week')",
     "tr": "Mutfakları yenilendiği için Ella ve eşi bu hafta akşam yemeklerini dışarıda yiyor.",
@@ -28371,7 +28371,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; в однині вживається схема 'What + does + підмет + usually + дієслово (do)?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Yardım (Present Continuous 'right now')",
     "tr": "Luke'a bak! Yaşlı komşusunun ağır alışveriş poşetlerini taşımasına yardım ediyor.",
@@ -28420,7 +28420,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуку 'Look at...!' зі словами 'right now' дія передається через Present Continuous ('is helping')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Masanın üzerindeki şu mavi güneş gözlüğü arkadaşımız Nora'ya ait.",
@@ -28469,7 +28469,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; слово 'sunglasses' вживається у множині ('belong to')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Jack hafta içi sabahları işe geç kalmamak için kahvaltıyı evde yapmaz.",
@@ -28518,7 +28518,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних ранкових звичок в однині вживається 'does not + дієслово' ('does not eat')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Lily ve annesi yarın sabah şehir merkezinde doğum günü hediyesi alışverişine çıkıyor.",
@@ -28567,7 +28567,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих справ на кшталт 'tomorrow morning' вживається Present Continuous ('are going shopping')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Ev Hayatı (Stative Verb 'need')",
     "tr": "Ben'in mutfaktaki kırık sandalyeyi tamir etmek için yeni bir tornavidaya ihtiyacı var.",
@@ -28714,7 +28714,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('checks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Konaklama ve Tadilat (Present Continuous 'this week')",
     "tr": "Dairesi boyandığı için Sophia bu hafta teyzesinin evinde kalıyor.",
@@ -28763,7 +28763,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасового проживання протягом 'this week' (цього тижня) вживається Present Continuous ('is staying ... are painting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Tat ve Duyu Algısı (Stative Verb 'taste' + Sıfat)",
     "tr": "Bu ev yapımı domates çorbası taze ekmek ve peynirle çok lezzetli oluyor.",
@@ -28812,7 +28812,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Taste' (мати смак) є дієсловом стану при описі їжі і не вживається з '-ing' ('tastes')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve İş Saati (Present Simple Wh-)",
     "tr": "Daniel ve eşi sabahları işe gitmek için evden genellikle saat kaçta çıkar?",
@@ -28861,7 +28861,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про звичайний час виходу з дому у множині вживається схема 'What time + do + підмет + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Hava Durumu (Present Continuous 'right now')",
     "tr": "Pencereye bak! Şu anda boş sokağa şiddetli yağmur yağıyor.",
@@ -28910,7 +28910,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуку 'Look at the window!' зі словами 'right now' погода в момент мовлення описується через Present Continuous ('is falling')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Mülkiyet ve Sahiplik (Stative Verb 'own')",
     "tr": "Komşumuz David merkez tren istasyonunun yakınında küçük bir kitapçının sahibi.",
@@ -28959,7 +28959,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Own' (володіти) — дієслово стану без закінчення '-ing'; в однині вживається форма 'owns'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Hannah spor yaptıktan sonra soğuk su içmez çünkü ılık çayı tercih eder.",
@@ -29008,7 +29008,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних звичок в однині вживається 'does not + дієслово' ('does not drink')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Karşılama (Present Continuous for Future)",
     "tr": "Liam ve kız kardeşi yarın öğleden sonra havaalanında kuzenleriyle buluşuyor.",
@@ -29057,7 +29057,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих особистих зустрічей на кшталт 'tomorrow afternoon' вживається Present Continuous ('are meeting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Anlama ve Dil Becerisi (Stative Verb 'understand')",
     "tr": "Emily Fransızcayı çok iyi anlıyor, bu yüzden bu gazete makalesini kolayca okuyabiliyor.",
@@ -29106,7 +29106,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' (розуміти) — дієслово стану без закінчення '-ing'; в однині вживається форма 'understands'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Okul Ulaşımı (Present Simple Yes/No)",
     "tr": "Noah hava güzel olduğunda her sabah üniversite kampüsüne yürüyerek gider mi?",
@@ -29155,7 +29155,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) запитує про регулярні ранкові звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Noah walk...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Akşam Rutini ve Alışkanlık (Present Simple)",
     "tr": "Alice her akşam işten eve döndükten sonra yarım saat kitap okur.",
@@ -29204,7 +29204,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every evening' (щовечора) вказує на регулярну звичку; в однині вживається Present Simple ('reads')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Ulaşım Değişikliği (Present Continuous 'this week')",
     "tr": "Arabası tamircide olduğu için Lucas bu hafta ofise trenle gidiyor.",
@@ -29253,7 +29253,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових змін у розпорядку протягом 'this week' (цього тижня) вживається Present Continuous ('is taking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Koku ve Duyu Algısı (Stative Verb 'smell' + Sıfat)",
     "tr": "Fırından yeni çıkan bu taze ekmek mutfakta harika kokuyor.",
@@ -29302,7 +29302,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Smell' (пахнути) є дієсловом стану при описі аромату і не вживається з '-ing' ('smells')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Sıklık (Present Simple Wh-)",
     "tr": "Ethan ve erkek kardeşi şehir kütüphanesine ne sıklıkla gider?",
@@ -29351,7 +29351,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З питанням 'How often' (як часто) для регулярних звичок у множині вживається схема 'How often + do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Bahçe İşi (Present Continuous 'right now')",
     "tr": "Balkona bak! Mia şu anda saksıdaki çiçekleri suluyor.",
@@ -29400,7 +29400,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуку 'Look at the balcony!' зі словами 'right now' дія в однині передається через Present Continuous ('is watering')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Giriş kapısının yanındaki şu koyu mavi bisiklet kuzenimiz Leo'ya ait.",
@@ -29449,7 +29449,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Grace gece geç saatlerde kahve içmez çünkü rahat uyumak ister.",
@@ -29498,7 +29498,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних звичок в однині вживається 'does not + дієслово' ('does not drink')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Seyahat (Present Continuous for Future)",
     "tr": "Oscar ve eşi hafta sonu tatili için yarın sabah Berlin'e uçuyor.",
@@ -29596,7 +29596,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Sabah Rutini (Present Simple Yes/No)",
     "tr": "Henry her sabah kahvaltıdan önce iş e-postalarını kontrol eder mi?",
@@ -29694,7 +29694,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every evening' (щовечора) вказує на регулярну звичку; в однині вживається Present Simple ('washes')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İyileşme ve Günlük Hayat (Present Continuous 'this week')",
     "tr": "Bileğini burktuğu için Stella bu hafta sabah koşularına çıkmıyor.",
@@ -29743,7 +29743,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових винятків, що тривають 'this week' (цього тижня), вживається заперечна форма Present Continuous ('is not going')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görünüş ve Kanaat (Stative Verb 'look' + Sıfat)",
     "tr": "Victor yeni gri takım elbisesiyle oldukça şık ve profesyonel görünüyor.",
@@ -29792,7 +29792,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Look' (виглядати) є дієсловом стану при описі зовнішності і не вживається з '-ing' ('looks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışveriş (Present Simple Wh-)",
     "tr": "Elena ve kız kardeşi taze sebze ve meyveleri genellikle nereden satın alır?",
@@ -29841,7 +29841,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні місця покупок у множині вживається схема 'Where + do + підмет + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Çalışma (Present Continuous 'right now')",
     "tr": "Kapıyı çalma lütfen! Samuel şu anda çalışma odasında önemli bir rapor yazıyor.",
@@ -29890,7 +29890,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після попередження 'Do not knock!' зі словами 'right now' дія передається через Present Continuous ('is writing')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Kitaplığın üzerindeki şu eski fotoğraf makinesi büyükbabamız George'a ait.",
@@ -29939,7 +29939,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Lucy hafta içi akşamları bilgisayar oyunu oynamaz çünkü ertesi gün erken kalkar.",
@@ -29988,7 +29988,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних вечірніх звичок в однині вживається 'does not + дієслово' ('does not play')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Julia ve arkadaşları yarın öğleden sonra nehir kenarında tekne turuna çıkıyor.",
@@ -30037,7 +30037,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих прогулянок і поїздок на кшталт 'tomorrow afternoon' вживається Present Continuous ('are taking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Seyahat (Stative Verb 'need')",
     "tr": "Max'in uzun tren yolculuğunda müzik dinlemek için yeni bir çift kulaklığa ihtiyacı var.",
@@ -30086,7 +30086,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Okuma Rutini (Present Simple Yes/No)",
     "tr": "Olivia hafta sonları şehir kütüphanesinden yeni romanlar ödünç alır mı?",
@@ -30135,7 +30135,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Olivia borrow...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Evcil Hayvan Bakımı (Present Simple)",
     "tr": "Thomas işe gitmeden önce her sabah kedisini besler ve su kabını temizler.",
@@ -30184,7 +30184,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('feeds ... cleans')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İş Yeri Değişikliği (Present Continuous 'this week')",
     "tr": "Mahalledeki şube onarım nedeniyle kapalı olduğu için Sarah bu hafta şehir merkezindeki ofiste çalışıyor.",
@@ -30233,7 +30233,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових змін у робочому графіку протягом 'this week' (цього тижня) вживається Present Continuous ('is working')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hafıza ve Hatırlama (Stative Verb 'remember')",
     "tr": "Mark çocukluk arkadaşlarının neredeyse tamamının doğum günlerini hâlâ hatırlıyor.",
@@ -30282,7 +30282,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення '-ing', навіть зі словом 'still' ('still remembers')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Ders Saati (Present Simple Wh-)",
     "tr": "Alice ve kız kardeşi perşembe günleri yoga derslerini genellikle saat kaçta bitirir?",
@@ -30331,7 +30331,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on Thursdays' (по четвергах) запитує про регулярний розклад; у множині вживається схема 'What time + do + підмет + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Tamir (Present Continuous 'right now')",
     "tr": "Bak! Kevin şu anda garajda kırık bisiklet zincirini tamir ediyor.",
@@ -30380,7 +30380,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуку 'Look!' зі словами 'right now' дія в однині передається через Present Continuous ('is fixing')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Ön kapının yanındaki şu koyu mavi şemsiye komşumuz Sophie'ye ait.",
@@ -30478,7 +30478,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних звичок в однині вживається 'does not + дієслово' ('does not drink')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Gezi (Present Continuous for Future)",
     "tr": "Amelia ve eşi yarın öğleden sonra botanik bahçesini ziyaret ediyor.",
@@ -30527,7 +30527,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих прогулянок і екскурсій на кшталт 'tomorrow afternoon' вживається Present Continuous ('are visiting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Doğa Gezisi (Stative Verb 'need')",
     "tr": "Jack'in gelecek hafta sonu yapacağı dağ kampı gezisi için daha sıcak tutan bir uyku tulumuna ihtiyacı var.",
@@ -30625,7 +30625,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every evening' (щовечора) запитує про регулярні вечірні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Emily practice...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Ulaşım (Present Simple)",
     "tr": "Daniel işe gitmek için trene binmeden önce her sabah yerel fırından kahve alır.",
@@ -30674,7 +30674,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('buys')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İyileşme ve Günlük Hayat (Present Continuous 'this week')",
     "tr": "Sırtı ağrıdığı için Clara bu hafta bahçede ağır saksıları taşımıyor.",
@@ -30772,7 +30772,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Look' (виглядати) є дієсловом стану при описі зовнішності і не вживається з '-ing' ('looks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışveriş (Present Simple Wh-)",
     "tr": "Lucas ve eşi haftalık ev alışverişlerini genellikle hangi gün yapar?",
@@ -30821,7 +30821,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про регулярний день покупок у множині вживається схема 'Which day + do + підмет + usually + дієслово (do)?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Çalışma (Present Continuous 'right now')",
     "tr": "Sessiz ol lütfen! Oliver şu anda oturma odasında büyükannesiyle görüntülü konuşma yapıyor.",
@@ -30870,7 +30870,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Have a video call' (розмовляти по відеозв'язку) є виразом дії, тому зі словами 'right now' вживається Present Continuous ('is having')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Mutfak masasının üzerindeki şu kahverengi deri eldivenler arkadaşımız Ben'e ait.",
@@ -30919,7 +30919,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; у множині вживається форма 'belong to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Nora hafta içi sabahları yoğun trafikten kaçınmak için ana caddeyi kullanmaz.",
@@ -30968,7 +30968,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних ранкових звичок в однині вживається 'does not + дієслово' ('does not use')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Ruby ve erkek kardeşi yarın sabah şehir merkezindeki sanat galerisine gidiyor.",
@@ -31017,7 +31017,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих прогулянок і заходів на кшталт 'tomorrow morning' вживається Present Continuous ('are going')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Eğitim (Stative Verb 'need')",
     "tr": "Adam'ın üniversite sunumu için daha büyük bir USB belleğe ihtiyacı var.",
@@ -31115,7 +31115,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) запитує про регулярні ранкові звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Ella water...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Spor (Present Simple)",
     "tr": "Luke işe gitmeden önce her sabah nehir kenarında yarım saat koşar.",
@@ -31164,7 +31164,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('runs')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İyileşme ve Günlük Hayat (Present Continuous 'this month')",
     "tr": "Sağ kolunu incittiği için Grace bu ay tenis turnuvalarına katılmıyor.",
@@ -31311,7 +31311,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; у множині вживається схема 'Where + do + підмет + usually + have?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Müzik (Present Continuous 'right now')",
     "tr": "Dinle! Mia şu anda müzik odasında yeni bir klasik parça çalıyor.",
@@ -31360,7 +31360,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуку 'Listen!' зі словами 'right now' дія в однині передається через Present Continuous ('is playing')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Koltuktaki şu kırmızı yün atkı küçük kız kardeşimiz Lily'ye ait.",
@@ -31409,7 +31409,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "David öğleden sonraları uyuyabilmek için saat üçten sonra çay içmez.",
@@ -31458,7 +31458,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних звичок в однині вживається 'does not + дієслово' ('does not drink')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Zoe ve kuzeni bu cumartesi sabahı şehir merkezindeki çiftçi pazarında buluşuyor.",
@@ -31507,7 +31507,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих особистих зустрічей на кшталт 'this Saturday morning' вживається Present Continuous ('are meeting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Eğitim (Stative Verb 'need')",
     "tr": "Caleb'ın gelecek ayki mimarlık projesi için yeni bir çizim tabletine ihtiyacı var.",
@@ -31556,7 +31556,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Akşam Rutini (Present Simple Yes/No)",
     "tr": "Owen her akşam yatmadan önce ertesi günün kıyafetlerini hazırlar mı?",
@@ -31605,7 +31605,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every evening' (щовечора) запитує про регулярні вечірні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Owen prepare...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Kahvaltı (Present Simple)",
     "tr": "Claire işe gitmeden önce her sabah mutfakta taze portakal suyu sıkar.",
@@ -31654,7 +31654,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('squeezes')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Değişiklik ve Öğrenme (Present Continuous 'this month')",
     "tr": "Ryan yeni işine hazırlanmak için bu ay akşamları yoğun İspanyolca dersleri alıyor.",
@@ -31703,7 +31703,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасового навчання, що триває 'this month' (цього тижня/місяця), вживається Present Continuous ('is taking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İzlenim ve Görünüş (Stative Verb 'seem')",
     "tr": "Eva bugün oldukça neşeli görünüyor; sanırım beklediği iyi haberi sonunda aldı.",
@@ -31752,7 +31752,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Seem' (здаватися) — дієслово стану без закінчення '-ing', навіть зі словом 'today' ('seems')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışkanlık (Present Simple Wh-)",
     "tr": "Charlotte ve eşi pazar öğleden sonraları genellikle ne yapar?",
@@ -31801,7 +31801,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on Sunday afternoons' (щонеділі після обіду) запитує про регулярні звички; у множині вживається схема 'What + do + підмет + usually + дієслово (do)?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Hazırlık (Present Continuous 'right now')",
     "tr": "Bahçeye bak! Sofia şu anda ağacın altına kuşlar için küçük ahşap bir yuva asıyor.",
@@ -31850,7 +31850,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуку 'Look at the garden!' зі словами 'right now' дія в однині передається через Present Continuous ('is hanging')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Mutfak masasının üzerindeki şu mavi seramik kupa iş arkadaşımız Samuel'e ait.",
@@ -31899,7 +31899,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Arthur yağmurlu sabahlarda parkta koşmaz çünkü ıslak yollarda kaymak istemez.",
@@ -31948,7 +31948,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних звичок в однині вживається 'does not + дієслово' ('does not run')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Ziyaret (Present Continuous for Future)",
     "tr": "Elena ve kız kardeşi yarın öğleden sonra büyükannelerine ev yapımı kurabiye götürüyor.",
@@ -32046,7 +32046,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Hafta Sonu Rutini (Present Simple Yes/No)",
     "tr": "George hafta sonları bahçedeki sebze tarhlarını sular mı?",
@@ -32095,7 +32095,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does George water...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve İş Hayatı (Present Simple)",
     "tr": "Emma her sabah çalışmaya başlamadan önce masasındaki notları düzenler.",
@@ -32144,7 +32144,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('organizes')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Ulaşım Değişikliği (Present Continuous 'this week')",
     "tr": "Bisikletinin lastiği patladığı için Liam bu hafta okula metroyla gidiyor.",
@@ -32193,7 +32193,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових змін у розпорядку протягом 'this week' (цього тижня) вживається Present Continuous ('is taking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Kapının yanındaki şu lacivert sırt çantası yeni sınıf arkadaşımız Noah'ya ait.",
@@ -32242,7 +32242,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Sıklık (Present Simple Wh-)",
     "tr": "Olivia ve kız kardeşi şehir merkezindeki sinemaya ne sıklıkla gider?",
@@ -32291,7 +32291,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З питанням 'How often' (як часто) для регулярних звичок у множині вживається схема 'How often + do + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Müzik (Present Continuous 'right now')",
     "tr": "Dinle! Lucas şu anda üst kattaki odasında yeni akustik gitarıyla pratik yapıyor.",
@@ -32389,7 +32389,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення '-ing'; в однині вживається форма 'usually prefers drinking'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Ethan hafta içi geceleri geç saatlere kadar televizyon izlemez çünkü sabah erken kalkar.",
@@ -32438,7 +32438,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних вечірніх звичок в однині вживається 'does not + дієслово' ('does not watch')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Gezi (Present Continuous for Future)",
     "tr": "Mia ve kuzeni yarın öğleden sonra şehir merkezindeki doğa tarihi müzesini ziyaret ediyor.",
@@ -32487,7 +32487,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих прогулянок і заходів на кшталт 'tomorrow afternoon' вживається Present Continuous ('are visiting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Günlük Hayat (Stative Verb 'need')",
     "tr": "Daniel'ın yağmurlu günlerde ofise yürürken daha sağlam bir şemsiyeye ihtiyacı var.",
@@ -32536,7 +32536,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Alışveriş Rutini (Present Simple Yes/No)",
     "tr": "Hannah her pazar sabahı yerel pazardan taze meyve ve sebze alır mı?",
@@ -32634,7 +32634,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('checks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İyileşme ve Günlük Hayat (Present Continuous 'this week')",
     "tr": "Diş ağrısı çektiği için Clara bu hafta sert yiyecekler yemiyor.",
@@ -32732,7 +32732,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Look' (виглядати) є дієсловом стану при описі зовнішності і не вживається з '-ing' ('looks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışveriş Rutini (Present Simple Wh-)",
     "tr": "Ruby ve annesi yerel çiftçi pazarına genellikle hangi gün gider?",
@@ -32781,7 +32781,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про регулярний день покупок у множині вживається схема 'Which day + do + підмет + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Çalışma (Present Continuous 'right now')",
     "tr": "Sessiz ol lütfen! Jack şu anda çalışma odasında önemli bir telefon görüşmesi yapıyor.",
@@ -32830,7 +32830,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Have a phone call' (вести телефонну розмову) є виразом дії, тому зі словами 'right now' вживається Present Continuous ('is having')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Oturma odasındaki koltuğun yanındaki şu eski ahşap satranç takımı amcamız Arthur'a ait.",
@@ -32879,7 +32879,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Nora sabahları kahvesine şeker koymaz çünkü sade kahvenin tadını sever.",
@@ -32928,7 +32928,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних звичок в однині вживається 'does not + дієслово' ('does not put')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Ella ve erkek kardeşi bu cumartesi öğleden sonra şehir merkezinde yeni açılan kitapçıyı geziyor.",
@@ -32977,7 +32977,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих прогулянок і візитів на кшталт 'this Saturday afternoon' вживається Present Continuous ('are visiting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Ev Hayatı (Stative Verb 'need')",
     "tr": "Adam'ın oturma odasındaki çalışma masası için daha rahat bir sandalyeye ihtiyacı var.",
@@ -33075,7 +33075,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every evening' (щовечора) запитує про регулярні вечірні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Luke clean...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Ulaşım (Present Simple)",
     "tr": "Grace otobüs durağına yürümeden önce her sabah mutfak penceresinden hava durumunu kontrol eder.",
@@ -33124,7 +33124,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('checks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Çalışma Düzeni (Present Continuous 'this month')",
     "tr": "Ana kütüphane yenilendiği için Tom bu ay sınavlarına şehir merkezindeki çalışma salonunda hazırlanıyor.",
@@ -33173,7 +33173,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових змін у місці навчання протягом 'this month' (цього місяця) вживається Present Continuous ('is studying ... are renovating')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Durum Fiili - İzlenim ve Görünüş (Stative Verb 'seem')",
     "tr": "Lily bugün oldukça dalgın görünüyor; sanırım yarınki iş görüşmesi hakkında endişeleniyor.",
@@ -33222,7 +33222,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Seem' (здаватися) — дієслово стану без закінчення '-ing', навіть зі словом 'today' ('seems')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışkanlık (Present Simple Wh-)",
     "tr": "Caleb ve erkek kardeşi hafta sonları parkta bisiklete binmeye genellikle saat kaçta gider?",
@@ -33271,7 +33271,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; у множині вживається схема 'What time + do + підмет + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Mutfak İşi (Present Continuous 'right now')",
     "tr": "Mutfağa bak! Zoe şu anda yarınki doğum günü partisi için taze çilekli pasta süslüyor.",
@@ -33320,7 +33320,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуку 'Look at the kitchen!' зі словами 'right now' дія в однині передається через Present Continuous ('is decorating')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Çalışma masasının üzerindeki şu gümüş dolma kalem büyükbabamız Sam'e ait.",
@@ -33369,7 +33369,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Ava akşam yemeklerinde hızlı yemek yemez çünkü yemeğinin tadını çıkarmayı sever.",
@@ -33418,7 +33418,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних звичок в однині вживається 'does not + дієслово' ('does not eat')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Owen ve kız kardeşi yarın öğleden sonra şehir merkezindeki kütüphanede ders çalışıyor.",
@@ -33467,7 +33467,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих занять на кшталт 'tomorrow afternoon' вживається Present Continuous ('are studying')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Eğitim (Stative Verb 'need')",
     "tr": "Logan'ın gelecek hafta başlayacağı yeni iş için siyah deri bir evrak çantasına ihtiyacı var.",
@@ -33516,7 +33516,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Akşam Rutini (Present Simple Yes/No)",
     "tr": "Alice her akşam yemekten sonra bulaşıkları makineye yerleştirir mi?",
@@ -33565,7 +33565,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every evening' (щовечора) запитує про регулярні вечірні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Alice load...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Sıklık (Present Simple)",
     "tr": "Kevin işe gitmek için evden ayrılmadan önce her sabah kapının önündeki posta kutusunu kontrol eder.",
@@ -33614,7 +33614,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('checks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İyileşme ve Günlük Hayat (Present Continuous 'this week')",
     "tr": "Gözleri ağrıdığı için Julia bu hafta akşamları televizyon izlemiyor.",
@@ -33663,7 +33663,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових винятків, що тривають 'this week' (цього тижня), вживається заперечна форма Present Continuous ('is not watching')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görünüş ve Kanaat (Stative Verb 'look' + Sıfat)",
     "tr": "Mark yeni kesilmiş kısa saçlarıyla çok daha dinç ve enerjik görünüyor.",
@@ -33712,7 +33712,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Look' (виглядати) є дієсловом стану при описі зовнішності і не вживається з '-ing' ('looks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışkanlık (Present Simple Wh-)",
     "tr": "Sophia ve kız kardeşi hafta sonları sahil yürüyüşüne genellikle saat kaçta çıkar?",
@@ -33761,7 +33761,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; у множині вживається схема 'What time + do + підмет + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Hazırlık (Present Continuous 'right now')",
     "tr": "Mutfağa bak! Ethan şu anda kahvaltı masası için taze yumurta pişiriyor.",
@@ -33810,7 +33810,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуку 'Look at the kitchen!' зі словами 'right now' дія в однині передається через Present Continuous ('is cooking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Oturma odasındaki sehpanın üzerindeki şu siyah deri not defteri iş arkadaşımız Emily'ye ait.",
@@ -33859,7 +33859,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Nathan hafta içi sabahları işe geç kalmamak için kahvesini kafede içmez.",
@@ -33908,7 +33908,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних ранкових звичок в однині вживається 'does not + дієслово' ('does not drink')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Amelia ve eşi bu pazar sabahı nehir kenarındaki kafede arkadaşlarıyla kahvaltı yapıyor.",
@@ -34006,7 +34006,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Akşam Rutini (Present Simple Yes/No)",
     "tr": "Charlotte her akşam yatmadan önce ertesi günün ders kitaplarını çantasına koyar mı?",
@@ -34104,7 +34104,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every morning' (щоранку) вказує на щоденну звичку; в однині вживається Present Simple ('wipes')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İyileşme ve Günlük Hayat (Present Continuous 'this week')",
     "tr": "Sağ bileğini incittiği için Hannah bu hafta mutfakta ağır tencereleri kaldırmıyor.",
@@ -34202,7 +34202,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Look' (виглядати) є дієсловом стану при описі зовнішності і не вживається з '-ing' ('looks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışkanlık (Present Simple Wh-)",
     "tr": "Emma ve eşi hafta sonları kahvaltılarını genellikle hangi kafede yapar?",
@@ -34251,7 +34251,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; у множині вживається схема 'Which + іменник + do + підмет + usually + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Hazırlık (Present Continuous 'right now')",
     "tr": "Sessiz ol lütfen! Liam şu anda salonda büyükbabasına yeni bir mektup okuyor.",
@@ -34300,7 +34300,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуку 'Be quiet!' зі словами 'right now' дія в однині передається через Present Continuous ('is reading')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Mutfak masasının üzerindeki şu yeşil cam su şişesi iş arkadaşımız Clara'ya ait.",
@@ -34349,7 +34349,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Noah soğuk kış akşamlarında balkonda oturmaz çünkü içeride kitap okumayı tercih eder.",
@@ -34398,7 +34398,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних вечірніх звичок в однині вживається 'does not + дієслово' ('does not sit')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Sophie ve kuzeni bu cumartesi öğleden sonra şehir parkında açık hava konserine gidiyor.",
@@ -34447,7 +34447,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих заходів на кшталт 'this Saturday afternoon' вживається Present Continuous ('are going')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Günlük Hayat (Stative Verb 'need')",
     "tr": "Jack'in haftalık alışveriş listesini buzdolabının üzerine asmak için küçük mıknatıslara ihtiyacı var.",
@@ -34496,7 +34496,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Sabah Rutini (Present Simple Yes/No)",
     "tr": "Chloe her sabah kahvaltıdan sonra oturma odasındaki pencereleri havalandırmak için açar mı?",
@@ -48265,7 +48265,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Matter' (мати значення) — дієслово стану без закінчення '-ing'; підмет, виражений герундієм ('maintaining...'), узгоджується в однині ('Doesn't maintaining ... matter...?')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Resmi Tarife ve Ulaşım Programı (Present Simple for Schedules)",
     "tr": "Venedik'e giden sabah treni yarın tam sekizde üçüncü perondan kalkıyor.",
@@ -49000,7 +49000,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису сучасних тенденцій зі словами 'nowadays' та 'increasingly' вживається Present Continuous ('are increasingly using')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Mülkiyet (Stative Verb 'belong to')",
     "tr": "Kapının yanındaki o kırmızı elektrikli bisiklet komşumuza ait.",
@@ -50029,7 +50029,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану ('prefers'), яке вживається у конструкції 'prefer + -ing + to + -ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Mağaza ve Mekan Çalışma Saatleri (Opening Hours)",
     "tr": "Köşedeki fırın pazar günleri dışında her sabah altıda açılıyor.",
@@ -50176,7 +50176,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення '-ing'; питання утворюється за схемою 'Do you remember...?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Koşul Cümlesi Tip 1 (First Conditional with 'if')",
     "tr": "Eğer yarın yağmur yağarsa pikniğimizi gelecek hafta sonuna erteleyeceğiz.",
@@ -50274,7 +50274,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Зміни, що тривають у поточний період часу ('this year'), передаються за допомогою Present Continuous ('are rising')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Zaman Bağlacı ve Günlük Rutin (Present Simple with 'when')",
     "tr": "Eve geldiğimde köpeğimi yürüyüşe çıkarırım.",
@@ -50323,7 +50323,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису звичних дій зі сполучником 'when' в обох частинах речення вживається Present Simple ('get ... walk')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Durumlar (Temporary Situations)",
     "tr": "Kız kardeşim bu yaz Roma'da yaşıyor.",
@@ -50372,7 +50372,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Тимчасове проживання ('this summer') передається за допомогою Present Continuous ('is living')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Mülkiyet Bildirme (Stative Verb 'own')",
     "tr": "Amcam şehir merkezinde küçük bir fırına sahip.",
@@ -50421,7 +50421,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Own' (володіти) — дієслово стану без закінчення '-ing'; в однині має форму 'owns'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sıklık Soruları (Present Simple 'How often')",
     "tr": "Büyükanne ve büyükbabanı ne sıklıkla ziyaret edersin?",
@@ -50470,7 +50470,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про частоту дій із 'you' вживається схема 'How often + do + you + дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Aşamalı Değişim (Gradual Change with 'get')",
     "tr": "Hava her geçen gün daha da ısınıyor.",
@@ -50519,7 +50519,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Поступові зміни погоди чи стану передаються через Present Continuous ('is getting warmer')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Tanıma ve Zihinsel Algı (Stative Verb 'recognize')",
     "tr": "Bu sokağı hiç tanımıyorum.",
@@ -50617,7 +50617,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після сполучника 'unless' (якщо не) для майбутньої умови замість 'will' вживається Present Simple ('unless we hurry')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Yakın Sosyal Plan (Present Continuous for Future Plans)",
     "tr": "Yarın öğle yemeği için arkadaşlarımızla buluşuyoruz.",
@@ -50666,7 +50666,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Заплановані особисті зустрічі ('tomorrow') виражаються за допомогою Present Continuous ('are meeting')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Durum / Eylem Farkı - Yemek Yeme Eylemi (Dynamic Use of 'have' = eat)",
     "tr": "Üzgünüm, konuşamam; şu an akşam yemeği yiyoruz.",
@@ -50715,7 +50715,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслово 'have' є стативним у значенні володіння, але вживається у Present Continuous ('are having') у значенні «вечеряти»."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Bağlı Olma (Stative Verb 'depend on')",
     "tr": "Hafta sonu gezimiz hava tahminine bağlı.",
@@ -50813,7 +50813,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для протиставлення регулярних звичок зі сполучником 'although' вживається Present Simple ('works ... walks')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Süreç Bağlacı (Present Continuous with 'while')",
     "tr": "Ben akşam yemeğini pişirirken o salata yapıyor.",
@@ -50862,7 +50862,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для двох одночасних дій у момент мовлення зі сполучником 'while' вживається Present Continuous ('am cooking ... is making')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Algı ve Farkındalık (Stative Verb 'realize')",
     "tr": "Ne kadar geç olduğunu fark etmiyor musun?",
@@ -50960,7 +50960,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після сполучника 'unless' (якщо не) для майбутньої умови замість 'will' вживається Present Simple ('unless we leave')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Durum ve Gerekçe (Temporary Habits with 'because')",
     "tr": "Tasarruf ettiğim için bu ay evde yemek pişiriyorum.",
@@ -51058,7 +51058,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; питання про власність у множині будується через 'Who do ... belong to?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sıklık Bağlacı (Present Simple with 'whenever')",
     "tr": "Ne zaman stresli hissetsem yürüyüşe çıkarım.",
@@ -51205,7 +51205,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслово 'see' вживається у Present Continuous ('am seeing'), коли означає «мати прийом у лікаря / зустрічатися»."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Gereklilik ve İhtiyaç (Stative Verb 'need' + 'until')",
     "tr": "Yağmur dinene kadar büyük bir şemsiyeye ihtiyacımız var.",
@@ -51303,7 +51303,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після сполучника 'as long as' (доки / за умови що) для майбутньої умови замість 'won't' вживається Present Simple ('it doesn't rain')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Süreç ve Bağlaç (Present Continuous with 'until')",
     "tr": "Ofisimiz boyanırken bu hafta evden çalışıyorum.",
@@ -51401,7 +51401,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення '-ing'; вживається у формі 'I don't remember whether...'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Zaman Bağlacı (Present Simple with 'once')",
     "tr": "Biletleri alır almaz sana mesaj atacağım.",
@@ -51499,7 +51499,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Сполучник 'even though' (хоча) поєднує поточний стан ('is tired') із дією, що все ще триває ('is still preparing')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Gerekçe (Stative Verb 'belong to' + 'so')",
     "tr": "Bu çanta bana ait değil, o yüzden açamam.",
@@ -51548,7 +51548,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; заперечення в однині утворюється через 'doesn't belong to'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Zaman Bağlacı (Present Simple with 'after')",
     "tr": "İşim bittikten sonra genellikle spor salonuna giderim.",
@@ -51597,7 +51597,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для регулярних звичок зі сполучником 'after' в обох частинах речення вживається Present Simple ('finish ... go')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Kesinleşmiş Plan ve Gerekçe (Present Continuous with 'since')",
     "tr": "Yarın taşındığımız için bugün kutuları topluyoruz.",
@@ -51793,7 +51793,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'love'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Where' Soru Kalıbı ve Alışveriş (Present Simple Wh-)",
     "tr": "Yerel öğrenciler uygun fiyatlı ikinci el ders kitaplarını genellikle nereden alır?",
@@ -52136,7 +52136,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'twice a month' (двічі на місяць) позначає регулярність; загальні питання в однині утворюються за схемою 'Does + Підмет + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Which' Nesne Sorusu ve Mutfak (Present Continuous Wh-)",
     "tr": "Pastacı şef şu anda mutfakta hangi tatlıyı hazırlıyor?",
@@ -52234,7 +52234,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли регулярний розклад і загальні правила поєднуються сполучником 'unless' (якщо не), в обох частинах вживається Present Simple ('crosses ... covers')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Ulaşım Rutini (Present Simple Negative)",
     "tr": "Yerel otobüs pazar günleri limana gitmez.",
@@ -52283,7 +52283,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on Sundays' (по неділях) вказує на регулярний розклад; заперечення в Present Simple для однини утворюється через 'does not + дієслово' ('does not go')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Değişiklik ve 'This week' (Present Continuous)",
     "tr": "Yüzme takımımız kapalı havuz onarımda olduğu için bu hafta açık havuzda antrenman yapıyor.",
@@ -52577,7 +52577,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану; навіть зі словом 'now' воно не вживається із закінченням -ing ('I need')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Hava Durumu ve 'So' Bağlacı (Present Continuous Negative)",
     "tr": "Şu anda kar yağmıyor, bu yüzden şehir parkında rahatça yürüyebiliriz.",
@@ -52675,7 +52675,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для вираження роздратування через повторювану звичку вживається Present Continuous зі словом 'always' ('is always leaving')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Bilet Ücreti Sorusu (Stative Verb 'cost' Wh-)",
     "tr": "Şehir sanat müzesi için bir öğrenci bileti ne kadara mal olur?",
@@ -52724,7 +52724,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Cost' (коштувати) — дієслово стану без закінчення -ing; ціна квитка запитується за схемою 'How much does + підмет в однині + cost?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Alışkanlık (Present Simple)",
     "tr": "Spor salonundan sonra soğuk su içeriz.",
@@ -53067,7 +53067,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про щоденний транспорт для однини ('he') утворюється за схемою 'Does + he + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sıklık Zarfı 'Often' (Present Simple)",
     "tr": "Turistler şehir müzesini sık sık ziyaret eder.",
@@ -53361,7 +53361,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні правила обслуговування описуються в Present Simple; для однини додається закінчення '-s' ('brings')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Ulaşım Kuralı (Present Simple Negative)",
     "tr": "Trenler bu istasyonda durmaz.",
@@ -53606,7 +53606,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Сезонні погодні явища описуються в Present Simple; для незлічуваного підмета в однині додається '-s' ('falls')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Uçuş Tarifesi ve 'When' Sorusu (Present Simple Wh-)",
     "tr": "Akşam uçağı buraya ne zaman varır?",
@@ -53704,7 +53704,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'never' (ніколи) вже має заперечне значення; ставиться перед дієсловом без 'doesn't', а для однини додається '-s' ('never drinks')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Koku ve Duyu Algısı (Stative Verb 'smell')",
     "tr": "Bu çiçekler harika kokuyor.",
@@ -53753,7 +53753,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Smell' (пахнути) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'smell'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'How often' Sıklık Sorusu ve Kütüphane (Present Simple Wh-)",
     "tr": "Üniversite öğrencileri vize sınavlarından önce kütüphaneden ne sıklıkla kitap ödünç alır?",
@@ -53949,7 +53949,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Agree' (погоджуватися) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not agree'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous 'tonight')",
     "tr": "Bu akşam şehir merkezindeki yeni restoranda akşam yemeği yiyoruz.",
@@ -54047,7 +54047,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслово 'feel' для опису текстури предмета є дієсловом стану без -ing ('feels'), а для опису самопочуття людини вживається в Present Continuous ('is feeling')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Yardımlaşma ve 'Often' Sıklık Zarfı (Present Simple)",
     "tr": "Deneyimli gönüllüler şehir merkezindeki toplum merkezinde yeni gelenlere sık sık yol gösterir.",
@@ -54096,7 +54096,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник частотності 'often' (часто) описує регулярні дії і ставиться безпосередньо перед основним дієсловом ('guide') у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Where' Soru Kalıbı ve Seyahat (Present Continuous Wh-)",
     "tr": "Turistler şu anda rehberleriyle birlikte hangi tarihi meydanda buluşuyorlar?",
@@ -54194,7 +54194,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли загальні факти та причинно-наслідкові зв'язки поєднуються сполучником 'when', в обох частинах вживається Present Simple ('do not warm up ... experience')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Hafta Sonu Hobisi (Present Simple)",
     "tr": "Komşularımız her hafta sonu bahçede sebze yetiştirir.",
@@ -54243,7 +54243,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Регулярні справи на вихідних з підметом у множині передаються початковою формою дієслова ('grow') у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini (Present Simple)",
     "tr": "Amcam hafta içi her sabah yerel gazeteyi okur.",
@@ -54292,7 +54292,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Регулярні ранкові звички описуються в Present Simple; для однини до дієслова додається закінчення '-s' ('reads')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Pazar Sorusu (Present Simple Yes/No)",
     "tr": "Çiftçiler kasaba pazarında taze bal satar mı?",
@@ -54341,7 +54341,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні питання у множині утворюються за схемою 'Do + Підмет + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz İçecek Tercihi (Present Simple Negative)",
     "tr": "Teyzem akşamları koyu kahve içmez.",
@@ -54390,7 +54390,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні заперечні звички для однини утворюються за допомогою 'does not + початкове дієслово' ('does not drink')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
     "tr": "Müzisyenler konserden önce nerede prova yapar?",
@@ -54439,7 +54439,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про місце дії у Present Simple для множини будується за схемою 'Where + do + підмет + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Haftalık Doğa Etkinliği (Present Simple)",
     "tr": "Büyükbabam cuma günleri göl kenarında balık tutar.",
@@ -54488,7 +54488,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on Fridays' (по п'ятницях) вказує на регулярну звичку; для однини до дієслова на '-sh' додається '-es' ('fishes')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Teslimat Sorusu (Present Simple Yes/No)",
     "tr": "Postacı mektupları öğleden önce mi teslim eder?",
@@ -54537,7 +54537,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про щоденну роботу для однини утворюється за схемою 'Does + підмет + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sıklık Zarfı 'Often' (Present Simple)",
     "tr": "Çocuklar öğleden sonraları sık sık bahçede oynar.",
@@ -54733,7 +54733,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every day' (щодня) вказує на регулярну звичку; для однини до дієслова додається '-s' ('waters')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini Sorusu (Present Simple Yes/No)",
     "tr": "Her sabah kahvaltı yapar mısın?",
@@ -54880,7 +54880,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні заперечні звички для множини ('Cats') виражаються через 'do not + початкове дієслово' ('do not go')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Kişisel Bakım ve 'Always' (Present Simple)",
     "tr": "Kız kardeşim yatmadan önce her zaman dişlerini fırçalar.",
@@ -55076,7 +55076,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Сезонні явища природи описуються в Present Simple; для множини дієслово вживається в початковій формі ('fly')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Ulaşım Tarifesi ve 'When' Sorusu (Present Simple Wh-)",
     "tr": "Okul otobüsü sabahları ne zaman gelir?",
@@ -55174,7 +55174,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'never' (ніколи) вже має заперечне значення; ставиться перед дієсловом без 'doesn't', а для однини додається '-s' ('never wakes up')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Havaalanı İşleyişi (Present Simple)",
     "tr": "Yolcular biletlerini kapıda gösterir.",
@@ -55468,7 +55468,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні заперечні факти для множини ('Tourists') передаються через 'do not + початкове дієслово' ('do not stay')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'What' Soru Kalıbı (Present Simple Wh-)",
     "tr": "Öğrenciler dersten sonra ne yapar?",
@@ -55566,7 +55566,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Слово 'daily' (щодня) вказує на регулярний робочий графік; із займенником 'He' додається '-s' ('comes')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Yaşam Yeri Sorusu (Present Simple Yes/No)",
     "tr": "Arkadaşın şehirde mi yaşar?",
@@ -56301,7 +56301,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про загальні звички із займенником 'they' будується за схемою 'Do + they + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
     "tr": "O okuldan sonra nerede ders çalışır?",
@@ -56350,7 +56350,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про регулярне місце занять із 'she' будується за схемою 'Where + does + she + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Trafik Kuralı ve 'Always' (Present Simple)",
     "tr": "Şoför yaya geçidinde her zaman durur.",
@@ -57281,7 +57281,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні питання про асортимент в однині утворюються за схемою 'Does + підмет + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
     "tr": "Feribot yolcuları biletlerini nereden alır?",
@@ -57379,7 +57379,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'always' ставиться перед основним дієсловом ('help') у Present Simple; для множини дієслово залишається в початковій формі."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz İş Rutini (Present Simple Negative)",
     "tr": "Pazar günleri ofiste çalışmam.",
@@ -57428,7 +57428,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Регулярний заперечний графік із займенником 'I' виражається через 'I do not (don't) + початкове дієслово' ('I do not work')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'What' Soru Kalıbı (Present Simple Wh-)",
     "tr": "Erkek kardeşin kahvaltıda ne içer?",
@@ -57575,7 +57575,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні питання про поведінку у множині утворюються за схемою 'Do + підмет + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'When' Soru Kalıbı (Present Simple Wh-)",
     "tr": "Akşam treni istasyondan ne zaman ayrılır?",
@@ -57771,7 +57771,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні заперечні звички для однини ('The chef') передаються через 'does not + початкове дієслово' ('does not use')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
     "tr": "Feribot nereye varır?",
@@ -58310,7 +58310,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про постійне місце роботи в однині будується за схемою 'Where + does + підмет + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sıklık Zarfı 'Usually' (Present Simple)",
     "tr": "Yolcular genellikle pencere kenarında oturur.",
@@ -58359,7 +58359,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'usually' ставиться перед основним дієсловом ('sit') у Present Simple; для множини дієслово залишається в початковій формі."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Havaalanı Sorusu (Present Simple Yes/No)",
     "tr": "Görevli pasaportları kapıda mı kontrol eder?",
@@ -58457,7 +58457,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'always' ставиться перед основним дієсловом ('helps') у Present Simple; для однини додається '-s'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Restoran Durumu (Present Simple Negative)",
     "tr": "Bu restoranda kredi kartı kullanmayız.",
@@ -58849,7 +58849,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'usually' ставиться перед основним дієсловом ('meet') у Present Simple; для множини дієслово залишається в початковій формі."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Restoran Sorusu (Present Simple Yes/No)",
     "tr": "Garson menüyü misafirlere mi verir?",
@@ -58898,7 +58898,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про регулярні обов'язки в однині будується за схемою 'Does + підмет + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Rutin ve 'Always' (Present Simple)",
     "tr": "Yolcular pasaportlarını her zaman yanlarında taşır.",
@@ -58996,7 +58996,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Заперечні звички для множини ('We') передаються через 'do not + початкове дієслово' ('do not take')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'What' Soru Kalıbı (Present Simple Wh-)",
     "tr": "Arkadaşın okuldan sonra ne okur?",
@@ -59633,7 +59633,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що тривають у момент мовлення, для однини виражаються конструкцією 'is + V-ing' ('is making')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Havaalanı ve Uçağa Biniş (Present Continuous)",
     "tr": "Yolcular şimdi uçağa biniyor.",
@@ -60074,7 +60074,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про те, кому телефонують зараз ('now'), в однині будується за схемою 'Who + is + підмет + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Ev Rutini ve Anlık Eylem (Present Continuous)",
     "tr": "Annem şu anda mutfakta akşam yemeği pişiriyor.",
@@ -60123,7 +60123,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що відбуваються зараз ('now'), для однини виражаються конструкцією 'is + V-ing' ('is cooking')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Alışveriş ve Anlık Eylem (Present Continuous)",
     "tr": "Kuzenim mağazada yeni ayakkabı alıyor.",
@@ -60172,7 +60172,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що відбуваються в момент мовлення, для однини утворюються за допомогою 'is + V-ing' ('is buying')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Evet/Hayır Sorusu (Present Continuous Yes/No)",
     "tr": "Onlar şu anda otelde kahvaltı mı yapıyor?",
@@ -60270,7 +60270,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not driving')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
     "tr": "Erkek kardeşin şu anda masada ne yazıyor?",
@@ -60319,7 +60319,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про те, що пишуть зараз ('now'), в однині будується за схемою 'What + is + підмет + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Spor (Present Continuous)",
     "tr": "Bak! Köpek parkta hızlı koşuyor.",
@@ -60368,7 +60368,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вигук 'Look!' (Подивись!) вказує на дію прямо зараз; для однини вживається 'is + V-ing' ('is running')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Kafe ve İçecek (Present Continuous)",
     "tr": "Şu anda kafede soğuk su içiyorum.",
@@ -60466,7 +60466,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Тимчасові ситуації сьогодні ('today') у множині виражаються через 'are not (aren't) + V-ing' ('are not talking')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Where' Soru Kalıbı (Present Continuous Wh-)",
     "tr": "Yolcular şu anda nerede bekliyor?",
@@ -60515,7 +60515,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про місце очікування прямо зараз ('right now') у множині будується за схемою 'Where + are + підмет + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous 'tomorrow')",
     "tr": "Yarın trenle seyahat ediyoruz.",
@@ -60564,7 +60564,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Заздалегідь заплановані дії на завтра ('tomorrow') у множині виражаються через 'are + V-ing' ('are traveling')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Restoran ve Yemek (Present Continuous)",
     "tr": "Şef mutfakta sıcak çorba pişiriyor.",
@@ -60760,7 +60760,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються прямо зараз ('right now'), із займенником 'I' виражаються через 'I am not + V-ing' ('I am not drinking')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
     "tr": "Kız kardeşin şu anda çantasında ne arıyor?",
@@ -60809,7 +60809,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про те, що шукають зараз ('now'), в однині будується за схемою 'What + is + підмет + looking for?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Ulaşım (Present Continuous)",
     "tr": "Bak! Tren istasyona varıyor.",
@@ -60858,7 +60858,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вигук 'Look!' (Подивись!) вказує на дію прямо зараз; для однини вживається 'is + V-ing' ('is arriving')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Arkadaşlık ve Buluşma (Present Continuous 'tonight')",
     "tr": "Bu akşam arkadaşlarımızla kafede buluşuyoruz.",
@@ -61152,7 +61152,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Запитання про дію зараз ('now') в однині будується за схемою 'Is + підмет + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
     "tr": "Erkek kardeşim şu anda müzik dinlemiyor.",
@@ -61299,7 +61299,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про те, що роблять зараз ('now') із займенником 'you', будується за схемою 'What + are + you + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Spor ve Egzersiz (Present Continuous)",
     "tr": "Spor salonunda şimdi egzersiz yapıyoruz.",
@@ -61397,7 +61397,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються прямо зараз ('right now'), у множині виражаються через 'are not (aren't) + V-ing' ('are not going')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Who' Özne Sorusu (Present Continuous Wh-)",
     "tr": "Şu anda resepsiyonda kim yardım ediyor?",
@@ -61495,7 +61495,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Заплановані дії на вечір ('tonight') в однині виражаються через 'is + V-ing' ('is watching')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Otel ve Valiz Hazırlama (Present Continuous)",
     "tr": "Yolcular şimdi çantalarını hazırlıyor.",
@@ -61593,7 +61593,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що відбуваються зараз ('now'), для однини утворюються за допомогою 'is + V-ing' ('is checking')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Spor ve Evet/Hayır Sorusu (Present Continuous Yes/No)",
     "tr": "Arkadaşların şu anda parkta tenis mi oynuyor?",
@@ -61691,7 +61691,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not cleaning')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Ulaşım (Present Continuous)",
     "tr": "Bak! Şehir otobüsü durağa yaklaşıyor.",
@@ -61936,7 +61936,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'have lunch' (обідати) позначає дію і приймає -ing; заперечення прямо зараз ('right now') утворюється через 'are not having'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
     "tr": "Görevli şu anda gişede ne satıyor?",
@@ -62671,7 +62671,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються прямо зараз ('right now'), із займенником 'I' виражаються через 'I am not + V-ing' ('I am not drinking')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
     "tr": "Erkek kardeşin şu anda mutfakta ne pişiriyor?",
@@ -62818,7 +62818,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що відбуваються в момент мовлення, у множині виражаються через 'are + V-ing' ('are sharing')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Olumsuz İletişim Durumu (Present Continuous Negative)",
     "tr": "Arkadaşım şu anda telefonuna cevap vermiyor.",
@@ -63063,7 +63063,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що відбуваються в момент мовлення, для однини утворюються за допомогою 'is + V-ing' ('is drinking')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Evet/Hayır Sorusu (Present Continuous Yes/No)",
     "tr": "Yolcular şu anda otobüse mi biniyor?",
@@ -63700,7 +63700,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вигук 'Look!' (Подивись!) вказує на дію прямо зараз; для множини вживається 'are + V-ing' ('are swimming')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
     "tr": "Şef şu anda masada ne kesiyor?",
@@ -64484,7 +64484,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Want' (хотіти) — дієслово стану без закінчення -ing; навіть про теперішнє бажання запитують у Present Simple ('What do you want...?')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İstek Bildirme (Stative Verb 'want')",
     "tr": "Yolcular şimdi soğuk su istiyor.",
@@ -65170,7 +65170,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У значенні володіння 'have' є дієсловом стану без -ing; питання в однині ставиться за схемою 'Does + підмет + have?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Olumsuz Beğeni (Stative Verb 'like' Negative)",
     "tr": "Yolcular uzun uçuş beklemelerini sevmez.",
@@ -65513,7 +65513,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Want' (хотіти) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'I want'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İhtiyaç ve Çoğul Özne (Stative Verb 'need')",
     "tr": "Turistlerin şimdi bir şehir haritasına ihtiyacı var.",
@@ -65562,7 +65562,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається без змін у множині ('need')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Olumsuz Bilgi (Stative Verb 'know' Negative)",
     "tr": "Kız kardeşim yeni tren saatini bilmiyor.",
@@ -65856,7 +65856,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Hear' (чути) — дієслово сприйняття без закінчення -ing; із підметом в однині вживається форма 'hears'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Güçlü Olumsuz Duygu ve Çoğul Özne (Stative Verb 'hate')",
     "tr": "Onlar yoğun şehir trafiğinden nefret eder.",
@@ -65905,7 +65905,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'hate'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - 'What' Soru Kalıbı (Stative Verb 'want' Wh-)",
     "tr": "Erkek kardeşin şimdi restoranda ne istiyor?",
@@ -66052,7 +66052,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Want' (хотіти) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'wants'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İhtiyaç ve Soru (Stative Verb 'need' Yes/No)",
     "tr": "Yolcuların şimdi biniş kartlarına ihtiyacı var mı?",
@@ -66101,7 +66101,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення -ing; питання у множині ставиться за схемою 'Do + підмет + need?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Olumsuz Beğeni (Stative Verb 'like' Negative)",
     "tr": "Gürültülü şehir sokaklarını sevmeyiz.",
@@ -66444,7 +66444,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Want' (хотіти) — дієслово стану без закінчення -ing; у питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається ('Who wants...?')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Kavrama (Stative Verb 'understand')",
     "tr": "Öğrenciler şimdi yeni dersi anlıyor.",
@@ -66493,7 +66493,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' (розуміти) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається без змін у множині ('understand')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hafıza ve Hatırlama (Stative Verb 'remember')",
     "tr": "Kız kardeşim telefon numaranı hatırlıyor.",
@@ -66640,7 +66640,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not need'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Sahiplik ve Tekil Özne (Stative Verb 'have')",
     "tr": "Büyükannemin bahçede küçük bir kedisi var.",
@@ -66738,7 +66738,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Like' (любити) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'like'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Görsel Algı ve Soru (Stative Verb 'see' Yes/No)",
     "tr": "Şimdi kapıda otobüs şoförünü görüyor musun?",
@@ -66934,7 +66934,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Like' (любити) — дієслово стану без закінчення -ing; питання про вподобання в однині ставиться за схемою 'What does + підмет + like?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Kavrama ve Tekil Özne (Stative Verb 'understand')",
     "tr": "Erkek kardeşim şimdi bu İngilizce soruyu anlıyor.",
@@ -66983,7 +66983,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' (розуміти) — дієслово стану; навіть зі словом 'now' воно не вживається з -ing і має форму 'understands' в однині."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hafıza ve Olumsuz Yapı (Stative Verb 'remember' Negative)",
     "tr": "Şu anda küçük otelin adını hatırlamıyorum.",
@@ -67228,7 +67228,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'See' (бачити) — дієслово сприйняття без закінчення -ing; із підметом в однині вживається форма 'sees'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İşitsel Algı ve Çoğul Özne (Stative Verb 'hear')",
     "tr": "Yolcular şimdi uçak anonsunu duyuyor.",
@@ -67326,7 +67326,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'Does + підмет + hate?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Güçlü Sevgi ve Tekil Özne (Stative Verb 'love')",
     "tr": "Kız kardeşim sabahları taze meyve salatasını çok sever.",
@@ -67375,7 +67375,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'loves'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - 'Who' Özne Sorusu (Stative Verb 'understand' Wh-)",
     "tr": "Bu yeni uçuş haritasını kim anlıyor?",
@@ -67424,7 +67424,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' (розуміти) — дієслово стану без -ing; у питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається ('Who understands...?')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Kavrama ve Olumsuz Yapı (Stative Verb 'understand' Negative)",
     "tr": "Şu anda bu uzun kelimeyi anlamıyorum.",
@@ -67522,7 +67522,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'Does + підмет + remember?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İstek Bildirme ve Çoğul Özne (Stative Verb 'want')",
     "tr": "Çocuklar şimdi bahçede oynamak istiyor.",
@@ -67718,7 +67718,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'prefers'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Görsel Algı ve Olumsuz Yapı (Stative Verb 'see' Negative)",
     "tr": "Kedi şu anda küçük kuşu görmüyor.",
@@ -67767,7 +67767,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'See' (бачити) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'does not see' в однині."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İşitsel Algı (Stative Verb 'hear')",
     "tr": "Köpek kapıdaki ayak seslerini şimdi duyuyor.",
@@ -67865,7 +67865,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; заперечна форма для множини утворюється через 'We do not love'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - 'Where' Soru Kalıbı (Stative Verb 'live' / 'know' Wh-)",
     "tr": "Arkadaşların yeni okulun nerede olduğunu biliyor mu?",
@@ -67963,7 +67963,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Believe' (вірити) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'believe'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Tercih ve Soru (Stative Verb 'prefer' Yes/No)",
     "tr": "Sabahları sıcak çay mı yoksa kahve mi tercih edersin?",
@@ -68012,7 +68012,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення -ing; питання із займенником 'you' ставиться в Present Simple ('Do you prefer...?')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hafıza ve Çoğul Özne (Stative Verb 'remember')",
     "tr": "Annem ve babam eski tatil otelini hatırlıyor.",
@@ -68061,7 +68061,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'remember'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Olumsuz İstek ve Tekil Özne (Stative Verb 'want' Negative)",
     "tr": "Küçük kız kardeşim şimdi soğuk süt istemiyor.",
@@ -68159,7 +68159,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення -ing; питання навіть про теперішню потребу в однині ставиться через 'Does + підмет + need?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Sahiplik ve Çoğul Özne (Stative Verb 'have')",
     "tr": "Kuzenlerimin deniz kenarında küçük bir teknesi var.",
@@ -68208,7 +68208,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У значенні володіння дієслово 'have' є дієсловом стану без -ing; із підметом у множині вживається форма 'have'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Kavrama ve Soru (Stative Verb 'understand' Yes/No)",
     "tr": "Şu anda bu kısa İngilizce kuralı anlıyor musun?",
@@ -68257,7 +68257,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' (розуміти) — дієслово стану без закінчення -ing; питання навіть про теперішнє розуміння ставиться через 'Do you understand...?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Görsel Algı ve Çoğul Özne (Stative Verb 'see')",
     "tr": "Turistler şu anda uzaktaki beyaz köprüyü görüyor.",
@@ -68355,7 +68355,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'hates'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - 'Who' Özne Sorusu (Stative Verb 'remember' Wh-)",
     "tr": "Otobüs şoförünün adını kim hatırlıyor?",
@@ -68404,7 +68404,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' (пам'ятати) — дієслово стану без -ing; у питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається ('Who remembers...?')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Bilgi ve İnanç (Stative Verb 'believe')",
     "tr": "Kız kardeşim bu ilginç habere inanıyor.",
@@ -68502,7 +68502,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'prefer'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hafıza ve Olumsuz Yapı (Stative Verb 'remember' Negative)",
     "tr": "Erkek kardeşim eski otobüs numarasını hatırlamıyor.",
@@ -68551,7 +68551,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not remember'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Kavrama ve Olumsuz Yapı (Stative Verb 'understand' Negative)",
     "tr": "Öğrenciler bu hızlı duyuruyu anlamıyor.",
@@ -68600,7 +68600,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' (розуміти) — дієслово стану без закінчення -ing; заперечна форма для множини утворюється через 'do not understand'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Sahiplik ve Soru (Stative Verb 'have' Yes/No)",
     "tr": "Bu küçük havaalanının sıcak bir bekleme salonu var mı?",
@@ -68698,7 +68698,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'We do not need'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Görsel Algı ve Tekil Özne (Stative Verb 'see')",
     "tr": "Kuzenim şimdi göldeki beyaz kuğuyu görüyor.",
@@ -68747,7 +68747,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'See' (бачити) — дієслово сприйняття без закінчення -ing; із підметом в однині вживається форма 'sees'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İşitsel Algı ve Soru (Stative Verb 'hear' Yes/No)",
     "tr": "Şu anda bahçedeki yağmuru duyuyor musun?",
@@ -68845,7 +68845,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'hates'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - 'What' Soru Kalıbı (Stative Verb 'prefer' Wh-)",
     "tr": "Yolcular uzun uçuşlarda neyi tercih eder?",
@@ -68894,7 +68894,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення -ing; питання про вподобання у множині ставиться за схемою 'What do + підмет + prefer?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Aidiyet ve Sahiplik (Stative Verb 'belong to')",
     "tr": "Resepsiyon masasındaki mavi sırt çantası yeni misafire ait.",
@@ -69090,7 +69090,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли 'taste' описує смакову властивість страви, воно є дієсловом стану без -ing і має форму 'tastes' в однині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Koku Niteliği (Stative Verb 'smell')",
     "tr": "Fırındaki taze tarçınlı çörekler şu anda nefis kokuyor.",
@@ -69139,7 +69139,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Smell' (пахнути) є дієсловом стану; навіть зі словами 'right now' воно не має закінчення -ing і вживається у формі 'smell' у множині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Fikir Birliği ve Olumsuz Yapı (Stative Verb 'agree' Negative)",
     "tr": "Erkek kardeşim bu pahalı tatil planına katılmıyor.",
@@ -69237,7 +69237,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Mean' (означати) — дієслово стану без закінчення -ing; питання про значення в однині ставиться за схемою 'What does + підмет + mean?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Mülkiyet ve Sahiplik (Stative Verb 'own')",
     "tr": "Amcam ve yengem sahil yakınında küçük bir kitapçıya sahip.",
@@ -69286,7 +69286,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Own' (володіти) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'own'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Görsel ve Zihinsel Tanıma (Stative Verb 'recognize')",
     "tr": "Kuzenin eski lise öğretmenimizi hemen tanıyor mu?",
@@ -69433,7 +69433,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Fit' (підходити за розміром) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'fits'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İçerik Bildirme (Stative Verb 'contain')",
     "tr": "Bu şişedeki taze meyve suyu hiç ilave şeker içermiyor.",
@@ -69482,7 +69482,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Contain' (містити) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not contain'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Farkına Varma (Stative Verb 'realize')",
     "tr": "Yolcular şimdi yanlış peronda beklediklerini fark ediyor.",
@@ -69531,7 +69531,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Realize' (усвідомлювати) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'realize' у множині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Kulağa Gelme ve İzlenim (Stative Verb 'sound')",
     "tr": "Hafta sonu dağ kulübesinde kalma fikrin kulağa harika geliyor.",
@@ -69580,7 +69580,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Sound' (звучати / здаватися) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'sounds'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Kapsama ve Dahil Etme (Stative Verb 'include')",
     "tr": "Otel oda fiyatı sabah açık büfe kahvaltıyı içeriyor mu?",
@@ -69629,7 +69629,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Include' (включати) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'Does + підмет + include?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ağırlık ve Ölçü (Stative Verb 'weigh')",
     "tr": "Bu iki büyük bavul toplamda otuz kilodan fazla geliyor.",
@@ -69776,7 +69776,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Mind' (заперечувати) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not mind'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Bağlı Olma Koşulu (Stative Verb 'depend on')",
     "tr": "Yarınki tekne turumuz tamamen sabahki hava durumuna bağlı.",
@@ -69874,7 +69874,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Owe' (бути винним) — дієслово стану; навіть зі словом 'still' воно не має закінчення -ing і вживається у формі 'I still owe'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Görünüş ve Kanaat (Stative Verb 'appear')",
     "tr": "Bu tarihi deniz feneri dışarıdan oldukça sağlam ve bakımlı görünüyor.",
@@ -69923,7 +69923,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Appear' (виглядати / здаватися) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'appears'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Kişisel Görüş ve Düşünce (Stative Verb 'think')",
     "tr": "Erkek kardeşim bu eski köy müzesinin bilet fiyatının çok adil olduğunu düşünüyor.",
@@ -70021,7 +70021,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Suit' (пасувати / личити) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'suits'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Şüphe (Stative Verb 'doubt')",
     "tr": "Akşam fırtınasından sonra feribotların zamanında kalkacağından şüphe ediyorum.",
@@ -70070,7 +70070,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Doubt' (сумніватися) — дієслово стану без закінчення -ing; із займенником 'I' вживається форма 'I doubt'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Arzu ve Dilek (Stative Verb 'wish')",
     "tr": "Büyükannem ve büyükbabam yarınki üniversite sınavımda bana bol şans diliyor.",
@@ -70119,7 +70119,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Wish' (бажати) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'wish'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İçerik ve Yapı (Stative Verb 'consist of')",
     "tr": "Geleneksel köy kahvaltısı taze ekmek, peynir, zeytin ve baldan oluşur.",
@@ -70168,7 +70168,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Consist of' (складатися з) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'consists of'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hak Etme ve Soru (Stative Verb 'deserve' Yes/No)",
     "tr": "Bu çalışkan öğrenciler dönem sonunda küçük bir ödül hak ediyor mu?",
@@ -70266,7 +70266,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для опису самопочуття 'feel' вживається як дієслово стану; заперечна форма в однині утворюється через 'does not feel'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İzlenim ve Görünüş (Stative Verb 'look' + Sıfat)",
     "tr": "Dağın tepesindeki eski taş kale gün batımında muhteşem görünüyor.",
@@ -70364,7 +70364,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Own' (володіти) — дієслово стану без -ing; у питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається ('Who owns...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İhtiyaç ve Gereklilik (Stative Verb 'require')",
     "tr": "Bu şehir içi otobüs kartı gişede fotoğraflı bir kimlik gerektiriyor.",
@@ -70413,7 +70413,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Require' (вимагати) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'requires'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İzlenim ve Görünüş (Stative Verb 'look' + Sıfat)",
     "tr": "Pazar meydanındaki yeni çiçekçiler sabah güneşinde çok canlı görünüyor.",
@@ -70462,7 +70462,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Look' (виглядати) є дієсловом стану при описі вигляду; воно не має закінчення -ing і вживається у формі 'look' у множині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Kişisel Görüş ve Olumsuz Yapı (Stative Verb 'think' Negative)",
     "tr": "Erkek kardeşim otobüsle seyahat etmenin uçmaktan daha hızlı olduğunu düşünmüyor.",
@@ -70511,7 +70511,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли 'think' виражає думку, воно є дієсловом стану без -ing; заперечна форма в однині утворюється через 'does not think'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Sakıncası Olmama Sorusu (Stative Verb 'mind' Yes/No)",
     "tr": "Şoför bagajımızı arka koltuğa koyarsak aldırır mı?",
@@ -70609,7 +70609,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Depend on' (залежати від) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'What does + підмет + depend on?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Şüphe ve Belirsizlik (Stative Verb 'doubt')",
     "tr": "Yönetim kurulu, yerel tedarikçinin teslimat süresini karşılayabileceğinden şüphe duyuyor.",
@@ -72910,6 +72910,13040 @@ const PSCS_QUESTION_BANK = [
     "expTR": "'Consist of' (-den oluşmak) bir durum fiilidir (Stative Verb); -ing almaz ve tekil özneyle soru 'What ... does + özne + consist of?' kalıbıyla sorulur.",
     "expEN": "'Consist of' is a stative verb; it never takes -ing and forms questions with singular subjects using 'What ... does + subject + consist of?'.",
     "expUA": "'Consist of' (складатися з) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'What ... does + підмет + consist of?'."
-  }
+  },
+{
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Konaklama Süreci (Present Continuous - Affirmative)",
+    "tr": "İşçiler dairesini boyarken kız kardeşim göl kenarındaki bir otelde kalıyor.",
+    "ua": "Моя́ сестра́ тимчасо́во живе́ в готе́лі бі́ля о́зера, по́ки робі́тники фа́рбують її́ кварти́ру.",
+    "uaPron": "moYA sesTRA tımçaSOvo jıVE v hoTEli Bİlya Ozera, POkı roBİTnıkı FARbuyut yiYİ kvarTIru",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My sister is staying at a lakeside hotel while workers paint her apartment.",
+        "pron": "may SİStır iz STEYing et ı LEYKsayd houTEL vayl VÖRkırz peynt hör ıPAARTmınt",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister stays at a lakeside hotel while workers paint her apartment.",
+        "pron": "may SİStır steyz et ı LEYKsayd houTEL vayl VÖRkırz peynt hör ıPAARTmınt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Ev boyanırken devam eden geçici bir konaklama durumu anlatıldığı için Geniş Zaman yerine Şimdiki Zaman ('is staying') kullanılır."
+      },
+      {
+        "en": "My sister staying at a lakeside hotel while workers paint her apartment.",
+        "pron": "may SİStır STEYing et ı LEYKsayd houTEL vayl VÖRkırz peynt hör ıPAARTmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'My sister' tekil öznesinden sonra 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My sister is needing a lakeside hotel while workers paint her apartment.",
+        "pron": "may SİStır iz Nİİding ı LEYKsayd houTEL vayl VÖRkırz peynt hör ıPAARTmınt",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('kalıyor' yerine 'ihtiyaç duyuyor') hem de 'need' bir durum fiili (Stative Verb) olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My sister is stay at a lakeside hotel while workers paint her apartment.",
+        "pron": "may SİStır iz stey et ı LEYKsayd houTEL vayl VÖRkırz peynt hör ıPAARTmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'is' yardımcı fiilinden sonra ana fiil yalın kalamaz, '-ing' almalıdır (staying)."
+      }
+    ],
+    "expTR": "Tadilat veya boya gibi geçici dönemlerde devam eden konaklama durumları Present Continuous ('is staying') ile ifade edilir.",
+    "expEN": "Temporary living arrangements during events like painting or renovations are expressed with the Present Continuous ('is staying').",
+    "expUA": "Тимчасове проживання під час ремонту чи фарбування передається за допомогою Present Continuous ('is staying')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Beslenme Değişikliği (Present Continuous - Negative)",
+    "tr": "Her gün yüzdüğümüz için bu ay tatlı sipariş etmiyoruz.",
+    "ua": "Ми не замовля́ємо десе́рти цьо́го мі́сяця, тому́ що пла́ваємо щодня́.",
+    "uaPron": "mı ne zamovLYAyemo deSERtı TSYOho Mİsyatsya, toMU şço PLAvayemo şçoDNYA",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "We do not order desserts this month because we swim daily.",
+        "pron": "vii duu nat OORdır diZÖRTS dis manθ biKOZ vii svim DEYli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this month' (bu ay) içinde bulunulan geçici bir süreci anlattığı için Geniş Zaman yerine Şimdiki Zaman ('are not ordering') kullanılmalıdır."
+      },
+      {
+        "en": "We not ordering desserts this month because we are swimming daily.",
+        "pron": "vii nat OORdıring diZÖRTS dis manθ biKOZ vii aar SVİming DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken 'We' öznesinden sonra 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "We are not ordering desserts this month because we are swimming daily.",
+        "pron": "vii aar nat OORdıring diZÖRTS dis manθ biKOZ vii aar SVİming DEYli",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We are not wanting desserts this month because we are swimming daily.",
+        "pron": "vii aar nat VONting diZÖRTS dis manθ biKOZ vii aar SVİming DEYli",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('sipariş etmiyoruz' yerine 'istemiyoruz') hem de 'want' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "We are not order desserts this month because we are swimming daily.",
+        "pron": "vii aar nat OORdır diZÖRTS dis manθ biKOZ vii aar SVİming DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are not' yardımcı fiilinden sonra ana fiil yalın kalmaz, '-ing' takısı almalıdır (ordering)."
+      }
+    ],
+    "expTR": "'This month' (bu ay) gibi geçici dönemlerde ara verilen eylemler için Present Continuous olumsuz yapı ('are not ordering') kullanılır.",
+    "expEN": "Use the negative Present Continuous ('are not ordering') for temporary breaks in habits during 'this month'.",
+    "expUA": "Для тимчасової відмови від звичних дій протягом 'this month' (цього місяця) вживається заперечний Present Continuous ('are not ordering')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Dönemsel Kurs Sorusu (Present Continuous - Yes/No)",
+    "tr": "Komşun bu bahar kültür merkezinde akşam seramik dersleri alıyor mu?",
+    "ua": "Твій сусі́д відві́дує вечі́рні заня́ття з гонча́рства в грома́дському це́нтрі цієї́ весни́?",
+    "uaPron": "tviy suSİD vidVİduye veÇİRni zaNYATtya z honÇARstva v hroMADskomu TSENtri tsiYEyi vesNI",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does your neighbor take evening pottery classes at the community center this spring?",
+        "pron": "daz yor NEYbır teyk İİVning PAtıri KLESız et dı kıMYUUnıti SENtır dis spring",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this spring' (bu bahar) geçici bir kurs dönemini sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Is ... taking') kullanılır."
+      },
+      {
+        "en": "Does your neighbor taking evening pottery classes at the community center this spring?",
+        "pron": "daz yor NEYbır TEYking İİVning PAtıri KLESız et dı kıMYUUnıti SENtır dis spring",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Does' değil 'Is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Your neighbor is taking evening pottery classes at the community center this spring?",
+        "pron": "yor NEYbır iz TEYking İİVning PAtıri KLESız et dı kıMYUUnıti SENtır dis spring",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Standart İngilizce soru cümlesi için 'Is' yardımcı fiili özneden önce yer almalıdır."
+      },
+      {
+        "en": "Are your neighbor taking evening pottery classes at the community center this spring?",
+        "pron": "aar yor NEYbır TEYking İİVning PAtıri KLESız et dı kıMYUUnıti SENtır dis spring",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your neighbor' tekil özne ('he/she') olduğu için 'Are' yerine 'Is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Is your neighbor taking evening pottery classes at the community center this spring?",
+        "pron": "iz yor NEYbır TEYking İİVning PAtıri KLESız et dı kıMYUUnıti SENtır dis spring",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'This spring' (bu bahar) gibi dönemsel kurs ve atölyeler sorulurken tekil öznelerle 'Is + özne + V-ing?' ('Is your neighbor taking...?') kalıbı kullanılır.",
+    "expEN": "When asking about seasonal courses during 'this spring', use 'Is + singular subject + V-ing?' ('Is your neighbor taking...?').",
+    "expUA": "Для запитань про сезонні курси 'this spring' (цієї весни) в однині використовується схема 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Neden Sorgulama (Present Continuous - Why Wh-)",
+    "tr": "Yerel bahçıvanlar bugün park yolu boyunca neden fazladan zeytin ağaçları dikiyor?",
+    "ua": "Чому́ місце́ві садівники́ сього́дні са́дять додатко́ві оли́вкові дере́ва вздовж па́ркової дорі́жки?",
+    "uaPron": "çoMU misTSEvi sadivnıKI syoHODni SAdyat dodatKOvi oLIVkovi deREva vzdovj PARkovoyi doRİJkı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why do local gardeners plant extra olive trees along the park path today?",
+        "pron": "vay duu LOUkıl GAARdınırz plent EKstrı Aliv triiz ıLONG dı paark peθ tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu an devam eden özel bir çalışmayı sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Why are ... planting') kullanılır."
+      },
+      {
+        "en": "Why are local gardeners planting extra olive trees along the park path today?",
+        "pron": "vay aar LOUkıl GAARdınırz PLENting EKstrı Aliv triiz ıLONG dı paark peθ tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why local gardeners are planting extra olive trees along the park path today?",
+        "pron": "vay LOUkıl GAARdınırz aar PLENting EKstrı Aliv triiz ıLONG dı paark peθ tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'are' yardımcı fiili 'local gardeners' öznesinden önce gelmelidir."
+      },
+      {
+        "en": "Why are local gardeners plant extra olive trees along the park path today?",
+        "pron": "vay aar LOUkıl GAARdınırz plent EKstrı Aliv triiz ıLONG dı paark peθ tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are' yardımcı fiili varken ana fiil yalın kalmaz, '-ing' takısı alır (planting)."
+      },
+      {
+        "en": "Where are local gardeners planting extra olive trees along the park path today?",
+        "pron": "veer aar LOUkıl GAARdınırz PLENting EKstrı Aliv triiz ıLONG dı paark peθ tıDEY",
+        "tag": "Soru Kelimesi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Cümlede yer ('Where') değil, eylemin nedeni ('Why') sorulmaktadır."
+      }
+    ],
+    "expTR": "Bugün devam eden bir eylemin nedenini sorarken çoğul öznelerle 'Why + are + özne + V-ing?' ('Why are local gardeners planting...?') kalıbı kullanılır.",
+    "expEN": "Ask for the reason behind an action happening today with plural subjects using 'Why + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про причину дії, що відбувається сьогодні, у множині вживається схема 'Why + are + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Bu sabah açık pazara sıcak yün kabanını giymiyor musun?",
+    "ua": "Хіба́ ти не вдяга́єш своє́ те́пле вовняне́ пальто́ на відкри́тий ри́нок сього́дні вра́нці?",
+    "uaPron": "hiBA tı ne vdyaHAyeş svoYE TEple vovnyaNE palTO na vidKRItıy RInok syoHODni VRANtsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't you wear your warm wool coat to the outdoor market this morning?",
+        "pron": "dount yuu veır yor voorm vul kout tu di AUTdoor MAARkıt dis MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this morning' (bu sabah) o anki kıyafet seçimini sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Aren't you wearing') kullanılır."
+      },
+      {
+        "en": "Isn't you wearing your warm wool coat to the outdoor market this morning?",
+        "pron": "İZınt yuu VEIring yor voorm vul kout tu di AUTdoor MAARkıt dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesiyle olumsuz soru sorulurken 'Isn't' yerine 'Aren't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are you wearing your warm wool coat to the outdoor market this morning?",
+        "pron": "aar yuu VEIring yor voorm vul kout tu di AUTdoor MAARkıt dis MOORning",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor musun?' şeklinde şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Aren't you wearing your warm wool coat to the outdoor market this morning?",
+        "pron": "aarnt yuu VEIring yor voorm vul kout tu di AUTdoor MAARkıt dis MOORning",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't you wear your warm wool coat to the outdoor market this morning?",
+        "pron": "aarnt yuu veır yor voorm vul kout tu di AUTdoor MAARkıt dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Aren't' yardımcı fiilinden sonra ana fiil yalın kalmaz, '-ing' takısı almalıdır (wearing)."
+      }
+    ],
+    "expTR": "O anki giyim veya eylemle ilgili şaşkınlık ve teyit bildiren olumsuz sorular 'Aren't you + V-ing?' ('Aren't you wearing...?') kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions expressing surprise about current clothing use 'Aren't you + V-ing?' ('Aren't you wearing...?').",
+    "expUA": "Заперечні питання в Present Continuous для вираження подиву щодо одягу чи дії зараз будуються за схемою 'Aren't you + V-ing?'."
+  },
+{
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
+    "tr": "Yerel fırıncı bugün sokak festivali için hangi özel yemeği hazırlıyor?",
+    "ua": "Яку́ особли́ву стра́ву місце́вий пе́кар готу́є для ву́личного фестива́лю сього́дні?",
+    "uaPron": "yaKU osobLIvu STRAvu misTSEvıy PEkar hoTUye dlya VUlıçnoho festıVAlyu syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What special dish does the local baker prepare for the street festival today?",
+        "pron": "vat SPEşıl diş daz dı LOUkıl BEYkır priPEIR for dı striit FEStıvıl tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu an devam eden özel bir hazırlığı sorduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... preparing') kullanılır."
+      },
+      {
+        "en": "What special dish is the local baker preparing for the street festival today?",
+        "pron": "vat SPEşıl diş iz dı LOUkıl BEYkır priPEIRING for dı striit FEStıvıl tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What special dish does the local baker preparing for the street festival today?",
+        "pron": "vat SPEşıl diş daz dı LOUkıl BEYkır priPEIRING for dı striit FEStıvıl tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'does' değil 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What special dish the local baker is preparing for the street festival today?",
+        "pron": "vat SPEşıl diş dı LOUkıl BEYkır iz priPEIRING for dı striit FEStıvıl tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'is' yardımcı fiili özneden ('the local baker') önce yer almalıdır."
+      },
+      {
+        "en": "What special dish is the local baker knowing for the street festival today?",
+        "pron": "vat SPEşıl diş iz dı LOUkıl BEYkır NOUing for dı striit FEStıvıl tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('hazırlıyor' yerine 'biliyor') hem de 'know' bir durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Bugün devam eden bir eylemin nesnesini sorarken tekil öznelerle 'What ... + is + özne + V-ing?' ('What special dish is the local baker preparing?') kalıbı kullanılır.",
+    "expEN": "Ask about the object of an action happening today with singular subjects using 'What ... + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про об'єкт дії, що триває сьогодні, в однині вживається схема 'What ... + is + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yer Sorgulama (Present Continuous - Where Wh-)",
+    "tr": "Kuzenlerin bu hafta sonu arkadaşlarıyla nehir yakınında nerede kamp yapıyor?",
+    "ua": "Де твої́ двою́рідні брати́ табо́ряться бі́ля рі́чки зі свої́ми дру́зями ци́ми вихідни́ми?",
+    "uaPron": "de tvoYİ dvoYUrıdni braTI taBOryatsya Bİlya RİÇkı zi svoYİmı DRUzyamı TSImı vıhidNImı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where do your cousins camp near the river with their friends this weekend?",
+        "pron": "veer duu yor KAzınz kemp niır dı Rİvır vid deır frendz dis VİİKend",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this weekend' (bu hafta sonu) yakın dönemli geçici planı sorduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... camping') kullanılır."
+      },
+      {
+        "en": "Where do your cousins camping near the river with their friends this weekend?",
+        "pron": "veer duu yor KAzınz KEMping niır dı Rİvır vid deır frendz dis VİİKend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman sorularında '-ing' takılı fiillerle 'do' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where is your cousins camping near the river with their friends this weekend?",
+        "pron": "veer iz yor KAzınz KEMping niır dı Rİvır vid deır frendz dis VİİKend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousins' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where are your cousins camping near the river with their friends this weekend?",
+        "pron": "veer aar yor KAzınz KEMping niır dı Rİvır vid deır frendz dis VİİKend",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where are your cousins wanting near the river with their friends this weekend?",
+        "pron": "veer aar yor KAzınz VONting niır dı Rİvır vid deır frendz dis VİİKend",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('kamp yapıyor' yerine 'istiyor') hem de 'want' bir durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "'This weekend' gibi yakın zamanlı plan ve etkinliklerin yerini sorarken çoğul öznelerle 'Where + are + özne + V-ing?' ('Where are your cousins camping...?') kullanılır.",
+    "expEN": "Ask about the location of near-future plans with plural subjects using 'Where + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про місце найближчих планів у множині, вживається схема 'Where + are + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
+    "tr": "Ağır meyve sepetlerini mutfağa taşımada büyükbabana kim yardım ediyor?",
+    "ua": "Хто допомага́є твоє́му дідусе́ві зано́сити важкі́ ко́шики з фру́ктами на ку́хню?",
+    "uaPron": "hto dopomaHAye tvoYEmu diduSEvi zaNOsıtı vajKİ KOşıkı z FRUKtamı na KUHnyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Who is helping your grandfather carry the heavy fruit baskets into the kitchen?",
+        "pron": "huu iz HELping yor GRENDfaadır KEri dı HEvi fruut BESkıts İNtu dı Kİçın",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who helps your grandfather carry the heavy fruit baskets into the kitchen?",
+        "pron": "huu helps yor GRENDfaadır KEri dı HEvi fruut BESkıts İNtu dı Kİçın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Konuşma anında gerçekleşen bir yardım eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Who is helping') kullanılır."
+      },
+      {
+        "en": "Who helping your grandfather carry the heavy fruit baskets into the kitchen?",
+        "pron": "huu HELping yor GRENDfaadır KEri dı HEvi fruut BESkıts İNtu dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman özne sorularında 'Who' kelimesinden sonra 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Who does helping your grandfather carry the heavy fruit baskets into the kitchen?",
+        "pron": "huu daz HELping yor GRENDfaadır KEri dı HEvi fruut BESkıts İNtu dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'does' değil 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Who is needing your grandfather carry the heavy fruit baskets into the kitchen?",
+        "pron": "huu iz Nİİding yor GRENDfaadır KEri dı HEvi fruut BESkıts İNtu dı Kİçın",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yardım ediyor' yerine 'ihtiyaç duyuyor') hem de 'need' bir durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Şu anda bir eylemi kimin yaptığını sorarken özne sorusu 'Who + is + V-ing?' ('Who is helping...?') kalıbıyla kurulur.",
+    "expEN": "Ask who is performing an action right now using the subject question structure 'Who + is + V-ing?' ('Who is helping...?').",
+    "expUA": "Щоб запитати, хто виконує дію зараз, використовується конструкція питання до підмета 'Who + is + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Ulaşım Rutini (Present Continuous - Affirmative)",
+    "tr": "Tamirciler eski arabasını onarırken teyzem sabah feribotuna biniyor.",
+    "ua": "Моя́ ті́тка ї́здить ра́нковим поро́мом, по́ки меха́ніки ремонту́ють її́ стару́ маши́ну.",
+    "uaPron": "moYA TİTka YİZdıt RANkovım poROmom, POkı meHAnıkı remonTUyut yiYİ staRU maŞInu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My aunt takes the morning ferry while mechanics repair her old car.",
+        "pron": "may ent teyks dı MOORning FEri vayl mıKEniks riPEIR hör ould kaar",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Araba tamirdeyken uygulanan geçici ulaşım değişikliği anlatıldığı için Geniş Zaman yerine Şimdiki Zaman ('is taking') kullanılır."
+      },
+      {
+        "en": "My aunt taking the morning ferry while mechanics repair her old car.",
+        "pron": "may ent TEYking dı MOORning FEri vayl mıKEniks riPEIR hör ould kaar",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'My aunt' tekil öznesinden sonra 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My aunt are taking the morning ferry while mechanics repair her old car.",
+        "pron": "may ent aar TEYking dı MOORning FEri vayl mıKEniks riPEIR hör ould kaar",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My aunt' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My aunt is believing the morning ferry while mechanics repair her old car.",
+        "pron": "may ent iz biLİİving dı MOORning FEri vayl mıKEniks riPEIR hör ould kaar",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('biniyor' yerine 'inanıyor') hem de 'believe' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My aunt is taking the morning ferry while mechanics repair her old car.",
+        "pron": "may ent iz TEYking dı MOORning FEri vayl mıKEniks riPEIR hör ould kaar",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tamir veya bakım gibi geçici bir süre boyunca değişen ulaşım alışkanlıkları Present Continuous ('is taking') ile ifade edilir.",
+    "expEN": "Temporary changes in commuting habits while something is being repaired use the Present Continuous ('is taking').",
+    "expUA": "Тимчасові зміни у маршруті поїздок на час ремонту передаються за допомогою Present Continuous ('is taking')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Hava Durumu ve Olumsuz Eylem (Present Continuous - Negative)",
+    "tr": "Soğuk yağmur yağdığı için genç müzisyenler bugün dışarıda prova yapmıyor.",
+    "ua": "Молоді́ музика́нти не репети́рують сього́дні на вулиці, тому́ що йде холо́дний дощ.",
+    "uaPron": "moloDİ muzıKANtı ne repeTIruyut syoHODni na VUlıtsi, toMU şço yde hoLODnıy doşç",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The young musicians do not practice outside today because cold rain falls.",
+        "pron": "dı yang myuuZİşınz duu nat PREKtıs autSAYD tıDEY biKOZ kould reyn foolz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu anki hava durumu nedeniyle iptal edilen geçici bir durumu anlattığı için Şimdiki Zaman ('are not practicing') kullanılır."
+      },
+      {
+        "en": "The young musicians not practicing outside today because cold rain is falling.",
+        "pron": "dı yang myuuZİşınz nat PREKtısing autSAYD tıDEY biKOZ kould reyn iz FOOling",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken çoğul özneden sonra 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The young musicians are not practicing outside today because cold rain is falling.",
+        "pron": "dı yang myuuZİşınz aar nat PREKtısing autSAYD tıDEY biKOZ kould reyn iz FOOling",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The young musicians are not wanting outside today because cold rain is falling.",
+        "pron": "dı yang myuuZİşınz aar nat VONting autSAYD tıDEY biKOZ kould reyn iz FOOling",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('prova yapmıyor' yerine 'istemiyor') hem de 'want' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "The young musicians are not practice outside today because cold rain is falling.",
+        "pron": "dı yang myuuZİşınz aar nat PREKtıs autSAYD tıDEY biKOZ kould reyn iz FOOling",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are not' yardımcı fiilinden sonra ana fiil yalın kalmaz, '-ing' takısı almalıdır (practicing)."
+      }
+    ],
+    "expTR": "'Today' (bugün) devam eden hava koşulları yüzünden yapılmayan eylemler Present Continuous olumsuz yapı ('are not practicing') ile anlatılır.",
+    "expEN": "Actions not happening today due to current weather conditions are expressed with the negative Present Continuous ('are not practicing').",
+    "expUA": "Дії, які не відбуваються сьогодні через поточну погоду, описуються заперечною формою Present Continuous ('are not practicing')."
+  },
+{
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Hazırlık Sorusu (Present Continuous - Yes/No)",
+    "tr": "Gönüllüler bu sabah sahil temizliği için büyük mavi çantalar mı getiriyor?",
+    "ua": "Волонте́ри прино́сять вели́кі си́ні мішки́ для прибира́ння пля́жу сього́дні вра́нці?",
+    "uaPron": "volonTErı prıNOsyat veLIki Sİni mişKI dlya prıbıRANnya PLYAju syoHODni VRANtsi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Are the volunteers bringing large blue bags for the beach cleanup this morning?",
+        "pron": "aar dı valınTİİRZ BRİNging laarc bluu begz for dı biiç KLİİnap dis MOORning",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do the volunteers bring large blue bags for the beach cleanup this morning?",
+        "pron": "duu dı valınTİİRZ bring laarc bluu begz for dı biiç KLİİnap dis MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this morning' (bu sabah) şu an gerçekleşen özel bir etkinliği sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Are ... bringing') kullanılır."
+      },
+      {
+        "en": "Do the volunteers bringing large blue bags for the beach cleanup this morning?",
+        "pron": "duu dı valınTİİRZ BRİNging laarc bluu begz for dı biiç KLİİnap dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman sorularında '-ing' takılı fiillerle 'Do' değil 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are the volunteers wanting large blue bags for the beach cleanup this morning?",
+        "pron": "aar dı valınTİİRZ VONting laarc bluu begz for dı biiç KLİİnap dis MOORning",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('getiriyor' yerine 'istiyor') hem de 'want' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Is the volunteers bringing large blue bags for the beach cleanup this morning?",
+        "pron": "iz dı valınTİİRZ BRİNging laarc bluu begz for dı biiç KLİİnap dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the volunteers' çoğul özne ('they') olduğu için 'Is' yerine 'Are' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'This morning' (bu sabah) devam eden bir hazırlık sorulurken çoğul öznelerle 'Are + özne + V-ing?' ('Are the volunteers bringing...?') kalıbı kullanılır.",
+    "expEN": "When asking about an ongoing activity 'this morning' with plural subjects, use 'Are + subject + V-ing?' ('Are the volunteers bringing...?').",
+    "expUA": "Для запитань про дію, що триває 'this morning' (сьогодні вранці), у множині вживається схема 'Are + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Erkek kardeşin bu akşamki konser için siyah ceketini giymiyor mu?",
+    "ua": "Хіба́ твій брат не вдяга́є свій чо́рний піджа́к на вечі́рній конце́рт сього́дні?",
+    "uaPron": "hiBA tviy brat ne vdyaHAye sviy ÇORnıy pidJAK na veÇİRniy konTSERT syoHODni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Doesn't your brother wear his black jacket for the evening concert tonight?",
+        "pron": "DAzınt yor BRAdır veır hiz blek CEkıt for di İİVning KAnsırt tıNAYT",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tonight' (bu akşam) özel bir etkinlik hazırlığını sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Isn't ... wearing') kullanılır."
+      },
+      {
+        "en": "Aren't your brother wearing his black jacket for the evening concert tonight?",
+        "pron": "aarnt yor BRAdır VEIring hiz blek CEkıt for di İİVning KAnsırt tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için olumsuz soruda 'Aren't' yerine 'Isn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Isn't your brother wearing his black jacket for the evening concert tonight?",
+        "pron": "İZınt yor BRAdır VEIring hiz blek CEkıt for di İİVning KAnsırt tıNAYT",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is your brother wearing his black jacket for the evening concert tonight?",
+        "pron": "iz yor BRAdır VEIring hiz blek CEkıt for di İİVning KAnsırt tıNAYT",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Isn't your brother wear his black jacket for the evening concert tonight?",
+        "pron": "İZınt yor BRAdır veır hiz blek CEkıt for di İİVning KAnsırt tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Isn't' yardımcı fiilinden sonra ana fiil yalın kalmaz, '-ing' takısı almalıdır (wearing)."
+      }
+    ],
+    "expTR": "Tekil öznelerle şaşkınlık veya teyit bildiren olumsuz sorular 'Isn't + özne + V-ing?' ('Isn't your brother wearing...?') kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with singular subjects use 'Isn't + subject + V-ing?' ('Isn't your brother wearing...?').",
+    "expUA": "Заперечні питання в Present Continuous для однини будуються за схемою 'Isn't + підмет + V-ing?' ('Isn't your brother wearing...?')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Miktar Sorgulama (Present Continuous - How Many Wh-)",
+    "tr": "Mimar bugün köy kütüphanesi için kaç tane ahşap masa tasarlıyor?",
+    "ua": "Скі́льки дерев'я́них столі́в архіте́ктор проєкту́є для сільсько́ї бібліоте́ки сього́дні?",
+    "uaPron": "SKİLkı derevYAnıh stoLİV arhiTEKtor proyekTUye dlya silsKOyi biblioTEkı syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "How many wooden tables does the architect design for the village library today?",
+        "pron": "hau MEni VUdın TEYbılz daz di AARkıtekt diZAYN for dı Vİlıc LAYbreri tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu an süren bir tasarım işini sorduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... designing') kullanılır."
+      },
+      {
+        "en": "How many wooden tables does the architect designing for the village library today?",
+        "pron": "hau MEni VUdın TEYbılz daz di AARkıtekt diZAYning for dı Vİlıc LAYbreri tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'does' değil 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How many wooden tables the architect is designing for the village library today?",
+        "pron": "hau MEni VUdın TEYbılz di AARkıtekt iz diZAYning for dı Vİlıc LAYbreri tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'is' yardımcı fiili özneden ('the architect') önce yer almalıdır."
+      },
+      {
+        "en": "How many wooden tables is the architect needing for the village library today?",
+        "pron": "hau MEni VUdın TEYbılz iz di AARkıtekt Nİİding for dı Vİlıc LAYbreri tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('tasarlıyor' yerine 'ihtiyaç duyuyor') hem de 'need' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "How many wooden tables is the architect designing for the village library today?",
+        "pron": "hau MEni VUdın TEYbılz iz di AARkıtekt diZAYning for dı Vİlıc LAYbreri tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bugün devam eden bir işin miktarını sorarken tekil öznelerle 'How many + isim + is + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask about quantities in an ongoing task today with singular subjects using 'How many + noun + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про кількість у поточній роботі сьогодні, в однині вживається схема 'How many + іменник + is + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Dönemsel Etkinlik (Present Continuous - Affirmative)",
+    "tr": "Birçok şehirli aile bu bahar güneşli balkonlarında taze sebzeler yetiştiriyor.",
+    "ua": "Бага́то міськи́х сіме́й виро́щують сві́жі о́вочі на свої́х со́нячних балко́нах цієї́ весни́.",
+    "uaPron": "baHAto misKIH siMEY vıROşçuyut SVİji Ovoçi na svoYİH SOnyaçnıh balKOnah tsiYEyi vesNI",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Many city families grow fresh vegetables on their sunny balconies this spring.",
+        "pron": "MEni Sİti FEMıliz grou freş VECtıbılz on deır SAni BELkıniz dis spring",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this spring' (bu bahar) içinde bulunulan geçici mevsimsel süreci bildirdiği için Şimdiki Zaman ('are growing') kullanılır."
+      },
+      {
+        "en": "Many city families are growing fresh vegetables on their sunny balconies this spring.",
+        "pron": "MEni Sİti FEMıliz aar GROUing freş VECtıbılz on deır SAni BELkıniz dis spring",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Many city families growing fresh vegetables on their sunny balconies this spring.",
+        "pron": "MEni Sİti FEMıliz GROUing freş VECtıbılz on deır SAni BELkıniz dis spring",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda çoğul özneden sonra 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Many city families are believing fresh vegetables on their sunny balconies this spring.",
+        "pron": "MEni Sİti FEMıliz aar biLİİving freş VECtıbılz on deır SAni BELkıniz dis spring",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yetiştiriyor' yerine 'inanıyor') hem de 'believe' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Many city families is growing fresh vegetables on their sunny balconies this spring.",
+        "pron": "MEni Sİti FEMıliz iz GROUing freş VECtıbılz on deır SAni BELkıniz dis spring",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Many city families' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'This spring' (bu bahar) gibi mevsimsel dönemlerde devam eden faaliyetler için Present Continuous ('are growing') kullanılır.",
+    "expEN": "Seasonal activities happening during 'this spring' are expressed with the Present Continuous ('are growing').",
+    "expUA": "Сезонні заняття, що тривають 'this spring' (цієї весни), передаються за допомогою Present Continuous ('are growing')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Ara Verme (Present Continuous - Negative)",
+    "tr": "Kuzenim bu hafta yerel tenis turnuvasında oynamıyor.",
+    "ua": "Мій двою́рідний брат не гра́є в місце́вому те́нісному турні́рі цьо́го ти́жня.",
+    "uaPron": "miy dvoYUrıdnıy brat ne HRAye v misTSEvomu TEnisnomu turNİri TSYOho TIJnya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My cousin does not play in the local tennis tournament this week.",
+        "pron": "may KAzın daz nat pley in dı LOUkıl TEnıs TÖRnımınt dis viik",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this week' (bu hafta) geçici bir durumu anlattığı için Geniş Zaman yerine Şimdiki Zaman ('is not playing') kullanılır."
+      },
+      {
+        "en": "My cousin not playing in the local tennis tournament this week.",
+        "pron": "may KAzın nat PLEYing in dı LOUkıl TEnıs TÖRnımınt dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken 'My cousin' tekil öznesinden sonra 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My cousin is not knowing in the local tennis tournament this week.",
+        "pron": "may KAzın iz nat NOUing in dı LOUkıl TEnıs TÖRnımınt dis viik",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('oynamıyor' yerine 'bilmiyor') hem de 'know' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My cousin is not playing in the local tennis tournament this week.",
+        "pron": "may KAzın iz nat PLEYing in dı LOUkıl TEnıs TÖRnımınt dis viik",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousin are not playing in the local tennis tournament this week.",
+        "pron": "may KAzın aar nat PLEYing in dı LOUkıl TEnıs TÖRnımınt dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'This week' (bu hafta) gibi geçici dönemlerde katılınmayan etkinlikler Present Continuous olumsuz yapı ('is not playing') ile anlatılır.",
+    "expEN": "Temporary non-participation during 'this week' is expressed using the negative Present Continuous ('is not playing').",
+    "expUA": "Тимчасова неучасть у події протягом 'this week' (цього тижня) передається заперечним Present Continuous ('is not playing')."
+  },
+{
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yöntem Sorgulama (Present Continuous - How Wh-)",
+    "tr": "Yerel ustalar bugün tepedeki eski taş kulübeyi nasıl onarıyor?",
+    "ua": "Як місце́ві будіве́льники сього́дні ремонту́ють стару́ кам'яну́ хати́ну на па́горбі?",
+    "uaPron": "yak misTSEvi budiVELnıkı syoHODni remonTUyut staRU kamyaNU haTInu na PAhorbi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "How are local builders repairing the old stone cottage on the hill today?",
+        "pron": "hau aar LOUkıl BİLdırz riPEIRING di ould stoun KAtıc on dı hil tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How do local builders repair the old stone cottage on the hill today?",
+        "pron": "hau duu LOUkıl BİLdırz riPEIR di ould stoun KAtıc on dı hil tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu an devam eden bir onarım işini sorduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... repairing') kullanılır."
+      },
+      {
+        "en": "How do local builders repairing the old stone cottage on the hill today?",
+        "pron": "hau duu LOUkıl BİLdırz riPEIRING di ould stoun KAtıc on dı hil tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman sorularında '-ing' takılı fiillerle 'do' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How are local builders believing the old stone cottage on the hill today?",
+        "pron": "hau aar LOUkıl BİLdırz biLİİving di ould stoun KAtıc on dı hil tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('onarıyor' yerine 'inanıyor') hem de 'believe' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Why are local builders repairing the old stone cottage on the hill today?",
+        "pron": "vay aar LOUkıl BİLdırz riPEIRING di ould stoun KAtıc on dı hil tıDEY",
+        "tag": "Soru Kelimesi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Cümlede onarımın nedeni ('Why') değil, nasıl yapıldığı ('How') sorulmaktadır."
+      }
+    ],
+    "expTR": "Bugün devam eden bir işin yapılma biçimini sorarken çoğul öznelerle 'How + are + özne + V-ing?' ('How are local builders repairing...?') kalıbı kullanılır.",
+    "expEN": "Ask how an ongoing task today is being done with plural subjects using 'How + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати, як виконується поточна робота сьогодні, у множині вживається схема 'How + are + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Dönemsel Eğitim Sorusu (Present Continuous - Yes/No)",
+    "tr": "Ablan bu dönem kıyı üniversitesinde deniz biyolojisi mi okuyor?",
+    "ua": "Твоя́ ста́рша сестра́ вивча́є морську́ біоло́гію в прибере́жному університе́ті цьо́го семе́стру?",
+    "uaPron": "tvoYA STARşa sesTRA vıvÇAye morsKU bioLOhiyu v prıbeREJnomu universıTEti TSYOho seMEStru",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Does your older sister study marine biology at the coastal university this semester?",
+        "pron": "daz yor OULdır SİStır STAdi mıRİİN bayAlıci et dı KOUstıl yuunıVÖRsıti dis sıMEStır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this semester' (bu dönem) içinde bulunulan akademik süreci sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Is ... studying') kullanılır."
+      },
+      {
+        "en": "Does your older sister studying marine biology at the coastal university this semester?",
+        "pron": "daz yor OULdır SİStır STAdiing mıRİİN bayAlıci et dı KOUstıl yuunıVÖRsıti dis sıMEStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Does' değil 'Is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Is your older sister studying marine biology at the coastal university this semester?",
+        "pron": "iz yor OULdır SİStır STAdiing mıRİİN bayAlıci et dı KOUstıl yuunıVÖRsıti dis sıMEStır",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is your older sister knowing marine biology at the coastal university this semester?",
+        "pron": "iz yor OULdır SİStır NOUing mıRİİN bayAlıci et dı KOUstıl yuunıVÖRsıti dis sıMEStır",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('okuyor' yerine 'biliyor') hem de 'know' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Are your older sister studying marine biology at the coastal university this semester?",
+        "pron": "aar yor OULdır SİStır STAdiing mıRİİN bayAlıci et dı KOUstıl yuunıVÖRsıti dis sıMEStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your older sister' tekil özne ('she') olduğu için 'Are' yerine 'Is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'This semester' (bu dönem) gibi dönemsel eğitim süreçleri sorulurken tekil öznelerle 'Is + özne + V-ing?' ('Is your older sister studying...?') kalıbı kullanılır.",
+    "expEN": "When asking about academic studies during 'this semester', use 'Is + singular subject + V-ing?' ('Is your older sister studying...?').",
+    "expUA": "Для запитань про навчання протягом 'this semester' (цього семестру) в однині використовується схема 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Hava Koşulları ve Olumsuz Eylem (Present Continuous - Negative)",
+    "tr": "Bu şiddetli rüzgar sırasında feribotlar dar koydan karşıya geçmiyor.",
+    "ua": "Поро́ми не перетина́ють вузьку́ зато́ку під час цьо́го си́льного ві́тру.",
+    "uaPron": "poROmı ne peretıNAyut vuzKU zaTOku pid ças TSYOho SILnoho Vİtru",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The ferry boats do not cross the narrow bay during this strong wind.",
+        "pron": "dı FEri bouts duu nat kros dı NErou bey DYUring dis strong vind",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'during this strong wind' (bu şiddetli rüzgar sırasında) şu anki geçici hava koşulunu anlattığı için Şimdiki Zaman ('are not crossing') kullanılır."
+      },
+      {
+        "en": "The ferry boats not crossing the narrow bay during this strong wind.",
+        "pron": "dı FEri bouts nat KROsing dı NErou bey DYUring dis strong vind",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken çoğul özneden sonra 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The ferry boats are not needing the narrow bay during this strong wind.",
+        "pron": "dı FEri bouts aar nat Nİİding dı NErou bey DYUring dis strong vind",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('karşıya geçmiyor' yerine 'ihtiyaç duymuyor') hem de 'need' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "The ferry boats are not cross the narrow bay during this strong wind.",
+        "pron": "dı FEri bouts aar nat kros dı NErou bey DYUring dis strong vind",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are not' yardımcı fiilinden sonra ana fiil yalın kalmaz, '-ing' takısı almalıdır (crossing)."
+      },
+      {
+        "en": "The ferry boats are not crossing the narrow bay during this strong wind.",
+        "pron": "dı FEri bouts aar nat KROsing dı NErou bey DYUring dis strong vind",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Olumsuz hava şartları nedeniyle o anda durdurulan seferler ve eylemler Present Continuous olumsuz yapı ('are not crossing') ile ifade edilir.",
+    "expEN": "Actions temporarily halted due to current weather conditions use the negative Present Continuous ('are not crossing').",
+    "expUA": "Дії, тимчасово зупинені через поточну погоду, виражаються заперечною формою Present Continuous ('are not crossing')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Günlük Özel Satış (Present Continuous - Affirmative)",
+    "tr": "En sevdiğimiz mahalle fırını bugün dükkanın önünde sıcak elmalı turtalar satıyor.",
+    "ua": "На́ша улю́блена сусі́дська пека́рня продає́ те́плі я́блучні пироги́ пе́ред крамни́цею сього́дні.",
+    "uaPron": "NAşa uLYUblena suSİDska peKARnya prodaYE TEpli YABluçni pıroHI PEred kramNItseyu syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Our favorite neighborhood bakery sells warm apple pies outside the shop today.",
+        "pron": "aur FEYvrıt NEYbırhud BEYkıri selz voorm Epıl payz autSAYD dı şap tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir açık hava tezgahını bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is selling') kullanılır."
+      },
+      {
+        "en": "Our favorite neighborhood bakery is selling warm apple pies outside the shop today.",
+        "pron": "aur FEYvrıt NEYbırhud BEYkıri iz SEling voorm Epıl payz autSAYD dı şap tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our favorite neighborhood bakery selling warm apple pies outside the shop today.",
+        "pron": "aur FEYvrıt NEYbırhud BEYkıri SEling voorm Epıl payz autSAYD dı şap tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda tekil özneden sonra 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Our favorite neighborhood bakery is wanting warm apple pies outside the shop today.",
+        "pron": "aur FEYvrıt NEYbırhud BEYkıri iz VONting voorm Epıl payz autSAYD dı şap tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('satıyor' yerine 'istiyor') hem de 'want' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Our favorite neighborhood bakery are selling warm apple pies outside the shop today.",
+        "pron": "aur FEYvrıt NEYbırhud BEYkıri aar SEling voorm Epıl payz autSAYD dı şap tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our favorite neighborhood bakery' tekil özne ('it') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'Today' (bugün) gerçekleşen geçici satış ve etkinlikler tekil öznelerle Present Continuous ('is selling') kullanılarak anlatılır.",
+    "expEN": "Temporary sales or events happening 'today' are described with singular subjects using the Present Continuous ('is selling').",
+    "expUA": "Тимчасові продажі чи події, що відбуваються 'today' (сьогодні), описуються в однині через Present Continuous ('is selling')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Sabah Aktivitesi ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Genç sporcular bu sabah kahvaltıdan önce göl parkurunun etrafında koşmuyor mu?",
+    "ua": "Хіба́ молоді́ спортсме́ни не бі́гають навко́ло озе́рної дорі́жки пе́ред сніда́нком сього́дні вра́нці?",
+    "uaPron": "hiBA moloDİ sportSMEnı ne Bİhayut navKOlo oZERnoyi doRİJkı PEred sniDANkom syoHODni VRANtsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't the young athletes run around the lake track before breakfast this morning?",
+        "pron": "dount dı yang EΘliits ran ıRAUND dı leyk trek biFOOR BREKfıst dis MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this morning' (bu sabah) şu anki antrenman durumunu sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Aren't ... running') kullanılır."
+      },
+      {
+        "en": "Isn't the young athletes running around the lake track before breakfast this morning?",
+        "pron": "İZınt dı yang EΘliits RAning ıRAUND dı leyk trek biFOOR BREKfıst dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the young athletes' çoğul özne ('they') olduğu için olumsuz soruda 'Isn't' yerine 'Aren't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are the young athletes running around the lake track before breakfast this morning?",
+        "pron": "aar dı yang EΘliits RAning ıRAUND dı leyk trek biFOOR BREKfıst dis MOORning",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-muyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Aren't the young athletes running around the lake track before breakfast this morning?",
+        "pron": "aarnt dı yang EΘliits RAning ıRAUND dı leyk trek biFOOR BREKfıst dis MOORning",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't the young athletes run around the lake track before breakfast this morning?",
+        "pron": "aarnt dı yang EΘliits ran ıRAUND dı leyk trek biFOOR BREKfıst dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Aren't' yardımcı fiilinden sonra ana fiil yalın kalmaz, '-ing' takısı almalıdır (running)."
+      }
+    ],
+    "expTR": "Çoğul öznelerle 'this morning' (bu sabah) devam eden bir eylemle ilgili şaşkınlık bildiren olumsuz sorular 'Aren't + özne + V-ing?' ('Aren't the young athletes running...?') kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with plural subjects use 'Aren't + subject + V-ing?' ('Aren't the young athletes running...?').",
+    "expUA": "Заперечні питання в Present Continuous для множини будуються за схемою 'Aren't + підмет + V-ing?'."
+  },
+{
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Atölye Çalışması (Present Continuous - Affirmative)",
+    "tr": "Genç bir çömlekçi bugün güneşli atölyesinde renkli seramik kaseler boyuyor.",
+    "ua": "Молода́ гонча́рка розмальо́вує барви́сті керамі́чні ми́ски у свої́й со́нячній майсте́рні сього́дні.",
+    "uaPron": "moloDA honÇARka rozmalYOvuye barVISti keraMİÇni MISkı u svoYİY SOnyaçniy maySTERni syoHODni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "A young potter paints colorful ceramic bowls in her sunny studio today.",
+        "pron": "ı yang PAtır peynts KAlırfıl sıREmik boulz in hör SAni STUUdiou tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu an devam eden geçici bir çalışmayı bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is painting') kullanılır."
+      },
+      {
+        "en": "A young potter painting colorful ceramic bowls in her sunny studio today.",
+        "pron": "ı yang PAtır PEYNting KAlırfıl sıREmik boulz in hör SAni STUUdiou tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'A young potter' tekil öznesinden sonra 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "A young potter is painting colorful ceramic bowls in her sunny studio today.",
+        "pron": "ı yang PAtır iz PEYNting KAlırfıl sıREmik boulz in hör SAni STUUdiou tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "A young potter is wanting colorful ceramic bowls in her sunny studio today.",
+        "pron": "ı yang PAtır iz VONting KAlırfıl sıREmik boulz in hör SAni STUUdiou tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('boyuyor' yerine 'istiyor') hem de 'want' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "A young potter are painting colorful ceramic bowls in her sunny studio today.",
+        "pron": "ı yang PAtır aar PEYNting KAlırfıl sıREmik boulz in hör SAni STUUdiou tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'A young potter' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'Today' (bugün) devam eden bireysel el sanatları ve işler tekil öznelerle Present Continuous ('is painting') kullanılarak anlatılır.",
+    "expEN": "Ongoing studio work happening 'today' with singular subjects is expressed with the Present Continuous ('is painting').",
+    "expUA": "Поточна робота в майстерні, що триває 'today' (сьогодні), описується в однині через Present Continuous ('is painting')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Hava Durumu ve Olumsuz Eylem (Present Continuous - Negative)",
+    "tr": "Şiddetli yağmur sırasında turistler dik sahil yolu boyunca bisiklet sürmüyor.",
+    "ua": "Тури́сти не ї́здять на велосипе́дах уздо́вж круто́ї прибере́жної доро́ги під час си́льного дощу́.",
+    "uaPron": "tuRIStı ne YİZdyat na velosıPEdah uzDOVJ kruTOyi prıbeREJnoyi doROhı pid ças SILnoho doşÇU",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Tourists do not ride bicycles along the steep coastal road during heavy rain.",
+        "pron": "TUUrısts duu nat rayd BAYsıkılz ıLONG dı stiip KOUstıl roud DYUring HEvi reyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'during heavy rain' (şiddetli yağmur sırasında) şu anki geçici hava durumunu anlattığı için Şimdiki Zaman ('are not riding') kullanılır."
+      },
+      {
+        "en": "Tourists not riding bicycles along the steep coastal road during heavy rain.",
+        "pron": "TUUrısts nat RAYding BAYsıkılz ıLONG dı stiip KOUstıl roud DYUring HEvi reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken çoğul özneden sonra 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Tourists are not knowing bicycles along the steep coastal road during heavy rain.",
+        "pron": "TUUrısts aar nat NOUing BAYsıkılz ıLONG dı stiip KOUstıl roud DYUring HEvi reyn",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('bisiklet sürmüyor' yerine 'bilmiyor') hem de 'know' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Tourists are not ride bicycles along the steep coastal road during heavy rain.",
+        "pron": "TUUrısts aar nat rayd BAYsıkılz ıLONG dı stiip KOUstıl roud DYUring HEvi reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are not' yardımcı fiilinden sonra ana fiil yalın kalmaz, '-ing' takısı almalıdır (riding)."
+      },
+      {
+        "en": "Tourists are not riding bicycles along the steep coastal road during heavy rain.",
+        "pron": "TUUrısts aar nat RAYding BAYsıkılz ıLONG dı stiip KOUstıl roud DYUring HEvi reyn",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Yağmur gibi anlık hava şartları nedeniyle yapılmayan açık hava eylemleri Present Continuous olumsuz yapı ('are not riding') ile ifade edilir.",
+    "expEN": "Outdoor activities temporarily paused during current rain are expressed with the negative Present Continuous ('are not riding').",
+    "expUA": "Дії на свіжому повітрі, тимчасово припинені через поточний дощ, передаються заперечним Present Continuous ('are not riding')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Anlık Onarım Sorusu (Present Continuous - Yes/No)",
+    "tr": "Amcan şu anda evinin arkasındaki kırık ahşap çiti mi tamir ediyor?",
+    "ua": "Твій дя́дько за́раз ла́годить злама́ний дерев'я́ний парка́н за свої́м буди́нком?",
+    "uaPron": "tviy DYADko ZAraz LAhodıt zlaMAnıy derevYAnıy parKAN za svoYİM buDINkom",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Is your uncle fixing the broken wooden fence behind his house right now?",
+        "pron": "iz yor ANkıl FİKSing dı BROUkın VUdın fens biHAYND hiz haus rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your uncle fix the broken wooden fence behind his house right now?",
+        "pron": "daz yor ANkıl fiks dı BROUkın VUdın fens biHAYND hiz haus rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anında süren bir onarımı sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Is ... fixing') kullanılır."
+      },
+      {
+        "en": "Does your uncle fixing the broken wooden fence behind his house right now?",
+        "pron": "daz yor ANkıl FİKSing dı BROUkın VUdın fens biHAYND hiz haus rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Does' değil 'Is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Is your uncle needing the broken wooden fence behind his house right now?",
+        "pron": "iz yor ANkıl Nİİding dı BROUkın VUdın fens biHAYND hiz haus rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('tamir ediyor' yerine 'ihtiyaç duyuyor') hem de 'need' bir durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Are your uncle fixing the broken wooden fence behind his house right now?",
+        "pron": "aar yor ANkıl FİKSing dı BROUkın VUdın fens biHAYND hiz haus rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your uncle' tekil özne ('he') olduğu için 'Are' yerine 'Is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'Right now' (şu anda) devam eden bir ev veya bahçe işini sorarken tekil öznelerle 'Is + özne + V-ing?' ('Is your uncle fixing...?') kalıbı kullanılır.",
+    "expEN": "When asking about an action happening 'right now' with a singular subject, use 'Is + subject + V-ing?' ('Is your uncle fixing...?').",
+    "expUA": "Для запитань про дію, що відбувається 'right now' (зараз), в однині вживається схема 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Seçim Sorgulama (Present Continuous - Which Wh-)",
+    "tr": "Yürüyüşçüler bu öğleden sonra şelaleye doğru hangi sakin dağ patikasını takip ediyor?",
+    "ua": "Яко́ю ти́хою гірсько́ю сте́жкою туристи́ йдуть до водоспа́ду сього́дні пі́сля обі́ду?",
+    "uaPron": "yaKOyu TIhoyu hirsKOyu STEJkoyu tuRIStı ydut do vodosPAdu syoHODni PİSlya oBİdu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Which quiet mountain trail do the hikers follow toward the waterfall this afternoon?",
+        "pron": "viç KVAYıt MAUNtın treyl duu dı HAYkırz FAlou toord dı VOtırfool dis eftırNUUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this afternoon' (bu öğleden sonra) şu an devam eden yürüyüş rotasını sorduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... following') kullanılır."
+      },
+      {
+        "en": "Which quiet mountain trail are the hikers following toward the waterfall this afternoon?",
+        "pron": "viç KVAYıt MAUNtın treyl aar dı HAYkırz FAlouing toord dı VOtırfool dis eftırNUUN",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Which quiet mountain trail do the hikers following toward the waterfall this afternoon?",
+        "pron": "viç KVAYıt MAUNtın treyl duu dı HAYkırz FAlouing toord dı VOtırfool dis eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman sorularında '-ing' takılı fiillerle 'do' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Which quiet mountain trail the hikers are following toward the waterfall this afternoon?",
+        "pron": "viç KVAYıt MAUNtın treyl dı HAYkırz aar FAlouing toord dı VOtırfool dis eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'are' yardımcı fiili özneden ('the hikers') önce yer almalıdır."
+      },
+      {
+        "en": "Which quiet mountain trail are the hikers believing toward the waterfall this afternoon?",
+        "pron": "viç KVAYıt MAUNtın treyl aar dı HAYkırz biLİİving toord dı VOtırfool dis eftırNUUN",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('takip ediyor' yerine 'inanıyor') hem de 'believe' bir durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "'This afternoon' (bu öğleden sonra) devam eden bir hareketin yönünü veya seçimini sorarken çoğul öznelerle 'Which + isim + are + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask which option is being followed 'this afternoon' with plural subjects using 'Which + noun + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про вибір маршруту 'this afternoon' (сьогодні після обіду) у множині, вживається схема 'Which + іменник + are + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Yerel çiçekçi bugün düğün salonu için taze beyaz zambaklar düzenlemiyor mu?",
+    "ua": "Хіба́ місце́вий флори́ст не скла́дає сві́жі бі́лі лі́лії для весі́льної за́ли сього́дні?",
+    "uaPron": "hiBA misTSEvıy floRIST ne sklaDAye SVİji Bİli Lİliyi dlya veSİLnoyi ZAly syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Doesn't the local florist arrange fresh white lilies for the wedding hall today?",
+        "pron": "DAzınt dı LOUkıl FLOOrıst ıREYNC freş vayt Lİliz for dı VEding hool tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) özel bir etkinlik hazırlığını sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Isn't ... arranging') kullanılır."
+      },
+      {
+        "en": "Aren't the local florist arranging fresh white lilies for the wedding hall today?",
+        "pron": "aarnt dı LOUkıl FLOOrıst ıREYNCing freş vayt Lİliz for dı VEding hool tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the local florist' tekil özne ('he/she') olduğu için olumsuz soruda 'Aren't' yerine 'Isn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Is the local florist arranging fresh white lilies for the wedding hall today?",
+        "pron": "iz dı LOUkıl FLOOrıst ıREYNCing freş vayt Lİliz for dı VEding hool tıDEY",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Isn't the local florist arranging fresh white lilies for the wedding hall today?",
+        "pron": "İZınt dı LOUkıl FLOOrıst ıREYNCing freş vayt Lİliz for dı VEding hool tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't the local florist arrange fresh white lilies for the wedding hall today?",
+        "pron": "İZınt dı LOUkıl FLOOrıst ıREYNC freş vayt Lİliz for dı VEding hool tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Isn't' yardımcı fiilinden sonra ana fiil yalın kalmaz, '-ing' takısı almalıdır (arranging)."
+      }
+    ],
+    "expTR": "Tekil öznelerle 'today' (bugün) devam eden bir hazırlık hakkında şaşkınlık veya teyit bildiren olumsuz sorular 'Isn't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions expressing surprise about an activity 'today' use 'Isn't + singular subject + V-ing?'.",
+    "expUA": "Заперечні питання в Present Continuous для однини щодо підготовки 'today' (сьогодні) будуються за схемою 'Isn't + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Uğraş (Present Continuous - Affirmative)",
+    "tr": "Kuzenim bugün gölün yakınında ahşap teknesini boyuyor.",
+    "ua": "Мій двою́рідний брат фа́рбує свій дерев'я́ний чо́вен бі́ля о́зера сього́дні.",
+    "uaPron": "miy dvoYUrıdnıy brat FARbuye sviy derevYAnıy ÇOven Bİlya Ozera syoHODni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My cousin is painting his wooden boat near the lake today.",
+        "pron": "may KAzın iz PEYNting hiz VUdın bout niır dı leyk tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousin paints his wooden boat near the lake today.",
+        "pron": "may KAzın peynts hiz VUdın bout niır dı leyk tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) devam eden geçici bir işi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is painting') kullanılır."
+      },
+      {
+        "en": "My cousin painting his wooden boat near the lake today.",
+        "pron": "may KAzın PEYNting hiz VUdın bout niır dı leyk tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'My cousin' tekil öznesinden sonra 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My cousin is wanting his wooden boat near the lake today.",
+        "pron": "may KAzın iz VONting hiz VUdın bout niır dı leyk tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('boyuyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My cousin are painting his wooden boat near the lake today.",
+        "pron": "may KAzın aar PEYNting hiz VUdın bout niır dı leyk tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'Today' (bugün) devam eden tekil eylemler için Present Continuous ('is painting') yapısı kullanılır.",
+    "expEN": "Use the Present Continuous ('is painting') for singular actions happening 'today'.",
+    "expUA": "Для дій в однині, що тривають 'today' (сьогодні), вживається Present Continuous ('is painting')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Ara Verme (Present Continuous - Negative)",
+    "tr": "Bu hafta o fırından tatlı pastalar satın almıyoruz.",
+    "ua": "Ми не купу́ємо соло́дкі ті́стечка в тій пека́рні цьо́го ти́жня.",
+    "uaPron": "mı ne kuPUyemo soLODki TİSteçka v tiy peKARni TSYOho TIJnya",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "We do not buy sweet cakes from that bakery this week.",
+        "pron": "vii duu nat bay sviit keyks fram det BEYkıri dis viik",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this week' (bu hafta) geçici bir süreci anlattığı için Geniş Zaman yerine Şimdiki Zaman ('are not buying') kullanılır."
+      },
+      {
+        "en": "We not buying sweet cakes from that bakery this week.",
+        "pron": "vii nat BAYing sviit keyks fram det BEYkıri dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken 'We' öznesinden sonra 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "We are not buying sweet cakes from that bakery this week.",
+        "pron": "vii aar nat BAYing sviit keyks fram det BEYkıri dis viik",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We are not needing sweet cakes from that bakery this week.",
+        "pron": "vii aar nat Nİİding sviit keyks fram det BEYkıri dis viik",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('satın almıyoruz' yerine 'ihtiyaç duymuyoruz') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "We are not buy sweet cakes from that bakery this week.",
+        "pron": "vii aar nat bay sviit keyks fram det BEYkıri dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'are not' yardımcı fiilinden sonra ana fiil yalın kalmaz, '-ing' takısı almalıdır (buying)."
+      }
+    ],
+    "expTR": "'This week' (bu hafta) gibi geçici dönemlerde ara verilen alışkanlıklar Present Continuous olumsuz yapı ('are not buying') ile ifade edilir.",
+    "expEN": "Temporary breaks in habits during 'this week' use the negative Present Continuous ('are not buying').",
+    "expUA": "Тимчасова відмова від покупок протягом 'this week' (цього тижня) передається заперечним Present Continuous ('are not buying')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Üretim Sorusu (Present Continuous - Yes/No)",
+    "tr": "Yerel fırıncılar bugün pazar için taze ekmek mi yapıyor?",
+    "ua": "Місце́ві пекарі́ печу́ть сві́жий хліб для ри́нку сього́дні?",
+    "uaPron": "misTSEvi pekaRİ peÇUT SVİjıy hlib dlya RINku syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Do the local bakers make fresh bread for the market today?",
+        "pron": "duu dı LOUkıl BEYkırz meyk freş bred for dı MAARkıt tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu an devam eden bir hazırlığı sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Are ... making') kullanılır."
+      },
+      {
+        "en": "Do the local bakers making fresh bread for the market today?",
+        "pron": "duu dı LOUkıl BEYkırz MEYking freş bred for dı MAARkıt tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman sorularında '-ing' takılı fiillerle 'Do' değil 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are the local bakers knowing fresh bread for the market today?",
+        "pron": "aar dı LOUkıl BEYkırz NOUing freş bred for dı MAARkıt tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yapıyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Is the local bakers making fresh bread for the market today?",
+        "pron": "iz dı LOUkıl BEYkırz MEYking freş bred for dı MAARkıt tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the local bakers' çoğul özne ('they') olduğu için 'Is' yerine 'Are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are the local bakers making fresh bread for the market today?",
+        "pron": "aar dı LOUkıl BEYkırz MEYking freş bred for dı MAARkıt tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Today' (bugün) devam eden eylemler çoğul öznelerle 'Are + özne + V-ing?' ('Are the local bakers making...?') kalıbıyla sorulur.",
+    "expEN": "Ask about ongoing actions 'today' with plural subjects using 'Are + subject + V-ing?' ('Are the local bakers making...?').",
+    "expUA": "Для запитань про дії, що тривають 'today' (сьогодні), у множині вживається схема 'Are + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yer Sorgulama (Present Continuous - Where Wh-)",
+    "tr": "Arkadaşların bugün parkta bisikletlerini nerede sürüyor?",
+    "ua": "Де твої́ дру́зі ката́ються на велосипе́дах у па́рку сього́дні?",
+    "uaPron": "de tvoYİ DRUzi kaTAyutsya na velosıPEdah u PARku syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where do your friends ride their bikes in the park today?",
+        "pron": "veer duu yor frendz rayd deır bayks in dı paark tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu an devam eden eylemin yerini sorduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... riding') kullanılır."
+      },
+      {
+        "en": "Where are your friends riding their bikes in the park today?",
+        "pron": "veer aar yor frendz RAYding deır bayks in dı paark tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do your friends riding their bikes in the park today?",
+        "pron": "veer duu yor frendz RAYding deır bayks in dı paark tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman sorularında '-ing' takılı fiillerle 'do' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where are your friends believing their bikes in the park today?",
+        "pron": "veer aar yor frendz biLİİving deır bayks in dı paark tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('sürüyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where your friends are riding their bikes in the park today?",
+        "pron": "veer yor frendz aar RAYding deır bayks in dı paark tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'are' yardımcı fiili 'your friends' öznesinden önce gelmelidir."
+      }
+    ],
+    "expTR": "'Today' (bugün) devam eden bir eylemin yerini sorarken çoğul öznelerle 'Where + are + özne + V-ing?' ('Where are your friends riding...?') kullanılır.",
+    "expEN": "Ask about the location of an ongoing action 'today' with plural subjects using 'Where + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про місце дії, що триває 'today' (сьогодні), у множині вживається схема 'Where + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Kız kardeşin bu sabah okula sıcak ceketini giymiyor mu?",
+    "ua": "Хіба́ твоя́ сестра́ не вдяга́є свою́ те́плу ку́ртку до шко́ли сього́дні вра́нці?",
+    "uaPron": "hiBA tvoYA sesTRA ne vdyaHAye svoYU TEplu KURtku do ŞKOly syoHODni VRANtsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Doesn't your sister wear her warm jacket to school this morning?",
+        "pron": "DAzınt yor SİStır veır hör voorm CEkıt tu skuul dis MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this morning' (bu sabah) şu anki giyim tercihini sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Isn't ... wearing') kullanılır."
+      },
+      {
+        "en": "Aren't your sister wearing her warm jacket to school this morning?",
+        "pron": "aarnt yor SİStır VEIring hör voorm CEkıt tu skuul dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için olumsuz soruda 'Aren't' yerine 'Isn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Is your sister wearing her warm jacket to school this morning?",
+        "pron": "iz yor SİStır VEIring hör voorm CEkıt tu skuul dis MOORning",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Isn't your sister wearing her warm jacket to school this morning?",
+        "pron": "İZınt yor SİStır VEIring hör voorm CEkıt tu skuul dis MOORning",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't your sister wear her warm jacket to school this morning?",
+        "pron": "İZınt yor SİStır veır hör voorm CEkıt tu skuul dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Isn't' yardımcı fiilinden sonra ana fiil yalın kalmaz, '-ing' takısı almalıdır (wearing)."
+      }
+    ],
+    "expTR": "Tekil öznelerle 'this morning' (bu sabah) devam eden bir durumla ilgili şaşkınlık bildiren olumsuz sorular 'Isn't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with singular subjects use 'Isn't + subject + V-ing?' ('Isn't your sister wearing...?').",
+    "expUA": "Заперечні питання в Present Continuous для однини будуються за схемою 'Isn't + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
+    "tr": "Teyzen bugün akşam yemeği için hangi sıcak çorbayı pişiriyor?",
+    "ua": "Яки́й те́плий суп твоя́ ті́тка готу́є на вече́рю сього́дні?",
+    "uaPron": "yaKIY TEplıy sup tvoYA TİTka hoTUye na veÇEryu syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What warm soup does your aunt cook for dinner today?",
+        "pron": "vat voorm suup daz yor ent kuk for Dİnır tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu an devam eden bir yemek hazırlığını sorduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... cooking') kullanılır."
+      },
+      {
+        "en": "What warm soup is your aunt cooking for dinner today?",
+        "pron": "vat voorm suup iz yor ent KUking for Dİnır tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What warm soup does your aunt cooking for dinner today?",
+        "pron": "vat voorm suup daz yor ent KUking for Dİnır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'does' değil 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What warm soup is your aunt wanting for dinner today?",
+        "pron": "vat voorm suup iz yor ent VONting for Dİnır tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('pişiriyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "What warm soup your aunt is cooking for dinner today?",
+        "pron": "vat voorm suup yor ent iz KUking for Dİnır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your aunt') önce gelmelidir."
+      }
+    ],
+    "expTR": "'Today' (bugün) devam eden bir hazırlığın nesnesini sorarken tekil öznelerle 'What + isim + is + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask about the object of an ongoing preparation 'today' with singular subjects using 'What + noun + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про об'єкт приготування 'today' (сьогодні), в однині вживається схема 'What + іменник + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
+    "tr": "Yaşlı adamın işlek caddeden karşıya geçmesine kim yardım ediyor?",
+    "ua": "Хто допомага́є лі́тньому чолові́кові перейти́ жва́ву ву́лицю?",
+    "uaPron": "hto dopomaHAye LİTnyomu çoloVİkovi pereyTI JVAva VUlıtsyu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Who helps the old man cross the busy street?",
+        "pron": "huu helps di ould men kros dı Bİzi striit",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Konuşma anında gerçekleşen bir yardım eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Who is helping') kullanılır."
+      },
+      {
+        "en": "Who helping the old man cross the busy street?",
+        "pron": "huu HELping di ould men kros dı Bİzi striit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman özne sorularında 'Who' kelimesinden sonra 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Who is knowing the old man cross the busy street?",
+        "pron": "huu iz NOUing di ould men kros dı Bİzi striit",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yardım ediyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Who is helping the old man cross the busy street?",
+        "pron": "huu iz HELping di ould men kros dı Bİzi striit",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who does helping the old man cross the busy street?",
+        "pron": "huu daz HELping di ould men kros dı Bİzi striit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'does' değil 'is' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "Şu anda bir eylemi kimin yaptığını sorarken özne sorusu 'Who + is + V-ing?' ('Who is helping...?') kalıbıyla kurulur.",
+    "expEN": "Ask who is performing an action right now using the subject question structure 'Who + is + V-ing?' ('Who is helping...?').",
+    "expUA": "Щоб запитати, хто виконує дію зараз, використовується схема питання до підмета 'Who + is + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Anlık Eylem (Present Continuous - Affirmative)",
+    "tr": "Amcam şu anda kirli mavi kamyonetini yıkıyor.",
+    "ua": "Мій дя́дько за́раз ми́є свою́ брудну́ си́ню вантажі́вку.",
+    "uaPron": "miy DYADko ZAraz MIye svoYU brudNU Sİnyu vantaJİVku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My uncle is washing his dirty blue truck right now.",
+        "pron": "may ANkıl iz VAşing hiz DÖRti bluu trak rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My uncle washes his dirty blue truck right now.",
+        "pron": "may ANkıl VAşız hiz DÖRti bluu trak rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anında süren bir eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is washing') kullanılır."
+      },
+      {
+        "en": "My uncle washing his dirty blue truck right now.",
+        "pron": "may ANkıl VAşing hiz DÖRti bluu trak rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'My uncle' tekil öznesinden sonra 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My uncle is needing his dirty blue truck right now.",
+        "pron": "may ANkıl iz Nİİding hiz DÖRti bluu trak rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yıkıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My uncle are washing his dirty blue truck right now.",
+        "pron": "may ANkıl aar VAşing hiz DÖRti bluu trak rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My uncle' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'Right now' (şu anda) gerçekleşen eylemler tekil öznelerle Present Continuous ('is washing') kullanılarak anlatılır.",
+    "expEN": "Actions happening 'right now' with singular subjects are expressed using the Present Continuous ('is washing').",
+    "expUA": "Дії, що відбуваються 'right now' (зараз), в однині виражаються через Present Continuous ('is washing')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Küçük çocuklar derin havuzun yakınında oyun oynamıyor.",
+    "ua": "Мале́нькі ді́ти не гра́ються бі́ля глибо́кого басе́йну.",
+    "uaPron": "maLENki Dİtı ne HRAyutsya Bİlya hlıBOkoho baSEYnu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The small children do not play near the deep pool.",
+        "pron": "dı smool ÇİLdrın duu nat pley niır dı diip puul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu an devam eden olumsuz bir durum bildirildiği için genel alışkanlık anlatan Geniş Zaman yerine Şimdiki Zaman ('are not playing') kullanılır."
+      },
+      {
+        "en": "The small children not playing near the deep pool.",
+        "pron": "dı smool ÇİLdrın nat PLEYing niır dı diip puul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken çoğul özneden sonra 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The small children are not believing near the deep pool.",
+        "pron": "dı smool ÇİLdrın aar nat biLİİving niır dı diip puul",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('oynamıyor' yerine 'inanmıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "The small children is not playing near the deep pool.",
+        "pron": "dı smool ÇİLdrın iz nat PLEYing niır dı diip puul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The small children' çoğul özne ('they') olduğu için 'is not' yerine 'are not' kullanılmalıdır."
+      },
+      {
+        "en": "The small children are not playing near the deep pool.",
+        "pron": "dı smool ÇİLdrın aar nat PLEYing niır dı diip puul",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Şu anda gerçekleşmeyen eylemler çoğul öznelerle Present Continuous olumsuz yapı ('are not playing') kullanılarak anlatılır.",
+    "expEN": "Actions not happening right now with plural subjects use the negative Present Continuous ('are not playing').",
+    "expUA": "Дії, які не відбуваються зараз, у множині виражаються заперечним Present Continuous ('are not playing')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Günlük Gezi Sorusu (Present Continuous - Yes/No)",
+    "tr": "Kuzenlerin bugün seninle kasaba müzesini mi ziyaret ediyor?",
+    "ua": "Твої́ двою́рідні брати́ відві́дують міськи́й музе́й з тобо́ю сього́дні?",
+    "uaPron": "tvoYİ dvoYUrıdni braTI vidVİduyut misKIY muZEY z toBOyu syoHODni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Do your cousins visit the town museum with you today?",
+        "pron": "duu yor KAzınz Vİzit dı taun myuuZİım vid yuu tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir geziyi sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Are ... visiting') kullanılır."
+      },
+      {
+        "en": "Do your cousins visiting the town museum with you today?",
+        "pron": "duu yor KAzınz Vİziting dı taun myuuZİım vid yuu tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman sorularında '-ing' takılı fiillerle 'Do' değil 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are your cousins visiting the town museum with you today?",
+        "pron": "aar yor KAzınz Vİziting dı taun myuuZİım vid yuu tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are your cousins wanting the town museum with you today?",
+        "pron": "aar yor KAzınz VONting dı taun myuuZİım vid yuu tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('ziyaret ediyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Is your cousins visiting the town museum with you today?",
+        "pron": "iz yor KAzınz Vİziting dı taun myuuZİım vid yuu tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousins' çoğul özne ('they') olduğu için 'Is' yerine 'Are' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'Today' (bugün) devam eden etkinlikler çoğul öznelerle 'Are + özne + V-ing?' ('Are your cousins visiting...?') kalıbıyla sorulur.",
+    "expEN": "Ask about activities happening 'today' with plural subjects using 'Are + subject + V-ing?' ('Are your cousins visiting...?').",
+    "expUA": "Для запитань про дії, що тривають 'today' (сьогодні), у множині вживається схема 'Are + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Anlık Hazırlık (Present Continuous - Affirmative)",
+    "tr": "Ağabeyim şu anda küçük kırmızı çantasını hazırlıyor.",
+    "ua": "Мій ста́рший брат за́раз паку́є свою́ мале́ньку черво́ну су́мку.",
+    "uaPron": "miy STARşıy brat ZAraz paKUye svoYU maLENku çerVOnu SUMku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My older brother packs his small red bag right now.",
+        "pron": "may OULdır BRAdır peks hiz smool red beg rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anında devam eden bir eylemi bildirdiği için Geniş Zaman yerine Şimdiki Zaman ('is packing') kullanılır."
+      },
+      {
+        "en": "My older brother is packing his small red bag right now.",
+        "pron": "may OULdır BRAdır iz PEking hiz smool red beg rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My older brother packing his small red bag right now.",
+        "pron": "may OULdır BRAdır PEking hiz smool red beg rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'My older brother' tekil öznesinden sonra 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My older brother is needing his small red bag right now.",
+        "pron": "may OULdır BRAdır iz Nİİding hiz smool red beg rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('hazırlıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My older brother are packing his small red bag right now.",
+        "pron": "may OULdır BRAdır aar PEking hiz smool red beg rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My older brother' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'Right now' (şu anda) konuşma anında süren eylemler tekil öznelerle Present Continuous ('is packing') kullanılarak anlatılır.",
+    "expEN": "Actions happening 'right now' with singular subjects are expressed using the Present Continuous ('is packing').",
+    "expUA": "Дії, що тривають 'right now' (зараз), в однині виражаються за допомогою Present Continuous ('is packing')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Hava Koşulları ve Olumsuz Eylem (Present Continuous - Negative)",
+    "tr": "Yerel çiftçiler yağmurda yeşil elmaları toplamıyor.",
+    "ua": "Місце́ві фе́рмери не збира́ють зеле́ні я́блука під доще́м.",
+    "uaPron": "misTSEvi FERmerı ne zbıRAyut zeLEni YABluka pid doşÇEM",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "The local farmers do not pick green apples in the rain.",
+        "pron": "dı LOUkıl FAARmırz duu nat pik griin Epılz in dı reyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anki yağmurlu hava nedeniyle ara verilen geçici bir iş anlatıldığı için Geniş Zaman yerine Şimdiki Zaman ('are not picking') kullanılır."
+      },
+      {
+        "en": "The local farmers not picking green apples in the rain.",
+        "pron": "dı LOUkıl FAARmırz nat Pİking griin Epılz in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken çoğul özneden sonra 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The local farmers are not wanting green apples in the rain.",
+        "pron": "dı LOUkıl FAARmırz aar nat VONting griin Epılz in dı reyn",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('toplamıyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "The local farmers are not picking green apples in the rain.",
+        "pron": "dı LOUkıl FAARmırz aar nat Pİking griin Epılz in dı reyn",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The local farmers is not picking green apples in the rain.",
+        "pron": "dı LOUkıl FAARmırz iz nat Pİking griin Epılz in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The local farmers' çoğul özne ('they') olduğu için 'is not' yerine 'are not' kullanılmalıdır."
+      }
+    ],
+    "expTR": "Yağmur gibi o anki hava koşulları yüzünden durdurulan işler çoğul öznelerle Present Continuous olumsuz yapı ('are not picking') ile ifade edilir.",
+    "expEN": "Tasks paused during current rain with plural subjects use the negative Present Continuous ('are not picking').",
+    "expUA": "Роботи, тимчасово припинені через дощ, у множині виражаються заперечним Present Continuous ('are not picking')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Alışkanlık Sorusu (Present Continuous - Yes/No)",
+    "tr": "Komşun bugün verandada sabah gazetesini mi okuyor?",
+    "ua": "Твій сусі́д чита́є ра́нкову газе́ту на вера́нді сього́дні?",
+    "uaPron": "tviy suSİD çıTAye RANkovu haZEtu na veRANdi syoHODni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Is your neighbor reading the morning paper on the porch today?",
+        "pron": "iz yor NEYbır Rİİding dı MOORning PEYpır on dı poorç tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your neighbor read the morning paper on the porch today?",
+        "pron": "daz yor NEYbır riid dı MOORning PEYpır on dı poorç tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu an devam eden bir eylemi sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Is ... reading') kullanılır."
+      },
+      {
+        "en": "Does your neighbor reading the morning paper on the porch today?",
+        "pron": "daz yor NEYbır Rİİding dı MOORning PEYpır on dı poorç tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Does' değil 'Is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Is your neighbor knowing the morning paper on the porch today?",
+        "pron": "iz yor NEYbır NOUing dı MOORning PEYpır on dı poorç tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('okuyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Are your neighbor reading the morning paper on the porch today?",
+        "pron": "aar yor NEYbır Rİİding dı MOORning PEYpır on dı poorç tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your neighbor' tekil özne ('he/she') olduğu için 'Are' yerine 'Is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'Today' (bugün) devam eden bireysel eylemler tekil öznelerle 'Is + özne + V-ing?' ('Is your neighbor reading...?') kalıbıyla sorulur.",
+    "expEN": "Ask about singular actions happening 'today' using 'Is + subject + V-ing?' ('Is your neighbor reading...?').",
+    "expUA": "Для запитань про дії, що тривають 'today' (сьогодні), в однині вживається схема 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Genç oyuncular bugün şehre giden erken trene binmiyor mu?",
+    "ua": "Хіба́ молоді́ гравці́ не сіда́ють на ра́нковий по́їзд до мі́ста сього́дні?",
+    "uaPron": "hiBA moloDİ hravTSİ ne siDAyut na RANkovıy POyizd do MİSta syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Don't the young players take the early train to town today?",
+        "pron": "dount dı yang PLEYırz teyk di ÖÖRli treyn tu taun tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) özel bir yolculuk durumunu sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Aren't ... taking') kullanılır."
+      },
+      {
+        "en": "Isn't the young players taking the early train to town today?",
+        "pron": "İZınt dı yang PLEYırz TEYking di ÖÖRli treyn tu taun tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the young players' çoğul özne ('they') olduğu için olumsuz soruda 'Isn't' yerine 'Aren't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are the young players taking the early train to town today?",
+        "pron": "aar dı yang PLEYırz TEYking di ÖÖRli treyn tu taun tıDEY",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Aren't the young players take the early train to town today?",
+        "pron": "aarnt dı yang PLEYırz teyk di ÖÖRli treyn tu taun tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Aren't' yardımcı fiilinden sonra ana fiil yalın kalmaz, '-ing' takısı almalıdır (taking)."
+      },
+      {
+        "en": "Aren't the young players taking the early train to town today?",
+        "pron": "aarnt dı yang PLEYırz TEYking di ÖÖRli treyn tu taun tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle 'today' (bugün) gerçekleşen bir ulaşım durumu hakkında şaşkınlık bildiren olumsuz sorular 'Aren't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with plural subjects use 'Aren't + subject + V-ing?' ('Aren't the young players taking...?').",
+    "expUA": "Заперечні питання в Present Continuous для множини будуються за схемою 'Aren't + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Neden Sorgulama (Present Continuous - Why Wh-)",
+    "tr": "Uzun boylu garson bugün o yuvarlak masaları neden dışarı taşıyor?",
+    "ua": "Чому́ висо́кий офіціа́нт сього́дні вино́сить ті кру́глі столи́ на двір?",
+    "uaPron": "çoMU vıSOkıy ofitsiANT syoHODni vıNOsıt ti KRUHli stoLI na dvir",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why does the tall waiter move those round tables outside today?",
+        "pron": "vay daz dı tool VEYtır muuv douz raund TEYbılz autSAYD tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu an devam eden bir düzenlemeyi sorduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... moving') kullanılır."
+      },
+      {
+        "en": "Why does the tall waiter moving those round tables outside today?",
+        "pron": "vay daz dı tool VEYtır MUUving douz raund TEYbılz autSAYD tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'does' değil 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why is the tall waiter moving those round tables outside today?",
+        "pron": "vay iz dı tool VEYtır MUUving douz raund TEYbılz autSAYD tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why is the tall waiter believing those round tables outside today?",
+        "pron": "vay iz dı tool VEYtır biLİİving douz raund TEYbılz autSAYD tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('taşıyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where is the tall waiter moving those round tables outside today?",
+        "pron": "veer iz dı tool VEYtır MUUving douz raund TEYbılz autSAYD tıDEY",
+        "tag": "Soru Kelimesi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Cümlede yer ('Where') değil, eylemin nedeni ('Why') sorulmaktadır."
+      }
+    ],
+    "expTR": "'Today' (bugün) devam eden bir eylemin nedenini sorarken tekil öznelerle 'Why + is + özne + V-ing?' ('Why is the tall waiter moving...?') kalıbı kullanılır.",
+    "expEN": "Ask for the reason behind an action happening 'today' with singular subjects using 'Why + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про причину дії, що триває 'today' (сьогодні), в однині вживається схема 'Why + is + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yöntem Sorgulama (Present Continuous - How Wh-)",
+    "tr": "Çocuklar şu anda bahçede kağıt tekneleri nasıl yapıyor?",
+    "ua": "Як ді́ти за́раз ро́блять паперо́ві чо́вники в саду́?",
+    "uaPron": "yak Dİtı ZAraz ROBlyat papeROvi ÇOVnıkı v saDU",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How do the kids make paper boats in the garden?",
+        "pron": "hau duu dı kidz meyk PEYpır bouts in dı GAARdın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda devam eden bir eylemin yapılış biçimi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... making') kullanılır."
+      },
+      {
+        "en": "How do the kids making paper boats in the garden?",
+        "pron": "hau duu dı kidz MEYking PEYpır bouts in dı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman sorularında '-ing' takılı fiillerle 'do' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How are the kids making paper boats in the garden?",
+        "pron": "hau aar dı kidz MEYking PEYpır bouts in dı GAARdın",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How are the kids knowing paper boats in the garden?",
+        "pron": "hau aar dı kidz NOUing PEYpır bouts in dı GAARdın",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yapıyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where are the kids making paper boats in the garden?",
+        "pron": "veer aar dı kidz MEYking PEYpır bouts in dı GAARdın",
+        "tag": "Soru Kelimesi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Cümlede yer ('Where') değil, eylemin nasıl yapıldığı ('How') sorulmaktadır."
+      }
+    ],
+    "expTR": "Şu anda yapılan bir işin yöntemini sorarken çoğul öznelerle 'How + are + özne + V-ing?' ('How are the kids making...?') kalıbı kullanılır.",
+    "expEN": "Ask how an ongoing action is being done with plural subjects using 'How + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати, як виконується поточна дія, у множині вживається схема 'How + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yer Sorgulama (Present Continuous - Where Wh-)",
+    "tr": "Kahverengi köpek şimdi nerede küçük bir top saklıyor?",
+    "ua": "Де кори́чневий пе́сик за́раз хова́є мале́нький м'яч?",
+    "uaPron": "de koRIÇnevıy PEsık ZAraz hoVAye maLENkıy myaç",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Where does the brown dog hide a small ball now?",
+        "pron": "veer daz dı braun daag hayd ı smool bool nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şimdi) konuşma anındaki bir hareketi sorduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... hiding') kullanılır."
+      },
+      {
+        "en": "Where does the brown dog hiding a small ball now?",
+        "pron": "veer daz dı braun daag HAYding ı smool bool nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'does' değil 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where is the brown dog needing a small ball now?",
+        "pron": "veer iz dı braun daag Nİİding ı smool bool nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('saklıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where the brown dog is hiding a small ball now?",
+        "pron": "veer dı braun daag iz HAYding ı smool bool nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('the brown dog') önce yer almalıdır."
+      },
+      {
+        "en": "Where is the brown dog hiding a small ball now?",
+        "pron": "veer iz dı braun daag HAYding ı smool bool nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Now' (şimdi) gerçekleşen bir eylemin yerini sorarken tekil öznelerle 'Where + is + özne + V-ing?' ('Where is the brown dog hiding...?') kalıbı kullanılır.",
+    "expEN": "Ask about the location of an action happening 'now' with singular subjects using 'Where + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про місце дії, що відбувається 'now' (зараз), в однині вживається схема 'Where + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Anlık Gözlem (Present Continuous - Affirmative)",
+    "tr": "İki genç kız göl kenarında beyaz kuşları besliyor.",
+    "ua": "Дві молоді́ ді́вчини году́ють бі́лих птахі́в бі́ля о́зера.",
+    "uaPron": "dvi moloDİ DİVçını hoDUyut Bİlıh ptaHİV Bİlya Ozera",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Two young girls feed white birds by the lake.",
+        "pron": "tuu yang görlz fiid vayt bördz bay dı leyk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "O an gözlemlenen canlı bir sahne anlatıldığı için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('are feeding') kullanılır."
+      },
+      {
+        "en": "Two young girls are feeding white birds by the lake.",
+        "pron": "tuu yang görlz aar Fİİding vayt bördz bay dı leyk",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Two young girls feeding white birds by the lake.",
+        "pron": "tuu yang görlz Fİİding vayt bördz bay dı leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda 'Two young girls' çoğul öznesinden sonra 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Two young girls are believing white birds by the lake.",
+        "pron": "tuu yang görlz aar biLİİving vayt bördz bay dı leyk",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('besliyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Two young girls is feeding white birds by the lake.",
+        "pron": "tuu yang görlz iz Fİİding vayt bördz bay dı leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Two young girls' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında gözlemlenen eylemler çoğul öznelerle Present Continuous ('are feeding') kullanılarak anlatılır.",
+    "expEN": "Actions observed at the moment of speaking with plural subjects use the Present Continuous ('are feeding').",
+    "expUA": "Дії, за якими спостерігають у момент мовлення, у множині виражаються через Present Continuous ('are feeding')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Şu anda yağmurda eski bisikletlerimizi sürmüyoruz.",
+    "ua": "Ми за́раз не ката́ємося на на́ших стари́х велосипе́дах під доще́м.",
+    "uaPron": "mı ZAraz ne kaTAyemosya na NAşıh staRIH velosıPEdah pid doşÇEM",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "We do not ride our old bikes in the rain.",
+        "pron": "vii duu nat rayd aur ould bayks in dı reyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Konuşma anındaki geçici bir durum anlatıldığı için genel kural bildiren Geniş Zaman yerine Şimdiki Zaman ('are not riding') kullanılır."
+      },
+      {
+        "en": "We not riding our old bikes in the rain.",
+        "pron": "vii nat RAYding aur ould bayks in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken 'We' öznesinden sonra 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "We are not wanting our old bikes in the rain.",
+        "pron": "vii aar nat VONting aur ould bayks in dı reyn",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('sürmüyoruz' yerine 'istemiyoruz') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "We are not riding our old bikes in the rain.",
+        "pron": "vii aar nat RAYding aur ould bayks in dı reyn",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We is not riding our old bikes in the rain.",
+        "pron": "vii iz nat RAYding aur ould bayks in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul özne olduğu için 'is not' yerine 'are not' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında yapılmayan eylemler 'We' öznesiyle Present Continuous olumsuz yapı ('are not riding') kullanılarak anlatılır.",
+    "expEN": "Actions not taking place right now with 'We' use the negative Present Continuous ('are not riding').",
+    "expUA": "Дії, які не відбуваються зараз, із підметом 'We' виражаються заперечним Present Continuous ('are not riding')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Günlük Temizlik Sorusu (Present Continuous - Yes/No)",
+    "tr": "Erkek kardeşin bahçede kirli botlarını mı yıkıyor?",
+    "ua": "Твій брат ми́є свої́ брудні́ чо́боти у дворі́?",
+    "uaPron": "tviy brat MIye svoYİ brudNİ ÇObotı u dvoRİ",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Does your brother wash his dirty boots in the garden?",
+        "pron": "daz yor BRAdır vaş hiz DÖRti buuts in dı GAARdın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda bahçede devam eden bir temizlik eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Is ... washing') kullanılır."
+      },
+      {
+        "en": "Is your brother washing his dirty boots in the garden?",
+        "pron": "iz yor BRAdır VAşing hiz DÖRti buuts in dı GAARdın",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your brother washing his dirty boots in the garden?",
+        "pron": "daz yor BRAdır VAşing hiz DÖRti buuts in dı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Does' değil 'Is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Is your brother needing his dirty boots in the garden?",
+        "pron": "iz yor BRAdır Nİİding hiz DÖRti buuts in dı GAARdın",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yıkıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Are your brother washing his dirty boots in the garden?",
+        "pron": "aar yor BRAdır VAşing hiz DÖRti buuts in dı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için 'Are' yerine 'Is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler tekil öznelerle 'Is + özne + V-ing?' ('Is your brother washing...?') kalıbıyla sorulur.",
+    "expEN": "Ask about ongoing actions right now with singular subjects using 'Is + subject + V-ing?' ('Is your brother washing...?').",
+    "expUA": "Для запитань про дії, що тривають зараз, в однині вживається схема 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Neden Sorgulama (Present Continuous - Why Wh-)",
+    "tr": "Şef bugün köşedeki dükkanı neden erken kapatıyor?",
+    "ua": "Чому́ шеф-ку́хар сього́дні ра́но зачиня́є кутову́ крамни́цю?",
+    "uaPron": "çoMU şef-KUhar syoHODni RAno zaçıNYAye kutoVU kramNItsyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Why is the chef closing the corner shop early today?",
+        "pron": "vay iz dı şef KLOUzing dı KOORnır şap ÖÖRli tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why does the chef close the corner shop early today?",
+        "pron": "vay daz dı şef klouz dı KOORnır şap ÖÖRli tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir erken kapanış durumunu sorduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... closing') kullanılır."
+      },
+      {
+        "en": "Why does the chef closing the corner shop early today?",
+        "pron": "vay daz dı şef KLOUzing dı KOORnır şap ÖÖRli tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'does' değil 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why is the chef knowing the corner shop early today?",
+        "pron": "vay iz dı şef NOUing dı KOORnır şap ÖÖRli tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('kapatıyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where is the chef closing the corner shop early today?",
+        "pron": "veer iz dı şef KLOUzing dı KOORnır şap ÖÖRli tıDEY",
+        "tag": "Soru Kelimesi Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Cümlede yer ('Where') değil, dükkanın erken kapatılma nedeni ('Why') sorulmaktadır."
+      }
+    ],
+    "expTR": "'Today' (bugün) gerçekleşen geçici bir durumun nedenini sorarken tekil öznelerle 'Why + is + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask for the reason behind a temporary action 'today' with singular subjects using 'Why + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про причину тимчасової дії 'today' (сьогодні), в однині вживається схема 'Why + is + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Neden Sorgulama (Present Continuous - Why Wh-)",
+    "tr": "Çocuklar tahtaya neden büyük yıldızlar çiziyor?",
+    "ua": "Чому́ ді́ти малю́ють вели́кі зі́рки на до́шці?",
+    "uaPron": "çoMU Dİtı maLYUyut veLIki ZİRkı na DOŞtsi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why do the children draw big stars on the board?",
+        "pron": "vay duu dı ÇİLdrın droo big staarz on dı boord",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda sınıfta devam eden bir eylemin nedeni sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... drawing') kullanılır."
+      },
+      {
+        "en": "Why do the children drawing big stars on the board?",
+        "pron": "vay duu dı ÇİLdrın DROOing big staarz on dı boord",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman sorularında '-ing' takılı fiillerle 'do' değil 'are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why are the children drawing big stars on the board?",
+        "pron": "vay aar dı ÇİLdrın DROOing big staarz on dı boord",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why are the children wanting big stars on the board?",
+        "pron": "vay aar dı ÇİLdrın VONting big staarz on dı boord",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('çiziyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Why is the children drawing big stars on the board?",
+        "pron": "vay iz dı ÇİLdrın DROOing big staarz on dı boord",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the children' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "Şu anda devam eden bir eylemin nedenini sorarken çoğul öznelerle 'Why + are + özne + V-ing?' ('Why are the children drawing...?') kalıbı kullanılır.",
+    "expEN": "Ask for the reason behind an action happening right now with plural subjects using 'Why + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про причину дії, що відбувається зараз, у множині вживається схема 'Why + are + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Öğrenciler bugün öğle yemeklerini parkta yemiyor mu?",
+    "ua": "Хіба́ студе́нти не їдя́ть свій обі́д у па́рку сього́дні?",
+    "uaPron": "hiBA stuDENtı ne yiDYAT sviy oBİD u PARku syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't the students eat their lunch in the park today?",
+        "pron": "dount dı STYUUdınts iit deır lanç in dı paark tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu anki geçici durumu sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Aren't ... eating') kullanılır."
+      },
+      {
+        "en": "Isn't the students eating their lunch in the park today?",
+        "pron": "İZınt dı STYUUdınts İİting deır lanç in dı paark tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the students' çoğul özne ('they') olduğu için olumsuz soruda 'Isn't' yerine 'Aren't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are the students eating their lunch in the park today?",
+        "pron": "aar dı STYUUdınts İİting deır lanç in dı paark tıDEY",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Aren't the students eating their lunch in the park today?",
+        "pron": "aarnt dı STYUUdınts İİting deır lanç in dı paark tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't the students wanting their lunch in the park today?",
+        "pron": "aarnt dı STYUUdınts VONting deır lanç in dı paark tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yemiyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle 'today' (bugün) devam eden bir durumla ilgili şaşkınlık bildiren olumsuz sorular 'Aren't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with plural subjects use 'Aren't + subject + V-ing?' ('Aren't the students eating...?').",
+    "expUA": "Заперечні питання в Present Continuous для множини будуються за схемою 'Aren't + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Kuzenlerim bugün soğuk gölde yüzmüyor.",
+    "ua": "Мої́ двою́рідні брати́ не пла́вають у холо́дному о́зері сього́дні.",
+    "uaPron": "moYİ dvoYUrıdni braTI ne PLAvayut u hoLODnomu Ozeri syoHODni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My cousins not swimming in the cold lake today.",
+        "pron": "may KAzınz nat SVİming in dı kould leyk tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken 'My cousins' çoğul öznesinden sonra 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My cousins do not swim in the cold lake today.",
+        "pron": "may KAzınz duu nat svim in dı kould leyk tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir durumu anlattığı için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('are not swimming') kullanılır."
+      },
+      {
+        "en": "My cousins are not swimming in the cold lake today.",
+        "pron": "may KAzınz aar nat SVİming in dı kould leyk tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousins are not wanting in the cold lake today.",
+        "pron": "may KAzınz aar nat VONting in dı kould leyk tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yüzmüyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My cousins is not swimming in the cold lake today.",
+        "pron": "may KAzınz iz nat SVİming in dı kould leyk tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousins' çoğul özne ('they') olduğu için 'is not' yerine 'are not' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "'today' (bugün) gibi geçici zamanlarda yapılmayan eylemler çoğul öznelerle Present Continuous olumsuz yapı ('are not swimming') kullanılarak anlatılır.",
+    "expEN": "Actions not happening 'today' with plural subjects use the negative Present Continuous ('are not swimming').",
+    "expUA": "Дії, які не відбуваються 'today' (сьогодні), у множині виражаються заперечним Present Continuous ('are not swimming')."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
+    "tr": "Kız kardeşin mutfakta hangi taze meyveyi doğruyor?",
+    "ua": "Які́ сві́жі фру́кти твоя́ сестра́ рі́же на ку́хні?",
+    "uaPron": "yaKİ SVİji FRUKtı tvoYA sesTRA Rİje na KUHni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What fresh fruit does your sister cut in the kitchen?",
+        "pron": "vat freş fruut daz yor SİStır kat in dı Kİçın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda mutfakta devam eden bir hazırlık eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... cutting') kullanılır."
+      },
+      {
+        "en": "What fresh fruit is your sister cutting in the kitchen?",
+        "pron": "vat freş fruut iz yor SİStır KAting in dı Kİçın",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What fresh fruit does your sister cutting in the kitchen?",
+        "pron": "vat freş fruut daz yor SİStır KAting in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'does' değil 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What fresh fruit is your sister wanting in the kitchen?",
+        "pron": "vat freş fruut iz yor SİStır VONting in dı Kİçın",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('doğruyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "What fresh fruit your sister is cutting in the kitchen?",
+        "pron": "vat freş fruut yor SİStır iz KAting in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your sister') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir hazırlığın nesnesini sorarken tekil öznelerle 'What + isim + is + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask about the object of an ongoing preparation right now with singular subjects using 'What + noun + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про об'єкт приготування зараз, в однині вживається схема 'What + іменник + is + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İhtiyaç Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Küçük erkek kardeşimin soğuk hava için sıcak eldivenlere ihtiyacı var.",
+    "ua": "Моє́му моло́дшому бра́тові потрі́бні те́плі рукави́чки для холо́дної пого́ди.",
+    "uaPron": "moYEmu moLODşomu BRAtoyi potRİBni TEpli rukaVIÇkı dlya hoLODnoyi poHOdı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My little brother is needing warm gloves for the cold weather.",
+        "pron": "may Lİtıl BRAdır iz Nİİding voorm glavz for dı kould VEdır",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My little brother need warm gloves for the cold weather.",
+        "pron": "may Lİtıl BRAdır niid voorm glavz for dı kould VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My little brother' tekil özne ('he') olduğu için Geniş Zamanda fiil '-s' takısı almalıdır (needs)."
+      },
+      {
+        "en": "My little brother needs warm gloves for the cold weather.",
+        "pron": "may Lİtıl BRAdır niidz voorm glavz for dı kould VEdır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My little brother believes warm gloves for the cold weather.",
+        "pron": "may Lİtıl BRAdır biLİİVZ voorm glavz for dı kould VEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bağlama göre 'ihtiyacı olmak' ('needs') kullanılmalıdır."
+      },
+      {
+        "en": "My little brother knows warm gloves for the cold weather.",
+        "pron": "may Lİtıl BRAdır nouz voorm glavz for dı kould VEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamına uygun değildir; burada bir ihtiyaç ('needs') ifade edilmektedir."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için konuşma anındaki bir gereksinimi anlatırken bile '-ing' almaz ve tekil öznelerle 'needs' şeklinde kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it does not take '-ing' even for a current necessity and takes '-s' ('needs') with singular subjects.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із закінченням '-ing' навіть для теперішньої потреби й отримує '-s' ('needs') в однині."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Tanıma ve Bilgi Sorma (Stative Verbs - Yes/No)",
+    "tr": "Ablan yeni müzik öğretmenini tanıyor mu?",
+    "ua": "Твоя́ ста́рша сестра́ зна́є ново́го вчи́теля му́зики?",
+    "uaPron": "tvoYA STARşa sesTRA ZNAye noVOho VÇItelya MUzıkı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Is your older sister knowing the new music teacher?",
+        "pron": "iz yor OULdır SİStır NOUing dı nyuu MYUUzik Tİİçır",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (tanımak/bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Does your older sister know the new music teacher?",
+        "pron": "daz yor OULdır SİStır nou dı nyuu MYUUzik Tİİçır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your older sister know the new music teacher?",
+        "pron": "duu yor OULdır SİStır nou dı nyuu MYUUzik Tİİçır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your older sister' tekil özne ('she') olduğu için Geniş Zaman sorularında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your older sister need the new music teacher?",
+        "pron": "daz yor OULdır SİStır niid dı nyuu MYUUzik Tİİçır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını değiştirir; burada bir kişiyi tanıma ('know') sorulmaktadır."
+      },
+      {
+        "en": "Does your older sister believe the new music teacher?",
+        "pron": "daz yor OULdır biLİİV dı nyuu MYUUzik Tİİçır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamına uygun değildir; Türkçe cümlede 'tanıyor mu?' ('know') anlamı vardır."
+      }
+    ],
+    "expTR": "'know' (tanımak, bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'Does + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and forms questions with singular subjects using 'Does + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із закінченням '-ing' і утворює питання в однині за схемою 'Does + підмет + know?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İhtiyaç Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Küçük erkek kardeşimin soğuk hava için sıcak botlara ihtiyacı var.",
+    "ua": "Моє́му моло́дшому бра́тові потрі́бні те́плі чо́боти для холо́дної пого́ди.",
+    "uaPron": "moYEmu moLODşomu BRAtoyi potRİBni TEpli ÇObotı dlya hoLODnoyi poHOdı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My little brother is needing warm boots for the cold weather.",
+        "pron": "may Lİtıl BRAdır iz Nİİding voorm buuts for dı kould VEdır",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My little brother need warm boots for the cold weather.",
+        "pron": "may Lİtıl BRAdır niid voorm buuts for dı kould VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My little brother' tekil özne ('he') olduğu için Geniş Zamanda fiil '-s' takısı almalıdır (needs)."
+      },
+      {
+        "en": "My little brother needs warm boots for the cold weather.",
+        "pron": "may Lİtıl BRAdır niidz voorm buuts for dı kould VEdır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My little brother believes warm boots for the cold weather.",
+        "pron": "may Lİtıl BRAdır biLİİVZ voorm buuts for dı kould VEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bağlama göre 'ihtiyacı olmak' ('needs') kullanılmalıdır."
+      },
+      {
+        "en": "My little brother knows warm boots for the cold weather.",
+        "pron": "may Lİtıl BRAdır nouz voorm buuts for dı kould VEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamına uygun değildir; burada bir ihtiyaç ('needs') ifade edilmektedir."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için konuşma anındaki bir gereksinimi anlatırken bile '-ing' almaz ve tekil öznelerle 'needs' şeklinde kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it does not take '-ing' even for a current necessity and takes '-s' ('needs') with singular subjects.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із закінченням '-ing' навіть для теперішньої потреби й отримує '-s' ('needs') в однині."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz İstek Bildirme (Stative Verbs - Negative)",
+    "tr": "Kuzenlerim bu öğleden sonra eski kasaba müzesini ziyaret etmek istemiyor.",
+    "ua": "Мої́ двою́рідні брати́ не хо́чуть відві́дати стари́й міськи́й музе́й сього́дні пі́сля обі́ду.",
+    "uaPron": "moYİ dvoYUrıdni braTI ne HOçut vidVİdatı staRIY misKIY muZEY syoHODni PİSlya oBİdu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My cousins are not wanting to visit the old town museum.",
+        "pron": "may KAzınz aar nat VONting tu Vİzit di ould taun myuuZİım",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My cousins does not want to visit the old town museum.",
+        "pron": "may KAzınz daz nat vant tu Vİzit di ould taun myuuZİım",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousins' çoğul özne ('they') olduğu için olumsuz cümlede 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "My cousins do not know to visit the old town museum.",
+        "pron": "may KAzınz duu nat nou tu Vİzit di ould taun myuuZİım",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; burada bir istek durumu ('want') ifade edilmektedir."
+      },
+      {
+        "en": "My cousins do not want to visit the old town museum.",
+        "pron": "may KAzınz duu nat vant tu Vİzit di ould taun myuuZİım",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousins do not believe to visit the old town museum.",
+        "pron": "may KAzınz duu nat biLİİV tu Vİzit di ould taun myuuZİım",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili hem yapı hem anlam olarak cümleye uymaz; 'istemiyor' anlamı için 'want' kullanılmalıdır."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz cümlede 'do not want' şeklinde kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms negatives with plural subjects using 'do not want'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із закінченням '-ing' і утворює заперечення у множині через 'do not want'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
+    "tr": "Küçük kızın neden gece lambasına ihtiyaç duyuyor?",
+    "ua": "Чому́ твоя́ мале́нька до́нька потребу́є нічни́й світи́льник?",
+    "uaPron": "çoMU tvoYA maLENka DONka potreBUye niçNIY sviTILnık",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Why does your young daughter need a night light?",
+        "pron": "vay daz yor yang DOOtır niid ı nayt layt",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why is your young daughter needing a night light?",
+        "pron": "vay iz yor yang DOOtır Nİİding ı nayt layt",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Why do your young daughter need a night light?",
+        "pron": "vay duu yor yang DOOtır niid ı nayt layt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your young daughter' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why does your young daughter believe a night light?",
+        "pron": "vay daz yor yang DOOtır biLİİV ı nayt layt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bağlama göre 'ihtiyaç duymak' ('need') fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why does your young daughter know a night light?",
+        "pron": "vay daz yor yang DOOtır nou ı nayt layt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek/tanımak) fiili Türkçe cümledeki 'ihtiyaç duyuyor' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle neden sorulurken 'Why + does + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and asks for reasons with singular subjects using 'Why + does + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із закінченням '-ing' і утворює запитання про причину в однині за схемою 'Why + does + підмет + need?'."
+  },
+{
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz Soru ve Şaşkınlık (Stative Verbs - Negative Question)",
+    "tr": "Komşularımız bu soğuk kış sabahında sıcak çay istemiyor mu?",
+    "ua": "Хіба́ на́ші сусі́ди не хо́чуть гаря́чого ча́ю цьо́го холо́дного зимо́вого ра́нку?",
+    "uaPron": "hiBA NAşi suSİdı ne HOçut haRYAçoho ÇAyu TSYOho hoLODnoho zıMOvoho RANku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Aren't our neighbors wanting hot tea on this cold morning?",
+        "pron": "aarnt aur NEYbırz VONting hat tii on dis kould MOORning",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Aren't' ile kullanılmaz."
+      },
+      {
+        "en": "Doesn't our neighbors want hot tea on this cold morning?",
+        "pron": "DAzınt aur NEYbırz vant hat tii on dis kould MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'our neighbors' çoğul özne ('they') olduğu için olumsuz soruda 'Doesn't' yerine 'Don't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Don't our neighbors know hot tea on this cold morning?",
+        "pron": "dount aur NEYbırz nou hat tii on dis kould MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek/tanımak) fiili cümlenin anlamını bozar; burada bir istek ('want') sorulmaktadır."
+      },
+      {
+        "en": "Don't our neighbors want hot tea on this cold morning?",
+        "pron": "dount aur NEYbırz vant hat tii on dis kould MOORning",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do our neighbors want hot tea on this cold morning?",
+        "pron": "duu aur NEYbırz vant hat tii on dis kould MOORning",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz soru sorulurken 'Don't + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms negative questions with plural subjects using 'Don't + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із закінченням '-ing' і утворює заперечні питання у множині за схемою 'Don't + підмет + want?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Nesne Sorgulama (Stative Verbs - What Wh-)",
+    "tr": "Arkadaşın okuldan sonra hangi sıcak içeceği istiyor?",
+    "ua": "Яки́й те́плий напі́й твій друг хо́че пі́сля шко́ли?",
+    "uaPron": "yaKIY TEplıy naPİY tviy druh HOçe PİSlya ŞKOlı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What warm drink is your friend wanting after school?",
+        "pron": "vat voorm drink iz yor frend VONting EFtır skuul",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "What warm drink does your friend want after school?",
+        "pron": "vat voorm drink daz yor frend vant EFtır skuul",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What warm drink do your friend want after school?",
+        "pron": "vat voorm drink duu yor frend vant EFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friend' tekil özne ('he/she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What warm drink does your friend believe after school?",
+        "pron": "vat voorm drink daz yor frend biLİİV EFtır skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bağlama göre 'istemek' ('want') fiili kullanılmalıdır."
+      },
+      {
+        "en": "What warm drink does your friend know after school?",
+        "pron": "vat voorm drink daz yor frend nou EFtır skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili Türkçe cümledeki 'istiyor' ('want') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'What + isim + does + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms questions with singular subjects using 'What + noun + does + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із закінченням '-ing' і утворює питання в однині за схемою 'What + іменник + does + підмет + want?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
+    "tr": "Bu kolay matematik sorusunun doğru cevabını kim biliyor?",
+    "ua": "Хто зна́є пра́вильну ві́дповідь на це легке́ пита́ння з матема́тики?",
+    "uaPron": "hto ZNAye PRAvılnu VİDpovid na tse lehKE pıTANnya z mateMAtıkı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Who is knowing the right answer to this easy math question?",
+        "pron": "huu iz NOUing dı rayt ENsır tu dis İİzi met KVESçın",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Who know the right answer to this easy math question?",
+        "pron": "huu nou dı rayt ENsır tu dis İİzi met KVESçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve fiil '-s' takısı almalıdır (knows)."
+      },
+      {
+        "en": "Who needs the right answer to this easy math question?",
+        "pron": "huu niidz dı rayt ENsır tu dis İİzi met KVESçın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'needs' (ihtiyaç duyuyor) fiili cümlenin anlamını değiştirir; Türkçe cümlede 'biliyor' ('knows') anlamı vardır."
+      },
+      {
+        "en": "Who knows the right answer to this easy math question?",
+        "pron": "huu nouz dı rayt ENsır tu dis İİzi met KVESçın",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who believes the right answer to this easy math question?",
+        "pron": "huu biLİİVZ dı rayt ENsır tu dis İİzi met KVESçın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili bağlama uygun değildir; cevabı 'bilmek' için 'knows' kullanılmalıdır."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve özne sorularında 'Who + knows?' ('Who knows the right answer...?') şeklinde çekimlenir.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and takes '-s' in subject questions ('Who knows the right answer...?').",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who knows...?'"
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yer Sorgulama (Stative Verbs - Where Wh-)",
+    "tr": "Genç oyuncuların bugün nerede yeni tişörtlere ihtiyacı var?",
+    "ua": "Де молоди́м гравця́м потрі́бні нові́ футбо́лки на сього́дні?",
+    "uaPron": "de moloDIM hravTSYAM potRİBni noVİ futBOLkı na syoHODni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Where do the young players need new shirts for today?",
+        "pron": "veer duu dı yang PLEYırz niid nyuu şörts for tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where are the young players needing new shirts for today?",
+        "pron": "veer aar dı yang PLEYırz Nİİding nyuu şörts for tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Where does the young players need new shirts for today?",
+        "pron": "veer daz dı yang PLEYırz niid nyuu şörts for tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the young players' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where do the young players know new shirts for today?",
+        "pron": "veer duu dı yang PLEYırz nou nyuu şörts for tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; bağlama göre 'ihtiyaç duymak' ('need') kullanılmalıdır."
+      },
+      {
+        "en": "Where do the young players believe new shirts for today?",
+        "pron": "veer duu dı yang PLEYırz biLİİV nyuu şörts for tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'ihtiyacı var' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle yer sorulurken 'Where + do + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and asks about location with plural subjects using 'Where + do + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання про місце у множині за схемою 'Where + do + підмет + need?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İnanç ve Düşünce Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Birçok yerel insan göl hakkındaki o eski hikayeye inanıyor.",
+    "ua": "Бага́то місце́вих жи́телів ві́рять у ту стару́ істо́рію про о́зеро.",
+    "uaPron": "baHAto misTSEvıh JIteliv Vİryat u tu staRU isTOriyu pro Ozero",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Many local people are believing that old story about the lake.",
+        "pron": "MEni LOUkıl Pİİpıl aar biLİİving det ould STOOri ıBAUT dı leyk",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Many local people believes that old story about the lake.",
+        "pron": "MEni LOUkıl Pİİpıl biLİİVZ det ould STOOri ıBAUT dı leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Many local people' çoğul özne ('they') olduğu için fiil '-s' takısı almaz, yalın halde ('believe') kullanılır."
+      },
+      {
+        "en": "Many local people need that old story about the lake.",
+        "pron": "MEni LOUkıl Pİİpıl niid det ould STOOri ıBAUT dı leyk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; Türkçe cümlede 'inanıyor' ('believe') anlamı vardır."
+      },
+      {
+        "en": "Many local people want that old story about the lake.",
+        "pron": "MEni LOUkıl Pİİpıl vant det ould STOOri ıBAUT dı leyk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili bağlama uygun değildir; bir hikayeye inanmak için 'believe' kullanılmalıdır."
+      },
+      {
+        "en": "Many local people believe that old story about the lake.",
+        "pron": "MEni LOUkıl Pİİpıl biLİİV det ould STOOri ıBAUT dı leyk",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'believe' (inanmak) zihinsel bir durumu ifade eden durum fiili olduğu için '-ing' almaz ve çoğul öznelerle yalın halde ('believe') kullanılır.",
+    "expEN": "Because 'believe' is a stative verb expressing mental state, it never takes '-ing' and stays in base form ('believe') with plural subjects.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із закінченням '-ing' і у множині має початкову форму ('believe')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz Gereksinim (Stative Verbs - Negative)",
+    "tr": "Annem ve babamın parti için fazladan sandalyeye ihtiyacı yok.",
+    "ua": "Мої́м батька́м не потрі́бні додатко́ві стільці́ для вечі́рки.",
+    "uaPron": "moYİM batKAM ne potRİBni dodatKOvi stilTSİ dlya veÇİRkı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My parents are not needing extra chairs for the party.",
+        "pron": "may PEIrınts aar nat Nİİding EKStrı çeırz for dı PAARti",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My parents does not need extra chairs for the party.",
+        "pron": "may PEIrınts daz nat niid EKStrı çeırz for dı PAARti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My parents' çoğul özne ('they') olduğu için olumsuz cümlede 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "My parents do not need extra chairs for the party.",
+        "pron": "may PEIrınts duu nat niid EKStrı çeırz for dı PAARti",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My parents do not know extra chairs for the party.",
+        "pron": "may PEIrınts duu nat nou EKStrı çeırz for dı PAARti",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek/tanımak) fiili cümlenin anlamını bozar; bağlama göre 'ihtiyacı olmamak' ('do not need') kullanılmalıdır."
+      },
+      {
+        "en": "My parents do not believe extra chairs for the party.",
+        "pron": "may PEIrınts duu nat biLİİV EKStrı çeırz for dı PAARti",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'ihtiyacı yok' ('do not need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz cümlede 'do not need' şeklinde kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms negatives with plural subjects using 'do not need'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із закінченням '-ing' і утворює заперечення у множині через 'do not need'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yol Tarifi ve Bilgi Sorma (Stative Verbs - Yes/No)",
+    "tr": "Teyzen şehirdeki yeni müzeye giden en iyi yolu biliyor mu?",
+    "ua": "Твоя́ ті́тка зна́є найкра́щу доро́гу до ново́го музе́ю в мі́сті?",
+    "uaPron": "tvoYA TİTka ZNAye nayKRAşçu doROhu do noVOho muZEyu v MİSti",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Is your aunt knowing the best way to the new museum?",
+        "pron": "iz yor ent NOUing dı best vey tu dı nyuu myuuZİım",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Does your aunt know the best way to the new museum?",
+        "pron": "daz yor ent nou dı best vey tu dı nyuu myuuZİım",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your aunt know the best way to the new museum?",
+        "pron": "duu yor ent nou dı best vey tu dı nyuu myuuZİım",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your aunt' tekil özne ('she') olduğu için Geniş Zaman sorularında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your aunt need the best way to the new museum?",
+        "pron": "daz yor ent niid dı best vey tu dı nyuu myuuZİım",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; burada bir yolu 'bilmek' ('know') sorulmaktadır."
+      },
+      {
+        "en": "Does your aunt believe the best way to the new museum?",
+        "pron": "daz yor ent biLİİV dı best vey tu dı nyuu myuuZİım",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'biliyor mu?' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'Does + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and forms questions with singular subjects using 'Does + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання в однині за схемою 'Does + підмет + know?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
+    "tr": "Kız kardeşin yağmurlu yürüyüş için yeni şemsiyesine ihtiyaç duymuyor mu?",
+    "ua": "Хіба́ твоя́ сестра́ не потребу́є своєї́ ново́ї парасо́льки для прогу́лянки під доще́м?",
+    "uaPron": "hiBA tvoYA sesTRA ne potreBUye svoYEYİ noVOyi paraSOLkı dlya proHUlyankı pid doşÇEM",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Isn't your sister needing her new umbrella for the rainy walk?",
+        "pron": "İZınt yor SİStır Nİİding hör nyuu amBRElı for dı REYni vook",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Isn't' ile kullanılmaz."
+      },
+      {
+        "en": "Don't your sister need her new umbrella for the rainy walk?",
+        "pron": "dount yor SİStır niid hör nyuu amBRElı for dı REYni vook",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için olumsuz soruda 'Don't' yerine 'Doesn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your sister need her new umbrella for the rainy walk?",
+        "pron": "daz yor SİStır niid hör nyuu amBRElı for dı REYni vook",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Doesn't your sister need her new umbrella for the rainy walk?",
+        "pron": "DAzınt yor SİStır niid hör nyuu amBRElı for dı REYni vook",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't your sister believe her new umbrella for the rainy walk?",
+        "pron": "DAzınt yor SİStır biLİİV hör nyuu amBRElı for dı REYni vook",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; burada bir eşyaya ihtiyaç duyma ('need') sorulmaktadır."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz soru sorulurken 'Doesn't + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms negative questions with singular subjects using 'Doesn't + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання в однині за схемою 'Doesn't + підмет + need?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yöntem ve Bilgi Sorgulama (Stative Verbs - How Wh-)",
+    "tr": "Genç komşumuz bu eski gitarı bu kadar iyi çalmayı nasıl biliyor?",
+    "ua": "Як наш молоди́й сусі́д вмі́є так до́бре гра́ти на ці́й старі́й гіта́рі?",
+    "uaPron": "yak naş moloDIY suSİD VMİye tak DOBre HRAtı na tsiy staRİY hiTAri",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "How does our young neighbor know how to play this guitar?",
+        "pron": "hau daz aur yang NEYbır nou hau tu pley dis giTAAR",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How is our young neighbor knowing how to play this guitar?",
+        "pron": "hau iz aur yang NEYbır NOUing hau tu pley dis giTAAR",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "How do our young neighbor know how to play this guitar?",
+        "pron": "hau duu aur yang NEYbır nou hau tu pley dis giTAAR",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'our young neighbor' tekil özne ('he/she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How does our young neighbor need how to play this guitar?",
+        "pron": "hau daz aur yang NEYbır niid hau tu pley dis giTAAR",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; bir beceriyi 'bilmek' için 'know' kullanılmalıdır."
+      },
+      {
+        "en": "How does our young neighbor believe how to play this guitar?",
+        "pron": "hau daz aur yang NEYbır biLİİV hau tu pley dis giTAAR",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'How + does + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks how with singular subjects using 'How + does + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання 'як' в однині за схемою 'How + does + підмет + know?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İstek ve Plan Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Amcam güneşli yaz tatili için küçük bir tekne istiyor.",
+    "ua": "Мій дя́дько хо́че мале́нький чо́вен для со́нячної лі́тньої відпу́стки.",
+    "uaPron": "miy DYADko HOçe maLENkıy ÇOven dlya SOnyaçnoyi LİTnyoyi vidPUSTkı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My uncle is wanting a small boat for the sunny holiday.",
+        "pron": "may ANkıl iz VONting ı smool bout for dı SAni HAlıdey",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My uncle want a small boat for the sunny holiday.",
+        "pron": "may ANkıl vant ı smool bout for dı SAni HAlıdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My uncle' tekil özne ('he') olduğu için Geniş Zamanda fiil '-s' takısı almalıdır (wants)."
+      },
+      {
+        "en": "My uncle believes a small boat for the sunny holiday.",
+        "pron": "may ANkıl biLİİVZ ı smool bout for dı SAni HAlıdey",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili cümlenin anlamını bozar; burada bir istek ('wants') ifade edilmektedir."
+      },
+      {
+        "en": "My uncle knows a small boat for the sunny holiday.",
+        "pron": "may ANkıl nouz ı smool bout for dı SAni HAlıdey",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'knows' (biliyor/tanıyor) fiili Türkçe cümledeki 'istiyor' ('wants') anlamını karşılamaz."
+      },
+      {
+        "en": "My uncle wants a small boat for the sunny holiday.",
+        "pron": "may ANkıl vants ı smool bout for dı SAni HAlıdey",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle Geniş Zamanda '-s' takısı alarak 'wants' şeklinde kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and takes '-s' ('wants') with singular subjects in the present.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і в однині має форму 'wants'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz İnanç Bildirme (Stative Verbs - Negative)",
+    "tr": "Küçük kız kardeşim karanlık eski ev hakkındaki o garip hikayeye inanmıyor.",
+    "ua": "Моя́ моло́дша сестра́ не ві́рить у ту ди́вну істо́рію про те́мний буди́нок.",
+    "uaPron": "moYA moLODşa sesTRA ne Vİrıt u tu DIVnu isTOriyu pro TEMnıy buDInok",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My little sister is not believing that strange story about the house.",
+        "pron": "may Lİtıl SİStır iz nat biLİİving det streync STOOri ıBAUT dı haus",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My little sister do not believe that strange story about the house.",
+        "pron": "may Lİtıl SİStır duu nat biLİİV det streync STOOri ıBAUT dı haus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My little sister' tekil özne ('she') olduğu için olumsuz cümlede 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "My little sister does not believe that strange story about the house.",
+        "pron": "may Lİtıl SİStır daz nat biLİİV det streync STOOri ıBAUT dı haus",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My little sister does not need that strange story about the house.",
+        "pron": "may Lİtıl SİStır daz nat niid det streync STOOri ıBAUT dı haus",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını değiştirir; burada 'inanmıyor' ('does not believe') anlamı vardır."
+      },
+      {
+        "en": "My little sister does not want that strange story about the house.",
+        "pron": "may Lİtıl SİStır daz nat vant det streync STOOri ıBAUT dı haus",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'inanmıyor' ('does not believe') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz cümlede 'does not believe' şeklinde kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and forms negatives with singular subjects using 'does not believe'.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення в однині через 'does not believe'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
+    "tr": "Öğrenciler neden kütüphanede daha fazla sessiz odaya ihtiyaç duyuyor?",
+    "ua": "Чому́ студе́нти потребу́ють бі́льше ти́хих кімна́т у бібліоте́ці?",
+    "uaPron": "çoMU stuDENtı potreBUyut BİLşe TIhıh kimNAT u biblioTEtsi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why are the students needing more quiet rooms in the library?",
+        "pron": "vay aar dı STYUUdınts Nİİding moor KVAYıt ruumz in dı LAYbreri",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Why does the students need more quiet rooms in the library?",
+        "pron": "vay daz dı STYUUdınts niid moor KVAYıt ruumz in dı LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the students' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why do the students need more quiet rooms in the library?",
+        "pron": "vay duu dı STYUUdınts niid moor KVAYıt ruumz in dı LAYbreri",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why do the students believe more quiet rooms in the library?",
+        "pron": "vay duu dı STYUUdınts biLİİV moor KVAYıt ruumz in dı LAYbreri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; burada bir gereksinim ('need') ifade edilmektedir."
+      },
+      {
+        "en": "Why do the students know more quiet rooms in the library?",
+        "pron": "vay duu dı STYUUdınts nou moor KVAYıt ruumz in dı LAYbreri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili Türkçe cümledeki 'ihtiyaç duyuyor' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle neden sorulurken 'Why + do + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and asks for reasons with plural subjects using 'Why + do + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання про причину у множині за схемою 'Why + do + підмет + need?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Adres ve Bilgi Sorma (Stative Verbs - Yes/No)",
+    "tr": "Kuzenlerin istasyonun yeni adresini biliyor mu?",
+    "ua": "Твої́ двою́рідні брати́ зна́ють нову́ адре́су станції?",
+    "uaPron": "tvoYİ dvoYUrıdni braTI ZNAyut noVU adREsu STANtsiyi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do your cousins know the new address of the station?",
+        "pron": "duu yor KAzınz nou dı nyuu Edres ov dı STEYşın",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are your cousins knowing the new address of the station?",
+        "pron": "aar yor KAzınz NOUing dı nyuu Edres ov dı STEYşın",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Does your cousins know the new address of the station?",
+        "pron": "daz yor KAzınz nou dı nyuu Edres ov dı STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousins' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'Does' yerine 'Do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Do your cousins want the new address of the station?",
+        "pron": "duu yor KAzınz vant dı nyuu Edres ov dı STEYşın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili cümlenin anlamını değiştirir; Türkçe cümlede 'biliyor mu?' ('know') anlamı vardır."
+      },
+      {
+        "en": "Do your cousins believe the new address of the station?",
+        "pron": "duu yor KAzınz biLİİV dı nyuu Edres ov dı STEYşın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; bir adresi bilmek için 'know' kullanılmalıdır."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle soru sorulurken 'Do + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and forms questions with plural subjects using 'Do + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання у множині за схемою 'Do + підмет + know?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
+    "tr": "Çiftçiler bugün hava durumu hakkındaki bu iyi habere inanmıyor mu?",
+    "ua": "Хіба́ фе́рмери не ві́рять у цю до́бру нови́ну про пого́ду сього́дні?",
+    "uaPron": "hiBA FERmerı ne Vİryat u tsyu DOBru noVInu pro poHOdu syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Aren't the farmers believing this good news about the weather today?",
+        "pron": "aarnt dı FAARmırz biLİİving dis gud nyuuz ıBAUT dı VEdır tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Aren't' ile kullanılmaz."
+      },
+      {
+        "en": "Doesn't the farmers believe this good news about the weather today?",
+        "pron": "DAzınt dı FAARmırz biLİİV dis gud nyuuz ıBAUT dı VEdır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the farmers' çoğul özne ('they') olduğu için olumsuz soruda 'Doesn't' yerine 'Don't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Do the farmers believe this good news about the weather today?",
+        "pron": "duu dı FAARmırz biLİİV dis gud nyuuz ıBAUT dı VEdır tıDEY",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Don't the farmers need this good news about the weather today?",
+        "pron": "dount dı FAARmırz niid dis gud nyuuz ıBAUT dı VEdır tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; burada bir habere inanma ('believe') sorulmaktadır."
+      },
+      {
+        "en": "Don't the farmers believe this good news about the weather today?",
+        "pron": "dount dı FAARmırz biLİİV dis gud nyuuz ıBAUT dı VEdır tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz soru sorulurken 'Don't + özne + believe?' kalıbı kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and forms negative questions with plural subjects using 'Don't + subject + believe?'.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання у множині за схемою 'Don't + підмет + believe?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
+    "tr": "Bugün öğle yemeğinden sonra bir bardak soğuk su kim istiyor?",
+    "ua": "Хто хо́че скля́нку холо́дної води́ пі́сля обі́ду сього́дні?",
+    "uaPron": "hto HOçe SKLYANku hoLODnoyi voDI PİSlya oBİdu syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Who is wanting a glass of cold water after lunch today?",
+        "pron": "huu iz VONting ı gles ov kould VOOtır EFtır lanç tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Who wants a glass of cold water after lunch today?",
+        "pron": "huu vants ı gles ov kould VOOtır EFtır lanç tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who want a glass of cold water after lunch today?",
+        "pron": "huu vant ı gles ov kould VOOtır EFtır lanç tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve fiil '-s' takısı almalıdır (wants)."
+      },
+      {
+        "en": "Who knows a glass of cold water after lunch today?",
+        "pron": "huu nouz ı gles ov kould VOOtır EFtır lanç tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'knows' (biliyor/tanıyor) fiili cümlenin anlamını bozar; bağlama göre 'istiyor' ('wants') kullanılmalıdır."
+      },
+      {
+        "en": "Who believes a glass of cold water after lunch today?",
+        "pron": "huu biLİİVZ ı gles ov kould VOOtır EFtır lanç tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili Türkçe cümledeki 'istiyor' ('wants') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve özne sorularında 'Who + wants?' ('Who wants a glass of cold water...?') şeklinde çekimlenir.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and takes '-s' in subject questions ('Who wants a glass of cold water...?').",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who wants...?'"
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yer Sorgulama (Stative Verbs - Where Wh-)",
+    "tr": "Amcan bugün küçük köpeğini nerede gezdirmek istiyor?",
+    "ua": "Де твій дя́дько хо́че ви́гуляти свого́ мале́нького пе́сика сього́дні?",
+    "uaPron": "de tviy DYADko HOçe VIhulyatı svoHO maLENkoho PEsıka syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where is your uncle wanting to walk his small dog today?",
+        "pron": "veer iz yor ANkıl VONting tu vook hiz smool daag tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Where do your uncle want to walk his small dog today?",
+        "pron": "veer duu yor ANkıl vant tu vook hiz smool daag tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your uncle' tekil özne ('he') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where does your uncle believe to walk his small dog today?",
+        "pron": "veer daz yor ANkıl biLİİV tu vook hiz smool daag tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bağlama göre 'istemek' ('want') fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where does your uncle want to walk his small dog today?",
+        "pron": "veer daz yor ANkıl vant tu vook hiz smool daag tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where does your uncle know to walk his small dog today?",
+        "pron": "veer daz yor ANkıl nou tu vook hiz smool daag tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili Türkçe cümledeki 'istiyor' ('want') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle yer sorulurken 'Where + does + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and asks about location with singular subjects using 'Where + does + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює питання про місце в однині за схемою 'Where + does + підмет + want?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yer ve Yön Bilgisi (Stative Verbs - Affirmative)",
+    "tr": "Yeni otobüs şoförü kasabamızdaki her sokağı biliyor.",
+    "ua": "Нови́й воді́й авто́буса зна́є ко́жну ву́лицю в на́шому місте́чку.",
+    "uaPron": "noVIY voDİY avTObusa ZNAye KOJnu VUlıtsyu v NAşomu misTEÇku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The new bus driver is knowing every street in our town.",
+        "pron": "dı nyuu bas DRAYvır iz NOUing EVri striit in aur taun",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "The new bus driver knows every street in our town.",
+        "pron": "dı nyuu bas DRAYvır nouz EVri striit in aur taun",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The new bus driver know every street in our town.",
+        "pron": "dı nyuu bas DRAYvır nou EVri striit in aur taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The new bus driver' tekil özne ('he/she') olduğu için Geniş Zamanda fiil '-s' takısı almalıdır (knows)."
+      },
+      {
+        "en": "The new bus driver needs every street in our town.",
+        "pron": "dı nyuu bas DRAYvır niidz EVri striit in aur taun",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'needs' (ihtiyaç duyuyor) fiili cümlenin anlamını bozar; Türkçe cümlede 'biliyor' ('knows') anlamı vardır."
+      },
+      {
+        "en": "The new bus driver believes every street in our town.",
+        "pron": "dı nyuu bas DRAYvır biLİİVZ EVri striit in aur taun",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili bağlama uygun değildir; yolları ve sokakları bilmek için 'knows' kullanılır."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle Geniş Zamanda '-s' takısı alarak 'knows' şeklinde kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and takes '-s' ('knows') with singular subjects in the present.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і в однині має форму 'knows'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz İhtiyaç Bildirme (Stative Verbs - Negative)",
+    "tr": "Küçük kız kardeşimin kalın bir kışlık paltoya ihtiyacı yok.",
+    "ua": "Мої́й моло́дшій сестрі́ не потрі́бне те́пле зимо́ве пальто́.",
+    "uaPron": "moYİY moLODşiy sesTRİ ne potRİBne TEple zıMOve palTO",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My younger sister is not needing a heavy winter coat.",
+        "pron": "may YANGgır SİStır iz nat Nİİding ı HEvi VİNtır kout",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My younger sister do not need a heavy winter coat.",
+        "pron": "may YANGgır SİStır duu nat niid ı HEvi VİNtır kout",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My younger sister' tekil özne ('she') olduğu için olumsuz cümlede 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "My younger sister does not know a heavy winter coat.",
+        "pron": "may YANGgır SİStır daz nat nou ı HEvi VİNtır kout",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek/tanımak) fiili cümlenin anlamını değiştirir; burada 'ihtiyacı yok' ('does not need') anlamı vardır."
+      },
+      {
+        "en": "My younger sister does not need a heavy winter coat.",
+        "pron": "may YANGgır SİStır daz nat niid ı HEvi VİNtır kout",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My younger sister does not believe a heavy winter coat.",
+        "pron": "may YANGgır SİStır daz nat biLİİV ı HEvi VİNtır kout",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; bir eşyaya ihtiyaç duymamak için 'does not need' kullanılır."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz cümlede 'does not need' şeklinde kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms negatives with singular subjects using 'does not need'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення в однині через 'does not need'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İnanç ve Düşünce Sorma (Stative Verbs - Yes/No)",
+    "tr": "Çocuklar kedi hakkındaki o komik hikayeye inanıyor mu?",
+    "ua": "Ді́ти ві́рять у ту смішну́ істо́рію про кота́?",
+    "uaPron": "Dİtı Vİryat u tu smişNU isTOriyu pro koTA",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do the children believe that funny story about the cat?",
+        "pron": "duu dı ÇİLdrın biLİİV det FAni STOOri ıBAUT dı ket",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are the children believing that funny story about the cat?",
+        "pron": "aar dı ÇİLdrın biLİİving det FAni STOOri ıBAUT dı ket",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Does the children believe that funny story about the cat?",
+        "pron": "daz dı ÇİLdrın biLİİV det FAni STOOri ıBAUT dı ket",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the children' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'Does' yerine 'Do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Do the children need that funny story about the cat?",
+        "pron": "duu dı ÇİLdrın niid det FAni STOOri ıBAUT dı ket",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; Türkçe cümlede 'inanıyor mu?' ('believe') anlamı vardır."
+      },
+      {
+        "en": "Do the children want that funny story about the cat?",
+        "pron": "duu dı ÇİLdrın vant det FAni STOOri ıBAUT dı ket",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili bağlama uygun değildir; bir hikayeye inanma durumunu sormak için 'believe' kullanılır."
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle soru sorulurken 'Do + özne + believe?' kalıbı kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and forms questions with plural subjects using 'Do + subject + believe?'.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює питання у множині за схемою 'Do + підмет + believe?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
+    "tr": "Baban bu sabah kahvaltı için taze ekmek istemiyor mu?",
+    "ua": "Хіба́ твій ба́тько не хо́че сві́жого хлі́ба на сніда́нок сього́дні вра́нці?",
+    "uaPron": "hiBA tviy BATko ne HOçe SVİjoho HLIba na sniDAnok syoHODni VRANtsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Isn't your father wanting fresh bread for breakfast this morning?",
+        "pron": "İZınt yor FAAdır VONting freş bred for BREKfıst dis MOORning",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Isn't' ile kullanılmaz."
+      },
+      {
+        "en": "Don't your father want fresh bread for breakfast this morning?",
+        "pron": "dount yor FAAdır vant freş bred for BREKfıst dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your father' tekil özne ('he') olduğu için olumsuz soruda 'Don't' yerine 'Doesn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your father want fresh bread for breakfast this morning?",
+        "pron": "daz yor FAAdır vant freş bred for BREKfıst dis MOORning",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Doesn't your father believe fresh bread for breakfast this morning?",
+        "pron": "DAzınt yor FAAdır biLİİV freş bred for BREKfıst dis MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; burada bir yiyecek isteme ('want') sorulmaktadır."
+      },
+      {
+        "en": "Doesn't your father want fresh bread for breakfast this morning?",
+        "pron": "DAzınt yor FAAdır vant freş bred for BREKfıst dis MOORning",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz soru sorulurken 'Doesn't + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms negative questions with singular subjects using 'Doesn't + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання в однині за схемою 'Doesn't + підмет + want?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Nesne Sorgulama (Stative Verbs - What Wh-)",
+    "tr": "Akşam yemeği salatası için hangi taze sebzelere ihtiyacın var?",
+    "ua": "Які́ сві́жі о́вочі тобі́ потрі́бні для сала́ту на вече́рю?",
+    "uaPron": "yaKİ SVİji Ovoçi toBİ potRİBni dlya saLAtu na veÇEryu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What fresh vegetables are you needing for the dinner salad?",
+        "pron": "vat freş VECtıbılz aar yuu Nİİding for dı Dİnır SElıd",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "What fresh vegetables does you need for the dinner salad?",
+        "pron": "vat freş VECtıbılz daz yuu niid for dı Dİnır SElıd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesi ile Geniş Zaman sorularında 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What fresh vegetables do you need for the dinner salad?",
+        "pron": "vat freş VECtıbılz duu yuu niid for dı Dİnır SElıd",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What fresh vegetables do you believe for the dinner salad?",
+        "pron": "vat freş VECtıbılz duu yuu biLİİV for dı Dİnır SElıd",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; burada bir gereksinim ('need') ifade edilmektedir."
+      },
+      {
+        "en": "What fresh vegetables do you know for the dinner salad?",
+        "pron": "vat freş VECtıbılz duu yuu nou for dı Dİnır SElıd",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili Türkçe cümledeki 'ihtiyacın var' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve 'you' öznesiyle soru sorulurken 'What + isim + do + you + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms questions with 'you' using 'What + noun + do + you + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання з 'you' за схемою 'What + іменник + do + you + need?'."
+  },
+{
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
+    "tr": "Büyükannen neden bahçede küçük bir masa istiyor?",
+    "ua": "Чому́ твоя́ бабу́ся хо́че мале́нький стіл у саду́?",
+    "uaPron": "çoMU tvoYA baBUsya HOçe maLENkıy stil u saDU",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why is your grandmother wanting a small table in the garden?",
+        "pron": "vay iz yor GRENDmadır VONting ı smool TEYbıl in dı GAARdın",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Why does your grandmother want a small table in the garden?",
+        "pron": "vay daz yor GRENDmadır vant ı smool TEYbıl in dı GAARdın",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why do your grandmother want a small table in the garden?",
+        "pron": "vay duu yor GRENDmadır vant ı smool TEYbıl in dı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your grandmother' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why does your grandmother believe a small table in the garden?",
+        "pron": "vay daz yor GRENDmadır biLİİV ı smool TEYbıl in dı GAARdın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; burada bir istek ('want') ifade edilmektedir."
+      },
+      {
+        "en": "Why does your grandmother know a small table in the garden?",
+        "pron": "vay daz yor GRENDmadır nou ı smool TEYbıl in dı GAARdın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek/tanımak) fiili Türkçe cümledeki 'istiyor' ('want') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle neden sorulurken 'Why + does + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and asks for reasons with singular subjects using 'Why + does + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює питання про причину в однині за схемою 'Why + does + підмет + want?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
+    "tr": "Yaşlı beyaz at hakkındaki o uzun hikayeye kim inanıyor?",
+    "ua": "Хто ві́рить у ту до́вгу істо́рію про ста́рого бі́лого коня́?",
+    "uaPron": "hto Vİrıt u tu DOVhu isTOriyu pro STAroho Bİloho koNYA",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Who is believing that long story about the old white horse?",
+        "pron": "huu iz biLİİving det loong STOOri ıBAUT di ould vayt hoors",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Who believe that long story about the old white horse?",
+        "pron": "huu biLİİV det loong STOOri ıBAUT di ould vayt hoors",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve fiil '-s' takısı almalıdır (believes)."
+      },
+      {
+        "en": "Who needs that long story about the old white horse?",
+        "pron": "huu niidz det loong STOOri ıBAUT di ould vayt hoors",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'needs' (ihtiyaç duyuyor) fiili cümlenin anlamını bozar; bağlama göre 'inanıyor' ('believes') kullanılmalıdır."
+      },
+      {
+        "en": "Who wants that long story about the old white horse?",
+        "pron": "huu vants det loong STOOri ıBAUT di ould vayt hoors",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wants' (istiyor) fiili Türkçe cümledeki 'inanıyor' ('believes') anlamını karşılamaz."
+      },
+      {
+        "en": "Who believes that long story about the old white horse?",
+        "pron": "huu biLİİVZ det loong STOOri ıBAUT di ould vayt hoors",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve özne sorularında 'Who + believes?' ('Who believes that long story...?') şeklinde çekimlenir.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and takes '-s' in subject questions ('Who believes that long story...?').",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who believes...?'"
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yer Sorgulama (Stative Verbs - Where Wh-)",
+    "tr": "Erkek kardeşin yeni ayakkabılarını nereden satın almak istiyor?",
+    "ua": "Де твій брат хо́че купи́ти своє́ нове́ взуття́?",
+    "uaPron": "de tviy brat HOçe kuPItı svoYE noVE vzutTYA",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where is your brother wanting to buy his new shoes?",
+        "pron": "veer iz yor BRAdır VONting tu bay hiz nyuu şuuz",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Where do your brother want to buy his new shoes?",
+        "pron": "veer duu yor BRAdır vant tu bay hiz nyuu şuuz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where does your brother believe to buy his new shoes?",
+        "pron": "veer daz yor BRAdır biLİİV tu bay hiz nyuu şuuz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili hem yapı hem anlam olarak cümleye uymaz; burada 'istemek' ('want') fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where does your brother want to buy his new shoes?",
+        "pron": "veer daz yor BRAdır vant tu bay hiz nyuu şuuz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where does your brother know to buy his new shoes?",
+        "pron": "veer daz yor BRAdır nou tu bay hiz nyuu şuuz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili Türkçe cümledeki 'istiyor' ('want') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle yer sorulurken 'Where + does + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and asks about location with singular subjects using 'Where + does + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює питання про місце в однині за схемою 'Where + does + підмет + want?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Tanıma ve Bilgi Bildirme (Stative Verbs - Affirmative)",
+    "tr": "İngilizce öğretmenimiz bu büyük okuldaki her öğrenciyi tanıyor.",
+    "ua": "Наш вчи́тель англі́йської мо́ви зна́є ко́жного у́чня в цій вели́кій шко́лі.",
+    "uaPron": "naş VÇItel anhLİYskoyi MOvı ZNAye KOJnoho UÇnya v tsiy veLIkiy ŞKOli",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Our English teacher knows every student in this big school.",
+        "pron": "aur İNGliş Tİİçır nouz EVri STYUUdınt in dis big skuul",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our English teacher is knowing every student in this big school.",
+        "pron": "aur İNGliş Tİİçır iz NOUing EVri STYUUdınt in dis big skuul",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (tanımak/bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Our English teacher know every student in this big school.",
+        "pron": "aur İNGliş Tİİçır nou EVri STYUUdınt in dis big skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our English teacher' tekil özne ('he/she') olduğu için Geniş Zamanda fiil '-s' takısı almalıdır (knows)."
+      },
+      {
+        "en": "Our English teacher needs every student in this big school.",
+        "pron": "aur İNGliş Tİİçır niidz EVri STYUUdınt in dis big skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'needs' (ihtiyaç duyuyor) fiili cümlenin anlamını bozar; Türkçe cümlede 'tanıyor' ('knows') anlamı vardır."
+      },
+      {
+        "en": "Our English teacher believes every student in this big school.",
+        "pron": "aur İNGliş Tİİçır biLİİVZ EVri STYUUdınt in dis big skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili bağlama uygun değildir; birini tanımak için 'knows' kullanılır."
+      }
+    ],
+    "expTR": "'know' (tanımak, bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle Geniş Zamanda '-s' takısı alarak 'knows' şeklinde kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and takes '-s' ('knows') with singular subjects in the present.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і в однині має форму 'knows'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz İstek Bildirme (Stative Verbs - Negative)",
+    "tr": "Aç kuşlar kışın kuru ekmek istemiyor.",
+    "ua": "Голо́дні птахи́ не хо́чуть сухо́го хлі́ба взи́мку.",
+    "uaPron": "hoLODni ptaHI ne HOçut suHOho HLIba VZIMku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The hungry birds are not wanting dry bread in winter.",
+        "pron": "dı HANGgri bördz aar nat VONting dray bred in VİNtır",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "The hungry birds does not want dry bread in winter.",
+        "pron": "dı HANGgri bördz daz nat vant dray bred in VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The hungry birds' çoğul özne ('they') olduğu için olumsuz cümlede 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "The hungry birds do not want dry bread in winter.",
+        "pron": "dı HANGgri bördz duu nat vant dray bred in VİNtır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The hungry birds do not know dry bread in winter.",
+        "pron": "dı HANGgri bördz duu nat nou dray bred in VİNtır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek/tanımak) fiili cümlenin anlamını bozar; burada bir yiyeceği istememe ('do not want') durumu vardır."
+      },
+      {
+        "en": "The hungry birds do not believe dry bread in winter.",
+        "pron": "dı HANGgri bördz duu nat biLİİV dray bred in VİNtır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'istemiyor' ('do not want') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz cümlede 'do not want' şeklinde kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms negatives with plural subjects using 'do not want'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення у множині через 'do not want'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Seyahat İhtiyacı Sorma (Stative Verbs - Yes/No)",
+    "tr": "Kuzeninin gezi için sıcak bir cekete ihtiyacı var mı?",
+    "ua": "Твоє́му двою́рідному бра́тові потрі́бна те́пла ку́ртка для по́дорожі?",
+    "uaPron": "tvoYEmu dvoYUrıdnomu BRAtoyi potRİBna TEpla KURTka dlya POdoroji",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Is your cousin needing a warm jacket for the trip?",
+        "pron": "iz yor KAzın Nİİding ı voorm CEkıt for dı trip",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Do your cousin need a warm jacket for the trip?",
+        "pron": "duu yor KAzın niid ı voorm CEkıt for dı trip",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousin' tekil özne ('he/she') olduğu için Geniş Zaman sorularında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your cousin need a warm jacket for the trip?",
+        "pron": "daz yor KAzın niid ı voorm CEkıt for dı trip",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your cousin believe a warm jacket for the trip?",
+        "pron": "daz yor KAzın biLİİV ı voorm CEkıt for dı trip",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; burada bir eşyaya ihtiyaç duyma ('need') sorulmaktadır."
+      },
+      {
+        "en": "Does your cousin know a warm jacket for the trip?",
+        "pron": "daz yor KAzın nou ı voorm CEkıt for dı trip",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek/tanımak) fiili Türkçe cümledeki 'ihtiyacı var mı?' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'Does + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms questions with singular subjects using 'Does + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання в однині за схемою 'Does + підмет + need?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
+    "tr": "Turistler şehir merkezine giden yolu bilmiyor mu?",
+    "ua": "Хіба́ тури́сти не зна́ють доро́ги до це́нтру мі́ста?",
+    "uaPron": "hiBA tuRIStı ne ZNAyut doROhı do TSENtru MİSta",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Don't the tourists know the way to the city center?",
+        "pron": "dount dı TUUrısts nou dı vey tu dı Sİti SENtır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't the tourists knowing the way to the city center?",
+        "pron": "aarnt dı TUUrısts NOUing dı vey tu dı Sİti SENtır",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Aren't' ile kullanılmaz."
+      },
+      {
+        "en": "Doesn't the tourists know the way to the city center?",
+        "pron": "DAzınt dı TUUrısts nou dı vey tu dı Sİti SENtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the tourists' çoğul özne ('they') olduğu için olumsuz soruda 'Doesn't' yerine 'Don't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Don't the tourists believe the way to the city center?",
+        "pron": "dount dı TUUrısts biLİİV dı vey tu dı Sİti SENtır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bir yolu bilmek için 'know' kullanılmalıdır."
+      },
+      {
+        "en": "Do the tourists know the way to the city center?",
+        "pron": "duu dı TUUrısts nou dı vey tu dı Sİti SENtır",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz soru sorulurken 'Don't + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and forms negative questions with plural subjects using 'Don't + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання у множині за схемою 'Don't + підмет + know?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Tercih ve Nesne Sorgulama (Stative Verbs - What Wh-)",
+    "tr": "Arkadaşların ne tür müzik dinlemek istiyor?",
+    "ua": "Яку́ му́зику твої́ дру́зі хо́чуть слу́хати?",
+    "uaPron": "yaKU MUzıku tvoYİ DRUzi HOçut SLUhatı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What kind of music are your friends wanting to hear?",
+        "pron": "vat kaynd ov MYUUzik aar yor frendz VONting tu hiır",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "What kind of music does your friends want to hear?",
+        "pron": "vat kaynd ov MYUUzik daz yor frendz vant tu hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friends' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What kind of music do your friends believe to hear?",
+        "pron": "vat kaynd ov MYUUzik duu yor frendz biLİİV tu hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili hem yapı hem anlam olarak cümleye uymaz; burada 'istemek' ('want') fiili kullanılmalıdır."
+      },
+      {
+        "en": "What kind of music do your friends know to hear?",
+        "pron": "vat kaynd ov MYUUzik duu yor frendz nou tu hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili Türkçe cümledeki 'istiyor' ('want') anlamını karşılamaz."
+      },
+      {
+        "en": "What kind of music do your friends want to hear?",
+        "pron": "vat kaynd ov MYUUzik duu yor frendz vant tu hiır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle soru sorulurken 'What kind of + isim + do + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms questions with plural subjects using 'What kind of + noun + do + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює питання у множині за схемою 'What kind of + іменник + do + підмет + want?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yöntem ve Bilgi Sorgulama (Stative Verbs - How Wh-)",
+    "tr": "Annen her çiçeğin adını nasıl biliyor?",
+    "ua": "Як твоя́ ма́ма зна́є на́зву ко́жної кві́тки?",
+    "uaPron": "yak tvoYA MAma ZNAye NAZvu KOJnoyi KVİTkı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How is your mother knowing the name of every flower?",
+        "pron": "hau iz yor MAdır NOUing dı neym ov EVri FLAUır",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "How does your mother know the name of every flower?",
+        "pron": "hau daz yor MAdır nou dı neym ov EVri FLAUır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How do your mother know the name of every flower?",
+        "pron": "hau duu yor MAdır nou dı neym ov EVri FLAUır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your mother' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How does your mother need the name of every flower?",
+        "pron": "hau daz yor MAdır niid dı neym ov EVri FLAUır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; bağlama göre 'bilmek' ('know') fiili kullanılmalıdır."
+      },
+      {
+        "en": "How does your mother want the name of every flower?",
+        "pron": "hau daz yor MAdır vant dı neym ov EVri FLAUır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'How + does + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks how with singular subjects using 'How + does + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання 'як' в однині за схемою 'How + does + підмет + know?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz İnanç Bildirme (Stative Verbs - Negative)",
+    "tr": "En iyi arkadaşım o garip deniz hikayesine inanmıyor.",
+    "ua": "Мій найкра́щий друг не ві́рить у ту ди́вну морську́ істо́рію.",
+    "uaPron": "miy nayKRAşçıy druh ne Vİrıt u tu DIVnu morsKU isTOriyu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My best friend is not believing that strange sea story.",
+        "pron": "may best frend iz nat biLİİving det streync sii STOOri",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My best friend do not believe that strange sea story.",
+        "pron": "may best frend duu nat biLİİV det streync sii STOOri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My best friend' tekil özne ('he/she') olduğu için olumsuz cümlede 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "My best friend does not need that strange sea story.",
+        "pron": "may best frend daz nat niid det streync sii STOOri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; Türkçe cümlede 'inanmıyor' ('does not believe') anlamı vardır."
+      },
+      {
+        "en": "My best friend does not believe that strange sea story.",
+        "pron": "may best frend daz nat biLİİV det streync sii STOOri",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My best friend does not know that strange sea story.",
+        "pron": "may best frend daz nat nou det streync sii STOOri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili bağlama uygun değildir; bir hikayeye inanmamak için 'does not believe' kullanılır."
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz cümlede 'does not believe' şeklinde kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and forms negatives with singular subjects using 'does not believe'.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення в однині через 'does not believe'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Giyim İhtiyacı Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Ağabeyimin akşam yemeği için temiz bir gömleğe ihtiyacı var.",
+    "ua": "Моє́му ста́ршому бра́тові потрі́бна чи́ста соро́чка на вече́рю.",
+    "uaPron": "moYEmu STARşomu BRAtoyi potRİBna ÇISta soROÇka na veÇEryu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My older brother is needing a clean shirt for the dinner.",
+        "pron": "may OULdır BRAdır iz Nİİding ı kliin şört for dı Dİnır",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My older brother need a clean shirt for the dinner.",
+        "pron": "may OULdır BRAdır niid ı kliin şört for dı Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My older brother' tekil özne ('he') olduğu için Geniş Zamanda fiil '-s' takısı almalıdır (needs)."
+      },
+      {
+        "en": "My older brother needs a clean shirt for the dinner.",
+        "pron": "may OULdır BRAdır niidz ı kliin şört for dı Dİnır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My older brother believes a clean shirt for the dinner.",
+        "pron": "may OULdır BRAdır biLİİVZ ı kliin şört for dı Dİnır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili cümlenin anlamını bozar; burada bir gereksinim ('needs') ifade edilmektedir."
+      },
+      {
+        "en": "My older brother knows a clean shirt for the dinner.",
+        "pron": "may OULdır BRAdır nouz ı kliin şört for dı Dİnır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'knows' (biliyor/tanıyor) fiili Türkçe cümledeki 'ihtiyacı var' ('needs') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle Geniş Zamanda '-s' takısı alarak 'needs' şeklinde kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and takes '-s' ('needs') with singular subjects in the present.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і в однині має форму 'needs'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz Bilgi Bildirme (Stative Verbs - Negative)",
+    "tr": "Genç öğrenciler yeni oda numarasını bilmiyor.",
+    "ua": "Молоді́ студе́нти не зна́ють но́вого но́мера кімна́ти.",
+    "uaPron": "moloDİ stuDENtı ne ZNAyut noVOho NOmera kimNAtı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The young students do not know the new room number.",
+        "pron": "dı yang STYUUdınts duu nat nou dı nyuu ruum NAMbır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The young students are not knowing the new room number.",
+        "pron": "dı yang STYUUdınts aar nat NOUing dı nyuu ruum NAMbır",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "The young students does not know the new room number.",
+        "pron": "dı yang STYUUdınts daz nat nou dı nyuu ruum NAMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The young students' çoğul özne ('they') olduğu için olumsuz cümlede 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "The young students do not want the new room number.",
+        "pron": "dı yang STYUUdınts duu nat vant dı nyuu ruum NAMbır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili cümlenin anlamını bozar; Türkçe cümlede 'bilmiyor' ('do not know') anlamı vardır."
+      },
+      {
+        "en": "The young students do not believe the new room number.",
+        "pron": "dı yang STYUUdınts duu nat biLİİV dı nyuu ruum NAMbır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; bir numarayı bilmemek için 'do not know' kullanılır."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz cümlede 'do not know' şeklinde kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and forms negatives with plural subjects using 'do not know'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення у множині через 'do not know'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İnanç ve Düşünce Sorma (Stative Verbs - Yes/No)",
+    "tr": "Teyzen ada hakkındaki o eski hikayeye inanıyor mu?",
+    "ua": "Твоя́ ті́тка ві́рить у ту стару́ істо́рію про о́стрів?",
+    "uaPron": "tvoYA TİTka Vİrıt u tu staRU isTOriyu pro OStriv",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Is your aunt believing that old story about the island?",
+        "pron": "iz yor ent biLİİving det ould STOOri ıBAUT di AYlınd",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Do your aunt believe that old story about the island?",
+        "pron": "duu yor ent biLİİV det ould STOOri ıBAUT di AYlınd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your aunt' tekil özne ('she') olduğu için Geniş Zaman sorularında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your aunt need that old story about the island?",
+        "pron": "daz yor ent niid det ould STOOri ıBAUT di AYlınd",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; burada bir hikayeye inanma ('believe') sorulmaktadır."
+      },
+      {
+        "en": "Does your aunt believe that old story about the island?",
+        "pron": "daz yor ent biLİİV det ould STOOri ıBAUT di AYlınd",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your aunt want that old story about the island?",
+        "pron": "daz yor ent vant det ould STOOri ıBAUT di AYlınd",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'inanıyor mu?' ('believe') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'Does + özne + believe?' kalıbı kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and forms questions with singular subjects using 'Does + subject + believe?'.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює питання в однині за схемою 'Does + підмет + believe?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
+    "tr": "Küçük çocuk neden büyük kırmızı bir elma istiyor?",
+    "ua": "Чому́ мале́нький хло́пчик хо́че вели́ке черво́не я́блуко?",
+    "uaPron": "çoMU maLENkıy HLOPçık HOçe veLIke çerVOne YAbluko",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why is the little boy wanting a big red apple?",
+        "pron": "vay iz dı Lİtıl boy VONting ı big red Epıl",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Why does the little boy want a big red apple?",
+        "pron": "vay daz dı Lİtıl boy vant ı big red Epıl",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why do the little boy want a big red apple?",
+        "pron": "vay duu dı Lİtıl boy vant ı big red Epıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the little boy' tekil özne ('he') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why does the little boy know a big red apple?",
+        "pron": "vay daz dı Lİtıl boy nou ı big red Epıl",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek/tanımak) fiili cümlenin anlamını bozar; bağlama göre 'istemek' ('want') fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why does the little boy believe a big red apple?",
+        "pron": "vay daz dı Lİtıl boy biLİİV ı big red Epıl",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'istiyor' ('want') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle neden sorulurken 'Why + does + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and asks for reasons with singular subjects using 'Why + does + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює питання про причину в однині за схемою 'Why + does + підмет + want?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
+    "tr": "Yeni kitapçının telefon numarasını kim biliyor?",
+    "ua": "Хто зна́є но́мер телефо́ну ново́ї кни́гарні?",
+    "uaPron": "hto ZNAye NOmer teleFOnu noVOyi KNIharni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Who is knowing the phone number of the new book shop?",
+        "pron": "huu iz NOUing dı foun NAMbır ov dı nyuu buk şap",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Who know the phone number of the new book shop?",
+        "pron": "huu nou dı foun NAMbır ov dı nyuu buk şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve fiil '-s' takısı almalıdır (knows)."
+      },
+      {
+        "en": "Who needs the phone number of the new book shop?",
+        "pron": "huu niidz dı foun NAMbır ov dı nyuu buk şap",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'needs' (ihtiyaç duyuyor) fiili cümlenin anlamını bozar; Türkçe cümlede 'biliyor' ('knows') anlamı vardır."
+      },
+      {
+        "en": "Who believes the phone number of the new book shop?",
+        "pron": "huu biLİİVZ dı foun NAMbır ov dı nyuu buk şap",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili bağlama uygun değildir; telefon numarasını bilmek için 'knows' kullanılır."
+      },
+      {
+        "en": "Who knows the phone number of the new book shop?",
+        "pron": "huu nouz dı foun NAMbır ov dı nyuu buk şap",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve özne sorularında 'Who + knows?' ('Who knows the phone number...?') şeklinde çekimlenir.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and takes '-s' in subject questions ('Who knows the phone number...?').",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who knows...?'"
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
+    "tr": "Çocukların maçtan sonra sıcak paltolara ihtiyacı yok mu?",
+    "ua": "Хіба́ ді́тям не потрі́бні те́плі па́льта пі́сля гри?",
+    "uaPron": "hiBA Dİtyam ne potRİBni TEpli PALta PİSlya hry",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Aren't the children needing warm coats after the game?",
+        "pron": "aarnt dı ÇİLdrın Nİİding voorm kouts EFtır dı geym",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Aren't' ile kullanılmaz."
+      },
+      {
+        "en": "Doesn't the children need warm coats after the game?",
+        "pron": "DAzınt dı ÇİLdrın niid voorm kouts EFtır dı geym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the children' çoğul özne ('they') olduğu için olumsuz soruda 'Doesn't' yerine 'Don't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Don't the children believe warm coats after the game?",
+        "pron": "dount dı ÇİLdrın biLİİV voorm kouts EFtır dı geym",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; burada bir gereksinim ('need') sorulmaktadır."
+      },
+      {
+        "en": "Don't the children need warm coats after the game?",
+        "pron": "dount dı ÇİLdrın niid voorm kouts EFtır dı geym",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do the children need warm coats after the game?",
+        "pron": "duu dı ÇİLdrın niid voorm kouts EFtır dı geym",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu? / yok mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz soru sorulurken 'Don't + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms negative questions with plural subjects using 'Don't + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання у множині за схемою 'Don't + підмет + need?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yer Sorgulama (Stative Verbs - Where Wh-)",
+    "tr": "Annen ve baban öğle yemeği için nerede iyi bir yer biliyor?",
+    "ua": "Де твої́ батьки́ зна́ють га́рне мі́сце для обі́ду?",
+    "uaPron": "de tvoYİ batKI ZNAyut HARne MİStse dlya oBİdu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Where do your parents know a good place for lunch?",
+        "pron": "veer duu yor PEIrınts nou ı gud pleys for lanç",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where are your parents knowing a good place for lunch?",
+        "pron": "veer aar yor PEIrınts NOUing ı gud pleys for lanç",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Where does your parents know a good place for lunch?",
+        "pron": "veer daz yor PEIrınts nou ı gud pleys for lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your parents' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where do your parents believe a good place for lunch?",
+        "pron": "veer duu yor PEIrınts biLİİV ı gud pleys for lanç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bir mekanı bilmek için 'know' kullanılmalıdır."
+      },
+      {
+        "en": "Where do your parents need a good place for lunch?",
+        "pron": "veer duu yor PEIrınts niid ı gud pleys for lanç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle yer sorulurken 'Where + do + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks about location with plural subjects using 'Where + do + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання про місце у множині за схемою 'Where + do + підмет + know?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yöntem ve İnanç Sorgulama (Stative Verbs - How Wh-)",
+    "tr": "Yerel halk altın hakkındaki o eski hikayeye nasıl inanıyor?",
+    "ua": "Як місце́ві жи́телі ві́рять у ту стару́ істо́рію про зо́лото?",
+    "uaPron": "yak misTSEvi JIteli Vİryat u tu staRU isTOriyu pro ZOloto",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How are local people believing that old story about gold?",
+        "pron": "hau aar LOUkıl Pİİpıl biLİİving det ould STOOri ıBAUT gould",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "How does local people believe that old story about gold?",
+        "pron": "hau daz LOUkıl Pİİpıl biLİİV det ould STOOri ıBAUT gould",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'local people' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How do local people believe that old story about gold?",
+        "pron": "hau duu LOUkıl Pİİpıl biLİİV det ould STOOri ıBAUT gould",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How do local people need that old story about gold?",
+        "pron": "hau duu LOUkıl Pİİpıl niid det ould STOOri ıBAUT gould",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; bağlama göre 'inanmak' ('believe') fiili kullanılmalıdır."
+      },
+      {
+        "en": "How do local people want that old story about gold?",
+        "pron": "hau duu LOUkıl Pİİpıl vant det ould STOOri ıBAUT gould",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'inanıyor' ('believe') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle soru sorulurken 'How + do + özne + believe?' kalıbı kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and asks how with plural subjects using 'How + do + subject + believe?'.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює питання 'як' у множині за схемою 'How + do + підмет + believe?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yiyecek İsteği Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Aç misafirler bu gece sıcak çorba ve taze ekmek istiyor.",
+    "ua": "Голо́дні го́сті хо́чуть гаря́чого су́пу та сві́жого хлі́ба сього́дні вве́чері.",
+    "uaPron": "hoLODni HOSti HOçut haRYAçoho SUpu ta SVİjoho HLIba syoHODni VVEçeri",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The hungry guests are wanting hot soup and fresh bread tonight.",
+        "pron": "dı HANGgri gests aar VONting hat suup end freş bred tıNAYT",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "The hungry guests wants hot soup and fresh bread tonight.",
+        "pron": "dı HANGgri gests vants hat suup end freş bred tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The hungry guests' çoğul özne ('they') olduğu için fiil '-s' takısı almaz, yalın halde ('want') kullanılır."
+      },
+      {
+        "en": "The hungry guests know hot soup and fresh bread tonight.",
+        "pron": "dı HANGgri gests nou hat suup end freş bred tıNAYT",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; Türkçe cümlede 'istiyor' ('want') anlamı vardır."
+      },
+      {
+        "en": "The hungry guests believe hot soup and fresh bread tonight.",
+        "pron": "dı HANGgri gests biLİİV hat suup end freş bred tıNAYT",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; bir yiyecek istemek için 'want' kullanılır."
+      },
+      {
+        "en": "The hungry guests want hot soup and fresh bread tonight.",
+        "pron": "dı HANGgri gests vant hat suup end freş bred tıNAYT",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle yalın halde ('want') kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and stays in base form ('want') with plural subjects.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і у множині має початкову форму ('want')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz Bilgi Bildirme (Stative Verbs - Negative)",
+    "tr": "Yeni garson kahvenin fiyatını bilmiyor.",
+    "ua": "Нови́й офіціа́нт не зна́є ціни́ ка́ви.",
+    "uaPron": "noVIY ofitsiANT ne ZNAye tsıNI KAvı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The new waiter is not knowing the price of coffee.",
+        "pron": "dı nyuu VEYtır iz nat NOUing dı prays ov KAfi",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "The new waiter does not know the price of coffee.",
+        "pron": "dı nyuu VEYtır daz nat nou dı prays ov KAfi",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The new waiter do not know the price of coffee.",
+        "pron": "dı nyuu VEYtır duu nat nou dı prays ov KAfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The new waiter' tekil özne ('he') olduğu için olumsuz cümlede 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "The new waiter does not want the price of coffee.",
+        "pron": "dı nyuu VEYtır daz nat vant dı prays ov KAfi",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili cümlenin anlamını değiştirir; burada 'bilmiyor' ('does not know') anlamı vardır."
+      },
+      {
+        "en": "The new waiter does not believe the price of coffee.",
+        "pron": "dı nyuu VEYtır daz nat biLİİV dı prays ov KAfi",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'bilmiyor' ('does not know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz cümlede 'does not know' şeklinde kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and forms negatives with singular subjects using 'does not know'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення в однині через 'does not know'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İhtiyaç Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Küçük kızın yağmurlu okul yolu için yeni bir şemsiyeye ihtiyacı var.",
+    "ua": "Твої́й мале́нькій до́ньці потрі́бна нова́ парасо́лька для доро́ги до шко́ли під доще́м.",
+    "uaPron": "tvoYİY maLENkiy DONtsi potRİBna noVA paraSOLka dlya doROhı do ŞKOlı pid doşÇEM",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Your young daughter is needing a new umbrella for school.",
+        "pron": "yor yang DOOtır iz Nİİding ı nyuu amBRElı for skuul",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Your young daughter need a new umbrella for school.",
+        "pron": "yor yang DOOtır niid ı nyuu amBRElı for skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Your young daughter' tekil özne ('she') olduğu için Geniş Zamanda fiil '-s' takısı almalıdır (needs)."
+      },
+      {
+        "en": "Your young daughter believes a new umbrella for school.",
+        "pron": "yor yang DOOtır biLİİVZ ı nyuu amBRElı for skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili cümlenin anlamını bozar; burada bir gereksinim ('needs') ifade edilmektedir."
+      },
+      {
+        "en": "Your young daughter needs a new umbrella for school.",
+        "pron": "yor yang DOOtır niidz ı nyuu amBRElı for skuul",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your young daughter knows a new umbrella for school.",
+        "pron": "yor yang DOOtır nouz ı nyuu amBRElı for skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'knows' (biliyor/tanıyor) fiili Türkçe cümledeki 'ihtiyacı var' ('needs') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle Geniş Zamanda '-s' takısı alarak 'needs' şeklinde kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and takes '-s' ('needs') with singular subjects in the present.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і в однині має форму 'needs'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz İstek Bildirme (Stative Verbs - Negative)",
+    "tr": "Yorgun yolcular uzun uçuştan sonra ağır yemek istemiyor.",
+    "ua": "Вто́млені пасажи́ри не хо́чуть важко́ї ї́жі пі́сля до́вгого перельо́ту.",
+    "uaPron": "VTOMleni pasaJIrı ne HOçut vajKOyi Yİji PİSlya DOVhoho pereLYOtu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The tired passengers do not want heavy food after flight.",
+        "pron": "dı TAYırd PEsıncırz duu nat vant HEvi fuud EFtır flayt",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The tired passengers are not wanting heavy food after flight.",
+        "pron": "dı TAYırd PEsıncırz aar nat VONting HEvi fuud EFtır flayt",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "The tired passengers does not want heavy food after flight.",
+        "pron": "dı TAYırd PEsıncırz daz nat vant HEvi fuud EFtır flayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The tired passengers' çoğul özne ('they') olduğu için olumsuz cümlede 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "The tired passengers do not know heavy food after flight.",
+        "pron": "dı TAYırd PEsıncırz duu nat nou HEvi fuud EFtır flayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek/tanımak) fiili cümlenin anlamını bozar; burada bir yiyeceği istememe ('do not want') durumu vardır."
+      },
+      {
+        "en": "The tired passengers do not believe heavy food after flight.",
+        "pron": "dı TAYırd PEsıncırz duu nat biLİİV HEvi fuud EFtır flayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'istemiyor' ('do not want') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz cümlede 'do not want' şeklinde kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms negatives with plural subjects using 'do not want'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення у множині через 'do not want'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Konum ve Bilgi Sorma (Stative Verbs - Yes/No)",
+    "tr": "Yeni arkadaşların şehir merkezindeki eski kütüphaneyi biliyor mu?",
+    "ua": "Твої́ нові́ дру́зі зна́ють стару́ бібліоте́ку в це́нтрі мі́ста?",
+    "uaPron": "tvoYİ noVİ DRUzi ZNAyut staRU biblioTEku v TSENtri MİSta",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Are your new friends knowing the old library in town?",
+        "pron": "aar yor nyuu frendz NOUing di ould LAYbreri in taun",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek/tanımak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Does your new friends know the old library in town?",
+        "pron": "daz yor nyuu frendz nou di ould LAYbreri in taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your new friends' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'Does' yerine 'Do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Do your new friends know the old library in town?",
+        "pron": "duu yor nyuu frendz nou di ould LAYbreri in taun",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your new friends believe the old library in town?",
+        "pron": "duu yor nyuu frendz biLİİV di ould LAYbreri in taun",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bir yeri bilmek için 'know' kullanılmalıdır."
+      },
+      {
+        "en": "Do your new friends want the old library in town?",
+        "pron": "duu yor nyuu frendz vant di ould LAYbreri in taun",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'biliyor mu?' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek, tanımak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle soru sorulurken 'Do + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and forms questions with plural subjects using 'Do + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання у множині за схемою 'Do + підмет + know?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Nesne Sorgulama (Stative Verbs - What Wh-)",
+    "tr": "Erkek kardeşin bugün doğum günü partisi için ne istiyor?",
+    "ua": "Чого́ твій брат хо́че на вечі́рку до дня наро́дження сього́дні?",
+    "uaPron": "çoHO tviy brat HOçe na veÇİRku do dnya naRODjennya syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What is your brother wanting for his birthday party today?",
+        "pron": "vat iz yor BRAdır VONting for hiz BÖRTdey PAARti tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "What do your brother want for his birthday party today?",
+        "pron": "vat duu yor BRAdır vant for hiz BÖRTdey PAARti tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What does your brother believe for his birthday party today?",
+        "pron": "vat daz yor BRAdır biLİİV for hiz BÖRTdey PAARti tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bağlama göre 'istemek' ('want') fiili kullanılmalıdır."
+      },
+      {
+        "en": "What does your brother know for his birthday party today?",
+        "pron": "vat daz yor BRAdır nou for hiz BÖRTdey PAARti tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili Türkçe cümledeki 'istiyor' ('want') anlamını karşılamaz."
+      },
+      {
+        "en": "What does your brother want for his birthday party today?",
+        "pron": "vat daz yor BRAdır vant for hiz BÖRTdey PAARti tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'What + does + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms questions with singular subjects using 'What + does + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює питання в однині за схемою 'What + does + підмет + want?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
+    "tr": "Kız kardeşin soğuk akşam yürüyüşü için sıcak bir ceket istemiyor mu?",
+    "ua": "Хіба́ твоя́ сестра́ не хо́че те́плої ку́ртки для холо́дної вечі́рньої прогу́лянки?",
+    "uaPron": "hiBA tvoYA sesTRA ne HOçe TEployi KURTkı dlya hoLODnoyi veÇİRnyoyi proHUlyankı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Isn't your sister wanting a warm jacket for the evening?",
+        "pron": "İZınt yor SİStır VONting ı voorm CEkıt for di İİVning",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Isn't' ile kullanılmaz."
+      },
+      {
+        "en": "Doesn't your sister want a warm jacket for the evening?",
+        "pron": "DAzınt yor SİStır vant ı voorm CEkıt for di İİVning",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't your sister want a warm jacket for the evening?",
+        "pron": "dount yor SİStır vant ı voorm CEkıt for di İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için olumsuz soruda 'Don't' yerine 'Doesn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Doesn't your sister believe a warm jacket for the evening?",
+        "pron": "DAzınt yor SİStır biLİİV ı voorm CEkıt for di İİVning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; burada bir giysi isteme ('want') sorulmaktadır."
+      },
+      {
+        "en": "Does your sister want a warm jacket for the evening?",
+        "pron": "daz yor SİStır vant ı voorm CEkıt for di İİVning",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz soru sorulurken 'Doesn't + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms negative questions with singular subjects using 'Doesn't + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання в однині за схемою 'Doesn't + підмет + want?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
+    "tr": "Küçük kuzenlerinin bugün neden sıcak botlara ihtiyacı var?",
+    "ua": "Чому́ твої́м моло́дшим двою́рідним брата́м потрі́бні те́плі чо́боти сього́дні?",
+    "uaPron": "çoMU tvoYİM moLODşım dvoYUrıdnım braTAM potRİBni TEpli ÇObotı syoHODni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why are your young cousins needing warm boots today?",
+        "pron": "vay aar yor yang KAzınz Nİİding voorm buuts tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Why does your young cousins need warm boots today?",
+        "pron": "vay daz yor yang KAzınz niid voorm buuts tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your young cousins' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why do your young cousins need warm boots today?",
+        "pron": "vay duu yor yang KAzınz niid voorm buuts tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why do your young cousins believe warm boots today?",
+        "pron": "vay duu yor yang KAzınz biLİİV voorm buuts tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; burada bir gereksinim ('need') ifade edilmektedir."
+      },
+      {
+        "en": "Why do your young cousins know warm boots today?",
+        "pron": "vay duu yor yang KAzınz nou voorm buuts tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek/tanımak) fiili Türkçe cümledeki 'ihtiyacı var' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle neden sorulurken 'Why + do + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and asks for reasons with plural subjects using 'Why + do + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання про причину у множині за схемою 'Why + do + підмет + need?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yer Sorgulama (Stative Verbs - Where Wh-)",
+    "tr": "Teyzen nerede iyi bir kahve dükkanı biliyor?",
+    "ua": "Де твоя́ ті́тка зна́є хоро́шу кав'я́рню?",
+    "uaPron": "de tvoYA TİTka ZNAye hoROşu kavYARnyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Where does your aunt know a good coffee shop?",
+        "pron": "veer daz yor ent nou ı gud KAfi şap",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where is your aunt knowing a good coffee shop?",
+        "pron": "veer iz yor ent NOUing ı gud KAfi şap",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Where do your aunt know a good coffee shop?",
+        "pron": "veer duu yor ent nou ı gud KAfi şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your aunt' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where does your aunt believe a good coffee shop?",
+        "pron": "veer daz yor ent biLİİV ı gud KAfi şap",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bir mekanı bilmek için 'know' kullanılmalıdır."
+      },
+      {
+        "en": "Where does your aunt need a good coffee shop?",
+        "pron": "veer daz yor ent niid ı gud KAfi şap",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle yer sorulurken 'Where + does + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks about location with singular subjects using 'Where + does + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання про місце в однині за схемою 'Where + does + підмет + know?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
+    "tr": "Yeşil kuş hakkındaki o komik hikayeye kim inanıyor?",
+    "ua": "Хто ві́рить у ту смішну́ істо́рію про зеле́ного пта́ха?",
+    "uaPron": "hto Vİrıt u tu smişNU isTOriyu pro zeLEnoho PTAha",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Who is believing that funny story about the green bird?",
+        "pron": "huu iz biLİİving det FAni STOOri ıBAUT dı griin börd",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Who believe that funny story about the green bird?",
+        "pron": "huu biLİİV det FAni STOOri ıBAUT dı griin börd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve fiil '-s' takısı almalıdır (believes)."
+      },
+      {
+        "en": "Who needs that funny story about the green bird?",
+        "pron": "huu niidz det FAni STOOri ıBAUT dı griin börd",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'needs' (ihtiyaç duyuyor) fiili cümlenin anlamını bozar; bağlama göre 'inanıyor' ('believes') kullanılmalıdır."
+      },
+      {
+        "en": "Who wants that funny story about the green bird?",
+        "pron": "huu vants det FAni STOOri ıBAUT dı griin börd",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wants' (istiyor) fiili Türkçe cümledeki 'inanıyor' ('believes') anlamını karşılamaz."
+      },
+      {
+        "en": "Who believes that funny story about the green bird?",
+        "pron": "huu biLİİVZ det FAni STOOri ıBAUT dı griin börd",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve özne sorularında 'Who + believes?' ('Who believes that funny story...?') şeklinde çekimlenir.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and takes '-s' in subject questions ('Who believes that funny story...?').",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who believes...?'"
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İçecek İsteği Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Susamış arkadaşlarımız öğle yemeğinden sonra soğuk portakal suyu istiyor.",
+    "ua": "На́ші спра́глі дру́зі хо́чуть холо́дного апельси́нового со́ку пі́сля обі́ду.",
+    "uaPron": "NAşi SPRAHli DRUzi HOçut hoLODnoho apelSInovoho SOku PİSlya oBİdu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Our thirsty friends are wanting cold orange juice after lunch.",
+        "pron": "aur TÖRSti frendz aar VONting kould OOrınc cuus EFtır lanç",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Our thirsty friends want cold orange juice after lunch.",
+        "pron": "aur TÖRSti frendz vant kould OOrınc cuus EFtır lanç",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our thirsty friends wants cold orange juice after lunch.",
+        "pron": "aur TÖRSti frendz vants kould OOrınc cuus EFtır lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our thirsty friends' çoğul özne ('they') olduğu için fiil '-s' takısı almaz, yalın halde ('want') kullanılır."
+      },
+      {
+        "en": "Our thirsty friends know cold orange juice after lunch.",
+        "pron": "aur TÖRSti frendz nou kould OOrınc cuus EFtır lanç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; Türkçe cümlede 'istiyor' ('want') anlamı vardır."
+      },
+      {
+        "en": "Our thirsty friends believe cold orange juice after lunch.",
+        "pron": "aur TÖRSti frendz biLİİV kould OOrınc cuus EFtır lanç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; bir içecek istemek için 'want' kullanılır."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle yalın halde ('want') kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and stays in base form ('want') with plural subjects.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і у множині має початкову форму ('want')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz İnanç Bildirme (Stative Verbs - Negative)",
+    "tr": "Küçük erkek kardeşim o komik hayvan hikayesine inanmıyor.",
+    "ua": "Мій моло́дший брат не ві́рить у ту смішну́ істо́рію про твари́н.",
+    "uaPron": "miy moLODşıy brat ne Vİrıt u tu smişNU isTOriyu pro tvaRIN",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My little brother is not believing that funny animal story.",
+        "pron": "may Lİtıl BRAdır iz nat biLİİving det FAni Enımıl STOOri",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My little brother do not believe that funny animal story.",
+        "pron": "may Lİtıl BRAdır duu nat biLİİV det FAni Enımıl STOOri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My little brother' tekil özne ('he') olduğu için olumsuz cümlede 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "My little brother does not need that funny animal story.",
+        "pron": "may Lİtıl BRAdır daz nat niid det FAni Enımıl STOOri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını değiştirir; burada 'inanmıyor' ('does not believe') anlamı vardır."
+      },
+      {
+        "en": "My little brother does not believe that funny animal story.",
+        "pron": "may Lİtıl BRAdır daz nat biLİİV det FAni Enımıl STOOri",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My little brother does not know that funny animal story.",
+        "pron": "may Lİtıl BRAdır daz nat nou det FAni Enımıl STOOri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili Türkçe cümledeki 'inanmıyor' ('does not believe') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz cümlede 'does not believe' şeklinde kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and forms negatives with singular subjects using 'does not believe'.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення в однині через 'does not believe'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Günlük Aktivite (Present Continuous - Affirmative)",
+    "tr": "Annem şu anda bahçede renkli çiçekleri suluyor.",
+    "ua": "Моя́ ма́ма за́раз полива́є різнокольоро́ві кві́ти в саду́.",
+    "uaPron": "moYA MAma ZAraz polıVAye riznokolyoROvi KVİtı v saDU",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My mother waters the colorful flowers in the garden now.",
+        "pron": "may MAdır VOOtırz dı KAlırfıl FLAUırz in dı GAARdın nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında devam eden bir eylemi gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('is watering') kullanılır."
+      },
+      {
+        "en": "My mother are watering the colorful flowers in the garden now.",
+        "pron": "may MAdır aar VOOtıring dı KAlırfıl FLAUırz in dı GAARdın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My mother' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My mother is watering the colorful flowers in the garden now.",
+        "pron": "may MAdır iz VOOtıring dı KAlırfıl FLAUırz in dı GAARdın nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My mother is knowing the colorful flowers in the garden now.",
+        "pron": "may MAdır iz NOUing dı KAlırfıl FLAUırz in dı GAARdın nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('suluyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My mother watering the colorful flowers in the garden now.",
+        "pron": "may MAdır VOOtıring dı KAlırfıl FLAUırz in dı GAARdın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman kurarken özne ('My mother') ile '-ing' alan fiil arasında 'is' yardımcı fiili eksik bırakılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemler tekil öznelerle 'is + V-ing' ('is watering') yapısıyla anlatılır.",
+    "expEN": "Actions happening right now ('now') with singular subjects use 'is + V-ing' ('is watering').",
+    "expUA": "Дії, що відбуваються зараз ('now'), в однині виражаються формою 'is + V-ing' ('is watering')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Erkek kardeşim bu hafta yeni okul otobüsüne binmiyor.",
+    "ua": "Мій брат не ї́здить но́вим шкільни́м авто́бусом цьо́го ти́жня.",
+    "uaPron": "miy brat ne YİZdıt noVIM şkilNIM avTObusom TSYOho TIJnya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My brother is not taking the new school bus this week.",
+        "pron": "may BRAdır iz nat TEYking dı nyuu skuul bas dis viik",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother does not take the new school bus this week.",
+        "pron": "may BRAdır daz nat teyk dı nyuu skuul bas dis viik",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this week' (bu hafta) geçici bir durumu anlattığı için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('is not taking') kullanılır."
+      },
+      {
+        "en": "My brother are not taking the new school bus this week.",
+        "pron": "may BRAdır aar nat TEYking dı nyuu skuul bas dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için olumsuz yapıda 'are not' yerine 'is not' kullanılır."
+      },
+      {
+        "en": "My brother is not needing the new school bus this week.",
+        "pron": "may BRAdır iz nat Nİİding dı nyuu skuul bas dis viik",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('binmiyor' yerine 'ihtiyaç duymuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My brother not taking the new school bus this week.",
+        "pron": "may BRAdır nat TEYking dı nyuu skuul bas dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken tekil özneden sonra 'is' yardımcı fiili mutlaka kullanılmalıdır."
+      }
+    ],
+    "expTR": "'this week' (bu hafta) gibi geçici dönemlerde yapılmayan eylemler tekil öznelerle 'is not + V-ing' ('is not taking') kalıbıyla ifade edilir.",
+    "expEN": "Temporary negative actions happening 'this week' with singular subjects use 'is not + V-ing' ('is not taking').",
+    "expUA": "Тимчасові заперечні дії ('this week') в однині виражаються схемою 'is not + V-ing' ('is not taking')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Grup Aktivitesi Sorusu (Present Continuous - Yes/No)",
+    "tr": "Çocuklar şu anda parkta sıcak yemeklerini mi yiyor?",
+    "ua": "Ді́ти за́раз їдя́ть свій те́плий обі́д у па́рку?",
+    "uaPron": "Dİtı ZAraz yiDYAT sviy TEplıy oBİD u PARku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Do the children eat their warm lunch in the park now?",
+        "pron": "duu dı ÇİLdrın iit deır voorm lanç in dı paark nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Are ... eating') kullanılır."
+      },
+      {
+        "en": "Is the children eating their warm lunch in the park now?",
+        "pron": "iz dı ÇİLdrın İİting deır voorm lanç in dı paark nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the children' çoğul özne ('they') olduğu için soruda 'Is' yerine 'Are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Do the children eating their warm lunch in the park now?",
+        "pron": "duu dı ÇİLdrın İİting deır voorm lanç in dı paark nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Do' değil 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are the children wanting their warm lunch in the park now?",
+        "pron": "aar dı ÇİLdrın VONting deır voorm lanç in dı paark nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yiyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Are the children eating their warm lunch in the park now?",
+        "pron": "aar dı ÇİLdrın İİting deır voorm lanç in dı paark nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemler çoğul öznelerle 'Are + özne + V-ing?' ('Are the children eating...?') kalıbıyla sorulur.",
+    "expEN": "Ask about ongoing actions right now ('now') with plural subjects using 'Are + subject + V-ing?' ('Are the children eating...?').",
+    "expUA": "Для запитань про дії, що тривають зараз ('now'), у множині вживається схема 'Are + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Baban bugün eski mavi arabasını yıkamıyor mu?",
+    "ua": "Хіба́ твій ба́тько не ми́є свою́ стару́ си́ню маши́ну сього́дні?",
+    "uaPron": "hiBA tviy BATko ne MIye svoYU staRU SInyu maŞInu syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Doesn't your father wash his old blue car today?",
+        "pron": "DAzınt yor FAAdır vaş hiz ould bluu kaar tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu anki geçici durumu sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Isn't ... washing') kullanılır."
+      },
+      {
+        "en": "Isn't your father washing his old blue car today?",
+        "pron": "İZınt yor FAAdır VAşing hiz ould bluu kaar tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't your father washing his old blue car today?",
+        "pron": "aarnt yor FAAdır VAşing hiz ould bluu kaar tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your father' tekil özne ('he') olduğu için olumsuz soruda 'Aren't' yerine 'Isn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Is your father washing his old blue car today?",
+        "pron": "iz yor FAAdır VAşing hiz ould bluu kaar tıDEY",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-mıyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Isn't your father believing his old blue car today?",
+        "pron": "İZınt yor FAAdır biLİİving hiz ould bluu kaar tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yıkamıyor' yerine 'inanmıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle 'today' (bugün) devam eden bir durumla ilgili şaşkınlık bildiren olumsuz sorular 'Isn't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with singular subjects use 'Isn't + subject + V-ing?' ('Isn't your father washing...?').",
+    "expUA": "Заперечні питання в Present Continuous для однини будуються за схемою 'Isn't + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yer Sorgulama (Present Continuous - Where Wh-)",
+    "tr": "Kuzenlerin bu hafta sonu yeni arkadaşlarıyla nerede buluşuyor?",
+    "ua": "Де твої́ двою́рідні брати́ зустріча́ються зі свої́ми нови́ми дру́зями цих вихідни́х?",
+    "uaPron": "de tvoYİ dvoYUrıdni braTI zustriÇAyutsya zi svoYİmı noVImı DRUzyamı tsıh vıhidNIH",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where do your cousins meet their new friends this weekend?",
+        "pron": "veer duu yor KAzınz miit deır nyuu frendz dis Vİİkend",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this weekend' (bu hafta sonu) için yapılmış kesin buluşma planı Şimdiki Zaman ('are ... meeting') ile sorulur."
+      },
+      {
+        "en": "Where is your cousins meeting their new friends this weekend?",
+        "pron": "veer iz yor KAzınz Mİİting deır nyuu frendz dis Vİİkend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousins' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where your cousins are meeting their new friends this weekend?",
+        "pron": "veer yor KAzınz aar Mİİting deır nyuu frendz dis Vİİkend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'are' yardımcı fiili özneden ('your cousins') önce yer almalıdır."
+      },
+      {
+        "en": "Where are your cousins meeting their new friends this weekend?",
+        "pron": "veer aar yor KAzınz Mİİting deır nyuu frendz dis Vİİkend",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where are your cousins knowing their new friends this weekend?",
+        "pron": "veer aar yor KAzınz NOUing deır nyuu frendz dis Vİİkend",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('buluşuyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "'this weekend' gibi yakın zamanlı kesin buluşma planları çoğul öznelerle 'Where + are + özne + V-ing?' ('Where are your cousins meeting...?') kalıbıyla sorulur.",
+    "expEN": "Fixed near-future meeting plans with plural subjects are asked using 'Where + are + subject + V-ing?' ('Where are your cousins meeting...?').",
+    "expUA": "Для запитань про заплановані зустрічі найближчим часом ('this weekend') у множині вживається схема 'Where + are + підмет + V-ing?'."
+  },
 
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
+    "tr": "Annen akşam yemeği için ne tür bir kek pişiriyor?",
+    "ua": "Яки́й торт твоя́ ма́ма пече́ на вече́рю?",
+    "uaPron": "yaKIY tort tvoYA MAma peÇE na veÇEryu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What kind of cake does your mother bake for dinner?",
+        "pron": "vat kaynd ov keyk daz yor MAdır beyk for Dİnır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda mutfakta devam eden bir pişirme eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... baking') kullanılır."
+      },
+      {
+        "en": "What kind of cake is your mother baking for dinner?",
+        "pron": "vat kaynd ov keyk iz yor MAdır BEYking for Dİnır",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What kind of cake does your mother baking for dinner?",
+        "pron": "vat kaynd ov keyk daz yor MAdır BEYking for Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'does' değil 'is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What kind of cake is your mother knowing for dinner?",
+        "pron": "vat kaynd ov keyk iz yor MAdır NOUing for Dİnır",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('pişiriyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "What kind of cake your mother is baking for dinner?",
+        "pron": "vat kaynd ov keyk yor MAdır iz BEYking for Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your mother') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir eylemin nesnesi tekil öznelerle 'What kind of + isim + is + özne + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask about the object of an ongoing action right now with singular subjects using 'What kind of + noun + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про об'єкт дії, що триває зараз, в однині вживається схема 'What kind of + іменник + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Neden Sorgulama (Present Continuous - Why Wh-)",
+    "tr": "Küçük erkek çocuklar neden okul kapısına doğru koşuyor?",
+    "ua": "Чому́ мале́нькі хло́пчики біжа́ть до шкільни́х ворі́т?",
+    "uaPron": "çoMU maLENki HLOPçıkı biJAT do şkilNIH voRİT",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why do the little boys run to the school gate?",
+        "pron": "vay duu dı Lİtıl boyz ran tu dı skuul geyt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda göz önünde gerçekleşen bir hareketin nedeni sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... running') kullanılır."
+      },
+      {
+        "en": "Why is the little boys running to the school gate?",
+        "pron": "vay iz dı Lİtıl boyz RAning tu dı skuul geyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the little boys' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why the little boys are running to the school gate?",
+        "pron": "vay dı Lİtıl boyz aar RAning tu dı skuul geyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'are' yardımcı fiili özneden ('the little boys') önce gelmelidir."
+      },
+      {
+        "en": "Why are the little boys running to the school gate?",
+        "pron": "vay aar dı Lİtıl boyz RAning tu dı skuul geyt",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why are the little boys wanting to the school gate?",
+        "pron": "vay aar dı Lİtıl boyz VONting tu dı skuul geyt",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('koşuyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir eylemin nedeni çoğul öznelerle 'Why + are + özne + V-ing?' ('Why are the little boys running...?') kalıbıyla sorulur.",
+    "expEN": "Ask for the reason of an ongoing action right now with plural subjects using 'Why + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про причину дії, що триває зараз, у множині вживається схема 'Why + are + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
+    "tr": "Şu anda bahçede büyükbabana kim yardım ediyor?",
+    "ua": "Хто за́раз допомага́є твоє́му дідусе́ві в саду́?",
+    "uaPron": "hto ZAraz dopomaHAye tvoYEmu diduSEvi v saDU",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Who is helping your grandfather in the garden right now?",
+        "pron": "huu iz HELping yor GRENDfaadır in dı GAARdın rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who helps your grandfather in the garden right now?",
+        "pron": "huu helps yor GRENDfaadır in dı GAARdın rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (tam şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is helping') kullanılır."
+      },
+      {
+        "en": "Who are helping your grandfather in the garden right now?",
+        "pron": "huu aar HELping yor GRENDfaadır in dı GAARdın rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' tekil kabul edildiği için yardımcı fiil 'are' değil 'is' olmalıdır."
+      },
+      {
+        "en": "Who is needing your grandfather in the garden right now?",
+        "pron": "huu iz Nİİding yor GRENDfaadır in dı GAARdın rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yardım ediyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Who helping your grandfather in the garden right now?",
+        "pron": "huu HELping yor GRENDfaadır in dı GAARdın rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman özne sorularında 'Who' ile '-ing' alan fiil arasında 'is' yardımcı fiili eksik bırakılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') eylemi yapan kişiyi sorarken 'Who + is + V-ing?' ('Who is helping...?') kalıbı kullanılır.",
+    "expEN": "Ask who is performing an action right now using 'Who + is + V-ing?' ('Who is helping...?').",
+    "expUA": "Щоб запитати, хто виконує дію зараз ('right now'), вживається схема 'Who + is + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Günlük Aktivite (Present Continuous - Affirmative)",
+    "tr": "Komşularımız bu güneşli sabahta beyaz evlerini boyuyor.",
+    "ua": "На́ші сусі́ди фа́рбують свій бі́лий буди́нок цьо́го со́нячного ра́нку.",
+    "uaPron": "NAşi suSİdı farBUyut sviy Bİlıy buDInok TSYOho SOnyaçnoho RANku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Our neighbors paint their white house this sunny morning.",
+        "pron": "aur NEYbırz peynt deır vayt haus dis SAni MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this sunny morning' (bu güneşli sabah) içinde bulunduğumuz anda süren işi anlattığı için Şimdiki Zaman ('are painting') kullanılır."
+      },
+      {
+        "en": "Our neighbors is painting their white house this sunny morning.",
+        "pron": "aur NEYbırz iz PEYNting deır vayt haus dis SAni MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our neighbors' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Our neighbors painting their white house this sunny morning.",
+        "pron": "aur NEYbırz PEYNting deır vayt haus dis SAni MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda özne ile '-ing' alan fiil arasında 'are' yardımcı fiili mutlaka kullanılmalıdır."
+      },
+      {
+        "en": "Our neighbors are believing their white house this sunny morning.",
+        "pron": "aur NEYbırz aar biLİİving deır vayt haus dis SAni MOORning",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('boyuyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Our neighbors are painting their white house this sunny morning.",
+        "pron": "aur NEYbırz aar PEYNting deır vayt haus dis SAni MOORning",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "İçinde bulunulan zamanda devam eden eylemler çoğul öznelerle 'are + V-ing' ('are painting') yapısıyla ifade edilir.",
+    "expEN": "Ongoing actions happening at the present time with plural subjects use 'are + V-ing' ('are painting').",
+    "expUA": "Дії, що тривають у теперішній момент, у множині виражаються формою 'are + V-ing' ('are painting')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Küçük kız kardeşim bugün mavi paltosunu giymiyor.",
+    "ua": "Моя́ моло́дша сестра́ не но́сить своє́ си́нє пальто́ сього́дні.",
+    "uaPron": "moYA moLODşa sesTRA ne NOsıt svoYE SInye palTO syoHODni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My younger sister does not wear her blue coat today.",
+        "pron": "may YANGgır SİStır daz nat veer hör bluu kout tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir durumu anlattığı için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('is not wearing') kullanılır."
+      },
+      {
+        "en": "My younger sister are not wearing her blue coat today.",
+        "pron": "may YANGgır SİStır aar nat VEEring hör bluu kout tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My younger sister' tekil özne ('she') olduğu için olumsuz yapıda 'are not' yerine 'is not' kullanılır."
+      },
+      {
+        "en": "My younger sister is not wearing her blue coat today.",
+        "pron": "may YANGgır SİStır iz nat VEEring hör bluu kout tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My younger sister is not wanting her blue coat today.",
+        "pron": "may YANGgır SİStır iz nat VONting hör bluu kout tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('giymiyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My younger sister not wearing her blue coat today.",
+        "pron": "may YANGgır SİStır nat VEEring hör bluu kout tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken tekil özneden sonra 'is' yardımcı fiili eksik bırakılamaz."
+      }
+    ],
+    "expTR": "'today' (bugün) gibi geçici durumlarda yapılmayan eylemler tekil öznelerle 'is not + V-ing' ('is not wearing') kalıbıyla anlatılır.",
+    "expEN": "Temporary negative actions happening 'today' with singular subjects use 'is not + V-ing' ('is not wearing').",
+    "expUA": "Тимчасові заперечні дії ('today') в однині виражаються схемою 'is not + V-ing' ('is not wearing')."
+  },
+{
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Spor Aktivitesi Sorusu (Present Continuous - Yes/No)",
+    "tr": "Kuzenlerin şu anda kulüpte masa tenisi mi oynuyor?",
+    "ua": "Твої́ двою́рідні брати́ за́раз гра́ють у насті́льний те́ніс у клу́бі?",
+    "uaPron": "tvoYİ dvoYUrıdni braTI ZAraz HRAyut u nasTİLnyy TEnis u KLUbi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Do your cousins play table tennis at the club now?",
+        "pron": "duu yor KAzınz pley TEYbıl TEnis et dı klab nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Are ... playing') kullanılır."
+      },
+      {
+        "en": "Is your cousins playing table tennis at the club now?",
+        "pron": "iz yor KAzınz PLEYing TEYbıl TEnis et dı klab nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousins' çoğul özne ('they') olduğu için soruda 'Is' yerine 'Are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are your cousins playing table tennis at the club now?",
+        "pron": "aar yor KAzınz PLEYing TEYbıl TEnis et dı klab nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are your cousins knowing table tennis at the club now?",
+        "pron": "aar yor KAzınz NOUing TEYbıl TEnis et dı klab nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('oynuyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Do your cousins playing table tennis at the club now?",
+        "pron": "duu yor KAzınz PLEYing TEYbıl TEnis et dı klab nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Do' değil 'Are' yardımcı fiili kullanılır."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemler çoğul öznelerle 'Are + özne + V-ing?' ('Are your cousins playing...?') kalıbıyla sorulur.",
+    "expEN": "Ask about ongoing actions right now ('now') with plural subjects using 'Are + subject + V-ing?' ('Are your cousins playing...?').",
+    "expUA": "Для запитань про дії, що тривають зараз ('now'), у множині вживається схема 'Are + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Kız kardeşin mutfakta taze portakal suyu sıkmıyor mu?",
+    "ua": "Хіба́ твоя́ сестра́ не ро́бить сві́жий апельси́новий сік на ку́хні?",
+    "uaPron": "hiBA tvoYA sesTRA ne RObıt SVİjıy apelSInovıy sik na KUHni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Isn't your sister making fresh orange juice in the kitchen?",
+        "pron": "İZınt yor SİStır MEYking freş OOrınc cuus in dı Kİçın",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't your sister make fresh orange juice in the kitchen?",
+        "pron": "DAzınt yor SİStır meyk freş OOrınc cuus in dı Kİçın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda mutfakta gerçekleşen durumla ilgili şaşkınlık sorulurken Geniş Zaman yerine Şimdiki Zaman ('Isn't ... making') kullanılır."
+      },
+      {
+        "en": "Aren't your sister making fresh orange juice in the kitchen?",
+        "pron": "aarnt yor SİStır MEYking freş OOrınc cuus in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için olumsuz soruda 'Aren't' yerine 'Isn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Is your sister making fresh orange juice in the kitchen?",
+        "pron": "iz yor SİStır MEYking freş OOrınc cuus in dı Kİçın",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-mıyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Isn't your sister wanting fresh orange juice in the kitchen?",
+        "pron": "İZınt yor SİStır VONting freş OOrınc cuus in dı Kİçın",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yapmıyor/sıkmıyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle konuşma anında devam eden bir durumla ilgili şaşkınlık bildiren olumsuz sorular 'Isn't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with singular subjects use 'Isn't + subject + V-ing?' ('Isn't your sister making...?').",
+    "expUA": "Заперечні питання в Present Continuous для однини будуються за схемою 'Isn't + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yer Sorgulama (Present Continuous - Where Wh-)",
+    "tr": "Baban bugün akşam yemeği için nereden taze balık alıyor?",
+    "ua": "Де твій ба́тько купу́є сві́жу ри́бу на вече́рю сього́дні?",
+    "uaPron": "de tviy BATko kuPUye SVİju RIbu na veÇEryu syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Where does your father buy fresh fish for dinner today?",
+        "pron": "veer daz yor FAAdır bay freş fiş for Dİnır tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) süren geçici bir alışveriş eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... buying') kullanılır."
+      },
+      {
+        "en": "Where are your father buying fresh fish for dinner today?",
+        "pron": "veer aar yor FAAdır BAYing freş fiş for Dİnır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your father' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where your father is buying fresh fish for dinner today?",
+        "pron": "veer yor FAAdır iz BAYing freş fiş for Dİnır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your father') önce yer almalıdır."
+      },
+      {
+        "en": "Where is your father needing fresh fish for dinner today?",
+        "pron": "veer iz yor FAAdır Nİİding freş fiş for Dİnır tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('alıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where is your father buying fresh fish for dinner today?",
+        "pron": "veer iz yor FAAdır BAYing freş fiş for Dİnır tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında veya 'today' (bugün) devam eden bir eylemin yeri tekil öznelerle 'Where + is + özne + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask about the location of an ongoing action today with singular subjects using 'Where + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про місце дії, що триває сьогодні ('today'), в однині вживається схема 'Where + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
+    "tr": "Arkadaşların gezi için çantalarına hangi sıcak kıyafetleri koyuyor?",
+    "ua": "Яки́й те́плий о́дяг твої́ дру́зі паку́ють для по́дорожі?",
+    "uaPron": "yaKIY TEplıy Odyah tvoYİ DRUzi paKUyut dlya POdoroji",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What warm clothes do your friends pack for the trip?",
+        "pron": "vat voorm kloudz duu yor frendz pek for dı trip",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda gezi hazırlığı sırasında yapılan eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... packing') kullanılır."
+      },
+      {
+        "en": "What warm clothes are your friends packing for the trip?",
+        "pron": "vat voorm kloudz aar yor frendz PEking for dı trip",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What warm clothes is your friends packing for the trip?",
+        "pron": "vat voorm kloudz iz yor frendz PEking for dı trip",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friends' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What warm clothes are your friends believing for the trip?",
+        "pron": "vat voorm kloudz aar yor frendz biLİİving for dı trip",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('paketleniyor/koyuyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "What warm clothes your friends are packing for the trip?",
+        "pron": "vat voorm kloudz yor frendz aar PEking for dı trip",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'are' yardımcı fiili özneden ('your friends') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir hazırlığın nesnesi çoğul öznelerle 'What + isim + are + özne + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask about the object of an ongoing preparation with plural subjects using 'What + noun + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про об'єкт підготовки зараз, у множині вживається схема 'What + іменник + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Neden Sorgulama (Present Continuous - Why Wh-)",
+    "tr": "Küçük kız neden kapalı kapının yanında ağlıyor?",
+    "ua": "Чому́ мале́нька ді́вчинка пла́че бі́ля зачи́нених двере́й?",
+    "uaPron": "çoMU maLENka DİVçınka PLAçe Bİlya zaÇInenıh dveREY",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why does the little girl cry near the closed door?",
+        "pron": "vay daz dı Lİtıl görl kray niır dı klouzd door",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda gerçekleşen bir durumun nedeni sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... crying') kullanılır."
+      },
+      {
+        "en": "Why are the little girl crying near the closed door?",
+        "pron": "vay aar dı Lİtıl görl KRAYing niır dı klouzd door",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the little girl' tekil özne ('she') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why the little girl is crying near the closed door?",
+        "pron": "vay dı Lİtıl görl iz KRAYing niır dı klouzd door",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('the little girl') önce gelmelidir."
+      },
+      {
+        "en": "Why is the little girl crying near the closed door?",
+        "pron": "vay iz dı Lİtıl görl KRAYing niır dı klouzd door",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why is the little girl knowing near the closed door?",
+        "pron": "vay iz dı Lİtıl görl NOUing niır dı klouzd door",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('ağlıyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir durumun nedeni tekil öznelerle 'Why + is + özne + V-ing?' ('Why is the little girl crying...?') kalıbıyla sorulur.",
+    "expEN": "Ask for the reason of an ongoing action right now with singular subjects using 'Why + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про причину дії, що триває зараз, в однині вживається схема 'Why + is + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Ulaşım ve Yöntem Sorgulama (Present Continuous - How Wh-)",
+    "tr": "Kız kardeşin bu sabah havaalanına nasıl gidiyor?",
+    "ua": "Як твоя́ сестра́ ї́де в аеропо́рт сього́дні вра́нці?",
+    "uaPron": "yak tvoYA sesTRA Yİde v aeroPORT syoHODni VRANtsi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How does your sister go to the airport this morning?",
+        "pron": "hau daz yor SİStır gou tu di EIrpoort dis MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this morning' (bu sabah) şu anki geçici yolculuğu sorduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... going') kullanılır."
+      },
+      {
+        "en": "How are your sister going to the airport this morning?",
+        "pron": "hau aar yor SİStır GOUing tu di EIrpoort dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "How is your sister going to the airport this morning?",
+        "pron": "hau iz yor SİStır GOUing tu di EIrpoort dis MOORning",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How is your sister knowing to the airport this morning?",
+        "pron": "hau iz yor SİStır NOUing tu di EIrpoort dis MOORning",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('gidiyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "How your sister is going to the airport this morning?",
+        "pron": "hau yor SİStır iz GOUing tu di EIrpoort dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your sister') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında veya 'this morning' (bu sabah) devam eden bir yolculuğun nasıl yapıldığını sormak için tekil öznelerle 'How + is + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask how an ongoing trip this morning is happening with singular subjects using 'How + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати, як відбувається поїздка цього ранку ('this morning'), в однині вживається схема 'How + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Günlük Aktivite (Present Continuous - Affirmative)",
+    "tr": "Annem ve babam sokak pazarından taze meyve alıyor.",
+    "ua": "Мої́ батьки́ купу́ють сві́жі фру́кти на ву́личному ри́нку.",
+    "uaPron": "moYİ batKI kuPUyut SVİji FRUKtı na VUlıçnomu RINku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My parents are buying fresh fruit at the street market.",
+        "pron": "may PEIrınts aar BAYing freş fruut et dı striit MAARkıt",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My parents buy fresh fruit at the street market now.",
+        "pron": "may PEIrınts bay freş fruut et dı striit MAARkıt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda pazarda devam eden alışveriş eylemini anlatmak için Geniş Zaman yerine Şimdiki Zaman ('are buying') kullanılır."
+      },
+      {
+        "en": "My parents is buying fresh fruit at the street market.",
+        "pron": "may PEIrınts iz BAYing freş fruut et dı striit MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My parents' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My parents are needing fresh fruit at the street market.",
+        "pron": "may PEIrınts aar Nİİding freş fruut et dı striit MAARkıt",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('alıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My parents buying fresh fruit at the street market now.",
+        "pron": "may PEIrınts BAYing freş fruut et dı striit MAARkıt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda özne ile '-ing' alan fiil arasında 'are' yardımcı fiili mutlaka kullanılmalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler çoğul öznelerle 'are + V-ing' ('are buying') yapısıyla ifade edilir.",
+    "expEN": "Actions happening right now with plural subjects use 'are + V-ing' ('are buying').",
+    "expUA": "Дії, що тривають зараз, у множині виражаються формою 'are + V-ing' ('are buying')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Genç öğretmenimiz bugün kütüphanede çalışmıyor.",
+    "ua": "Наш молоди́й вчи́тель не працю́є в бібліоте́ці сього́дні.",
+    "uaPron": "naş moloDIY VÇItel ne praTSYUye v biblioTEtsi syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Our young teacher does not work in the library today.",
+        "pron": "aur yang Tİİçır daz nat vörk in dı LAYbreri tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir durumu anlattığı için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('is not working') kullanılır."
+      },
+      {
+        "en": "Our young teacher are not working in the library today.",
+        "pron": "aur yang Tİİçır aar nat VÖRking in dı LAYbreri tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our young teacher' tekil özne ('he/she') olduğu için olumsuz yapıda 'are not' yerine 'is not' kullanılır."
+      },
+      {
+        "en": "Our young teacher not working in the library today.",
+        "pron": "aur yang Tİİçır nat VÖRking in dı LAYbreri tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken tekil özneden sonra 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Our young teacher is not wanting in the library today.",
+        "pron": "aur yang Tİİçır iz nat VONting in dı LAYbreri tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('çalışmıyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Our young teacher is not working in the library today.",
+        "pron": "aur yang Tİİçır iz nat VÖRking in dı LAYbreri tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'today' (bugün) gibi geçici zamanlarda yapılmayan eylemler tekil öznelerle 'is not + V-ing' ('is not working') kalıbıyla anlatılır.",
+    "expEN": "Temporary negative actions happening 'today' with singular subjects use 'is not + V-ing' ('is not working').",
+    "expUA": "Тимчасові заперечні дії ('today') в однині виражаються схемою 'is not + V-ing' ('is not working')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Ulaşım Aktivitesi Sorusu (Present Continuous - Yes/No)",
+    "tr": "Amcan işe eski kırmızı arabasıyla mı gidiyor?",
+    "ua": "Твій дя́дько ї́де на робо́ту своєю́ старо́ю черво́ною маши́ною?",
+    "uaPron": "tviy DYADko Yİde na roBOtu svoYEyu staROyu çerVOnoyu maŞInoyu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Does your uncle drive his old red car to work?",
+        "pron": "daz yor ANkıl drayv hiz ould red kaar tu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda gerçekleşen ulaşım eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Is ... driving') kullanılır."
+      },
+      {
+        "en": "Is your uncle driving his old red car to work?",
+        "pron": "iz yor ANkıl DRAYving hiz ould red kaar tu vörk",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your uncle driving his old red car to work?",
+        "pron": "daz yor ANkıl DRAYving hiz ould red kaar tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Does' değil 'Is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Is your uncle believing his old red car to work?",
+        "pron": "iz yor ANkıl biLİİving hiz ould red kaar tu vörk",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('sürüyor/gidiyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Are your uncle driving his old red car to work?",
+        "pron": "aar yor ANkıl DRAYving hiz ould red kaar tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your uncle' tekil özne ('he') olduğu için soruda 'Are' yerine 'Is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler tekil öznelerle 'Is + özne + V-ing?' ('Is your uncle driving...?') kalıbıyla sorulur.",
+    "expEN": "Ask about ongoing actions right now with singular subjects using 'Is + subject + V-ing?' ('Is your uncle driving...?').",
+    "expUA": "Для запитань про дії, що тривають зараз, в однині вживається схема 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Erkek çocuklar bu gece akşam yemeğinden önce kirli ayakkabılarını temizlemiyor mu?",
+    "ua": "Хіба́ хло́пчики не чи́стять своє́ брудне́ взуття́ пе́ред вече́рею сього́дні вве́чері?",
+    "uaPron": "hiBA HLOPçıkı ne ÇIStyat svoYE brudNE vzutTYA PEred veÇEreyu syoHODni VVEçeri",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't the boys clean their dirty shoes before dinner tonight?",
+        "pron": "dount dı boyz kliin deır DÖRti şuuz biFOOR Dİnır tıNAYT",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tonight' (bu gece) şu anki geçici durumu sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Aren't ... cleaning') kullanılır."
+      },
+      {
+        "en": "Isn't the boys cleaning their dirty shoes before dinner tonight?",
+        "pron": "İZınt dı boyz KLİİning deır DÖRti şuuz biFOOR Dİnır tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the boys' çoğul özne ('they') olduğu için olumsuz soruda 'Isn't' yerine 'Aren't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are the boys cleaning their dirty shoes before dinner tonight?",
+        "pron": "aar dı boyz KLİİning deır DÖRti şuuz biFOOR Dİnır tıNAYT",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Aren't the boys cleaning their dirty shoes before dinner tonight?",
+        "pron": "aarnt dı boyz KLİİning deır DÖRti şuuz biFOOR Dİnır tıNAYT",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't the boys knowing their dirty shoes before dinner tonight?",
+        "pron": "aarnt dı boyz NOUing deır DÖRti şuuz biFOOR Dİnır tıNAYT",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('temizlemiyor' yerine 'bilmiyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle 'tonight' (bu gece) devam eden bir durumla ilgili şaşkınlık bildiren olumsuz sorular 'Aren't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with plural subjects use 'Aren't + subject + V-ing?' ('Aren't the boys cleaning...?').",
+    "expUA": "Заперечні питання в Present Continuous для множини будуються за схемою 'Aren't + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yer Sorgulama (Present Continuous - Where Wh-)",
+    "tr": "Kuzenlerin bugün büyük sınavları için nerede ders çalışıyor?",
+    "ua": "Де твої́ двою́рідні брати́ готу́ються до свого́ вели́кого і́спиту сього́дні?",
+    "uaPron": "de tvoYİ dvoYUrıdni braTI hoTUyutsya do svoHO veLIkoho İSpıtu syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where do your cousins study for their big exam today?",
+        "pron": "veer duu yor KAzınz STAdi for deır big igZEM tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir ders çalışma yerini sorduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... studying') kullanılır."
+      },
+      {
+        "en": "Where are your cousins studying for their big exam today?",
+        "pron": "veer aar yor KAzınz STAdiing for deır big igZEM tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where is your cousins studying for their big exam today?",
+        "pron": "veer iz yor KAzınz STAdiing for deır big igZEM tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousins' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where are your cousins knowing for their big exam today?",
+        "pron": "veer aar yor KAzınz NOUing for deır big igZEM tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('ders çalışıyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where your cousins are studying for their big exam today?",
+        "pron": "veer yor KAzınz aar STAdiing for deır big igZEM tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'are' yardımcı fiili özneden ('your cousins') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında veya 'today' (bugün) devam eden bir eylemin yeri çoğul öznelerle 'Where + are + özne + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask about the location of an ongoing action today with plural subjects using 'Where + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про місце дії, що триває сьогодні ('today'), у множині вживається схема 'Where + are + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
+    "tr": "Büyükannen bu gece akşam yemeği için hangi sıcak çorbayı pişiriyor?",
+    "ua": "Яки́й гаря́чий суп твоя́ бабу́ся ва́рить на вече́рю сього́дні вве́чері?",
+    "uaPron": "yaKIY haRYAçıy sup tvoYA baBUsya VArıt na veÇEryu syoHODni VVEçeri",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What warm soup does your grandmother cook for dinner tonight?",
+        "pron": "vat voorm suup daz yor GRENDmadır kuk for Dİnır tıNAYT",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tonight' (bu gece) için mutfakta süren pişirme eylemi sorulduğundan Geniş Zaman yerine Şimdiki Zaman ('is ... cooking') kullanılır."
+      },
+      {
+        "en": "What warm soup are your grandmother cooking for dinner tonight?",
+        "pron": "vat voorm suup aar yor GRENDmadır KUking for Dİnır tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your grandmother' tekil özne ('she') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What warm soup your grandmother is cooking for dinner tonight?",
+        "pron": "vat voorm suup yor GRENDmadır iz KUking for Dİnır tıNAYT",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your grandmother') önce yer almalıdır."
+      },
+      {
+        "en": "What warm soup is your grandmother cooking for dinner tonight?",
+        "pron": "vat voorm suup iz yor GRENDmadır KUking for Dİnır tıNAYT",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What warm soup is your grandmother wanting for dinner tonight?",
+        "pron": "vat voorm suup iz yor GRENDmadır VONting for Dİnır tıNAYT",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('pişiriyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden pişirme eyleminin nesnesi tekil öznelerle 'What + isim + is + özne + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask about the object of an ongoing cooking action with singular subjects using 'What + noun + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про об'єкт дії, що триває зараз, в однині вживається схема 'What + іменник + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Neden Sorgulama (Present Continuous - Why Wh-)",
+    "tr": "Genç öğrenciler şu anda neden dışarıda ağır kutular taşıyor?",
+    "ua": "Чому́ молоді́ студе́нти за́раз но́сять важкі́ коро́бки на ву́лиці?",
+    "uaPron": "çoMU moloDİ stuDENtı ZAraz NOsyat vajKİ koROBkı na VUlıtsi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Why are the young students carrying heavy boxes outside now?",
+        "pron": "vay aar dı yang STYUUdınts KEriing HEvi BAKsız autSAYD nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why do the young students carry heavy boxes outside now?",
+        "pron": "vay duu dı yang STYUUdınts KEri HEvi BAKsız autSAYD nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) devam eden bir hareketin nedeni sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... carrying') kullanılır."
+      },
+      {
+        "en": "Why is the young students carrying heavy boxes outside now?",
+        "pron": "vay iz dı yang STYUUdınts KEriing HEvi BAKsız autSAYD nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the young students' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why are the young students needing heavy boxes outside now?",
+        "pron": "vay aar dı yang STYUUdınts Nİİding HEvi BAKsız autSAYD nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('taşıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Why the young students are carrying heavy boxes outside now?",
+        "pron": "vay dı yang STYUUdınts aar KEriing HEvi BAKsız autSAYD nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'are' yardımcı fiili özneden ('the young students') önce gelmelidir."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden bir eylemin nedeni çoğul öznelerle 'Why + are + özne + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask for the reason of an ongoing action right now ('now') with plural subjects using 'Why + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про причину дії, що триває зараз ('now'), у множині вживається схема 'Why + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
+    "tr": "Şu anda mutfakta kirli bulaşıkları kim yıkıyor?",
+    "ua": "Хто за́раз ми́є брудни́й по́суд на ку́хні?",
+    "uaPron": "hto ZAraz MIye brudNIY POsud na KUHni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Who washes the dirty dishes in the kitchen now?",
+        "pron": "huu VAşız dı DÖRti Dİşız in dı Kİçın nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is washing') kullanılır."
+      },
+      {
+        "en": "Who are washing the dirty dishes in the kitchen now?",
+        "pron": "huu aar VAşing dı DÖRti Dİşız in dı Kİçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' tekil kabul edildiği için yardımcı fiil 'are' değil 'is' olmalıdır."
+      },
+      {
+        "en": "Who washing the dirty dishes in the kitchen now?",
+        "pron": "huu VAşing dı DÖRti Dİşız in dı Kİçın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman özne sorularında 'Who' ile '-ing' alan fiil arasında 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Who is believing the dirty dishes in the kitchen now?",
+        "pron": "huu iz biLİİving dı DÖRti Dİşız in dı Kİçın nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yıkıyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Who is washing the dirty dishes in the kitchen now?",
+        "pron": "huu iz VAşing dı DÖRti Dİşız in dı Kİçın nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('now') eylemi yapan kişiyi sorarken 'Who + is + V-ing?' ('Who is washing...?') kalıbı kullanılır.",
+    "expEN": "Ask who is performing an action right now ('now') using 'Who + is + V-ing?' ('Who is washing...?').",
+    "expUA": "Щоб запитати, хто виконує дію зараз ('now'), вживається схема 'Who + is + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Ulaşım ve Yöntem Sorgulama (Present Continuous - How Wh-)",
+    "tr": "Ağabeyin bu hafta Londra'ya nasıl seyahat ediyor?",
+    "ua": "Як твій ста́рший брат подорожу́є до Ло́ндона цьо́го ти́жня?",
+    "uaPron": "yak tviy STARşıy brat podoroJUye do LONdona TSYOho TIJnya",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How does your older brother travel to London this week?",
+        "pron": "hau daz yor OULdır BRAdır TREvıl tu LANdın dis viik",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this week' (bu hafta) gerçekleşen geçici seyahat şekli sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... traveling') kullanılır."
+      },
+      {
+        "en": "How are your older brother traveling to London this week?",
+        "pron": "hau aar yor OULdır BRAdır TREvıling tu LANdın dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your older brother' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "How is your older brother traveling to London this week?",
+        "pron": "hau iz yor OULdır BRAdır TREvıling tu LANdın dis viik",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How is your older brother knowing to London this week?",
+        "pron": "hau iz yor OULdır BRAdır NOUing tu LANdın dis viik",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('seyahat ediyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "How your older brother is traveling to London this week?",
+        "pron": "hau yor OULdır BRAdır iz TREvıling tu LANdın dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your older brother') önce yer almalıdır."
+      }
+    ],
+    "expTR": "'this week' (bu hafta) gerçekleşen bir yolculuğun nasıl yapıldığını sormak için tekil öznelerle 'How + is + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask how a trip happening 'this week' takes place with singular subjects using 'How + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати, як відбувається поїздка цього тижня ('this week'), в однині вживається схема 'How + is + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Doğa Aktivitesi (Present Continuous - Affirmative)",
+    "tr": "Genç öğrenciler şu anda parkta küçük yeşil ağaçlar dikiyor.",
+    "ua": "Молоді́ студе́нти за́раз саджа́ють мале́нькі зеле́ні дере́ва в па́рку.",
+    "uaPron": "moloDİ stuDENtı ZAraz sadJAyut maLENki zeLEni deREva v PARku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "The young students plant small green trees in the park now.",
+        "pron": "dı yang STYUUdınts plent smool griin triiz in dı paark nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında devam eden bir eylemi gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('are planting') kullanılır."
+      },
+      {
+        "en": "The young students is planting small green trees in the park.",
+        "pron": "dı yang STYUUdınts iz PLENting smool griin triiz in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The young students' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "The young students planting small green trees in the park now.",
+        "pron": "dı yang STYUUdınts PLENting smool griin triiz in dı paark nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda özne ile '-ing' alan fiil arasında 'are' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "The young students are planting small green trees in the park.",
+        "pron": "dı yang STYUUdınts aar PLENting smool griin triiz in dı paark",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The young students are needing small green trees in the park.",
+        "pron": "dı yang STYUUdınts aar Nİİding smool griin triiz in dı paark",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('dikiyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler çoğul öznelerle 'are + V-ing' ('are planting') yapısıyla anlatılır.",
+    "expEN": "Actions happening right now with plural subjects use 'are + V-ing' ('are planting').",
+    "expUA": "Дії, що відбуваються зараз, у множині виражаються формою 'are + V-ing' ('are planting')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Teyzem bugün mutfakta çikolatalı kurabiye pişirmiyor.",
+    "ua": "Моя́ ті́тка не пече́ шокола́дне пе́чиво на ку́хні сього́дні.",
+    "uaPron": "moYA TİTka ne peÇE şokoLADne PEçıvo na KUHni syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My aunt does not bake chocolate cookies in the kitchen today.",
+        "pron": "may ent daz nat beyk ÇOKlıt KUkiz in dı Kİçın tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir durumu anlattığı için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('is not baking') kullanılır."
+      },
+      {
+        "en": "My aunt is not baking chocolate cookies in the kitchen today.",
+        "pron": "may ent iz nat BEYking ÇOKlıt KUkiz in dı Kİçın tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My aunt are not baking chocolate cookies in the kitchen today.",
+        "pron": "may ent aar nat BEYking ÇOKlıt KUkiz in dı Kİçın tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My aunt' tekil özne ('she') olduğu için olumsuz yapıda 'are not' yerine 'is not' kullanılır."
+      },
+      {
+        "en": "My aunt is not wanting chocolate cookies in the kitchen today.",
+        "pron": "may ent iz nat VONting ÇOKlıt KUkiz in dı Kİçın tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('pişirmiyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My aunt not baking chocolate cookies in the kitchen today.",
+        "pron": "may ent nat BEYking ÇOKlıt KUkiz in dı Kİçın tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken tekil özneden sonra 'is' yardımcı fiili mutlaka kullanılmalıdır."
+      }
+    ],
+    "expTR": "'today' (bugün) gibi geçici zamanlarda yapılmayan eylemler tekil öznelerle 'is not + V-ing' ('is not baking') kalıbıyla ifade edilir.",
+    "expEN": "Temporary negative actions happening 'today' with singular subjects use 'is not + V-ing' ('is not baking').",
+    "expUA": "Тимчасові заперечні дії ('today') в однині виражаються схемою 'is not + V-ing' ('is not baking')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Okuma Aktivitesi Sorusu (Present Continuous - Yes/No)",
+    "tr": "Küçük erkek kardeşin tam şu anda yeni hikaye kitabını mı okuyor?",
+    "ua": "Твій моло́дший брат за́раз чита́є свою́ нову́ кни́гу казо́к?",
+    "uaPron": "tviy moLODşıy brat ZAraz çıTAye svoYU noVU KNIhu kaZOK",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Is your little brother reading his new story book right now?",
+        "pron": "iz yor Lİtıl BRAdır Rİİding hiz nyuu STOOri buk rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your little brother read his new story book right now?",
+        "pron": "daz yor Lİtıl BRAdır riid hiz nyuu STOOri buk rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (tam şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Is ... reading') kullanılır."
+      },
+      {
+        "en": "Does your little brother reading his new story book right now?",
+        "pron": "daz yor Lİtıl BRAdır Rİİding hiz nyuu STOOri buk rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Does' değil 'Is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Is your little brother knowing his new story book right now?",
+        "pron": "iz yor Lİtıl BRAdır NOUing hiz nyuu STOOri buk rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('okuyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Are your little brother reading his new story book right now?",
+        "pron": "aar yor Lİtıl BRAdır Rİİding hiz nyuu STOOri buk rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your little brother' tekil özne ('he') olduğu için soruda 'Are' yerine 'Is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') devam eden eylemler tekil öznelerle 'Is + özne + V-ing?' ('Is your little brother reading...?') kalıbıyla sorulur.",
+    "expEN": "Ask about ongoing actions right now with singular subjects using 'Is + subject + V-ing?' ('Is your little brother reading...?').",
+    "expUA": "Для запитань про дії, що тривають зараз ('right now'), в однині вживається схема 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Yorgun işçiler şu anda kapının yanında sıcak çay içmiyor mu?",
+    "ua": "Хіба́ вто́млені робі́тники не п'ють гаря́чий чай бі́ля ворі́т за́раз?",
+    "uaPron": "hiBA VTOMleni roBİTnıkı ne pyut haRYAçıy çay Bİlya voRİT ZAraz",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Don't the tired workers drink hot tea near the gate now?",
+        "pron": "dount dı TAYırd VÖR kırz drink hat tii niır dı geyt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) devam eden durumla ilgili şaşkınlık sorulurken Geniş Zaman yerine Şimdiki Zaman ('Aren't ... drinking') kullanılır."
+      },
+      {
+        "en": "Isn't the tired workers drinking hot tea near the gate now?",
+        "pron": "İZınt dı TAYırd VÖR kırz DRİNking hat tii niır dı geyt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the tired workers' çoğul özne ('they') olduğu için olumsuz soruda 'Isn't' yerine 'Aren't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are the tired workers drinking hot tea near the gate now?",
+        "pron": "aar dı TAYırd VÖR kırz DRİNking hat tii niır dı geyt nau",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Aren't the tired workers believing hot tea near the gate now?",
+        "pron": "aarnt dı TAYırd VÖR kırz biLİİving hat tii niır dı geyt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('içmiyor' yerine 'inanmıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Aren't the tired workers drinking hot tea near the gate now?",
+        "pron": "aarnt dı TAYırd VÖR kırz DRİNking hat tii niır dı geyt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle konuşma anında ('now') devam eden bir durumla ilgili şaşkınlık bildiren olumsuz sorular 'Aren't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with plural subjects use 'Aren't + subject + V-ing?' ('Aren't the tired workers drinking...?').",
+    "expUA": "Заперечні питання в Present Continuous для множини будуються за схемою 'Aren't + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
+    "tr": "Tam şu anda müzik odasında kim piyano çalıyor?",
+    "ua": "Хто са́ме за́раз гра́є на піані́но в музи́чній кімна́ті?",
+    "uaPron": "hto SAme ZAraz HRAye na piaNİno v muZIÇniy kimNAti",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Who plays the piano in the music room right now?",
+        "pron": "huu pleyz dı piEnou in dı MYUUzik ruum rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (tam şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is playing') kullanılır."
+      },
+      {
+        "en": "Who are playing the piano in the music room right now?",
+        "pron": "huu aar PLEYing dı piEnou in dı MYUUzik ruum rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' tekil kabul edildiği için yardımcı fiil 'are' değil 'is' olmalıdır."
+      },
+      {
+        "en": "Who is playing the piano in the music room right now?",
+        "pron": "huu iz PLEYing dı piEnou in dı MYUUzik ruum rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who is needing the piano in the music room right now?",
+        "pron": "huu iz Nİİding dı piEnou in dı MYUUzik ruum rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('çalıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Who playing the piano in the music room right now?",
+        "pron": "huu PLEYing dı piEnou in dı MYUUzik ruum rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman özne sorularında 'Who' ile '-ing' alan fiil arasında 'is' yardımcı fiili eksik bırakılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') eylemi yapan kişiyi sorarken 'Who + is + V-ing?' ('Who is playing...?') kalıbı kullanılır.",
+    "expEN": "Ask who is performing an action right now ('right now') using 'Who + is + V-ing?' ('Who is playing...?').",
+    "expUA": "Щоб запитати, хто виконує дію зараз ('right now'), вживається схема 'Who + is + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Mutfak Aktivitesi (Present Continuous - Affirmative)",
+    "tr": "Ablam öğle yemeği için taze domates çorbası yapıyor.",
+    "ua": "Моя́ ста́рша сестра́ готу́є сві́жий тома́тний суп на обі́д.",
+    "uaPron": "moYA STARşa sesTRA hoTUye SVİjıy toMATnyy sup na oBİD",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My older sister makes fresh tomato soup for lunch now.",
+        "pron": "may OULdır SİStır meyks freş tıMEYtou suup for lanç nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda mutfakta devam eden bir hazırlık eylemi anlatıldığı için Geniş Zaman yerine Şimdiki Zaman ('is making') kullanılır."
+      },
+      {
+        "en": "My older sister are making fresh tomato soup for lunch.",
+        "pron": "may OULdır SİStır aar MEYking freş tıMEYtou suup for lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My older sister' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My older sister is making fresh tomato soup for lunch.",
+        "pron": "may OULdır SİStır iz MEYking freş tıMEYtou suup for lanç",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My older sister is needing fresh tomato soup for lunch.",
+        "pron": "may OULdır SİStır iz Nİİding freş tıMEYtou suup for lanç",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yapıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My older sister making fresh tomato soup for lunch now.",
+        "pron": "may OULdır SİStır MEYking freş tıMEYtou suup for lanç nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda özne ('My older sister') ile '-ing' alan fiil arasında 'is' yardımcı fiili eksik bırakılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler tekil öznelerle 'is + V-ing' ('is making') yapısıyla anlatılır.",
+    "expEN": "Actions happening right now with singular subjects use 'is + V-ing' ('is making').",
+    "expUA": "Дії, що відбуваються зараз, в однині виражаються формою 'is + V-ing' ('is making')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Genç çiftçiler bugün tarlada çalışmıyor.",
+    "ua": "Молоді́ фе́рмери не працю́ють у по́лі сього́дні.",
+    "uaPron": "moloDİ FERmerı ne praTSYUyut u POli syoHODni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The young farmers are not working in the field today.",
+        "pron": "dı yang FAARmırz aar nat VÖRking in dı fiild tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The young farmers do not work in the field today.",
+        "pron": "dı yang FAARmırz duu nat vörk in dı fiild tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir durumu anlattığı için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('are not working') kullanılır."
+      },
+      {
+        "en": "The young farmers is not working in the field today.",
+        "pron": "dı yang FAARmırz iz nat VÖRking in dı fiild tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The young farmers' çoğul özne ('they') olduğu için olumsuz yapıda 'is not' yerine 'are not' kullanılır."
+      },
+      {
+        "en": "The young farmers are not knowing in the field today.",
+        "pron": "dı yang FAARmırz aar nat NOUing in dı fiild tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('çalışmıyor' yerine 'bilmiyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "The young farmers not working in the field today.",
+        "pron": "dı yang FAARmırz nat VÖRking in dı fiild tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken çoğul özneden sonra 'are' yardımcı fiili mutlaka kullanılmalıdır."
+      }
+    ],
+    "expTR": "'today' (bugün) gibi geçici zamanlarda yapılmayan eylemler çoğul öznelerle 'are not + V-ing' ('are not working') kalıbıyla ifade edilir.",
+    "expEN": "Temporary negative actions happening 'today' with plural subjects use 'are not + V-ing' ('are not working').",
+    "expUA": "Тимчасові заперечні дії ('today') у множині виражаються схемою 'are not + V-ing' ('are not working')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Taşınma ve Değişim Sorusu (Present Continuous - Yes/No)",
+    "tr": "Yeni komşuların bugün sarı eve mi taşınıyor?",
+    "ua": "Твої́ нові́ сусі́ди переїжджа́ють у жо́втий буди́нок сього́дні?",
+    "uaPron": "tvoYİ noVİ suSİdı pereyijdJAyut u JOVtyy buDInok syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Do your new neighbors move into the yellow house today?",
+        "pron": "duu yor nyuu NEYbırz muuv İNtu dı YElou haus tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) gerçekleşen taşınma eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Are ... moving') kullanılır."
+      },
+      {
+        "en": "Is your new neighbors moving into the yellow house today?",
+        "pron": "iz yor nyuu NEYbırz MUUving İNtu dı YElou haus tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your new neighbors' çoğul özne ('they') olduğu için soruda 'Is' yerine 'Are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Do your new neighbors moving into the yellow house today?",
+        "pron": "duu yor nyuu NEYbırz MUUving İNtu dı YElou haus tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Do' değil 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are your new neighbors wanting into the yellow house today?",
+        "pron": "aar yor nyuu NEYbırz VONting İNtu dı YElou haus tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('taşınıyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Are your new neighbors moving into the yellow house today?",
+        "pron": "aar yor nyuu NEYbırz MUUving İNtu dı YElou haus tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında veya 'today' (bugün) gerçekleşen eylemler çoğul öznelerle 'Are + özne + V-ing?' ('Are your new neighbors moving...?') kalıbıyla sorulur.",
+    "expEN": "Ask about ongoing actions today with plural subjects using 'Are + subject + V-ing?' ('Are your new neighbors moving...?').",
+    "expUA": "Для запитань про дії, що відбуваються сьогодні ('today'), у множині вживається схема 'Are + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Kuzenin partiye küçük kamerasını getirmiyor mu?",
+    "ua": "Хіба́ твій двою́рідний брат не прино́сить свою́ мале́ньку ка́меру на вечі́рку?",
+    "uaPron": "hiBA tviy dvoYUrıdnyy brat ne prıNOsıt svoYU maLENku KAmeru na veÇİRku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Doesn't your cousin bring his small camera to the party?",
+        "pron": "DAzınt yor KAzın bring hiz smool KEmrı tu dı PAARti",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yakın plan veya şu anki durumla ilgili şaşkınlık sorulurken Geniş Zaman yerine Şimdiki Zaman ('Isn't ... bringing') kullanılır."
+      },
+      {
+        "en": "Isn't your cousin bringing his small camera to the party?",
+        "pron": "İZınt yor KAzın BRİNging hiz smool KEmrı tu dı PAARti",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't your cousin bringing his small camera to the party?",
+        "pron": "aarnt yor KAzın BRİNging hiz smool KEmrı tu dı PAARti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousin' tekil özne ('he') olduğu için olumsuz soruda 'Aren't' yerine 'Isn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Is your cousin bringing his small camera to the party?",
+        "pron": "iz yor KAzın BRİNging hiz smool KEmrı tu dı PAARti",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Isn't your cousin believing his small camera to the party?",
+        "pron": "İZınt yor KAzın biLİİving hiz smool KEmrı tu dı PAARti",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('getirmiyor' yerine 'inanmıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle güncel bir plan veya durumla ilgili şaşkınlık bildiren olumsuz sorular 'Isn't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with singular subjects use 'Isn't + subject + V-ing?' ('Isn't your cousin bringing...?').",
+    "expUA": "Заперечні питання в Present Continuous для однини будуються за схемою 'Isn't + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Ulaşım ve Yöntem Sorgulama (Present Continuous - How Wh-)",
+    "tr": "Aç çocuklar yaz kampına nasıl seyahat ediyor?",
+    "ua": "Як голо́дні ді́ти подорожу́ють до лі́тнього та́бору?",
+    "uaPron": "yak hoLODni Dİtı podoroJUyut do LİTnyoho TAboru",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "How do the hungry children travel to the summer camp?",
+        "pron": "hau duu dı HANGgri ÇİLdrın TREvıl tu dı SAmır kemp",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda gerçekleşen yolculuğun şekli sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... traveling') kullanılır."
+      },
+      {
+        "en": "How is the hungry children traveling to the summer camp?",
+        "pron": "hau iz dı HANGgri ÇİLdrın TREvıling tu dı SAmır kemp",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the hungry children' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "How the hungry children are traveling to the summer camp?",
+        "pron": "hau dı HANGgri ÇİLdrın aar TREvıling tu dı SAmır kemp",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'are' yardımcı fiili özneden ('the hungry children') önce yer almalıdır."
+      },
+      {
+        "en": "How are the hungry children traveling to the summer camp?",
+        "pron": "hau aar dı HANGgri ÇİLdrın TREvıling tu dı SAmır kemp",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How are the hungry children knowing to the summer camp?",
+        "pron": "hau aar dı HANGgri ÇİLdrın NOUing tu dı SAmır kemp",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('seyahat ediyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir yolculuğun nasıl yapıldığını sormak için çoğul öznelerle 'How + are + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask how an ongoing trip is happening with plural subjects using 'How + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати, як відбувається поїздка зараз, у множині вживається схема 'How + are + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Ev ve Tamir Aktivitesi (Present Continuous - Affirmative)",
+    "tr": "Babam şu anda bahçede eski ahşap sandalyeyi tamir ediyor.",
+    "ua": "Мій ба́тько за́раз ла́годить ста́рий дерев'я́ний стіле́ць у дворі́.",
+    "uaPron": "miy BATko ZAraz LAhodıt STAryy derevYAnyy stiLETS u dvoRİ",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My father fixes the old wooden chair in the yard.",
+        "pron": "may FAAdır FİKsız di ould VUdın çeır in dı yaard",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda bahçede devam eden bir tamir eylemi anlatıldığı için Geniş Zaman yerine Şimdiki Zaman ('is fixing') kullanılır."
+      },
+      {
+        "en": "My father is fixing the old wooden chair in the yard.",
+        "pron": "may FAAdır iz FİKsıng di ould VUdın çeır in dı yaard",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My father are fixing the old wooden chair in the yard.",
+        "pron": "may FAAdır aar FİKsıng di ould VUdın çeır in dı yaard",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My father' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My father is needing the old wooden chair in the yard.",
+        "pron": "may FAAdır iz Nİİding di ould VUdın çeır in dı yaard",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('tamir ediyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My father fixing the old wooden chair in the yard now.",
+        "pron": "may FAAdır FİKsıng di ould VUdın çeır in dı yaard nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda özne ('My father') ile '-ing' alan fiil arasında 'is' yardımcı fiili eksik bırakılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler tekil öznelerle 'is + V-ing' ('is fixing') yapısıyla anlatılır.",
+    "expEN": "Actions happening right now with singular subjects use 'is + V-ing' ('is fixing').",
+    "expUA": "Дії, що відбуваються зараз, в однині виражаються формою 'is + V-ing' ('is fixing')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Genç kızlar şu anda oturma odasında televizyon izlemiyor.",
+    "ua": "Молоді́ дівча́та за́раз не ди́вляться телеві́зор у віта́льні.",
+    "uaPron": "moloDİ divÇAta ZAraz ne DIVlyatsya teleVİzor u viTALni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "The young girls do not watch television in the living room.",
+        "pron": "dı yang görlz duu nat vaç TElıvijın in dı Lİving ruum",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda odada devam eden durumu anlatmak için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('are not watching') kullanılır."
+      },
+      {
+        "en": "The young girls is not watching television in the living room.",
+        "pron": "dı yang görlz iz nat VAçing TElıvijın in dı Lİving ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The young girls' çoğul özne ('they') olduğu için olumsuz yapıda 'is not' yerine 'are not' kullanılır."
+      },
+      {
+        "en": "The young girls not watching television in the living room now.",
+        "pron": "dı yang görlz nat VAçing TElıvijın in dı Lİving ruum nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken çoğul özneden sonra 'are' yardımcı fiili mutlaka kullanılmalıdır."
+      },
+      {
+        "en": "The young girls are not watching television in the living room.",
+        "pron": "dı yang görlz aar nat VAçing TElıvijın in dı Lİving ruum",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The young girls are not wanting television in the living room.",
+        "pron": "dı yang görlz aar nat VONting TElıvijın in dı Lİving ruum",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('izlemiyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Konuşma anında yapılmayan eylemler çoğul öznelerle 'are not + V-ing' ('are not watching') kalıbıyla ifade edilir.",
+    "expEN": "Negative actions happening right now with plural subjects use 'are not + V-ing' ('are not watching').",
+    "expUA": "Заперечні дії, що відбуваються зараз, у множині виражаються схемою 'are not + V-ing' ('are not watching')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Eylem Sorusu (Present Continuous - Yes/No)",
+    "tr": "Amcan tam şu anda eski bahçe kapısını mı boyuyor?",
+    "ua": "Твій дя́дько са́ме за́раз фа́рбує старі́ садо́ві воро́та?",
+    "uaPron": "tviy DYADko SAme ZAraz farBUye staRİ saDOvi voROta",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Is your uncle painting the old garden door right now?",
+        "pron": "iz yor ANkıl PEYNting di ould GAARdın door rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your uncle paint the old garden door right now?",
+        "pron": "daz yor ANkıl peynt di ould GAARdın door rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (tam şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Is ... painting') kullanılır."
+      },
+      {
+        "en": "Does your uncle painting the old garden door right now?",
+        "pron": "daz yor ANkıl PEYNting di ould GAARdın door rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Does' değil 'Is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Is your uncle knowing the old garden door right now?",
+        "pron": "iz yor ANkıl NOUing di ould GAARdın door rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('boyuyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Are your uncle painting the old garden door right now?",
+        "pron": "aar yor ANkıl PEYNting di ould GAARdın door rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your uncle' tekil özne ('he') olduğu için soruda 'Are' yerine 'Is' yardımcı fiili kullanılmalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') devam eden eylemler tekil öznelerle 'Is + özne + V-ing?' ('Is your uncle painting...?') kalıbıyla sorulur.",
+    "expEN": "Ask about ongoing actions right now with singular subjects using 'Is + subject + V-ing?' ('Is your uncle painting...?').",
+    "expUA": "Для запитань про дії, що тривають зараз ('right now'), в однині вживається схема 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Öğrenciler bugün sınıfta kısa hikayelerini yazmıyor mu?",
+    "ua": "Хіба́ у́чні не пи́шуть свої́ коро́ткі оповіда́ння в кла́сі сього́дні?",
+    "uaPron": "hiBA UÇni ne PIşut svoYİ koROTki opoviDANnya v KLAsi syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Don't the students write their short stories in class today?",
+        "pron": "dount dı STYUUdınts rayt deır şoort STOOriz in kles tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) devam eden sınıf etkinliğiyle ilgili şaşkınlık sorulurken Geniş Zaman yerine Şimdiki Zaman ('Aren't ... writing') kullanılır."
+      },
+      {
+        "en": "Isn't the students writing their short stories in class today?",
+        "pron": "İZınt dı STYUUdınts RAYting deır şoort STOOriz in kles tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the students' çoğul özne ('they') olduğu için olumsuz soruda 'Isn't' yerine 'Aren't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are the students writing their short stories in class today?",
+        "pron": "aar dı STYUUdınts RAYting deır şoort STOOriz in kles tıDEY",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-mıyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Aren't the students believing their short stories in class today?",
+        "pron": "aarnt dı STYUUdınts biLİİving deır şoort STOOriz in kles tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yazmıyor' yerine 'inanmıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Aren't the students writing their short stories in class today?",
+        "pron": "aarnt dı STYUUdınts RAYting deır şoort STOOriz in kles tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle 'today' (bugün) devam eden bir durumla ilgili şaşkınlık bildiren olumsuz sorular 'Aren't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with plural subjects use 'Aren't + subject + V-ing?' ('Aren't the students writing...?').",
+    "expUA": "Заперечні питання в Present Continuous для множини будуються за схемою 'Aren't + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yer Sorgulama (Present Continuous - Where Wh-)",
+    "tr": "Ağabeyin şu anda arkadaşlarıyla nerede futbol oynuyor?",
+    "ua": "Де твій ста́рший брат за́раз гра́є у футбо́л зі свої́ми дру́зями?",
+    "uaPron": "de tviy STARşıy brat ZAraz HRAye u futBOL zi svoYİmı DRUzyamı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where does your older brother play football with his friends?",
+        "pron": "veer daz yor OULdır BRAdır pley FUTbool vid hiz frendz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda devam eden futbol oyununun yeri sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... playing') kullanılır."
+      },
+      {
+        "en": "Where are your older brother playing football with his friends?",
+        "pron": "veer aar yor OULdır BRAdır PLEYing FUTbool vid hiz frendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your older brother' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where is your older brother playing football with his friends?",
+        "pron": "veer iz yor OULdır BRAdır PLEYing FUTbool vid hiz frendz",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where is your older brother wanting football with his friends?",
+        "pron": "veer iz yor OULdır BRAdır VONting FUTbool vid hiz frendz",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('oynuyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where your older brother is playing football with his friends?",
+        "pron": "veer yor OULdır BRAdır iz PLEYing FUTbool vid hiz frendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your older brother') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir oyunun veya eylemin yeri tekil öznelerle 'Where + is + özne + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask about the location of an ongoing game or action with singular subjects using 'Where + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про місце гри чи дії, що триває зараз, в однині вживається схема 'Where + is + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
+    "tr": "Küçük kız kardeşin şu anda oturma odasında hangi filmi izliyor?",
+    "ua": "Яки́й фільм твоя́ моло́дша сестра́ за́раз ди́виться у віта́льні?",
+    "uaPron": "yaKIY film tvoYA moLODşa sesTRA ZAraz DIVıtsya u viTALni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What movie does your little sister watch in the room?",
+        "pron": "vat MUUvi daz yor Lİtıl SİStır vaç in dı ruum",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda izlenmekte olan film sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... watching') kullanılır."
+      },
+      {
+        "en": "What movie are your little sister watching in the room?",
+        "pron": "vat MUUvi aar yor Lİtıl SİStır VAçing in dı ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your little sister' tekil özne ('she') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What movie your little sister is watching in the room?",
+        "pron": "vat MUUvi yor Lİtıl SİStır iz VAçing in dı ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your little sister') önce yer almalıdır."
+      },
+      {
+        "en": "What movie is your little sister watching in the room?",
+        "pron": "vat MUUvi iz yor Lİtıl SİStır VAçing in dı ruum",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What movie is your little sister knowing in the room?",
+        "pron": "vat MUUvi iz yor Lİtıl SİStır NOUing in dı ruum",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('izliyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Konuşma anında izlenen veya yapılan şeyin ne olduğunu sormak için tekil öznelerle 'What + isim + is + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask what is being watched or done right now with singular subjects using 'What + noun + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати, що дивляться чи роблять зараз, в однині вживається схема 'What + іменник + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Neden Sorgulama (Present Continuous - Why Wh-)",
+    "tr": "Turistler bugün neden sahilde yürüyüş yapmıyor?",
+    "ua": "Чому́ тури́сти не гуля́ють на пля́жі сього́дні?",
+    "uaPron": "çoMU tuRIStı ne huLYAyut na PLYAji syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why do the tourists not walk on the beach today?",
+        "pron": "vay duu dı TUUrısts nat vook on dı biiç tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir durumu sorduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... not walking') kullanılır."
+      },
+      {
+        "en": "Why are the tourists not walking on the beach today?",
+        "pron": "vay aar dı TUUrısts nat VOOking on dı biiç tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why is the tourists not walking on the beach today?",
+        "pron": "vay iz dı TUUrısts nat VOOking on dı biiç tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the tourists' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why are the tourists not wanting on the beach today?",
+        "pron": "vay aar dı TUUrısts nat VONting on dı biiç tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yürümüyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Why the tourists are not walking on the beach today?",
+        "pron": "vay dı TUUrısts aar nat VOOking on dı biiç tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'are' yardımcı fiili özneden ('the tourists') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında veya 'today' (bugün) gerçekleşmeyen bir eylemin nedeni çoğul öznelerle 'Why + are + özne + not + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask for the reason of a negative ongoing action today with plural subjects using 'Why + are + subject + not + V-ing?'.",
+    "expUA": "Щоб запитати про причину дії, яка не відбувається сьогодні ('today'), у множині вживається схема 'Why + are + підмет + not + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
+    "tr": "Şu anda bahçede eski kırmızı arabayı kim yıkıyor?",
+    "ua": "Хто за́раз ми́є стару́ черво́ну маши́ну у дворі́?",
+    "uaPron": "hto ZAraz MIye staRU çerVOnu maŞInu u dvoRİ",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Who is washing the old red car in the yard?",
+        "pron": "huu iz VAşing di ould red kaar in dı yaard",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who washes the old red car in the yard now?",
+        "pron": "huu VAşız di ould red kaar in dı yaard nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is washing') kullanılır."
+      },
+      {
+        "en": "Who are washing the old red car in the yard?",
+        "pron": "huu aar VAşing di ould red kaar in dı yaard",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' tekil kabul edildiği için yardımcı fiil 'are' değil 'is' olmalıdır."
+      },
+      {
+        "en": "Who is needing the old red car in the yard?",
+        "pron": "huu iz Nİİding di ould red kaar in dı yaard",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yıkıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Who washing the old red car in the yard now?",
+        "pron": "huu VAşing di ould red kaar in dı yaard nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman özne sorularında 'Who' ile '-ing' alan fiil arasında 'is' yardımcı fiili eksik bırakılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında eylemi yapan kişiyi sorarken 'Who + is + V-ing?' ('Who is washing...?') kalıbı kullanılır.",
+    "expEN": "Ask who is performing an action right now using 'Who + is + V-ing?' ('Who is washing...?').",
+    "expUA": "Щоб запитати, хто виконує дію зараз, вживається схема 'Who + is + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Günlük Aktivite (Present Continuous - Affirmative)",
+    "tr": "Teyzem bugün mutfakta taze meyve suyu hazırlıyor.",
+    "ua": "Моя́ ті́тка готу́є сві́жий фрукто́вий сік на ку́хні сього́дні.",
+    "uaPron": "moYA TİTka hoTUye SVİjıy frukTOvıy sik na KUHni syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My aunt makes fresh fruit juice in the kitchen today.",
+        "pron": "may ent meyks freş fruut cuus in dı Kİçın tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) mutfakta devam eden bir hazırlık eylemi anlatıldığı için Geniş Zaman yerine Şimdiki Zaman ('is making') kullanılır."
+      },
+      {
+        "en": "My aunt are making fresh fruit juice in the kitchen today.",
+        "pron": "may ent aar MEYking freş fruut cuus in dı Kİçın tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My aunt' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My aunt making fresh fruit juice in the kitchen today.",
+        "pron": "may ent MEYking freş fruut cuus in dı Kİçın tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda özne ('My aunt') ile '-ing' alan fiil arasında 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "My aunt is believing fresh fruit juice in the kitchen today.",
+        "pron": "may ent iz biLİİving freş fruut cuus in dı Kİçın tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('hazırlıyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My aunt is making fresh fruit juice in the kitchen today.",
+        "pron": "may ent iz MEYking freş fruut cuus in dı Kİçın tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında veya 'today' (bugün) devam eden eylemler tekil öznelerle 'is + V-ing' ('is making') yapısıyla anlatılır.",
+    "expEN": "Actions happening today with singular subjects use 'is + V-ing' ('is making').",
+    "expUA": "Дії, що відбуваються сьогодні ('today'), в однині виражаються формою 'is + V-ing' ('is making')."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Komşularımız bu hafta soğuk denizde yüzmüyor.",
+    "ua": "На́ші сусі́ди не пла́вають у холо́дному мо́рі цьо́го ти́жня.",
+    "uaPron": "NAşi suSİdı ne PLAvayut u hoLODnomu MOri TSYOho TIJnya",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Our neighbors do not swim in the cold sea this week.",
+        "pron": "aur NEYbırz duu nat svim in dı kould sii dis viik",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this week' (bu hafta) geçici bir durumu anlattığı için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('are not swimming') kullanılır."
+      },
+      {
+        "en": "Our neighbors is not swimming in the cold sea this week.",
+        "pron": "aur NEYbırz iz nat SVİming in dı kould sii dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our neighbors' çoğul özne ('they') olduğu için olumsuz yapıda 'is not' yerine 'are not' kullanılır."
+      },
+      {
+        "en": "Our neighbors are not swimming in the cold sea this week.",
+        "pron": "aur NEYbırz aar nat SVİming in dı kould sii dis viik",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our neighbors are not knowing in the cold sea this week.",
+        "pron": "aur NEYbırz aar nat NOUing in dı kould sii dis viik",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yüzmüyor' yerine 'bilmiyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Our neighbors not swimming in the cold sea this week.",
+        "pron": "aur NEYbırz nat SVİming in dı kould sii dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken çoğul özneden sonra 'are' yardımcı fiili mutlaka kullanılmalıdır."
+      }
+    ],
+    "expTR": "'this week' (bu hafta) gibi geçici dönemlerde yapılmayan eylemler çoğul öznelerle 'are not + V-ing' ('are not swimming') kalıbıyla ifade edilir.",
+    "expEN": "Temporary negative actions happening 'this week' with plural subjects use 'are not + V-ing' ('are not swimming').",
+    "expUA": "Тимчасові заперечні дії ('this week') у множині виражаються схемою 'are not + V-ing' ('are not swimming')."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Giyim ve Güncel Durum Sorusu (Present Continuous - Yes/No)",
+    "tr": "Kuzenin bugün sıcak mavi paltosunu mu giyiyor?",
+    "ua": "Твій двою́рідний брат сього́дні вдя́гнений у те́пле си́нє пальто́?",
+    "uaPron": "tviy dvoYUrıdnyy brat syoHODni VDYAHnenyy u TEple SInye palTO",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Does your cousin wear his warm blue coat today?",
+        "pron": "daz yor KAzın veer hiz voorm bluu kout tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) şu anki geçici giyim durumunu sorduğu için Geniş Zaman yerine Şimdiki Zaman ('Is ... wearing') kullanılır."
+      },
+      {
+        "en": "Is your cousin wearing his warm blue coat today?",
+        "pron": "iz yor KAzın VEEring hiz voorm bluu kout tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your cousin wearing his warm blue coat today?",
+        "pron": "daz yor KAzın VEEring hiz voorm bluu kout tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Does' değil 'Is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Is your cousin needing his warm blue coat today?",
+        "pron": "iz yor KAzın Nİİding hiz voorm bluu kout tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('giyiyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Is your cousin knowing his warm blue coat today?",
+        "pron": "iz yor KAzın NOUing hiz voorm bluu kout tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('giyiyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Konuşma anında veya 'today' (bugün) giyilen kıyafetleri sormak için tekil öznelerle 'Is + özne + V-ing?' ('Is your cousin wearing...?') kalıbı kullanılır.",
+    "expEN": "Ask about what someone is wearing today with singular subjects using 'Is + subject + V-ing?' ('Is your cousin wearing...?').",
+    "expUA": "Щоб запитати, у що хтось одягнений сьогодні ('today'), в однині вживається схема 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Küçük çocuklar tam şu anda tatlı elmalarını yemiyor mu?",
+    "ua": "Хіба́ мале́нькі ді́ти не їдя́ть свої́ соло́дкі я́блука са́ме за́раз?",
+    "uaPron": "hiBA maLENki Dİtı ne yiDYAT svoYİ soLODki YAbluka SAme ZAraz",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't the young children eat their sweet apples right now?",
+        "pron": "dount dı yang ÇİLdrın iit deır sviit Epılz rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (tam şu anda) devam eden durumla ilgili şaşkınlık sorulurken Geniş Zaman yerine Şimdiki Zaman ('Aren't ... eating') kullanılır."
+      },
+      {
+        "en": "Isn't the young children eating their sweet apples right now?",
+        "pron": "İZınt dı yang ÇİLdrın İİting deır sviit Epılz rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the young children' çoğul özne ('they') olduğu için olumsuz soruda 'Isn't' yerine 'Aren't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are the young children eating their sweet apples right now?",
+        "pron": "aar dı yang ÇİLdrın İİting deır sviit Epılz rayt nau",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Aren't the young children eating their sweet apples right now?",
+        "pron": "aarnt dı yang ÇİLdrın İİting deır sviit Epılz rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't the young children wanting their sweet apples right now?",
+        "pron": "aarnt dı yang ÇİLdrın VONting deır sviit Epılz rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yemiyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle konuşma anında ('right now') devam eden bir durumla ilgili şaşkınlık bildiren olumsuz sorular 'Aren't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with plural subjects use 'Aren't + subject + V-ing?' ('Aren't the young children eating...?').",
+    "expUA": "Заперечні питання в Present Continuous для множини будуються за схемою 'Aren't + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Konaklama Yeri Sorgulama (Present Continuous - Where Wh-)",
+    "tr": "Annen ve baban yaz tatilleri boyunca nerede kalıyor?",
+    "ua": "Де твої́ батьки́ зупини́лися під час своєї́ лі́тньої відпу́стки?",
+    "uaPron": "de tvoYİ batKI zupıNılısya pid ças svoYEYİ LİTnyoyi vidPUSTkı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Where are your parents staying during their summer holiday?",
+        "pron": "veer aar yor PEIrınts STEYing DYUUring deır SAmır HAlıdey",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do your parents stay during their summer holiday?",
+        "pron": "veer duu yor PEIrınts stey DYUUring deır SAmır HAlıdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tatil süresince geçici olarak konaklanan yer sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... staying') kullanılır."
+      },
+      {
+        "en": "Where is your parents staying during their summer holiday?",
+        "pron": "veer iz yor PEIrınts STEYing DYUUring deır SAmır HAlıdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your parents' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where are your parents believing during their summer holiday?",
+        "pron": "veer aar yor PEIrınts biLİİving DYUUring deır SAmır HAlıdey",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('kalıyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where your parents are staying during their summer holiday?",
+        "pron": "veer yor PEIrınts aar STEYing DYUUring deır SAmır HAlıdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'are' yardımcı fiili özneden ('your parents') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Tatil gibi geçici bir süreçte konaklanan yeri sormak için çoğul öznelerle 'Where + are + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask about temporary accommodation during a holiday with plural subjects using 'Where + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про тимчасове місце проживання під час відпустки, у множині вживається схема 'Where + are + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Ulaşım Yöntemi Sorgulama (Present Continuous - How Wh-)",
+    "tr": "Ağabeyin şu anda tren istasyonuna nasıl gidiyor?",
+    "ua": "Як твій ста́рший брат за́раз ї́де на залізни́чний вокза́л?",
+    "uaPron": "yak tviy STARşıy brat ZAraz Yİde na zalizNIÇnyy vokZAL",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "How does your older brother go to the train station?",
+        "pron": "hau daz yor OULdır BRAdır gou tu dı treyn STEYşın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda gerçekleşen ulaşım şekli sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... going') kullanılır."
+      },
+      {
+        "en": "How are your older brother going to the train station?",
+        "pron": "hau aar yor OULdır BRAdır GOUing tu dı treyn STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your older brother' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "How your older brother is going to the train station?",
+        "pron": "hau yor OULdır BRAdır iz GOUing tu dı treyn STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your older brother') önce yer almalıdır."
+      },
+      {
+        "en": "How is your older brother knowing to the train station?",
+        "pron": "hau iz yor OULdır BRAdır NOUing tu dı treyn STEYşın",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('gidiyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "How is your older brother going to the train station?",
+        "pron": "hau iz yor OULdır BRAdır GOUing tu dı treyn STEYşın",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir gidişin nasıl gerçekleştiğini sormak için tekil öznelerle 'How + is + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask how an ongoing trip is happening right now with singular subjects using 'How + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати, як відбувається поїздка зараз, в однині вживається схема 'How + is + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Günlük Aktivite (Present Continuous - Affirmative)",
+    "tr": "Büyükannem şu anda arkadaşına uzun bir mektup yazıyor.",
+    "ua": "Моя́ бабу́ся за́раз пи́ше до́вгого листа́ свої́й по́друзі.",
+    "uaPron": "moYA baBUsya ZAraz PIşe DOVhoho lısTA svoYİY POdruzi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My grandmother writes a long letter to her friend now.",
+        "pron": "may GRENDmadır rayts ı loong LEtır tu hör frend nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında devam eden bir eylemi gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('is writing') kullanılır."
+      },
+      {
+        "en": "My grandmother are writing a long letter to her friend.",
+        "pron": "may GRENDmadır aar RAYting ı loong LEtır tu hör frend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My grandmother' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My grandmother is writing a long letter to her friend.",
+        "pron": "may GRENDmadır iz RAYting ı loong LEtır tu hör frend",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My grandmother is needing a long letter to her friend.",
+        "pron": "may GRENDmadır iz Nİİding ı loong LEtır tu hör frend",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yazıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My grandmother writing a long letter to her friend now.",
+        "pron": "may GRENDmadır RAYting ı loong LEtır tu hör frend nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda özne ('My grandmother') ile '-ing' alan fiil arasında 'is' yardımcı fiili eksik bırakılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler tekil öznelerle 'is + V-ing' ('is writing') yapısıyla anlatılır.",
+    "expEN": "Actions happening right now with singular subjects use 'is + V-ing' ('is writing').",
+    "expUA": "Дії, що відбуваються зараз, в однині виражаються формою 'is + V-ing' ('is writing')."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Genç öğrenciler bugün sınıfta gürültülü oyunlar oynamıyor.",
+    "ua": "Молоді́ у́чні не гра́ють у гучні́ і́гри в кла́сі сього́дні.",
+    "uaPron": "moloDİ UÇni ne HRAyut u huçNİ İhrı v KLAsi syoHODni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The young students do not play noisy games in class.",
+        "pron": "dı yang STYUUdınts duu nat pley NOYzi geymz in kles",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda sınıfta devam eden durumu anlatmak için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('are not playing') kullanılır."
+      },
+      {
+        "en": "The young students is not playing noisy games in class.",
+        "pron": "dı yang STYUUdınts iz nat PLEYing NOYzi geymz in kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The young students' çoğul özne ('they') olduğu için olumsuz yapıda 'is not' yerine 'are not' kullanılır."
+      },
+      {
+        "en": "The young students are not playing noisy games in class.",
+        "pron": "dı yang STYUUdınts aar nat PLEYing NOYzi geymz in kles",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The young students are not wanting noisy games in class.",
+        "pron": "dı yang STYUUdınts aar nat VONting NOYzi geymz in kles",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('oynamıyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "The young students not playing noisy games in class today.",
+        "pron": "dı yang STYUUdınts nat PLEYing NOYzi geymz in kles tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken çoğul özneden sonra 'are' yardımcı fiili eksik bırakılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında yapılmayan eylemler çoğul öznelerle 'are not + V-ing' ('are not playing') kalıbıyla ifade edilir.",
+    "expEN": "Negative actions happening right now with plural subjects use 'are not + V-ing' ('are not playing').",
+    "expUA": "Заперечні дії, що відбуваються зараз, у множині виражаються схемою 'are not + V-ing' ('are not playing')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Temizlik Aktivitesi Sorusu (Present Continuous - Yes/No)",
+    "tr": "Kuzenlerin şu anda bahçede yeni bisikletlerini mi temizliyor?",
+    "ua": "Твої́ двою́рідні брати́ за́раз чи́стять свої́ нові́ велосипе́ди у дворі́?",
+    "uaPron": "tvoYİ dvoYUrıdni braTI ZAraz ÇIStyat svoYİ noVİ velosıPEdı u dvoRİ",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Are your cousins cleaning their new bikes in the yard?",
+        "pron": "aar yor KAzınz KLİİning deır nyuu bayks in dı yaard",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your cousins clean their new bikes in the yard?",
+        "pron": "duu yor KAzınz kliin deır nyuu bayks in dı yaard",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda bahçede devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Are ... cleaning') kullanılır."
+      },
+      {
+        "en": "Is your cousins cleaning their new bikes in the yard?",
+        "pron": "iz yor KAzınz KLİİning deır nyuu bayks in dı yaard",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousins' çoğul özne ('they') olduğu için soruda 'Is' yerine 'Are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Do your cousins cleaning their new bikes in the yard?",
+        "pron": "duu yor KAzınz KLİİning deır nyuu bayks in dı yaard",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Do' değil 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are your cousins knowing their new bikes in the yard?",
+        "pron": "aar yor KAzınz NOUing deır nyuu bayks in dı yaard",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('temizliyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler çoğul öznelerle 'Are + özne + V-ing?' ('Are your cousins cleaning...?') kalıbıyla sorulur.",
+    "expEN": "Ask about ongoing actions right now with plural subjects using 'Are + subject + V-ing?' ('Are your cousins cleaning...?').",
+    "expUA": "Для запитань про дії, що тривають зараз, у множині вживається схема 'Are + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
+    "tr": "Baban şu anda mutfakta hangi sıcak içeceği hazırlıyor?",
+    "ua": "Яки́й те́плий напі́й твій ба́тько за́раз готу́є на ку́хні?",
+    "uaPron": "yaKIY TEplıy naPİY tviy BATko ZAraz hoTUye na KUHni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What warm drink does your father make in the kitchen?",
+        "pron": "vat voorm drink daz yor FAAdır meyk in dı Kİçın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda mutfakta hazırlanmakta olan içecek sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... making') kullanılır."
+      },
+      {
+        "en": "What warm drink are your father making in the kitchen?",
+        "pron": "vat voorm drink aar yor FAAdır MEYking in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your father' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What warm drink your father is making in the kitchen?",
+        "pron": "vat voorm drink yor FAAdır iz MEYking in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your father') önce yer almalıdır."
+      },
+      {
+        "en": "What warm drink is your father needing in the kitchen?",
+        "pron": "vat voorm drink iz yor FAAdır Nİİding in dı Kİçın",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('hazırlıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "What warm drink is your father making in the kitchen?",
+        "pron": "vat voorm drink iz yor FAAdır MEYking in dı Kİçın",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında hazırlanan veya yapılan şeyin ne olduğunu sormak için tekil öznelerle 'What + isim + is + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask what is being made or done right now with singular subjects using 'What + noun + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати, що готують чи роблять зараз, в однині вживається схема 'What + іменник + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Neden Sorgulama (Present Continuous - Why Wh-)",
+    "tr": "Küçük erkek kardeşin neden bugün ağır çantasını taşıyor?",
+    "ua": "Чому́ твій моло́дший брат но́сить свою́ важку́ су́мку сього́дні?",
+    "uaPron": "çoMU tviy moLODşıy brat NOsıt svoYU vajKU SUMku syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why does your little brother carry his heavy bag today?",
+        "pron": "vay daz yor Lİtıl BRAdır KEri hiz HEvi beg tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) gerçekleşen geçici bir durumun nedeni sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... carrying') kullanılır."
+      },
+      {
+        "en": "Why is your little brother carrying his heavy bag today?",
+        "pron": "vay iz yor Lİtıl BRAdır KEriing hiz HEvi beg tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why are your little brother carrying his heavy bag today?",
+        "pron": "vay aar yor Lİtıl BRAdır KEriing hiz HEvi beg tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your little brother' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why is your little brother believing his heavy bag today?",
+        "pron": "vay iz yor Lİtıl BRAdır biLİİving hiz HEvi beg tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('taşıyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Why your little brother is carrying his heavy bag today?",
+        "pron": "vay yor Lİtıl BRAdır iz KEriing hiz HEvi beg tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your little brother') önce yer almalıdır."
+      }
+    ],
+    "expTR": "Konuşma anında veya 'today' (bugün) devam eden bir eylemin nedeni tekil öznelerle 'Why + is + özne + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask for the reason of an ongoing action today with singular subjects using 'Why + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про причину дії, що триває сьогодні ('today'), в однині вживається схема 'Why + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
+    "tr": "Tam şu anda sınıfta İngilizce şarkıyı kim söylüyor?",
+    "ua": "Хто са́ме за́раз співа́є англі́йську пі́сню в кла́сі?",
+    "uaPron": "hto SAme ZAraz spiVAye anhLİYsku PİSnyu v KLAsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Who sings the English song in class right now?",
+        "pron": "huu singz di İNGliş soong in kles rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (tam şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is singing') kullanılır."
+      },
+      {
+        "en": "Who are singing the English song in class right now?",
+        "pron": "huu aar SİNging di İNGliş soong in kles rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' tekil kabul edildiği için yardımcı fiil 'are' değil 'is' olmalıdır."
+      },
+      {
+        "en": "Who singing the English song in class right now?",
+        "pron": "huu SİNging di İNGliş soong in kles rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman özne sorularında 'Who' ile '-ing' alan fiil arasında 'is' yardımcı fiili eksik bırakılamaz."
+      },
+      {
+        "en": "Who is singing the English song in class right now?",
+        "pron": "huu iz SİNging di İNGliş soong in kles rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who is wanting the English song in class right now?",
+        "pron": "huu iz VONting di İNGliş soong in kles rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('söylüyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') eylemi yapan kişiyi sorarken 'Who + is + V-ing?' ('Who is singing...?') kalıbı kullanılır.",
+    "expEN": "Ask who is performing an action right now ('right now') using 'Who + is + V-ing?' ('Who is singing...?').",
+    "expUA": "Щоб запитати, хто виконує дію зараз ('right now'), вживається схема 'Who + is + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Günlük İçecek Aktivitesi (Present Continuous - Affirmative)",
+    "tr": "Ben şu anda mutfakta sıcak çay içiyorum.",
+    "ua": "Я за́раз п'ю гаря́чий чай на ку́хні.",
+    "uaPron": "ya ZAraz pyu haRYAçıy çay na KUHni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I drink hot tea in the kitchen right now.",
+        "pron": "ay drink hat tii in dı Kİçın rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) konuşma anında devam eden bir eylemi gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('am drinking') kullanılır."
+      },
+      {
+        "en": "I am drinking hot tea in the kitchen right now.",
+        "pron": "ay em DRİNking hat tii in dı Kİçın rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I is drinking hot tea in the kitchen right now.",
+        "pron": "ay iz DRİNking hat tii in dı Kİçın rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesi ile yardımcı fiil olarak 'is' değil 'am' kullanılmalıdır."
+      },
+      {
+        "en": "I am wanting hot tea in the kitchen right now.",
+        "pron": "ay em VONting hat tii in dı Kİçın rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('içiyorum' yerine 'istiyorum') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "I am eating hot tea in the kitchen right now.",
+        "pron": "ay em İİting hat tii in dı Kİçın rayt nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çay 'yenmez' ('eating'), 'içilir' ('drinking'); fiil seçimi bağlama uygun değildir."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') devam eden eylemler 'I' öznesiyle 'am + V-ing' ('am drinking') yapısıyla anlatılır.",
+    "expEN": "Actions happening right now with the subject 'I' use 'am + V-ing' ('am drinking').",
+    "expUA": "Дії, що відбуваються зараз ('right now'), із займенником 'I' виражаються формою 'am + V-ing' ('am drinking')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Kız kardeşim bugün yeni kitabını okumuyor.",
+    "ua": "Моя́ сестра́ не чита́є свою́ нову́ кни́гу сього́дні.",
+    "uaPron": "moYA sesTRA ne çıTAye svoYU noVU KNIhu syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My sister does not read her new book today.",
+        "pron": "may SİStır daz nat riid hör nyuu buk tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir durumu anlattığı için Geniş Zaman yerine Şimdiki Zaman ('is not reading') kullanılır."
+      },
+      {
+        "en": "My sister are not reading her new book today.",
+        "pron": "may SİStır aar nat Rİİding hör nyuu buk tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister' tekil özne ('she') olduğu için olumsuz yapıda 'are not' yerine 'is not' kullanılır."
+      },
+      {
+        "en": "My sister is not knowing her new book today.",
+        "pron": "may SİStır iz nat NOUing hör nyuu buk tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('okumuyor' yerine 'bilmiyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My sister is not reading her new book today.",
+        "pron": "may SİStır iz nat Rİİding hör nyuu buk tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister is not cooking her new book today.",
+        "pron": "may SİStır iz nat KUking hör nyuu buk tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cooking' (pişiriyor) fiili kitap nesnesiyle anlamsızdır; Türkçe cümlede 'okumuyor' ('is not reading') anlamı vardır."
+      }
+    ],
+    "expTR": "'today' (bugün) gibi geçici zamanlarda yapılmayan eylemler tekil öznelerle 'is not + V-ing' ('is not reading') kalıbıyla ifade edilir.",
+    "expEN": "Temporary negative actions happening 'today' with singular subjects use 'is not + V-ing' ('is not reading').",
+    "expUA": "Тимчасові заперечні дії ('today') в однині виражаються схемою 'is not + V-ing' ('is not reading')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Park Yürüyüşü Sorusu (Present Continuous - Yes/No)",
+    "tr": "Sen şu anda parkta köpeğinle mi yürüyorsun?",
+    "ua": "Ти за́раз гуля́єш зі свої́м соба́кою в па́рку?",
+    "uaPron": "tı ZAraz huLYAyeş zi svoYİM soBAkoyu v PARku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Are you walking with your dog in the park now?",
+        "pron": "aar yuu VOOking vid yor daag in dı paark nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do you walk with your dog in the park now?",
+        "pron": "duu yuu vook vid yor daag in dı paark nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Are you walking') kullanılır."
+      },
+      {
+        "en": "Do you walking with your dog in the park now?",
+        "pron": "duu yuu VOOking vid yor daag in dı paark nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Do' değil 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are you needing with your dog in the park now?",
+        "pron": "aar yuu Nİİding vid yor daag in dı paark nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yürüyorsun' yerine 'ihtiyaç duyuyorsun') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Are you sleeping with your dog in the park now?",
+        "pron": "aar yuu SLİİping vid yor daag in dı paark nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sleeping' (uyuyorsun) fiili cümlenin anlamını değiştirir; Türkçe cümlede 'yürüyorsun' ('walking') anlamı vardır."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') devam eden eylemler 'you' öznesiyle 'Are + you + V-ing?' ('Are you walking...?') kalıbıyla sorulur.",
+    "expEN": "Ask about ongoing actions right now ('now') with 'you' using 'Are + you + V-ing?' ('Are you walking...?').",
+    "expUA": "Для запитань про дії, що тривають зараз ('now'), із 'you' вживається схема 'Are + you + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Baban şu anda bahçede arabasını yıkamıyor mu?",
+    "ua": "Хіба́ твій ба́тько не ми́є свою́ маши́ну в саду́ за́раз?",
+    "uaPron": "hiBA tviy BATko ne MIye svoYU maŞInu v saDU ZAraz",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Doesn't your father wash his car in the garden now?",
+        "pron": "DAzınt yor FAAdır vaş hiz kaar in dı GAARdın nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) devam eden durumla ilgili şaşkınlık sorulurken Geniş Zaman yerine Şimdiki Zaman ('Isn't ... washing') kullanılır."
+      },
+      {
+        "en": "Aren't your father washing his car in the garden now?",
+        "pron": "aarnt yor FAAdır VAşing hiz kaar in dı GAARdın nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your father' tekil özne ('he') olduğu için olumsuz soruda 'Aren't' yerine 'Isn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Is your father washing his car in the garden now?",
+        "pron": "iz yor FAAdır VAşing hiz kaar in dı GAARdın nau",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-mıyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Isn't your father believing his car in the garden now?",
+        "pron": "İZınt yor FAAdır biLİİving hiz kaar in dı GAARdın nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yıkamıyor' yerine 'inanmıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Isn't your father washing his car in the garden now?",
+        "pron": "İZınt yor FAAdır VAşing hiz kaar in dı GAARdın nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tekil öznelerle konuşma anında ('now') devam eden bir durumla ilgili şaşkınlık bildiren olumsuz sorular 'Isn't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with singular subjects use 'Isn't + subject + V-ing?' ('Isn't your father washing...?').",
+    "expUA": "Заперечні питання в Present Continuous для однини будуються за схемою 'Isn't + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
+    "tr": "Çocuklar şu anda masada ne yiyor?",
+    "ua": "Що ді́ти за́раз їдя́ть за столо́м?",
+    "uaPron": "şço Dİtı ZAraz yiDYAT za stoLOM",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What do the children eat at the table right now?",
+        "pron": "vat duu dı ÇİLdrın iit et dı TEYbıl rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) yenmekte olan şey sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... eating') kullanılır."
+      },
+      {
+        "en": "What is the children eating at the table right now?",
+        "pron": "vat iz dı ÇİLdrın İİting et dı TEYbıl rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the children' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What are the children eating at the table right now?",
+        "pron": "vat aar dı ÇİLdrın İİting et dı TEYbıl rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What are the children knowing at the table right now?",
+        "pron": "vat aar dı ÇİLdrın NOUing et dı TEYbıl rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yiyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "What are the children writing at the table right now?",
+        "pron": "vat aar dı ÇİLdrın RAYting et dı TEYbıl rayt nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'writing' (yazıyor) fiili Türkçe cümledeki 'yiyor' ('eating') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') yapılan eylemin nesnesini sormak için çoğul öznelerle 'What + are + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask about the object of an ongoing action right now with plural subjects using 'What + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про об'єкт дії, що триває зараз ('right now'), у множині вживається схема 'What + are + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yer Sorgulama (Present Continuous - Where Wh-)",
+    "tr": "Annen tam şu anda nereden taze elma alıyor?",
+    "ua": "Де твоя́ ма́ма са́ме за́раз купу́є сві́жі я́блука?",
+    "uaPron": "de tvoYA MAma SAme ZAraz kuPUye SVİji YAbluka",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where does your mother buy fresh apples right now?",
+        "pron": "veer daz yor MAdır bay freş Epılz rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (tam şu anda) devam eden bir alışveriş eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... buying') kullanılır."
+      },
+      {
+        "en": "Where are your mother buying fresh apples right now?",
+        "pron": "veer aar yor MAdır BAYing freş Epılz rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your mother' tekil özne ('she') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where is your mother buying fresh apples right now?",
+        "pron": "veer iz yor MAdır BAYing freş Epılz rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where is your mother needing fresh apples right now?",
+        "pron": "veer iz yor MAdır Nİİding freş Epılz rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('alıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where is your mother sleeping fresh apples right now?",
+        "pron": "veer iz yor MAdır SLİİping freş Epılz rayt nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sleeping' (uyuyor) fiili elma nesnesiyle anlamsızdır; Türkçe cümlede 'alıyor' ('buying') anlamı vardır."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') devam eden bir eylemin yeri tekil öznelerle 'Where + is + özne + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask about the location of an ongoing action right now with singular subjects using 'Where + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про місце дії, що триває зараз ('right now'), в однині вживається схема 'Where + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Neden Sorgulama (Present Continuous - Why Wh-)",
+    "tr": "Küçük erkek çocuklar neden sokakta koşuyor?",
+    "ua": "Чому́ мале́нькі хло́пчики бі́гають на ву́лиці?",
+    "uaPron": "çoMU maLENki HLOPçıkı Bİhayut na VUlıtsi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Why are the little boys running in the street?",
+        "pron": "vay aar dı Lİtıl boyz RAning in dı striit",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why do the little boys run in the street?",
+        "pron": "vay duu dı Lİtıl boyz ran in dı striit",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda göz önünde gerçekleşen bir hareketin nedeni sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... running') kullanılır."
+      },
+      {
+        "en": "Why is the little boys running in the street?",
+        "pron": "vay iz dı Lİtıl boyz RAning in dı striit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the little boys' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why are the little boys knowing in the street?",
+        "pron": "vay aar dı Lİtıl boyz NOUing in dı striit",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('koşuyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Why are the little boys reading in the street?",
+        "pron": "vay aar dı Lİtıl boyz Rİİding in dı striit",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'reading' (okuyor) fiili Türkçe cümledeki 'koşuyor' ('running') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir hareketin nedeni çoğul öznelerle 'Why + are + özne + V-ing?' ('Why are the little boys running...?') kalıbıyla sorulur.",
+    "expEN": "Ask for the reason of an ongoing action right now with plural subjects using 'Why + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про причину дії, що триває зараз, у множині вживається схема 'Why + are + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
+    "tr": "Tam şu anda küçük mutfak masasını kim temizliyor?",
+    "ua": "Хто са́ме за́раз чи́стить мале́нький ку́хонний стіл?",
+    "uaPron": "hto SAme ZAraz ÇIStıt maLENkıy KUhonnyy stil",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Who cleans the small kitchen table right now?",
+        "pron": "huu kliinz dı smool Kİçın TEYbıl rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (tam şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is cleaning') kullanılır."
+      },
+      {
+        "en": "Who are cleaning the small kitchen table right now?",
+        "pron": "huu aar KLİİning dı smool Kİçın TEYbıl rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' tekil kabul edildiği için yardımcı fiil 'are' değil 'is' olmalıdır."
+      },
+      {
+        "en": "Who is wanting the small kitchen table right now?",
+        "pron": "huu iz VONting dı smool Kİçın TEYbıl rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('temizliyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Who is drinking the small kitchen table right now?",
+        "pron": "huu iz DRİNking dı smool Kİçın TEYbıl rayt nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drinking' (içiyor) fiili masa nesnesiyle anlamsızdır; Türkçe cümlede 'temizliyor' ('cleaning') anlamı vardır."
+      },
+      {
+        "en": "Who is cleaning the small kitchen table right now?",
+        "pron": "huu iz KLİİning dı smool Kİçın TEYbıl rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') eylemi yapan kişiyi sorarken 'Who + is + V-ing?' ('Who is cleaning...?') kalıbı kullanılır.",
+    "expEN": "Ask who is performing an action right now ('right now') using 'Who + is + V-ing?' ('Who is cleaning...?').",
+    "expUA": "Щоб запитати, хто виконує дію зараз ('right now'), вживається схема 'Who + is + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Ulaşım ve Yöntem Sorgulama (Present Continuous - How Wh-)",
+    "tr": "Arkadaşların bu sabah okula nasıl gidiyor?",
+    "ua": "Як твої́ дру́зі ї́дуть до шко́ли сього́дні вра́нці?",
+    "uaPron": "yak tvoYİ DRUzi Yİdut do ŞKOlı syoHODni VRANtsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How do your friends go to school this morning?",
+        "pron": "hau duu yor frendz gou tu skuul dis MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this morning' (bu sabah) gerçekleşen geçici yolculuk şekli sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... going') kullanılır."
+      },
+      {
+        "en": "How are your friends going to school this morning?",
+        "pron": "hau aar yor frendz GOUing tu skuul dis MOORning",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How is your friends going to school this morning?",
+        "pron": "hau iz yor frendz GOUing tu skuul dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friends' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "How are your friends believing to school this morning?",
+        "pron": "hau aar yor frendz biLİİving tu skuul dis MOORning",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('gidiyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "How are your friends eating to school this morning?",
+        "pron": "hau aar yor frendz İİting tu skuul dis MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eating' (yiyor) fiili Türkçe cümledeki 'gidiyor' ('going') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında veya 'this morning' (bu sabah) devam eden bir gidişin nasıl gerçekleştiğini sormak için çoğul öznelerle 'How + are + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask how an ongoing trip this morning is happening with plural subjects using 'How + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати, як відбувається поїздка цього ранку ('this morning'), у множині вживається схема 'How + are + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Ev ve Müzik Aktivitesi (Present Continuous - Affirmative)",
+    "tr": "Biz odamızda güzel müzik dinliyoruz.",
+    "ua": "Ми слу́хаємо га́рну му́зику в на́шій кімна́ті.",
+    "uaPron": "mı SLUhayemo HARnu MUzıku v NAşiy kimNAti",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "We listen to good music in our room now.",
+        "pron": "vii Lİsın tu gud MYUUzik in aur ruum nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda odada devam eden dinleme eylemi anlatıldığı için Geniş Zaman yerine Şimdiki Zaman ('are listening') kullanılır."
+      },
+      {
+        "en": "We is listening to good music in our room.",
+        "pron": "vii iz Lİsınıng tu gud MYUUzik in aur ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'We' çoğul özne olduğu için yardımcı fiil olarak 'is' değil 'are' kullanılmalıdır."
+      },
+      {
+        "en": "We are knowing to good music in our room.",
+        "pron": "vii aar NOUing tu gud MYUUzik in aur ruum",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('dinliyoruz' yerine 'biliyoruz') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "We are listening to good music in our room.",
+        "pron": "vii aar Lİsınıng tu gud MYUUzik in aur ruum",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We are washing to good music in our room.",
+        "pron": "vii aar VAşing tu gud MYUUzik in aur ruum",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'washing' (yıkıyoruz) fiili Türkçe cümledeki 'dinliyoruz' ('listening') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler 'We' öznesiyle 'are + V-ing' ('are listening') yapısıyla anlatılır.",
+    "expEN": "Actions happening right now with the subject 'We' use 'are + V-ing' ('are listening').",
+    "expUA": "Дії, що відбуваються зараз, із займенником 'We' виражаються формою 'are + V-ing' ('are listening')."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Erkek kardeşlerim şu anda yatak odalarında uyumuyor.",
+    "ua": "Мої́ брати́ за́раз не сплять у свої́й спа́льні.",
+    "uaPron": "moYİ braTI ZAraz ne splyat u svoYİY SPALni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My brothers do not sleep in their bedroom now.",
+        "pron": "may BRAdırz duu nat sliip in deır BEDruum nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) devam eden durumu anlatmak için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('are not sleeping') kullanılır."
+      },
+      {
+        "en": "My brothers is not sleeping in their bedroom now.",
+        "pron": "may BRAdırz iz nat SLİİping in deır BEDruum nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brothers' çoğul özne ('they') olduğu için olumsuz yapıda 'is not' yerine 'are not' kullanılır."
+      },
+      {
+        "en": "My brothers are not sleeping in their bedroom now.",
+        "pron": "may BRAdırz aar nat SLİİping in deır BEDruum nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brothers are not needing in their bedroom now.",
+        "pron": "may BRAdırz aar nat Nİİding in deır BEDruum nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('uyumuyor' yerine 'ihtiyaç duymuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My brothers are not eating in their bedroom now.",
+        "pron": "may BRAdırz aar nat İİting in deır BEDruum nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eating' (yemiyor) fiili Türkçe cümledeki 'uyumuyor' ('sleeping') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında ('now') yapılmayan eylemler çoğul öznelerle 'are not + V-ing' ('are not sleeping') kalıbıyla ifade edilir.",
+    "expEN": "Negative actions happening right now ('now') with plural subjects use 'are not + V-ing' ('are not sleeping').",
+    "expUA": "Заперечні дії, що відбуваються зараз ('now'), у множині виражаються схемою 'are not + V-ing' ('are not sleeping')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Mutfak Aktivitesi Sorusu (Present Continuous - Yes/No)",
+    "tr": "Baban mutfakta sıcak çorba mı pişiriyor?",
+    "ua": "Твій ба́тько ва́рить гаря́чий суп на ку́хні?",
+    "uaPron": "tviy BATko VArıt haRYAçıy sup na KUHni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Is your father cooking warm soup in the kitchen?",
+        "pron": "iz yor FAAdır KUking voorm suup in dı Kİçın",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your father cook warm soup in the kitchen?",
+        "pron": "daz yor FAAdır kuk voorm suup in dı Kİçın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda mutfakta devam eden bir pişirme eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Is ... cooking') kullanılır."
+      },
+      {
+        "en": "Does your father cooking warm soup in the kitchen?",
+        "pron": "daz yor FAAdır KUking voorm suup in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Does' değil 'Is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Is your father knowing warm soup in the kitchen?",
+        "pron": "iz yor FAAdır NOUing voorm suup in dı Kİçın",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('pişiriyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Is your father reading warm soup in the kitchen?",
+        "pron": "iz yor FAAdır Rİİding voorm suup in dı Kİçın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'reading' (okuyor) fiili çorba nesnesiyle anlamsızdır; Türkçe cümlede 'pişiriyor' ('cooking') anlamı vardır."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler tekil öznelerle 'Is + özne + V-ing?' ('Is your father cooking...?') kalıbıyla sorulur.",
+    "expEN": "Ask about ongoing actions right now with singular subjects using 'Is + subject + V-ing?' ('Is your father cooking...?').",
+    "expUA": "Для запитань про дії, що тривають зараз, в однині вживається схема 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Kızlar tam şu anda yeni kelimelerini yazmıyor mu?",
+    "ua": "Хіба́ дівча́та не пи́шуть свої́ нові́ слова́ са́ме за́раз?",
+    "uaPron": "hiBA divÇAta ne PIşut svoYİ noVİ sloVA SAme ZAraz",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Don't the girls write their new words right now?",
+        "pron": "dount dı görlz rayt deır nyuu vördz rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (tam şu anda) devam eden durumla ilgili şaşkınlık sorulurken Geniş Zaman yerine Şimdiki Zaman ('Aren't ... writing') kullanılır."
+      },
+      {
+        "en": "Isn't the girls writing their new words right now?",
+        "pron": "İZınt dı görlz RAYting deır nyuu vördz rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the girls' çoğul özne ('they') olduğu için olumsuz soruda 'Isn't' yerine 'Aren't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Are the girls writing their new words right now?",
+        "pron": "aar dı görlz RAYting deır nyuu vördz rayt nau",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-mıyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Aren't the girls believing their new words right now?",
+        "pron": "aarnt dı görlz biLİİving deır nyuu vördz rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yazmıyor' yerine 'inanmıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Aren't the girls writing their new words right now?",
+        "pron": "aarnt dı görlz RAYting deır nyuu vördz rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle konuşma anında ('right now') devam eden bir durumla ilgili şaşkınlık bildiren olumsuz sorular 'Aren't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with plural subjects use 'Aren't + subject + V-ing?' ('Aren't the girls writing...?').",
+    "expUA": "Заперечні питання в Present Continuous для множини будуються за схемою 'Aren't + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
+    "tr": "Küçük erkek kardeşin fincanından ne içiyor?",
+    "ua": "Що твій моло́дший брат п'є зі своєї́ ча́шки?",
+    "uaPron": "şço tviy moLODşıy brat pye zi svoYEYİ ÇAşkı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What does your baby brother drink from his cup?",
+        "pron": "vat daz yor BEYbi BRAdır drink fram hiz kap",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda içilmekte olan içecek sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... drinking') kullanılır."
+      },
+      {
+        "en": "What is your baby brother drinking from his cup?",
+        "pron": "vat iz yor BEYbi BRAdır DRİNking fram hiz kap",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What are your baby brother drinking from his cup?",
+        "pron": "vat aar yor BEYbi BRAdır DRİNking fram hiz kap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your baby brother' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What is your baby brother wanting from his cup?",
+        "pron": "vat iz yor BEYbi BRAdır VONting fram hiz kap",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('içiyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "What is your baby brother washing from his cup?",
+        "pron": "vat iz yor BEYbi BRAdır VAşing fram hiz kap",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'washing' (yıkıyor) fiili Türkçe cümledeki 'içiyor' ('drinking') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında içilen veya yapılan şeyin ne olduğunu sormak için tekil öznelerle 'What + is + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask what is being drunk or done right now with singular subjects using 'What + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати, що п'ють чи роблять зараз, в однині вживається схема 'What + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yer Sorgulama (Present Continuous - Where Wh-)",
+    "tr": "Küçük kuşlar gökyüzünde nereye uçuyor?",
+    "ua": "Куди́ летя́ть мале́нькі птахи́ в не́бі?",
+    "uaPron": "kuDI leTYAT maLENki ptaHI v NEbi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where do the small birds fly in the sky?",
+        "pron": "veer duu dı smool bördz flay in dı skay",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda gökyüzünde devam eden uçuş eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... flying') kullanılır."
+      },
+      {
+        "en": "Where is the small birds flying in the sky?",
+        "pron": "veer iz dı smool bördz FLAYing in dı skay",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the small birds' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where are the small birds knowing in the sky?",
+        "pron": "veer aar dı smool bördz NOUing in dı skay",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('uçuyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where are the small birds flying in the sky?",
+        "pron": "veer aar dı smool bördz FLAYing in dı skay",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where are the small birds cooking in the sky?",
+        "pron": "veer aar dı smool bördz KUking in dı skay",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cooking' (pişiriyor) fiili bağlama uygun değildir; kuşların gökyüzünde hareketi için 'flying' kullanılır."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir hareketin yönünü veya yerini sormak için çoğul öznelerle 'Where + are + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask where an ongoing movement is heading with plural subjects using 'Where + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати, куди чи де рухаються об'єкти зараз, у множині вживається схема 'Where + are + підмет + V-ing?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Neden Sorgulama (Present Continuous - Why Wh-)",
+    "tr": "Küçük kız neden şu anda yatakta ağlıyor?",
+    "ua": "Чому́ мале́нька ді́вчинка пла́че в лі́жку за́раз?",
+    "uaPron": "çoMU maLENka DİVçınka PLAçe v LİJku ZAraz",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why does the little girl cry in bed right now?",
+        "pron": "vay daz dı Lİtıl görl kray in bed rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) devam eden bir durumun nedeni sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... crying') kullanılır."
+      },
+      {
+        "en": "Why are the little girl crying in bed right now?",
+        "pron": "vay aar dı Lİtıl görl KRAYing in bed rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the little girl' tekil özne ('she') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why is the little girl crying in bed right now?",
+        "pron": "vay iz dı Lİtıl görl KRAYing in bed rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why is the little girl wanting in bed right now?",
+        "pron": "vay iz dı Lİtıl görl VONting in bed rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('ağlıyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Why is the little girl cooking in bed right now?",
+        "pron": "vay iz dı Lİtıl görl KUking in bed rayt nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cooking' (pişiriyor) fiili bağlama uygun değildir; Türkçe cümlede 'ağlıyor' ('crying') anlamı vardır."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') devam eden bir durumun nedeni tekil öznelerle 'Why + is + özne + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask for the reason of an ongoing action right now with singular subjects using 'Why + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про причину дії, що триває зараз ('right now'), в однині вживається схема 'Why + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
+    "tr": "Tam şu anda büyük sarı kapıyı kim boyuyor?",
+    "ua": "Хто са́ме за́раз фа́рбує вели́кі жо́вті две́рі?",
+    "uaPron": "hto SAme ZAraz farBUye veLIki JOVti DVEri",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Who is painting the big yellow door right now?",
+        "pron": "huu iz PEYNting dı big YElou door rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who paints the big yellow door right now?",
+        "pron": "huu peynts dı big YElou door rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (tam şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is painting') kullanılır."
+      },
+      {
+        "en": "Who are painting the big yellow door right now?",
+        "pron": "huu aar PEYNting dı big YElou door rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' tekil kabul edildiği için yardımcı fiil 'are' değil 'is' olmalıdır."
+      },
+      {
+        "en": "Who is needing the big yellow door right now?",
+        "pron": "huu iz Nİİding dı big YElou door rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('boyuyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Who is eating the big yellow door right now?",
+        "pron": "huu iz İİting dı big YElou door rayt nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eating' (yiyor) fiili kapı nesnesiyle anlamsızdır; Türkçe cümlede 'boyuyor' ('painting') anlamı vardır."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') eylemi yapan kişiyi sorarken 'Who + is + V-ing?' ('Who is painting...?') kalıbı kullanılır.",
+    "expEN": "Ask who is performing an action right now ('right now') using 'Who + is + V-ing?' ('Who is painting...?').",
+    "expUA": "Щоб запитати, хто виконує дію зараз ('right now'), вживається схема 'Who + is + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Ulaşım ve Yöntem Sorgulama (Present Continuous - How Wh-)",
+    "tr": "Baban bu sabah şehir merkezine nasıl gidiyor?",
+    "ua": "Як твій ба́тько ї́де в мі́сто сього́дні вра́нці?",
+    "uaPron": "yak tviy BATko Yİde v MİSto syoHODni VRANtsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "How does your father go to town this morning?",
+        "pron": "hau daz yor FAAdır gou tu taun dis MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'this morning' (bu sabah) gerçekleşen geçici yolculuk şekli sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... going') kullanılır."
+      },
+      {
+        "en": "How are your father going to town this morning?",
+        "pron": "hau aar yor FAAdır GOUing tu taun dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your father' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "How is your father knowing to town this morning?",
+        "pron": "hau iz yor FAAdır NOUing tu taun dis MOORning",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('gidiyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "How is your father sleeping to town this morning?",
+        "pron": "hau iz yor FAAdır SLİİping tu taun dis MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sleeping' (uyuyor) fiili Türkçe cümledeki 'gidiyor' ('going') anlamını karşılamaz."
+      },
+      {
+        "en": "How is your father going to town this morning?",
+        "pron": "hau iz yor FAAdır GOUing tu taun dis MOORning",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında veya 'this morning' (bu sabah) devam eden bir gidişin nasıl gerçekleştiğini sormak için tekil öznelerle 'How + is + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask how an ongoing trip this morning is happening with singular subjects using 'How + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати, як відбувається поїздка цього ранку ('this morning'), в однині вживається схема 'How + is + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Yazma Aktivitesi (Present Continuous - Affirmative)",
+    "tr": "Ben şu anda masada arkadaşlarıma kartlar yazıyorum.",
+    "ua": "Я за́раз пишу́ листі́вки свої́м дру́зям за столо́м.",
+    "uaPron": "ya ZAraz pıŞU lısTİVkı svoYİM DRUzyam za stoLOM",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "I write cards to my friends at the table.",
+        "pron": "ay rayt kaardz tu may frendz et dı TEYbıl",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda masada devam eden yazma eylemi anlatıldığı için Geniş Zaman yerine Şimdiki Zaman ('am writing') kullanılır."
+      },
+      {
+        "en": "I am writing cards to my friends at the table.",
+        "pron": "ay em RAYting kaardz tu may frendz et dı TEYbıl",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "I are writing cards to my friends at the table.",
+        "pron": "ay aar RAYting kaardz tu may frendz et dı TEYbıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'I' öznesi ile yardımcı fiil olarak 'are' değil 'am' kullanılmalıdır."
+      },
+      {
+        "en": "I am believing cards to my friends at the table.",
+        "pron": "ay em biLİİving kaardz tu may frendz et dı TEYbıl",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yazıyorum' yerine 'inanıyorum') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "I am drinking cards to my friends at the table.",
+        "pron": "ay em DRİNking kaardz tu may frendz et dı TEYbıl",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drinking' (içiyorum) fiili kart nesnesiyle anlamsızdır; Türkçe cümlede 'yazıyorum' ('writing') anlamı vardır."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler 'I' öznesiyle 'am + V-ing' ('am writing') yapısıyla anlatılır.",
+    "expEN": "Actions happening right now with the subject 'I' use 'am + V-ing' ('am writing').",
+    "expUA": "Дії, що відбуваються зараз, із займенником 'I' виражаються формою 'am + V-ing' ('am writing')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Arkadaşım bugün yeni yeşil bisikletini sürmüyor.",
+    "ua": "Мій друг не ката́ється на своє́му ново́му зеле́ному велосипе́ді сього́дні.",
+    "uaPron": "miy druh ne kaTAyetsya na svoYEmu noVOmu zeLEnomu velosıPEdi syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My friend does not ride his new green bike today.",
+        "pron": "may frend daz nat rayd hiz nyuu griin bayk tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir durumu anlattığı için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('is not riding') kullanılır."
+      },
+      {
+        "en": "My friend are not riding his new green bike today.",
+        "pron": "may frend aar nat RAYding hiz nyuu griin bayk tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My friend' tekil özne ('he') olduğu için olumsuz yapıda 'are not' yerine 'is not' kullanılır."
+      },
+      {
+        "en": "My friend is not wanting his new green bike today.",
+        "pron": "may frend iz nat VONting hiz nyuu griin bayk tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('sürmüyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My friend is not riding his new green bike today.",
+        "pron": "may frend iz nat RAYding hiz nyuu griin bayk tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friend is not reading his new green bike today.",
+        "pron": "may frend iz nat Rİİding hiz nyuu griin bayk tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'reading' (okumuyor) fiili bisiklet nesnesiyle anlamsızdır; Türkçe cümlede 'sürmüyor' ('is not riding') anlamı vardır."
+      }
+    ],
+    "expTR": "'today' (bugün) gibi geçici zamanlarda yapılmayan eylemler tekil öznelerle 'is not + V-ing' ('is not riding') kalıbıyla ifade edilir.",
+    "expEN": "Temporary negative actions happening 'today' with singular subjects use 'is not + V-ing' ('is not riding').",
+    "expUA": "Тимчасові заперечні дії ('today') в однині виражаються схемою 'is not + V-ing' ('is not riding')."
+  },
+{
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Mutfak Sorusu (Present Continuous - Yes/No)",
+    "tr": "Sen şu anda büyük beyaz bardaktan soğuk süt mü içiyorsun?",
+    "ua": "Ти за́раз п'єш холо́дне молоко́ з вели́кої бі́лої скля́нки?",
+    "uaPron": "tı ZAraz pyeş hoLODne moloKO z veLIkoyi Bİloyi SKLYANkı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Do you drink cold milk from the big white glass?",
+        "pron": "duu yuu drink kould milk fram dı big vayt gles",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda devam eden bir içme eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Are you drinking') kullanılır."
+      },
+      {
+        "en": "Are you drinking cold milk from the big white glass?",
+        "pron": "aar yuu DRİNking kould milk fram dı big vayt gles",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do you drinking cold milk from the big white glass?",
+        "pron": "duu yuu DRİNking kould milk fram dı big vayt gles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Do' değil 'Are' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Are you wanting cold milk from the big white glass?",
+        "pron": "aar yuu VONting kould milk fram dı big vayt gles",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('içiyorsun' yerine 'istiyorsun') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Are you eating cold milk from the big white glass?",
+        "pron": "aar yuu İİting kould milk fram dı big vayt gles",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Süt 'yenmez' ('eating'), 'içilir' ('drinking'); fiil seçimi bağlama uygun değildir."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler 'you' öznesiyle 'Are + you + V-ing?' ('Are you drinking...?') kalıbıyla sorulur.",
+    "expEN": "Ask about ongoing actions right now with 'you' using 'Are + you + V-ing?' ('Are you drinking...?').",
+    "expUA": "Для запитань про дії, що тривають зараз, із займенником 'you' вживається схема 'Are + you + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Küçük kız kardeşin şu anda koltukta uyumuyor mu?",
+    "ua": "Хіба́ твоя́ моло́дша сестра́ не спить на дива́ні за́раз?",
+    "uaPron": "hiBA tvoYA moLODşa sesTRA ne spıt na dıVAni ZAraz",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Doesn't your little sister sleep on the sofa now?",
+        "pron": "DAzınt yor Lİtıl SİStır sliip on dı SOUfı nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) devam eden durumla ilgili şaşkınlık sorulurken Geniş Zaman yerine Şimdiki Zaman ('Isn't ... sleeping') kullanılır."
+      },
+      {
+        "en": "Aren't your little sister sleeping on the sofa now?",
+        "pron": "aarnt yor Lİtıl SİStır SLİİping on dı SOUfı nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your little sister' tekil özne ('she') olduğu için olumsuz soruda 'Aren't' yerine 'Isn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Is your little sister sleeping on the sofa now?",
+        "pron": "iz yor Lİtıl SİStır SLİİping on dı SOUfı nau",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-muyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Isn't your little sister sleeping on the sofa now?",
+        "pron": "İZınt yor Lİtıl SİStır SLİİping on dı SOUfı nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't your little sister needing on the sofa now?",
+        "pron": "İZınt yor Lİtıl SİStır Nİİding on dı SOUfı nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('uyumuyor' yerine 'ihtiyaç duymuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle konuşma anında ('now') devam eden bir durumla ilgili şaşkınlık bildiren olumsuz sorular 'Isn't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with singular subjects use 'Isn't + subject + V-ing?' ('Isn't your little sister sleeping...?').",
+    "expUA": "Заперечні питання в Present Continuous для однини будуються за схемою 'Isn't + підмет + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
+    "tr": "Annen şu anda mavi masada ne okuyor?",
+    "ua": "Що твоя́ ма́ма за́раз чита́є за си́нім столо́м?",
+    "uaPron": "şço tvoYA MAma ZAraz çıTAye za SInim stoLOM",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "What is your mother reading at the blue table?",
+        "pron": "vat iz yor MAdır Rİİding et dı bluu TEYbıl",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What does your mother read at the blue table?",
+        "pron": "vat daz yor MAdır riid et dı bluu TEYbıl",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda masada okunmakta olan şey sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... reading') kullanılır."
+      },
+      {
+        "en": "What are your mother reading at the blue table?",
+        "pron": "vat aar yor MAdır Rİİding et dı bluu TEYbıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your mother' tekil özne ('she') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What is your mother knowing at the blue table?",
+        "pron": "vat iz yor MAdır NOUing et dı bluu TEYbıl",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('okuyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "What is your mother drinking at the blue table?",
+        "pron": "vat iz yor MAdır DRİNking et dı bluu TEYbıl",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drinking' (içiyor) fiili Türkçe cümledeki 'okuyor' ('reading') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında okunan veya yapılan şeyin ne olduğunu sormak için tekil öznelerle 'What + is + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask what is being read or done right now with singular subjects using 'What + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати, що читають чи роблять зараз, в однині вживається схема 'What + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yer Sorgulama (Present Continuous - Where Wh-)",
+    "tr": "Küçük çocukların şu anda güneşli günde nerede oynuyor?",
+    "ua": "Де твої́ мале́нькі ді́ти за́раз гра́ються в со́нячний день?",
+    "uaPron": "de tvoYİ maLENki Dİtı ZAraz HRAyutsya v SOnyaçnıy den",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Where do your young children play in the sun?",
+        "pron": "veer duu yor yang ÇİLdrın pley in dı san",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda dışarıda devam eden oyun eyleminin yeri sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... playing') kullanılır."
+      },
+      {
+        "en": "Where is your young children playing in the sun?",
+        "pron": "veer iz yor yang ÇİLdrın PLEYing in dı san",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your young children' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where are your young children believing in the sun?",
+        "pron": "veer aar yor yang ÇİLdrın biLİİving in dı san",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('oynuyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where are your young children cooking in the sun?",
+        "pron": "veer aar yor yang ÇİLdrın KUking in dı san",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cooking' (pişiriyor) fiili Türkçe cümledeki 'oynuyor' ('playing') anlamını karşılamaz."
+      },
+      {
+        "en": "Where are your young children playing in the sun?",
+        "pron": "veer aar yor yang ÇİLdrın PLEYing in dı san",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında devam eden bir eylemin yerini sormak için çoğul öznelerle 'Where + are + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask where an ongoing action is taking place right now with plural subjects using 'Where + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати, де відбувається дія зараз, у множині вживається схема 'Where + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Günlük Bakım Aktivitesi (Present Continuous - Affirmative)",
+    "tr": "Erkek kardeşim şu anda banyoda ellerini yıkıyor.",
+    "ua": "Мій брат за́раз ми́є ру́ки у ва́нній кімна́ті.",
+    "uaPron": "miy brat ZAraz MIye RUkı u VANniy kimNAti",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My brother washes his hands in the bathroom now.",
+        "pron": "may BRAdır VAşız hiz hendz in dı BETHruum nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) konuşma anında devam eden bir eylemi gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('is washing') kullanılır."
+      },
+      {
+        "en": "My brother are washing his hands in the bathroom.",
+        "pron": "may BRAdır aar VAşing hiz hendz in dı BETHruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brother' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "My brother is washing his hands in the bathroom.",
+        "pron": "may BRAdır iz VAşing hiz hendz in dı BETHruum",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brother is wanting his hands in the bathroom.",
+        "pron": "may BRAdır iz VONting hiz hendz in dı BETHruum",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yıkıyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My brother is reading his hands in the bathroom.",
+        "pron": "may BRAdır iz Rİİding hiz hendz in dı BETHruum",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'reading' (okuyor) fiili el nesnesiyle anlamsızdır; Türkçe cümlede 'yıkıyor' ('is washing') anlamı vardır."
+      }
+    ],
+    "expTR": "Konuşma anında devam eden eylemler tekil öznelerle 'is + V-ing' ('is washing') yapısıyla anlatılır.",
+    "expEN": "Actions happening right now with singular subjects use 'is + V-ing' ('is washing').",
+    "expUA": "Дії, що відбуваються зараз, в однині виражаються формою 'is + V-ing' ('is washing')."
+  },
+{
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yer Sorgulama (Stative Verbs - Where Wh-)",
+    "tr": "Annen ve baban nerede iyi bir dükkan biliyor?",
+    "ua": "Де твої́ батьки́ зна́ють хоро́ший магази́н?",
+    "uaPron": "de tvoYİ batKI ZNAyut hoROşıy mahaZIN",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where are your parents knowing a good shop?",
+        "pron": "veer aar yor PEIrınts NOUing ı gud şap",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Where does your parents know a good shop?",
+        "pron": "veer daz yor PEIrınts nou ı gud şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your parents' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where do your parents know a good shop?",
+        "pron": "veer duu yor PEIrınts nou ı gud şap",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do your parents believe a good shop?",
+        "pron": "veer duu yor PEIrınts biLİİV ı gud şap",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bir yeri bilmek için 'know' kullanılmalıdır."
+      },
+      {
+        "en": "Where do your parents want a good shop?",
+        "pron": "veer duu yor PEIrınts vant ı gud şap",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle yer sorulurken 'Where + do + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks about location with plural subjects using 'Where + do + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання про місце у множині за схемою 'Where + do + підмет + know?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
+    "tr": "Erkek kardeşinin bugün neden yeni ayakkabılara ihtiyacı var?",
+    "ua": "Чому́ твоє́му бра́тові потрі́бне нове́ взуття́ сього́дні?",
+    "uaPron": "çoMU tvoYEmu BRAtovi potRİBne noVE vzutTYA syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Why is your brother needing new shoes today?",
+        "pron": "vay iz yor BRAdır Nİİding nyuu şuuz tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Why do your brother need new shoes today?",
+        "pron": "vay duu yor BRAdır niid nyuu şuuz tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why does your brother believe new shoes today?",
+        "pron": "vay daz yor BRAdır biLİİV nyuu şuuz tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; burada bir ihtiyaç ('need') sorulmaktadır."
+      },
+      {
+        "en": "Why does your brother know new shoes today?",
+        "pron": "vay daz yor BRAdır nou nyuu şuuz tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili Türkçe cümledeki 'ihtiyacı var' ('need') anlamını karşılamaz."
+      },
+      {
+        "en": "Why does your brother need new shoes today?",
+        "pron": "vay daz yor BRAdır niid nyuu şuuz tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle neden sorulurken 'Why + does + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and asks for reasons with singular subjects using 'Why + does + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання про причину в однині за схемою 'Why + does + підмет + need?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
+    "tr": "Bugün bu komik kedi hikayesine kim inanıyor?",
+    "ua": "Хто ві́рить у цю смішну́ істо́рію про кота́ сього́дні?",
+    "uaPron": "hto Vİrıt u tsyu smişNU isTOriyu pro koTA syoHODni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Who believes this funny cat story today?",
+        "pron": "huu biLİİVZ dis FAni ket STOOri tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who is believing this funny cat story today?",
+        "pron": "huu iz biLİİving dis FAni ket STOOri tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Who believe this funny cat story today?",
+        "pron": "huu biLİİV dis FAni ket STOOri tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve fiil '-s' takısı almalıdır (believes)."
+      },
+      {
+        "en": "Who needs this funny cat story today?",
+        "pron": "huu niidz dis FAni ket STOOri tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'needs' (ihtiyaç duyuyor) fiili cümlenin anlamını bozar; bağlama göre 'inanıyor' ('believes') kullanılmalıdır."
+      },
+      {
+        "en": "Who wants this funny cat story today?",
+        "pron": "huu vants dis FAni ket STOOri tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wants' (istiyor) fiili Türkçe cümledeki 'inanıyor' ('believes') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve özne sorularında 'Who + believes?' ('Who believes this funny cat story...?') şeklinde çekimlenir.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and takes '-s' in subject questions ('Who believes this funny cat story...?').",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who believes...?'"
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yöntem ve Bilgi Sorgulama (Stative Verbs - How Wh-)",
+    "tr": "Arkadaşların bu yeni oyunu nasıl biliyor?",
+    "ua": "Як твої́ дру́зі зна́ють цю нову́ гру?",
+    "uaPron": "yak tvoYİ DRUzi ZNAyut tsyu noVU hru",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "How are your friends knowing this new game?",
+        "pron": "hau aar yor frendz NOUing dis nyuu geym",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "How does your friends know this new game?",
+        "pron": "hau daz yor frendz nou dis nyuu geym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friends' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How do your friends need this new game?",
+        "pron": "hau duu yor frendz niid dis nyuu geym",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; burada 'biliyor' ('know') anlamı vardır."
+      },
+      {
+        "en": "How do your friends know this new game?",
+        "pron": "hau duu yor frendz nou dis nyuu geym",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How do your friends want this new game?",
+        "pron": "hau duu yor frendz vant dis nyuu geym",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle soru sorulurken 'How + do + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks how with plural subjects using 'How + do + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання 'як' у множині за схемою 'How + do + підмет + know?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Günlük İstek Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Aç köpeğimiz şu anda soğuk su istiyor.",
+    "ua": "Наш голо́дний соба́ка за́раз хо́че холо́дної води́.",
+    "uaPron": "naş hoLODnyy soBAka ZAraz HOçe hoLODnoyi voDI",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Our hungry dog is wanting cold water now.",
+        "pron": "aur HANGgri daag iz VONting kould VOOtır nau",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Our hungry dog wants cold water right now.",
+        "pron": "aur HANGgri daag vants kould VOOtır rayt nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our hungry dog want cold water right now.",
+        "pron": "aur HANGgri daag vant kould VOOtır rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our hungry dog' tekil özne ('it') olduğu için Geniş Zamanda fiil '-s' takısı almalıdır (wants)."
+      },
+      {
+        "en": "Our hungry dog knows cold water right now.",
+        "pron": "aur HANGgri daag nouz kould VOOtır rayt nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'knows' (biliyor) fiili cümlenin anlamını bozar; Türkçe cümlede 'istiyor' ('wants') anlamı vardır."
+      },
+      {
+        "en": "Our hungry dog believes cold water right now.",
+        "pron": "aur HANGgri daag biLİİVZ kould VOOtır rayt nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili bağlama uygun değildir; su istemek için 'wants' kullanılır."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle Geniş Zamanda '-s' takısı alarak 'wants' şeklinde kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and takes '-s' ('wants') with singular subjects in the present.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і в однині має форму 'wants'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz İstek Bildirme (Stative Verbs - Negative)",
+    "tr": "Kız kardeşlerim şu anda soğuk su istemiyor.",
+    "ua": "Мої́ се́стри за́раз не хо́чуть холо́дної води́.",
+    "uaPron": "moYİ SEstrı ZAraz ne HOçut hoLODnoyi voDI",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My sisters are not wanting cold water now.",
+        "pron": "may SİStırz aar nat VONting kould VOOtır nau",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My sisters does not want cold water now.",
+        "pron": "may SİStırz daz nat vant kould VOOtır nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sisters' çoğul özne ('they') olduğu için olumsuz cümlede 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "My sisters do not want cold water now.",
+        "pron": "may SİStırz duu nat vant kould VOOtır nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sisters do not know cold water now.",
+        "pron": "may SİStırz duu nat nou kould VOOtır nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; Türkçe cümlede 'istemiyor' ('do not want') anlamı vardır."
+      },
+      {
+        "en": "My sisters do not believe cold water now.",
+        "pron": "may SİStırz duu nat biLİİV kould VOOtır nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; su istememek için 'do not want' kullanılır."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz cümlede 'do not want' şeklinde kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms negatives with plural subjects using 'do not want'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення у множині через 'do not want'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İhtiyaç Sorgulama (Stative Verbs - Yes/No)",
+    "tr": "Babanın yeni bir çantaya ihtiyacı var mı?",
+    "ua": "Твоє́му ба́тькові потрі́бна нова́ су́мка?",
+    "uaPron": "tvoYEmu BATkovi potRİBna noVA SUMka",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does your father need a new bag?",
+        "pron": "daz yor FAAdır niid ı nyuu beg",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is your father needing a new bag?",
+        "pron": "iz yor FAAdır Nİİding ı nyuu beg",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Do your father need a new bag?",
+        "pron": "duu yor FAAdır niid ı nyuu beg",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your father' tekil özne ('he') olduğu için Geniş Zaman sorularında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your father believe a new bag?",
+        "pron": "daz yor FAAdır biLİİV ı nyuu beg",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; burada bir ihtiyaç ('need') sorulmaktadır."
+      },
+      {
+        "en": "Does your father know a new bag?",
+        "pron": "daz yor FAAdır nou ı nyuu beg",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili Türkçe cümledeki 'ihtiyacı var mı?' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'Does + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms questions with singular subjects using 'Does + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання в однині за схемою 'Does + підмет + need?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
+    "tr": "Küçük kız kardeşin o komik hikayeye inanmıyor mu?",
+    "ua": "Хіба́ твоя́ моло́дша сестра́ не ві́рить у ту смішну́ істо́рію?",
+    "uaPron": "hiBA tvoYA moLODşa sesTRA ne Vİrıt u tu smişNU isTOriyu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Isn't your little sister believing that funny story?",
+        "pron": "İZınt yor Lİtıl SİStır biLİİving det FAni STOOri",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Isn't' ile kullanılmaz."
+      },
+      {
+        "en": "Don't your little sister believe that funny story?",
+        "pron": "dount yor Lİtıl SİStır biLİİV det FAni STOOri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your little sister' tekil özne ('she') olduğu için olumsuz soruda 'Don't' yerine 'Doesn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your little sister believe that funny story?",
+        "pron": "daz yor Lİtıl SİStır biLİİV det FAni STOOri",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-mıyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Doesn't your little sister need that funny story?",
+        "pron": "DAzınt yor Lİtıl SİStır niid det FAni STOOri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; burada hikayeye inanmama ('believe') sorulmaktadır."
+      },
+      {
+        "en": "Doesn't your little sister believe that funny story?",
+        "pron": "DAzınt yor Lİtıl SİStır biLİİV det FAni STOOri",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz soru sorulurken 'Doesn't + özne + believe?' kalıbı kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and forms negative questions with singular subjects using 'Doesn't + subject + believe?'.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання в однині за схемою 'Doesn't + підмет + believe?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Nesne Sorgulama (Stative Verbs - What Wh-)",
+    "tr": "Yeni arkadaşların öğle yemeği için ne istiyor?",
+    "ua": "Чого́ твої́ нові́ дру́зі хо́чуть на обі́д?",
+    "uaPron": "çoHO tvoYİ noVİ DRUzi HOçut na oBİD",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What are your new friends wanting for lunch?",
+        "pron": "vat aar yor nyuu frendz VONting for lanç",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "What do your new friends want for lunch?",
+        "pron": "vat duu yor nyuu frendz vant for lanç",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What does your new friends want for lunch?",
+        "pron": "vat daz yor nyuu frendz vant for lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your new friends' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What do your new friends know for lunch?",
+        "pron": "vat duu yor nyuu frendz nou for lanç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; bağlama göre 'istemek' ('want') fiili kullanılmalıdır."
+      },
+      {
+        "en": "What do your new friends believe for lunch?",
+        "pron": "vat duu yor nyuu frendz biLİİV for lanç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'istiyor' ('want') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle soru sorulurken 'What + do + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms questions with plural subjects using 'What + do + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює питання у множині за схемою 'What + do + підмет + want?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yer ve Bilgi Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Genç öğretmenimiz eski şehir kütüphanesini biliyor.",
+    "ua": "Наш молоди́й вчи́тель зна́є стару́ міську́ бібліоте́ку.",
+    "uaPron": "naş moloDIY VÇItel ZNAye staRU misKU biblioTEku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Our young teacher is knowing the old town library.",
+        "pron": "aur yang Tİİçır iz NOUing di ould taun LAYbreri",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek/tanımak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Our young teacher know the old town library.",
+        "pron": "aur yang Tİİçır nou di ould taun LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our young teacher' tekil özne ('he/she') olduğu için Geniş Zamanda fiil '-s' takısı almalıdır (knows)."
+      },
+      {
+        "en": "Our young teacher believes the old town library.",
+        "pron": "aur yang Tİİçır biLİİVZ di ould taun LAYbreri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili cümlenin anlamını bozar; bir mekanı bilmek için 'knows' kullanılmalıdır."
+      },
+      {
+        "en": "Our young teacher knows the old town library.",
+        "pron": "aur yang Tİİçır nouz di ould taun LAYbreri",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our young teacher wants the old town library.",
+        "pron": "aur yang Tİİçır vants di ould taun LAYbreri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wants' (istiyor) fiili Türkçe cümledeki 'biliyor' ('knows') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek, tanımak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle Geniş Zamanda '-s' takısı alarak 'knows' şeklinde kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and takes '-s' ('knows') with singular subjects in the present.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і в однині має форму 'knows'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yer Sorgulama (Stative Verbs - Where Wh-)",
+    "tr": "Teyzen nerede iyi bir fırın biliyor?",
+    "ua": "Де твоя́ ті́тка зна́є хоро́шу пека́рню?",
+    "uaPron": "de tvoYA TİTka ZNAye hoROşu peKARnyu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where is your aunt knowing a good bakery?",
+        "pron": "veer iz yor ent NOUing ı gud BEYkıri",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Where does your aunt know a good bakery?",
+        "pron": "veer daz yor ent nou ı gud BEYkıri",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do your aunt know a good bakery?",
+        "pron": "veer duu yor ent nou ı gud BEYkıri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your aunt' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where does your aunt believe a good bakery?",
+        "pron": "veer daz yor ent biLİİV ı gud BEYkıri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bir yeri bilmek için 'know' kullanılmalıdır."
+      },
+      {
+        "en": "Where does your aunt need a good bakery?",
+        "pron": "veer daz yor ent niid ı gud BEYkıri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle yer sorulurken 'Where + does + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks about location with singular subjects using 'Where + does + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання про місце в однині за схемою 'Where + does + підмет + know?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
+    "tr": "Küçük çocukların neden sıcak şapkalara ihtiyacı var?",
+    "ua": "Чому́ мале́ньким ді́тям потрі́бні те́плі ша́пки?",
+    "uaPron": "çoMU maLENkım Dİtyam potRİBni TEpli ŞAPkı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why are the young kids needing warm hats?",
+        "pron": "vay aar dı yang kidz Nİİding voorm hets",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Why does the young kids need warm hats?",
+        "pron": "vay daz dı yang kidz niid voorm hets",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the young kids' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why do the young kids know warm hats?",
+        "pron": "vay duu dı yang kidz nou voorm hets",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; burada bir ihtiyaç ('need') sorulmaktadır."
+      },
+      {
+        "en": "Why do the young kids need warm hats?",
+        "pron": "vay duu dı yang kidz niid voorm hets",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why do the young kids believe warm hats?",
+        "pron": "vay duu dı yang kidz biLİİV voorm hets",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'ihtiyacı var' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle neden sorulurken 'Why + do + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and asks for reasons with plural subjects using 'Why + do + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання про причину у множині за схемою 'Why + do + підмет + need?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
+    "tr": "Kedi hakkındaki o komik hikayeye kim inanıyor?",
+    "ua": "Хто ві́рить у ту смішну́ істо́рію про кота́?",
+    "uaPron": "hto Vİrıt u tu smişNU isTOriyu pro koTA",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Who believes that funny story about the cat?",
+        "pron": "huu biLİİVZ det FAni STOOri ıBAUT dı ket",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who is believing that funny story about the cat?",
+        "pron": "huu iz biLİİving det FAni STOOri ıBAUT dı ket",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Who believe that funny story about the cat?",
+        "pron": "huu biLİİV det FAni STOOri ıBAUT dı ket",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve fiil '-s' takısı almalıdır (believes)."
+      },
+      {
+        "en": "Who needs that funny story about the cat?",
+        "pron": "huu niidz det FAni STOOri ıBAUT dı ket",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'needs' (ihtiyaç duyuyor) fiili cümlenin anlamını bozar; bağlama göre 'inanıyor' ('believes') kullanılmalıdır."
+      },
+      {
+        "en": "Who wants that funny story about the cat?",
+        "pron": "huu vants det FAni STOOri ıBAUT dı ket",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wants' (istiyor) fiili Türkçe cümledeki 'inanıyor' ('believes') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve özne sorularında 'Who + believes?' ('Who believes that funny story...?') şeklinde çekimlenir.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and takes '-s' in subject questions ('Who believes that funny story...?').",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who believes...?'"
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yöntem ve Bilgi Sorgulama (Stative Verbs - How Wh-)",
+    "tr": "Küçük kız kardeşin benim adımı nasıl biliyor?",
+    "ua": "Як твоя́ моло́дша сестра́ зна́є моє́ ім'я́?",
+    "uaPron": "yak tvoYA moLODşa sesTRA ZNAye moYE imYA",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "How is your little sister knowing my name?",
+        "pron": "hau iz yor Lİtıl SİStır NOUing may neym",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "How do your little sister know my name?",
+        "pron": "hau duu yor Lİtıl SİStır nou may neym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your little sister' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How does your little sister need my name?",
+        "pron": "hau daz yor Lİtıl SİStır niid may neym",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; burada 'biliyor' ('know') anlamı vardır."
+      },
+      {
+        "en": "How does your little sister want my name?",
+        "pron": "hau daz yor Lİtıl SİStır vant may neym",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      },
+      {
+        "en": "How does your little sister know my name?",
+        "pron": "hau daz yor Lİtıl SİStır nou may neym",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'How + does + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks how with singular subjects using 'How + does + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання 'як' в однині за схемою 'How + does + підмет + know?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz İstek Bildirme (Stative Verbs - Negative)",
+    "tr": "Ağabeyim sıcak çay istemiyor.",
+    "ua": "Мій ста́рший брат не хо́че гаря́чого ча́ю.",
+    "uaPron": "miy STARşıy brat ne HOçe haRYAçoho ÇAyu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My older brother is not wanting hot tea.",
+        "pron": "may OULdır BRAdır iz nat VONting hat tii",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My older brother do not want hot tea.",
+        "pron": "may OULdır BRAdır duu nat vant hat tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My older brother' tekil özne ('he') olduğu için olumsuz cümlede 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "My older brother does not want hot tea.",
+        "pron": "may OULdır BRAdır daz nat vant hat tii",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My older brother does not know hot tea.",
+        "pron": "may OULdır BRAdır daz nat nou hat tii",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; Türkçe cümlede 'istemiyor' ('does not want') anlamı vardır."
+      },
+      {
+        "en": "My older brother does not believe hot tea.",
+        "pron": "may OULdır BRAdır daz nat biLİİV hat tii",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; çay istememek için 'does not want' kullanılır."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz cümlede 'does not want' şeklinde kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms negatives with singular subjects using 'does not want'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення в однині через 'does not want'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Bilgi ve Yer Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Kuzenim bu köydeki her yolu biliyor.",
+    "ua": "Мій двою́рідний брат зна́є ко́жну доро́гу в цьо́му селі́.",
+    "uaPron": "miy dvoYUrıdnyy brat ZNAye KOJnu doROhu v TSYOmu seLİ",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My cousin is knowing every road right now.",
+        "pron": "may KAzın iz NOUing EVri roud rayt nau",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My cousin knows every road in this village.",
+        "pron": "may KAzın nouz EVri roud in dis Vİlıc",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousin know every road in this village.",
+        "pron": "may KAzın nou EVri roud in dis Vİlıc",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için Geniş Zamanda fiil '-s' takısı almalıdır (knows)."
+      },
+      {
+        "en": "My cousin needs every road in this village.",
+        "pron": "may KAzın niidz EVri roud in dis Vİlıc",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'needs' (ihtiyaç duyuyor) fiili cümlenin anlamını bozar; Türkçe cümlede 'biliyor' ('knows') anlamı vardır."
+      },
+      {
+        "en": "My cousin wants every road in this village.",
+        "pron": "may KAzın vants EVri roud in dis Vİlıc",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wants' (istiyor) fiili bağlama uygun değildir; bir yolu bilmek için 'knows' kullanılır."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle Geniş Zamanda '-s' takısı alarak 'knows' şeklinde kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and takes '-s' ('knows') with singular subjects in the present.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і в однині має форму 'knows'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İstek Sorgulama (Stative Verbs - Yes/No)",
+    "tr": "Çocuklar dışarıda soğuk elma suyu istiyor mu?",
+    "ua": "Ді́ти хо́чуть холо́дного я́блучного со́ку на ву́лиці?",
+    "uaPron": "Dİtı HOçut hoLODnoho YAbluçnoho SOku na VUlıtsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Are the children wanting cold apple juice outside?",
+        "pron": "aar dı ÇİLdrın VONting kould Epıl cuus autSAYD",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Does the children want cold apple juice outside?",
+        "pron": "daz dı ÇİLdrın vant kould Epıl cuus autSAYD",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the children' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'Does' yerine 'Do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Do the children know cold apple juice outside?",
+        "pron": "duu dı ÇİLdrın nou kould Epıl cuus autSAYD",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; burada bir içecek isteği ('want') sorulmaktadır."
+      },
+      {
+        "en": "Do the children want cold apple juice outside?",
+        "pron": "duu dı ÇİLdrın vant kould Epıl cuus autSAYD",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do the children believe cold apple juice outside?",
+        "pron": "duu dı ÇİLdrın biLİİV kould Epıl cuus autSAYD",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'istiyor mu?' ('want') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle soru sorulurken 'Do + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms questions with plural subjects using 'Do + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює питання у множині за схемою 'Do + підмет + want?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
+    "tr": "Annenin yemek pişirmek için temiz havlulara ihtiyacı yok mu?",
+    "ua": "Хіба́ твоя́ ма́ма не потребу́є чи́стих рушникі́в для готува́ння?",
+    "uaPron": "hiBA tvoYA MAma ne potreBUye ÇIStıh ruşnıKİV dlya hotuVANnya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Doesn't your mother need clean towels for cooking?",
+        "pron": "DAzınt yor MAdır niid kliin TAUılz for KUking",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't your mother needing clean towels for cooking?",
+        "pron": "İZınt yor MAdır Nİİding kliin TAUılz for KUking",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Isn't' ile kullanılmaz."
+      },
+      {
+        "en": "Don't your mother need clean towels for cooking?",
+        "pron": "dount yor MAdır niid kliin TAUılz for KUking",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your mother' tekil özne ('she') olduğu için olumsuz soruda 'Don't' yerine 'Doesn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your mother need clean towels for cooking?",
+        "pron": "daz yor MAdır niid kliin TAUılz for KUking",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-ihtiyacı yok mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Doesn't your mother know clean towels for cooking?",
+        "pron": "DAzınt yor MAdır nou kliin TAUılz for KUking",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; burada bir ihtiyaç ('need') sorulmaktadır."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz soru sorulurken 'Doesn't + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms negative questions with singular subjects using 'Doesn't + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання в однині за схемою 'Doesn't + підмет + need?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Nesne ve İnanç Sorgulama (Stative Verbs - What Wh-)",
+    "tr": "Arkadaşların bu kitap hakkında neye inanıyor?",
+    "ua": "У що твої́ дру́зі ві́рять що́до цієї́ кни́ги?",
+    "uaPron": "u şço tvoYİ DRUzi Vİryat ŞÇOdo tsiYEYİ KNIhı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What are your friends believing about this book?",
+        "pron": "vat aar yor frendz biLİİving ıBAUT dis buk",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "What does your friends believe about this book?",
+        "pron": "vat daz yor frendz biLİİV ıBAUT dis buk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friends' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What do your friends need about this book?",
+        "pron": "vat duu yor frendz niid ıBAUT dis buk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; bağlama göre 'inanmak' ('believe') fiili kullanılmalıdır."
+      },
+      {
+        "en": "What do your friends want about this book?",
+        "pron": "vat duu yor frendz vant ıBAUT dis buk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'inanıyor' ('believe') anlamını karşılamaz."
+      },
+      {
+        "en": "What do your friends believe about this book?",
+        "pron": "vat duu yor frendz biLİİV ıBAUT dis buk",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle soru sorulurken 'What + do + özne + believe?' kalıbı kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and forms questions with plural subjects using 'What + do + subject + believe?'.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює питання у множині за схемою 'What + do + підмет + believe?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz Bilgi Bildirme (Stative Verbs - Negative)",
+    "tr": "Babam bu telefonun şifresini bilmiyor.",
+    "ua": "Мій ба́тько не зна́є паро́ль від цьо́го телефо́ну.",
+    "uaPron": "miy BATko ne ZNAye paROL vid TSYOho teleFOnu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My father is not knowing this phone password.",
+        "pron": "may FAAdır iz nat NOUing dis foun PESvörd",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My father do not know this phone password.",
+        "pron": "may FAAdır duu nat nou dis foun PESvörd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My father' tekil özne ('he') olduğu için olumsuz cümlede 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "My father does not know this phone password.",
+        "pron": "may FAAdır daz nat nou dis foun PESvörd",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My father does not want this phone password.",
+        "pron": "may FAAdır daz nat vant dis foun PESvörd",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili cümlenin anlamını bozar; Türkçe cümlede 'bilmiyor' ('does not know') anlamı vardır."
+      },
+      {
+        "en": "My father does not believe this phone password.",
+        "pron": "may FAAdır daz nat biLİİV dis foun PESvörd",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; şifreyi bilmemek için 'does not know' kullanılır."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz cümlede 'does not know' şeklinde kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and forms negatives with singular subjects using 'does not know'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення в однині через 'does not know'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İhtiyaç Sorgulama (Stative Verbs - Yes/No)",
+    "tr": "Küçük kızların bugün sıcak paltolara ihtiyacı var mı?",
+    "ua": "Мале́ньким дівча́там потрі́бні те́плі па́льта сього́дні?",
+    "uaPron": "maLENkım divÇAtam potRİBni TEpli PALta syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Are the young girls needing warm coats today?",
+        "pron": "aar dı yang görlz Nİİding voorm kouts tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Do the young girls need warm coats today?",
+        "pron": "duu dı yang görlz niid voorm kouts tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does the young girls need warm coats today?",
+        "pron": "daz dı yang görlz niid voorm kouts tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the young girls' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'Does' yerine 'Do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Do the young girls know warm coats today?",
+        "pron": "duu dı yang görlz nou voorm kouts tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; burada bir ihtiyaç ('need') sorulmaktadır."
+      },
+      {
+        "en": "Do the young girls believe warm coats today?",
+        "pron": "duu dı yang görlz biLİİV voorm kouts tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'ihtiyacı var mı?' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle soru sorulurken 'Do + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms questions with plural subjects using 'Do + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання у множині за схемою 'Do + підмет + need?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
+    "tr": "Kuzenlerin bu yeni öğretmenin adını bilmiyor mu?",
+    "ua": "Хіба́ твої́ двою́рідні брати́ не зна́ють ім'я́ цього́ ново́го вчи́теля?",
+    "uaPron": "hiBA tvoYİ dvoYUrıdni braTI ne ZNAyut imYA TSYOho noVOho VÇItelya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Aren't your cousins knowing this new teacher's name?",
+        "pron": "aarnt yor KAzınz NOUing dis nyuu Tİİçırz neym",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Aren't' ile kullanılmaz."
+      },
+      {
+        "en": "Doesn't your cousins know this new teacher's name?",
+        "pron": "DAzınt yor KAzınz nou dis nyuu Tİİçırz neym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousins' çoğul özne ('they') olduğu için olumsuz soruda 'Doesn't' yerine 'Don't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Do your cousins know this new teacher's name?",
+        "pron": "duu yor KAzınz nou dis nyuu Tİİçırz neym",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-bilmiyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Don't your cousins know this new teacher's name?",
+        "pron": "dount yor KAzınz nou dis nyuu Tİİçırz neym",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't your cousins want this new teacher's name?",
+        "pron": "dount yor KAzınz vant dis nyuu Tİİçırz neym",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'bilmiyor mu?' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz soru sorulurken 'Don't + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and forms negative questions with plural subjects using 'Don't + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання у множині за схемою 'Don't + підмет + know?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yer Sorgulama (Stative Verbs - Where Wh-)",
+    "tr": "Amcan nerede ucuz bir meyve pazarı biliyor?",
+    "ua": "Де твій дя́дько зна́є деше́вий фрукто́вий ри́нок?",
+    "uaPron": "de tviy DYADko ZNAye deŞEvıy frukTOvıy RInok",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Where does your uncle know a cheap market?",
+        "pron": "veer daz yor ANkıl nou ı çiip MAARkıt",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where is your uncle knowing a cheap market?",
+        "pron": "veer iz yor ANkıl NOUing ı çiip MAARkıt",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Where do your uncle know a cheap market?",
+        "pron": "veer duu yor ANkıl nou ı çiip MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your uncle' tekil özne ('he') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where does your uncle believe a cheap market?",
+        "pron": "veer daz yor ANkıl biLİİV ı çiip MAARkıt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bir yeri bilmek için 'know' kullanılmalıdır."
+      },
+      {
+        "en": "Where does your uncle need a cheap market?",
+        "pron": "veer daz yor ANkıl niid ı çiip MAARkıt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle yer sorulurken 'Where + does + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks about location with singular subjects using 'Where + does + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання про місце в однині за схемою 'Where + does + підмет + know?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
+    "tr": "Büyükannen neden şimdi büyük bir fincan istiyor?",
+    "ua": "Чому́ твоя́ бабу́ся хо́че вели́ку ча́шку за́раз?",
+    "uaPron": "çoMU tvoYA baBUsya HOçe veLIku ÇAşku ZAraz",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Why is your grandmother wanting a big cup?",
+        "pron": "vay iz yor GRENDmadır VONting ı big kap",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Why do your grandmother want a big cup?",
+        "pron": "vay duu yor GRENDmadır vant ı big kap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your grandmother' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why does your grandmother know a big cup?",
+        "pron": "vay daz yor GRENDmadır nou ı big kap",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; burada bir istek ('want') sorulmaktadır."
+      },
+      {
+        "en": "Why does your grandmother believe a big cup?",
+        "pron": "vay daz yor GRENDmadır biLİİV ı big kap",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'istiyor' ('want') anlamını karşılamaz."
+      },
+      {
+        "en": "Why does your grandmother want a big cup?",
+        "pron": "vay daz yor GRENDmadır vant ı big kap",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle neden sorulurken 'Why + does + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and asks for reasons with singular subjects using 'Why + does + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює питання про причину в однині за схемою 'Why + does + підмет + want?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
+    "tr": "Şimdi mutfakta temiz bir kaşığa kimin ihtiyacı var?",
+    "ua": "Кому́ потрі́бна чи́ста ло́жка на ку́хні за́раз?",
+    "uaPron": "koMU potRİBna ÇISta LOJka na KUHni ZAraz",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Who is needing a clean spoon in kitchen?",
+        "pron": "huu iz Nİİding ı kliin spuun in Kİçın",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Who need a clean spoon in the kitchen?",
+        "pron": "huu niid ı kliin spuun in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve fiil '-s' takısı almalıdır (needs)."
+      },
+      {
+        "en": "Who needs a clean spoon in the kitchen?",
+        "pron": "huu niidz ı kliin spuun in dı Kİçın",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who knows a clean spoon in the kitchen?",
+        "pron": "huu nouz ı kliin spuun in dı Kİçın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'knows' (biliyor) fiili cümlenin anlamını bozar; bağlama göre 'ihtiyacı var' ('needs') kullanılmalıdır."
+      },
+      {
+        "en": "Who believes a clean spoon in the kitchen?",
+        "pron": "huu biLİİVZ ı kliin spuun in dı Kİçın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili Türkçe cümledeki 'ihtiyacı var' ('needs') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve özne sorularında 'Who + needs?' ('Who needs a clean spoon...?') şeklinde çekimlenir.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and takes '-s' in subject questions ('Who needs a clean spoon...?').",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who needs...?'"
+  },
+{
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yöntem ve Bilgi Sorgulama (Stative Verbs - How Wh-)",
+    "tr": "Büyükannen o eski şarkıyı nasıl biliyor?",
+    "ua": "Як твоя́ бабу́ся зна́є ту стару́ пі́сню?",
+    "uaPron": "yak tvoYA baBUsya ZNAye tu staRU PİSnyu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How is your grandmother knowing that old song?",
+        "pron": "hau iz yor GRENDmadır NOUing det ould soong",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "How do your grandmother know that old song?",
+        "pron": "hau duu yor GRENDmadır nou det ould soong",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your grandmother' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How does your grandmother know that old song?",
+        "pron": "hau daz yor GRENDmadır nou det ould soong",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How does your grandmother need that old song?",
+        "pron": "hau daz yor GRENDmadır niid det ould soong",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; burada 'biliyor' ('know') anlamı vardır."
+      },
+      {
+        "en": "How does your grandmother want that old song?",
+        "pron": "hau daz yor GRENDmadır vant det ould soong",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'How + does + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks how with singular subjects using 'How + does + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання 'як' в однині за схемою 'How + does + підмет + know?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Günlük İstek Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Erkek kardeşlerim bugün büyük kırmızı elmalar istiyor.",
+    "ua": "Мої́ брати́ хо́чуть вели́ких черво́них я́блук сього́дні.",
+    "uaPron": "moYİ braTI HOçut veLIkıh çerVOnıh YAbluk syoHODni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My brothers want big red apples today.",
+        "pron": "may BRAdırz vant big red Epılz tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brothers are wanting big red apples today.",
+        "pron": "may BRAdırz aar VONting big red Epılz tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My brothers wants big red apples today.",
+        "pron": "may BRAdırz vants big red Epılz tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My brothers' çoğul özne ('they') olduğu için Geniş Zamanda fiil '-s' takısı almaz; yalın halde ('want') kullanılır."
+      },
+      {
+        "en": "My brothers know big red apples today.",
+        "pron": "may BRAdırz nou big red Epılz tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; Türkçe cümlede 'istiyor' ('want') anlamı vardır."
+      },
+      {
+        "en": "My brothers believe big red apples today.",
+        "pron": "may BRAdırz biLİİV big red Epılz tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; meyve istemek için 'want' kullanılır."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle Geniş Zamanda yalın halde ('want') kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and stays in base form ('want') with plural subjects in the present.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і у множині має початкову форму ('want')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz İnanç Bildirme (Stative Verbs - Negative)",
+    "tr": "Küçük kız komik hikayelere inanmıyor.",
+    "ua": "Мале́нька ді́вчинка не ві́рить у смішні́ істо́рії.",
+    "uaPron": "maLENka DİVçınka ne Vİrıt u smişNİ isTOriyi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The little girl is not believing funny stories.",
+        "pron": "dı Lİtıl görl iz nat biLİİving FAni STOOriz",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "The little girl do not believe funny stories.",
+        "pron": "dı Lİtıl görl duu nat biLİİV FAni STOOriz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The little girl' tekil özne ('she') olduğu için olumsuz cümlede 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "The little girl does not need funny stories.",
+        "pron": "dı Lİtıl görl daz nat niid FAni STOOriz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; Türkçe cümlede 'inanmıyor' ('does not believe') anlamı vardır."
+      },
+      {
+        "en": "The little girl does not want funny stories.",
+        "pron": "dı Lİtıl görl daz nat vant FAni STOOriz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili bağlama uygun değildir; hikayelere inanmamak için 'does not believe' kullanılır."
+      },
+      {
+        "en": "The little girl does not believe funny stories.",
+        "pron": "dı Lİtıl görl daz nat biLİİV FAni STOOriz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz cümlede 'does not believe' şeklinde kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and forms negatives with singular subjects using 'does not believe'.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення в однині через 'does not believe'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İhtiyaç Sorgulama (Stative Verbs - Yes/No)",
+    "tr": "Senin şu anda temiz bir havluya ihtiyacın var mı?",
+    "ua": "Тобі́ за́раз потрі́бен чи́стий рушни́к?",
+    "uaPron": "toBİ ZAraz potRİben ÇIStıy ruşNIK",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Are you needing a clean towel right now?",
+        "pron": "aar yuu Nİİding ı kliin TAUıl rayt nau",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Do you need a clean towel right now?",
+        "pron": "duu yuu niid ı kliin TAUıl rayt nau",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does you need a clean towel right now?",
+        "pron": "daz yuu niid ı kliin TAUıl rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'you' öznesi ile Geniş Zaman sorularında 'Does' değil 'Do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Do you know a clean towel right now?",
+        "pron": "duu yuu nou ı kliin TAUıl rayt nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; burada bir ihtiyaç ('need') sorulmaktadır."
+      },
+      {
+        "en": "Do you believe a clean towel right now?",
+        "pron": "duu yuu biLİİV ı kliin TAUıl rayt nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'ihtiyacın var mı?' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve 'you' öznesiyle soru sorulurken 'Do + you + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms questions with 'you' using 'Do + you + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання із 'you' за схемою 'Do + you + need?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
+    "tr": "Kız kardeşin bugün sıcak süt istemiyor mu?",
+    "ua": "Хіба́ твоя́ сестра́ не хо́че те́плого молока́ сього́дні?",
+    "uaPron": "hiBA tvoYA sesTRA ne HOçe TEploho moloKA syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Isn't your sister wanting warm milk today?",
+        "pron": "İZınt yor SİStır VONting voorm milk tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Isn't' ile kullanılmaz."
+      },
+      {
+        "en": "Don't your sister want warm milk today?",
+        "pron": "dount yor SİStır vant voorm milk tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için olumsuz soruda 'Don't' yerine 'Doesn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your sister want warm milk today?",
+        "pron": "daz yor SİStır vant voorm milk tıDEY",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-istemiyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Doesn't your sister want warm milk today?",
+        "pron": "DAzınt yor SİStır vant voorm milk tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't your sister know warm milk today?",
+        "pron": "DAzınt yor SİStır nou voorm milk tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili Türkçe cümledeki 'istemiyor mu?' ('want') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz soru sorulurken 'Doesn't + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms negative questions with singular subjects using 'Doesn't + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання в однині за схемою 'Doesn't + підмет + want?'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Nesne ve İhtiyaç Sorgulama (Stative Verbs - What Wh-)",
+    "tr": "Annen ve baban akşam yemeği için neye ihtiyaç duyuyor?",
+    "ua": "Що потрі́бно твої́м батька́м на вече́рю?",
+    "uaPron": "şço potRİBno tvoYİM batKAM na veÇEryu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What are your parents needing for dinner?",
+        "pron": "vat aar yor PEIrınts Nİİding for Dİnır",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "What does your parents need for dinner?",
+        "pron": "vat daz yor PEIrınts niid for Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your parents' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What do your parents need for dinner?",
+        "pron": "vat duu yor PEIrınts niid for Dİnır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What do your parents know for dinner?",
+        "pron": "vat duu yor PEIrınts nou for Dİnır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; burada bir ihtiyaç ('need') sorulmaktadır."
+      },
+      {
+        "en": "What do your parents believe for dinner?",
+        "pron": "vat duu yor PEIrınts biLİİV for Dİnır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'neye ihtiyaç duyuyor' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle soru sorulurken 'What + do + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms questions with plural subjects using 'What + do + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання у множині за схемою 'What + do + підмет + need?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yer ve İstek Sorgulama (Stative Verbs - Where Wh-)",
+    "tr": "Kız kardeşin yeni çalışma masasını nerede istiyor?",
+    "ua": "Де твоя́ сестра́ хо́че поста́вити сві́й нови́й стіл?",
+    "uaPron": "de tvoYA sesTRA HOçe poSTAvıtı sviy noVYY stil",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Where does your sister want her new desk?",
+        "pron": "veer daz yor SİStır vant hör nyuu desk",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where is your sister wanting her new desk?",
+        "pron": "veer iz yor SİStır VONting hör nyuu desk",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Where do your sister want her new desk?",
+        "pron": "veer duu yor SİStır vant hör nyuu desk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your sister' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where does your sister know her new desk?",
+        "pron": "veer daz yor SİStır nou hör nyuu desk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; burada bir istek ('want') sorulmaktadır."
+      },
+      {
+        "en": "Where does your sister believe her new desk?",
+        "pron": "veer daz yor SİStır biLİİV hör nyuu desk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'istiyor' ('want') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle yer sorulurken 'Where + does + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and asks about location with singular subjects using 'Where + does + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює питання про місце в однині за схемою 'Where + does + підмет + want?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
+    "tr": "Çocuklar bu komik kedi hikayesine neden inanıyor?",
+    "ua": "Чому́ ді́ти ві́рять у цю смішну́ істо́рію про кота́?",
+    "uaPron": "çoMU Dİtı Vİryat u tsyu smişNU isTOriyu pro koTA",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Why are the children believing this cat story?",
+        "pron": "vay aar dı ÇİLdrın biLİİving dis ket STOOri",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Why does the children believe this cat story?",
+        "pron": "vay daz dı ÇİLdrın biLİİV dis ket STOOri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the children' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why do the children need this cat story?",
+        "pron": "vay duu dı ÇİLdrın niid dis ket STOOri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; burada bir hikayeye inanma ('believe') sorulmaktadır."
+      },
+      {
+        "en": "Why do the children want this cat story?",
+        "pron": "vay duu dı ÇİLdrın vant dis ket STOOri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'inanıyor' ('believe') anlamını karşılamaz."
+      },
+      {
+        "en": "Why do the children believe this cat story?",
+        "pron": "vay duu dı ÇİLdrın biLİİV dis ket STOOri",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle neden sorulurken 'Why + do + özne + believe?' kalıbı kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and asks for reasons with plural subjects using 'Why + do + subject + believe?'.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює питання про причину у множині за схемою 'Why + do + підмет + believe?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
+    "tr": "Şu anda temiz bir bardak suya kimin ihtiyacı var?",
+    "ua": "Кому́ за́раз потрі́бна чи́ста скля́нка води́?",
+    "uaPron": "koMU ZAraz potRİBna ÇISta SKLYANka voDI",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Who is needing a clean glass of water?",
+        "pron": "huu iz Nİİding ı kliin gles ov VOOtır",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Who needs a clean glass of water?",
+        "pron": "huu niidz ı kliin gles ov VOOtır",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who need a clean glass of water?",
+        "pron": "huu niid ı kliin gles ov VOOtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve fiil '-s' takısı almalıdır (needs)."
+      },
+      {
+        "en": "Who knows a clean glass of water?",
+        "pron": "huu nouz ı kliin gles ov VOOtır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'knows' (biliyor) fiili cümlenin anlamını bozar; bağlama göre 'ihtiyacı var' ('needs') kullanılmalıdır."
+      },
+      {
+        "en": "Who believes a clean glass of water?",
+        "pron": "huu biLİİVZ ı kliin gles ov VOOtır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili Türkçe cümledeki 'ihtiyacı var' ('needs') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve özne sorularında 'Who + needs?' ('Who needs a clean glass...?') şeklinde çekimlenir.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and takes '-s' in subject questions ('Who needs a clean glass...?').",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who needs...?'"
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Günlük Bilgi Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Küçük erkek kardeşim birçok hayvan adını biliyor.",
+    "ua": "Мій моло́дший брат зна́є бага́то назв твари́н.",
+    "uaPron": "miy moLODşıy brat ZNAye baHAto nazv tvaRIN",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My little brother is knowing many animal names.",
+        "pron": "may Lİtıl BRAdır iz NOUing MEni Enımıl neymz",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My little brother know many animal names.",
+        "pron": "may Lİtıl BRAdır nou MEni Enımıl neymz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My little brother' tekil özne ('he') olduğu için Geniş Zamanda fiil '-s' takısı almalıdır (knows)."
+      },
+      {
+        "en": "My little brother needs many animal names.",
+        "pron": "may Lİtıl BRAdır niidz MEni Enımıl neymz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'needs' (ihtiyaç duyuyor) fiili cümlenin anlamını bozar; Türkçe cümlede 'biliyor' ('knows') anlamı vardır."
+      },
+      {
+        "en": "My little brother knows many animal names.",
+        "pron": "may Lİtıl BRAdır nouz MEni Enımıl neymz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My little brother believes many animal names.",
+        "pron": "may Lİtıl BRAdır biLİİVZ MEni Enımıl neymz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili bağlama uygun değildir; isimleri bilmek için 'knows' kullanılır."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle Geniş Zamanda '-s' takısı alarak 'knows' şeklinde kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and takes '-s' ('knows') with singular subjects in the present.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і в однині має форму 'knows'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz İstek Bildirme (Stative Verbs - Negative)",
+    "tr": "Büyük kuzenlerim tatlı pasta istemiyor.",
+    "ua": "Мої́ ста́рші двою́рідні брати́ не хо́чуть соло́дкого то́рта.",
+    "uaPron": "moYİ STARşi dvoYUrıdni braTI ne HOçut soLODkoho TORta",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My older cousins are not wanting sweet cake.",
+        "pron": "may OULdır KAzınz aar nat VONting sviit keyk",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My older cousins does not want sweet cake.",
+        "pron": "may OULdır KAzınz daz nat vant sviit keyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My older cousins' çoğul özne ('they') olduğu için olumsuz cümlede 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "My older cousins do not want sweet cake.",
+        "pron": "may OULdır KAzınz duu nat vant sviit keyk",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My older cousins do not know sweet cake.",
+        "pron": "may OULdır KAzınz duu nat nou sviit keyk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; Türkçe cümlede 'istemiyor' ('do not want') anlamı vardır."
+      },
+      {
+        "en": "My older cousins do not believe sweet cake.",
+        "pron": "may OULdır KAzınz duu nat biLİİV sviit keyk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; pasta istememek için 'do not want' kullanılır."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz cümlede 'do not want' şeklinde kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms negatives with plural subjects using 'do not want'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення у множині через 'do not want'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İhtiyaç Sorgulama (Stative Verbs - Yes/No)",
+    "tr": "Büyükannenin sıcak bir battaniyeye ihtiyacı var mı?",
+    "ua": "Твої́й бабу́сі потрі́бна те́пла ко́вдра?",
+    "uaPron": "tvoYİY baBUsi potRİBna TEpla KOVdra",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does your grandmother need a warm blanket?",
+        "pron": "daz yor GRENDmadır niid ı voorm BLENkıt",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is your grandmother needing a warm blanket?",
+        "pron": "iz yor GRENDmadır Nİİding ı voorm BLENkıt",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Do your grandmother need a warm blanket?",
+        "pron": "duu yor GRENDmadır niid ı voorm BLENkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your grandmother' tekil özne ('she') olduğu için Geniş Zaman sorularında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your grandmother know a warm blanket?",
+        "pron": "daz yor GRENDmadır nou ı voorm BLENkıt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; burada bir ihtiyaç ('need') sorulmaktadır."
+      },
+      {
+        "en": "Does your grandmother believe a warm blanket?",
+        "pron": "daz yor GRENDmadır biLİİV ı voorm BLENkıt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'ihtiyacı var mı?' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'Does + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms questions with singular subjects using 'Does + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання в однині за схемою 'Does + підмет + need?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
+    "tr": "Genç öğrenciler bu basit kelimeyi bilmiyor mu?",
+    "ua": "Хіба́ молоді́ студе́нти не зна́ють це просте́ сло́во?",
+    "uaPron": "hiBA moloDİ stuDENtı ne ZNAyut tse proSTE SLOvo",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Aren't the young students knowing this simple word?",
+        "pron": "aarnt dı yang STYUUdınts NOUing dis SİMpıl vörd",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Aren't' ile kullanılmaz."
+      },
+      {
+        "en": "Doesn't the young students know this simple word?",
+        "pron": "DAzınt dı yang STYUUdınts nou dis SİMpıl vörd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the young students' çoğul özne ('they') olduğu için olumsuz soruda 'Doesn't' yerine 'Don't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Do the young students know this simple word?",
+        "pron": "duu dı yang STYUUdınts nou dis SİMpıl vörd",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-bilmiyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Don't the young students believe this simple word?",
+        "pron": "dount dı yang STYUUdınts biLİİV dis SİMpıl vörd",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'bilmiyor mu?' ('know') anlamını karşılamaz."
+      },
+      {
+        "en": "Don't the young students know this simple word?",
+        "pron": "dount dı yang STYUUdınts nou dis SİMpıl vörd",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz soru sorulurken 'Don't + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and forms negative questions with plural subjects using 'Don't + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання у множині за схемою 'Don't + підмет + know?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yöntem ve Bilgi Sorgulama (Stative Verbs - How Wh-)",
+    "tr": "Teyzen bizim adresimizi nasıl biliyor?",
+    "ua": "Як твоя́ ті́тка зна́є на́шу адре́су?",
+    "uaPron": "yak tvoYA TİTka ZNAye NAşu adREsu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How is your aunt knowing our address?",
+        "pron": "hau iz yor ent NOUing aur Edres",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "How does your aunt know our address?",
+        "pron": "hau daz yor ent nou aur Edres",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How do your aunt know our address?",
+        "pron": "hau duu yor ent nou aur Edres",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your aunt' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How does your aunt need our address?",
+        "pron": "hau daz yor ent niid aur Edres",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; burada 'biliyor' ('know') anlamı vardır."
+      },
+      {
+        "en": "How does your aunt want our address?",
+        "pron": "hau daz yor ent vant aur Edres",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'How + does + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks how with singular subjects using 'How + does + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання 'як' в однині за схемою 'How + does + підмет + know?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Günlük İnanç Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Yeni komşularımız o komik köpek hikayesine inanıyor.",
+    "ua": "На́ші нові́ сусі́ди ві́рять у ту смішну́ істо́рію про соба́ку.",
+    "uaPron": "NAşi noVİ suSİdı Vİryat u tu smişNU isTOriyu pro soBAku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Our new neighbors are believing that dog story.",
+        "pron": "aur nyuu NEYbırz aar biLİİving det daag STOOri",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Our new neighbors believes that funny dog story.",
+        "pron": "aur nyuu NEYbırz biLİİVZ det FAni daag STOOri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our new neighbors' çoğul özne ('they') olduğu için Geniş Zamanda fiil '-s' takısı almaz; yalın halde ('believe') kullanılır."
+      },
+      {
+        "en": "Our new neighbors need that funny dog story.",
+        "pron": "aur nyuu NEYbırz niid det FAni daag STOOri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duyuyor) fiili cümlenin anlamını bozar; Türkçe cümlede 'inanıyor' ('believe') anlamı vardır."
+      },
+      {
+        "en": "Our new neighbors believe that funny dog story.",
+        "pron": "aur nyuu NEYbırz biLİİV det FAni daag STOOri",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our new neighbors want that funny dog story.",
+        "pron": "aur nyuu NEYbırz vant det FAni daag STOOri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istiyor) fiili bağlama uygun değildir; hikayeye inanmak için 'believe' kullanılır."
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle Geniş Zamanda yalın halde ('believe') kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and stays in base form ('believe') with plural subjects in the present.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і у множині має початкову форму ('believe')."
+  },
+{
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yer Sorgulama (Stative Verbs - Where Wh-)",
+    "tr": "Erkek kardeşin nerede temiz bir oda biliyor?",
+    "ua": "Де твій брат зна́є чи́сту кімна́ту?",
+    "uaPron": "de tviy brat ZNAye ÇIStu kimNAtu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where is your brother knowing a clean room?",
+        "pron": "veer iz yor BRAdır NOUing ı kliin ruum",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Where do your brother know a clean room?",
+        "pron": "veer duu yor BRAdır nou ı kliin ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where does your brother know a clean room?",
+        "pron": "veer daz yor BRAdır nou ı kliin ruum",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where does your brother believe a clean room?",
+        "pron": "veer daz yor BRAdır biLİİV ı kliin ruum",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; bir yeri bilmek için 'know' kullanılmalıdır."
+      },
+      {
+        "en": "Where does your brother want a clean room?",
+        "pron": "veer daz yor BRAdır vant ı kliin ruum",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle yer sorulurken 'Where + does + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks about location with singular subjects using 'Where + does + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання про місце в однині за схемою 'Where + does + підмет + know?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
+    "tr": "Küçük kızların neden yeni okul çantalarına ihtiyacı var?",
+    "ua": "Чому́ мале́ньким дівча́там потрі́бні нові́ шкільні́ су́мки?",
+    "uaPron": "çoMU maLENkım divÇAtam potRİBni noVİ şkilNİ SUMkı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Why do the young girls need new bags?",
+        "pron": "vay duu dı yang görlz niid nyuu begz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why are the young girls needing new bags?",
+        "pron": "vay aar dı yang görlz Nİİding nyuu begz",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Why does the young girls need new bags?",
+        "pron": "vay daz dı yang görlz niid nyuu begz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the young girls' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why do the young girls know new bags?",
+        "pron": "vay duu dı yang görlz nou nyuu begz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; burada bir ihtiyaç ('need') sorulmaktadır."
+      },
+      {
+        "en": "Why do the young girls believe new bags?",
+        "pron": "vay duu dı yang görlz biLİİV nyuu begz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'ihtiyacı var' ('need') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle neden sorulurken 'Why + do + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and asks for reasons with plural subjects using 'Why + do + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання про причину у множині за схемою 'Why + do + підмет + need?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
+    "tr": "Şu anda bahçede soğuk su kim istiyor?",
+    "ua": "Хто за́раз хо́че холо́дної води́ у дворі́?",
+    "uaPron": "hto ZAraz HOçe hoLODnoyi voDI u dvoRİ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Who is wanting cold water in the yard?",
+        "pron": "huu iz VONting kould VOOtır in dı yaard",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Who want cold water in the yard?",
+        "pron": "huu vant kould VOOtır in dı yaard",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve fiil '-s' takısı almalıdır (wants)."
+      },
+      {
+        "en": "Who knows cold water in the yard?",
+        "pron": "huu nouz kould VOOtır in dı yaard",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'knows' (biliyor) fiili cümlenin anlamını bozar; bağlama göre 'istiyor' ('wants') kullanılmalıdır."
+      },
+      {
+        "en": "Who believes cold water in the yard?",
+        "pron": "huu biLİİVZ kould VOOtır in dı yaard",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believes' (inanıyor) fiili Türkçe cümledeki 'istiyor' ('wants') anlamını karşılamaz."
+      },
+      {
+        "en": "Who wants cold water in the yard?",
+        "pron": "huu vants kould VOOtır in dı yaard",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve özne sorularında 'Who + wants?' ('Who wants cold water...?') şeklinde çekimlenir.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and takes '-s' in subject questions ('Who wants cold water...?').",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who wants...?'"
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz İhtiyaç Bildirme (Stative Verbs - Negative)",
+    "tr": "Genç çiftçilerin bugün daha fazla tohuma ihtiyacı yok.",
+    "ua": "Молоди́м фе́рмерам не потрі́бно бі́льше насі́ння сього́дні.",
+    "uaPron": "moloDIM FERmeram ne potRİBno BİLşe naSİNnya syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The young farmers are not needing more seeds.",
+        "pron": "dı yang FAARmırz aar nat Nİİding moor siidz",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "The young farmers do not need more seeds.",
+        "pron": "dı yang FAARmırz duu nat niid moor siidz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The young farmers does not need more seeds.",
+        "pron": "dı yang FAARmırz daz nat niid moor siidz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The young farmers' çoğul özne ('they') olduğu için olumsuz cümlede 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "The young farmers do not know more seeds.",
+        "pron": "dı yang FAARmırz duu nat nou moor siidz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; Türkçe cümlede 'ihtiyacı yok' ('do not need') anlamı vardır."
+      },
+      {
+        "en": "The young farmers do not believe more seeds.",
+        "pron": "dı yang FAARmırz duu nat biLİİV moor siidz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; tohuma ihtiyaç duymamak için 'do not need' kullanılır."
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz cümlede 'do not need' şeklinde kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms negatives with plural subjects using 'do not need'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення у множині через 'do not need'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - İnanç Sorgulama (Stative Verbs - Yes/No)",
+    "tr": "Erkek kardeşin bu komik habere inanıyor mu?",
+    "ua": "Твій брат ві́рить у цю смішну́ новину́?",
+    "uaPron": "tviy brat Vİrıt u tsyu smişNU novıNU",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Is your brother believing this funny news today?",
+        "pron": "iz yor BRAdır biLİİving dis FAni nyuuz tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Do your brother believe this funny news today?",
+        "pron": "duu yor BRAdır biLİİV dis FAni nyuuz tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için Geniş Zaman sorularında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your brother need this funny news today?",
+        "pron": "daz yor BRAdır niid dis FAni nyuuz tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; burada habere inanma ('believe') sorulmaktadır."
+      },
+      {
+        "en": "Does your brother believe this funny news today?",
+        "pron": "daz yor BRAdır biLİİV dis FAni nyuuz tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your brother want this funny news today?",
+        "pron": "daz yor BRAdır vant dis FAni nyuuz tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'inanıyor mu?' ('believe') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'Does + özne + believe?' kalıbı kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and forms questions with singular subjects using 'Does + subject + believe?'.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює питання в однині за схемою 'Does + підмет + believe?'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Yöntem ve Bilgi Sorgulama (Stative Verbs - How Wh-)",
+    "tr": "Annen bu eski tarifi nasıl biliyor?",
+    "ua": "Як твоя́ ма́ма зна́є цей стари́й реце́пт?",
+    "uaPron": "yak tvoYA MAma ZNAye tsey staRYY reTSEPT",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How is your mother knowing this old recipe?",
+        "pron": "hau iz yor MAdır NOUing dis ould REsıpi",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "How does your mother know this old recipe?",
+        "pron": "hau daz yor MAdır nou dis ould REsıpi",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How do your mother know this old recipe?",
+        "pron": "hau duu yor MAdır nou dis ould REsıpi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your mother' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How does your mother need this old recipe?",
+        "pron": "hau daz yor MAdır niid dis ould REsıpi",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; burada 'biliyor' ('know') anlamı vardır."
+      },
+      {
+        "en": "How does your mother want this old recipe?",
+        "pron": "hau daz yor MAdır vant dis ould REsıpi",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle soru sorulurken 'How + does + özne + know?' kalıbı kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and asks how with singular subjects using 'How + does + subject + know?'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання 'як' в однині за схемою 'How + does + підмет + know?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
+    "tr": "Küçük çocuklar bugün sıcak çorba istemiyor mu?",
+    "ua": "Хіба́ мале́нькі ді́ти не хо́чуть те́плого су́пу сього́дні?",
+    "uaPron": "hiBA maLENki Dİtı ne HOçut TEploho SUpu syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Aren't the small children wanting warm soup today?",
+        "pron": "aarnt dı smool ÇİLdrın VONting voorm suup tıDEY",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Aren't' ile kullanılmaz."
+      },
+      {
+        "en": "Doesn't the small children want warm soup today?",
+        "pron": "DAzınt dı smool ÇİLdrın vant voorm suup tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the small children' çoğul özne ('they') olduğu için olumsuz soruda 'Doesn't' yerine 'Don't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Do the small children want warm soup today?",
+        "pron": "duu dı smool ÇİLdrın vant voorm suup tıDEY",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-istemiyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Don't the small children want warm soup today?",
+        "pron": "dount dı smool ÇİLdrın vant voorm suup tıDEY",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't the small children know warm soup today?",
+        "pron": "dount dı smool ÇİLdrın nou voorm suup tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili Türkçe cümledeki 'istemiyor mu?' ('want') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'want' (istemek) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle olumsuz soru sorulurken 'Don't + özne + want?' kalıbı kullanılır.",
+    "expEN": "Because 'want' is a stative verb, it never takes '-ing' and forms negative questions with plural subjects using 'Don't + subject + want?'.",
+    "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання у множині за схемою 'Don't + підмет + want?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Günlük İnanç Bildirme (Stative Verbs - Affirmative)",
+    "tr": "Büyükbabam ayılar hakkındaki o güzel hikayeye inanıyor.",
+    "ua": "Мій діду́сь ві́рить у ту га́рну істо́рію про ведме́дів.",
+    "uaPron": "miy diDUS Vİrıt u tu HARnu isTOriyu pro vedMEdiv",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My grandfather believes that nice story about bears.",
+        "pron": "may GRENDfaadır biLİİVZ det nays STOOri ıBAUT beırz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My grandfather is believing that nice story now.",
+        "pron": "may GRENDfaadır iz biLİİving det nays STOOri nau",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "My grandfather believe that nice story about bears.",
+        "pron": "may GRENDfaadır biLİİV det nays STOOri ıBAUT beırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My grandfather' tekil özne ('he') olduğu için Geniş Zamanda fiil '-s' takısı almalıdır (believes)."
+      },
+      {
+        "en": "My grandfather needs that nice story about bears.",
+        "pron": "may GRENDfaadır niidz det nays STOOri ıBAUT beırz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'needs' (ihtiyaç duyuyor) fiili cümlenin anlamını bozar; Türkçe cümlede 'inanıyor' ('believes') anlamı vardır."
+      },
+      {
+        "en": "My grandfather wants that nice story about bears.",
+        "pron": "may GRENDfaadır vants det nays STOOri ıBAUT beırz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wants' (istiyor) fiili bağlama uygun değildir; hikayeye inanmak için 'believes' kullanılır."
+      }
+    ],
+    "expTR": "'believe' (inanmak) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle Geniş Zamanda '-s' takısı alarak 'believes' şeklinde kullanılır.",
+    "expEN": "Because 'believe' is a stative verb, it never takes '-ing' and takes '-s' ('believes') with singular subjects in the present.",
+    "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і в однині має форму 'believes'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Nesne ve İhtiyaç Sorgulama (Stative Verbs - What Wh-)",
+    "tr": "Küçük kız kardeşlerinin okul için neye ihtiyacı var?",
+    "ua": "Що потрі́бно твої́м моло́дшим се́страм для шко́ли?",
+    "uaPron": "şço potRİBno tvoYİM moLODşım SEstram dlya ŞKOlı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What are your little sisters needing for school?",
+        "pron": "vat aar yor Lİtıl SİStırz Nİİding for skuul",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "What does your little sisters need for school?",
+        "pron": "vat daz yor Lİtıl SİStırz niid for skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your little sisters' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What do your little sisters know for school?",
+        "pron": "vat duu yor Lİtıl SİStırz nou for skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; burada bir ihtiyaç ('need') sorulmaktadır."
+      },
+      {
+        "en": "What do your little sisters believe for school?",
+        "pron": "vat duu yor Lİtıl SİStırz biLİİV for skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'neye ihtiyacı var' ('need') anlamını karşılamaz."
+      },
+      {
+        "en": "What do your little sisters need for school?",
+        "pron": "vat duu yor Lİtıl SİStırz niid for skuul",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'need' (ihtiyaç duymak) bir durum fiili olduğu için '-ing' almaz ve çoğul öznelerle soru sorulurken 'What + do + özne + need?' kalıbı kullanılır.",
+    "expEN": "Because 'need' is a stative verb, it never takes '-ing' and forms questions with plural subjects using 'What + do + subject + need?'.",
+    "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання у множині за схемою 'What + do + підмет + need?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "STATIVE",
+    "category": "Durum Fiilleri - Olumsuz Bilgi Bildirme (Stative Verbs - Negative)",
+    "tr": "Samimi komşumuz bizim adlarımızı bilmiyor.",
+    "ua": "Наш приві́тний сусі́д не зна́є на́ших іме́н.",
+    "uaPron": "naş prıVİTnyy suSİD ne ZNAye NAşıh iMEN",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Our friendly neighbor is not knowing our names.",
+        "pron": "aur FRENDli NEYbır iz nat NOUing aur neymz",
+        "tag": "Durum Fiili Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
+      },
+      {
+        "en": "Our friendly neighbor do not know our names.",
+        "pron": "aur FRENDli NEYbır duu nat nou aur neymz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our friendly neighbor' tekil özne ('he/she') olduğu için olumsuz cümlede 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "Our friendly neighbor does not know our names.",
+        "pron": "aur FRENDli NEYbır daz nat nou aur neymz",
+        "tag": "Stative Verb",
+        "tagClass": "kt-stative",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our friendly neighbor does not want our names.",
+        "pron": "aur FRENDli NEYbır daz nat vant aur neymz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'want' (istemek) fiili cümlenin anlamını bozar; Türkçe cümlede 'bilmiyor' ('does not know') anlamı vardır."
+      },
+      {
+        "en": "Our friendly neighbor does not believe our names.",
+        "pron": "aur FRENDli NEYbır daz nat biLİİV aur neymz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; isimleri bilmemek için 'does not know' kullanılır."
+      }
+    ],
+    "expTR": "'know' (bilmek) bir durum fiili olduğu için '-ing' almaz ve tekil öznelerle olumsuz cümlede 'does not know' şeklinde kullanılır.",
+    "expEN": "Because 'know' is a stative verb, it never takes '-ing' and forms negatives with singular subjects using 'does not know'.",
+    "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення в однині через 'does not know'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Güncel Mutfak Aktivitesi (Present Continuous - Affirmative)",
+    "tr": "Annem tam şu anda taze ekmek pişiriyor.",
+    "ua": "Моя́ ма́ма са́ме за́раз пече́ сві́жий хліб.",
+    "uaPron": "moYA MAma SAme ZAraz peÇE SVİjıy hlib",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My mother bakes fresh bread right now.",
+        "pron": "may MAdır beyks freş bred rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (tam şu anda) konuşma anında devam eden bir eylemi gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('is baking') kullanılır."
+      },
+      {
+        "en": "My mother is baking fresh bread right now.",
+        "pron": "may MAdır iz BEYking freş bred rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My mother are baking fresh bread right now.",
+        "pron": "may MAdır aar BEYking freş bred rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My mother' tekil özne ('she') olduğu için yardımcı fiil olarak 'are' değil 'is' kullanılmalıdır."
+      },
+      {
+        "en": "My mother is wanting fresh bread right now.",
+        "pron": "may MAdır iz VONting freş bred rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('pişiriyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My mother is reading fresh bread right now.",
+        "pron": "may MAdır iz Rİİding freş bred rayt nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'reading' (okuyor) fiili ekmek nesnesiyle anlamsızdır; Türkçe cümlede 'pişiriyor' ('is baking') anlamı vardır."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') devam eden eylemler tekil öznelerle 'is + V-ing' ('is baking') yapısıyla anlatılır.",
+    "expEN": "Actions happening right now with singular subjects use 'is + V-ing' ('is baking').",
+    "expUA": "Дії, що відбуваються зараз ('right now'), в однині виражаються формою 'is + V-ing' ('is baking')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Çocuklar bugün resim çizmiyor.",
+    "ua": "Ді́ти не малю́ють карти́нки сього́дні.",
+    "uaPron": "Dİtı ne maLYUyut karTINkı syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "The children do not draw pictures today.",
+        "pron": "dı ÇİLdrın duu nat droo PİKçırz tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir durumu anlattığı için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('are not drawing') kullanılır."
+      },
+      {
+        "en": "The children is not drawing pictures today.",
+        "pron": "dı ÇİLdrın iz nat DROOing PİKçırz tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'The children' çoğul özne ('they') olduğu için olumsuz yapıda 'is not' yerine 'are not' kullanılır."
+      },
+      {
+        "en": "The children are not knowing pictures today.",
+        "pron": "dı ÇİLdrın aar nat NOUing PİKçırz tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('çizmiyor' yerine 'bilmiyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "The children are not drawing pictures today.",
+        "pron": "dı ÇİLdrın aar nat DROOing PİKçırz tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The children are not eating pictures today.",
+        "pron": "dı ÇİLdrın aar nat İİting PİKçırz tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eating' (yemiyor) fiili resim nesnesiyle anlamsızdır; Türkçe cümlede 'çizmiyor' ('are not drawing') anlamı vardır."
+      }
+    ],
+    "expTR": "'today' (bugün) gibi geçici zamanlarda yapılmayan eylemler çoğul öznelerle 'are not + V-ing' ('are not drawing') kalıbıyla ifade edilir.",
+    "expEN": "Temporary negative actions happening 'today' with plural subjects use 'are not + V-ing' ('are not drawing').",
+    "expUA": "Тимчасові заперечні дії ('today') у множині виражаються схемою 'are not + V-ing' ('are not drawing')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Giyim ve Güncel Durum Sorusu (Present Continuous - Yes/No)",
+    "tr": "Kız kardeşin sıcak kırmızı atkısını mı takıyor?",
+    "ua": "Твоя́ сестра́ но́сить свій те́плий черво́ний шарф?",
+    "uaPron": "tvoYA sesTRA NOsıt sviy TEplıy çerVOnıy şarf",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Is your sister wearing her warm red scarf?",
+        "pron": "iz yor SİStır VEEring hör voorm red skaarf",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your sister wear her warm red scarf?",
+        "pron": "daz yor SİStır veer hör voorm red skaarf",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anki geçici giyim durumu sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Is ... wearing') kullanılır."
+      },
+      {
+        "en": "Does your sister wearing her warm red scarf?",
+        "pron": "daz yor SİStır VEEring hör voorm red skaarf",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Does' değil 'Is' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Is your sister needing her warm red scarf?",
+        "pron": "iz yor SİStır Nİİding hör voorm red skaarf",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('takıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Is your sister drinking her warm red scarf?",
+        "pron": "iz yor SİStır DRİNking hör voorm red skaarf",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drinking' (içiyor) fiili atkı nesnesiyle anlamsızdır; Türkçe cümlede 'takıyor/giyiyor' ('wearing') anlamı vardır."
+      }
+    ],
+    "expTR": "Konuşma anında giyilen veya takılan kıyafetleri sormak için tekil öznelerle 'Is + özne + V-ing?' ('Is your sister wearing...?') kalıbı kullanılır.",
+    "expEN": "Ask about what someone is wearing right now with singular subjects using 'Is + subject + V-ing?' ('Is your sister wearing...?').",
+    "expUA": "Щоб запитати, у що хтось одягнений зараз, в однині вживається схема 'Is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Şaşkınlık ve Olumsuz Soru (Present Continuous - Negative Question)",
+    "tr": "Erkek kardeşin şu anda odasında ders çalışmıyor mu?",
+    "ua": "Хіба́ твій брат не вчи́ться у свої́й кімна́ті за́раз?",
+    "uaPron": "hiBA tviy brat ne VÇITsya u svoYİY kimNAti ZAraz",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Doesn't your brother study in his room now?",
+        "pron": "DAzınt yor BRAdır STAdi in hiz ruum nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'now' (şu anda) devam eden durumla ilgili şaşkınlık sorulurken Geniş Zaman yerine Şimdiki Zaman ('Isn't ... studying') kullanılır."
+      },
+      {
+        "en": "Aren't your brother studying in his room now?",
+        "pron": "aarnt yor BRAdır STAdiing in hiz ruum nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your brother' tekil özne ('he') olduğu için olumsuz soruda 'Aren't' yerine 'Isn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Is your brother studying in his room now?",
+        "pron": "iz yor BRAdır STAdiing in hiz ruum nau",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-mıyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
+      },
+      {
+        "en": "Isn't your brother believing in his room now?",
+        "pron": "İZınt yor BRAdır biLİİving in hiz ruum nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('ders çalışmıyor' yerine 'inanmıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Isn't your brother studying in his room now?",
+        "pron": "İZınt yor BRAdır STAdiing in hiz ruum nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tekil öznelerle konuşma anında ('now') devam eden bir durumla ilgili şaşkınlık bildiren olumsuz sorular 'Isn't + özne + V-ing?' kalıbıyla kurulur.",
+    "expEN": "Negative Present Continuous questions with singular subjects use 'Isn't + subject + V-ing?' ('Isn't your brother studying...?').",
+    "expUA": "Заперечні питання в Present Continuous для однини будуються за схемою 'Isn't + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Neden Sorgulama (Present Continuous - Why Wh-)",
+    "tr": "Arkadaşların neden tam şu anda dışarıda bekliyor?",
+    "ua": "Чому́ твої́ дру́зі чека́ють на ву́лиці са́ме за́раз?",
+    "uaPron": "çoMU tvoYİ DRUzi çeKAyut na VUlıtsi SAme ZAraz",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why do your friends wait outside right now?",
+        "pron": "vay duu yor frendz veyt autSAYD rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (tam şu anda) devam eden bir bekleme eyleminin nedeni sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... waiting') kullanılır."
+      },
+      {
+        "en": "Why is your friends waiting outside right now?",
+        "pron": "vay iz yor frendz VEYting autSAYD rayt nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friends' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why are your friends waiting outside right now?",
+        "pron": "vay aar yor frendz VEYting autSAYD rayt nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why are your friends knowing outside right now?",
+        "pron": "vay aar yor frendz NOUing autSAYD rayt nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('bekliyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Why are your friends swimming outside right now?",
+        "pron": "vay aar yor frendz SVİming autSAYD rayt nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'swimming' (yüzüyor) fiili Türkçe cümledeki 'bekliyor' ('waiting') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında ('right now') devam eden bir durumun nedeni çoğul öznelerle 'Why + are + özne + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask for the reason of an ongoing action right now with plural subjects using 'Why + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати про причину дії, що триває зараз ('right now'), у множині вживається схема 'Why + are + підмет + V-ing?'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
+    "tr": "Kuzenlerin piknikte şu anda ne yiyor?",
+    "ua": "Що твої́ двою́рідні брати́ їдя́ть на пікніку́ за́раз?",
+    "uaPron": "şço tvoYİ dvoYUrıdni braTI yiDYAT na pikniKU ZAraz",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What do your cousins eat at the picnic?",
+        "pron": "vat duu yor KAzınz iit et dı PİKnik",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şu anda piknikte yenmekte olan şey sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... eating') kullanılır."
+      },
+      {
+        "en": "What is your cousins eating at the picnic?",
+        "pron": "vat iz yor KAzınz İİting et dı PİKnik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousins' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "What are your cousins eating at the picnic?",
+        "pron": "vat aar yor KAzınz İİting et dı PİKnik",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What are your cousins wanting at the picnic?",
+        "pron": "vat aar yor KAzınz VONting et dı PİKnik",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yiyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "What are your cousins writing at the picnic?",
+        "pron": "vat aar yor KAzınz RAYting et dı PİKnik",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'writing' (yazıyor) fiili Türkçe cümledeki 'yiyor' ('eating') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında yenilen veya yapılan şeyin ne olduğunu sormak için çoğul öznelerle 'What + are + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask what is being eaten or done right now with plural subjects using 'What + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати, що їдять чи роблять зараз, у множині вживається схема 'What + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Yer Sorgulama (Present Continuous - Where Wh-)",
+    "tr": "Amcan bugün nereden taze meyve satın alıyor?",
+    "ua": "Де твій дя́дько купу́є сві́жі фру́кти сього́дні?",
+    "uaPron": "de tviy DYADko kuPUye SVİji FRUKtı syoHODni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Where is your uncle buying fresh fruit today?",
+        "pron": "veer iz yor ANkıl BAYing freş fruut tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where does your uncle buy fresh fruit today?",
+        "pron": "veer daz yor ANkıl bay freş fruut tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) gerçekleşen geçici bir alışveriş eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... buying') kullanılır."
+      },
+      {
+        "en": "Where are your uncle buying fresh fruit today?",
+        "pron": "veer aar yor ANkıl BAYing freş fruut tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your uncle' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Where is your uncle needing fresh fruit today?",
+        "pron": "veer iz yor ANkıl Nİİding freş fruut tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('satın alıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where is your uncle sleeping fresh fruit today?",
+        "pron": "veer iz yor ANkıl SLİİping freş fruut tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sleeping' (uyuyor) fiili meyve nesnesiyle anlamsızdır; Türkçe cümlede 'satın alıyor' ('buying') anlamı vardır."
+      }
+    ],
+    "expTR": "Konuşma anında veya 'today' (bugün) devam eden bir eylemin yeri tekil öznelerle 'Where + is + özne + V-ing?' kalıbıyla sorulur.",
+    "expEN": "Ask about the location of an ongoing action today with singular subjects using 'Where + is + subject + V-ing?'.",
+    "expUA": "Щоб запитати про місце дії, що триває сьогодні ('today'), в однині вживається схема 'Where + is + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
+    "tr": "Şu anda büyük ön kapıyı kim açıyor?",
+    "ua": "Хто за́раз відчиня́є вели́кі вхідні́ две́рі?",
+    "uaPron": "hto ZAraz vidçıNYAye veLIki vhidNİ DVEri",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Who opens the big front door right now?",
+        "pron": "huu OUpınz dı big frant door rayt nau",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'right now' (şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is opening') kullanılır."
+      },
+      {
+        "en": "Who are opening the big front door now?",
+        "pron": "huu aar OUpınıng dı big frant door nau",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' tekil kabul edildiği için yardımcı fiil 'are' değil 'is' olmalıdır."
+      },
+      {
+        "en": "Who is knowing the big front door now?",
+        "pron": "huu iz NOUing dı big frant door nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('açıyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Who is drinking the big front door now?",
+        "pron": "huu iz DRİNking dı big frant door nau",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drinking' (içiyor) fiili kapı nesnesiyle anlamsızdır; Türkçe cümlede 'açıyor' ('opening') anlamı vardır."
+      },
+      {
+        "en": "Who is opening the big front door now?",
+        "pron": "huu iz OUpınıng dı big frant door nau",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Konuşma anında ('now') eylemi yapan kişiyi sorarken 'Who + is + V-ing?' ('Who is opening...?') kalıbı kullanılır.",
+    "expEN": "Ask who is performing an action right now ('now') using 'Who + is + V-ing?' ('Who is opening...?').",
+    "expUA": "Щоб запитати, хто виконує дію зараз ('now'), вживається схема 'Who + is + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Ulaşım ve Yöntem Sorgulama (Present Continuous - How Wh-)",
+    "tr": "Öğrenciler bugün okula nasıl gidiyor?",
+    "ua": "Як студе́нти ї́дуть до шко́ли сього́дні?",
+    "uaPron": "yak stuDENtı Yİdut do ŞKOlı syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How do the students go to school today?",
+        "pron": "hau duu dı STYUUdınts gou tu skuul tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) gerçekleşen geçici yolculuk şekli sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... going') kullanılır."
+      },
+      {
+        "en": "How are the students going to school today?",
+        "pron": "hau aar dı STYUUdınts GOUing tu skuul tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How is the students going to school today?",
+        "pron": "hau iz dı STYUUdınts GOUing tu skuul tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the students' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "How are the students believing to school today?",
+        "pron": "hau aar dı STYUUdınts biLİİving tu skuul tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('gidiyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "How are the students cooking to school today?",
+        "pron": "hau aar dı STYUUdınts KUking tu skuul tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cooking' (pişiriyor) fiili Türkçe cümledeki 'gidiyor' ('going') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Konuşma anında veya 'today' (bugün) devam eden bir gidişin nasıl gerçekleştiğini sormak için çoğul öznelerle 'How + are + özne + V-ing?' kalıbı kullanılır.",
+    "expEN": "Ask how an ongoing trip today is happening with plural subjects using 'How + are + subject + V-ing?'.",
+    "expUA": "Щоб запитати, як відбувається поїздка сьогодні ('today'), у множині вживається схема 'How + are + підмет + V-ing?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "CONTINUOUS",
+    "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
+    "tr": "Babam bugün arabasını sürmüyor.",
+    "ua": "Мій ба́тько не веде́ свою́ маши́ну сього́дні.",
+    "uaPron": "miy BATko ne veDE svoYU maŞInu syoHODni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My father does not drive his car today.",
+        "pron": "may FAAdır daz nat drayv hiz kaar tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'today' (bugün) geçici bir durumu anlattığı için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('is not driving') kullanılır."
+      },
+      {
+        "en": "My father are not driving his car today.",
+        "pron": "may FAAdır aar nat DRAYving hiz kaar tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My father' tekil özne ('he') olduğu için olumsuz yapıda 'are not' yerine 'is not' kullanılır."
+      },
+      {
+        "en": "My father is not wanting his car today.",
+        "pron": "may FAAdır iz nat VONting hiz kaar tıDEY",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('sürmüyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My father is not driving his car today.",
+        "pron": "may FAAdır iz nat DRAYving hiz kaar tıDEY",
+        "tag": "Present Continuous",
+        "tagClass": "kt-continuous",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My father is not eating his car today.",
+        "pron": "may FAAdır iz nat İİting hiz kaar tıDEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eating' (yemiyor) fiili araba nesnesiyle anlamsızdır; Türkçe cümlede 'sürmüyor' ('is not driving') anlamı vardır."
+      }
+    ],
+    "expTR": "'today' (bugün) gibi geçici zamanlarda yapılmayan eylemler tekil öznelerle 'is not + V-ing' ('is not driving') kalıbıyla ifade edilir.",
+    "expEN": "Temporary negative actions happening 'today' with singular subjects use 'is not + V-ing' ('is not driving').",
+    "expUA": "Тимчасові заперечні дії ('today') в однині виражаються схемою 'is not + V-ing' ('is not driving')."
+  },
+{
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Günlük Alışkanlık Bildirme (Present Simple - Affirmative)",
+    "tr": "Annem her sabah sıcak kahve içer.",
+    "ua": "Моя́ ма́ма п'є гаря́чу ка́ву щора́нку.",
+    "uaPron": "moYA MAma pye haRYAçu KAvu şçoRANku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My mother is drinking hot coffee every morning.",
+        "pron": "may MAdır iz DRİNking hat KOfi EVri MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'every morning' (her sabah) düzenli bir alışkanlık bildirdiği için Şimdiki Zaman yerine Geniş Zaman ('drinks') kullanılır."
+      },
+      {
+        "en": "My mother drinks hot coffee every morning.",
+        "pron": "may MAdır drinks hat KOfi EVri MOORning",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My mother drink hot coffee every morning.",
+        "pron": "may MAdır drink hat KOfi EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My mother' tekil özne ('she') olduğu için Geniş Zamanda olumlu cümlede fiil '-s' takısı almalıdır (drinks)."
+      },
+      {
+        "en": "My mother is needing hot coffee every morning.",
+        "pron": "may MAdır iz Nİİding hat KOfi EVri MOORning",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('içer' yerine 'ihtiyaç duyar') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My mother reads hot coffee every morning.",
+        "pron": "may MAdır riidz hat KOfi EVri MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'reads' (okur) fiili kahve nesnesiyle anlamsızdır; Türkçe cümlede 'içer' ('drinks') anlamı vardır."
+      }
+    ],
+    "expTR": "'every morning' (her sabah) gibi düzenli alışkanlıklar tekil öznelerle Geniş Zamanda fiile '-s' takısı getirilerek ('drinks') anlatılır.",
+    "expEN": "Daily habits like 'every morning' with singular subjects use the Present Simple with '-s' ('drinks').",
+    "expUA": "Регулярні звички ('every morning') в однині виражаються у Present Simple дієсловом із закінченням '-s' ('drinks')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Be' Fiili ile Olumsuz Durum (Present Simple - Negative)",
+    "tr": "Küçük siyah kedimiz pek aç değil.",
+    "ua": "Наш мале́нький чо́рний кіт не ду́же голо́дний.",
+    "uaPron": "naş maLENkıy ÇORnyy kit ne DUje hoLODnyy",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Our small black cat does not very hungry.",
+        "pron": "aur smool blek ket daz nat VEri HANGgri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hungry' bir sıfattır; cümlede 'be' fiili ('is') varken yardımcı fiil olarak 'does' kullanılmaz."
+      },
+      {
+        "en": "Our small black cat are not very hungry.",
+        "pron": "aur smool blek ket aar nat VEri HANGgri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our small black cat' tekil özne ('it') olduğu için olumsuz yapıda 'are not' yerine 'is not' kullanılmalıdır."
+      },
+      {
+        "en": "Our small black cat is wanting very hungry.",
+        "pron": "aur smool blek ket iz VONting VEri HANGgri",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Our small black cat is not very hungry.",
+        "pron": "aur smool blek ket iz nat VEri HANGgri",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our small black cat is not very noisy.",
+        "pron": "aur smool blek ket iz nat VEri NOYzi",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'noisy' (gürültülü) sıfatı cümlenin anlamını değiştirir; Türkçe cümlede 'aç' ('hungry') anlamı vardır."
+      }
+    ],
+    "expTR": "Sıfatlarla durum bildirirken 'do/does' yardımcı fiili kullanılmaz; tekil öznelerle olumsuz cümle 'is not' ('is not very hungry') ile kurulur.",
+    "expEN": "Do not use 'do/does' with adjectives; form negative state sentences with singular subjects using 'is not' ('is not very hungry').",
+    "expUA": "З прикметниками 'do/does' не вживається; заперечення в однині будується за допомогою 'is not' ('is not very hungry')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Hafta Sonu Aktivitesi Sorusu (Present Simple - Yes/No)",
+    "tr": "Arkadaşların güneşli pazar günleri futbol oynar mı?",
+    "ua": "Твої́ дру́зі гра́ють у футбо́л со́нячними неді́лями?",
+    "uaPron": "tvoYİ DRUzi HRAyut u futBOL SOnyaçnımı neDİlyamı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do your friends play football on sunny Sundays?",
+        "pron": "duu yor frendz pley FUTbool on SAni SANdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are your friends playing football on sunny Sundays?",
+        "pron": "aar yor frendz PLEYing FUTbool on SAni SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on sunny Sundays' (güneşli pazar günleri) tekrarlanan bir alışkanlığı sorduğu için Şimdiki Zaman yerine Geniş Zaman ('Do ... play') kullanılır."
+      },
+      {
+        "en": "Does your friends play football on sunny Sundays?",
+        "pron": "daz yor frendz pley FUTbool on SAni SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your friends' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'Does' yerine 'Do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Do your friends knowing football on sunny Sundays?",
+        "pron": "duu yor frendz NOUing FUTbool on SAni SANdeyz",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('oynar mı?' yerine 'bilir mi?') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Do your friends cook football on sunny Sundays?",
+        "pron": "duu yor frendz kuk FUTbool on SAni SANdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' (pişirir) fiili futbol nesnesiyle anlamsızdır; Türkçe cümlede 'oynar mı?' ('play') anlamı vardır."
+      }
+    ],
+    "expTR": "Düzenli yapılan spor ve hafta sonu aktiviteleri çoğul öznelerle 'Do + özne + V1?' ('Do your friends play...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular sports and weekend activities with plural subjects using 'Do + subject + V1?' ('Do your friends play...?').",
+    "expUA": "Про регулярні заняття спортом у множині запитуємо за схемою 'Do + підмет + V1?' ('Do your friends play...?')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Meslek ve Olumsuz Soru (Present Simple - Negative Question)",
+    "tr": "Baban yerel bankada çalışmıyor mu?",
+    "ua": "Хіба́ твій ба́тько не працю́є в місце́вому ба́нку?",
+    "uaPron": "hiBA tviy BATko ne praTSYUye v misTSEvomu BANku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Isn't your father working at the local bank?",
+        "pron": "İZınt yor FAAdır VÖRking et dı LOUkıl benk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıcı meslek ve iş yeri sorulurken Şimdiki Zaman yerine Geniş Zaman ('Doesn't ... work') kullanılır."
+      },
+      {
+        "en": "Don't your father work at the local bank?",
+        "pron": "dount yor FAAdır vörk et dı LOUkıl benk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your father' tekil özne ('he') olduğu için olumsuz soruda 'Don't' yerine 'Doesn't' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Does your father work at the local bank?",
+        "pron": "daz yor FAAdır vörk et dı LOUkıl benk",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-mıyor mu?' anlamında teyit bekleyen olumsuz bir sorudur."
+      },
+      {
+        "en": "Doesn't your father believing at the local bank?",
+        "pron": "DAzınt yor FAAdır biLİİving et dı LOUkıl benk",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('çalışmıyor' yerine 'inanmıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Doesn't your father work at the local bank?",
+        "pron": "DAzınt yor FAAdır vörk et dı LOUkıl benk",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Kalıcı iş ve mesleklerle ilgili olumsuz sorular tekil öznelerle 'Doesn't + özne + V1?' ('Doesn't your father work...?') kalıbıyla kurulur.",
+    "expEN": "Negative Present Simple questions about permanent jobs with singular subjects use 'Doesn't + subject + V1?'.",
+    "expUA": "Заперечні питання у Present Simple про постійну роботу в однині будуються за схемою 'Doesn't + підмет + V1?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - İkamet Yeri Sorgulama (Present Simple - Where Wh-)",
+    "tr": "Kuzenlerin bu şehirde nerede yaşıyor?",
+    "ua": "Де твої́ двою́рідні брати́ живу́ть у цьо́му мі́сті?",
+    "uaPron": "de tvoYİ dvoYUrıdni braTI jıVUT u TSYOmu MİSti",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where are your cousins living in this city?",
+        "pron": "veer aar yor KAzınz Lİving in dis Sİti",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıcı yaşanılan yer sorulurken geçici durum bildiren Şimdiki Zaman yerine Geniş Zaman ('do ... live') kullanılır."
+      },
+      {
+        "en": "Where does your cousins live in this city?",
+        "pron": "veer daz yor KAzınz liv in dis Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousins' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where do your cousins live in this city?",
+        "pron": "veer duu yor KAzınz liv in dis Sİti",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do your cousins needing in this city?",
+        "pron": "veer duu yor KAzınz Nİİding in dis Sİti",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yaşıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where do your cousins wash in this city?",
+        "pron": "veer duu yor KAzınz vaş in dis Sİti",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' (yıkar) fiili Türkçe cümledeki 'yaşıyor' ('live') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Kalıcı ikamet edilen yeri sormak için çoğul öznelerle 'Where + do + özne + live?' ('Where do your cousins live...?') kalıbı kullanılır.",
+    "expEN": "Ask about permanent residence with plural subjects using 'Where + do + subject + live?' ('Where do your cousins live...?').",
+    "expUA": "Щоб запитати про постійне місце проживання у множині, вживається схема 'Where + do + підмет + live?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Nesne Sorgulama (Present Simple - What Wh-)",
+    "tr": "Küçük kız kardeşin akşam yemeğinden sonra ne okur?",
+    "ua": "Що твоя́ моло́дша сестра́ чита́є пі́сля вече́рі?",
+    "uaPron": "şço tvoYA moLODşa sesTRA çıTAye Pİslya veÇEri",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What is your little sister reading after dinner?",
+        "pron": "vat iz yor Lİtıl SİStır Rİİding EFtır Dİnır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Akşam yemeklerinden sonraki genel okuma alışkanlığı sorulduğu için Şimdiki Zaman yerine Geniş Zaman ('does ... read') kullanılır."
+      },
+      {
+        "en": "What do your little sister read after dinner?",
+        "pron": "vat duu yor Lİtıl SİStır riid EFtır Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your little sister' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What does your little sister read after dinner?",
+        "pron": "vat daz yor Lİtıl SİStır riid EFtır Dİnır",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What does your little sister needing after dinner?",
+        "pron": "vat daz yor Lİtıl SİStır Nİİding EFtır Dİnır",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('okur' yerine 'ihtiyaç duyar') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "What does your little sister drink after dinner?",
+        "pron": "vat daz yor Lİtıl SİStır drink EFtır Dİnır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drink' (içer) fiili Türkçe cümledeki 'okur' ('read') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Düzenli yapılan eylemlerin nesnesini sormak için tekil öznelerle Geniş Zamanda 'What + does + özne + V1?' kalıbı kullanılır.",
+    "expEN": "Ask about the object of a regular habit with singular subjects using 'What + does + subject + V1?' in the Present Simple.",
+    "expUA": "Щоб запитати про об'єкт регулярної дії в однині, у Present Simple вживається схема 'What + does + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Be' Fiili ile Neden Sorgulama (Present Simple - Why Wh-)",
+    "tr": "Yeni öğrenci her zaman neden bu kadar sessizdir?",
+    "ua": "Чому́ нови́й у́чень за́вжди таки́й ти́хий?",
+    "uaPron": "çoMU noVYY Uçen ZAVjdı taKIY TIhıy",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Why is the new student always so quiet?",
+        "pron": "vay iz dı nyuu STYUUdınt OOLveyz sou KVAYıt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why does the new student always so quiet?",
+        "pron": "vay daz dı nyuu STYUUdınt OOLveyz sou KVAYıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'quiet' bir sıfattır; cümlede 'be' fiili ('is') gerektiğinde yardımcı fiil olarak 'does' kullanılmaz."
+      },
+      {
+        "en": "Why are the new student always so quiet?",
+        "pron": "vay aar dı nyuu STYUUdınt OOLveyz sou KVAYıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the new student' tekil özne ('he/she') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why is the new student wanting so quiet?",
+        "pron": "vay iz dı nyuu STYUUdınt VONting sou KVAYıt",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Why is the new student always so loud?",
+        "pron": "vay iz dı nyuu STYUUdınt OOLveyz sou laud",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'loud' (gürültülü) sıfatı cümlenin anlamını tersine çevirir; Türkçe cümlede 'sessiz' ('quiet') anlamı vardır."
+      }
+    ],
+    "expTR": "Sıfatlarla kalıcı bir özelliği sorarken 'do/does' kullanılmaz; tekil öznelerle 'Why + is + özne + sıfat?' ('Why is the new student...?') kalıbı kurulur.",
+    "expEN": "Do not use 'do/does' with adjectives; ask about a state with singular subjects using 'Why + is + subject + adjective?'.",
+    "expUA": "З прикметниками 'do/does' не вживається; питання в однині будується за схемою 'Why + is + підмет + прикметник?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Özne Sorgulama (Present Simple - Who Wh-)",
+    "tr": "Her akşam evde lezzetli akşam yemeğini kim pişirir?",
+    "ua": "Хто готу́є смачну́ вече́рю вдо́ма щове́чора?",
+    "uaPron": "hto hoTUye smaçNU veÇEryu VDOma şçoVEçora",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Who is cooking delicious dinner every single evening?",
+        "pron": "huu iz KUking diLİşıs Dİnır EVri SİNgıl İİVning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'every single evening' (her akşam) düzenli bir rutini gösterdiği için Şimdiki Zaman yerine Geniş Zaman ('cooks') kullanılır."
+      },
+      {
+        "en": "Who cook delicious dinner at home every evening?",
+        "pron": "huu kuk diLİşıs Dİnır et houm EVri İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve Geniş Zamanda fiil '-s' takısı almalıdır (cooks)."
+      },
+      {
+        "en": "Who is knowing delicious dinner at home now?",
+        "pron": "huu iz NOUing diLİşıs Dİnır et houm nau",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('pişirir' yerine 'bilir') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Who washes delicious dinner at home every evening?",
+        "pron": "huu VAşız diLİşıs Dİnır et houm EVri İİVning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'washes' (yıkar) fiili yemek nesnesiyle anlamsızdır; Türkçe cümlede 'pişirir' ('cooks') anlamı vardır."
+      },
+      {
+        "en": "Who cooks delicious dinner at home every evening?",
+        "pron": "huu kuks diLİşıs Dİnır et houm EVri İİVning",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Düzenli yapılan bir eylemi kimin yaptığını sorarken 'Who + V-s?' ('Who cooks...?') kalıbı kullanılır ve 'do/does' eklenmez.",
+    "expEN": "Ask who performs a regular habit using 'Who + V-s?' ('Who cooks...?') without adding 'do/does'.",
+    "expUA": "Щоб запитати, хто виконує регулярну дію, вживається схема 'Who + V-s?' ('Who cooks...?') без 'do/does'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ulaşım ve Yöntem Sorgulama (Present Simple - How Wh-)",
+    "tr": "Ağabeyin işe nasıl gider?",
+    "ua": "Як твій ста́рший брат ї́здить на робо́ту?",
+    "uaPron": "yak tviy STARşıy brat YİZdıt na roBOtu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How is your older brother going to work?",
+        "pron": "hau iz yor OULdır BRAdır GOUing tu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel ulaşım alışkanlığı sorulduğu için Şimdiki Zaman yerine Geniş Zaman ('does ... go') kullanılır."
+      },
+      {
+        "en": "How does your older brother go to work?",
+        "pron": "hau daz yor OULdır BRAdır gou tu vörk",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How do your older brother go to work?",
+        "pron": "hau duu yor OULdır BRAdır gou tu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your older brother' tekil özne ('he') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How does your older brother believing to work?",
+        "pron": "hau daz yor OULdır BRAdır biLİİving tu vörk",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('gider' yerine 'inanır') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "How does your older brother sleep to work?",
+        "pron": "hau daz yor OULdır BRAdır sliip tu vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sleep' (uyur) fiili Türkçe cümledeki 'gider' ('go') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Bir kişinin işe veya okula düzenli olarak nasıl gittiğini sormak için tekil öznelerle 'How + does + özne + go?' kalıbı kullanılır.",
+    "expEN": "Ask how someone regularly travels to work with singular subjects using 'How + does + subject + go?'.",
+    "expUA": "Щоб запитати, як хтось регулярно дістається на роботу, в однині вживається схема 'How + does + підмет + go?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Günlük Rutin Olumsuz (Present Simple - Negative)",
+    "tr": "Küçük çocuklarımız geç uyanmaz.",
+    "ua": "На́ші мале́нькі ді́ти не прокида́ються пі́зно.",
+    "uaPron": "NAşi maLENki Dİtı ne prokıDAyutsya PİZno",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Our young children are not waking up late.",
+        "pron": "aur yang ÇİLdrın aar nat VEYking ap leyt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel bir günlük rutinden bahsedildiği için Şimdiki Zaman yerine Geniş Zaman ('do not wake up') kullanılır."
+      },
+      {
+        "en": "Our young children does not wake up late.",
+        "pron": "aur yang ÇİLdrın daz nat veyk ap leyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our young children' çoğul özne ('they') olduğu için olumsuz cümlede 'does not' yerine 'do not' kullanılır."
+      },
+      {
+        "en": "Our young children are not wanting up late.",
+        "pron": "aur yang ÇİLdrın aar nat VONting ap leyt",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('uyanmaz' yerine 'istemez') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Our young children do not wake up late.",
+        "pron": "aur yang ÇİLdrın duu nat veyk ap leyt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our young children do not cook up late.",
+        "pron": "aur yang ÇİLdrın duu nat kuk ap leyt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' (pişirir) fiili bağlama uygun değildir; Türkçe cümlede 'uyanmaz' ('wake up') anlamı vardır."
+      }
+    ],
+    "expTR": "Geniş Zamanda yapılmayan genel alışkanlıklar çoğul öznelerle 'do not + V1' ('do not wake up') kalıbıyla ifade edilir.",
+    "expEN": "General habits that do not happen use 'do not + V1' ('do not wake up') with plural subjects in the Present Simple.",
+    "expUA": "Загальні звички, які не відбуваються, у множині виражаються у Present Simple схемою 'do not + V1' ('do not wake up')."
+  },
+{
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Günlük Rutin Bildirme (Present Simple - Affirmative)",
+    "tr": "Küçük çocuklarımız her sabah bahçede oyun oynar.",
+    "ua": "На́ші мале́нькі ді́ти гра́ються в саду́ щора́нку.",
+    "uaPron": "NAşi maLENki Dİtı HRAyutsya v saDU şçoRANku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Our young children are playing in the garden.",
+        "pron": "aur yang ÇİLdrın aar PLEYing in dı GAARdın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Her sabah tekrarlanan düzenli bir alışkanlık anlatıldığı için Şimdiki Zaman yerine Geniş Zaman ('play') kullanılır."
+      },
+      {
+        "en": "Our young children plays in the garden daily.",
+        "pron": "aur yang ÇİLdrın pleyz in dı GAARdın DEYli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Our young children' çoğul özne ('they') olduğu için Geniş Zamanda fiil '-s' takısı almaz; yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Our young children play in the garden daily.",
+        "pron": "aur yang ÇİLdrın pley in dı GAARdın DEYli",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our young children are wanting in the garden.",
+        "pron": "aur yang ÇİLdrın aar VONting in dı GAARdın",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('oyun oynar' yerine 'ister') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Our young children cook in the garden daily.",
+        "pron": "aur yang ÇİLdrın kuk in dı GAARdın DEYli",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' (yemek pişirir) fiili Türkçe cümledeki 'oyun oynar' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Her gün veya her sabah tekrarlanan alışkanlıklar çoğul öznelerle Geniş Zamanda yalın fiil ('play') kullanılarak anlatılır.",
+    "expEN": "Daily habits repeated every morning with plural subjects use the Present Simple base verb ('play').",
+    "expUA": "Щоденні звички у множині виражаються у Present Simple початковою формою дієслова ('play')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Hafta Sonu Aktivitesi Sorusu (Present Simple - Yes/No)",
+    "tr": "Baban pazar günleri sıcak çorba pişirir mi?",
+    "ua": "Твій ба́тько ва́рить гаря́чий суп у неді́лю?",
+    "uaPron": "tviy BATko VArıt haRYAçıy sup u neDİlyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does your father cook warm soup on Sundays?",
+        "pron": "daz yor FAAdır kuk voorm suup on SANdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is your father cooking warm soup on Sundays?",
+        "pron": "iz yor FAAdır KUking voorm suup on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on Sundays' (pazar günleri) düzenli bir rutini sorduğu için Şimdiki Zaman yerine Geniş Zaman ('Does ... cook') kullanılır."
+      },
+      {
+        "en": "Do your father cook warm soup on Sundays?",
+        "pron": "duu yor FAAdır kuk voorm suup on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your father' tekil özne ('he') olduğu için Geniş Zaman sorularında 'Do' yerine 'Does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Does your father knowing warm soup on Sundays?",
+        "pron": "daz yor FAAdır NOUing voorm suup on SANdeyz",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('pişirir mi?' yerine 'bilir mi?') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Does your father read warm soup on Sundays?",
+        "pron": "daz yor FAAdır riid voorm suup on SANdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'read' (okur) fiili çorba nesnesiyle anlamsızdır; Türkçe cümlede 'pişirir mi?' ('cook') anlamı vardır."
+      }
+    ],
+    "expTR": "Düzenli yapılan hafta sonu alışkanlıkları tekil öznelerle 'Does + özne + V1?' ('Does your father cook...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular weekend habits with singular subjects using 'Does + subject + V1?' ('Does your father cook...?').",
+    "expUA": "Про регулярні звички на вихідних в однині запитуємо за схемою 'Does + підмет + V1?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Be' Fiili ile Olumsuz Soru (Present Simple - Negative Question)",
+    "tr": "Bu yeni çiçekler çok güzel değil mi?",
+    "ua": "Хіба́ ці нові́ кві́ти не ду́же га́рні?",
+    "uaPron": "hiBA tsi noVİ KVİtı ne DUje HARni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Don't these new flowers very pretty?",
+        "pron": "dount diiz nyuu FLAUırz VEri PRİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'pretty' bir sıfattır; cümlede 'be' fiili ('are') varken yardımcı fiil olarak 'Don't' kullanılmaz."
+      },
+      {
+        "en": "Isn't these new flowers very pretty?",
+        "pron": "İZınt diiz nyuu FLAUırz VEri PRİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'these new flowers' çoğul özne ('they') olduğu için olumsuz soruda 'Isn't' yerine 'Aren't' kullanılmalıdır."
+      },
+      {
+        "en": "Are these new flowers very pretty?",
+        "pron": "aar diiz nyuu FLAUırz VEri PRİti",
+        "tag": "Olumlu Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Verilen cümle olumlu bir soru değil, '-değil mi?' anlamında onay bekleyen olumsuz bir sorudur."
+      },
+      {
+        "en": "Aren't these new flowers needing very pretty?",
+        "pron": "aarnt diiz nyuu FLAUırz Nİİding VEri PRİti",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Aren't these new flowers very pretty?",
+        "pron": "aarnt diiz nyuu FLAUırz VEri PRİti",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Sıfatlarla olumsuz soru sorulurken 'do/does' kullanılmaz; çoğul öznelerle 'Aren't + özne + sıfat?' ('Aren't these new flowers...?') kalıbı kurulur.",
+    "expEN": "Do not use 'do/does' with adjectives; form negative questions with plural subjects using 'Aren't + subject + adjective?'.",
+    "expUA": "З прикметниками 'do/does' не вживається; заперечні питання у множині будуються за схемою 'Aren't + підмет + прикметник?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Yer Sorgulama (Present Simple - Where Wh-)",
+    "tr": "Teyzen taze meyveyi nereden satın alır?",
+    "ua": "Де твоя́ ті́тка купу́є сві́жі фру́кти?",
+    "uaPron": "de tvoYA TİTka kuPUye SVİji FRUKtı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where is your aunt buying fresh fruit?",
+        "pron": "veer iz yor ent BAYing freş fruut",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel alışveriş alışkanlığı sorulduğu için Şimdiki Zaman yerine Geniş Zaman ('does ... buy') kullanılır."
+      },
+      {
+        "en": "Where does your aunt buy fresh fruit?",
+        "pron": "veer daz yor ent bay freş fruut",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do your aunt buy fresh fruit?",
+        "pron": "veer duu yor ent bay freş fruut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your aunt' tekil özne ('she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where does your aunt believing fresh fruit?",
+        "pron": "veer daz yor ent biLİİving freş fruut",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('satın alır' yerine 'inanır') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Where does your aunt sleep fresh fruit?",
+        "pron": "veer daz yor ent sliip freş fruut",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sleep' (uyur) fiili meyve nesnesiyle anlamsızdır; Türkçe cümlede 'satın alır' ('buy') anlamı vardır."
+      }
+    ],
+    "expTR": "Düzenli alışveriş yapılan yeri sormak için tekil öznelerle Geniş Zamanda 'Where + does + özne + V1?' kalıbı kullanılır.",
+    "expEN": "Ask where someone regularly shops with singular subjects using 'Where + does + subject + V1?' in the Present Simple.",
+    "expUA": "Щоб запитати, де хтось регулярно купує продукти, в однині вживається схема 'Where + does + підмет + V1?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Nesne Sorgulama (Present Simple - What Wh-)",
+    "tr": "Küçük kız kardeşlerin okuldan sonra ne çizer?",
+    "ua": "Що твої́ моло́дші се́стри малю́ють пі́сля шко́ли?",
+    "uaPron": "şço tvoYİ moLODşi SEstrı maLYUyut Pİslya ŞKOlı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What are your little sisters drawing after school?",
+        "pron": "vat aar yor Lİtıl SİStırz DROOing EFtır skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Okuldan sonraki genel alışkanlık sorulduğu için Şimdiki Zaman yerine Geniş Zaman ('do ... draw') kullanılır."
+      },
+      {
+        "en": "What does your little sisters draw after school?",
+        "pron": "vat daz yor Lİtıl SİStırz droo EFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your little sisters' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What do your little sisters wanting after school?",
+        "pron": "vat duu yor Lİtıl SİStırz VONting EFtır skuul",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('çizer' yerine 'ister') hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "What do your little sisters draw after school?",
+        "pron": "vat duu yor Lİtıl SİStırz droo EFtır skuul",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What do your little sisters wash after school?",
+        "pron": "vat duu yor Lİtıl SİStırz vaş EFtır skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' (yıkar) fiili Türkçe cümledeki 'çizer' ('draw') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Düzenli yapılan bir eylemin nesnesini sormak için çoğul öznelerle Geniş Zamanda 'What + do + özne + V1?' kalıbı kullanılır.",
+    "expEN": "Ask about the object of a regular activity with plural subjects using 'What + do + subject + V1?' in the Present Simple.",
+    "expUA": "Щоб запитати про об'єкт регулярної дії у множині, у Present Simple вживається схема 'What + do + підмет + V1?'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Ulaşım ve Yöntem Sorgulama (Present Simple - How Wh-)",
+    "tr": "Küçük kız kardeşlerin her sabah okula nasıl gider?",
+    "ua": "Як твої́ моло́дші се́стри дістаю́ться до шко́ли щора́нку?",
+    "uaPron": "yak tvoYİ moLODşi SEstrı distaYUTsya do ŞKOlı şçoRANku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How are your little sisters going to school?",
+        "pron": "hau aar yor Lİtıl SİStırz GOUing tu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Her sabah tekrarlanan düzenli bir ulaşım alışkanlığı sorulduğu için Şimdiki Zaman yerine Geniş Zaman ('do ... go') kullanılır."
+      },
+      {
+        "en": "How does your little sisters go to school?",
+        "pron": "hau daz yor Lİtıl SİStırz gou tu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your little sisters' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'does' yerine 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How do your little sisters go to school?",
+        "pron": "hau duu yor Lİtıl SİStırz gou tu skuul",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How do your little sisters knowing to school?",
+        "pron": "hau duu yor Lİtıl SİStırz NOUing tu skuul",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('gider' yerine 'bilir') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "How do your little sisters eat to school?",
+        "pron": "hau duu yor Lİtıl SİStırz iit tu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' (yer) fiili Türkçe cümledeki 'gider' ('go') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Düzenli okul veya iş yolculuğunun nasıl yapıldığını sormak için çoğul öznelerle 'How + do + özne + go?' kalıbı kullanılır.",
+    "expEN": "Ask how someone regularly travels to school with plural subjects using 'How + do + subject + go?' in the Present Simple.",
+    "expUA": "Щоб запитати, як хтось регулярно дістається до школи, у множині вживається схема 'How + do + підмет + go?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Özne Sorgulama (Present Simple - Who Wh-)",
+    "tr": "Cumartesi sabahları büyük beyaz kediyi kim yıkar?",
+    "ua": "Хто ми́є вели́кого бі́лого кота́ субо́тніми ра́нками?",
+    "uaPron": "hto MIye veLIkoho Bİloho koTA suBOTnimı RANkamı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Who washes the big white cat on Saturdays?",
+        "pron": "huu VAşız dı big vayt ket on SEtırdeyz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who is washing the big white cat on Saturdays?",
+        "pron": "huu iz VAşing dı big vayt ket on SEtırdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'on Saturdays' (cumartesi günleri) düzenli bir rutini gösterdiği için Şimdiki Zaman yerine Geniş Zaman ('washes') kullanılır."
+      },
+      {
+        "en": "Who wash the big white cat on Saturdays?",
+        "pron": "huu vaş dı big vayt ket on SEtırdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve Geniş Zamanda fiil '-es' takısı almalıdır (washes)."
+      },
+      {
+        "en": "Who is needing the big white cat on Saturdays?",
+        "pron": "huu iz Nİİding dı big vayt ket on SEtırdeyz",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('yıkar' yerine 'ihtiyaç duyar') hem de 'need' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Who reads the big white cat on Saturdays?",
+        "pron": "huu riidz dı big vayt ket on SEtırdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'reads' (okur) fiili kedi nesnesiyle anlamsızdır; Türkçe cümlede 'yıkar' ('washes') anlamı vardır."
+      }
+    ],
+    "expTR": "Düzenli yapılan bir eylemi kimin yaptığını sorarken 'Who + V-s/-es?' ('Who washes...?') kalıbı kullanılır ve 'do/does' eklenmez.",
+    "expEN": "Ask who performs a regular habit using 'Who + V-s/-es?' ('Who washes...?') without adding 'do/does'.",
+    "expUA": "Щоб запитати, хто виконує регулярну дію, вживається схема 'Who + V-s/-es?' ('Who washes...?') без 'do/does'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - 'Be' Fiili ile Neden Sorgulama (Present Simple - Why Wh-)",
+    "tr": "Küçük erkek kardeşin akşamları neden her zaman uykuludur?",
+    "ua": "Чому́ твій моло́дший брат за́вжди со́нний вечора́ми?",
+    "uaPron": "çoMU tviy moLODşıy brat ZAVjdı SONnyy veçoRAmı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Why does your baby brother always sleepy at night?",
+        "pron": "vay daz yor BEYbi BRAdır OOLveyz SLİİpi et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sleepy' bir sıfattır; cümlede 'be' fiili ('is') gerektiğinde yardımcı fiil olarak 'does' kullanılmaz."
+      },
+      {
+        "en": "Why are your baby brother always sleepy at night?",
+        "pron": "vay aar yor BEYbi BRAdır OOLveyz SLİİpi et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your baby brother' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Why is your baby brother wanting sleepy at night?",
+        "pron": "vay iz yor BEYbi BRAdır VONting SLİİpi et nayt",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur hem de 'want' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Why is your baby brother always noisy at night?",
+        "pron": "vay iz yor BEYbi BRAdır OOLveyz NOYzi et nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'noisy' (gürültülü) sıfatı cümlenin anlamını değiştirir; Türkçe cümlede 'uykulu' ('sleepy') anlamı vardır."
+      },
+      {
+        "en": "Why is your baby brother always sleepy at night?",
+        "pron": "vay iz yor BEYbi BRAdır OOLveyz SLİİpi et nayt",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Sıfatlarla kalıcı veya düzenli bir durumu sorarken 'do/does' kullanılmaz; tekil öznelerle 'Why + is + özne + sıfat?' kalıbı kurulur.",
+    "expEN": "Do not use 'do/does' with adjectives; ask about a regular state with singular subjects using 'Why + is + subject + adjective?'.",
+    "expUA": "З прикметниками 'do/does' не вживається; питання про регулярний стан в однині будується за схемою 'Why + is + підмет + прикметник?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Günlük Rutin Olumsuz (Present Simple - Negative)",
+    "tr": "Büyükbabam soğuk sabahlarda dondurma yemez.",
+    "ua": "Мій діду́сь не їсть моро́зиво холо́дними ра́нками.",
+    "uaPron": "miy diDUS ne yist moROzıvo hoLODnımı RANkamı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My grandfather is not eating ice cream on mornings.",
+        "pron": "may GRENDfaadır iz nat İİting ays kriim on MOORningz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Genel bir beslenme alışkanlığından bahsedildiği için Şimdiki Zaman yerine Geniş Zaman ('does not eat') kullanılır."
+      },
+      {
+        "en": "My grandfather does not eat ice cream on cold mornings.",
+        "pron": "may GRENDfaadır daz nat iit ays kriim on kould MOORningz",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My grandfather do not eat ice cream on cold mornings.",
+        "pron": "may GRENDfaadır duu nat iit ays kriim on kould MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My grandfather' tekil özne ('he') olduğu için olumsuz cümlede 'do not' yerine 'does not' kullanılır."
+      },
+      {
+        "en": "My grandfather is not believing ice cream on mornings.",
+        "pron": "may GRENDfaadır iz nat biLİİving ays kriim on MOORningz",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam bozulmuştur ('yemez' yerine 'inanmaz') hem de 'believe' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "My grandfather does not wash ice cream on cold mornings.",
+        "pron": "may GRENDfaadır daz nat vaş ays kriim on kould MOORningz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' (yıkamaz) fiili dondurma nesnesiyle anlamsızdır; Türkçe cümlede 'yemez' ('does not eat') anlamı vardır."
+      }
+    ],
+    "expTR": "Geniş Zamanda yapılmayan genel alışkanlıklar tekil öznelerle 'does not + V1' ('does not eat') kalıbıyla ifade edilir.",
+    "expEN": "General habits that do not happen use 'does not + V1' ('does not eat') with singular subjects in the Present Simple.",
+    "expUA": "Загальні звички, які не відбуваються, в однині виражаються у Present Simple схемою 'does not + V1' ('does not eat')."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "SIMPLE",
+    "category": "Geniş Zaman - Hafta Sonu Alışkanlığı Sorusu (Present Simple - Yes/No)",
+    "tr": "Kuzenlerin her hafta sonu yeni kitaplar okur mu?",
+    "ua": "Твої́ двою́рідні брати́ чита́ють нові́ кни́ги щовихідни́х?",
+    "uaPron": "tvoYİ dvoYUrıdni braTI çıTAyut noVİ KNIhı şçovıhidNIH",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Are your cousins reading new books every weekend?",
+        "pron": "aar yor KAzınz Rİİding nyuu buks EVri Vİİkend",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'every weekend' (her hafta sonu) düzenli bir rutini sorduğu için Şimdiki Zaman yerine Geniş Zaman ('Do ... read') kullanılır."
+      },
+      {
+        "en": "Does your cousins read new books every weekend?",
+        "pron": "daz yor KAzınz riid nyuu buks EVri Vİİkend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'your cousins' çoğul özne ('they') olduğu için Geniş Zaman sorularında 'Does' yerine 'Do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Do your cousins knowing new books every weekend?",
+        "pron": "duu yor KAzınz NOUing nyuu buks EVri Vİİkend",
+        "tag": "Durum Fiili / Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Hem anlam değişmiştir ('okur mu?' yerine 'bilir mi?') hem de 'know' durum fiili olduğu için '-ing' almaz."
+      },
+      {
+        "en": "Do your cousins read new books every weekend?",
+        "pron": "duu yor KAzınz riid nyuu buks EVri Vİİkend",
+        "tag": "Present Simple",
+        "tagClass": "kt-simple",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your cousins drink new books every weekend?",
+        "pron": "duu yor KAzınz drink nyuu buks EVri Vİİkend",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drink' (içer) fiili kitap nesnesiyle anlamsızdır; Türkçe cümlede 'okur mu?' ('read') anlamı vardır."
+      }
+    ],
+    "expTR": "'every weekend' (her hafta sonu) gibi düzenli alışkanlıklar çoğul öznelerle 'Do + özne + V1?' ('Do your cousins read...?') kalıbıyla sorulur.",
+    "expEN": "Ask about regular weekend habits like 'every weekend' with plural subjects using 'Do + subject + V1?' ('Do your cousins read...?').",
+    "expUA": "Про регулярні звички на вихідних ('every weekend') у множині запитуємо за схемою 'Do + підмет + V1?'."
+  }
 ];
