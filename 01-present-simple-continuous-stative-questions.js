@@ -1,6 +1,6 @@
 const PSCS_QUESTION_BANK = [
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Rutin (Present Simple Daily Routine)",
     "tr": "Her sabah saat yedide kahvaltı yaparım.",
@@ -98,7 +98,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що відбуваються зараз ('now'), виражаються через Present Continuous ('is reading')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Sevme ve Beğeni (Stative Verb 'like')",
     "tr": "Erkek kardeşim sıcak çikolatayı çok sever.",
@@ -147,7 +147,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Like' (любити) — дієслово стану без закінчення '-ing'; в однині має форму 'likes'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma (Present Simple Questions)",
     "tr": "Onlar büyük bir şehirde mi yaşıyor?",
@@ -196,7 +196,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Запитання про постійне місце проживання із 'they' будується за схемою 'Do + they + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
     "tr": "Çocuklar şu anda televizyon izlemiyor.",
@@ -588,7 +588,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для дій, що відбуваються прямо зараз у момент мовлення, вживається конструкція 'am / is / are + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Algı (Stative Verb)",
     "tr": "Sorunu şimdi açıkça anlıyorum, teşekkür ederim.",
@@ -637,7 +637,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' — це дієслово стану (Stative Verb). Навіть якщо йдеться про теперішній момент, воно не вживається із закінченням -ing."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Cümle (Present Simple Negative)",
     "tr": "Turistler hafta sonları bu küçük kafede kahvaltı yapmazlar.",
@@ -686,7 +686,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У Present Simple заперечення для множини утворюється за допомогою 'do not (don't) + початкова форма дієслова'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Wh- Sorusu (Present Continuous Wh-)",
     "tr": "Yolcular şu anda neden bekleme salonunda bekliyorlar?",
@@ -1078,7 +1078,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' — це дієслово стану, яке не вживається із закінченням -ing. Питання утворюються в Present Simple за допомогою 'do / does'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - İş Birliği ve Yardımlaşma (Present Simple)",
     "tr": "Ekip üyeleri yeni gelen meslektaşlarına her zaman yardım ederler.",
@@ -1666,7 +1666,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' — дієслово стану. Навіть якщо йдеться про теперішній момент ('now'), воно не вживається із закінченням -ing ('I understand')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Tarife ve Wh- Sorusu (Present Simple Wh-)",
     "tr": "Şehir merkezine giden ekspres tren saat kaçta kalkıyor?",
@@ -1715,7 +1715,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про фіксований розклад поїздів, літаків чи автобусів використовується Present Simple: 'What time + does + підмет в однині + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Wh- Sorusu ve Kimlik/Sıklık (Present Simple Wh-)",
     "tr": "Bu sabah kafede öğrencilerle kim pratik yapıyor?",
@@ -1813,7 +1813,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Зі словами 'right now' (прямо зараз) дія, що триває в момент мовлення, передається за допомогою Present Continuous: 'are waiting'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hatırlama (Stative Verb)",
     "tr": "Rehberimiz otelin adını şimdi çok net hatırlıyor.",
@@ -1911,7 +1911,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Регулярний графік роботи описується в Present Simple; заперечення для однини утворюється за допомогою 'does not + початкове дієслово' ('does not open')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Wh- Sorusu (Present Continuous Wh-)",
     "tr": "Yolcular şu anda kapıda kiminle konuşuyorlar?",
@@ -2009,7 +2009,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' — дієслово стану, яке не вживається із закінченням -ing. Навіть для теперішніх потреб питання ставиться в Present Simple ('What do you need?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Genel Doğru ve Alışkanlık (Present Simple)",
     "tr": "Sporcular her antrenmandan sonra bol miktarda su içerler.",
@@ -2156,7 +2156,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Believe' — дієслово стану, що виражає думку чи переконання, тому не вживається із закінченням -ing ('I believe')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Wh- Sorusu (Present Simple Wh-)",
     "tr": "Yolcular havaalanı servis otobüsüne nereden biniyorlar?",
@@ -2303,7 +2303,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З виразом 'right now' (прямо зараз) дія в момент мовлення передається через Present Continuous: 'is checking'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Sevgi ve Beğeni (Stative Verb)",
     "tr": "Kuzenlerim bu küçük sahil kasabasındaki taze deniz ürünlerini çok seviyorlar.",
@@ -2450,7 +2450,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У Present Continuous питання зі словом 'How' утворюється за схемою 'How + are + підмет у множині + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Wh- Sorusu ve Anlam (Stative Verb Wh-)",
     "tr": "İstasyondaki bu sarı işaret ne anlama geliyor?",
@@ -2646,7 +2646,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли дієслово 'have' означає володіння, воно є дієсловом стану і не вживається із закінченням -ing; для однини використовується 'has'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Wh- Sorusu (Present Simple Wh-)",
     "tr": "Havaalanı danışma masası gün içinde kaç saat açık kalıyor?",
@@ -2842,7 +2842,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong' (належати) та 'think' (вважати) — дієслова стану, які не вживаються із закінченням -ing."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Never' ile Olumsuz Anlam (Present Simple)",
     "tr": "Deneyimli dağcılar pusula ve harita olmadan asla tırmanışa başlamazlar.",
@@ -2940,7 +2940,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальне питання про дію, що відбувається прямо зараз ('right now'), утворюється за схемою 'Am / Is / Are + Підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Duyu ve Algı Fiili (Stative Verb 'smell')",
     "tr": "Fırından yeni çıkan bu tarçınlı kurabiyeler harika kokuyor!",
@@ -3087,7 +3087,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У питаннях у Present Continuous зі словом 'Which + іменник' порядок слів такий: 'Which + іменник + am/is/are + Підмет + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Güçlü Duygu ve 'Why' Sorusu (Stative Verb 'hate')",
     "tr": "Kız kardeşin kalabalık alışveriş merkezlerinden neden nefret ediyor?",
@@ -3185,7 +3185,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питальний вираз 'How often' (як часто) завжди вживається з часом Present Simple ('How often + does + підмет в однині + початкове дієслово?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Rarely' Sıklık Zarfı (Present Simple)",
     "tr": "Genç fotoğrafçılar yağmurlu havalarda nadiren açık havada çekim yapar.",
@@ -3283,7 +3283,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Слово 'currently' (наразі) описує поточний процес, тому вживається Present Continuous ('are restoring')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İzlenim ve Görünüm (Stative Verb 'seem')",
     "tr": "Yeni uçuş rotası yolcular için çok daha rahat görünüyor.",
@@ -3822,7 +3822,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Consist of' (складатися з) — дієслово стану, яке не вживається із закінченням -ing і має форму 'consists of' у Present Simple."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Hardly ever' Sıklık Zarfı (Present Simple)",
     "tr": "Profesyonel yüzücüler yarışmalardan önce ağır yemekler neredeyse hiç yemezler.",
@@ -7889,7 +7889,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для поточної дії вживається Present Continuous ('am standing'), а для мимовільного сприйняття на слух — дієслово стану 'hear' ('do not hear')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Where' Sorusu ve 'When' Yan Cümlesi (Present Simple Wh-)",
     "tr": "Bisiklet sürücüleri şehir müzesini ziyaret ettiklerinde bisikletlerini nereye park eder?",
@@ -8330,7 +8330,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, що чистять прямо зараз ('right now'), вживається порядок слів 'Which + іменник + are + підмет у множині + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Aidiyet Sorusu (Stative Verb 'belong to' Wh-)",
     "tr": "Danışma masasının üzerindeki bu gümüş dolma kalem kime ait?",
@@ -17983,7 +17983,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових ситуацій, що відбуваються 'this week' (цього тижня), вживається Present Continuous ('am taking')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Fikir ve Kanaat (Stative Verb 'think' = believe)",
     "tr": "Bence bu restoran şehirdeki en iyi ev yapımı makarnayı yapıyor.",
@@ -18767,7 +18767,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для змінних звичок і сучасних тенденцій зі словом 'nowadays' (тепер / нині) вживається Present Continuous ('are starting')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Tercih ve Karşılaştırma (Stative Verb 'prefer')",
     "tr": "Kız kardeşim gürültülü kafeler yerine sessiz kütüphanelerde ders çalışmayı tercih eder.",
@@ -19453,7 +19453,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасового навчання, що триває 'this semester' (цього семестру), вживається Present Continuous ('is taking')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Anlama ve İletişim (Stative Verb 'understand')",
     "tr": "Turistler genellikle yavaş konuştuğunda yerel rehberi kolayca anlıyor.",
@@ -19502,7 +19502,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' (розуміти) — дієслово стану без закінчення '-ing'; у множині вживається форма 'understand'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Günlük Harcama (Present Simple Wh-)",
     "tr": "Her ay toplu taşıma biletlerine ne kadar para harcıyorsun?",
@@ -19600,7 +19600,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих особистих зустрічей на кшталт 'this Friday evening' вживається Present Continuous ('am meeting')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hafıza ve Hatırlama (Stative Verb 'remember')",
     "tr": "Kaan tanıştığı neredeyse herkesin doğum gününü ve telefon numarasını hatırlar.",
@@ -20286,7 +20286,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Appreciate' (цінувати) — дієслово стану без закінчення '-ing'; у множині вживається форма 'appreciate'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Teknoloji Kullanımı (Present Simple Yes/No)",
     "tr": "Yeni telefonun tek şarjla bütün gün dayanıyor mu?",
@@ -20580,7 +20580,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих візитів на кшталт 'this Saturday evening' вживається Present Continuous ('are coming over')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Borç ve Ödeme (Stative Verb 'owe')",
     "tr": "Sinema biletleri için arkadaşım Can'a hâlâ yirmi lira borcum var.",
@@ -20776,7 +20776,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Appear' (у значенні 'здаватися') — дієслово стану без закінчення '-ing' ('appears')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Günlük Alışkanlık (Present Simple Yes/No)",
     "tr": "Evden çıkmadan önce her sabah hava durumunu kontrol eder misin?",
@@ -21217,7 +21217,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслово 'feel' може вживатися у Present Continuous ('am feeling'), щоб підкреслити тимчасовий стан 'today' (сьогодні)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kütüphane (Stative Verb 'belong to' Tekil Özne)",
     "tr": "Masanın üzerindeki şu kalın İngilizce sözlük sınıf öğretmenimize ait.",
@@ -21315,7 +21315,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every day' (щодня) запитує про щоденні звички; питання в однині будується за схемою 'Does + підмет + дієслово (do)?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Sıklık Zarfı (Present Simple)",
     "tr": "Ali kahvaltı yapmadan önce her zaman bir bardak su içer.",
@@ -21364,7 +21364,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для регулярних щоденних звичок зі словом 'always' в однині вживається Present Simple ('always drinks')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Öğrenme Süreci (Present Continuous 'this month')",
     "tr": "Ayşe bu ay babasıyla birlikte araba sürmeyi öğreniyor.",
@@ -21413,7 +21413,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасового навчання, що триває 'this month' (цього місяця), вживається Present Continuous ('is learning')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Sevgi ve Beğeni (Stative Verb 'love')",
     "tr": "Çocuklarımız uyumadan önce macera hikâyeleri okumayı çok seviyor.",
@@ -21609,7 +21609,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Mean' (означати) — дієслово стану без закінчення '-ing'; питання в однині будується за схемою 'What does + підмет + mean?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Aile Alışkanlığı (Present Simple Negative)",
     "tr": "Anne ve babam ailece akşam yemeği yerken televizyon izlemezler.",
@@ -21756,7 +21756,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Sound' (звучати / справляти враження) — дієслово стану без закінчення '-ing' ('sounds')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Okul Ulaşımı (Present Simple Yes/No)",
     "tr": "Kız kardeşin üniversiteye gitmek için sabah otobüsüne biner mi?",
@@ -22197,7 +22197,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих ділових зустрічей на кшталт 'at three o'clock tomorrow afternoon' вживається Present Continuous ('am meeting')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Tercih ve Ulaşım (Stative Verb 'prefer')",
     "tr": "Yağmurlu günlerde yürümek yerine toplu taşımayı kullanmayı tercih ederim.",
@@ -22295,7 +22295,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on Saturday mornings' (щосуботи вранці) запитує про регулярні звички; з 'you' вживається схема 'Do you + дієслово?' ('Do you go...?')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Alışkanlık ve Teknoloji (Present Simple)",
     "tr": "Merve her sabah kahvaltıdan önce telefonundaki haberleri okur.",
@@ -22442,7 +22442,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Own' (володіти) — дієслово стану без закінчення '-ing'; в однині вживається форма 'owns'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışkanlık (Present Simple Wh-)",
     "tr": "Komşuların evcil köpeklerini parkta ne sıklıkla gezdirir?",
@@ -23422,7 +23422,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Seem' (здаватися) — дієслово стану без закінчення '-ing'; в однині вживається форма 'seems'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Ev Temizliği (Present Simple Wh-)",
     "tr": "Mutfak dolaplarını ve buzdolabını ne sıklıkla temizlersin?",
@@ -23520,7 +23520,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для дій, що тривають прямо зараз ('at the moment'), вживається Present Continuous ('is checking')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Çoğul Özne (Stative Verb 'belong to')",
     "tr": "Kapının yanındaki şu iki mavi şemsiye misafirlerimize ait.",
@@ -23618,7 +23618,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярного графіка роботи в однині вживається 'does not + дієслово' ('does not open')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Karşılama (Present Continuous for Future)",
     "tr": "Yarın öğleden sonra annemle babamı tren istasyonundan alıyoruz.",
@@ -24059,7 +24059,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - İşletme Saatleri ve Olumsuz Yapı (Present Simple Negative)",
     "tr": "Mahallemizdeki süpermarket sabah saat sekizden önce açılmaz.",
@@ -24108,7 +24108,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярного часу відкриття магазинів в однині вживається 'does not + дієслово' ('does not open')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Akşam Yemeği (Present Continuous for Future)",
     "tr": "Bu akşam saat yedide komşularımızla birlikte akşam yemeği yiyoruz.",
@@ -24206,7 +24206,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; вживається у Present Simple ('I need')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Yaşam Yeri (Present Simple Yes/No)",
     "tr": "En iyi arkadaşın yeni tren istasyonunun yakınında mı yaşıyor?",
@@ -24304,7 +24304,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every evening' (щовечора) вказує на регулярну звичку; в однині вживається Present Simple ('walks')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici İyileşme ve Spor (Present Continuous 'this month')",
     "tr": "Ayak bileğini incittiği için Selin bu ay tenis oynamıyor.",
@@ -24402,7 +24402,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Forget' (забувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'almost never forgets'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışveriş (Present Simple Wh-)",
     "tr": "Haftalık mutfak alışverişini genellikle hangi gün yaparsın?",
@@ -24598,7 +24598,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення постійних маршрутів транспорту у множині вживається 'do not + дієслово' ('do not stop')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Seyahat (Present Continuous for Future)",
     "tr": "Gelecek pazartesi sabahı iş toplantısı için İstanbul'a gidiyoruz.",
@@ -24696,7 +24696,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення '-ing'; в однині вживається форма 'usually prefers drinking'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Okul Rutini (Present Simple Yes/No)",
     "tr": "Kuzenlerin her yaz tatilinde büyükannenleri ziyaret eder mi?",
@@ -25186,7 +25186,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Want' (хотіти) — дієслово стану без закінчення '-ing'; для заперечення в однині вживається 'does not want'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Ev Rutini (Present Simple Yes/No)",
     "tr": "Annen sabah kahvaltısından sonra her gün çiçekleri sular mı?",
@@ -25235,7 +25235,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every day' (щодня) запитує про щоденні справи; питання в однині будується за схемою 'Does + підмет + дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Alışveriş Rutini (Present Simple)",
     "tr": "Chloe her cuma markete girmeden önce alışveriş listesini kontrol eder.",
@@ -25333,7 +25333,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових змін у розпорядку, що тривають 'this week' (цього тижня), вживається Present Continuous ('is taking')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Sevgi ve Beğeni (Stative Verb 'love')",
     "tr": "Grace yağmurlu sonbahar akşamlarında sıcak bitki çayı içmeyi çok sever.",
@@ -25431,7 +25431,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запитань про звичайний час вечері у множині вживається схема 'What time + do + підмет + usually + have?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Konuşma Anı ve Yardım (Present Continuous)",
     "tr": "Maya'ya bak! Tek başına üç ağır market poşeti taşıyor.",
@@ -25529,7 +25529,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'belongs to'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Günlük Alışkanlık (Present Simple Negative)",
     "tr": "Nora öğleden sonra saat dörtten sonra kahve içmez.",
@@ -26117,7 +26117,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих заходів на кшталт 'tomorrow afternoon' вживається Present Continuous ('are visiting')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Tercih ve Alışkanlık (Stative Verb 'prefer')",
     "tr": "Ben sabahları meyve suyu yerine taze sıkılmış portakal suyu içmeyi tercih ederim.",
@@ -26656,7 +26656,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Okuma Alışkanlığı (Present Simple Yes/No)",
     "tr": "Lucy hafta sonları yerel gazeteyi online olarak okur mu?",
@@ -26705,7 +26705,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Lucy read...?')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Sıklık (Present Simple)",
     "tr": "Julia kahvaltı yapmadan önce her sabah bir fincan yeşil çay içer.",
@@ -26852,7 +26852,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли 'think' виражає думку чи переконання, воно є дієсловом стану і в однині вживається у формі 'thinks'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Sıklık (Present Simple Wh-)",
     "tr": "Thomas ve erkek kardeşi büyükanne ve büyükbabalarını ne sıklıkla ziyaret eder?",
@@ -27293,7 +27293,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових винятків, що тривають 'this week' (цього тижня), вживається заперечна форма Present Continuous ('is not riding')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görünüş ve Kanaat (Stative Verb 'look' + Sıfat)",
     "tr": "Hannah bu yeni sarı elbiseyle çok neşeli ve zarif görünüyor.",
@@ -28763,7 +28763,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасового проживання протягом 'this week' (цього тижня) вживається Present Continuous ('is staying ... are painting')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Tat ve Duyu Algısı (Stative Verb 'taste' + Sıfat)",
     "tr": "Bu ev yapımı domates çorbası taze ekmek ve peynirle çok lezzetli oluyor.",
@@ -29302,7 +29302,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Smell' (пахнути) є дієсловом стану при описі аромату і не вживається з '-ing' ('smells')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Sıklık (Present Simple Wh-)",
     "tr": "Ethan ve erkek kardeşi şehir kütüphanesine ne sıklıkla gider?",
@@ -29596,7 +29596,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Sabah Rutini (Present Simple Yes/No)",
     "tr": "Henry her sabah kahvaltıdan önce iş e-postalarını kontrol eder mi?",
@@ -29792,7 +29792,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Look' (виглядати) є дієсловом стану при описі зовнішності і не вживається з '-ing' ('looks')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışveriş (Present Simple Wh-)",
     "tr": "Elena ve kız kardeşi taze sebze ve meyveleri genellikle nereden satın alır?",
@@ -30086,7 +30086,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Okuma Rutini (Present Simple Yes/No)",
     "tr": "Olivia hafta sonları şehir kütüphanesinden yeni romanlar ödünç alır mı?",
@@ -30723,7 +30723,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових винятків, що тривають 'this week' (цього тижня), вживається заперечна форма Present Continuous ('is not carrying')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görünüş ve Kanaat (Stative Verb 'look' + Sıfat)",
     "tr": "Hannah yeni krem rengi paltosuyla oldukça zarif ve sıcak görünüyor.",
@@ -31507,7 +31507,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих особистих зустрічей на кшталт 'this Saturday morning' вживається Present Continuous ('are meeting')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Eğitim (Stative Verb 'need')",
     "tr": "Caleb'ın gelecek ayki mimarlık projesi için yeni bir çizim tabletine ihtiyacı var.",
@@ -31752,7 +31752,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Seem' (здаватися) — дієслово стану без закінчення '-ing', навіть зі словом 'today' ('seems')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Soru Sorma ve Alışkanlık (Present Simple Wh-)",
     "tr": "Charlotte ve eşi pazar öğleden sonraları genellikle ne yapar?",
@@ -32046,7 +32046,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення '-ing'; в однині вживається форма 'needs'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Evet/Hayır Sorusu ve Hafta Sonu Rutini (Present Simple Yes/No)",
     "tr": "George hafta sonları bahçedeki sebze tarhlarını sular mı?",
@@ -32095,7 +32095,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (у вихідні) запитує про регулярні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does George water...?')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve İş Hayatı (Present Simple)",
     "tr": "Emma her sabah çalışmaya başlamadan önce masasındaki notları düzenler.",
@@ -32585,7 +32585,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every Sunday morning' (щонеділі вранці) запитує про регулярні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Hannah buy...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Sıklık (Present Simple)",
     "tr": "David işe gitmek için evden çıkmadan önce her sabah bitki saksılarını kontrol eder.",
@@ -32683,7 +32683,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для тимчасових винятків, що тривають 'this week' (цього тижня), вживається заперечна форма Present Continuous ('is not eating')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Görünüş ve Kanaat (Stative Verb 'look' + Sıfat)",
     "tr": "Ben yeni mavi gömleğiyle oldukça dinlenmiş ve neşeli görünüyor.",
@@ -33320,7 +33320,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Після вигуку 'Look at the kitchen!' зі словами 'right now' дія в однині передається через Present Continuous ('is decorating')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Kişisel Eşya (Stative Verb 'belong to')",
     "tr": "Çalışma masasının üzerindeki şu gümüş dolma kalem büyükbabamız Sam'e ait.",
@@ -33418,7 +33418,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для заперечення регулярних звичок в однині вживається 'does not + дієслово' ('does not eat')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Gelecek Planı ve Buluşma (Present Continuous for Future)",
     "tr": "Owen ve kız kardeşi yarın öğleden sonra şehir merkezindeki kütüphanede ders çalışıyor.",
@@ -33957,7 +33957,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для запланованих зустрічей на кшталт 'this Sunday morning' вживається Present Continuous ('are having breakfast')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - İhtiyaç ve Günlük Hayat (Stative Verb 'need')",
     "tr": "Lucas'ın soğuk kış sabahlarında işe yürürken daha kalın eldivenlere ihtiyacı var.",
@@ -34055,7 +34055,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every evening' (щовечора) запитує про регулярні вечірні звички; в однині вживається схема 'Does + підмет + дієслово?' ('Does Charlotte put...?')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini ve Sıklık (Present Simple)",
     "tr": "Daniel işe gitmek için evden çıkmadan önce her sabah banyodaki aynayı siler.",
@@ -49980,7 +49980,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслово 'see' є стативним у значенні «бачити», але вживається у Present Continuous ('am seeing'), коли означає «зустрічатися / мати прийом»."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Tercih Bildirme (Stative Verb 'prefer')",
     "tr": "Eşim akşamları televizyon izlemek yerine kitap okumayı tercih ediyor.",
@@ -50176,7 +50176,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення '-ing'; питання утворюється за схемою 'Do you remember...?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Koşul Cümlesi Tip 1 (First Conditional with 'if')",
     "tr": "Eğer yarın yağmur yağarsa pikniğimizi gelecek hafta sonuna erteleyeceğiz.",
@@ -50421,7 +50421,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Own' (володіти) — дієслово стану без закінчення '-ing'; в однині має форму 'owns'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sıklık Soruları (Present Simple 'How often')",
     "tr": "Büyükanne ve büyükbabanı ne sıklıkla ziyaret edersin?",
@@ -50519,7 +50519,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Поступові зміни погоди чи стану передаються через Present Continuous ('is getting warmer')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Tanıma ve Zihinsel Algı (Stative Verb 'recognize')",
     "tr": "Bu sokağı hiç tanımıyorum.",
@@ -50715,7 +50715,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дієслово 'have' є стативним у значенні володіння, але вживається у Present Continuous ('are having') у значенні «вечеряти»."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Durum Fiili - Bağlı Olma (Stative Verb 'depend on')",
     "tr": "Hafta sonu gezimiz hava tahminine bağlı.",
@@ -51009,7 +51009,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Тимчасові звички ('this month') передаються за допомогою Present Continuous ('am cooking ... am saving')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Ait Olma ve Mülkiyet (Stative Verb 'belong to')",
     "tr": "Masanın üzerindeki bu anahtarlar kime ait?",
@@ -51058,7 +51058,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Belong to' (належати) — дієслово стану без закінчення '-ing'; питання про власність у множині будується через 'Who do ... belong to?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sıklık Bağlacı (Present Simple with 'whenever')",
     "tr": "Ne zaman stresli hissetsem yürüyüşe çıkarım.",
@@ -51156,7 +51156,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Чіткі особисті плани на найближче майбутнє ('tonight / tomorrow') передаються через Present Continuous ('am going ... am getting up')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Durum / Eylem Farkı - Randevu ve Görüşme (Dynamic Use of 'see')",
     "tr": "Başım ağrıdığı için bu öğleden sonra doktorumla görüşüyorum.",
@@ -52136,7 +52136,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'twice a month' (двічі на місяць) позначає регулярність; загальні питання в однині утворюються за схемою 'Does + Підмет + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Which' Nesne Sorusu ve Mutfak (Present Continuous Wh-)",
     "tr": "Pastacı şef şu anda mutfakta hangi tatlıyı hazırlıyor?",
@@ -52430,7 +52430,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для загального питання про дію прямо зараз ('right now') з підметом в однині вживається схема 'Is + підмет + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Ada Feribotu Tarifesi ve 'When' Sorusu (Present Simple Wh-)",
     "tr": "Kuzey adasına giden sabah feribotu iskeleden ne zaman ayrılır?",
@@ -52675,7 +52675,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Для вираження роздратування через повторювану звичку вживається Present Continuous зі словом 'always' ('is always leaving')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Bilet Ücreti Sorusu (Stative Verb 'cost' Wh-)",
     "tr": "Şehir sanat müzesi için bir öğrenci bileti ne kadara mal olur?",
@@ -53067,7 +53067,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про щоденний транспорт для однини ('he') утворюється за схемою 'Does + he + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sıklık Zarfı 'Often' (Present Simple)",
     "tr": "Turistler şehir müzesini sık sık ziyaret eder.",
@@ -53116,7 +53116,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'often' ставиться перед основним дієсловом ('visit') у Present Simple; для множини дієслово залишається в початковій формі."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Tercih ve Alışkanlık (Present Simple Negative)",
     "tr": "O baharatlı yemek yemez.",
@@ -53214,7 +53214,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про регулярний час відкриття для однини ставиться за схемою 'What time + does + підмет + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Uçuş Rutini (Present Simple)",
     "tr": "Pilot uçuş planını her gün kontrol eder.",
@@ -53361,7 +53361,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні правила обслуговування описуються в Present Simple; для однини додається закінчення '-s' ('brings')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Ulaşım Kuralı (Present Simple Negative)",
     "tr": "Trenler bu istasyonda durmaz.",
@@ -53606,7 +53606,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Сезонні погодні явища описуються в Present Simple; для незлічуваного підмета в однині додається '-s' ('falls')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Uçuş Tarifesi ve 'When' Sorusu (Present Simple Wh-)",
     "tr": "Akşam uçağı buraya ne zaman varır?",
@@ -53704,7 +53704,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'never' (ніколи) вже має заперечне значення; ставиться перед дієсловом без 'doesn't', а для однини додається '-s' ('never drinks')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Koku ve Duyu Algısı (Stative Verb 'smell')",
     "tr": "Bu çiçekler harika kokuyor.",
@@ -53900,7 +53900,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on weekends' (на вихідних) вказує на регулярну звичку; питання в однині утворюється за схемою 'Does + Підмет + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Olumsuz İnanç/Görüş (Stative Verb 'agree' Negative)",
     "tr": "Takım kaptanımız bu yeni antrenman programına katılmıyor.",
@@ -53949,7 +53949,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Agree' (погоджуватися) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not agree'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous 'tonight')",
     "tr": "Bu akşam şehir merkezindeki yeni restoranda akşam yemeği yiyoruz.",
@@ -54194,7 +54194,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли загальні факти та причинно-наслідкові зв'язки поєднуються сполучником 'when', в обох частинах вживається Present Simple ('do not warm up ... experience')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Hafta Sonu Hobisi (Present Simple)",
     "tr": "Komşularımız her hafta sonu bahçede sebze yetiştirir.",
@@ -54243,7 +54243,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Регулярні справи на вихідних з підметом у множині передаються початковою формою дієслова ('grow') у Present Simple."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini (Present Simple)",
     "tr": "Amcam hafta içi her sabah yerel gazeteyi okur.",
@@ -54439,7 +54439,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про місце дії у Present Simple для множини будується за схемою 'Where + do + підмет + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Haftalık Doğa Etkinliği (Present Simple)",
     "tr": "Büyükbabam cuma günleri göl kenarında balık tutar.",
@@ -54488,7 +54488,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'on Fridays' (по п'ятницях) вказує на регулярну звичку; для однини до дієслова на '-sh' додається '-es' ('fishes')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Teslimat Sorusu (Present Simple Yes/No)",
     "tr": "Postacı mektupları öğleden önce mi teslim eder?",
@@ -54733,7 +54733,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вираз 'every day' (щодня) вказує на регулярну звичку; для однини до дієслова додається '-s' ('waters')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sabah Rutini Sorusu (Present Simple Yes/No)",
     "tr": "Her sabah kahvaltı yapar mısın?",
@@ -54782,7 +54782,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про регулярний сніданок із 'you' утворюється за схемою 'Do + you + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük İş Rutini (Present Simple)",
     "tr": "Fırıncı her sabah taze ekmek pişirir.",
@@ -55076,7 +55076,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Сезонні явища природи описуються в Present Simple; для множини дієслово вживається в початковій формі ('fly')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Ulaşım Tarifesi ve 'When' Sorusu (Present Simple Wh-)",
     "tr": "Okul otobüsü sabahları ne zaman gelir?",
@@ -55566,7 +55566,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Слово 'daily' (щодня) вказує на регулярний робочий графік; із займенником 'He' додається '-s' ('comes')."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Yaşam Yeri Sorusu (Present Simple Yes/No)",
     "tr": "Arkadaşın şehirde mi yaşar?",
@@ -56007,7 +56007,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні заперечні дії для множини ('We') передаються через 'do not + початкове дієслово' ('do not open')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Mağaza Rutini (Present Simple)",
     "tr": "Kasiyer misafirlere fiş verir.",
@@ -57281,7 +57281,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні питання про асортимент в однині утворюються за схемою 'Does + підмет + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
     "tr": "Feribot yolcuları biletlerini nereden alır?",
@@ -57428,7 +57428,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Регулярний заперечний графік із займенником 'I' виражається через 'I do not (don't) + початкове дієслово' ('I do not work')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'What' Soru Kalıbı (Present Simple Wh-)",
     "tr": "Erkek kardeşin kahvaltıda ne içer?",
@@ -57575,7 +57575,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні питання про поведінку у множині утворюються за схемою 'Do + підмет + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'When' Soru Kalıbı (Present Simple Wh-)",
     "tr": "Akşam treni istasyondan ne zaman ayrılır?",
@@ -57771,7 +57771,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Загальні заперечні звички для однини ('The chef') передаються через 'does not + початкове дієслово' ('does not use')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - 'Where' Soru Kalıbı (Present Simple Wh-)",
     "tr": "Feribot nereye varır?",
@@ -58310,7 +58310,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про постійне місце роботи в однині будується за схемою 'Where + does + підмет + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Sıklık Zarfı 'Usually' (Present Simple)",
     "tr": "Yolcular genellikle pencere kenarında oturur.",
@@ -58408,7 +58408,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про регулярні обов'язки в однині будується за схемою 'Does + підмет + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Yardımlaşma ve 'Always' (Present Simple)",
     "tr": "Tur rehberi ziyaretçilere her zaman yardım eder.",
@@ -58457,7 +58457,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'always' ставиться перед основним дієсловом ('helps') у Present Simple; для однини додається '-s'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Olumsuz Restoran Durumu (Present Simple Negative)",
     "tr": "Bu restoranda kredi kartı kullanmayız.",
@@ -58849,7 +58849,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Прислівник 'usually' ставиться перед основним дієсловом ('meet') у Present Simple; для множини дієслово залишається в початковій формі."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Restoran Sorusu (Present Simple Yes/No)",
     "tr": "Garson menüyü misafirlere mi verir?",
@@ -58898,7 +58898,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про регулярні обов'язки в однині будується за схемою 'Does + підмет + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Rutin ve 'Always' (Present Simple)",
     "tr": "Yolcular pasaportlarını her zaman yanlarında taşır.",
@@ -60172,7 +60172,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що відбуваються в момент мовлення, для однини утворюються за допомогою 'is + V-ing' ('is buying')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Evet/Hayır Sorusu (Present Continuous Yes/No)",
     "tr": "Onlar şu anda otelde kahvaltı mı yapıyor?",
@@ -60270,7 +60270,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not driving')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
     "tr": "Erkek kardeşin şu anda masada ne yazıyor?",
@@ -60466,7 +60466,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Тимчасові ситуації сьогодні ('today') у множині виражаються через 'are not (aren't) + V-ing' ('are not talking')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Where' Soru Kalıbı (Present Continuous Wh-)",
     "tr": "Yolcular şu anda nerede bekliyor?",
@@ -60515,7 +60515,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про місце очікування прямо зараз ('right now') у множині будується за схемою 'Where + are + підмет + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Yakın Gelecek Planı (Present Continuous 'tomorrow')",
     "tr": "Yarın trenle seyahat ediyoruz.",
@@ -60809,7 +60809,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про те, що шукають зараз ('now'), в однині будується за схемою 'What + is + підмет + looking for?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Ulaşım (Present Continuous)",
     "tr": "Bak! Tren istasyona varıyor.",
@@ -61152,7 +61152,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Запитання про дію зараз ('now') в однині будується за схемою 'Is + підмет + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Olumsuz Cümle (Present Continuous Negative)",
     "tr": "Erkek kardeşim şu anda müzik dinlemiyor.",
@@ -61201,7 +61201,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not listening')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Havaalanı (Present Continuous)",
     "tr": "Bak! Turistler terminale doğru yürüyor.",
@@ -61299,7 +61299,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про те, що роблять зараз ('now') із займенником 'you', будується за схемою 'What + are + you + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Spor ve Egzersiz (Present Continuous)",
     "tr": "Spor salonunda şimdi egzersiz yapıyoruz.",
@@ -61397,7 +61397,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються прямо зараз ('right now'), у множині виражаються через 'are not (aren't) + V-ing' ('are not going')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Who' Özne Sorusu (Present Continuous Wh-)",
     "tr": "Şu anda resepsiyonda kim yardım ediyor?",
@@ -61691,7 +61691,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що не відбуваються зараз ('now'), для однини виражаються через 'is not (isn't) + V-ing' ('is not cleaning')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Ulaşım (Present Continuous)",
     "tr": "Bak! Şehir otobüsü durağa yaklaşıyor.",
@@ -62524,7 +62524,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Заплановані подорожі на завтра ('tomorrow') в однині виражаються через 'is + V-ing' ('is flying')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Havaalanı ve Biniş Kartı (Present Continuous)",
     "tr": "Görevli şu anda biletlerimizi kontrol ediyor.",
@@ -62720,7 +62720,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Питання про те, що готують зараз ('now'), в однині будується за схемою 'What + is + підмет + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'Look!' Ünlemi ve Ulaşım (Present Continuous)",
     "tr": "Bak! Hızlı tren köprüyü geçiyor.",
@@ -62818,7 +62818,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що відбуваються в момент мовлення, у множині виражаються через 'are + V-ing' ('are sharing')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Olumsuz İletişim Durumu (Present Continuous Negative)",
     "tr": "Arkadaşım şu anda telefonuna cevap vermiyor.",
@@ -63063,7 +63063,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що відбуваються в момент мовлення, для однини утворюються за допомогою 'is + V-ing' ('is drinking')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Evet/Hayır Sorusu (Present Continuous Yes/No)",
     "tr": "Yolcular şu anda otobüse mi biniyor?",
@@ -63504,7 +63504,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вигук 'Listen!' (Послухай!) вказує на дію прямо зараз; для однини вживається 'is + V-ing' ('is playing')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Havaalanı ve Bekleme (Present Continuous)",
     "tr": "Pilot şu anda uçuş ekibiyle konuşuyor.",
@@ -63700,7 +63700,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Вигук 'Look!' (Подивись!) вказує на дію прямо зараз; для множини вживається 'are + V-ing' ('are swimming')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - 'What' Soru Kalıbı (Present Continuous Wh-)",
     "tr": "Şef şu anda masada ne kesiyor?",
@@ -64484,7 +64484,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Want' (хотіти) — дієслово стану без закінчення -ing; навіть про теперішнє бажання запитують у Present Simple ('What do you want...?')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İstek Bildirme (Stative Verb 'want')",
     "tr": "Yolcular şimdi soğuk su istiyor.",
@@ -65170,7 +65170,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У значенні володіння 'have' є дієсловом стану без -ing; питання в однині ставиться за схемою 'Does + підмет + have?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Olumsuz Beğeni (Stative Verb 'like' Negative)",
     "tr": "Yolcular uzun uçuş beklemelerini sevmez.",
@@ -65513,7 +65513,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Want' (хотіти) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається у формі 'I want'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İhtiyaç ve Çoğul Özne (Stative Verb 'need')",
     "tr": "Turistlerin şimdi bir şehir haritasına ihtiyacı var.",
@@ -65856,7 +65856,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Hear' (чути) — дієслово сприйняття без закінчення -ing; із підметом в однині вживається форма 'hears'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Güçlü Olumsuz Duygu ve Çoğul Özne (Stative Verb 'hate')",
     "tr": "Onlar yoğun şehir trafiğinden nefret eder.",
@@ -65905,7 +65905,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'hate'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - 'What' Soru Kalıbı (Stative Verb 'want' Wh-)",
     "tr": "Erkek kardeşin şimdi restoranda ne istiyor?",
@@ -66101,7 +66101,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення -ing; питання у множині ставиться за схемою 'Do + підмет + need?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Olumsuz Beğeni (Stative Verb 'like' Negative)",
     "tr": "Gürültülü şehir sokaklarını sevmeyiz.",
@@ -66444,7 +66444,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Want' (хотіти) — дієслово стану без закінчення -ing; у питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається ('Who wants...?')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Kavrama (Stative Verb 'understand')",
     "tr": "Öğrenciler şimdi yeni dersi anlıyor.",
@@ -66493,7 +66493,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' (розуміти) — дієслово стану; навіть зі словом 'now' воно не має закінчення -ing і вживається без змін у множині ('understand')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hafıza ve Hatırlama (Stative Verb 'remember')",
     "tr": "Kız kardeşim telefon numaranı hatırlıyor.",
@@ -66640,7 +66640,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Need' (потребувати) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not need'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Sahiplik ve Tekil Özne (Stative Verb 'have')",
     "tr": "Büyükannemin bahçede küçük bir kedisi var.",
@@ -66934,7 +66934,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Like' (любити) — дієслово стану без закінчення -ing; питання про вподобання в однині ставиться за схемою 'What does + підмет + like?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Kavrama ve Tekil Özne (Stative Verb 'understand')",
     "tr": "Erkek kardeşim şimdi bu İngilizce soruyu anlıyor.",
@@ -67179,7 +67179,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У значенні володіння 'have' є дієсловом стану без -ing; заперечна форма для однини утворюється через 'does not have'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Görsel Algı ve Tekil Özne (Stative Verb 'see')",
     "tr": "Turist rehberi şimdi uzaktaki adayı görüyor.",
@@ -67228,7 +67228,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'See' (бачити) — дієслово сприйняття без закінчення -ing; із підметом в однині вживається форма 'sees'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - İşitsel Algı ve Çoğul Özne (Stative Verb 'hear')",
     "tr": "Yolcular şimdi uçak anonsunu duyuyor.",
@@ -67375,7 +67375,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Love' (любити) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'loves'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - 'Who' Özne Sorusu (Stative Verb 'understand' Wh-)",
     "tr": "Bu yeni uçuş haritasını kim anlıyor?",
@@ -67424,7 +67424,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' (розуміти) — дієслово стану без -ing; у питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається ('Who understands...?')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Kavrama ve Olumsuz Yapı (Stative Verb 'understand' Negative)",
     "tr": "Şu anda bu uzun kelimeyi anlamıyorum.",
@@ -68012,7 +68012,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення -ing; питання із займенником 'you' ставиться в Present Simple ('Do you prefer...?')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hafıza ve Çoğul Özne (Stative Verb 'remember')",
     "tr": "Annem ve babam eski tatil otelini hatırlıyor.",
@@ -68208,7 +68208,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "У значенні володіння дієслово 'have' є дієсловом стану без -ing; із підметом у множині вживається форма 'have'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Kavrama ve Soru (Stative Verb 'understand' Yes/No)",
     "tr": "Şu anda bu kısa İngilizce kuralı anlıyor musun?",
@@ -68257,7 +68257,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Understand' (розуміти) — дієслово стану без закінчення -ing; питання навіть про теперішнє розуміння ставиться через 'Do you understand...?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Görsel Algı ve Çoğul Özne (Stative Verb 'see')",
     "tr": "Turistler şu anda uzaktaki beyaz köprüyü görüyor.",
@@ -68355,7 +68355,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'hates'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - 'Who' Özne Sorusu (Stative Verb 'remember' Wh-)",
     "tr": "Otobüs şoförünün adını kim hatırlıyor?",
@@ -68404,7 +68404,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' (пам'ятати) — дієслово стану без -ing; у питаннях до підмета зі словом 'Who' допоміжне 'do/does' не вживається ('Who remembers...?')."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Bilgi ve İnanç (Stative Verb 'believe')",
     "tr": "Kız kardeşim bu ilginç habere inanıyor.",
@@ -68551,7 +68551,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Remember' (пам'ятати) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not remember'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Zihinsel Kavrama ve Olumsuz Yapı (Stative Verb 'understand' Negative)",
     "tr": "Öğrenciler bu hızlı duyuruyu anlamıyor.",
@@ -68845,7 +68845,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Hate' (ненавидіти) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'hates'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - 'What' Soru Kalıbı (Stative Verb 'prefer' Wh-)",
     "tr": "Yolcular uzun uçuşlarda neyi tercih eder?",
@@ -68894,7 +68894,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Prefer' (віддавати перевагу) — дієслово стану без закінчення -ing; питання про вподобання у множині ставиться за схемою 'What do + підмет + prefer?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Aidiyet ve Sahiplik (Stative Verb 'belong to')",
     "tr": "Resepsiyon masasındaki mavi sırt çantası yeni misafire ait.",
@@ -69041,7 +69041,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Seem' (здаватися / виглядати) — дієслово стану; навіть зі словом 'today' воно не має закінчення -ing і вживається у формі 'seems'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Duyu ve Tat Niteliği (Stative Verb 'taste')",
     "tr": "Bu ev yapımı domates çorbası gerçekten harika bir tada sahip.",
@@ -69139,7 +69139,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Smell' (пахнути) є дієсловом стану; навіть зі словами 'right now' воно не має закінчення -ing і вживається у формі 'smell' у множині."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Fikir Birliği ve Olumsuz Yapı (Stative Verb 'agree' Negative)",
     "tr": "Erkek kardeşim bu pahalı tatil planına katılmıyor.",
@@ -69188,7 +69188,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Agree' (погоджуватися) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not agree'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Anlam Sorgulama (Stative Verb 'mean' Wh-)",
     "tr": "Kapıdaki bu kırmızı uyarı işareti ne anlama geliyor?",
@@ -69286,7 +69286,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Own' (володіти) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'own'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Görsel ve Zihinsel Tanıma (Stative Verb 'recognize')",
     "tr": "Kuzenin eski lise öğretmenimizi hemen tanıyor mu?",
@@ -69384,7 +69384,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Matter' (мати значення) — дієслово стану без закінчення -ing; заперечна форма виражається конструкцією 'It does not matter'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Beden Uyumu (Stative Verb 'fit')",
     "tr": "Bu kışlık mont şimdi erkek kardeşime tam oluyor.",
@@ -69482,7 +69482,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Contain' (містити) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not contain'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Farkına Varma (Stative Verb 'realize')",
     "tr": "Yolcular şimdi yanlış peronda beklediklerini fark ediyor.",
@@ -69580,7 +69580,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Sound' (звучати / здаватися) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'sounds'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Kapsama ve Dahil Etme (Stative Verb 'include')",
     "tr": "Otel oda fiyatı sabah açık büfe kahvaltıyı içeriyor mu?",
@@ -69678,7 +69678,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Weigh' (важити) — дієслово стану без закінчення -ing; із підметом у множині вживається форма 'weigh'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Hak Etme ve Değer (Stative Verb 'deserve')",
     "tr": "Takımımız bu yoğun antrenman haftasından sonra iyi bir dinlenmeyi hak ediyor.",
@@ -69776,7 +69776,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Mind' (заперечувати) — дієслово стану без закінчення -ing; заперечна форма для однини утворюється через 'does not mind'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Bağlı Olma Koşulu (Stative Verb 'depend on')",
     "tr": "Yarınki tekne turumuz tamamen sabahki hava durumuna bağlı.",
@@ -69825,7 +69825,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Depend on' (залежати від) — дієслово стану без закінчення -ing; із підметом в однині вживається форма 'depends on'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Borçlu Olma (Stative Verb 'owe')",
     "tr": "Erkek kardeşime sinema biletleri için hâlâ on beş dolar borcum var.",
@@ -69972,7 +69972,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Коли 'think' виражає думку чи переконання, воно є дієсловом стану без -ing і вживається у формі 'thinks' в однині."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Uygunluk ve Renk Uyumu (Stative Verb 'suit')",
     "tr": "Bu koyu yeşil yün atkı kız kardeşime gerçekten çok yakışıyor.",
@@ -70070,7 +70070,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Doubt' (сумніватися) — дієслово стану без закінчення -ing; із займенником 'I' вживається форма 'I doubt'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Arzu ve Dilek (Stative Verb 'wish')",
     "tr": "Büyükannem ve büyükbabam yarınki üniversite sınavımda bana bol şans diliyor.",
@@ -70560,7 +70560,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Mind' (заперечувати) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'Does + підмет + mind?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Bağlı Olma ve 'What' Sorusu (Stative Verb 'depend on' Wh-)",
     "tr": "Feribot biletinin toplam ücreti neye bağlı?",
@@ -70609,7 +70609,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Depend on' (залежати від) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'What does + підмет + depend on?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Şüphe ve Belirsizlik (Stative Verb 'doubt')",
     "tr": "Yönetim kurulu, yerel tedarikçinin teslimat süresini karşılayabileceğinden şüphe duyuyor.",
@@ -71589,7 +71589,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "'Depend on' (залежати від) — дієслово стану без закінчення -ing; питання в однині ставиться за схемою 'What does + підмет + depend on?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Tercih ve Öncelik (Stative Verb 'prefer')",
     "tr": "Deneyimli dağ rehberleri, şiddetli yağış sırasında vadi geçidini kullanmayı tercih eder.",
@@ -75362,7 +75362,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про об'єкт приготування зараз, в однині вживається схема 'What + іменник + is + підмет + V-ing?'."
   },
 {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - İhtiyaç Bildirme (Stative Verbs - Affirmative)",
     "tr": "Küçük erkek kardeşimin soğuk hava için sıcak eldivenlere ihtiyacı var.",
@@ -75607,7 +75607,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із закінченням '-ing' і утворює запитання про причину в однині за схемою 'Why + does + підмет + need?'."
   },
 {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Olumsuz Soru ve Şaşkınlık (Stative Verbs - Negative Question)",
     "tr": "Komşularımız bu soğuk kış sabahında sıcak çay istemiyor mu?",
@@ -75705,7 +75705,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із закінченням '-ing' і утворює питання в однині за схемою 'What + іменник + does + підмет + want?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
     "tr": "Bu kolay matematik sorusunun doğru cevabını kim biliyor?",
@@ -76195,7 +76195,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання про причину у множині за схемою 'Why + do + підмет + need?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Adres ve Bilgi Sorma (Stative Verbs - Yes/No)",
     "tr": "Kuzenlerin istasyonun yeni adresini biliyor mu?",
@@ -76538,7 +76538,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'believe' є дієсловом стану, воно не вживається із '-ing' і утворює питання у множині за схемою 'Do + підмет + believe?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
     "tr": "Baban bu sabah kahvaltı için taze ekmek istemiyor mu?",
@@ -76587,7 +76587,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання в однині за схемою 'Doesn't + підмет + want?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Nesne Sorgulama (Stative Verbs - What Wh-)",
     "tr": "Akşam yemeği salatası için hangi taze sebzelere ihtiyacın var?",
@@ -76636,7 +76636,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання з 'you' за схемою 'What + іменник + do + you + need?'."
   },
 {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
     "tr": "Büyükannen neden bahçede küçük bir masa istiyor?",
@@ -76930,7 +76930,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання в однині за схемою 'Does + підмет + need?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Şaşkınlık ve Olumsuz Soru (Stative Verbs - Negative Question)",
     "tr": "Turistler şehir merkezine giden yolu bilmiyor mu?",
@@ -77665,7 +77665,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і в однині має форму 'needs'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Olumsuz İstek Bildirme (Stative Verbs - Negative)",
     "tr": "Yorgun yolcular uzun uçuştan sonra ağır yemek istemiyor.",
@@ -78352,7 +78352,7 @@ const PSCS_QUESTION_BANK = [
   },
 
 {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
     "tr": "Annen akşam yemeği için ne tür bir kek pişiriyor?",
@@ -78450,7 +78450,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про причину дії, що триває зараз, у множині вживається схема 'Why + are + підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
     "tr": "Şu anda bahçede büyükbabana kim yardım ediyor?",
@@ -78499,7 +78499,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, хто виконує дію зараз ('right now'), вживається схема 'Who + is + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Güncel Günlük Aktivite (Present Continuous - Affirmative)",
     "tr": "Komşularımız bu güneşli sabahta beyaz evlerini boyuyor.",
@@ -78597,7 +78597,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Тимчасові заперечні дії ('today') в однині виражаються схемою 'is not + V-ing' ('is not wearing')."
   },
 {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Spor Aktivitesi Sorusu (Present Continuous - Yes/No)",
     "tr": "Kuzenlerin şu anda kulüpte masa tenisi mi oynuyor?",
@@ -79136,7 +79136,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про місце дії, що триває сьогодні ('today'), у множині вживається схема 'Where + are + підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
     "tr": "Büyükannen bu gece akşam yemeği için hangi sıcak çorbayı pişiriyor?",
@@ -79283,7 +79283,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, хто виконує дію зараз ('now'), вживається схема 'Who + is + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Ulaşım ve Yöntem Sorgulama (Present Continuous - How Wh-)",
     "tr": "Ağabeyin bu hafta Londra'ya nasıl seyahat ediyor?",
@@ -79675,7 +79675,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Тимчасові заперечні дії ('today') у множині виражаються схемою 'are not + V-ing' ('are not working')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Taşınma ve Değişim Sorusu (Present Continuous - Yes/No)",
     "tr": "Yeni komşuların bugün sarı eve mi taşınıyor?",
@@ -79773,7 +79773,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Заперечні питання в Present Continuous для однини будуються за схемою 'Isn't + підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Ulaşım ve Yöntem Sorgulama (Present Continuous - How Wh-)",
     "tr": "Aç çocuklar yaz kampına nasıl seyahat ediyor?",
@@ -79822,7 +79822,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, як відбувається поїздка зараз, у множині вживається схема 'How + are + підмет + V-ing?'."
   },
 {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Ev ve Tamir Aktivitesi (Present Continuous - Affirmative)",
     "tr": "Babam şu anda bahçede eski ahşap sandalyeyi tamir ediyor.",
@@ -79871,7 +79871,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що відбуваються зараз, в однині виражаються формою 'is + V-ing' ('is fixing')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
     "tr": "Genç kızlar şu anda oturma odasında televizyon izlemiyor.",
@@ -80165,7 +80165,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про причину дії, яка не відбувається сьогодні ('today'), у множині вживається схема 'Why + are + підмет + not + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
     "tr": "Şu anda bahçede eski kırmızı arabayı kim yıkıyor?",
@@ -80263,7 +80263,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Дії, що відбуваються сьогодні ('today'), в однині виражаються формою 'is + V-ing' ('is making')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Geçici Olumsuz Durum (Present Continuous - Negative)",
     "tr": "Komşularımız bu hafta soğuk denizde yüzmüyor.",
@@ -80459,7 +80459,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тимчасове місце проживання під час відпустки, у множині вживається схема 'Where + are + підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Ulaşım Yöntemi Sorgulama (Present Continuous - How Wh-)",
     "tr": "Ağabeyin şu anda tren istasyonuna nasıl gidiyor?",
@@ -80508,7 +80508,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, як відбувається поїздка зараз, в однині вживається схема 'How + is + підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Güncel Günlük Aktivite (Present Continuous - Affirmative)",
     "tr": "Büyükannem şu anda arkadaşına uzun bir mektup yazıyor.",
@@ -80606,7 +80606,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Заперечні дії, що відбуваються зараз, у множині виражаються схемою 'are not + V-ing' ('are not playing')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Güncel Temizlik Aktivitesi Sorusu (Present Continuous - Yes/No)",
     "tr": "Kuzenlerin şu anda bahçede yeni bisikletlerini mi temizliyor?",
@@ -80998,7 +80998,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Заперечні питання в Present Continuous для однини будуються за схемою 'Isn't + підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
     "tr": "Çocuklar şu anda masada ne yiyor?",
@@ -81145,7 +81145,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про причину дії, що триває зараз, у множині вживається схема 'Why + are + підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Özne Sorgulama (Present Continuous - Who Wh-)",
     "tr": "Tam şu anda küçük mutfak masasını kim temizliyor?",
@@ -81243,7 +81243,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, як відбувається поїздка цього ранку ('this morning'), у множині вживається схема 'How + are + підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Ev ve Müzik Aktivitesi (Present Continuous - Affirmative)",
     "tr": "Biz odamızda güzel müzik dinliyoruz.",
@@ -81684,7 +81684,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Щоб запитати, як відбувається поїздка цього ранку ('this morning'), в однині вживається схема 'How + is + підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Güncel Yazma Aktivitesi (Present Continuous - Affirmative)",
     "tr": "Ben şu anda masada arkadaşlarıma kartlar yazıyorum.",
@@ -81880,7 +81880,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Заперечні питання в Present Continuous для однини будуються за схемою 'Isn't + підмет + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
     "tr": "Annen şu anda mavi masada ne okuyor?",
@@ -83154,7 +83154,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання про місце в однині за схемою 'Where + does + підмет + know?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
     "tr": "Büyükannen neden şimdi büyük bir fincan istiyor?",
@@ -83252,7 +83252,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who needs...?'"
   },
 {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Yöntem ve Bilgi Sorgulama (Stative Verbs - How Wh-)",
     "tr": "Büyükannen o eski şarkıyı nasıl biliyor?",
@@ -83791,7 +83791,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення у множині через 'do not want'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - İhtiyaç Sorgulama (Stative Verbs - Yes/No)",
     "tr": "Büyükannenin sıcak bir battaniyeye ihtiyacı var mı?",
@@ -83938,7 +83938,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює питання 'як' в однині за схемою 'How + does + підмет + know?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Günlük İnanç Bildirme (Stative Verbs - Affirmative)",
     "tr": "Yeni komşularımız o komik köpek hikayesine inanıyor.",
@@ -84085,7 +84085,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання про причину у множині за схемою 'Why + do + підмет + need?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
     "tr": "Şu anda bahçede soğuk su kim istiyor?",
@@ -84134,7 +84134,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who wants...?'"
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Olumsuz İhtiyaç Bildirme (Stative Verbs - Negative)",
     "tr": "Genç çiftçilerin bugün daha fazla tohuma ihtiyacı yok.",
@@ -84330,7 +84330,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і утворює заперечні питання у множині за схемою 'Don't + підмет + want?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Günlük İnanç Bildirme (Stative Verbs - Affirmative)",
     "tr": "Büyükbabam ayılar hakkındaki o güzel hikayeye inanıyor.",
@@ -84477,7 +84477,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'know' є дієсловом стану, воно не вживається із '-ing' і утворює заперечення в однині через 'does not know'."
   },
 {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Güncel Mutfak Aktivitesi (Present Continuous - Affirmative)",
     "tr": "Annem tam şu anda taze ekmek pişiriyor.",
@@ -85163,7 +85163,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Заперечні питання у Present Simple про постійну роботу в однині будуються за схемою 'Doesn't + підмет + V1?'."
   },
   {
-    "level": "B1",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - İkamet Yeri Sorgulama (Present Simple - Where Wh-)",
     "tr": "Kuzenlerin bu şehirde nerede yaşıyor?",
@@ -85310,7 +85310,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З прикметниками 'do/does' не вживається; питання в однині будується за схемою 'Why + is + підмет + прикметник?'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Özne Sorgulama (Present Simple - Who Wh-)",
     "tr": "Her akşam evde lezzetli akşam yemeğini kim pişirir?",
@@ -85849,7 +85849,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "З прикметниками 'do/does' не вживається; питання про регулярний стан в однині будується за схемою 'Why + is + підмет + прикметник?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Rutin Olumsuz (Present Simple - Negative)",
     "tr": "Büyükbabam soğuk sabahlarda dondurma yemez.",
