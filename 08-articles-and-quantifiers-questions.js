@@ -1,6 +1,6 @@
 const AQ_QUESTION_BANK = [
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "ARTICLE",
     "category": "Articles - Okunuşa Göre a / an Seçimi (Phonetic Rule)",
     "tr": "Havaalanındaki bekleme salonunda bir saat bekledik.",
@@ -147,7 +147,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Коли йдеться про загальні вподобання, їжу, напої чи загальні поняття, артикль 'the' не вживається."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "ARTICLE",
     "category": "Articles - Belirli ve Bilinen Nesne (the)",
     "tr": "Tren istasyonundaki bilet gişesi nerede?",
@@ -196,7 +196,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Для конкретних місць, відомих мовцю та слухачеві (the ticket office, the train station), вживається 'the'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "ARTICLE",
     "category": "Articles - İlk Kez Bahsedilen Tekil Nesne (a / an)",
     "tr": "Yolculuktan önce çantama taze bir sandviç ve bir elma koydum.",
@@ -245,7 +245,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Для злічуваних іменників в однині, згаданих уперше, вживається 'a' перед приголосним звуком і 'an' перед голосним."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Sayılamayan İsimlerde How much",
     "tr": "Yolculuk için sırt çantanda ne kadar su var?",
@@ -294,7 +294,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Щоб запитати про кількість незлічуваних іменників (water, money, time), використовується конструкція 'How much'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Sayılabilen Çoğullarda How many",
     "tr": "Bu sabah feribotta kaç yolcu var?",
@@ -343,7 +343,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Коли запитуємо про кількість злічуваних предметів чи людей, вживається 'How many + іменник у множині'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Olumlu Cümlede some Kullanımı",
     "tr": "Marketten kahvaltı için biraz taze ekmek ve peynir aldık.",
@@ -392,7 +392,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях слово 'some' вживається як із незлічуваними іменниками (bread, cheese), так і зі злічуваними у множині."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Olumsuz Cümlede any Kullanımı",
     "tr": "Şu anda cüzdanımda hiç bozuk para yok.",
@@ -441,7 +441,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "У заперечних реченнях та звичайних питаннях для позначення повної відсутності вживається 'any'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Olumsuz Cümlede much Kullanımı",
     "tr": "Bugün ana yolda fazla trafik yok, o yüzden stadyuma erken varabiliriz.",
@@ -490,7 +490,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "З незлічуваними іменниками (traffic, money, time) у запереченнях та питаннях вживається 'much' та дієслово в однині ('isn't')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "TRICK",
     "category": "Uncountables & Few/Little - Sayılamayan İsim (advice)",
     "tr": "İstasyon görevlisi bize biletler hakkında faydalı tavsiyeler verdi.",
@@ -539,7 +539,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Слово 'advice' (порада) в англійській мові є незлічуваним: воно не вживається з 'a/an' чи закінченням '-s'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "TRICK",
     "category": "Uncountables & Few/Little - Sayılamayan İsim (luggage)",
     "tr": "Uçağa ne kadar bagaj alabiliriz?",
@@ -588,7 +588,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Слова 'luggage' та 'baggage' (багаж) є незлічуваними в англійській мові; запитуємо 'How much luggage' без '-s'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "TRICK",
     "category": "Uncountables & Few/Little - Sayılamayan İsim (information)",
     "tr": "Danışma masasında uçuş saatleri hakkında yararlı bilgiler bulduk.",
@@ -637,7 +637,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Слово 'information' завжди незлічуване в англійській мові; не вживається з 'a/an' або '-s'. Використовуйте 'some information'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "TRICK",
     "category": "Uncountables & Few/Little - a little Kullanımı",
     "tr": "Acele et! Feribot kalkmadan önce sadece biraz vaktimiz var.",
@@ -686,7 +686,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "З незлічуваними іменниками (time, water, money) для позначення невеликої кількості вживається 'a little'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "TRICK",
     "category": "Uncountables & Few/Little - a few Kullanımı",
     "tr": "Kafede oturmak için pencere kenarında birkaç boş masa var.",
@@ -3626,7 +3626,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "У звичайних питаннях із незлічуваними іменниками ('medicine') вживається 'any': 'any medicine'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "TRICK",
     "category": "Uncountables & Few/Little - a little + time",
     "tr": "Sinema salonunda film başlamadan önce biraz vaktimiz var.",
@@ -3822,7 +3822,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Щоб запитати про кількість злічуваних предметів, вживається 'How many + іменник у множині' ('How many train tickets')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Olumlu Cümlede a lot of / some Kullanımı",
     "tr": "Havaalanına gitmeden önce büyük bavula çok sayıda kıyafet koyduk.",
@@ -3920,7 +3920,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Слово 'homework' (домашнє завдання) в англійській мові є незлічуваним; не вживається з 'a' чи '-s'. Використовуйте 'a little homework'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "ARTICLE",
     "category": "Articles - İlk Bahis (a) vs. İkinci Bahis (the)",
     "tr": "Kuzenim yeni bir dairede kalıyor ve dairenin güzel bir bahçesi var.",
@@ -4165,7 +4165,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Зі злічуваними іменниками у множині ('letters', 'emails') для позначення невеликої кількості вживається 'a few'."
   },
   {
-    "level": "A2",
+    "level": "A1",
     "sentenceType": "ARTICLE",
     "category": "Articles - Ünlü Ses Öncesi an vs. Zaman İfadesi (the)",
     "tr": "Amcam sabahleyin bir sınava girdi.",
@@ -4214,7 +4214,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Перед злічуваними іменниками в однині, що починаються з голосного звуку, вживається 'an' ('an exam'), а у виразі 'in the morning' завжди ставиться 'the'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "ARTICLE",
     "category": "Articles - Genel Çoğullarda Zero Article vs. Belirli Mekan (the)",
     "tr": "Teyzem alışveriş merkezinde ayakkabı ve kıyafet satın alır.",
@@ -4459,7 +4459,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Перед іменниками в однині з голосним звуком вживається 'an' ('an idea'), перед відомим місцем — 'the' ('the restaurant'), а назви прийомів їжі пишуться без артикля ('lunch')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "ARTICLE",
     "category": "Articles - Soyut Kavramlarda Zero Article (health)",
     "tr": "Kasiyer sağlığı sever ve her gün marketten yiyecek satın alır.",
@@ -4606,7 +4606,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "У заперечних реченнях зі злічуваними іменниками у множині вживається 'any': 'any passports or tickets'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "TRICK",
     "category": "Uncountables & Few/Little - Sayılamayan İsim (money)",
     "tr": "Şehirde bir iş bulmadan önce biraz para biriktirdim.",
@@ -4753,7 +4753,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Коли йдеться про загальні вподобання, іменники у множині ('movies') та незлічувані ('music') вживаються без артикля, а конкретна кімната — з 'the' ('the living room')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Wh- Miktar Sorusu (How many + suitcases)",
     "tr": "Teyzen tatil için kaç tane bavul hazırladı?",
@@ -4900,7 +4900,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Слово 'time' (час) є незлічуваним; для позначення невеликої кількості часу вживається 'a little time'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "ARTICLE",
     "category": "Articles - Okunuşa Göre a / an (a hotel)",
     "tr": "Teyzem tatilde bir otelde kaldı ve bana bir mektup gönderdi.",
@@ -5047,7 +5047,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Оскільки слово 'money' (гроші) є незлічуваним, для запитання про кількість вживається 'How much money'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Olumsuz Cümlede any + Çoğul İsim",
     "tr": "Misafirler akşam yemeğinden sonra oturma odasında hiç oyun oynamadılar.",
@@ -5145,7 +5145,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Зі злічуваними іменниками у множині ('problems', 'tickets', 'gifts') для позначення невеликої кількості вживається 'a few'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "ARTICLE",
     "category": "Articles - Ünlü Ses Öncesi an vs. Belirli Oda (the)",
     "tr": "Komşum dün akşam banyoda bir sorun buldu ve bir fikir denedi.",
@@ -5243,7 +5243,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Коли йдеться про загальні вподобання, незлічувані іменники ('music', 'food') та загальні іменники у множині вживаються без артикля."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Wh- Miktar Sorusu (How many + movies)",
     "tr": "Kuzenin hafta sonu sinema salonunda kaç tane film izledi?",
@@ -5292,7 +5292,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Щоб запитати про кількість злічуваних предметів, вживається 'How many + іменник у множині' ('How many movies')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Olumsuz Cümlede any + Çoğul İsimler",
     "tr": "Garson restoranda akşam yemeğinden önce hiç mesaj veya e-posta göndermedi.",
@@ -5341,7 +5341,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "У заперечних реченнях зі злічуваними іменниками у множині вживається 'any': 'any messages or emails'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "TRICK",
     "category": "Uncountables & Few/Little - Sayılamayan İsim (rain)",
     "tr": "Bugün şehirde biraz yağmur var ve biz parkta yürüyoruz.",
@@ -5488,7 +5488,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Із загальними назвами їжі та напоїв ('coffee', 'bread') і прийомів їжі ('at breakfast') артиклі не вживаються."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Wh- Miktar Sorusu (How much + money)",
     "tr": "Komşun markette ne kadar para harcadı?",
@@ -5586,7 +5586,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "У заперечних реченнях зі злічуваними іменниками у множині вживається 'any': 'any tickets'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "TRICK",
     "category": "Uncountables & Few/Little - Sayılamayan İsim (snow)",
     "tr": "Dün bahçede biraz kar vardı ve çocuklar oturma odasında kaldılar.",
@@ -5635,7 +5635,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Слово 'snow' (сніг) є незлічуваним; для позначення невеликої кількості вживається 'a little snow' з дієсловом в однині."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "ARTICLE",
     "category": "Articles - Önceden Tanımlanmış Bilinen Nesne (the)",
     "tr": "Yolcu dün kütüphanede bıraktığı sırt çantasını buldu.",
@@ -6223,7 +6223,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Незлічувані іменники у загальному значенні ('noise', 'traffic') вживаються без артикля, а конкретне місце — з 'the' ('the running track')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Wh- Miktar Sorusu (How much + time)",
     "tr": "Polis memuru kaza yerinde ne kadar vakit geçirdi?",
@@ -6713,7 +6713,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Загальні поняття ('experience') та незлічувані іменники ('advice') вживаються без артикля, а злічувані в однині — з 'a' ('a job')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Wh- Miktar Sorusu (How many + rules)",
     "tr": "Müdür toplantı sırasında kaç tane kural açıkladı?",
@@ -7105,7 +7105,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Слово 'traffic' (трафік) є незлічуваним; для позначення невеликої кількості вживається 'a little traffic' з дієсловом в однині."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "ARTICLE",
     "category": "Articles - Önceden Tanımlanmış Bilinen Nesne (the)",
     "tr": "Meslektaşım kütüphanede tartıştığımız raporu sonunda bitirdi.",
@@ -7203,7 +7203,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "Загальні абстрактні поняття ('energy', 'time') вживаються без артикля, а конкретна подія та місце — з 'the' ('the big game', 'the stadium')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "QUANTIFIER",
     "category": "Quantifiers - Wh- Miktar Sorusu (How many + projects)",
     "tr": "Yönetici şirket için kaç tane yeni proje planladı?",
@@ -7301,7 +7301,7 @@ const AQ_QUESTION_BANK = [
     "expUA": "У заперечних реченнях зі злічуваними іменниками у множині вживається 'any': 'any mistakes or problems'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "TRICK",
     "category": "Uncountables & Few/Little - a few vs. few (Yetersizlik Anlamı)",
     "tr": "Yönetici endişelendi çünkü dün mağazada çok az müşteri vardı.",
