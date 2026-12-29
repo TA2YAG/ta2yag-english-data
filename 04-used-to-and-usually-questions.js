@@ -1,6 +1,6 @@
 const UTU_QUESTION_BANK = [
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Spor ve Okul (Used to + V1)",
     "tr": "Erkek kardeşim her cuma okulda basketbol oynardı.",
@@ -49,7 +49,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havaalanı (Usually + Present Simple)",
     "tr": "Yolcular havaalanı kapısında genellikle pasaportlarını gösterirler.",
@@ -98,7 +98,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Kafe ve İçecek (didn't use to)",
     "tr": "Üniversitede eskiden sade kahve içmezdim.",
@@ -147,7 +147,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Ulaşım (doesn't usually)",
     "tr": "O tren istasyonuna genellikle taksiye binmez.",
@@ -196,7 +196,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (he/she/it) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Tatil (Where did ... use to?)",
     "tr": "Ailen yaz tatillerini eskiden nerede geçirirdi?",
@@ -245,7 +245,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Seyahat (Why do ... usually?)",
     "tr": "Turistler nisan ayında o eski limanı neden genellikle ziyaret ederler?",
@@ -294,7 +294,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички з підметом у множині вживається схема 'Why + do + підмет + usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Yaşamı (There used to be)",
     "tr": "Ana Cadde üzerinde eskiden sakin bir fırın vardı.",
@@ -343,7 +343,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Spor ve Takım (Usually + Present Simple)",
     "tr": "Antrenörümüz tüm takım için genellikle taze su getirir.",
@@ -392,7 +392,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (Our coach) для теперішніх звичок після 'usually' до дієслова додається '-s' (brings)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Arkadaşlık (Did ... use to?)",
     "tr": "Arkadaşlarınla okula eskiden yürüyerek mi giderdin?",
@@ -441,7 +441,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Şehir İçi Ulaşım (How does ... usually?)",
     "tr": "Kız kardeşin şehir merkezine genellikle nasıl gider?",
@@ -490,7 +490,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички в однині вживається схема 'How + does + підмет в однині + usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Ulaşım (Used to + V1)",
     "tr": "Denize yakın yaşarken işe feribotla giderdik.",
@@ -539,7 +539,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (take)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havaalanı (Usually + Present Simple)",
     "tr": "Yolcular uçağa binmeden önce havaalanında genellikle kapı numaralarını kontrol eder.",
@@ -588,7 +588,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Spor (didn't use to)",
     "tr": "Eskiden koşmaktan keyif almazdım ama şimdi arkadaşlarımla antrenman yapıyorum.",
@@ -637,7 +637,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Kafe ve Sosyal Yaşam (Usually)",
     "tr": "Biz işten sonra genellikle köşedeki küçük kafede sıcak kahve içeriz.",
@@ -686,7 +686,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для теперішніх звичок прислівник 'usually' ставиться безпосередньо перед основним дієсловом."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Arkadaşlık (Where did ... use to?)",
     "tr": "Okuldan sonra arkadaşlarınla eskiden nerede buluşurdun?",
@@ -735,7 +735,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Tren Garı (Why do ... usually?)",
     "tr": "Onlar şehir merkezine gitmek için neden genellikle ekspres trene binerler?",
@@ -784,7 +784,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички вживається схема 'Why + do/does + підмет + usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir ve Mahalle (There used to be)",
     "tr": "Yeni taşınmadan önce bu sessiz sokakta küçük bir kitapçı vardı.",
@@ -833,7 +833,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що щось існувало в минулому, але зараз цього немає, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Spor ve Sağlık (Usually)",
     "tr": "Takımımız önemli maçlardan önce genellikle sahada ısınma hareketleri yapar.",
@@ -882,7 +882,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (Our team = it) для теперішніх звичок після 'usually' до дієслова додається '-s' (warms up)."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Özlem ve Eski Günler (Used to + V1)",
     "tr": "Üniversitedeyken hafta sonları eski dostlarımızla uzun yürüyüşler yapardık.",
@@ -931,7 +931,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для повторюваних звичок у певний період минулого вживається 'used to + початкове дієслово (go)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Market (don't usually)",
     "tr": "Kalabalık olduğu için cumartesi öğleden sonraları süpermarkette genellikle alışveriş yapmam.",
@@ -980,7 +980,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для заперечення теперішніх звичок вживається конструкція 'don't / doesn't + usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Soru - Ulaşım (Did ... use to?)",
     "tr": "Büyük şehre taşınmadan önce otobüsle mi işe giderdin?",
@@ -1029,7 +1029,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Yol Sorma (How do ... usually?)",
     "tr": "Turistler merkez istasyondan havaalanına genellikle nasıl giderler?",
@@ -1078,7 +1078,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички вживається конструкція 'How + do/does + підмет + usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Dış Görünüş / Kişisel Özellik (Used to have)",
     "tr": "Kız kardeşim yüzme takımına katılmadan önce çok uzun saçlara sahipti.",
@@ -1127,7 +1127,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для минулих станів або зовнішності, які змінилися, вживається 'used to + початкове дієслово (have)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Restoran ve Yemek (Usually)",
     "tr": "Şefimiz yerel pazardan taze sebzeler seçtikten sonra genellikle özel bir çorba hazırlar.",
@@ -1176,7 +1176,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (Our chef) для теперішніх звичок після 'usually' до дієслова додається '-s' (prepares)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Seyahat (Which ... did ... use to?)",
     "tr": "Yurt dışına seyahat ederken eskiden hangi havayolunu tercih ederdin?",
@@ -1225,7 +1225,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про минулі вподобання та звички вживається конструкція 'Which + іменник + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Ulaşım ve Taksi (Usually)",
     "tr": "Yağmurlu günlerde yolcular tren garından otele gitmek için genellikle taksiye binerler.",
@@ -1274,7 +1274,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для повторюваних дій у теперішньому часі використовується 'usually + Present Simple'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Mahalle ve Yaşam (Used to + V1)",
     "tr": "Ailemiz üç yıl önce bu mahallede yaşardı.",
@@ -1323,7 +1323,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для минулих ситуацій проживання, які змінилися, вживається 'used to + початкове дієслово (live)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Kütüphane ve Ders (Usually + Present Simple)",
     "tr": "Öğrenciler sınavlardan önce kütüphanede genellikle sessizce ders çalışırlar.",
@@ -1372,7 +1372,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок навчання у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yüzme ve Spor (didn't use to)",
     "tr": "Kızım eskiden havuzda tek başına yüzmezdi.",
@@ -1421,7 +1421,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Akşam Yemeği (don't usually)",
     "tr": "Komşularımız hafta içi akşamları dışarıda genellikle akşam yemeği yemezler.",
@@ -1470,7 +1470,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині для заперечення теперішніх звичок вживається 'don't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Öğle Yemeği (What did ... use to?)",
     "tr": "İşte öğle yemeğinde eskiden ne yerdin?",
@@ -1519,7 +1519,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Feribot Saati (What time does ... usually?)",
     "tr": "Sabah feribotu limandan genellikle saat kaçta kalkar?",
@@ -1568,7 +1568,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярний розклад в однині вживається схема 'What time + does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum / Sahiplik - Bisiklet (Used to own)",
     "tr": "Babam eskiden eski kırmızı bir bisiklete sahipti.",
@@ -1617,7 +1617,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб розповісти про речі, якими володіли в минулому, вживається 'used to + початкове дієслово (own)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Otel (Does ... usually?)",
     "tr": "Otel resepsiyonu konuklara genellikle ücretsiz şehir haritaları verir mi?",
@@ -1666,7 +1666,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні послуги в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Mektup (Did ... use to?)",
     "tr": "Yurt dışındaki kuzenine eskiden mektup yazar mıydın?",
@@ -1715,7 +1715,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Müzik ve Ev (Usually + Present Simple)",
     "tr": "Arkadaşım odasında genellikle klasik müzik dinler.",
@@ -1764,7 +1764,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (My friend) для теперішніх звичок після 'usually' до дієслова додається '-s' (listens)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Ev ve Gazete (Used to + V1)",
     "tr": "Amcam her pazar balkonda gazete okurdu.",
@@ -1813,7 +1813,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (read)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Hastane ve Kıyafet (Usually + Present Simple)",
     "tr": "Bu hastanedeki hemşireler genellikle temiz mavi üniformalar giyerler.",
@@ -1862,7 +1862,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - İletişim (didn't use to)",
     "tr": "Büyükannem ve büyükbabam eskiden evden e-posta göndermezlerdi.",
@@ -1911,7 +1911,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Mevsim ve Yiyecek (don't usually)",
     "tr": "Küçük çocuklar kışın genellikle soğuk dondurma satın almazlar.",
@@ -1960,7 +1960,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині для заперечення теперішніх звичок вживається 'don't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Bahçe (Where did ... use to?)",
     "tr": "Halan renkli bahar çiçeklerini eskiden nereye dikerdi?",
@@ -2009,7 +2009,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Süpermarket (How do ... usually?)",
     "tr": "Süpermarket kasiyerleri ağır cam şişeleri genellikle nasıl paketlerler?",
@@ -2058,7 +2058,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Ev ve Günlük Yaşam (used to live)",
     "tr": "Mark eskiden gölün kenarında mavi bir evde yaşardı.",
@@ -2107,7 +2107,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати, де хтось жив у минулому, вживається 'used to + початкове дієслово (live)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Fırın (Does ... usually?)",
     "tr": "Yerel fırıncı şafak vaktinde genellikle taze ekmek pişirir mi?",
@@ -2156,7 +2156,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Müzik (Did ... use to?)",
     "tr": "Emma her öğleden sonra eskiden gitar çalışır mıydı?",
@@ -2205,7 +2205,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Tren Tarifesi (What time does ... usually?)",
     "tr": "Akşam treni terminale genellikle saat kaçta ulaşır?",
@@ -2254,7 +2254,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярний час прибуття в однині вживається схема 'What time + does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Mutfak ve Aile (Used to + V1)",
     "tr": "Büyükannem mutfakta eskiden sebze çorbası pişirirdi.",
@@ -2303,7 +2303,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (cook)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havacılık ve İş (Usually + Present Simple)",
     "tr": "Havayolu pilotları uçuşlardan önce genellikle hava durumu raporunu kontrol ederler.",
@@ -2352,7 +2352,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Metro ve Ulaşım (didn't use to)",
     "tr": "David eskiden işe metroyla gitmezdi.",
@@ -2450,7 +2450,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (he) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Ev ve Eşya (Where did ... use to?)",
     "tr": "Anne baban yedek anahtarları eskiden nerede tutardı?",
@@ -2499,7 +2499,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Ofis Temizliği (How often do ... usually?)",
     "tr": "Temizlik görevlileri ofis pencerelerini genellikle ne sıklıkla yıkarlar?",
@@ -2548,7 +2548,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про частоту теперішніх звичок з підметом у множині вживається схема 'How often + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Kasaba ve Yapı (There used to be)",
     "tr": "Burada eskiden dar ahşap bir köprü vardı.",
@@ -2597,7 +2597,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Trafik (Do ... usually?)",
     "tr": "Otobüs şoförleri bu işlek yaya geçidinde genellikle durur mu?",
@@ -2646,7 +2646,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні звички водіїв у множині вживається конструкція 'Do + підмет у множині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Seyahat (Did ... use to?)",
     "tr": "Oliver seyahatlerinden eskiden kartpostal biriktirir miydi?",
@@ -2695,7 +2695,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Posta ve Teslimat (Usually + Present Simple)",
     "tr": "Postacı ağır paketleri genellikle öğle vakti civarında teslim eder.",
@@ -2744,7 +2744,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (The mailman) для теперішніх звичок після 'usually' до дієслова додається '-s' (delivers)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Sanat ve Okul (Used to + V1)",
     "tr": "Kuzenim okuldan sonra eskiden renkli resimler yapardı.",
@@ -2793,7 +2793,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (paint)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Otel ve Konaklama (Usually + Present Simple)",
     "tr": "Otel misafirleri oda anahtarlarını genellikle resepsiyona bırakırlar.",
@@ -2842,7 +2842,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Restoran (didn't use to)",
     "tr": "Lucas restoranlarda eskiden acılı yiyecekler yemezdi.",
@@ -2891,7 +2891,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kütüphane (doesn't usually)",
     "tr": "Şehir kütüphanesi resmi tatillerde genellikle açılmaz.",
@@ -2989,7 +2989,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Havaalanı ve Bagaj (Where do ... usually?)",
     "tr": "Havayolu yolcuları ağır valizlerini genellikle nereden teslim alırlar?",
@@ -3038,7 +3038,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички з підметом у множині вживається схема 'Where + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Meydan ve Şehir (There used to be)",
     "tr": "Bu meydanda eskiden büyük bir çeşme vardı.",
@@ -3087,7 +3087,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Pazar ve Meyve (Does ... usually?)",
     "tr": "Erkek kardeşin pazardan genellikle taze meyve satın alır mı?",
@@ -3136,7 +3136,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні покупки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Tren Yolculuğu (Did ... use to?)",
     "tr": "Ailen her yaz eskiden trenle seyahat eder miydi?",
@@ -3185,7 +3185,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Spor ve Sağlıklı Yaşam (Usually + Present Simple)",
     "tr": "Genç sporcular sabah antrenmanı sırasında genellikle bol su içerler.",
@@ -3234,7 +3234,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young athletes) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('drink')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Park ve Doğa (Used to + V1)",
     "tr": "Sophia şehir parkında eskiden beyaz güvercinleri beslerdi.",
@@ -3283,7 +3283,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (feed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Mağaza ve Alışveriş (Usually + Present Simple)",
     "tr": "Mağaza görevlileri ödeme kasasında barkodları genellikle hızlıca okuturlar.",
@@ -3332,7 +3332,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Hava Durumu ve Eşya (didn't use to)",
     "tr": "Noah yağmurlu günlerde eskiden şemsiye taşımazdı.",
@@ -3381,7 +3381,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Evcil Hayvan (doesn't usually)",
     "tr": "Köpeğimiz güler yüzlü teslimat şoförlerine genellikle yüksek sesle havlamaz.",
@@ -3430,7 +3430,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Müzik ve Koro (What ... did ... use to?)",
     "tr": "Mia koroda eskiden hangi şarkıları söylerdi?",
@@ -3479,7 +3479,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Eczane ve İş (When do ... usually?)",
     "tr": "Eczane çalışanları ilaç raflarını genellikle ne zaman yeniden doldururlar?",
@@ -3528,7 +3528,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про час теперішніх звичок з підметом у множині вживається схема 'When + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Merkezi (There used to be)",
     "tr": "Şehir merkezinde eskiden yüksek bir saat kulesi vardı.",
@@ -3577,7 +3577,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Bahçe Bakımı (Does ... usually?)",
     "tr": "Bahçıvan bu yeşil bitkileri gün batımında genellikle sular mı?",
@@ -3626,7 +3626,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні щоденні справи в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Sahil ve Oyun (Did ... use to?)",
     "tr": "Liam okyanus kıyısında eskiden büyük kumdan kaleler yapar mıydı?",
@@ -3675,7 +3675,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Stadyum ve Güvenlik (Usually + Present Simple)",
     "tr": "Güvenlik görevlileri ana stadyum kapılarını gece yarısı genellikle kilitlerler.",
@@ -3724,7 +3724,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Security guards) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('lock')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Kütüphane ve Okuma (Used to + V1)",
     "tr": "Kız kardeşim eskiden her cumartesi halk kütüphanesinden kitap ödünç alırdı.",
@@ -3773,7 +3773,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (borrow)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Sağlık ve Diş Bakımı (Usually + Present Simple)",
     "tr": "Diş hekimleri hastalarına genellikle günde iki kez dişlerini fırçalamalarını tavsiye eder.",
@@ -3822,7 +3822,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок і порад у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Beslenme ve Okul (didn't use to)",
     "tr": "Henry lisedeyken eskiden çok fazla şekerli içecek içmezdi.",
@@ -3871,7 +3871,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Plaj ve Eşya (doesn't usually)",
     "tr": "Clara hafta sonları güneşli plajda genellikle güneş gözlüğü takmayı unutmaz.",
@@ -3920,7 +3920,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (he/she/it) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Spor Salonu (Which ... did ... use to?)",
     "tr": "Eski mahallende eskiden hangi spor salonuna giderdin?",
@@ -3969,7 +3969,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Which + іменник + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Postane ve İş (Where do ... usually?)",
     "tr": "Postane memurları bu şubede uluslararası mektupları genellikle nerede tartarlar?",
@@ -4018,7 +4018,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички з підметом у множині вживається схема 'Where + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Göl ve Köy Yaşamı (There used to be)",
     "tr": "Bu gölün yakınında eskiden sessiz bir balıkçı köyü vardı.",
@@ -4067,7 +4067,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Mevsim ve Giyim (Does ... usually?)",
     "tr": "Maya sonbaharda yağmurlu günlerde genellikle kalın deri çizmeler giyer mi?",
@@ -4116,7 +4116,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні сезонні звички в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Meyve Bahçesi (Did ... use to?)",
     "tr": "Leo geçen yıl meyve bahçesinde eskiden kırmızı elmalar toplar mıydı?",
@@ -4165,7 +4165,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Çiftçi Pazarı ve Satış (Usually + Present Simple)",
     "tr": "Yerel çiftçiler cumartesi sabahları taze sebzeleri genellikle bu pazarda satarlar.",
@@ -4214,7 +4214,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Local farmers) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('sell')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Sanat ve Çizim (Used to + V1)",
     "tr": "Ağabeyim eskiden defterine komik karikatürler çizerdi.",
@@ -4263,7 +4263,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (draw)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Okul ve Ders (Usually + Present Simple)",
     "tr": "Öğretmenler sabah zilinden önce genellikle ev ödevlerini kontrol ederler.",
@@ -4312,7 +4312,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних шкільних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Çocukluk ve Beslenme (didn't use to)",
     "tr": "Daniel çocukluğu boyunca eskiden yeşil sebzeler yemezdi.",
@@ -4361,7 +4361,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Evcil Hayvan ve Ev (doesn't usually)",
     "tr": "Kedimiz oturma odasındaki kanepede genellikle uyumaz.",
@@ -4459,7 +4459,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Müze ve Ziyaret (What time do ... usually?)",
     "tr": "Müze ziyaretçileri pazar sabahları genellikle saat kaçta gelirler?",
@@ -4508,7 +4508,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Nehir ve Eğlence (There used to be)",
     "tr": "Nehrin yakınında eskiden şirin bir sinema salonu vardı.",
@@ -4557,7 +4557,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müzik Dersi (Does ... usually?)",
     "tr": "Müzik öğretmeni sınıfa genellikle fazladan nota kağıtları getirir mi?",
@@ -4606,7 +4606,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні шкільні звички в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Aile ve Hikaye (Did ... use to?)",
     "tr": "Büyükbaban geceleri eskiden komik hikayeler anlatır mıydı?",
@@ -4655,7 +4655,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Kurtarma ve Meslek (Usually + Present Simple)",
     "tr": "İtfaiyeciler kurtarma çağrıları sırasında genellikle ağır sarı kasklar takarlar.",
@@ -4704,7 +4704,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Firefighters) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('wear')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Deniz ve Ulaşım (Used to + V1)",
     "tr": "Amcam her yaz sabahı limandan yelkenliyle denize açılırdı.",
@@ -4753,7 +4753,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (sail)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Tiyatro ve Eğlence (Usually + Present Simple)",
     "tr": "Oyuncular sahneye çıkmadan önce genellikle repliklerini sessizce tekrar ederler.",
@@ -4802,7 +4802,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Bisiklet ve Ulaşım (didn't use to)",
     "tr": "Hannah şehir sokaklarında eskiden bisiklete binmezdi.",
@@ -4851,7 +4851,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Teknoloji ve Gece (doesn't usually)",
     "tr": "Yatak odamızdaki küçük radyo gece yarısından sonra genellikle çalışmaz.",
@@ -4900,7 +4900,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Posta ve Haberleşme (Where did ... use to?)",
     "tr": "Yurt dışındayken mektupları eskiden hangi posta kutusuna atardın?",
@@ -4949,7 +4949,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Which + іменник + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Gemi ve Liman (What time do ... usually?)",
     "tr": "Yük gemileri sabahları ticari rıhtıma genellikle saat kaçta yanaşırlar?",
@@ -4998,7 +4998,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній розклад з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Köy ve İbadethane (There used to be)",
     "tr": "Bu yeşil tepenin üzerinde eskiden taş bir yel değirmeni vardı.",
@@ -5047,7 +5047,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Aile ve Günlük Yaşam (Does ... usually?)",
     "tr": "Mia işten sonra annesini genellikle arar mı?",
@@ -5096,7 +5096,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні звички в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Kamp ve Doğa (Did ... use to?)",
     "tr": "Ailen yazları orman kampında eskiden ateş yakar mıydı?",
@@ -5145,7 +5145,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Restoran ve Servis (Usually + Present Simple)",
     "tr": "Garsonlar yoğun akşam yemeklerinde masalara genellikle sıcak ekmek sepetleri servis ederler.",
@@ -5194,7 +5194,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Waiters) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('serve')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Okul ve İkram (Used to + V1)",
     "tr": "Olivia sınıf arkadaşları için eskiden limonlu kurabiyeler pişirirdi.",
@@ -5243,7 +5243,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (bake)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Turizm ve Gezi (Usually + Present Simple)",
     "tr": "Tur rehberleri yürüyüş turları sırasında genellikle küçük bayraklar taşırlar.",
@@ -5292,7 +5292,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Çocukluk ve Giyim (didn't use to)",
     "tr": "Ethan ilkokulda eskiden gözlük takmazdı.",
@@ -5341,7 +5341,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Eczane ve Satış (doesn't usually)",
     "tr": "Köşedeki eczane genellikle taze bebek maması satmaz.",
@@ -5390,7 +5390,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Ziyaret ve Şehir (Who did ... use to?)",
     "tr": "Erkek kardeşin Boston'da eskiden kimi ziyaret ederdi?",
@@ -5439,7 +5439,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Tenis ve Spor (Where do ... usually?)",
     "tr": "Tenis oyuncuları yedek toplarını genellikle nerede tutarlar?",
@@ -5488,7 +5488,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички з підметом у множині вживається схема 'Where + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Merkezi ve Bina (There used to be)",
     "tr": "Şehir merkezinde eskiden eski bir postane vardı.",
@@ -5537,7 +5537,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась будівля існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Hastane ve Bakım (Does ... usually?)",
     "tr": "Gece hemşiresi hastaları saat başı genellikle kontrol eder mi?",
@@ -5586,7 +5586,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Müzik Dersi (Did ... use to?)",
     "tr": "Ava çarşamba günleri eskiden piyano dersi alır mıydı?",
@@ -5635,7 +5635,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Bahçe ve Ev (Usually + Present Simple)",
     "tr": "Komşumuz alacakaranlıkta ön çimlerini genellikle sular.",
@@ -5684,7 +5684,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (Our neighbor) для теперішніх звичок після 'usually' до дієслова додається '-s' (waters)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Hobiler ve Fotoğraf (Used to + V1)",
     "tr": "Kız kardeşim gün batımında eskiden eski kamerasıyla kuşların fotoğrafını çekerdi.",
@@ -5733,7 +5733,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (photograph)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Güvenlik (Usually + Present Simple)",
     "tr": "Feribot mürettebatı kalkıştan önce genellikle tüm can yeleklerini kontrol eder.",
@@ -5782,7 +5782,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних перевірок безпеки у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Ev ve İçecek (didn't use to)",
     "tr": "Daniel akşam yemeğinden sonra eskiden bitki çayı içmezdi.",
@@ -5831,7 +5831,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Banka ve Çalışma Saatleri (doesn't usually)",
     "tr": "Merkez banka şubesi cumartesi günleri genellikle açılmaz.",
@@ -5880,7 +5880,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Doğa ve Yürüyüş (Where did ... use to?)",
     "tr": "Hafta sonları arkadaşlarınla eskiden nerede yürüyüş yapardın?",
@@ -5929,7 +5929,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Teknoloji ve İş (How do ... usually?)",
     "tr": "Ofis çalışanları aylık raporları yöneticilerine genellikle nasıl gönderirler?",
@@ -5978,7 +5978,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Okul Çevresi (There used to be)",
     "tr": "Okulumuzun karşısında eskiden küçük bir kırtasiye dükkanı vardı.",
@@ -6027,7 +6027,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Havalimanı ve Kontrol (Does ... usually?)",
     "tr": "Gümrük memuru yolcu çantalarını genellikle el tarayıcısıyla mı kontrol eder?",
@@ -6076,7 +6076,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Tatil ve Karavan (Did ... use to?)",
     "tr": "Amcan tatillerde eskiden beyaz bir karavan sürer miydi?",
@@ -6125,7 +6125,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Spor ve Tenis (Usually + Present Simple)",
     "tr": "Top toplayıcı çocuklar tenis kortundaki sarı topları genellikle hızlıca toplarlar.",
@@ -6174,7 +6174,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Ball kids) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('gather')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Aile ve El İşi (Used to + V1)",
     "tr": "Halam kışın eskiden sıcak tutan kazaklar örerdi.",
@@ -6223,7 +6223,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (knit)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Tren ve Yolculuk (Usually + Present Simple)",
     "tr": "Tren kondüktörleri kapıların yakınında genellikle yolcu biletlerini kontrol ederler.",
@@ -6272,7 +6272,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Bisiklet ve Güvenlik (didn't use to)",
     "tr": "Noah bisikletinde eskiden kask takmazdı.",
@@ -6321,7 +6321,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Fırın ve Tatlı (doesn't usually)",
     "tr": "Fırınımız pazartesi günleri genellikle çikolatalı kek satmaz.",
@@ -6370,7 +6370,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Tatil (Where did ... use to?)",
     "tr": "Kuzenlerin yaz boyunca eskiden nerede kalırdı?",
@@ -6419,7 +6419,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Müze Saatleri (What time do ... usually?)",
     "tr": "Hafta içi müze kapıları genellikle saat kaçta açılır?",
@@ -6468,7 +6468,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній графік роботи з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - İstasyon ve Kitapçı (There used to be)",
     "tr": "İstasyonun yakınında eskiden sessiz bir kitapçı vardı.",
@@ -6517,7 +6517,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Mahalle ve Evcil Hayvan (Does ... usually?)",
     "tr": "Komşun akşam yemeğinden sonra genellikle köpeğini gezdirir mi?",
@@ -6566,7 +6566,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні щоденні справи в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Spor ve Yüzme (Did ... use to?)",
     "tr": "Kız kardeşin eskiden şehir havuzunda yüzer miydi?",
@@ -6615,7 +6615,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Koşu ve Hazırlık (Usually + Present Simple)",
     "tr": "Genç koşucular sabah yarışlarından önce genellikle bacaklarını esnetirler.",
@@ -6664,7 +6664,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young runners) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('stretch')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Ev Düzeni (Used to + V1)",
     "tr": "Emily her cumartesi sabahı yatak odasını temizlerdi.",
@@ -6713,7 +6713,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (clean)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Ulaşım ve Güvenlik (Usually + Present Simple)",
     "tr": "Otobüs şoförleri her dönüşten önce genellikle aynaları kontrol ederler.",
@@ -6762,7 +6762,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Tercih (didn't use to)",
     "tr": "Liam eskiden baharatlı domates çorbasını sevmezdi.",
@@ -6811,7 +6811,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Mevsim ve Bahçe (doesn't usually)",
     "tr": "Komşumuz kışın bahçeyi genellikle sulamaz.",
@@ -6860,7 +6860,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (he/she) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Okul ve Arkadaşlık (Who did ... use to?)",
     "tr": "Sara eskiden okula kiminle yürürdü?",
@@ -6909,7 +6909,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Питання з 'Who' та 'used to' утворюються за формулою 'Who + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Okul Programı (What time do ... usually?)",
     "tr": "Öğrenciler ana binaya genellikle saat kaçta girerler?",
@@ -6958,7 +6958,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній графік з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Sağlık (There used to be)",
     "tr": "Buranın yakınında eskiden küçük bir eczane vardı.",
@@ -7007,7 +7007,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Kahvaltı ve İçecek (Does ... usually?)",
     "tr": "Kız kardeşin kahvaltıda genellikle yeşil çay içer mi?",
@@ -7056,7 +7056,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні звички в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - El Becerisi ve Tamir (Did ... use to?)",
     "tr": "Büyükbaban eskiden eski ahşap sandalyeleri tamir eder miydi?",
@@ -7105,7 +7105,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Otel ve Kahvaltı (Usually + Present Simple)",
     "tr": "Otel misafirleri kahvaltıyı genellikle güneşli avluda yerler.",
@@ -7154,7 +7154,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Hotel guests) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('eat')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Sanat ve Hobi (Used to + V1)",
     "tr": "Kız kardeşim eskiden her pazar öğleden sonra suluboya resimler yapardı.",
@@ -7203,7 +7203,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (paint)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Sinema ve Görev (Usually + Present Simple)",
     "tr": "Sinema görevlileri filmden önce girişte genellikle biletleri kontrol ederler.",
@@ -7252,7 +7252,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Ev (didn't use to)",
     "tr": "Oliver üniversite yıllarında eskiden dizüstü bilgisayar kullanmazdı.",
@@ -7301,7 +7301,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kahvaltı ve Yiyecek (doesn't usually)",
     "tr": "Erkek kardeşim hafta içi günlerde genellikle şekerli gevrek yemez.",
@@ -7399,7 +7399,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Kütüphane ve Çalışma (What time do ... usually?)",
     "tr": "Üniversite öğrencileri akşamları kütüphaneden genellikle saat kaçta ayrılırlar?",
@@ -7448,7 +7448,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час виходу з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Park ve Oyun Alanı (There used to be)",
     "tr": "Kuzey parkında eskiden küçük bir oyun alanı vardı.",
@@ -7497,7 +7497,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Kahve Dükkanı (Does ... usually?)",
     "tr": "Kafe sahibi sabahları dükkanı genellikle yedide mi açar?",
@@ -7546,7 +7546,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярний графік роботи в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Spor ve Kaykay (Did ... use to?)",
     "tr": "Leo eskiden yazın parkta kaykay kayar mıydı?",
@@ -7595,7 +7595,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Restoran ve Menü (Usually + Present Simple)",
     "tr": "Şefler öğle servisinden önce genellikle taze balık çorbası hazırlarlar.",
@@ -7644,7 +7644,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Chefs) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('prepare')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Mutfak ve Aile (Used to + V1)",
     "tr": "Ablam pazar sabahları eskiden elmalı turta pişirirdi.",
@@ -7693,7 +7693,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (bake)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havalimanı ve Kontrol (Usually + Present Simple)",
     "tr": "Havalimanı güvenlik görevlileri kalkış kapısının yakınında genellikle biniş kartlarını kontrol ederler.",
@@ -7742,7 +7742,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Kış ve Giyim (didn't use to)",
     "tr": "Lucas soğuk kış yürüyüşlerinde eskiden sıcak tutan eldivenler takmazdı.",
@@ -7791,7 +7791,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Postane ve Çalışma Saatleri (doesn't usually)",
     "tr": "Yerel postanemiz yağmurlu cumartesi öğleden sonraları genellikle açılmaz.",
@@ -7840,7 +7840,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Okul ve Spor (Where did ... use to?)",
     "tr": "Sınıf arkadaşların öğleden sonraki derslerden sonra eskiden nerede futbol oynardı?",
@@ -7889,7 +7889,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Deniz Ulaşımı (What time does ... usually?)",
     "tr": "Sabah feribotu ada limanına genellikle saat kaçta ulaşır?",
@@ -7938,7 +7938,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярний час прибуття в однині вживається схема 'What time + does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Park ve Dinlenme (There used to be)",
     "tr": "Şu ağacın altında eskiden sessiz ahşap bir bank vardı.",
@@ -7987,7 +7987,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась річ чи місце існували в минулому, але зараз їх немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Ev ve Bitki Bakımı (Does ... usually?)",
     "tr": "Komşun akşamları balkon bitkilerini genellikle sular mı?",
@@ -8036,7 +8036,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні щоденні справи в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Sahil ve Koleksiyon (Did ... use to?)",
     "tr": "Emma kumsalda eskiden renkli deniz kabukları toplar mıydı?",
@@ -8085,7 +8085,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Yüzme ve Antrenman (Usually + Present Simple)",
     "tr": "Genç yüzücüler her gün kapalı havuzda genellikle kulaç çalışması yaparlar.",
@@ -8134,7 +8134,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young swimmers) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('practice')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Koleksiyon ve Pazar (Used to + V1)",
     "tr": "Clara eski pazarlardan eskiden gümüş paralar toplardı.",
@@ -8183,7 +8183,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (collect)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Ulaşım ve Bakım (Usually + Present Simple)",
     "tr": "Otobüs tamircileri geceleri genellikle lastik basıncını kontrol ederler.",
@@ -8232,7 +8232,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Tercih (didn't use to)",
     "tr": "Arthur öğle yemeğinde eskiden baharatlı erişte yemezdi.",
@@ -8281,7 +8281,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Dükkan ve Çalışma Saatleri (doesn't usually)",
     "tr": "Köşedeki çiçekçimiz yağmurlu pazar günleri genellikle açılmaz.",
@@ -8330,7 +8330,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Balıkçılık ve Eşya (Where did ... use to?)",
     "tr": "Julian olta kamışlarını eskiden nerede tutardı?",
@@ -8379,7 +8379,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Denizcilik ve Vardiya (What time do ... usually?)",
     "tr": "Feribot kaptanları sabah vardiyalarına genellikle saat kaçta başlarlar?",
@@ -8428,7 +8428,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час змін з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Ada ve Deniz Feneri (There used to be)",
     "tr": "Bu adada eskiden küçücük bir deniz feneri vardı.",
@@ -8477,7 +8477,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Güvenlik (Does ... usually?)",
     "tr": "Gece bekçisi müze kapısını genellikle kilitler mi?",
@@ -8526,7 +8526,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - El İşi ve Kış (Did ... use to?)",
     "tr": "Nora kışın eskiden yün atkılar örer miydi?",
@@ -8575,7 +8575,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Fırın ve Sabah Rutini (Usually + Present Simple)",
     "tr": "Yerel fırıncılar sabah erken saatlerde genellikle sıcak kruvasan satarlar.",
@@ -8624,7 +8624,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Local bakers) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('sell')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Tamir ve Garaj (Used to + V1)",
     "tr": "Büyükbabam garajında eskiden eski radyoları tamir ederdi.",
@@ -8673,7 +8673,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (repair)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Kütüphane ve Düzen (Usually + Present Simple)",
     "tr": "Kütüphaneciler iade edilen kitapları genellikle ön arabaya koyarlar.",
@@ -8722,7 +8722,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Kahvaltı ve Tercih (didn't use to)",
     "tr": "Oliver kahvaltıda eskiden tatlı reçel yemezdi.",
@@ -8771,7 +8771,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Sinema ve Gösterim (doesn't usually)",
     "tr": "Yerel sinemamız salı geceleri genellikle çizgi film göstermez.",
@@ -8820,7 +8820,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Ulaşım (Why did ... use to?)",
     "tr": "Leo eskiden neden erken otobüse binerdi?",
@@ -8869,7 +8869,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Okul Otobüsü ve Ulaşım (What time do ... usually?)",
     "tr": "Okul otobüsleri merkez meydandan genellikle saat kaçta ayrılır?",
@@ -8918,7 +8918,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час відправлення з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Fırın (There used to be)",
     "tr": "Caddenin karşısında eskiden sessiz bir fırın vardı.",
@@ -8967,7 +8967,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Park ve Görev (Does ... usually?)",
     "tr": "Park görevlisi güney kapısını genellikle erken mi kapatır?",
@@ -9016,7 +9016,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Müzik ve Çalışma (Did ... use to?)",
     "tr": "Maya her akşam eskiden keman çalışır mıydı?",
@@ -9065,7 +9065,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Tren İstasyonu ve İçecek (Usually + Present Simple)",
     "tr": "Tren yolcuları ana peronun yakınında genellikle sıcak kahve satın alırlar.",
@@ -9114,7 +9114,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Train passengers) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('buy')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Müzik ve Okul (Used to + V1)",
     "tr": "Küçük kuzenim eskiden okul konserlerinde flüt çalardı.",
@@ -9163,7 +9163,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Otel ve Misafirperverlik (Usually + Present Simple)",
     "tr": "Otel resepsiyonistleri gelen misafirleri genellikle sıcak bir gülümsemeyle karşılarlar.",
@@ -9212,7 +9212,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Kahvaltı ve Ev (didn't use to)",
     "tr": "Liam evde kahvaltıda eskiden yulaf ezmesi yemezdi.",
@@ -9261,7 +9261,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Müze ve Çalışma Saatleri (doesn't usually)",
     "tr": "Liman müzesi yağmurlu pazartesi sabahları genellikle açılmaz.",
@@ -9310,7 +9310,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Tatil ve Aile (Where did ... use to?)",
     "tr": "Ailen yazın eskiden nereye giderdi?",
@@ -9359,7 +9359,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Deniz Ulaşımı (What time do ... usually?)",
     "tr": "Şehir feribotları ana iskeleden genellikle saat kaçta kalkar?",
@@ -9408,7 +9408,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час відправлення з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Pazar ve Meydan (There used to be)",
     "tr": "Pazarın yakınında eskiden taş bir çeşme vardı.",
@@ -9457,7 +9457,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Eczane ve Görev (Does ... usually?)",
     "tr": "Gece eczacısı reçeteleri genellikle çok dikkatli kontrol eder mi?",
@@ -9506,7 +9506,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Yazma ve Günlük (Did ... use to?)",
     "tr": "Clara günlüğüne eskiden kısa hikayeler yazar mıydı?",
@@ -9555,7 +9555,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Yüzme ve Hazırlık (Usually + Present Simple)",
     "tr": "Genç yüzücüler sabah havuz antrenmanından önce genellikle omuzlarını esnetirler.",
@@ -9604,7 +9604,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young swimmers) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('stretch')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - İletişim ve Mektup (Used to + V1)",
     "tr": "Halam yaz tatillerinde bana eskiden uzun mektuplar yazardı.",
@@ -9653,7 +9653,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (write)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Fırın ve Sabah Rutini (Usually + Present Simple)",
     "tr": "Fırıncılar sabah şafaktan önce genellikle sıcak ekmek tepsilerini taşırlar.",
@@ -9702,7 +9702,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Tercih (didn't use to)",
     "tr": "Ethan akşamları eskiden soğuk süt içmezdi.",
@@ -9800,7 +9800,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Evcil Hayvan ve Park (Where did ... use to?)",
     "tr": "Kuzenin beyaz köpeğini eskiden nerede gezdirirdi?",
@@ -9849,7 +9849,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Tren ve Ulaşım (What time do ... usually?)",
     "tr": "Sabah trenleri şehir istasyonundan genellikle saat kaçta kalkar?",
@@ -9898,7 +9898,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час відправлення з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Köy ve Meydan (There used to be)",
     "tr": "Bu küçük köyde eskiden eski bir taş okul vardı.",
@@ -9947,7 +9947,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Havalimanı ve Görev (Does ... usually?)",
     "tr": "Havalimanı görevlisi yolculara genellikle kapı yönlerini gösterir mi?",
@@ -9996,7 +9996,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Park ve Oyun (Did ... use to?)",
     "tr": "Oliver pazar öğleden sonraları eskiden parkta uçurtma uçurur muydu?",
@@ -10045,7 +10045,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Basketbol ve Antrenman (Usually + Present Simple)",
     "tr": "Genç oyuncular antrenmandan sonra spor salonunu genellikle hızlıca temizlerler.",
@@ -10094,7 +10094,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young players) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('clean')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - El Sanatı ve Çocuklar (Used to + V1)",
     "tr": "Büyükbabam yerel çocuklar için eskiden ahşap oyuncaklar oyardı.",
@@ -10143,7 +10143,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (carve)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Liman ve Yiyecek (Usually + Present Simple)",
     "tr": "Feribot yolcuları liman kapısının yakınında genellikle sıcak kraker satın alırlar.",
@@ -10192,7 +10192,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок під час подорожей у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Okul ve Meyve (didn't use to)",
     "tr": "Nora okulda eskiden ekşi yeşil elmalar yemezdi.",
@@ -10241,7 +10241,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Deniz Feneri ve Zaman (doesn't usually)",
     "tr": "Liman deniz feneri parlak güneşli öğleden sonraları genellikle yanıp sönmez.",
@@ -10290,7 +10290,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього режиму роботи вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Su Sporları ve Tatil (Where did ... use to?)",
     "tr": "Kuzenlerin ağustos ayında eskiden nerede kano kiralardı?",
@@ -10339,7 +10339,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Tren ve Köprü (What time do ... usually?)",
     "tr": "Gece trenleri kuzey köprüsünden genellikle saat kaçta geçer?",
@@ -10388,7 +10388,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час проїзду з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Merkezi ve Çay Evi (There used to be)",
     "tr": "Şehir merkezinin yakınında eskiden şirin bir çay evi vardı.",
@@ -10437,7 +10437,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Bahçe ve Bakım (Does ... usually?)",
     "tr": "Botanik bahçıvanı cuma günleri genellikle gül çalılarını budar mı?",
@@ -10486,7 +10486,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні щотижневі справи в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Koleksiyon ve Arkadaşlık (Did ... use to?)",
     "tr": "Julian yabancı arkadaşlarından eskiden eski pullar biriktirir miydi?",
@@ -10535,7 +10535,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Bisiklet ve Güvenlik (Usually + Present Simple)",
     "tr": "Genç bisikletçiler dik yokuşlardan önce genellikle bisiklet frenlerini kontrol ederler.",
@@ -10584,7 +10584,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young cyclists) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Bahçe ve Tarım (Used to + V1)",
     "tr": "Komşum küçük bahçesinde eskiden tatlı domatesler yetiştirirdi.",
@@ -10633,7 +10633,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (grow)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Müze ve Rehberlik (Usually + Present Simple)",
     "tr": "Müze rehberleri hafta içi günlerde ziyaretçilere genellikle antik tabloları açıklarlar.",
@@ -10682,7 +10682,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Spor ve İçecek (didn't use to)",
     "tr": "Chloe sabah egzersizinden sonra eskiden soğuk meyve suyu içmezdi.",
@@ -10780,7 +10780,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (he) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Giyim (Where did ... use to?)",
     "tr": "Kız kardeşin sıcak yün çorapları eskiden nereden satın alırdı?",
@@ -10829,7 +10829,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Otobüs Terminali ve Ulaşım (What time do ... usually?)",
     "tr": "Ekspres otobüsler merkez terminale genellikle saat kaçta ulaşır?",
@@ -10878,7 +10878,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час прибуття з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Merkezi ve Çiçek Pazarı (There used to be)",
     "tr": "Şehir merkezinin yakınında eskiden küçük bir çiçek pazarı vardı.",
@@ -10927,7 +10927,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Fırın ve Sayım (Does ... usually?)",
     "tr": "Fırın müdürü açılıştan önce taze somun ekmekleri genellikle sayar mı?",
@@ -10976,7 +10976,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Okul ve Ulaşım (Did ... use to?)",
     "tr": "Lucas okula eskiden mavi skuterıyla mı giderdi?",
@@ -11025,7 +11025,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Otel ve Temizlik (Usually + Present Simple)",
     "tr": "Otel temizlik görevlileri her sabah beyaz yatak çarşaflarını genellikle değiştirirler.",
@@ -11074,7 +11074,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Hotel cleaners) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('change')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Mutfak ve İçecek (Used to + V1)",
     "tr": "Kuzenim eskiden pazar sabahları taze portakal suyu sıkardı.",
@@ -11123,7 +11123,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (squeeze)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Müze ve Güvenlik (Usually + Present Simple)",
     "tr": "Müze görevlileri kapanış saatinden önce genellikle tüm galerileri kontrol ederler.",
@@ -11172,7 +11172,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Kış ve Giyim (didn't use to)",
     "tr": "Daniel soğuk havalarda eskiden kalın yün şapka takmazdı.",
@@ -11270,7 +11270,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (she) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Müzik ve Hobiler (What ... did ... use to?)",
     "tr": "Kız kardeşin eskiden ne tür müzik dinlerdi?",
@@ -11319,7 +11319,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Aile ve Uyku Düzeni (What time do ... usually?)",
     "tr": "Çocukların genellikle saat kaçta yatar?",
@@ -11368,7 +11368,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час звичок у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Liman ve Yemek (There used to be)",
     "tr": "Eski limanın yakınında eskiden küçük bir balık lokantası vardı.",
@@ -11417,7 +11417,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Evcil Hayvanlar ve Akşam Rutini (Does ... usually?)",
     "tr": "Tom akşamları köpeğini genellikle gezdirir mi?",
@@ -11466,7 +11466,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні звички в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Aile ve Kartpostal (Did ... use to?)",
     "tr": "Sophia okul tatillerinde eskiden büyükannesine kartpostal gönderir miydi?",
@@ -11515,7 +11515,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Spor ve Sağlıklı Yaşam (Usually + Present Simple)",
     "tr": "Genç sporcular sabah antrenmanından sonra genellikle bol su içerler.",
@@ -11564,7 +11564,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young athletes) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('drink')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Denizcilik ve Hobi (Used to + V1)",
     "tr": "Amcam göl kıyısında eskiden küçük ahşap tekneler yapardı.",
@@ -11613,7 +11613,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (build)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Tiyatro ve Hazırlık (Usually + Present Simple)",
     "tr": "Sahne görevlileri her gösteriden önce genellikle ağır perdeleri kontrol ederler.",
@@ -11662,7 +11662,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Okul (didn't use to)",
     "tr": "Leo okul öğle yemeklerinde eskiden yeşil bezelye yemezdi.",
@@ -11711,7 +11711,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kuaför ve Çalışma Saatleri (doesn't usually)",
     "tr": "Yerel berberimiz pazartesi sabahları genellikle açılmaz.",
@@ -11760,7 +11760,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Yolculuk (How did ... use to?)",
     "tr": "Büyükbaban eskiden şehre nasıl giderdi?",
@@ -11809,7 +11809,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Havacılık ve Ulaşım (What time do ... usually?)",
     "tr": "Sabah uçuşları ana terminalden genellikle saat kaçta kalkar?",
@@ -11858,7 +11858,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час вильоту з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Park ve Bina (There used to be)",
     "tr": "Bu gölün yakınında eskiden sessiz bir kayıkhane vardı.",
@@ -11907,7 +11907,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Market ve Düzen (Does ... usually?)",
     "tr": "Mağaza müdürü yeni ürünleri genellikle ön raflara mı yerleştirir?",
@@ -11956,7 +11956,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Park ve Yürüyüş (Did ... use to?)",
     "tr": "Clara her bahar eskiden botanik bahçesini ziyaret eder miydi?",
@@ -12005,7 +12005,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Futbol ve Antrenman (Usually + Present Simple)",
     "tr": "Genç futbolcular antrenman seanslarından önce genellikle kramponlarını kontrol ederler.",
@@ -12054,7 +12054,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young soccer players) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Müzik ve Ev (Used to + V1)",
     "tr": "Büyükbabam verandada eskiden ahşap bir flüt çalardı.",
@@ -12103,7 +12103,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havalimanı ve Bagaj (Usually + Present Simple)",
     "tr": "Havalimanı görevlileri kayıt masasında genellikle küçük çantaları tartarlar.",
@@ -12152,7 +12152,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Deniz ve Yüzme (didn't use to)",
     "tr": "Liam eskiden tuzlu okyanus suyunda yüzmezdi.",
@@ -12201,7 +12201,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Mağaza Saatleri (doesn't usually)",
     "tr": "Köşedeki çiçekçi dükkanı pazar günleri genellikle erken açılmaz.",
@@ -12250,7 +12250,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Kış Sporları (Where did ... use to?)",
     "tr": "Kuzenin kışın eskiden nerede buz pateni yapardı?",
@@ -12299,7 +12299,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Şehir İçi Ulaşım (What time do ... usually?)",
     "tr": "Şehir otobüsleri merkezden genellikle saat kaçta kalkar?",
@@ -12348,7 +12348,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час відправлення з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - İstasyon ve Kafe (There used to be)",
     "tr": "İstasyonun yanında eskiden küçük bir kafe vardı.",
@@ -12397,7 +12397,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Kütüphane Düzeni (Does ... usually?)",
     "tr": "Kütüphaneci geceleri çalışma masalarını genellikle toplar mı?",
@@ -12446,7 +12446,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Seyahat ve Günlük (Did ... use to?)",
     "tr": "Olivia gezilerde eskiden küçük bir günlük taşır mıydı?",
@@ -12495,7 +12495,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Koşu ve Sağlıklı Yaşam (Usually + Present Simple)",
     "tr": "Genç koşucular sabah yol yarışlarından sonra genellikle serin su içerler.",
@@ -12544,7 +12544,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young runners) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('drink')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Çocukluk ve Oyun (Used to + V1)",
     "tr": "Kuzenin eski parkta eskiden kağıt uçaklar uçururdu.",
@@ -12593,7 +12593,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (fly)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Feribot ve Güvenlik (Usually + Present Simple)",
     "tr": "Feribot görevlileri kalkıştan önce genellikle araba güvertesini kontrol ederler.",
@@ -12642,7 +12642,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Okul (didn't use to)",
     "tr": "Clara okul kantininde eskiden haşlanmış yumurta yemezdi.",
@@ -12691,7 +12691,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kitapçı ve Saatler (doesn't usually)",
     "tr": "Köşedeki kitapçı pazartesi sabahları genellikle erken açılmaz.",
@@ -12789,7 +12789,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Tren İstasyonu ve Tarife (What time do ... usually?)",
     "tr": "Banliyö trenleri kuzey istasyonundan genellikle saat kaçta kalkar?",
@@ -12838,7 +12838,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час відправлення з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Köy ve Değirmen (There used to be)",
     "tr": "Bu derenin yanında eskiden eski bir su değirmeni vardı.",
@@ -12887,7 +12887,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Havalimanı ve Düzen (Does ... usually?)",
     "tr": "Havalimanı görevlisi boş bagaj arabalarını genellikle girişin yakınına mı park eder?",
@@ -12936,7 +12936,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Sanat ve Hobi (Did ... use to?)",
     "tr": "Maya pazar öğleden sonraları eskiden küçük ahşap kutular boyar mıydı?",
@@ -12985,7 +12985,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Basketbol ve Antrenman (Usually + Present Simple)",
     "tr": "Genç oyuncular antrenman seanslarından önce genellikle spor ayakkabılarını bağlarlar.",
@@ -13034,7 +13034,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young players) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('tie')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - El Sanatı ve Ev (Used to + V1)",
     "tr": "Halam güneşli odasında eskiden rengarenk yorganlar dikerdi.",
@@ -13083,7 +13083,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (sew)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Liman (Usually + Present Simple)",
     "tr": "Feribot denizcileri liman direklerinin etrafına genellikle kalın halatlar bağlarlar.",
@@ -13132,7 +13132,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Meyve ve Sabah (didn't use to)",
     "tr": "Ethan sabahları eskiden taze incir yemezdi.",
@@ -13181,7 +13181,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kasap ve Satış (doesn't usually)",
     "tr": "Mahalle kasabımız pazar günleri genellikle taze kuzu eti satmaz.",
@@ -13230,7 +13230,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (he/she) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Kamp ve Tatil (Where did ... use to?)",
     "tr": "Kuzenin yaz tatillerinde eskiden nerede kamp yapardı?",
@@ -13279,7 +13279,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Günlük Yaşam ve Ulaşım (What time do ... usually?)",
     "tr": "Okul otobüsleri parktan genellikle saat kaçta ayrılır?",
@@ -13328,7 +13328,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час відправлення з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Köprü ve Değirmen (There used to be)",
     "tr": "Köprünün yakınında eskiden küçük bir taş değirmen vardı.",
@@ -13377,7 +13377,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Otel ve Çiçek Bakımı (Does ... usually?)",
     "tr": "Otel görevlisi her sabah çiçek vazolarını genellikle doldurur mu?",
@@ -13426,7 +13426,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Bahçe ve Doğa (Did ... use to?)",
     "tr": "Sophia bahçede eskiden kelebek yakalar mıydı?",
@@ -13475,7 +13475,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Koşu ve Hazırlık (Usually + Present Simple)",
     "tr": "Genç koşucular sabah yarışlarından önce genellikle bileklerini dikkatlice esnetirler.",
@@ -13524,7 +13524,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young runners) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('stretch')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - İş ve Ulaşım (Used to + V1)",
     "tr": "Ağabeyim eskiden bisikletiyle sabah gazetelerini dağıtırdı.",
@@ -13573,7 +13573,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (deliver)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havalimanı ve Yardım (Usually + Present Simple)",
     "tr": "Havalimanı servis şoförleri yaşlı yolculara ağır çantalarında genellikle yardım ederler.",
@@ -13622,7 +13622,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Kahvaltı ve Yiyecek (didn't use to)",
     "tr": "Hannah kahvaltıda kızarmış ekmeğin üzerinde eskiden tatlı bal yemezdi.",
@@ -13671,7 +13671,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Fırın ve Üretim (doesn't usually)",
     "tr": "Mahalle fırını pazar öğleden sonraları genellikle tuzlu kraker pişirmez.",
@@ -13720,7 +13720,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Meyve ve Pazar (Where did ... use to?)",
     "tr": "Halan temmuz ayında taze şeftalileri eskiden nereden satın alırdı?",
@@ -13769,7 +13769,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Deniz Ulaşımı (What time do ... usually?)",
     "tr": "Feribot tekneleri güney ada iskelesine genellikle saat kaçta ulaşır?",
@@ -13818,7 +13818,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час прибуття з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Doğa ve Yapı (There used to be)",
     "tr": "Bu derenin üzerinde eskiden küçük ahşap bir köprü vardı.",
@@ -13867,7 +13867,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Hastane ve Bakım (Does ... usually?)",
     "tr": "Gece hemşiresi gece yarısından önce hasta odalarını genellikle kontrol eder mi?",
@@ -13916,7 +13916,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Koleksiyon ve Hobi (Did ... use to?)",
     "tr": "Julian yabancı ülkelerden eskiden renkli pullar biriktirir miydi?",
@@ -13965,7 +13965,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Yüzme ve Antrenman (Usually + Present Simple)",
     "tr": "Genç yüzücüler sabah havuz antrenmanından sonra genellikle saçlarını hızlıca kurularlar.",
@@ -14014,7 +14014,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young swimmers) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('dry')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Atölye ve Boyama (Used to + V1)",
     "tr": "Amcam atölyesinde eskiden ahşap sandalyeler boyardı.",
@@ -14063,7 +14063,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (paint)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Otel ve Turizm (Usually + Present Simple)",
     "tr": "Otel resepsiyonistleri yeni misafirlere genellikle şehir haritaları verirler.",
@@ -14112,7 +14112,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Meyve ve Yaz (didn't use to)",
     "tr": "Arthur yazın eskiden ekşi kiraz yemezdi.",
@@ -14161,7 +14161,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Postane ve Hafta Sonu (doesn't usually)",
     "tr": "Yerel postanemiz cumartesi günleri genellikle açılmaz.",
@@ -14259,7 +14259,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Havalimanı ve Ulaşım (What time do ... usually?)",
     "tr": "Havalimanı servisleri terminalden genellikle saat kaçta ayrılır?",
@@ -14308,7 +14308,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час відправлення з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Fırın (There used to be)",
     "tr": "Bu caddede eskiden küçük bir fırın vardı.",
@@ -14357,7 +14357,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Yüzme ve Antrenman (Does ... usually?)",
     "tr": "Yüzme antrenörü antrenmana genellikle fazladan havlu getirir mi?",
@@ -14406,7 +14406,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні звички на тренуваннях в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Tatil ve Kartpostal (Did ... use to?)",
     "tr": "Nora yaz gezilerinde eskiden kartpostal yazar mıydı?",
@@ -14455,7 +14455,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Müzik ve Konser (Usually + Present Simple)",
     "tr": "Genç müzisyenler akşam konserlerinden önce genellikle gitarlarını akort ederler.",
@@ -14504,7 +14504,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young musicians) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('tune')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Ev ve Bakım (Used to + V1)",
     "tr": "Erkek kardeşim pazar sabahları eskiden mavi arabasını yıkardı.",
@@ -14553,7 +14553,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (wash)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Fırın ve Paketleme (Usually + Present Simple)",
     "tr": "Fırın çalışanları şafak vaktinde taze sandviç ekmeklerini genellikle kağıt torbalara koyarlar.",
@@ -14602,7 +14602,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Akşam Yemeği (didn't use to)",
     "tr": "Nora akşam yemeğinde eskiden tatlı elma suyu içmezdi.",
@@ -14651,7 +14651,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Deniz Ulaşımı ve Hava (doesn't usually)",
     "tr": "Liman feribotu şiddetli kış fırtınalarında genellikle denize açılmaz.",
@@ -14700,7 +14700,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Gıda (Where did ... use to?)",
     "tr": "Anne baban taze çiçek balını eskiden nereden satın alırdı?",
@@ -14749,7 +14749,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Şehir Ulaşımı ve Tarife (What time do ... usually?)",
     "tr": "Sabah otobüsleri şehir meydanına genellikle saat kaçta ulaşır?",
@@ -14798,7 +14798,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час прибуття з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Dükkan (There used to be)",
     "tr": "Buranın yakınında eskiden küçük bir saatçi dükkanı vardı.",
@@ -14847,7 +14847,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце існувало в минулому, але зараз його немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Kütüphane ve Kayıt (Does ... usually?)",
     "tr": "Kütüphane görevlisi yeni kitapları öğle vakti genellikle damgalar mı?",
@@ -14896,7 +14896,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Okul ve Ulaşım (Did ... use to?)",
     "tr": "Julian okula eskiden yeşil bisikletini sürerek mi giderdi?",
@@ -14945,7 +14945,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Yüzme ve Hazırlık (Usually + Present Simple)",
     "tr": "Genç yüzücüler her havuz yarışından önce genellikle yüzücü gözlüklerini kontrol ederler.",
@@ -14994,7 +14994,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young swimmers) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Bahçe ve Hasat (Used to + V1)",
     "tr": "Amcam sonbaharda meyve bahçesinden eskiden tatlı elmalar toplardı.",
@@ -15043,7 +15043,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (pick)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Posta ve Dağıtım (Usually + Present Simple)",
     "tr": "Posta görevlileri her sabah paketleri genellikle küçük kamyonetlere yüklerler.",
@@ -15092,7 +15092,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Kahve ve Tercih (didn't use to)",
     "tr": "Clara akşam yemeğinden sonra eskiden sade kahve içmezdi.",
@@ -15141,7 +15141,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kitapçı ve Saatler (doesn't usually)",
     "tr": "Köşedeki kitapçı pazartesi sabahları genellikle açılmaz.",
@@ -15239,7 +15239,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Deniz Ulaşımı (What time do ... usually?)",
     "tr": "Ada feribotları ana limandan genellikle saat kaçta kalkar?",
@@ -15288,7 +15288,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час відправлення з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Park ve Yapı (There used to be)",
     "tr": "Bu gölün yakınında eskiden sessiz ahşap bir kulübe vardı.",
@@ -15337,7 +15337,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Güvenlik (Does ... usually?)",
     "tr": "Müze görevlisi kapanış saatinde yan kapıları genellikle kilitler mi?",
@@ -15386,7 +15386,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Müzik ve Çalışma (Did ... use to?)",
     "tr": "Maya hafta sonları eskiden akustik gitar çalar mıydı?",
@@ -15435,7 +15435,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Tenis ve Hazırlık (Usually + Present Simple)",
     "tr": "Genç tenisçiler sabah maçlarından önce genellikle raketlerini kontrol ederler.",
@@ -15484,7 +15484,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young tennis players) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Deniz ve Balıkçılık (Used to + V1)",
     "tr": "Büyükbabam sabahları iskeleden eskiden gümüş balıklar tutardı.",
@@ -15533,7 +15533,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (catch)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Kütüphane ve Düzen (Usually + Present Simple)",
     "tr": "Kütüphane görevlileri her akşam masaların üzerindeki okuma lambalarını genellikle kapatırlar.",
@@ -15582,7 +15582,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve İçecek (didn't use to)",
     "tr": "Sophia öğle yemeğinden sonra eskiden soğuk limonata içmezdi.",
@@ -15631,7 +15631,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Müze ve Çalışma Saatleri (doesn't usually)",
     "tr": "Şehir sanat müzesi salı sabahları genellikle açılmaz.",
@@ -15729,7 +15729,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Tren ve Ulaşım (What time do ... usually?)",
     "tr": "Akşam trenleri merkez istasyondan genellikle saat kaçta ayrılır?",
@@ -15778,7 +15778,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час відправлення з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Köy ve Meydan (There used to be)",
     "tr": "Bu küçük meydanın ortasında eskiden taş bir kuyu vardı.",
@@ -15827,7 +15827,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Park ve Temizlik (Does ... usually?)",
     "tr": "Park bekçisi her sabah yürüyüş yollarındaki kuru yaprakları genellikle süpürür mü?",
@@ -15876,7 +15876,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Resim (Did ... use to?)",
     "tr": "Clara hafta sonları eskiden kuşların eskizlerini çizer miydi?",
@@ -15925,7 +15925,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Basketbol ve Antrenman (Usually + Present Simple)",
     "tr": "Genç basketbolcular sabah antrenmanından önce genellikle bilekliklerini takarlar.",
@@ -15974,7 +15974,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young basketball players) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('wear')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Mutfak ve Ekmek Yapımı (Used to + V1)",
     "tr": "Büyükannem cumartesi sabahları eskiden taze mısır ekmeği pişirirdi.",
@@ -16023,7 +16023,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (bake)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - İstasyon ve Temizlik (Usually + Present Simple)",
     "tr": "İstasyon temizlik görevlileri gece yarısından önce genellikle tüm bankları silerler.",
@@ -16072,7 +16072,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Kahvaltı ve Yiyecek (didn't use to)",
     "tr": "Liam hafta içi sabahları eskiden tuzlu peynir yemezdi.",
@@ -16121,7 +16121,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Dükkan ve Çalışma Saatleri (doesn't usually)",
     "tr": "Köşedeki saatçi dükkanı pazar öğleden sonraları genellikle açılmaz.",
@@ -16219,7 +16219,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Deniz Ulaşımı (What time do ... usually?)",
     "tr": "Ada tekneleri kuzey iskeleden genellikle saat kaçta ayrılır?",
@@ -16268,7 +16268,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час відправлення з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Park ve Bina (There used to be)",
     "tr": "Bu gölün yakınında eskiden küçük bir taş kule vardı.",
@@ -16317,7 +16317,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Güvenlik (Does ... usually?)",
     "tr": "Müze müdürü kapanıştan sonra ana kapıyı genellikle kilitler mi?",
@@ -16366,7 +16366,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Müzik (Did ... use to?)",
     "tr": "Leo akşamları eskiden eski bir keman çalar mıydı?",
@@ -16415,7 +16415,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Bisiklet ve Güvenlik (Usually + Present Simple)",
     "tr": "Genç bisikletçiler sabah gezilerinden önce genellikle parlak kasklar takarlar.",
@@ -16464,7 +16464,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young cyclists) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('wear')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - El İşi ve Kış (Used to + V1)",
     "tr": "Halam kış tatilleri için eskiden sıcak yün çoraplar örerdi.",
@@ -16513,7 +16513,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (knit)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Otel ve Kahvaltı (Usually + Present Simple)",
     "tr": "Otel şefleri sabah misafirleri için genellikle taze meyve tabakları hazırlarlar.",
@@ -16562,7 +16562,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Uyku ve İçecek (didn't use to)",
     "tr": "Lucas yatma vaktinden önce eskiden ılık süt içmezdi.",
@@ -16611,7 +16611,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Liman ve Çalışma Saatleri (doesn't usually)",
     "tr": "Liman postanesi cumartesi öğleden sonraları genellikle açılmaz.",
@@ -16660,7 +16660,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Gıda (Where did ... use to?)",
     "tr": "Amcan taze nehir balığını eskiden nereden satın alırdı?",
@@ -16709,7 +16709,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Şehir Ulaşımı ve Tarife (What time do ... usually?)",
     "tr": "Yerel otobüsler tren istasyonuna genellikle saat kaçta ulaşır?",
@@ -16758,7 +16758,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час прибуття з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Park ve Dinlenme (There used to be)",
     "tr": "Çeşmenin yakınında eskiden sessiz ahşap bir bank vardı.",
@@ -16807,7 +16807,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась річ чи місце існували в минулому, але зараз їх немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Denizcilik ve Hazırlık (Does ... usually?)",
     "tr": "Feribot kaptanı denize açılmadan önce genellikle hava haritasını kontrol eder mi?",
@@ -16856,7 +16856,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Doğa ve Koleksiyon (Did ... use to?)",
     "tr": "Emma ormanda eskiden renkli sonbahar yaprakları toplar mıydı?",
@@ -16905,7 +16905,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Koşu ve Hazırlık (Usually + Present Simple)",
     "tr": "Genç koşucular yarışlardan önce genellikle koşu ayakkabılarını sıkıca bağlarlar.",
@@ -16954,7 +16954,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young runners) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('tie')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Marangozluk ve Hobi (Used to + V1)",
     "tr": "Büyükbabam kış akşamları eskiden küçük ahşap kuş evleri yapardı.",
@@ -17003,7 +17003,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (make)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havalimanı ve Bagaj (Usually + Present Simple)",
     "tr": "Bagaj görevlileri her uçuştan sonra bavulları genellikle temiz arabalara yüklerler.",
@@ -17052,7 +17052,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Kahvaltı ve Yemek (didn't use to)",
     "tr": "Daniel kahvaltıda kızarmış ekmeğin üzerinde eskiden tuzlu tereyağı yemezdi.",
@@ -17101,7 +17101,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Günlük Yaşam ve Çalışma Saatleri (doesn't usually)",
     "tr": "Çiçekçi dükkânı pazar sabahları genellikle açılmaz.",
@@ -17199,7 +17199,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Deniz Ulaşımı (What time do ... usually?)",
     "tr": "Hızlı feribotlar merkez limana genellikle saat kaçta ulaşır?",
@@ -17248,7 +17248,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час прибуття з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Köy ve İbadethane (There used to be)",
     "tr": "Bu tepenin üzerinde eskiden küçük bir taş şapel vardı.",
@@ -17297,7 +17297,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Fırın ve Görev (Does ... usually?)",
     "tr": "Fırın şefi fırınları şafaktan önce genellikle ısıtır mı?",
@@ -17346,7 +17346,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Clara kumsalda eskiden düz beyaz taşlar toplar mıydı?",
@@ -17395,7 +17395,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Tenis ve Hazırlık (Usually + Present Simple)",
     "tr": "Genç tenisçiler antrenman maçlarından önce genellikle beyaz şapkalar takarlar.",
@@ -17444,7 +17444,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young tennis players) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('wear')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Denizcilik ve El İşi (Used to + V1)",
     "tr": "Büyükbabam sahil kulübesinde eskiden küçük ahşap yelkenliler yapardı.",
@@ -17493,7 +17493,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (build)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havalimanı ve Yönlendirme (Usually + Present Simple)",
     "tr": "Havalimanı görevlileri gelen yolcuları pasaport kontrolüne genellikle yönlendirirler.",
@@ -17542,7 +17542,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve İçecek (didn't use to)",
     "tr": "Oliver kış akşamlarında eskiden sıcak zencefil çayı içmezdi.",
@@ -17591,7 +17591,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kitapçı ve Çalışma Saatleri (doesn't usually)",
     "tr": "Liman kitapçısı yağmurlu pazar sabahları genellikle açılmaz.",
@@ -17640,7 +17640,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Gıda (Where did ... use to?)",
     "tr": "Halan taze dağ çileklerini eskiden nereden satın alırdı?",
@@ -17689,7 +17689,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Tren ve Ulaşım (What time do ... usually?)",
     "tr": "Sabah ekspres trenleri merkez istasyona genellikle saat kaçta ulaşır?",
@@ -17738,7 +17738,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час прибуття з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Köy ve Meydan (There used to be)",
     "tr": "Bu eski köprünün yanında eskiden sessiz bir taş han vardı.",
@@ -17787,7 +17787,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якась споруда існувала в минулому, але зараз її немає, вживається 'There used to be...'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Düzen (Does ... usually?)",
     "tr": "Müze görevlisi açılıştan önce cam vitrinleri genellikle parlatır mı?",
@@ -17836,7 +17836,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Clara her bahar eskiden köy çayırında kır çiçekleri toplar mıydı?",
@@ -17885,7 +17885,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Spor ve Hazırlık (Usually + Present Simple)",
     "tr": "Genç sporcular sabah antrenmanından sonra genellikle spor çantalarını düzenli olarak toplarlar.",
@@ -17934,7 +17934,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young athletes) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('pack')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Kırsal Yaşam ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kuzenim kırsalda yaşarken her sabah atına binerdi.",
@@ -17983,7 +17983,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my cousin lived...') вживається 'used to + початкове дієслово (ride)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Lojistik ve Trafik (Usually + Present Simple)",
     "tr": "Teslimat şoförleri depodan ayrılmadan önce genellikle trafik haritasını kontrol ederler.",
@@ -18032,7 +18032,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Seyahat ve Öğrencilik (didn't use to)",
     "tr": "Marcus öğrenciyken uzun tren yolculuklarından eskiden keyif almazdı.",
@@ -18081,7 +18081,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Deniz Ulaşımı ve Mevsim (doesn't usually)",
     "tr": "Yerel feribot şirketimiz kışın gece geç saatlerde genellikle sefer düzenlemez.",
@@ -18130,7 +18130,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Tatil ve Emeklilik (Where did ... use to?)",
     "tr": "Büyükannen ve büyükbaban emekli olmadan önce yaz tatillerini eskiden nerede geçirirlerdi?",
@@ -18179,7 +18179,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Şehir İçi Ulaşım (How do ... usually?)",
     "tr": "Ofis çalışanları yağmurlu günlerde şehir merkezine genellikle nasıl ulaşırlar?",
@@ -18228,7 +18228,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній спосіб доїзду з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir ve Pazar (There used to be)",
     "tr": "Eski limanın yakınında her cuma eskiden hareketli bir sokak pazarı kurulurdu.",
@@ -18277,7 +18277,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб сказати, що якесь місце чи подія існували в минулому, але зараз їх немає, вживається 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Alışveriş ve Teknoloji (Does ... usually?)",
     "tr": "Kız kardeşin yoğun haftalarda taze yiyecekleri genellikle internetten mi sipariş eder?",
@@ -18326,7 +18326,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні щоденні справи в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Okuma ve Kütüphane (Did ... use to?)",
     "tr": "Her hafta kasaba kütüphanesinden eskiden macera romanları ödünç alır mıydın?",
@@ -18375,7 +18375,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havacılık ve Güvenlik (Usually + Present Simple)",
     "tr": "Kabin görevlileri kalkıştan önce yolculara genellikle emniyet kemerlerini bağlamalarını hatırlatırlar.",
@@ -18424,7 +18424,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Flight attendants) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('remind')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Şehir Yaşamı ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Amcam sahil kasabasında yaşarken her pazar sabahı yelkenli teknesini onarırdı.",
@@ -18473,7 +18473,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my uncle lived...') вживається 'used to + початкове дієслово (repair)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Sağlık ve Hastane Rutini (Usually + Present Simple)",
     "tr": "Acil servis hemşireleri gece vardiyasına başlamadan önce genellikle tıbbi ekipmanları kontrol ederler.",
@@ -18522,7 +18522,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Çocukluk (didn't use to)",
     "tr": "Elena küçük bir çocukken haşlanmış sebzeleri eskiden sevmezdi.",
@@ -18571,7 +18571,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Sanat ve Müze Programı (doesn't usually)",
     "tr": "Şehir sanat galerisi resmi tatillerde genellikle akşam turları düzenlemez.",
@@ -18620,7 +18620,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Eğitim ve Taşınma (Where did ... use to?)",
     "tr": "Sınıf arkadaşların bu mahalleye taşınmadan önce eskiden nerede okurdu?",
@@ -18669,7 +18669,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Teknoloji ve Destek (How do ... usually?)",
     "tr": "Müşteriler teknik bir sorun yaşadıklarında destek ekibiyle genellikle nasıl iletişime geçerler?",
@@ -18718,7 +18718,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Günlük Yaşam (There used to be)",
     "tr": "Yeni alışveriş merkezi açılmadan önce bu köşede eskiden şirin bir kafe vardı.",
@@ -18767,7 +18767,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати місця, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - İş ve Toplantı Rutini (Does ... usually?)",
     "tr": "Proje yöneticisi yeni bir görev dağıtmadan önce ekip üyelerine genellikle danışır mı?",
@@ -18816,7 +18816,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa Yürüyüşü (Did ... use to?)",
     "tr": "Ağabeyin dağ kulübüne üye iken hafta sonları eskiden doğa yürüyüşüne çıkar mıydı?",
@@ -18865,7 +18865,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Eğitim ve Sınav Hazırlığı (Usually + Present Simple)",
     "tr": "Dil öğrencileri final sınavlarına girmeden önce genellikle kelime kartlarını gözden geçirirler.",
@@ -18914,7 +18914,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Language students) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('review')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Eğitim ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kız kardeşim lisedeyken her akşam yatmadan önce günlüğüne kısa notlar yazardı.",
@@ -19012,7 +19012,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve İletişim (didn't use to)",
     "tr": "Daniel yeni şehre taşınmadan önce eskiden görüntülü arama yapmazdı.",
@@ -19061,7 +19061,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Spor Merkezi ve Program (doesn't usually)",
     "tr": "Mahalle spor merkezimiz pazar akşamları genellikle grup dersleri düzenlemez.",
@@ -19110,7 +19110,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Seyahat ve Konaklama (Where did ... use to?)",
     "tr": "Anne baban araba satın almadan önce yaz tatillerinde eskiden nerede kalırlardı?",
@@ -19159,7 +19159,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Seyahat ve Rezervasyon (How do ... usually?)",
     "tr": "Gezginler uzun bir yolculuk planlarken otel odalarını genellikle nasıl ayırtırlar?",
@@ -19208,7 +19208,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Park (There used to be)",
     "tr": "Yeni metro istasyonu inşa edilmeden önce eski kütüphanenin yanında eskiden sessiz bir park vardı.",
@@ -19257,7 +19257,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати місця, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - İş ve Sunum Rutini (Does ... usually?)",
     "tr": "Pazarlama direktörü müşteri sunumundan önce slaytları genellikle gözden geçirir mi?",
@@ -19306,7 +19306,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Fotoğrafçılık (Did ... use to?)",
     "tr": "Kuzenin üniversite kulübündeyken hafta sonları eskiden doğa fotoğrafları çeker miydi?",
@@ -19404,7 +19404,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Experienced travelers) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Eğitim ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Ağabeyim üniversitede okurken her cumartesi sabahı yerel kütüphanede gönüllü olarak çalışırdı.",
@@ -19453,7 +19453,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my older brother studied...') вживається 'used to + початкове дієслово (volunteer)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Teknoloji ve Yazılım Bakımı (Usually + Present Simple)",
     "tr": "Bilgi işlem teknisyenleri yeni bir güncelleme yüklemeden önce genellikle sistem dosyalarını yedeklerler.",
@@ -19502,7 +19502,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Topluluk Önünde Konuşma (didn't use to)",
     "tr": "Clara tiyatro kulübüne katılmadan önce kalabalık grupların önünde eskiden konuşmaktan hoşlanmazdı.",
@@ -19551,7 +19551,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Bankacılık ve Çalışma Saatleri (doesn't usually)",
     "tr": "Merkez banka şubemiz hafta sonları genellikle müşteri kabul etmez.",
@@ -19600,7 +19600,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Boş Zaman ve Taşınma (Where did ... use to?)",
     "tr": "İş arkadaşların şehrin öbür yakasına taşınmadan önce öğle yemeğini eskiden nerede yerlerdi?",
@@ -19649,7 +19649,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Finans ve Ödeme Alışkanlığı (How do ... usually?)",
     "tr": "Ziyaretçiler müze girişinde bilet ücretini genellikle nasıl öderler?",
@@ -19698,7 +19698,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Yapı (There used to be)",
     "tr": "Belediye yeni spor salonunu açmadan önce okulun arkasında eskiden eski bir ahşap tiyatro vardı.",
@@ -19747,7 +19747,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Eğitim ve Değerlendirme (Does ... usually?)",
     "tr": "Biyoloji öğretmeni yeni bir konuya başlamadan önce genellikle kısa bir sınav yapar mı?",
@@ -19796,7 +19796,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні навчальні звички в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Bahçecilik (Did ... use to?)",
     "tr": "Halan eski köy evinde yaşarken arka bahçesinde eskiden şifalı otlar yetiştirir miydi?",
@@ -19845,7 +19845,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Doğa Yürüyüşü ve Güvenlik (Usually + Present Simple)",
     "tr": "Deneyimli yürüyüşçüler orman patikalarına girmeden önce genellikle hava tahminini kontrol ederler.",
@@ -19894,7 +19894,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Experienced hikers) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Sanat ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kuzenim sanat okulunda okurken her hafta sonu yerel galeriler için suluboya manzaralar çizerdi.",
@@ -19943,7 +19943,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my cousin studied...') вживається 'used to + початкове дієслово (paint)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Lojistik ve Depo Yönetimi (Usually + Present Simple)",
     "tr": "Depo müfettişleri sevkiyatları onaylamadan önce genellikle ürün barkodlarını tararlar.",
@@ -19992,7 +19992,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Seyahat (didn't use to)",
     "tr": "Julian kıyı bölgesine taşınmadan önce eskiden baharatlı deniz ürünlerini sevmezdi.",
@@ -20041,7 +20041,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Toplum Merkezi ve Program (doesn't usually)",
     "tr": "Toplum merkezimiz yaz tatillerinde genellikle akşam atölyeleri düzenlemez.",
@@ -20090,7 +20090,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Spor ve Taşınma (Where did ... use to?)",
     "tr": "Komşuların yeni spor kompleksi açılmadan önce eskiden nerede tenis oynarlardı?",
@@ -20139,7 +20139,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Teknoloji ve Eğitim (How do ... usually?)",
     "tr": "Üniversite öğrencileri ödevlerini teslim ederken kaynaklarını genellikle nasıl paylaşırlar?",
@@ -20188,7 +20188,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Yapı (There used to be)",
     "tr": "Belediye yeni köprüyü inşa etmeden önce eski limanın yanında eskiden ahşap bir deniz feneri vardı.",
@@ -20237,7 +20237,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Koruma Rutini (Does ... usually?)",
     "tr": "Müze küratörü sergiyi açmadan önce oda sıcaklığını genellikle kontrol eder mi?",
@@ -20286,7 +20286,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Müzik (Did ... use to?)",
     "tr": "Kız kardeşin okul orkestrasındayken akşamları eskiden keman çalışır mıydı?",
@@ -20335,7 +20335,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Seyahat ve Hazırlık (Usually + Present Simple)",
     "tr": "Deneyimli kampçılar çadırlarını kurmadan önce genellikle zemini düzleştirirler ve taşları temizlerler.",
@@ -20384,7 +20384,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Experienced campers) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('clear', 'level')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Bilim ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Amcam deniz biyolojisi enstitüsünde çalışırken her sabah kıyı sularından su örnekleri toplardı.",
@@ -20433,7 +20433,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my uncle worked...') вживається 'used to + початкове дієслово (collect)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - İtfaiye ve Güvenlik Rutini (Usually + Present Simple)",
     "tr": "İtfaiyeciler vardiyalarına başlamadan önce genellikle oksijen tüplerini ve koruyucu ekipmanlarını kontrol ederler.",
@@ -20482,7 +20482,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Seyahat (didn't use to)",
     "tr": "Hannah yeni bir şehre taşınmadan önce çevrimiçi haritalara eskiden güvenmezdi.",
@@ -20531,7 +20531,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kültür ve Kütüphane Programı (doesn't usually)",
     "tr": "Bölge kütüphanemiz okul tatillerinde genellikle akşam kitap kulüpleri düzenlemez.",
@@ -20580,7 +20580,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Kuzenlerin şehir merkezine taşınmadan önce taze sebzeleri eskiden nereden satın alırlardı?",
@@ -20629,7 +20629,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Çevre ve Geri Dönüşüm (How do ... usually?)",
     "tr": "Mahalle sakinleri boş cam şişeleri ve teneke kutuları genellikle nasıl ayırırlar?",
@@ -20678,7 +20678,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni köprüyü inşa etmeden önce nehrin kıyısında eskiden küçük bir feribot iskelesi vardı.",
@@ -20727,7 +20727,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - İş ve Finans Rutini (Does ... usually?)",
     "tr": "Muhasebeci her ayın sonunda tüm faturaları ve makbuzları genellikle kontrol eder mi?",
@@ -20776,7 +20776,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Astronomi (Did ... use to?)",
     "tr": "Kuzenin bilim kampındayken açık gecelerde eskiden teleskopla yıldızları izler miydi?",
@@ -20825,7 +20825,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Hazırlık (Usually + Present Simple)",
     "tr": "Deneyimli yelkenciler açık sulara açılmadan önce genellikle rüzgar hızını ve can yeleklerini kontrol ederler.",
@@ -20874,7 +20874,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Experienced sailors) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Botanik ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Halam botanik bahçesinde çalışırken her sabah seradaki nadir orkideleri sulardı.",
@@ -20923,7 +20923,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my aunt worked...') вживається 'used to + початкове дієслово (water)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Demiryolu ve Yolcu Hizmetleri (Usually + Present Simple)",
     "tr": "Tren kondüktörleri ana istasyondan ayrıldıktan kısa bir süre sonra genellikle yolcuların biletlerini kontrol ederler.",
@@ -20972,7 +20972,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Giyim ve İş Hayatı (didn't use to)",
     "tr": "Lucas hukuk bürosunda çalışmaya başlamadan önce eskiden resmi takım elbiseler giymezdi.",
@@ -21070,7 +21070,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Ulaşım ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Komşuların belediye yeraltı otoparkını inşa etmeden önce karavanlarını eskiden nereye park ederlerdi?",
@@ -21119,7 +21119,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Üniversite ve Kütüphane (How do ... usually?)",
     "tr": "Uluslararası öğrenciler dönem başında kütüphane kartlarını genellikle nasıl yenilerler?",
@@ -21168,7 +21168,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Meydan ve Mimari Değişim (There used to be)",
     "tr": "Meydanı yeniden tasarlamadan önce alanın ortasında eskiden şirin bir taş çeşme vardı.",
@@ -21217,7 +21217,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Havacılık ve Uçuş Hazırlığı (Does ... usually?)",
     "tr": "Havayolu pilotu biniş başlamadan önce yardımcı pilotla uçuş rotasını genellikle gözden geçirir mi?",
@@ -21266,7 +21266,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Aile ve Boş Zaman (Did ... use to?)",
     "tr": "Erkek kardeşin köyde yaşarken yağmurlu öğleden sonraları eskiden büyükbabasıyla satranç oynar mıydı?",
@@ -21315,7 +21315,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Dağcılık ve Kurtarma Güvenliği (Usually + Present Simple)",
     "tr": "Dağ kurtarma ekipleri yamaca tırmanmadan önce genellikle telsiz sinyallerini ve tırmanış halatlarını test ederler.",
@@ -21364,7 +21364,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Mountain rescue teams) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('test')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Restoran ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kuzenim sahil fırınında çalışırken her sabah şafak vaktinde taze kruvasanlar pişirirdi.",
@@ -21413,7 +21413,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my cousin worked...') вживається 'used to + початкове дієслово (bake)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havacılık ve Yer Hizmetleri (Usually + Present Simple)",
     "tr": "Yer görevlileri uçağın kapıları kapanmadan önce genellikle tüm bagaj etiketlerini tararlar.",
@@ -21462,7 +21462,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Spor ve Dayanıklılık (didn't use to)",
     "tr": "Oliver koşu kulübüne katılmadan önce uzun mesafeleri eskiden kolayca koşmazdı.",
@@ -21511,7 +21511,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Denizcilik ve Mevsimlik Program (doesn't usually)",
     "tr": "Sahil yelken kulübümüz kış aylarında genellikle hafta sonu yarışları düzenlemez.",
@@ -21560,7 +21560,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Ailen yeni çiftçi pazarı açılmadan önce organik elmaları eskiden nereden satın alırdı?",
@@ -21609,7 +21609,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Teknoloji ve İş İletişimi (How do ... usually?)",
     "tr": "Uzaktan çalışanlar sabah toplantılarından önce güncel proje dosyalarını genellikle nasıl paylaşırlar?",
@@ -21658,7 +21658,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Yapı (There used to be)",
     "tr": "Belediye yeni kültür merkezini inşa etmeden önce tren istasyonunun karşısında eskiden eski bir taş postane vardı.",
@@ -21707,7 +21707,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Eğitim Programı (Does ... usually?)",
     "tr": "Müze rehberi tura başlamadan önce öğrenci gruplarına genellikle kısa bir harita verir mi?",
@@ -21756,7 +21756,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve El Sanatları (Did ... use to?)",
     "tr": "Kız kardeşin sanat atölyesine giderken hafta sonları eskiden seramik kaseler yapar mıydı?",
@@ -21805,7 +21805,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Tiyatro ve Sahne Hazırlığı (Usually + Present Simple)",
     "tr": "Sahne teknisyenleri oyun başlamadan önce genellikle ışık sistemini ve mikrofonları test ederler.",
@@ -21854,7 +21854,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Stage technicians) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('test')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Gazetecilik ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Ağabeyim yerel gazetede çalışırken her hafta sonu şehirdeki kültürel etkinlikler hakkında kısa haberler yazardı.",
@@ -21903,7 +21903,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my older brother worked...') вживається 'used to + початкове дієслово (write)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Laboratuvar ve Güvenlik Rutini (Usually + Present Simple)",
     "tr": "Kimya araştırmacıları deneylere başlamadan önce genellikle koruyucu gözlüklerini ve eldivenlerini takarlar.",
@@ -21952,7 +21952,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних правил безпеки у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Kültür (didn't use to)",
     "tr": "Sophia üniversite değişim programına katılmadan önce çubuklarla erişte yemeyi eskiden bilmezdi.",
@@ -22001,7 +22001,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Turizm ve Sezonluk Program (doesn't usually)",
     "tr": "Tarihi kale müzemiz yağmurlu kış günlerinde genellikle çatı turları düzenlemez.",
@@ -22050,7 +22050,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Ailen yeni çiçek serası açılmadan önce bahçe bitkilerini eskiden nereden satın alırdı?",
@@ -22148,7 +22148,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni bisiklet yolunu inşa etmeden önce nehir kıyısı boyunca eskiden dar bir toprak patika vardı.",
@@ -22197,7 +22197,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати об'єкти, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - İş ve Toplantı Rutini (Does ... usually?)",
     "tr": "İnsan kaynakları uzmanı iş görüşmesinden önce adayların özgeçmişlerini genellikle inceler mi?",
@@ -22246,7 +22246,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Yemek Yapımı (Did ... use to?)",
     "tr": "Halan köyde yaşarken sonbahar hasadından sonra eskiden ev yapımı reçel yapar mıydı?",
@@ -22295,7 +22295,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Sanat ve Tiyatro Hazırlığı (Usually + Present Simple)",
     "tr": "Tiyatro oyuncuları sahneye çıkmadan önce genellikle seslerini ısıtırlar ve repliklerini tekrar ederler.",
@@ -22344,7 +22344,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Theater actors) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('warm up', 'repeat')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Restoran ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kuzenim liman kafesinde çalışırken her sabah deniz manzaralı terastaki masaları düzenlerdi.",
@@ -22393,7 +22393,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my cousin worked...') вживається 'used to + початкове дієслово (arrange)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Kargo ve Dağıtım Merkezi (Usually + Present Simple)",
     "tr": "Kargo görevlileri paketleri dağıtım kamyonetlerine yüklemeden önce genellikle teslimat adreslerini doğrularlar.",
@@ -22442,7 +22442,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Seyahat ve Ulaşım (didn't use to)",
     "tr": "Maya yeni ofise taşınmadan önce işe giderken eskiden metroya binmezdi.",
@@ -22491,7 +22491,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Gözlemevi ve Eğitim Programı (doesn't usually)",
     "tr": "Şehir gözlemevimiz bulutlu hafta içi gecelerinde genellikle halka açık teleskop seansları düzenlemez.",
@@ -22540,7 +22540,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Komşuların yeni kültür merkezi açılmadan önce sanat malzemelerini eskiden nereden satın alırlardı?",
@@ -22589,7 +22589,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Teknoloji ve İş Yönetimi (How do ... usually?)",
     "tr": "Proje ekipleri yeni bir yazılıma geçtikten sonra günlük ilerlemelerini genellikle nasıl takip ederler?",
@@ -22638,7 +22638,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Yapı (There used to be)",
     "tr": "Belediye yeni çocuk hastanesini inşa etmeden önce bu kavşağın köşesinde eskiden eski bir taş saat kulesi vardı.",
@@ -22687,7 +22687,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Sağlık ve Klinik Rutini (Does ... usually?)",
     "tr": "Diş hekimi muayeneye başlamadan önce hastanın röntgen filmlerini genellikle inceler mi?",
@@ -22736,7 +22736,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Kuzenin dağ köyünde yaşarken kış sabahları eskiden vahşi kuşları besler miydi?",
@@ -22785,7 +22785,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Liman Operasyonu (Usually + Present Simple)",
     "tr": "Liman görevlileri fırtına uyarısı aldıklarında genellikle küçük balıkçı teknelerini güvenli rıhtıma çekerler.",
@@ -22834,7 +22834,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Harbor workers) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('tow')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Konaklama ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Halam dağ evini yönetirken her akşam misafirler için sıcak bitki çayı hazırlardı.",
@@ -22883,7 +22883,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my aunt managed...') вживається 'used to + початкове дієслово (prepare)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Demiryolu ve Teknik Bakım (Usually + Present Simple)",
     "tr": "Demiryolu makinistleri sabah seferlerine başlamadan önce genellikle hat sinyallerini kontrol ederler.",
@@ -22981,7 +22981,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kültür ve Etkinlik Programı (doesn't usually)",
     "tr": "Bölgesel sanat merkezimiz yağmurlu sonbahar hafta sonlarında genellikle açık hava konserleri düzenlemez.",
@@ -23030,7 +23030,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Spor ve Taşınma (Where did ... use to?)",
     "tr": "Kuzenlerin yeni spor mağazası açılmadan önce kış kayak ekipmanlarını eskiden nereden kiralardı?",
@@ -23079,7 +23079,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Tasarım ve İş İletişimi (How do ... usually?)",
     "tr": "Grafik tasarımcılar bir projeyi bitirdikten sonra büyük görsel dosyalarını müşterilerle genellikle nasıl paylaşırlar?",
@@ -23128,7 +23128,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Çevre (There used to be)",
     "tr": "Belediye çok katlı otoparkı inşa etmeden önce eski hastanenin arkasında eskiden sessiz bir botanik bahçesi vardı.",
@@ -23177,7 +23177,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати місця, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Havacılık ve Operasyon (Does ... usually?)",
     "tr": "Uçuş harekat uzmanı kalkış saatlerini onaylamadan önce hava radarlarını genellikle kontrol eder mi?",
@@ -23226,7 +23226,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Tamir (Did ... use to?)",
     "tr": "Ağabeyin mühendislik okurken garajda eskiden klasik bisikletleri tamir eder miydi?",
@@ -23275,7 +23275,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Fotoğrafçılık ve Hazırlık (Usually + Present Simple)",
     "tr": "Deneyimli fotoğrafçılar açık havada çekim yapmadan önce genellikle kamera lenslerini ayarlar ve pil seviyelerini kontrol ederler.",
@@ -23324,7 +23324,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Experienced photographers) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('adjust', 'check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Kültür ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kuzenim şehir tiyatrosunda çalışırken her gösteriden önce sahne kostümlerini dikkatlice ütülerdi.",
@@ -23373,7 +23373,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my cousin worked...') вживається 'used to + початкове дієслово (iron)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Spor ve Günlük Yaşam (Usually + Present Simple)",
     "tr": "Cankurtaranlar sabah dersi başlamadan önce genellikle yüzme havuzunu dikkatlice kontrol ederler.",
@@ -23422,7 +23422,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Finans (didn't use to)",
     "tr": "Nora yeni muhasebe yazılımını öğrenmeden önce dijital elektronik tablolar kullanmazdı.",
@@ -23471,7 +23471,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Eğitim ve Müze Programı (doesn't usually)",
     "tr": "Doğa tarihi müzemiz yaz aylarında genellikle hafta sonu çocuk atölyeleri düzenlemez.",
@@ -23520,7 +23520,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Ailen yeni fırın açılmadan önce taze tam buğday ekmeğini eskiden nereden satın alırdı?",
@@ -23569,7 +23569,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Seyahat ve Ulaşım (How do ... usually?)",
     "tr": "Turistler adaya vardıklarında sahil otellerine genellikle nasıl ulaşırlar?",
@@ -23618,7 +23618,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Yapı (There used to be)",
     "tr": "Belediye yeni bilim kütüphanesini inşa etmeden önce eski belediye binasının yanında eskiden tarihi bir taş kemer vardı.",
@@ -23667,7 +23667,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Eğitim Programı (Does ... usually?)",
     "tr": "Galeri yöneticisi sergi açılışından önce sanatçıların biyografilerini broşürde genellikle kontrol eder mi?",
@@ -23716,7 +23716,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Spor ve Okul Takımı (Did ... use to?)",
     "tr": "Kardeşin lise yüzme takımındayken sabah derslerinden önce eskiden havuzda antrenman yapar mıydı?",
@@ -23765,7 +23765,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Tıp ve Ameliyathane Hazırlığı (Usually + Present Simple)",
     "tr": "Cerrahi hemşireleri ameliyattan önce genellikle tüm tıbbi aletleri sterilize eder ve hazırlık listesini kontrol ederler.",
@@ -23814,7 +23814,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Surgical nurses) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('sterilize', 'check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Kültür ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kuzenim şehir akvaryumunda çalışırken her sabah ziyaretçiler gelmeden önce büyük mercan tanklarını temizlerdi.",
@@ -23863,7 +23863,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my cousin worked...') вживається 'used to + початкове дієслово (clean)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havacılık ve Teknik Bakım (Usually + Present Simple)",
     "tr": "Uçak teknisyenleri her uçuştan önce genellikle iniş takımlarını ve hidrolik sistemleri kontrol ederler.",
@@ -23912,7 +23912,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Yaşam Tarzı (didn't use to)",
     "tr": "Elena beslenme kursuna katılmadan önce yemeklerini eskiden taze otlarla tatlandırmazdı.",
@@ -23961,7 +23961,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Eğitim ve Planetaryum Programı (doesn't usually)",
     "tr": "Şehir planetaryumumuz hafta içi sabahları genellikle halka açık uzay gösterimleri düzenlemez.",
@@ -24010,7 +24010,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Ailen yeni kırtasiye dükkanı açılmadan önce okul defterlerini eskiden nereden satın alırdı?",
@@ -24059,7 +24059,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Teknoloji ve Eğitim (How do ... usually?)",
     "tr": "Araştırmacılar saha gezisinden döndükten sonra topladıkları verileri genellikle nasıl kaydederler?",
@@ -24108,7 +24108,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni spor kompleksini inşa etmeden önce nehir kıyısındaki parkın yanında eskiden eski bir ahşap köprü vardı.",
@@ -24157,7 +24157,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Otel ve Misafir Hizmetleri (Does ... usually?)",
     "tr": "Otel konsiyerji misafirler geziye çıkmadan önce şehir haritalarını ve müze biletlerini genellikle hazırlar mı?",
@@ -24206,7 +24206,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Sanat ve Okul Kulübü (Did ... use to?)",
     "tr": "Kız kardeşin sanat kulübündeyken öğle aralarında eskiden kilden küçük hayvan figürleri yapar mıydı?",
@@ -24255,7 +24255,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - İtfaiye ve Acil Durum Hazırlığı (Usually + Present Simple)",
     "tr": "Kurtarma ekipleri dağ operasyonlarına katılmadan önce genellikle ilk yardım çantalarını ve el fenerlerini kontrol ederler.",
@@ -24304,7 +24304,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Rescue teams) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Eğitim ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Halam deniz fenerinde görevli olarak çalışırken her akşam gün batımından önce büyük cam mercekleri temizlerdi.",
@@ -24353,7 +24353,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my aunt worked...') вживається 'used to + початкове дієслово (clean)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Kargo Operasyonu (Usually + Present Simple)",
     "tr": "Liman vinç operatörleri konteynerleri gemiye yüklemeden önce genellikle güvenlik kilitlerini kontrol ederler.",
@@ -24402,7 +24402,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Seyahat (didn't use to)",
     "tr": "Leo akıllı telefon kullanmaya başlamadan önce tatillerde eskiden dijital biletler saklamazdı.",
@@ -24451,7 +24451,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Turizm ve Sezonluk Program (doesn't usually)",
     "tr": "Dağ teleferik istasyonumuz şiddetli rüzgarlı günlerde genellikle akşam seferleri düzenlemez.",
@@ -24500,7 +24500,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Kuzenlerin yeni bahçe merkezi açılmadan önce meyve fidanlarını eskiden nereden satın alırlardı?",
@@ -24549,7 +24549,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Müze ve Eğitim (How do ... usually?)",
     "tr": "Okul grupları sanat müzesini ziyaret ettikten sonra etkinlik formlarını genellikle nasıl teslim ederler?",
@@ -24598,7 +24598,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni yaya köprüsünü inşa etmeden önce kanalın kıyısında eskiden küçük bir taş değirmen vardı.",
@@ -24647,7 +24647,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Veteriner ve Klinik Rutini (Does ... usually?)",
     "tr": "Veteriner hekim muayeneye başlamadan önce evcil hayvanın sağlık kayıtlarını genellikle inceler mi?",
@@ -24696,7 +24696,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Kuzenin doğa kulübündeyken ilkbaharda eskiden göl kenarındaki kuşları gözlemler miydi?",
@@ -24745,7 +24745,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Müzik ve Konser Hazırlığı (Usually + Present Simple)",
     "tr": "Orkestra müzisyenleri konser başlamadan önce genellikle enstrümanlarını akort eder ve notalarını düzenlerler.",
@@ -24794,7 +24794,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Orchestra musicians) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('tune', 'organize')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Arkeoloji ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Amcam arkeolojik kazı alanında çalışırken her öğleden sonra eski çömlek parçalarını dikkatlice fırçalardı.",
@@ -24843,7 +24843,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my uncle worked...') вживається 'used to + початкове дієслово (brush)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Meteoroloji ve Veri Toplama (Usually + Present Simple)",
     "tr": "Hava istasyonu teknisyenleri sabah raporunu göndermeden önce genellikle rüzgar sensörlerini ve yağmur ölçerleri kontrol ederler.",
@@ -24892,7 +24892,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Yaşam Tarzı (didn't use to)",
     "tr": "Marcus bahçecilik kursuna katılmadan önce kendi sebzelerini balkonda eskiden yetiştirmezdi.",
@@ -24941,7 +24941,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kültür ve Festival Programı (doesn't usually)",
     "tr": "Açık hava sinemamız serin ilkbahar akşamlarında genellikle gece yarısı gösterimleri düzenlemez.",
@@ -24990,7 +24990,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Ailen yeni organik pazar açılmadan önce taze keçi peynirini eskiden nereden satın alırdı?",
@@ -25039,7 +25039,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Gönüllülük ve Çevre (How do ... usually?)",
     "tr": "Gönüllüler sahil temizliğinden sonra topladıkları plastik atıkları geri dönüşüm merkezine genellikle nasıl taşırlar?",
@@ -25088,7 +25088,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Günlük Yaşam (There used to be)",
     "tr": "Park açılmadan önce meydanın yanında eskiden küçük bir meyve pazarı vardı.",
@@ -25137,7 +25137,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати місця, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Okul ve Kütüphane Rutini (Does ... usually?)",
     "tr": "Kütüphaneci yeni kitapları ödünç almamıza izin vermeden önce öğrenci kartlarını genellikle kontrol eder mi?",
@@ -25186,7 +25186,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Fotoğrafçılık (Did ... use to?)",
     "tr": "Ağabeyin lise fotoğrafçılık kulübündeyken karanlık odada eskiden siyah beyaz fotoğraflar basar mıydı?",
@@ -25235,7 +25235,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Dalış ve Deniz Güvenliği (Usually + Present Simple)",
     "tr": "Deneyimli dalgıçlar suya girmeden önce genellikle oksijen basınç göstergelerini ve dalış maskelerini kontrol ederler.",
@@ -25284,7 +25284,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Experienced divers) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Aile ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kuzenim o güneşli kafede çalışırken her sabah eskiden taze meyve suyu hazırlardı.",
@@ -25333,7 +25333,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my cousin worked...') вживається 'used to + початкове дієслово (make)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Tarım ve Sera Yönetimi (Usually + Present Simple)",
     "tr": "Sera teknisyenleri sulama sistemini açmadan önce genellikle toprak nemini ve hava sıcaklığını kontrol ederler.",
@@ -25382,7 +25382,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Seyahat ve Dil Öğrenimi (didn't use to)",
     "tr": "Clara yurt dışında eğitim görmeye başlamadan önce yerel halkla eskiden sohbet etmekten çekinirdi, hiç konuşmazdı.",
@@ -25431,7 +25431,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Müzik ve Kültür Programı (doesn't usually)",
     "tr": "Belediye konser salonumuz yaz tatili boyunca genellikle hafta içi öğleden sonra resitalleri düzenlemez.",
@@ -25480,7 +25480,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Komşuların yeni müzik mağazası açılmadan önce piyano notalarını eskiden nereden satın alırlardı?",
@@ -25529,7 +25529,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Teknoloji ve İş İletişimi (How do ... usually?)",
     "tr": "Mimarlık ekipleri müşteri onayından sonra güncellenmiş bina planlarını genellikle nasıl arşivlerler?",
@@ -25578,7 +25578,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni yeraltı metro hattını inşa etmeden önce merkez bulvar boyunca eskiden tarihi bir tramvay yolu vardı.",
@@ -25627,7 +25627,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати об'єкти, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Eczane ve Sağlık Rutini (Does ... usually?)",
     "tr": "Eczacı reçeteli ilaçları teslim etmeden önce hastanın alerji geçmişini genellikle kontrol eder mi?",
@@ -25676,7 +25676,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Marangozluk (Did ... use to?)",
     "tr": "Amcan atölyesinde çalışırken hafta sonları eskiden eski ahşap sandalyeleri onarır mıydı?",
@@ -25725,7 +25725,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Kış Sporları ve Hazırlık (Usually + Present Simple)",
     "tr": "Kayak eğitmenleri pistlere çıkmadan önce genellikle kayak bağlamalarını ve kar koşullarını kontrol ederler.",
@@ -25774,7 +25774,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Ski instructors) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Eğitim ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Ağabeyim tarih arşivinde staj yaparken her sabah eski gazeteleri mikrofilme aktarırdı.",
@@ -25823,7 +25823,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my older brother interned...') вживається 'used to + початкове дієслово (transfer)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Enerji ve Mühendislik Rutini (Usually + Present Simple)",
     "tr": "Güneş enerjisi teknisyenleri bakım çalışmasına başlamadan önce genellikle panel voltajını ve kablo bağlantılarını kontrol ederler.",
@@ -25872,7 +25872,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Seyahat (didn't use to)",
     "tr": "Hannah çevrimdışı dil sözlüğü indirmeden önce yurtdışı seyahatlerinde eskiden kolayca menü okumazdı.",
@@ -25921,7 +25921,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Ulaşım ve Sezonluk Program (doesn't usually)",
     "tr": "Nehir gezisi teknemiz sisli sonbahar sabahlarında genellikle erken saat turları düzenlemez.",
@@ -25970,7 +25970,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Ailen yeni zanaat pazarı açılmadan önce el yapımı seramik tabakları eskiden nereden satın alırdı?",
@@ -26019,7 +26019,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Eğitim ve Teknoloji (How do ... usually?)",
     "tr": "Yüksek lisans öğrencileri çevrimiçi seminerlerden sonra araştırma notlarını genellikle nasıl düzenlerler?",
@@ -26068,7 +26068,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni açık hava spor alanını inşa etmeden önce eski okul binasının yanında eskiden küçük bir sera vardı.",
@@ -26117,7 +26117,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Eğitim Programı (Does ... usually?)",
     "tr": "Restorasyon uzmanı tabloyu temizlemeye başlamadan önce boya katmanlarını mikroskop altında genellikle inceler mi?",
@@ -26166,7 +26166,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Halan kıyı kasabasında yaşarken sabah yürüyüşlerinde eskiden renkli deniz kabukları toplar mıydı?",
@@ -26215,7 +26215,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Balıkçılık Hazırlığı (Usually + Present Simple)",
     "tr": "Kıyı balıkçıları şafakta limandan ayrılmadan önce genellikle ağlarını ve navigasyon ışıklarını kontrol ederler.",
@@ -26264,7 +26264,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Coastal fishermen) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Eğitim ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kız kardeşim şehir hastanesinde gönüllü olarak çalışırken her sabah yaşlı hastalara gazeteleri yüksek sesle okurdu.",
@@ -26313,7 +26313,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my sister volunteered...') вживається 'used to + початкове дієслово (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - İtfaiye ve Ekipman Kontrolü (Usually + Present Simple)",
     "tr": "İtfaiye müfettişleri bir binayı onaylamadan önce genellikle yangın alarmlarını ve acil çıkış kapılarını test ederler.",
@@ -26362,7 +26362,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Yaşam Tarzı (didn't use to)",
     "tr": "Daniel yemek pişirme derslerine katılmadan önce akşam yemekleri için eskiden taze makarna sosu hazırlamazdı.",
@@ -26411,7 +26411,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Spor ve Tesis Programı (doesn't usually)",
     "tr": "Belediye buz pateni pistimiz hafta içi sabahlarında genellikle halka açık seanslar düzenlemez.",
@@ -26460,7 +26460,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Kuzenlerin yeni bisiklet atölyesi açılmadan önce yedek parçaları eskiden nereden satın alırlardı?",
@@ -26509,7 +26509,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Müşteri Hizmetleri ve İletişim (How do ... usually?)",
     "tr": "Otel misafirleri konaklamaları bittikten sonra hizmet kalitesi hakkında geri bildirimlerini genellikle nasıl bırakırlar?",
@@ -26558,7 +26558,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni halk kütüphanesini inşa etmeden önce tren garının yanında eskiden küçük bir açık hava sineması vardı.",
@@ -26607,7 +26607,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Eğitim Programı (Does ... usually?)",
     "tr": "Sergi koordinatörü açılış töreninden önce davetli konuşmacıların ses mikrofonlarını genellikle test eder mi?",
@@ -26656,7 +26656,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Bahçecilik (Did ... use to?)",
     "tr": "Büyükannen kırsaldaki evinde yaşarken her sonbahar kendi bahçesinden eskiden elma suyu sıkar mıydı?",
@@ -26705,7 +26705,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Bisiklet ve Yol Güvenliği (Usually + Present Simple)",
     "tr": "Şehir bisikletçileri akşam karanlığında yola çıkmadan önce genellikle kasklarını takar ve arka lambalarını açarlar.",
@@ -26754,7 +26754,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Urban cyclists) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('put on', 'turn on')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Doğa ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Amcam yaban hayatı koruma alanında çalışırken her akşam yaralı baykuşları dikkatlice beslerdi.",
@@ -26852,7 +26852,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Çevre ve Günlük Alışkanlıklar (didn't use to)",
     "tr": "Sophia doğa yürüyüşü grubuna katılmadan önce çantasında eskiden yeniden kullanılabilir su şişesi taşımazdı.",
@@ -26901,7 +26901,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Botanik ve Ziyaret Programı (doesn't usually)",
     "tr": "Yerel botanik seramız kış tatillerinde genellikle gece turları düzenlemez.",
@@ -26950,7 +26950,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Büyükannen ve büyükbaban yeni köy pazarı açılmadan önce taze balı eskiden nereden satın alırlardı?",
@@ -26999,7 +26999,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Müze ve Teknoloji (How do ... usually?)",
     "tr": "Müze ziyaretçileri sergi salonuna girmeden önce sesli rehber cihazlarını genellikle nasıl ayırtırlar?",
@@ -27048,7 +27048,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Günlük Yaşam (There used to be)",
     "tr": "Yeni kütüphane açılmadan önce bu tepenin üzerinde eskiden sakin bir oyun parkı vardı.",
@@ -27097,7 +27097,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати місця, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Demiryolu ve Yolcu Bilgilendirme (Does ... usually?)",
     "tr": "İstasyon şefi ekspres tren varmadan önce peron değişikliklerini hoparlörden genellikle anons eder mi?",
@@ -27146,7 +27146,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Kız kardeşin kırsalda yaşarken bir defterde eskiden kurutulmuş kır çiçekleri biriktirir miydi?",
@@ -27195,7 +27195,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Dağ Bisikleti ve Güvenlik (Usually + Present Simple)",
     "tr": "Dağ bisikletçileri dik patikalardan aşağı inmeden önce genellikle frenlerini ve lastik basınçlarını kontrol ederler.",
@@ -27244,7 +27244,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Mountain bike riders) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Arıcılık ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Büyükbabam dağ köyünde arıcılık yaparken her sabah güneş doğmadan önce ahşap kovanları kontrol ederdi.",
@@ -27293,7 +27293,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my grandfather kept...') вживається 'used to + початкове дієслово (check)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Arkadaşlık ve Doğa Yürüyüşü (Usually + Present Simple)",
     "tr": "Yürüyüş yapan arkadaşlarımız yürüyüşe başlamadan önce genellikle fazladan su ve atıştırmalık alırlar.",
@@ -27342,7 +27342,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Müzik ve Sahne Deneyimi (didn't use to)",
     "tr": "Leo okul korosuna katılmadan önce seyircilerin önünde eskiden yalnız başına şarkı söylemezdi.",
@@ -27391,7 +27391,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Astronomi ve Ziyaret Programı (doesn't usually)",
     "tr": "Üniversite gözlemevimiz dolunay gecelerinde genellikle derin uzay gözlem turları düzenlemez.",
@@ -27440,7 +27440,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Komşuların yeni antika dükkanı açılmadan önce eski porselen fincanları eskiden nereden satın alırlardı?",
@@ -27489,7 +27489,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Tarım ve Kooperatif (How do ... usually?)",
     "tr": "Yerel çiftçiler hasattan sonra organik meyveleri şehirdeki pazarlara genellikle nasıl taşırlar?",
@@ -27538,7 +27538,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni bilim merkezini inşa etmeden önce eski liman yolunun kenarında eskiden tarihi bir taş fener kulesi vardı.",
@@ -27587,7 +27587,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Koruma Rutini (Does ... usually?)",
     "tr": "Seramik ustası çömlekleri fırına yerleştirmeden önce sır kaplamasını genellikle kontrol eder mi?",
@@ -27636,7 +27636,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve El Sanatları (Did ... use to?)",
     "tr": "Halan sahil kulübesinde yaşarken kış akşamlarında eskiden yün battaniyeler dokur muydu?",
@@ -27685,7 +27685,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Hazırlık (Usually + Present Simple)",
     "tr": "Kano eğitmenleri nehir gezisine başlamadan önce genellikle kürekleri kontrol eder ve can yeleklerini dağıtırlar.",
@@ -27734,7 +27734,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Canoe instructors) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'distribute')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Eğitim ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kuzenim botanik enstitüsünde çalışırken her sabah kurutulmuş bitki örneklerini dikkatlice etiketlerdi.",
@@ -27783,7 +27783,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my cousin worked...') вживається 'used to + початкове дієслово (label)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Kargo Denetimi (Usually + Present Simple)",
     "tr": "Gümrük memurları ticari gemilerden boşaltılan konteynerlerin mühürlerini genellikle kontrol ederler.",
@@ -27832,7 +27832,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Eğitim (didn't use to)",
     "tr": "Oliver çevrimiçi çalışma gruplarına katılmadan önce ders notlarını eskiden bulutta saklamazdı.",
@@ -27881,7 +27881,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Hobiler ve Sosyal Yaşam (doesn't usually)",
     "tr": "Yerel sanat kulübümüz yağmurlu kış günlerinde genellikle açık havada resim dersleri yapmaz.",
@@ -27930,7 +27930,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Komşuların yeni baharat dükkanı açılmadan önce taze çekilmiş kahve çekirdeklerini eskiden nereden satın alırlardı?",
@@ -27979,7 +27979,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Teknoloji ve İş İletişimi (How do ... usually?)",
     "tr": "Yazılım geliştiricileri bir hatayı çözdükten sonra ekip arkadaşlarına güncellemeleri genellikle nasıl bildirirler?",
@@ -28028,7 +28028,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni yaya meydanını inşa etmeden önce eski opera binasının önünde eskiden küçük bir çiçekçi dükkanı vardı.",
@@ -28077,7 +28077,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Koruma Rutini (Does ... usually?)",
     "tr": "Kütüphane yöneticisi nadir kitapları sergiye koymadan önce sayfa nemini genellikle ölçer mi?",
@@ -28126,7 +28126,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve El Sanatları (Did ... use to?)",
     "tr": "Büyükbaban emekli olmadan önce hafta sonları garajında eskiden ahşap satranç taşları oyar mıydı?",
@@ -28175,7 +28175,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havacılık ve Uçuş Güvenliği (Usually + Present Simple)",
     "tr": "Helikopter pilotları kalkıştan önce genellikle rotor kanatlarını inceler ve yakıt göstergelerini kontrol ederler.",
@@ -28224,7 +28224,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Helicopter pilots) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - El Sanatları ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Halam tekstil müzesinde çalışırken her sabah ahşap dokuma tezgahında geleneksel desenler dokurdu.",
@@ -28273,7 +28273,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my aunt worked...') вживається 'used to + початкове дієслово (weave)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Liman Kılavuzluğu (Usually + Present Simple)",
     "tr": "Liman kılavuz kaptanları büyük yük gemilerini limana yönlendirmeden önce genellikle gelgit çizelgelerini ve rüzgar akıntılarını kontrol ederler.",
@@ -28322,7 +28322,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Seyahat (didn't use to)",
     "tr": "Lucas trenle seyahat etmeye başlamadan önce sırt çantasında eskiden taşınabilir şarj cihazı taşımazdı.",
@@ -28371,7 +28371,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Bilim ve Sezonluk Program (doesn't usually)",
     "tr": "Bölgesel bilim merkezimiz bulutlu kış haftalarında genellikle açık hava astronomi geceleri düzenlemez.",
@@ -28420,7 +28420,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Büyükannen ve büyükbaban yeni yaya bulvarı açılmadan önce közlenmiş kestaneleri eskiden nereden satın alırlardı?",
@@ -28469,7 +28469,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Müze ve Misafir Karşılama (How do ... usually?)",
     "tr": "Müze gönüllüleri ana girişte uluslararası ziyaretçileri genellikle nasıl karşılarlar?",
@@ -28518,7 +28518,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
     "tr": "Belediye modern kültür merkezini inşa etmeden önce eski postanenin arkasında eskiden sessiz bir taş avlu vardı.",
@@ -28567,7 +28567,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müzik ve Sahne Tekniği (Does ... usually?)",
     "tr": "Ses mühendisi grubun provasından önce sahne mikrofonlarını ve hoparlör kablolarını genellikle test eder mi?",
@@ -28616,7 +28616,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Model Yapımı (Did ... use to?)",
     "tr": "Ağabeyin lisedeyken yağmurlu hafta sonlarında tavan arasında eskiden maket uçaklar yapar mıydı?",
@@ -28665,7 +28665,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Dağcılık ve Güvenlik Rutini (Usually + Present Simple)",
     "tr": "Dağ rehberleri grupları sırta çıkarmadan önce genellikle tırmanış kemerlerini inceler ve hava uyarılarını kontrol ederler.",
@@ -28714,7 +28714,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Mountain guides) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Denizcilik ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Amcam sahil kasabasındaki saat kulesinde çalışırken her akşam gün batımından önce mekanik dişlileri yağlardı.",
@@ -28763,7 +28763,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my uncle worked...') вживається 'used to + початкове дієслово (oil)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Matbaa ve Baskı Üretimi (Usually + Present Simple)",
     "tr": "Matbaa operatörleri yeni bir dergi sayısını basmadan önce genellikle renk örneklerini ve kağıt kalitesini kontrol ederler.",
@@ -28812,7 +28812,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Finans ve Günlük Yaşam (didn't use to)",
     "tr": "Liam finansal planlama uygulaması indirmeden önce aylık harcamalarını eskiden düzenli olarak takip etmezdi.",
@@ -28861,7 +28861,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Spor ve Mahalle Yaşamı (doesn't usually)",
     "tr": "Mahallemizdeki tenis kulübü yağmurlu günlerde genellikle açık kortları açık tutmaz.",
@@ -28910,7 +28910,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Komşuların yeni deniz ürünleri pazarı açılmadan önce taze istiridye ve midyeleri eskiden nereden satın alırlardı?",
@@ -28959,7 +28959,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Eğitim ve Bilim (How do ... usually?)",
     "tr": "Biyoloji öğrencileri laboratuvar derslerinden sonra mikroskop slaytlarını genellikle nasıl temizlerler?",
@@ -29008,7 +29008,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
     "tr": "Belediye yeni konser salonunu inşa etmeden önce nehir köprüsünün yanında eskiden tarihi bir taş su değirmeni vardı.",
@@ -29057,7 +29057,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Koruma Rutini (Does ... usually?)",
     "tr": "Arşiv teknisyeni eski parşömen belgeleri taramadan önce oda nemini genellikle ölçer mi?",
@@ -29106,7 +29106,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Bahçecilik (Did ... use to?)",
     "tr": "Halan kırsaldaki kulübesinde yaşarken her yaz bahçesinden eskiden taze lavanta demetleri kurutur muydu?",
@@ -29155,7 +29155,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Yelken Güvenliği (Usually + Present Simple)",
     "tr": "Yelken eğitmenleri kursiyerlerle denize açılmadan önce genellikle yelken iplerini inceler ve hava tahminini kontrol ederler.",
@@ -29204,7 +29204,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Sailing instructors) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Aile ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Teyzem yerel fırında çalışırken her sabah eskiden taze kurabiyeler pişirirdi.",
@@ -29253,7 +29253,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my aunt worked...') вживається 'used to + початкове дієслово (bake)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - İtfaiye ve Orman Güvenliği (Usually + Present Simple)",
     "tr": "Orman itfaiyecileri sıcak yaz mevsiminden önce genellikle su tankerlerini ve hortum bağlantılarını kontrol ederler.",
@@ -29302,7 +29302,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Seyahat ve Ulaşım (didn't use to)",
     "tr": "Clara şehir dışındaki yeni fabrikaya taşınmadan önce işe giderken eskiden banliyö trenine binmezdi.",
@@ -29351,7 +29351,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kültür ve Ziyaret Programı (doesn't usually)",
     "tr": "Tarihi saat kulesi müzemiz rüzgarlı kış günlerinde genellikle balkon gözlem turları düzenlemez.",
@@ -29400,7 +29400,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Ailen yeni organik manav açılmadan önce taze incir ve üzümleri eskiden nereden satın alırdı?",
@@ -29449,7 +29449,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Teknoloji ve Eğitim (How do ... usually?)",
     "tr": "Yüksek lisans araştırmacıları konferanslardan sonra sunum slaytlarını meslektaşlarıyla genellikle nasıl paylaşırlar?",
@@ -29498,7 +29498,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Günlük Yaşam (There used to be)",
     "tr": "Yeni tiyatro açılmadan önce parkın yanında eskiden güzel bir bisiklet dükkânı vardı.",
@@ -29547,7 +29547,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати місця, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Koruma Rutini (Does ... usually?)",
     "tr": "Kitap ciltçisi eski bir cildi onarmaya başlamadan önce sayfa kenarlarını ve dikiş ipliklerini genellikle inceler mi?",
@@ -29596,7 +29596,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Kuzenin doğa kampına katıldığında akşamları kamp ateşinin etrafında eskiden halk şarkıları söyler miydi?",
@@ -29645,7 +29645,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Ulaşım ve Demiryolu Güvenliği (Usually + Present Simple)",
     "tr": "Metro makinistleri sabah seferine başlamadan önce genellikle fren sistemini ve kapı sensörlerini kontrol ederler.",
@@ -29694,7 +29694,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Subway drivers) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Tarih ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Ağabeyim demiryolu müzesinde çalışırken her sabah müze açılmadan önce eski lokomotiflerin pirinç çanlarını parlatırdı.",
@@ -29743,7 +29743,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my older brother worked...') вживається 'used to + початкове дієслово (polish)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Astronomi ve Gözlem Rutini (Usually + Present Simple)",
     "tr": "Gözlemevi astronomları gece gözlemlerine başlamadan önce genellikle teleskop aynalarını ve nem sensörlerini kontrol ederler.",
@@ -29792,7 +29792,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Günlük Yaşam ve Çevre (didn't use to)",
     "tr": "Maya yeni ofisinde çalışmaya başlamadan önce öğle yemeği için eskiden yeniden kullanılabilir saklama kapları hazırlamazdı.",
@@ -29841,7 +29841,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Denizcilik ve Ulaşım Programı (doesn't usually)",
     "tr": "Sahil feribot terminalimiz fırtınalı kış haftalarında genellikle gece yarısı seferleri düzenlemez.",
@@ -29890,7 +29890,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Kuzenlerin yeni zanaat çarşısı açılmadan önce el yapımı deri sandaletleri eskiden nereden satın alırlardı?",
@@ -29939,7 +29939,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Çevre ve Gönüllülük (How do ... usually?)",
     "tr": "Çevre gönüllüleri park temizliğinden sonra plastik şişe kapaklarını genellikle nasıl ayırırlar?",
@@ -29988,7 +29988,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni kürek kulübünü inşa etmeden önce göl iskelesinin yanında eskiden eski bir ahşap kayıkhane vardı.",
@@ -30037,7 +30037,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Tiyatro ve Tasarım Rutini (Does ... usually?)",
     "tr": "Kostüm tasarımcısı sahne kıyafetlerini dikmeye başlamadan önce kumaş ölçülerini genellikle kontrol eder mi?",
@@ -30086,7 +30086,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve El Sanatları (Did ... use to?)",
     "tr": "Büyükbaban şehre taşınmadan önce karlı öğleden sonraları kulübesinde eskiden tahta kaşıklar oyar mıydı?",
@@ -30135,7 +30135,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Plaj Güvenliği (Usually + Present Simple)",
     "tr": "Cankurtaranlar plajı yüzücülere açmadan önce genellikle kurtarma şamandıralarını inceler ve bayrak sinyallerini kontrol ederler.",
@@ -30184,7 +30184,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Lifeguards) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Zanaat ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kuzenim şehir saatçisinde çalışırken her sabah dükkan açılmadan önce antika duvar saatlerini kurardı.",
@@ -30233,7 +30233,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my cousin worked...') вживається 'used to + початкове дієслово (wind)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Demiryolu ve Teknik Bakım (Usually + Present Simple)",
     "tr": "Demiryolu sinyal teknisyenleri ilk tren kalkmadan önce genellikle makas noktalarını ve uyarı ışıklarını kontrol ederler.",
@@ -30282,7 +30282,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Çevre ve Günlük Yaşam (didn't use to)",
     "tr": "Elena çiftçi pazarından alışveriş yapmaya başlamadan önce yanında eskiden bez alışveriş çantası taşımazdı.",
@@ -30331,7 +30331,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Denizcilik ve Turizm Programı (doesn't usually)",
     "tr": "Kıyı denizcilik merkezimiz sisli kış haftalarında genellikle akşam tekne turları düzenlemez.",
@@ -30380,7 +30380,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Komşuların yeni zanaat fırını açılmadan önce taze ekşi mayalı ekmeği eskiden nereden satın alırlardı?",
@@ -30429,7 +30429,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Eğitim ve Mimarlık (How do ... usually?)",
     "tr": "Mimarlık öğrencileri atölye projelerinden sonra bina maketlerini öğretim üyelerine genellikle nasıl sunarlar?",
@@ -30478,7 +30478,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni bisiklet yolunu inşa etmeden önce kanal köprüsünün yanında eskiden küçük bir ahşap kayıkhane vardı.",
@@ -30527,7 +30527,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Koruma Rutini (Does ... usually?)",
     "tr": "Müze küratörü hassas kumaşları sergilemeden önce nem seviyelerini genellikle kontrol eder mi?",
@@ -30576,7 +30576,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve El Sanatları (Did ... use to?)",
     "tr": "Büyükannen dağ köyünde yaşarken kış akşamlarında şömine başında eskiden yün atkılar örer miydi?",
@@ -30625,7 +30625,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Dağcılık ve Kurtarma Hazırlığı (Usually + Present Simple)",
     "tr": "Dağ kurtarma gönüllüleri karlı patikalara çıkmadan önce genellikle acil durum telsizlerini test eder ve termal battaniyeler paketlerler.",
@@ -30674,7 +30674,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Mountain rescue volunteers) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('test', 'pack')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Sanat ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Ağabeyim şehir seramik atölyesinde çalışırken her sabah fırını yakmadan önce kil kaseleri dikkatlice cilalardı.",
@@ -30723,7 +30723,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my older brother worked...') вживається 'used to + початкове дієслово (glaze)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havacılık ve Kargo Operasyonu (Usually + Present Simple)",
     "tr": "Havaalanı kargo görevlileri yükleme kapılarını kapatmadan önce genellikle bagaj etiketlerini ve güvenlik mühürlerini kontrol ederler.",
@@ -30772,7 +30772,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Günlük Yaşam (didn't use to)",
     "tr": "Daniel akıllı saat satın almadan önce sabah koşuları sırasında eskiden kalp atış hızını takip etmezdi.",
@@ -30821,7 +30821,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Turizm ve Sezonluk Program (doesn't usually)",
     "tr": "Dağ doğa müzemiz yoğun kar yağışlı kış günlerinde genellikle açık hava rehberli yürüyüşler düzenlemez.",
@@ -30870,7 +30870,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Ailen yeni çiçekçi pasajı açılmadan önce taze orkide bitkilerini eskiden nereden satın alırdı?",
@@ -30919,7 +30919,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Eğitim ve Kültür (How do ... usually?)",
     "tr": "Kütüphane görevlileri yeni bağışlanan kitapları raflara yerleştirmeden önce genellikle nasıl sınıflandırırlar?",
@@ -30968,7 +30968,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni açık hava amfitiyatrosunu inşa etmeden önce nehir kıyısındaki parkta eskiden tarihi bir taş çeşme vardı.",
@@ -31017,7 +31017,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Güvenlik Rutini (Does ... usually?)",
     "tr": "Sergi güvenlik görevlisi müzeyi kapatmadan önce tüm vitrin kilitlerini ve hareket sensörlerini genellikle kontrol eder mi?",
@@ -31066,7 +31066,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Halan kırsal bölgede yaşarken ilkbaharda orman patikalarında eskiden yabani mantar toplar mıydı?",
@@ -31115,7 +31115,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Dalış Hazırlığı (Usually + Present Simple)",
     "tr": "Deniz biyologları mercan resiflerini incelemeden önce genellikle su altı kameralarını test eder ve numune şişelerini etiketlerler.",
@@ -31164,7 +31164,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Marine biologists) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('test', 'label')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Eğitim ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kuzenim doğa tarihi müzesinde çalışırken her sabah kapılar açılmadan önce dinozor iskeletlerinin tozunu dikkatlice alırdı.",
@@ -31213,7 +31213,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my cousin worked...') вживається 'used to + початкове дієслово (dust)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Spor ve Takım Ruhu (Usually + Present Simple)",
     "tr": "Futbol takımındaki arkadaşlarımız maça başlamadan önce genellikle bacaklarını esnetir ve su içerler.",
@@ -31262,7 +31262,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних спортивних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Seyahat (didn't use to)",
     "tr": "Oliver dijital navigasyon haritaları kullanmaya başlamadan önce uzun yolculuklardan önce eskiden kağıt yol atlasları incelemezdi.",
@@ -31311,7 +31311,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kültür ve Ziyaret Programı (doesn't usually)",
     "tr": "Tarihi fener müzemiz şiddetli fırtınalı kış hafta sonlarında genellikle kule tırmanışı turları düzenlemez.",
@@ -31360,7 +31360,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Büyükannen ve büyükbaban yeni çiftlik dükkanı açılmadan önce taze tereyağını eskiden nereden satın alırlardı?",
@@ -31409,7 +31409,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Tarım ve Gıda Üretimi (How do ... usually?)",
     "tr": "Zeytin üreticileri hasattan sonra taze sıkılmış zeytinyağını şişelemeden önce genellikle nasıl depolarlar?",
@@ -31458,7 +31458,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Eğitim (There used to be)",
     "tr": "Yeni okul açılmadan önce nehrin yakınında eskiden küçük bir kitapçı vardı.",
@@ -31507,7 +31507,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати місця, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Sanat ve Galeri Rutini (Does ... usually?)",
     "tr": "Galeri ışık teknisyeni sergi açılışından önce tabloların üzerindeki spot lambalarını genellikle ayarlar mı?",
@@ -31556,7 +31556,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Kız kardeşin kırsaldaki yaz okulundayken her sabah güneş doğmadan önce eskiden nehir kıyısında eskiz çizer miydi?",
@@ -31605,7 +31605,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Balıkçılık Hazırlığı (Usually + Present Simple)",
     "tr": "Derin deniz balıkçıları limandan ayrılmadan önce genellikle radar ekranlarını test eder ve hava bültenlerini kontrol ederler.",
@@ -31654,7 +31654,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Deep-sea fishermen) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('test', 'check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Zanaat ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Amcam şehirdeki müzik aletleri atölyesinde çalışırken her sabah dükkan açılmadan önce eski kemanların yaylarını kontrol ederdi.",
@@ -31703,7 +31703,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my uncle worked...') вживається 'used to + початкове дієслово (check)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Spor ve Günlük Yaşam (Usually + Present Simple)",
     "tr": "Futbol antrenörlerimiz antrenmana başlamadan önce genellikle çim sahayı kontrol eder ve fazladan su şişesi getirirler.",
@@ -31752,7 +31752,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Günlük Yaşam (didn't use to)",
     "tr": "Nora evine akıllı termostat taktırmadan önce yatmadan önce eskiden ısıtma ayarlarını kontrol etmezdi.",
@@ -31801,7 +31801,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Botanik ve Ziyaret Programı (doesn't usually)",
     "tr": "Dağ botanik parkımız şiddetli don olaylarının yaşandığı kış haftalarında genellikle şelale patikası turları düzenlemez.",
@@ -31850,7 +31850,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Komşuların yeni baharat çarşısı açılmadan önce kurutulmuş adaçayı yapraklarını eskiden nereden satın alırlardı?",
@@ -31899,7 +31899,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Teknoloji ve Bilim (How do ... usually?)",
     "tr": "Jeoloji araştırmacıları saha gezisinden döndükten sonra topladıkları kaya örneklerini genellikle nasıl etiketlerler?",
@@ -31948,7 +31948,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
     "tr": "Belediye yeni deniz akvaryumunu inşa etmeden önce eski liman bulvarının sonunda eskiden tarihi bir taş fener kulesi vardı.",
@@ -31997,7 +31997,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Koruma Rutini (Does ... usually?)",
     "tr": "Restorasyon uzmanı eski ahşap heykelleri cilalamadan önce yüzey nemini genellikle ölçer mi?",
@@ -32046,7 +32046,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Büyükbaban kırsaldaki çiftliğinde yaşarken her ilkbahar ahşap kuş yuvalarını eskiden boyar mıydı?",
@@ -32095,7 +32095,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Demiryolu ve Güvenlik Rutini (Usually + Present Simple)",
     "tr": "Yüksek hızlı tren makinistleri sefer başlamadan önce genellikle fren basınçlarını test eder ve sinyal ekranlarını kontrol ederler.",
@@ -32144,7 +32144,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (High-speed train drivers) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('test', 'check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Restorasyon ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kuzenim tarihi saat atölyesinde çalışırken her sabah dükkan açılmadan önce eski cep saatlerinin camlarını dikkatlice parlatırdı.",
@@ -32193,7 +32193,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my cousin worked...') вживається 'used to + початкове дієслово (polish)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Liman Güvenliği (Usually + Present Simple)",
     "tr": "Fener teknisyenleri fırtına sezonundan önce genellikle kıyı fenerlerinin yedek jeneratörlerini ve ışık sensörlerini kontrol ederler.",
@@ -32242,7 +32242,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Eğitim (didn't use to)",
     "tr": "Sophia dijital çizim tableti satın almadan önce eskiden bilgisayar ekranında eskiz çizmezdi.",
@@ -32291,7 +32291,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Turizm ve Sezonluk Program (doesn't usually)",
     "tr": "Kıyı kuş gözlem merkezimiz yoğun sisli sonbahar sabahlarında genellikle tekne safarileri düzenlemez.",
@@ -32340,7 +32340,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Ailen yeni zanaat çikolatacısı açılmadan önce el yapımı trüf çikolataları eskiden nereden satın alırdı?",
@@ -32389,7 +32389,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Teknoloji ve Yayıncılık (How do ... usually?)",
     "tr": "Podcast yapımcıları bir bölümü kaydettikten sonra ses dosyalarını dinleyicilerle genellikle nasıl paylaşırlar?",
@@ -32438,7 +32438,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Günlük Yaşam (There used to be)",
     "tr": "Belediye yeni apartmanı inşa etmeden önce istasyonun karşısında eskiden şirin bir dondurmacı vardı.",
@@ -32487,7 +32487,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати місця, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Koruma Rutini (Does ... usually?)",
     "tr": "Seramik küratörü antik vazoları sergilemeden önce kırık parçaların birleşim yerlerini genellikle inceler mi?",
@@ -32536,7 +32536,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Halan kırsaldaki çiftliğinde yaşarken her sonbahar ceviz ağaçlarından eskiden taze ceviz toplar mıydı?",
@@ -32585,7 +32585,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Liman Güvenliği (Usually + Present Simple)",
     "tr": "Kurtarma botu kaptanları denize açılmadan önce genellikle pusula ayarlarını kontrol eder ve can yeleklerini incelerler.",
@@ -32634,7 +32634,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Rescue boat captains) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('check', 'inspect')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Zanaat ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Amcam şehirdeki vitray atölyesinde çalışırken her sabah dükkan açılmadan önce renkli cam parçalarını dikkatlice cilalardı.",
@@ -32683,7 +32683,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my uncle worked...') вживається 'used to + початкове дієслово (polish)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Teleferik ve Dağ Güvenliği (Usually + Present Simple)",
     "tr": "Teleferik mühendisleri sabah seferlerine başlamadan önce genellikle çelik halatları ve fren sistemlerini kontrol ederler.",
@@ -32732,7 +32732,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Günlük Yaşam ve Teknoloji (didn't use to)",
     "tr": "Hannah e-kitap okuyucu satın almadan önce uzun tren yolculuklarında eskiden dijital kitap okumazdı.",
@@ -32781,7 +32781,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Astronomi ve Ziyaret Programı (doesn't usually)",
     "tr": "Dağ planetaryum merkezimiz yoğun kar fırtınalı kış gecelerinde genellikle açık teras teleskop seansları düzenlemez.",
@@ -32830,7 +32830,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Ailen yeni organik peynir dükkanı açılmadan önce taze keçi peynirini eskiden nereden satın alırdı?",
@@ -32879,7 +32879,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Bilim ve Çevre Araştırması (How do ... usually?)",
     "tr": "Deniz araştırmacıları saha gezisinden döndükten sonra topladıkları su örneklerini genellikle nasıl saklarlar?",
@@ -32928,7 +32928,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
     "tr": "Belediye yeni açık hava buz pistini inşa etmeden önce eski belediye parkının ortasında eskiden tarihi bir taş köşk vardı.",
@@ -32977,7 +32977,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Koruma Rutini (Does ... usually?)",
     "tr": "Halı restoratörü eski dokumaları yıkamadan önce doğal boyaların renk dayanıklılığını genellikle test eder mi?",
@@ -33026,7 +33026,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve El Sanatları (Did ... use to?)",
     "tr": "Halan kırsaldaki evinde yaşarken her ilkbahar kendi bahçesinden eskiden taze papatya çiçekleri kurutur muydu?",
@@ -33075,7 +33075,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Liman Güvenliği (Usually + Present Simple)",
     "tr": "Fırtına gözlemcileri liman uyarısı yayınlamadan önce genellikle rüzgar hızı göstergelerini kontrol eder ve dalga yüksekliğini ölçerler.",
@@ -33124,7 +33124,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Storm observers) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('check', 'measure')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Bilim ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Halam şehir gözlemevinde çalışırken her akşam gece turlarından önce pirinç teleskopların merceklerini dikkatlice silerdi.",
@@ -33173,7 +33173,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my aunt worked...') вживається 'used to + початкове дієслово (wipe)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Açık Hava ve Günlük Yaşam (Usually + Present Simple)",
     "tr": "Kamp liderlerimiz çocukları dışarı çıkarmadan önce genellikle hava durumunu kontrol eder ve sıcak battaniyeler alırlar.",
@@ -33222,7 +33222,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Çevre ve Günlük Yaşam (didn't use to)",
     "tr": "Maya çevre dostu kafede çalışmaya başlamadan önce yanında eskiden yeniden kullanılabilir kahve bardağı taşımazdı.",
@@ -33271,7 +33271,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Kültür ve Sezonluk Program (doesn't usually)",
     "tr": "Kıyı botanik bahçemiz rüzgarlı sonbahar haftalarında genellikle açık hava akşam konserleri düzenlemez.",
@@ -33320,7 +33320,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Komşuların yeni kuruyemiş dükkanı açılmadan önce taze kavrulmuş bademleri eskiden nereden satın alırlardı?",
@@ -33418,7 +33418,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
     "tr": "Belediye yeni yat limanını inşa etmeden önce eski balıkçı limanının yanında eskiden tarihi bir taş deniz feneri vardı.",
@@ -33467,7 +33467,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Tiyatro ve Sahne Rutini (Does ... usually?)",
     "tr": "Sahne amiri tiyatro gösterisi başlamadan önce ışık işaretlerini ve perde halatlarını genellikle kontrol eder mi?",
@@ -33516,7 +33516,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve El Sanatları (Did ... use to?)",
     "tr": "Büyükbaban apartmana taşınmadan önce her ilkbahar arka bahçesinde eskiden ahşap flütler oyar mıydı?",
@@ -33565,7 +33565,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Ulaşım Güvenliği (Usually + Present Simple)",
     "tr": "Feribot kaptanları ada limanından ayrılmadan önce genellikle motor göstergelerini kontrol eder ve cankurtaran filikalarının kilitlerini incelerler.",
@@ -33614,7 +33614,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Ferry captains) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('check', 'inspect')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Zanaat ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Amcam eski radyo tamir atölyesinde çalışırken her sabah müşteriler gelmeden önce ahşap radyoların frekanslarını dikkatlice ayarlardı.",
@@ -33663,7 +33663,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my uncle worked...') вживається 'used to + початкове дієслово (tune)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Meteoroloji ve Dağ İstasyonu (Usually + Present Simple)",
     "tr": "Dağ hava istasyonu operatörleri günlük tahminleri göndermeden önce genellikle barometre ölçümlerini ve güneş panellerini kontrol ederler.",
@@ -33712,7 +33712,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Su Sporları ve Hazırlık (didn't use to)",
     "tr": "Liam kıyı kano kulübüne katılmadan önce çantasına eskiden su geçirmez harita kılıfı koymazdı.",
@@ -33761,7 +33761,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Doğa ve Sezonluk Program (doesn't usually)",
     "tr": "Dağ yaban hayatı merkezimiz buzlu Ocak haftalarında genellikle rehberli kar ayakkabısı yürüyüşleri düzenlemez.",
@@ -33810,7 +33810,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Komşuların yeni çiftlik pazarı açılmadan önce taze sıkılmış elma şırasını eskiden nereden satın alırlardı?",
@@ -33859,7 +33859,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Sanat ve Eğitim (How do ... usually?)",
     "tr": "Sanat öğrencileri hafta sonu atölyesini bitirdikten sonra çizimlerini genellikle nasıl düzenlerler?",
@@ -33908,7 +33908,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Altyapı (There used to be)",
     "tr": "Belediye yeni tramvay hattını inşa etmeden önce dar kanalın üzerinde eskiden tarihi bir taş köprü vardı.",
@@ -33957,7 +33957,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Tiyatro ve Sahne Rutini (Does ... usually?)",
     "tr": "Tiyatro ışık yönetmeni akşam provası başlamadan önce sahne spotlarını genellikle test eder mi?",
@@ -34006,7 +34006,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve El Sanatları (Did ... use to?)",
     "tr": "Büyükannen dağ köyünde yaşarken her kış ahşap dokuma tezgahında eskiden renkli kilimler dokur muydu?",
@@ -34055,7 +34055,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Denizcilik ve Liman Güvenliği (Usually + Present Simple)",
     "tr": "Liman römorkör kaptanları gemileri rıhtıma yanaştırmadan önce genellikle çekme halatlarını inceler ve telsiz kanallarını test ederler.",
@@ -34104,7 +34104,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Harbor tugboat captains) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'test')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Zanaat ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Kuzenim cam üfleme atölyesinde çalışırken her sabah fırınlar ısınmadan önce uzun metal üfleme borularını dikkatlice temizlerdi.",
@@ -34153,7 +34153,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my cousin worked...') вживається 'used to + початкове дієслово (clean)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Altyapı ve Köprü Bakımı (Usually + Present Simple)",
     "tr": "Köprü bakım mühendisleri yoğun kış rüzgarlarından önce genellikle askı kablolarını ve genleşme derzlerini kontrol ederler.",
@@ -34202,7 +34202,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Doğa Yürüyüşü ve Hazırlık (didn't use to)",
     "tr": "Leo kış yürüyüş kulübüne katılmadan önce sırt çantasına eskiden yalıtımlı çelik termos koymazdı.",
@@ -34251,7 +34251,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Bilim ve Sezonluk Program (doesn't usually)",
     "tr": "Alp buzul müzemiz fırtınalı Şubat haftalarında genellikle buz mağarası keşif turları düzenlemez.",
@@ -34300,7 +34300,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Ailen yeni aktar dükkanı açılmadan önce el yapımı bitki çaylarını eskiden nereden satın alırdı?",
@@ -34349,7 +34349,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Bilim ve Ormancılık Araştırması (How do ... usually?)",
     "tr": "Ormancılık öğrencileri saha araştırmaları sırasında yaşlı ağaçların gövde çaplarını genellikle nasıl ölçerler?",
@@ -34398,7 +34398,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
     "tr": "Belediye yeni teknoloji parkını inşa etmeden önce eski demiryolu köprüsünün yanında eskiden tarihi bir taş tahıl ambarı vardı.",
@@ -34447,7 +34447,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Koruma Rutini (Does ... usually?)",
     "tr": "Tekstil küratörü eski ipek duvar halılarını sergilemeden önce oda sıcaklığını genellikle kontrol eder mi?",
@@ -34496,7 +34496,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Büyükannen dağ kulübesinde yaşarken her sonbahar tavan arasında eskiden yabani kuşburnu kurutur muydu?",
@@ -34545,7 +34545,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Dağcılık ve Buzul Güvenliği (Usually + Present Simple)",
     "tr": "Buzul rehberleri yürüyüşçüleri buzula çıkarmadan önce genellikle buz kramponlarını inceler ve hava bültenlerini kontrol ederler.",
@@ -34594,7 +34594,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Glacier guides) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('inspect', 'check')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Denizcilik ve Zaman Yan Cümlesi (Used to + V1)",
     "tr": "Amcam sahil kasabasındaki ahşap tekne atölyesinde çalışırken her sabah dükkan açılmadan önce eski pusula kutularını dikkatlice cilalardı.",
@@ -34643,7 +34643,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my uncle worked...') вживається 'used to + початкове дієслово (varnish)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Komşuluk ve Bahçe (Usually + Present Simple)",
     "tr": "Komşularımız yağmur mevsimi başlamadan önce genellikle bahçe giderlerini temizler ve genç ağaçları bağlarlar.",
@@ -34692,7 +34692,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Günlük Yaşam ve Çevre (didn't use to)",
     "tr": "Clara mahalledeki sıfır atık dükkanına gitmeye başlamadan önce evde eskiden cam baharat kavanozlarını yeniden doldurmazdı.",
@@ -34741,7 +34741,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Sinema ve Sosyal Yaşam (doesn't usually)",
     "tr": "Mahallemizdeki sinema soğuk Şubat hafta sonlarında genellikle açık hava filmi göstermez.",
@@ -34790,7 +34790,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Komşuların yeni şarküteri dükkanı açılmadan önce taze keçi peyniri ve zeytinleri eskiden nereden satın alırlardı?",
@@ -34839,7 +34839,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Bilim ve Akademik Rutin (How do ... usually?)",
     "tr": "Astronomi öğrencileri gece gözlemlerini tamamladıktan sonra yıldız haritalarını genellikle nasıl güncellerler?",
@@ -34888,7 +34888,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir Dönüşümü ve Mimari (There used to be)",
     "tr": "Belediye yeni açık hava kültür meydanını inşa etmeden önce eski liman bulvarının ortasında eskiden tarihi bir taş saat kulesi vardı.",
@@ -34937,7 +34937,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Müze ve Koruma Rutini (Does ... usually?)",
     "tr": "Müzik aletleri restoratörü eski piyanoları akort etmeden önce ahşap ses tahtasını genellikle inceler mi?",
@@ -34986,7 +34986,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярну роботу в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hobi ve Doğa (Did ... use to?)",
     "tr": "Halan kırsaldaki evinde yaşarken her ilkbahar kendi bahçesinden eskiden taze nane yaprakları toplar mıydı?",
@@ -35035,7 +35035,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Havacılık ve Uçuş Hazırlığı (Usually + Present Simple)",
     "tr": "Sıcak hava balonu pilotları şafakta havalanmadan önce genellikle brülör valflerini test eder ve rüzgar yönünü kontrol ederler.",
@@ -43463,7 +43463,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому вживається 'used to + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Günlük Yaşam ve Ev İşleri (Usually + Present Simple)",
     "tr": "Yola çıkmadan önce genellikle pencereleri kapatır ve çiçekleri sularız.",
