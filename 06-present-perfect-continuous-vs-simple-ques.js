@@ -1,6 +1,6 @@
 const PPCS_QUESTION_BANK = [
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Tren Garında Bekleyiş (Perfect Continuous)",
     "tr": "Kırk dakikadır tren garında bekliyoruz.",
@@ -49,7 +49,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для дій, що почалися в минулому і тривають досі з 'for/since', використовується 'have/has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Tanışıklık Süresi (Stative Verb)",
     "tr": "En iyi arkadaşımı 2019'dan beri tanıyorum.",
@@ -98,7 +98,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану і не приймає '-ing'. Тривалість від минулого до теперішнього виражається через 'have/has + V3 (known)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Dil Öğrenme Süreci (Perfect Continuous Wh-)",
     "tr": "Arkadaşlarınla ne zamandır İngilizce öğreniyorsun?",
@@ -147,7 +147,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і будується за схемою 'How long + have/has + підмет + been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kafe Sohbeti (Perfect Simple)",
     "tr": "O bugün kafede üç fincan kahve içti.",
@@ -196,7 +196,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано завершену кількість ('three cups'), акцент робиться на результаті, тому вживається 'has + V3 (drunk)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonu Antrenmanı (Perfect Continuous)",
     "tr": "Sabah saat sekizden beri spor salonunda antrenman yapıyorum.",
@@ -245,7 +245,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий момент' утворюються за формулою 'have/has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kitap Sayfası Miktarı (Perfect Simple Wh-)",
     "tr": "Bugün o seyahat kitabının kaç sayfasını okudun?",
@@ -392,7 +392,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли йдеться про те, скільки місць відвідано або справ завершено, вживається 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Havaalanı Bekleyişi - Gecikmeli Uçuş (Perfect Continuous)",
     "tr": "Yolcular iki saattir biniş kapısının önünde bekliyorlar.",
@@ -539,7 +539,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість очікування, вживайте 'How long + have/has + підмет + been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Feribot Yolculuğu Sayısı (Perfect Simple Wh-)",
     "tr": "Bu yaz adaya feribotla kaç kez gittin?",
@@ -588,7 +588,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли запитується, скільки разів хтось відвідав місце і повернувся ('How many times'), вживається 'have/has been to'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Yeni Şehir Keşfi (Perfect Continuous Negative)",
     "tr": "Son birkaç gündür yeni şehri keşfetmiyoruz çünkü yağmur yağıyor.",
@@ -784,7 +784,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словом 'already' (вже) для опису завершених дій вживається Present Perfect Simple ('have/has + V3')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Tren Yolculuğu ve Okuma Süreci (Perfect Continuous Wh-)",
     "tr": "Trene bindiğimizden beri çantanda hangi kitabı okuyorsun?",
@@ -833,7 +833,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для незавершених дій, що тривають з певного моменту в минулому ('since + Past Simple'), вживається 'Which + іменник + have/has + підмет + been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili Tuzağı - Duygu ve Tercih (Stative Verb)",
     "tr": "Bu sahil kafesine ilk geldiğimizden beri burayı her zaman sevdik.",
@@ -931,7 +931,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях до підмета зі словом 'Who' дієслово вживається в однині за формулою 'Who + has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Miktar vs. Süreç Ayrımı - Antrenman ve Mesafe (Perfect Simple)",
     "tr": "Koşucu bu hafta parkta şimdiden yirmi kilometre koştu.",
@@ -980,7 +980,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для тривалості ('for two hours') вживається Continuous, а для завершеної відстані чи кількості ('twenty kilometers') — Perfect Simple ('has run')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Müzik Pratiği (Perfect Continuous)",
     "tr": "Sophia iki saattir müzik odasında piyano çalışıyor.",
@@ -1029,7 +1029,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for two hours'), що почалася в минулому і триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Sevgi ve Aidiyet (Stative Verb)",
     "tr": "Liam ve Noah buraya taşındıklarından beri bu sahil kasabasını seviyorlar.",
@@ -1078,7 +1078,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Love' є дієсловом стану і не приймає '-ing'; почуття, що тривають від минулого дотепер зі словом 'since', виражаються через 'have/has + V3 (loved)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Mutfakta Yemek Pişirme Süresi (Perfect Continuous Wh-)",
     "tr": "Kuzenlerin mutfakta ne zamandır akşam yemeği pişiriyor?",
@@ -1127,7 +1127,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Fırın Alışverişi (Perfect Simple)",
     "tr": "Bu sabah köşedeki fırından dört taze kruvasan aldım.",
@@ -1176,7 +1176,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four fresh croissants'), акцент робиться на результаті, тому вживається 'have/has + V3 (bought)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Doğa Yürüyüşü ve Tırmanış (Perfect Continuous)",
     "tr": "Doğa yürüyüşçüleri sabah dokuzdan beri bu orman patikasına tırmanıyorlar.",
@@ -1225,7 +1225,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі активні дії зі словом 'since + початковий час' утворюються за формулою 'have/has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Resim Çizme (Perfect Continuous)",
     "tr": "Emma bir saattir masada renkli resimler çiziyor.",
@@ -1274,7 +1274,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for an hour'), що почалася в минулому і триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Evcil Hayvan Sahipliği (Stative Verb)",
     "tr": "Jack ve kız kardeşi geçen yazdan beri küçük beyaz bir köpeğe sahipler.",
@@ -1323,7 +1323,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. У Perfect Simple вживається 'have had / has had'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Televizyon İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "Çocuklar oturma odasında ne zamandır çizgi film izliyorlar?",
@@ -1372,7 +1372,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Meyve Yeme (Perfect Simple)",
     "tr": "Leo bugün okulda öğle yemeğinden sonra iki kırmızı elma yedi.",
@@ -1421,7 +1421,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('two red apples'), акцент робиться на результаті, тому вживається 'has + V3 (eaten)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Araba Yıkama (Perfect Continuous)",
     "tr": "Babam sabah saat ondan beri bahçede arabayı yıkıyor.",
@@ -1470,7 +1470,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі активні дії зі словом 'since + початковий час' в однині утворюються за формулою 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Müzik ve Park (Perfect Continuous)",
     "tr": "Lucas kırk beş dakikadır parkta gitar çalıyor.",
@@ -1519,7 +1519,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for forty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kartpostal Yazma (Perfect Simple)",
     "tr": "Olivia bu sabah büyükannesine üç kartpostal yazdı.",
@@ -1568,7 +1568,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('three postcards'), акцент робиться на результаті, тому вживається 'has + V3 (written)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Uyku Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kedi kanepede ne zamandır uyuyor?",
@@ -1617,7 +1617,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - İstek ve Hedef (Stative Verb)",
     "tr": "Noah doğum gününden beri yeni bir kırmızı bisiklet istiyor.",
@@ -1666,7 +1666,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Want' є дієсловом стану і не приймає '-ing'; бажання, що тривають від минулого дотепер зі словом 'since', виражаються через 'has + V3 (wanted)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Oda Temizliği (Perfect Continuous)",
     "tr": "Mia ve Chloe otuz dakikadır yatak odalarını temizliyorlar.",
@@ -1715,7 +1715,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З підметом у множині для вираження тривалості дії ('for thirty minutes') вживається 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Mesaj Sayısı (Perfect Simple Wh-)",
     "tr": "Bugün antrenörümüze kaç kısa mesaj gönderdin?",
@@ -1764,7 +1764,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому використовується Present Perfect Simple ('have/has + V3')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Yüzme Havuzu (Perfect Continuous)",
     "tr": "Ava sabah saat ondan beri otel havuzunda yüzüyor.",
@@ -1813,7 +1813,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' в однині утворюються за формулою 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - İhtiyaç Süresi (Stative Verb)",
     "tr": "Ethan iki aydır yeni koşu ayakkabılarına ihtiyaç duyuyor.",
@@ -1862,7 +1862,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Need' є дієсловом стану і не приймає '-ing'; потреби, що тривають від минулого дотепер зі словом 'for', виражаються через 'has + V3 (needed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bisiklet Sürme (Perfect Continuous)",
     "tr": "Mason okuldan beri sokakta mavi bisikletini sürüyor.",
@@ -1911,7 +1911,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Фізичні дії, що тривають з певного моменту в минулому ('since school'), в однині утворюються за формулою 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Piknik Hazırlığı (Perfect Simple)",
     "tr": "Harper bu sabah piknik için altı peynirli sandviç yaptı.",
@@ -1960,7 +1960,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('six cheese sandwiches'), акцент робиться на результаті, тому вживається 'has + V3 (made)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçe Sulama (Perfect Continuous)",
     "tr": "Oliver yirmi dakikadır bahçe çiçeklerini suluyor.",
@@ -2009,7 +2009,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Öğretmen Tanışıklığı (Stative Verb)",
     "tr": "Claire müzik öğretmenini üç yıldır tanıyor.",
@@ -2058,7 +2058,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану і не приймає '-ing'; тривалість зі словом 'for' в однині виражається через 'has + V3 (known)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Otobüs Durağında Bekleyiş (Perfect Continuous Wh-)",
     "tr": "Daniel otobüs durağında ne zamandır bekliyor?",
@@ -2107,7 +2107,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kışlık Alışveriş (Perfect Simple)",
     "tr": "Grace kış için iki sıcak ceket satın aldı.",
@@ -2156,7 +2156,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('two warm jackets'), акцент робиться на результаті, тому вживається 'has + V3 (bought)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kütüphanede Ders Çalışma (Perfect Continuous)",
     "tr": "Sam ve Lily öğleden beri kütüphanede ders çalışıyorlar.",
@@ -2205,7 +2205,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since noon') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Su İçme Miktarı (Perfect Simple Wh-)",
     "tr": "Henry bugün kaç bardak su içti?",
@@ -2254,7 +2254,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому використовується Present Perfect Simple ('has + V3 / drunk')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kurabiye Pişirme (Perfect Continuous)",
     "tr": "Nora sabahtan beri mutfakta çikolatalı kurabiye pişiriyor.",
@@ -2303,7 +2303,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since morning') в однині утворюються за формулою 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Fırın Sahipliği (Stative Verb)",
     "tr": "Annem ve babam on yıldır bu küçük fırının sahipler.",
@@ -2352,7 +2352,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; тривалість володіння зі словом 'for' у множині виражається через 'have + V3 (owned)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Dışarıda Futbol Oynama Süresi (Perfect Continuous Wh-)",
     "tr": "İkiz erkek kardeşlerin dışarıda ne zamandır futbol oynuyorlar?",
@@ -2401,7 +2401,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Garajda Tamir (Perfect Simple)",
     "tr": "Ryan bugün garajda üç kırık sandalyeyi tamir etti.",
@@ -2450,7 +2450,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('three broken chairs'), акцент робиться на результаті, тому вживається 'has + V3 (fixed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Sabah Koşusu (Perfect Continuous)",
     "tr": "Hannah ve ikiz kız kardeşi yirmi beş dakikadır sahilde koşuyorlar.",
@@ -2499,7 +2499,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty-five minutes'), що триває досі, у множині вживається 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mavi Ceket Beğenisi (Stative Verb)",
     "tr": "Caleb bu sabah mağazada gördüğünden beri o mavi ceketi beğeniyor.",
@@ -2548,7 +2548,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Like' є дієсловом стану і не приймає '-ing'; уподобання, що триває від минулого дотепер зі словом 'since', виражається через 'has + V3 (liked)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Bahçe Kapısını Boyama Süresi (Perfect Continuous Wh-)",
     "tr": "Büyükbaban bahçe kapısını ne zamandır yeşile boyuyor?",
@@ -2597,7 +2597,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - E-posta Gönderimi (Perfect Simple)",
     "tr": "Emily bugün ofisteki müdürüne beş kısa e-posta gönderdi.",
@@ -2646,7 +2646,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('five short emails'), акцент робиться на результаті, тому вживається 'has + V3 (sent)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Salonda Dans Provası (Perfect Continuous)",
     "tr": "Genç dansçılar saat ikiden beri büyük salonda pratik yapıyorlar.",
@@ -2695,7 +2695,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since two o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Elma Toplama Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün bahçedeki ağaçtan kaç tane tatlı elma topladı?",
@@ -2744,7 +2744,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Balkonda Çay İçme ve Sohbet (Perfect Continuous)",
     "tr": "Ben ve kız kardeşim kırk dakikadır balkonda sıcak çay içiyoruz.",
@@ -2793,7 +2793,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли підкреслюється тривалість ('for forty minutes') без точної кількості, у множині вживається 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Bu Kasabada Yaşama ve Bulunma (Stative Verb 'be')",
     "tr": "Teyzem 2020'den beri bu sakin köyde yaşıyor (bulunuyor).",
@@ -2842,7 +2842,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Be' є дієсловом стану і не приймає '-ing'; перебування в певному місці зі словом 'since' виражається через 'has been / have been'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Balık Tutma Süresi (Perfect Continuous Wh-)",
     "tr": "Erkek kardeşin göl kenarında ne zamandır balık tutuyor?",
@@ -2891,7 +2891,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Fotoğraf Çekimi (Perfect Simple)",
     "tr": "Owen bugün şehir hayvanat bahçesinde sekiz fotoğraf çekti.",
@@ -2940,7 +2940,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('eight photos'), акцент робиться на результаті, тому вживається 'has + V3 (taken)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Taze Meyve Suyu Hazırlama (Perfect Continuous)",
     "tr": "Sarah otuz dakikadır mutfakta taze portakal suyu sıkıyor.",
@@ -2989,7 +2989,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Okul Çantası Hazırlığı (Perfect Simple)",
     "tr": "Alice bu sabah sırt çantasına üç kalın defter yerleştirdi.",
@@ -3038,7 +3038,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('three thick notebooks'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Garajda Tamir Süresi (Perfect Continuous Wh-)",
     "tr": "Tom garajda ne zamandır eski radyosunu tamir ediyor?",
@@ -3087,7 +3087,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Sırt Çantası Sahipliği (Stative Verb)",
     "tr": "Sophie 2021'den beri bu mavi sırt çantasına sahip.",
@@ -3136,7 +3136,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Sınıfta Şarkı Söyleme (Perfect Continuous)",
     "tr": "Öğrenciler saat dokuzdan beri sınıfta yeni şarkılar söylüyorlar.",
@@ -3185,7 +3185,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since nine o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kütüphaneden Kitap Ödünç Alma (Perfect Simple Wh-)",
     "tr": "Ben bugün kütüphaneden kaç tane İngilizce hikaye kitabı ödünç aldı?",
@@ -3234,7 +3234,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Yün Atkı Örme (Perfect Continuous)",
     "tr": "Büyükannem kırk dakikadır oturma odasında sıcak bir atkı örüyor.",
@@ -3283,7 +3283,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for forty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Öğretmen Sevgisi (Stative Verb)",
     "tr": "Çocuklar eylül ayından beri yeni matematik öğretmenlerini seviyorlar.",
@@ -3332,7 +3332,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Love' є дієсловом стану і не приймає '-ing'; почуття, що тривають від минулого дотепер зі словом 'since', виражаються через 'have + V3 (loved)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Bahçede Yaprak Süpürme Süresi (Perfect Continuous Wh-)",
     "tr": "Kuzenin bahçede ne zamandır kuru yaprakları süpürüyor?",
@@ -3381,7 +3381,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kargo Teslimatı (Perfect Simple)",
     "tr": "Kurye bugün apartmanımıza altı büyük kutu teslim etti.",
@@ -3430,7 +3430,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('six large boxes'), акцент робиться на результаті, тому вживається 'has + V3 (delivered)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Karda Yürüyüş (Perfect Continuous)",
     "tr": "Julia ve David otuz dakikadır parktaki beyaz karda yürüyorlar.",
@@ -3479,7 +3479,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty minutes'), що триває досі, у множині вживається 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - İnanç ve Güven (Stative Verb 'believe')",
     "tr": "Annem çocukluğumdan beri o eski aile hikayesine inanıyor.",
@@ -3528,7 +3528,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Believe' є дієсловом стану і не приймає '-ing'; переконання, що триває від минулого дотепер зі словом 'since', виражається через 'has + V3 (believed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Çiçek Sulama Süresi (Perfect Continuous Wh-)",
     "tr": "Bahçıvan sabah güneşi altında ne zamandır gülleri suluyor?",
@@ -3577,7 +3577,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kahvaltı Hazırlığı (Perfect Simple)",
     "tr": "Isaac bu sabah kahvaltı için beş sıcak krep pişirdi.",
@@ -3626,7 +3626,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('five hot pancakes'), акцент робиться на результаті, тому вживається 'has + V3 (cooked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Masa Tenisi Maçı (Perfect Continuous)",
     "tr": "Adam ve Mark öğleden beri kulüpte masa tenisi oynuyorlar.",
@@ -3675,7 +3675,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since noon') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Muz Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Büyükannen bugün pazardan kaç tane sarı muz satın aldı?",
@@ -3724,7 +3724,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kumsalda Kumdan Kale Yapımı (Perfect Continuous)",
     "tr": "İki küçük çocuk kırk dakikadır kumdan büyük bir kale yapıyor.",
@@ -3773,7 +3773,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості будівництва ('for forty minutes'), що триває досі, у множині вживається 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Üyeliği (Stative Verb 'be')",
     "tr": "Ella geçen ocak ayından beri okul satranç kulübünde bulunuyor.",
@@ -3822,7 +3822,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Be' є дієсловом стану і не приймає '-ing'; перебування в клубі чи місці зі словом 'since' в однині виражається через 'has been'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Gemi Seyahati Süresi (Perfect Continuous Wh-)",
     "tr": "Mavi feribot açık denizde ne zamandır yol alıyor?",
@@ -3871,7 +3871,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість подорожі і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Yatak Odası Boyama (Perfect Simple)",
     "tr": "Amcam bugün yeni dairemizdeki iki yatak odasını boyadı.",
@@ -3920,7 +3920,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('two bedrooms'), акцент робиться на результаті, тому вживається 'has + V3 (painted)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kışlık Örgü (Perfect Continuous)",
     "tr": "Clara elli dakikadır salonda kalın bir kazak örüyor.",
@@ -3969,7 +3969,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for fifty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Arkadaşlığı (Stative Verb 'know')",
     "tr": "Benjamin ve Jacob ilkokuldan beri birbirlerini tanıyorlar.",
@@ -4018,7 +4018,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану і не приймає '-ing'; знайомство, що триває з минулого зі словом 'since', виражається через 'have + V3 (known)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Kütüphanede Okuma Süresi (Perfect Continuous Wh-)",
     "tr": "Natalie kütüphane masasında ne zamandır tarih kitabı okuyor?",
@@ -4067,7 +4067,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Fırın ve Kurabiye (Perfect Simple)",
     "tr": "Fırıncı bu sabah dükkan için dört tepsi elmalı turta pişirdi.",
@@ -4116,7 +4116,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four trays of apple pies'), акцент робиться на результаті, тому вживається 'has + V3 (baked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Keman Provası (Perfect Continuous)",
     "tr": "Genç müzisyenler saat üçten beri okul salonunda keman çalıyorlar.",
@@ -4165,7 +4165,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since three o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Müze Bileti Satın Alma (Perfect Simple Wh-)",
     "tr": "Samuel bugün müze gişesinden kaç tane yetişkin bileti aldı?",
@@ -4214,7 +4214,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfak Masa Temizliği (Perfect Continuous)",
     "tr": "Victoria on beş dakikadır mutfak masasını ve sandalyeleri siliyor.",
@@ -4263,7 +4263,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості прибирання ('for fifteen minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mavi Kamera Sahipliği (Stative Verb 'have')",
     "tr": "Arthur geçen nisan ayından beri küçük bir mavi kameraya sahip.",
@@ -4312,7 +4312,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Parkta Köpek Gezdirme Süresi (Perfect Continuous Wh-)",
     "tr": "Elena yeşil parkta ne zamandır beyaz köpeğini gezdiriyor?",
@@ -4361,7 +4361,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Elma Suyu Şişeleri (Perfect Simple)",
     "tr": "Market görevlisi bugün ön raflara yedi şişe elma suyu yerleştirdi.",
@@ -4410,7 +4410,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('seven bottles of apple juice'), акцент робиться на результаті, тому вживається 'has + V3 (placed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Plajda Voleybol (Perfect Continuous)",
     "tr": "Gabriel ve Mateo otuz beş dakikadır kumsalda voleybol oynuyorlar.",
@@ -4459,7 +4459,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty-five minutes'), що триває досі, у множині вживається 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Sahipliği ve Bağlılık (Stative Verb 'belong')",
     "tr": "Bu eski taş ev üç nesildir bizim ailemize ait.",
@@ -4508,7 +4508,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong' є дієсловом стану і не приймає '-ing'; приналежність, що триває зі словом 'for', виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Postanede Sıra Bekleme Süresi (Perfect Continuous Wh-)",
     "tr": "Amcan şehir postanesinde ne zamandır sıra bekliyor?",
@@ -4557,7 +4557,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість очікування і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Çiçek Buketi Hazırlığı (Perfect Simple)",
     "tr": "Çiçekçi bugün düğün salonu için beş beyaz buket hazırladı.",
@@ -4606,7 +4606,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('five white bouquets'), акцент робиться на результаті, тому вживається 'has + V3 (prepared)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Sebze Doğrama (Perfect Continuous)",
     "tr": "Aşçılar sabah sekizden beri lokanta mutfağında taze sebze doğruyorlar.",
@@ -4655,7 +4655,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Posta Pul Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Büyükbaban bugün postaneden kaç tane renkli pul satın aldı?",
@@ -4704,7 +4704,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kütüphanede Defter Düzenleme (Perfect Continuous)",
     "tr": "Sınıf arkadaşımla ben yirmi dakikadır okul dolaplarını düzenliyoruz.",
@@ -4753,7 +4753,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості впорядкування ('for twenty minutes'), що триває досі, у множині вживається 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Tatil İsteği (Stative Verb 'want')",
     "tr": "Mila ve Maya geçen mayıs ayından beri İspanya'da yaz tatili istiyorlar.",
@@ -4802,7 +4802,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Want' є дієсловом стану і не приймає '-ing'; бажання, що тривають від минулого дотепер зі словом 'since', у множині виражаються через 'have + V3 (wanted)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Koşu Süresi (Perfect Continuous Wh-)",
     "tr": "Antrenör sporcularla ne zamandır park pistinde koşuyor?",
@@ -4851,7 +4851,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kahve Fincanı Yıkama (Perfect Simple)",
     "tr": "Garson bugün öğleden sonra mutfakta dokuz beyaz fincan yıkadı.",
@@ -4900,7 +4900,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine white cups'), акцент робиться на результаті, тому вживається 'has + V3 (washed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çim Biçme (Perfect Continuous)",
     "tr": "Bahçıvan kırk dakikadır ön bahçedeki yeşil çimleri biçiyor.",
@@ -4949,7 +4949,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for forty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Sadakati ve Üyelik (Stative Verb 'be')",
     "tr": "Daniel ve Oliver geçen sonbahardan beri okul yüzme takımındalar.",
@@ -4998,7 +4998,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Be' є дієсловом стану і не приймає '-ing'; перебування в команді зі словом 'since' у множині виражається через 'have been'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Kütüphanede Çizim Süresi (Perfect Continuous Wh-)",
     "tr": "Clara sanat masasında ne zamandır suluboya manzara resmi yapıyor?",
@@ -5047,7 +5047,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Meyve Sepeti Hazırlığı (Perfect Simple)",
     "tr": "Liam bu sabah kahvaltı masası için dört taze portakal soydu.",
@@ -5096,7 +5096,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four fresh oranges'), акцент робиться на результаті, тому вживається 'has + V3 (peeled)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kütüphanede Kitap Sıralama (Perfect Continuous)",
     "tr": "Kütüphane görevlileri saat birden beri yeni çocuk kitaplarını raflara diziyorlar.",
@@ -5145,7 +5145,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since one o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Taş Toplama (Perfect Simple Wh-)",
     "tr": "Noah bugün nehir kıyısından kaç tane pürüzsüz beyaz taş topladı?",
@@ -5194,7 +5194,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Hamur Yoğurma (Perfect Continuous)",
     "tr": "Büyükannem yirmi beş dakikadır mutfakta taze ekmek hamuru yoğuruyor.",
@@ -5243,7 +5243,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Şehir Tercihi (Stative Verb 'prefer')",
     "tr": "Teyzem buraya taşındığından beri gürültülü caddeler yerine sakin parkları tercih ediyor.",
@@ -5292,7 +5292,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Prefer' є дієсловом стану і не приймає '-ing'; уподобання, що тривають від минулого дотепер зі словом 'since', в однині виражаються через 'has + V3 (preferred)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Fotoğraf Çekme Süresi (Perfect Continuous Wh-)",
     "tr": "Genç fotoğrafçı gün doğumundan beri iskelede ne zamandır kuşların fotoğrafını çekiyor?",
@@ -5341,7 +5341,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Okul Bahçesine Fidan Dikme (Perfect Simple)",
     "tr": "Öğrenciler bugün okul bahçesine sekiz genç çam fidanı dikti.",
@@ -5390,7 +5390,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('eight young pine trees'), акцент робиться на результаті, тому вживається 'have + V3 (planted)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Çorba Karıştırma (Perfect Continuous)",
     "tr": "Aşçı yirmi dakikadır mutfaktaki büyük tencerede sıcak sebze çorbasını karıştırıyor.",
@@ -5439,7 +5439,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Evcil Hayvan Sevgisi (Stative Verb 'love')",
     "tr": "Emily ve küçük erkek kardeşi geçen bahardan beri o beyaz tavşanı çok seviyorlar.",
@@ -5488,7 +5488,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Love' є дієсловом стану і не приймає '-ing'; почуття, що тривають від минулого дотепер зі словом 'since', у множині виражаються через 'have + V3 (loved)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Parkta Kayak ve Kızak Süresi (Perfect Continuous Wh-)",
     "tr": "Çocuklar karlı tepede ne zamandır kırmızı kızaklarıyla kayıyorlar?",
@@ -5537,7 +5537,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphaneye Kitap İadesi (Perfect Simple)",
     "tr": "Hannah bugün okul kütüphanesine beş kalın roman geri verdi.",
@@ -5586,7 +5586,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('five thick novels'), акцент робиться на результаті, тому вживається 'has + V3 (returned)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda İp Atlama (Perfect Continuous)",
     "tr": "Genç boksörler saat dörtten beri spor salonunda ip atlıyorlar.",
@@ -5635,7 +5635,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Postanede Mektup Tartma Miktarı (Perfect Simple Wh-)",
     "tr": "Postane görevlisi bugün gişede kaç tane uluslararası zarf tarttı?",
@@ -5684,7 +5684,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Balkonda Kuş Besleme (Perfect Continuous)",
     "tr": "Yaşlı komşum on beş dakikadır taş balkonda beyaz güvercinleri besliyor.",
@@ -5733,7 +5733,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for fifteen minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Çantası Sahipliği (Stative Verb 'have')",
     "tr": "Büyükbabam 2015'ten beri ahşap garajda o ağır demir alet çantasına sahip.",
@@ -5782,7 +5782,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Kamp Çadırı Kurma Süresi (Perfect Continuous Wh-)",
     "tr": "İzciler çam ormanında ne zamandır büyük çadırları kuruyorlar?",
@@ -5831,7 +5831,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kahvaltı Masasına Yumurta Haşlama (Perfect Simple)",
     "tr": "Büyükbabam bu sabah kahvaltı için altı taze yumurta haşladı.",
@@ -5880,7 +5880,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('six fresh eggs'), акцент робиться на результаті, тому вживається 'has + V3 (boiled)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Limonata Hazırlama (Perfect Continuous)",
     "tr": "Annem ve teyzem yirmi dakikadır mutfakta soğuk limonata hazırlıyorlar.",
@@ -5929,7 +5929,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, у множині вживається 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Gözlük İhtiyacı (Stative Verb 'need')",
     "tr": "Babam geçen yılın sonbaharından beri yeni okuma gözlüğüne ihtiyaç duyuyor.",
@@ -5978,7 +5978,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Need' є дієсловом стану і не приймає '-ing'; потреба, що триває від минулого дотепер зі словом 'since', виражається через 'has + V3 (needed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Parkta Uçurtma Uçurma Süresi (Perfect Continuous Wh-)",
     "tr": "Çocuklar rüzgarlı tepede ne zamandır renkli uçurtmalarını uçuruyorlar?",
@@ -6027,7 +6027,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kırtasiye Alışverişi (Perfect Simple)",
     "tr": "Sophia bugün kırtasiye dükkanından dört mavi tükenmez kalem satın aldı.",
@@ -6076,7 +6076,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four blue pens'), акцент робиться на результаті, тому вживається 'has + V3 (bought)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Salonda Satranç Oynama (Perfect Continuous)",
     "tr": "İki yaşlı adam saat ikiden beri parktaki taş masada satranç oynuyor.",
@@ -6125,7 +6125,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since two o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kitapçıdan Dergi Satın Alma (Perfect Simple Wh-)",
     "tr": "Lucas bugün köşedeki kitapçıdan kaç tane spor dergisi satın aldı?",
@@ -6174,7 +6174,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Cam Temizleme (Perfect Continuous)",
     "tr": "Temizlik görevlisi otuz dakikadır büyük dükkan camlarını siliyor.",
@@ -6223,7 +6223,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Sahipliği (Stative Verb 'own')",
     "tr": "Büyükbabam 2010 yılından beri göl kenarındaki o küçük ahşap tekneye sahip.",
@@ -6272,7 +6272,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від минулого дотепер зі словом 'since', в однині виражається через 'has + V3 (owned)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Mutfakta Kahve Hazırlama Süresi (Perfect Continuous Wh-)",
     "tr": "Genç barista tezgahın arkasında ne zamandır taze kahve demliyor?",
@@ -6321,7 +6321,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Havaalanında Bilet Kontrolü (Perfect Simple)",
     "tr": "Havaalanı görevlisi bugün biniş kapısında dokuz pasaport kontrol etti.",
@@ -6370,7 +6370,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine passports'), акцент робиться на результаті, тому вживається 'has + V3 (checked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kütüphanede Harita İnceleme (Perfect Continuous)",
     "tr": "Daniel ve kardeşi otuz dakikadır büyük masada eski dünya haritasını inceliyorlar.",
@@ -6419,7 +6419,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty minutes'), що триває досі, у множині вживається 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Şehir Bilgisi ve Tanıma (Stative Verb 'know')",
     "tr": "Otobüs şoförü 2012 yılından beri şehir merkezindeki tüm dar sokakları biliyor.",
@@ -6468,7 +6468,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану і не приймає '-ing'; знання, що триває від минулого дотепер зі словом 'since', в однині виражається через 'has + V3 (known)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Yüzme Süresi (Perfect Continuous Wh-)",
     "tr": "Kuzenlerin berrak göl suyunda ne zamandır yüzüyorlar?",
@@ -6517,7 +6517,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Meyve Kasası Taşıma (Perfect Simple)",
     "tr": "Çiftçi bugün sabah saatlerinde ahşap depoya altı kasa taze şeftali taşıdı.",
@@ -6566,7 +6566,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('six crates of fresh peaches'), акцент робиться на результаті, тому вживається 'has + V3 (carried)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Kahvaltı Hazırlama (Perfect Continuous)",
     "tr": "Annem ve büyükannem sabah yediden beri mutfakta sıcak poğaça pişiriyorlar.",
@@ -6615,7 +6615,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since seven in the morning') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Postanede Koli Gönderimi (Perfect Simple Wh-)",
     "tr": "Olivia bugün postaneden kaç tane küçük hediye paketi gönderdi?",
@@ -6664,7 +6664,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çit Tamiri (Perfect Continuous)",
     "tr": "Marangoz kırk dakikadır arka bahçedeki ahşap çiti onarıyor.",
@@ -6713,7 +6713,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for forty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Çantası ve Anahtar Sahipliği (Stative Verb 'have')",
     "tr": "Mekanik ustası 2018 yılından beri atölyede bu ağır çelik anahtar setine sahip.",
@@ -6762,7 +6762,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Parkta Kayak ve Paten Süresi (Perfect Continuous Wh-)",
     "tr": "Genç sporcular buz pistinde ne zamandır hızlı kayıyorlar?",
@@ -6811,7 +6811,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kahvaltı Masasına Çay Bardağı Dizme (Perfect Simple)",
     "tr": "Garson bugün kahvaltı salonundaki yuvarlak masaya sekiz cam bardak koydu.",
@@ -6860,7 +6860,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('eight glass cups'), акцент робиться на результаті, тому вживається третя форма дієслова 'has put'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Serada Bitki Sulama ve Bakım (Perfect Continuous)",
     "tr": "Genç botanikçi otuz beş dakikadır cam seradaki yeşil bitkileri suluyor.",
@@ -6909,7 +6909,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong')",
     "tr": "Daniel ve kuzeni 2019 yılından beri şehir yelken kulübüne üyeler (aitler).",
@@ -6958,7 +6958,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Gemi Güvertesinde Martı İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "Yolcular feribotun üst güvertesinde ne zamandır beyaz martıları izliyorlar?",
@@ -7007,7 +7007,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastane Tepsisine Çörek Dizme (Perfect Simple)",
     "tr": "Genç fırıncı bugün sabah saatlerinde sıcak tepsiye yedi tarçınlı çörek koydu.",
@@ -7056,7 +7056,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('seven cinnamon rolls'), акцент робиться на результаті, тому вживається 'has + V3 (placed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Müzik Odasında Flüt Çalma (Perfect Continuous)",
     "tr": "İki genç kız saat üçten beri okul müzik odasında gümüş flüt çalıyor.",
@@ -7105,7 +7105,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since three o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Müze Mağazasından Kartpostal Alma (Perfect Simple Wh-)",
     "tr": "Lucas bugün müze hediyelik eşya mağazasından kaç tane renkli kartpostal aldı?",
@@ -7154,7 +7154,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Sebze Yıkama (Perfect Continuous)",
     "tr": "Büyükannem on beş dakikadır mutfak lavabosunda taze ıspanakları yıkıyor.",
@@ -7203,7 +7203,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for fifteen minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Kitap ve Bilgi İsteği (Stative Verb 'want')",
     "tr": "Kız kardeşim geçen yazdan beri kendi küçük odası için beyaz bir kitaplık istiyor.",
@@ -7252,7 +7252,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Want' є дієсловом стану і не приймає '-ing'; бажання, що тривають від минулого дотепер зі словом 'since', в однині виражаються через 'has + V3 (wanted)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Bahçede Çiçek Dikme Süresi (Perfect Continuous Wh-)",
     "tr": "Teyzen güneşli ön bahçede ne zamandır sarı nergis dikiyor?",
@@ -7301,7 +7301,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Kitap Ödünç Verme (Perfect Simple)",
     "tr": "Okul kütüphanecisi bugün ikinci sınıf öğrencilerine dokuz resimli kitap ödünç verdi.",
@@ -7350,7 +7350,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine picture books'), акцент робиться на результаті, тому вживається третя форма дієслова 'has lent'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Atölyede Seramik Boyama (Perfect Continuous)",
     "tr": "Genç sanatçı kırk dakikadır atölyede beyaz seramik kaseleri boyuyor.",
@@ -7399,7 +7399,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for forty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Evcil Hayvan Sevgisi (Stative Verb 'like')",
     "tr": "Hannah ve kuzeni geçen kıştan beri kasaba hayvanat bahçesindeki küçük penguenleri seviyorlar.",
@@ -7448,7 +7448,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Like' є дієсловом стану і не приймає '-ing'; уподобання, що триває від минулого дотепер зі словом 'since', у множині виражається через 'have + V3 (liked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Kürek Çekme Süresi (Perfect Continuous Wh-)",
     "tr": "İki kardeş sakin gölde ne zamandır sarı kanoyu kürekle yürütüyor?",
@@ -7497,7 +7497,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Kek Dilimleme (Perfect Simple)",
     "tr": "Pastane şefi bugün öğleden sonra tezgahın üzerinde dört çikolatalı kek dilimledi.",
@@ -7546,7 +7546,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four chocolate cakes'), акцент робиться на результаті, тому вживається 'has + V3 (sliced)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda Esneme Hareketleri (Perfect Continuous)",
     "tr": "Genç jimnastikçiler sabah sekizden beri mavi minderlerin üzerinde esneme yapıyorlar.",
@@ -7595,7 +7595,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since eight in the morning') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Çiçekçi Dükkanında Saksı Satın Alma (Perfect Simple Wh-)",
     "tr": "Teyzen bugün köşedeki çiçekçiden kaç tane beyaz seramik saksı satın aldı?",
@@ -7644,7 +7644,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Sebze Doğrama (Perfect Continuous)",
     "tr": "Genç aşçı yirmi beş dakikadır büyük tahta üzerinde kırmızı havuçları dilimliyor.",
@@ -7693,7 +7693,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Çantası ve Top Sahipliği (Stative Verb 'have')",
     "tr": "Okul basketbol takımı geçen eylül ayından beri on yeni turuncu topa sahip.",
@@ -7742,7 +7742,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Kumsalda Deniz Kabuğu Toplama Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kız kardeşin güneşli sahilde ne zamandır parlak deniz kabukları topluyor?",
@@ -7791,7 +7791,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Tren İstasyonunda Bilet Basımı (Perfect Simple)",
     "tr": "Bilet memuru bugün sabah vardiyasında altı hızlı tren bileti bastı.",
@@ -7840,7 +7840,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('six express train tickets'), акцент робиться на результаті, тому вживається 'has + V3 (printed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kütüphanede Deri Kitap Ciltleme ve Onarım (Perfect Continuous)",
     "tr": "Yaşlı ciltçi otuz dakikadır küçük atölyede eski deri kitapları onarıyor.",
@@ -7889,7 +7889,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Şehir Bağlılığı (Stative Verb 'know')",
     "tr": "Müzik öğretmeni 2016 yılından beri konservatuardaki tüm genç kemancıları tanıyor.",
@@ -7938,7 +7938,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану і не приймає '-ing'; знайомство, що триває від минулого дотепер зі словом 'since', в однині виражається через 'has + V3 (known)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Limanda Yelkenli İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "Liman bekçisi taş rıhtımda ne zamandır beyaz yelkenli tekneleri izliyor?",
@@ -7987,7 +7987,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Kurabiye Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah saatlerinde müşteriler için beş kutu bademli kurabiye paketledi.",
@@ -8036,7 +8036,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('five boxes of almond cookies'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Okul Bahçesinde Basketbol Antrenmanı (Perfect Continuous)",
     "tr": "Genç oyuncular saat dörtten beri açık sahada serbest atış çalışıyorlar.",
@@ -8085,7 +8085,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Küçük Meyve Tezgahından Kavun Alma (Perfect Simple Wh-)",
     "tr": "Amcan bugün köy pazarından kaç tane tatlı sarı kavun satın aldı?",
@@ -8134,7 +8134,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Ceviz Kırma ve Pasta Hazırlığı (Perfect Continuous)",
     "tr": "Büyükannem yirmi dakikadır ahşap masada taze ceviz kırıyor.",
@@ -8183,7 +8183,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Çantası ve Dürbün Sahipliği (Stative Verb 'have')",
     "tr": "Park korucusu 2017 yılından beri gözetleme kulesinde bu güçlü dürbüne sahip.",
@@ -8232,7 +8232,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Balık Ağı Onarma Süresi (Perfect Continuous Wh-)",
     "tr": "İki yaşlı balıkçı taş iskelede ne zamandır mavi ağlarını onarıyor?",
@@ -8281,7 +8281,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Spor Salonunda Havlu Dağıtımı (Perfect Simple)",
     "tr": "Spor salonu görevlisi bugün sabah saatlerinde üyelere sekiz temiz beyaz havlu verdi.",
@@ -8330,7 +8330,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('eight clean white towels'), акцент робиться на результаті, тому вживається третя форма дієслова 'has given'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Cam Atölyesinde Şekillendirme (Perfect Continuous)",
     "tr": "Genç zanaatkar kırk beş dakikadır sıcak atölyede ince cam vazoyu şekillendiriyor.",
@@ -8379,7 +8379,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for forty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Şehir Bağlılığı (Stative Verb 'love')",
     "tr": "Daniel ve kuzeni geçen yazdan beri sahildeki bu küçük taş deniz fenerini çok seviyorlar.",
@@ -8428,7 +8428,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Love' є дієсловом стану і не приймає '-ing'; почуття, що тривають від минулого дотепер зі словом 'since', у множині виражаються через 'have + V3 (loved)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Kuş Gözlemi Süresi (Perfect Continuous Wh-)",
     "tr": "Doğa fotoğrafçıları ahşap kulübede ne zamandır beyaz kuğuları bekliyorlar?",
@@ -8477,7 +8477,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Börek Pişirme (Perfect Simple)",
     "tr": "Genç aşçı bugün sabah kahvaltısı için dört tepsi peynirli börek pişirdi.",
@@ -8526,7 +8526,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four trays of cheese pastries'), акцент робиться на результаті, тому вживається 'has + V3 (baked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kütüphanede Eski Gazeteleri İnceleme (Perfect Continuous)",
     "tr": "İki tarih öğrencisi saat ikiden beri okuma salonunda eski gazeteleri okuyor.",
@@ -8575,7 +8575,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since two o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Bahçe Kulübesinde Fidan Dikimi (Perfect Simple Wh-)",
     "tr": "Bahçıvan bugün arka bahçedeki uzun duvarın yanına kaç tane genç zeytin ağacı dikti?",
@@ -8624,7 +8624,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Taze Meyve Doğrama (Perfect Continuous)",
     "tr": "Büyükannem yirmi dakikadır beyaz tabağa tatlı kırmızı çilekleri doğruyor.",
@@ -8673,7 +8673,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Müzik Aleti Sahipliği (Stative Verb 'own')",
     "tr": "Müzik öğretmenim 2014 yılından beri evinde bu eski kahverengi çelloya sahip.",
@@ -8722,7 +8722,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від минулого дотепер зі словом 'since', в однині виражається через 'has + V3 (owned)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Sahil Yürüyüş Yolu Temizliği Süresi (Perfect Continuous Wh-)",
     "tr": "Park görevlileri sabah altından beri taş yürüyüş yolunu ne zamandır süpürüyorlar?",
@@ -8771,7 +8771,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Okul Kantininde Sandviç Satışı (Perfect Simple)",
     "tr": "Kantin görevlisi bugün öğle arasında öğrencilere dokuz sıcak tost sattı.",
@@ -8820,7 +8820,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine hot toasts'), акцент робиться на результаті, тому вживається третя форма дієслова 'has sold'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Cam Sera İçinde Fide Dikimi (Perfect Continuous)",
     "tr": "Genç bahçıvan kırk dakikadır güneşli bahçede küçük fesleğen fideleri dikiyor.",
@@ -8869,7 +8869,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for forty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Arthur ve kuzeni geçen kıştan beri şehir bisiklet kulübüne üyeler (aitler).",
@@ -8918,7 +8918,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Gemi Güvertesinde Balık Tutma Süresi (Perfect Continuous Wh-)",
     "tr": "İki arkadaş ahşap köprüde ne zamandır küçük gümüş balıkları yakalamaya çalışıyor?",
@@ -8967,7 +8967,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Muffin Süsleme (Perfect Simple)",
     "tr": "Genç pastacı bugün sabah saatlerinde altı vanilyalı keki taze yaban mersiniyle süsledi.",
@@ -9016,7 +9016,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('six vanilla muffins'), акцент робиться на результаті, тому вживається 'has + V3 (decorated)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kütüphanede Çizim Defteri Boyama (Perfect Continuous)",
     "tr": "İki sanat öğrencisi saat birden beri geniş masada suluboya resim yapıyor.",
@@ -9065,7 +9065,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since one o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Postanede Mektup Pulu Satın Alma (Perfect Simple Wh-)",
     "tr": "Ruby bugün şehir postanesinden kaç tane hatıra pulu satın aldı?",
@@ -9114,7 +9114,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Limon Dilimleme (Perfect Continuous)",
     "tr": "Genç garson yirmi dakikadır tezgahın arkasında taze sarı limonları dilimliyor.",
@@ -9163,7 +9163,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Ev ve Bahçe İsteği (Stative Verb 'want')",
     "tr": "Amcam ve teyzem geçen sonbahardan beri göl kenarında küçük ahşap bir kulübe istiyorlar.",
@@ -9212,7 +9212,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Want' є дієсловом стану і не приймає '-ing'; бажання, що тривають від минулого дотепер зі словом 'since', у множині виражаються через 'have + V3 (wanted)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Parkta Kayak Pisti Hazırlığı Süresi (Perfect Continuous Wh-)",
     "tr": "Bakım ekibi dağ yamacında ne zamandır yeni kayak pistini düzeltiyor?",
@@ -9261,7 +9261,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Spor Mağazasında Raket Satışı (Perfect Simple)",
     "tr": "Mağaza satıcısı bugün sabah vardiyasında müşterilere sekiz hafif tenis raketi sattı.",
@@ -9310,7 +9310,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('eight light tennis rackets'), акцент робиться на результаті, тому вживається третя форма дієслова 'has sold'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Cam Atölyesinde Şekillendirme ve Süre (Perfect Continuous)",
     "tr": "Genç çömlekçi kırk beş dakikadır ahşap tezgahta ıslak kil kaseleri şekillendiriyor.",
@@ -9359,7 +9359,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for forty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Daniel ve kuzeni geçen bahardan beri şehir okçuluk kulübüne üyeler (aitler).",
@@ -9408,7 +9408,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Gemi Güvertesinde Dürbünle Bakma Süresi (Perfect Continuous Wh-)",
     "tr": "İki denizci ön güvertede ne zamandır uzak adalara bakıyor?",
@@ -9457,7 +9457,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Elmalı Turta Dilimleme (Perfect Simple)",
     "tr": "Genç aşçı bugün öğle yemeği için tezgahın üzerinde dört sıcak elmalı turta dilimledi.",
@@ -9506,7 +9506,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four warm apple pies'), акцент робиться на результаті, тому вживається 'has + V3 (sliced)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda Halter Kaldırma Antrenmanı (Perfect Continuous)",
     "tr": "Genç halterciler saat beşten beri spor salonunda ağır demir barları kaldırıyorlar.",
@@ -9555,7 +9555,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since five o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Postanede Zarflara Damga Basma Miktarı (Perfect Simple Wh-)",
     "tr": "Posta memuru bugün gişede kaç tane büyük kahverengi zarfa damga bastı?",
@@ -9604,7 +9604,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Yaprak Toplama (Perfect Continuous)",
     "tr": "Bahçıvan yirmi dakikadır taş yolun üzerindeki sarı yaprakları tırmıkla topluyor.",
@@ -9653,7 +9653,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Çantası ve Pusula Sahipliği (Stative Verb 'have')",
     "tr": "Dağ rehberi 2015 yılından beri sırt çantasında bu eski pirinç pusulaya sahip.",
@@ -9702,7 +9702,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Kuş Evi Boyama Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç marangoz arka bahçede ne zamandır küçük ahşap kuş evlerini boyuyor?",
@@ -9751,7 +9751,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Spor Salonunda Su Şişesi Dağıtımı (Perfect Simple)",
     "tr": "Antrenör bugün sabah antrenmanından sonra sporculara dokuz soğuk su şişesi verdi.",
@@ -9800,7 +9800,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine cold water bottles'), акцент робиться на результаті, тому вживається третя форма дієслова 'has given'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Hamur Yoğurma (Perfect Continuous)",
     "tr": "Genç fırıncı otuz beş dakikadır ahşap tezgahta taze ekmek hamuru yoğuruyor.",
@@ -9849,7 +9849,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Emma ve kuzeni geçen yazdan beri şehir satranç kulübüne üyeler (aitler).",
@@ -9898,7 +9898,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Parkta Uçurtma Uçurma Süresi (Perfect Continuous Wh-)",
     "tr": "İki küçük çocuk yeşil tepede ne zamandır kırmızı uçurtmayı uçuruyor?",
@@ -9947,7 +9947,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Kurabiye Pişirme (Perfect Simple)",
     "tr": "Genç aşçı bugün öğleden sonra fırından beş tepsi sıcak tarçınlı kurabiye çıkardı.",
@@ -9996,7 +9996,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('five trays of warm cinnamon cookies'), акцент робиться на результаті, тому вживається 'has + V3 (baked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda İp Atlama Antrenmanı (Perfect Continuous)",
     "tr": "Genç boksörler saat dörtten beri spor salonunda hızlı ip atlıyorlar.",
@@ -10045,7 +10045,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Çiçekçide Gül Buketi Hazırlama Miktarı (Perfect Simple Wh-)",
     "tr": "Çiçekçi bugün dükkanında kaç tane kırmızı gül buketi hazırladı?",
@@ -10094,7 +10094,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çim Biçme (Perfect Continuous)",
     "tr": "Bahçıvan yirmi dakikadır ön bahçedeki uzun yeşil çimleri biçiyor.",
@@ -10143,7 +10143,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Çantası ve Dürbün Sahipliği (Stative Verb 'have')",
     "tr": "Kuş gözlemcisi 2016 yılından beri çantasında bu hafif siyah dürbüne sahip.",
@@ -10192,7 +10192,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Tekne Boyama Süresi (Perfect Continuous Wh-)",
     "tr": "İki yaşlı balıkçı küçük iskelede ne zamandır ahşap sandalı maviye boyuyor?",
@@ -10241,7 +10241,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Kitap Damgalama (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni tarih kitabına mühür bastı.",
@@ -10290,7 +10290,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine new history books'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Taze Süt Isıtma ve Çikolata Hazırlığı (Perfect Continuous)",
     "tr": "Genç barista yirmi dakikadır bakır cezvede sıcak çikolata karıştırıyor.",
@@ -10339,7 +10339,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Liam ve kardeşi geçen kıştan beri şehir yüzme kulübüne üyeler (aitler).",
@@ -10388,7 +10388,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Kürek Çekme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç sporcu berrak gölde ne zamandır mavi kanoyu kürekle yürütüyor?",
@@ -10437,7 +10437,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Elmalı Kek Dilimleme (Perfect Simple)",
     "tr": "Pastane şefi bugün öğle yemeği için tezgahta dört sıcak elmalı kek dilimledi.",
@@ -10486,7 +10486,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four warm apple cakes'), акцент робиться на результаті, тому вживається 'has + V3 (sliced)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda Esneme ve Isınma (Perfect Continuous)",
     "tr": "Genç koşucular saat dokuzdan beri yeşil park pistinde esneme hareketleri yapıyorlar.",
@@ -10535,7 +10535,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since nine o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Çiçekçi Dükkanında Saksı Satın Alma (Perfect Simple Wh-)",
     "tr": "Teyzen bugün köşedeki çiçekçiden kaç tane küçük kil saksı satın aldı?",
@@ -10584,7 +10584,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Taze Meyve Soyma (Perfect Continuous)",
     "tr": "Büyükannem yirmi beş dakikadır mutfak masasında tatlı sarı armutları soyuyor.",
@@ -10633,7 +10633,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Ev ve Bahçe Sahipliği (Stative Verb 'own')",
     "tr": "Amcam 2013 yılından beri sakin köyde bu taş bahçe duvarına ve küçük kulübeye sahip.",
@@ -10682,7 +10682,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від минулого дотепер зі словом 'since', в однині виражається через 'has + V3 (owned)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Kumsalda Deniz Kabuğu Arama Süresi (Perfect Continuous Wh-)",
     "tr": "İki küçük kız sabah sekizden beri yumuşak beyaz kumda ne zamandır deniz kabuğu arıyor?",
@@ -10731,7 +10731,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kırtasiye Mağazasında Defter Satışı (Perfect Simple)",
     "tr": "Kırtasiye satıcısı bugün sabah vardiyasında öğrencilere dokuz çizgili defter sattı.",
@@ -10780,7 +10780,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine lined notebooks'), акцент робиться на результаті, тому вживається третя форма дієслова 'has sold'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çiçek Sulama ve Bakım (Perfect Continuous)",
     "tr": "Yaşlı bahçıvan otuz dakikadır arka bahçedeki kırmızı gülleri suluyor.",
@@ -10829,7 +10829,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Şehir Tanışıklığı (Stative Verb 'know')",
     "tr": "Hannah ve kuzeni geçen sonbahardan beri kasaba kütüphanecisini tanıyorlar.",
@@ -10878,7 +10878,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану і не приймає '-ing'; знайомство, що триває зі словом 'since', у множині виражається через 'have + V3 (known)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Parkta Kayak ve Kızak Süresi (Perfect Continuous Wh-)",
     "tr": "İki küçük çocuk beyaz tepede ne zamandır kırmızı kızaklarıyla kayıyor?",
@@ -10927,7 +10927,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Mutfakta Sandviç Hazırlığı (Perfect Simple)",
     "tr": "Genç aşçı bugün okul gezisi için tezgahta altı taze peynirli sandviç hazırladı.",
@@ -10976,7 +10976,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('six fresh cheese sandwiches'), акцент робиться на результаті, тому вживається 'has + V3 (made)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Müzik Odasında Piyano Pratiği (Perfect Continuous)",
     "tr": "İki genç öğrenci saat ikiden beri müzik odasında yeni bir melodi çalıyor.",
@@ -11025,7 +11025,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since two o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Elma Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane tatlı yeşil elma satın aldı?",
@@ -11074,7 +11074,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Garajda Bisiklet Onarımı (Perfect Continuous)",
     "tr": "Büyükbabam kırk dakikadır açık garajda mavi çocuk bisikletini onarıyor.",
@@ -11123,7 +11123,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості ремонту ('for forty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Evcil Hayvan Sahipliği (Stative Verb 'have')",
     "tr": "Clara 2018 yılından beri bahçeli evinde iki beyaz tavşana sahip.",
@@ -11172,7 +11172,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Tren İstasyonunda Bekleyiş Süresi (Perfect Continuous Wh-)",
     "tr": "Yolcular taş peronda ne zamandır sabah trenini bekliyorlar?",
@@ -11221,7 +11221,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Postanede Mektup Gönderimi (Perfect Simple)",
     "tr": "Oliver bugün sabah saatlerinde ailesine dokuz kısa mektup gönderdi.",
@@ -11270,7 +11270,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine short letters'), акцент робиться на результаті, тому вживається третя форма дієслова 'has sent'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Cam Atölyesinde Şekillendirme ve Süre (Perfect Continuous)",
     "tr": "Genç heykeltıraş otuz beş dakikadır ahşap tezgahta beyaz mermer taşı yontuyor.",
@@ -11319,7 +11319,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Lucas ve kardeşi geçen yazdan beri şehir kürek kulübüne üyeler (aitler).",
@@ -11368,7 +11368,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Balık Tutma Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci ahşap iskelede ne zamandır küçük gümüş balıkları izliyor?",
@@ -11417,7 +11417,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Börek Paketleme (Perfect Simple)",
     "tr": "Genç fırıncı bugün sabah kahvaltısı için müşterilere dört kutu sıcak peynirli poğaça paketledi.",
@@ -11466,7 +11466,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four boxes of warm cheese buns'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda İp ve Çember Antrenmanı (Perfect Continuous)",
     "tr": "Genç jimnastikçiler saat üçten beri mavi salonda renkli çemberlerle çalışıyorlar.",
@@ -11515,7 +11515,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since three o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Bahçe Düzenlemesinde Saksı Satın Alma (Perfect Simple Wh-)",
     "tr": "Teyzen bugün köşedeki bahçe mağazasından kaç tane büyük kil saksı satın aldı?",
@@ -11564,7 +11564,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Taze Meyve Doğrama (Perfect Continuous)",
     "tr": "Büyükannem yirmi beş dakikadır beyaz kaseye tatlı sarı şeftalileri doğruyor.",
@@ -11613,7 +11613,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Çantası ve Olta Sahipliği (Stative Verb 'own')",
     "tr": "Amcam 2014 yılından beri göl kenarındaki küçük kulübede bu hafif karbon oltaya sahip.",
@@ -11662,7 +11662,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від минулого дотепер зі словом 'since', в однині виражається через 'has + V3 (owned)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Kumsalda Deniz Yıldızı Arama Süresi (Perfect Continuous Wh-)",
     "tr": "İki küçük çocuk sığ mavi suda ne zamandır turuncu denizyıldızı arıyor?",
@@ -11711,7 +11711,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Okul Kantininde Meyve Suyu Satışı (Perfect Simple)",
     "tr": "Kantin görevlisi bugün sabah teneffüsünde öğrencilere dokuz şişe soğuk vişne suyu sattı.",
@@ -11760,7 +11760,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine bottles of cold cherry juice'), акцент робиться на результаті, тому вживається третя форма дієслова 'has sold'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Sebze Doğrama ve Hazırlık (Perfect Continuous)",
     "tr": "Genç aşçı yirmi dakikadır ahşap tezgahta taze yeşil biberleri doğruyor.",
@@ -11809,7 +11809,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Evcil Hayvan Sevgisi (Stative Verb 'like')",
     "tr": "Sophia ve kız kardeşi geçen bahardan beri bahçedeki küçük gri sincabı seviyorlar.",
@@ -11858,7 +11858,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Like' є дієсловом стану і не приймає '-ing'; уподобання, що триває від минулого дотепер зі словом 'since', у множині виражається через 'have + V3 (liked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Taş Sektirme Süresi (Perfect Continuous Wh-)",
     "tr": "İki erkek kardeş durgun gölde ne zamandır düz beyaz taşlar atıyor?",
@@ -11907,7 +11907,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Kruvasan Pişirme (Perfect Simple)",
     "tr": "Genç fırıncı bugün sabah kahvaltısı için fırında beş tepsi sıcak tereyağlı kruvasan pişirdi.",
@@ -11956,7 +11956,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('five trays of warm butter croissants'), акцент робиться на результаті, тому вживається 'has + V3 (baked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda Top Sektirme Antrenmanı (Perfect Continuous)",
     "tr": "Genç oyuncular saat beşten beri kapalı sahada turuncu basketbol toplarını sektiriyorlar.",
@@ -12005,7 +12005,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since five o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Şeftali Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Halan bugün köy pazarından kaç tane sulu sarı şeftali satın aldı?",
@@ -12054,7 +12054,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çit Boyama (Perfect Continuous)",
     "tr": "Yaşlı komşum otuz dakikadır ön bahçedeki kısa ahşap çiti beyaza boyuyor.",
@@ -12103,7 +12103,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості фарбування ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Evcil Hayvan Sahipliği (Stative Verb 'have')",
     "tr": "Ethan 2017 yılından beri bahçeli evinde iki beyaz ördeğe sahip.",
@@ -12152,7 +12152,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Gemi Güvertesinde Martı Besleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç turist beyaz feribotta ne zamandır deniz kuşlarına küçük ekmek parçaları atıyor?",
@@ -12201,7 +12201,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kırtasiye Mağazasında Silgi ve Kalem Paketleme (Perfect Simple)",
     "tr": "Mağaza görevlisi bugün sabah vardiyasında okul sınıfları için sekiz kutu renkli boya kalemi paketledi.",
@@ -12250,7 +12250,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('eight boxes of colored pencils'), акцент робиться на результаті, тому вживається третя форма дієслова 'has packed'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Taze Meyve Suyu Sıkma (Perfect Continuous)",
     "tr": "Genç garson yirmi dakikadır tezgahın arkasında taze portakal suyu sıkıyor.",
@@ -12299,7 +12299,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Noah ve kuzeni geçen kıştan beri şehir koşu kulübüne üyeler (aitler).",
@@ -12348,7 +12348,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Kuş Gözlemi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci ahşap kulede ne zamandır beyaz balıkçılları izliyor?",
@@ -12397,7 +12397,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Çörek Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu taze üzümlü çörek paketledi.",
@@ -12446,7 +12446,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four boxes of fresh raisin buns'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda Mekik Çekme Antrenmanı (Perfect Continuous)",
     "tr": "Genç sporcular saat dörtten beri mavi minderlerin üzerinde mekik çekiyorlar.",
@@ -12495,7 +12495,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Armut Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane tatlı yeşil armut satın aldı?",
@@ -12544,7 +12544,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
     "tr": "Büyükannem otuz dakikadır güneşli ön bahçedeki sarı laleleri suluyor.",
@@ -12593,7 +12593,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості поливу ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Çantası ve Fener Sahipliği (Stative Verb 'have')",
     "tr": "Gece bekçisi 2016 yılından beri kulübesinde bu parlak sarı el fenerine sahip.",
@@ -12642,7 +12642,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Tekne Onarımı Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç marangoz küçük rıhtımda ne zamandır eski ahşap sandalı zımparalıyor?",
@@ -12691,7 +12691,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Spor Salonunda Havlu Dağıtımı (Perfect Simple)",
     "tr": "Kulüp görevlisi bugün sabah antrenmanından önce üyelere dokuz temiz mavi havlu verdi.",
@@ -12740,7 +12740,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine clean blue towels'), акцент робиться на результаті, тому вживається третя форма дієслова 'has given'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Marangoz Atölyesinde Zımparalama (Perfect Continuous)",
     "tr": "Genç marangoz yirmi beş dakikadır ahşap tezgahta kalın meşe tahtasını zımparalıyor.",
@@ -12789,7 +12789,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mahalle ve Tanışıklık (Stative Verb 'know')",
     "tr": "Maya ve kız kardeşi geçen ilkbahardan beri mahalle pastanesinin yaşlı fırıncısını tanıyorlar.",
@@ -12838,7 +12838,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану і не приймає '-ing'; знайомство, що триває зі словом 'since', у множині виражається через 'have + V3 (known)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Okul Bahçesinde Basketbol Atışı Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci okul bahçesinde ne zamandır beyaz basketbol potasına top atıyor?",
@@ -12887,7 +12887,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Mutfakta Kahvaltı Hazırlığı (Perfect Simple)",
     "tr": "Genç aşçı bugün sabah kahvaltısı için sıcak tavada beş tane taze peynirli omlet pişirdi.",
@@ -12936,7 +12936,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('five fresh cheese omelets'), акцент робиться на результаті, тому вживається 'has + V3 (cooked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Taş Bahçede Çay Molası (Perfect Continuous)",
     "tr": "İki yaşlı kadın saat üçten beri taş bahçedeki ahşap bankta sıcak bitki çayı içiyor.",
@@ -12985,7 +12985,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since three o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Fırından Simit Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Halan bugün köşedeki fırından kaç tane sıcak susamlı simit satın aldı?",
@@ -13034,7 +13034,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Ağaç Budama (Perfect Continuous)",
     "tr": "Bahçıvan otuz dakikadır arka bahçedeki genç elma ağaçlarının kuru dallarını buduyor.",
@@ -13083,7 +13083,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості обрізання ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Dağ Evi ve Duvar Saati Sahipliği (Stative Verb 'own')",
     "tr": "Amcam 2015 yılından beri küçük dağ evinde bu eski ahşap duvar saatine sahip.",
@@ -13132,7 +13132,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від минулого дотепер зі словом 'since', в однині виражається через 'has + V3 (owned)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Taş Köprüde Nehir Çizimi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç ressam taş köprüde ne zamandır sakin nehri çiziyor?",
@@ -13181,7 +13181,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Atlas Dağıtımı (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah saatlerinde öğrencilere sekiz yeni coğrafya atlası verdi.",
@@ -13230,7 +13230,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('eight new geography atlases'), акцент робиться на результаті, тому вживається третя форма дієслова 'has given'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Taze Meyve Suyu Hazırlama (Perfect Continuous)",
     "tr": "Genç garson yirmi dakikadır tezgahın arkasında taze limonata karıştırıyor.",
@@ -13279,7 +13279,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Owen ve kuzeni geçen kıştan beri şehir bisiklet kulübüne üyeler (aitler).",
@@ -13328,7 +13328,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Kürek Çekme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç sporcu sakin gölde ne zamandır kırmızı kanoyu kürekle yürütüyor?",
@@ -13377,7 +13377,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Çörek Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah saatlerinde müşteriler için dört kutu sıcak tarçınlı çörek paketledi.",
@@ -13426,7 +13426,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four boxes of warm cinnamon rolls'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Müzik Odasında Keman Pratiği (Perfect Continuous)",
     "tr": "İki genç öğrenci saat dörtten beri müzik odasında yeni bir melodi çalışıyor.",
@@ -13475,7 +13475,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Erik Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane tatlı mor erik satın aldı?",
@@ -13524,7 +13524,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Yaprak Süpürme (Perfect Continuous)",
     "tr": "Bahçıvan otuz dakikadır ön bahçedeki taş yoldan kuru yaprakları süpürüyor.",
@@ -13573,7 +13573,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості підмітання ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Çantası ve Çekiç Sahipliği (Stative Verb 'have')",
     "tr": "Yaşlı marangoz 2014 yılından beri atölyesinde bu ağır demir çekice sahip.",
@@ -13622,7 +13622,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Balık Ağı Örme Süresi (Perfect Continuous Wh-)",
     "tr": "İki yaşlı balıkçı taş rıhtımda ne zamandır yeşil balık ağını onarıyor?",
@@ -13671,7 +13671,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Postanede Paket Tartma (Perfect Simple)",
     "tr": "Posta memuru bugün sabah vardiyasında müşteriler için dokuz küçük kutu tarttı.",
@@ -13720,7 +13720,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine small boxes'), акцент робиться на результаті, тому вживається третя форма дієслова 'has weighed'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Sebze Doğrama (Perfect Continuous)",
     "tr": "Genç aşçı yirmi beş dakikadır ahşap tezgahta kırmızı domatesleri doğruyor.",
@@ -13769,7 +13769,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Caleb ve kuzeni geçen bahardan beri şehir yürüyüş kulübüne üyeler (aitler).",
@@ -13818,7 +13818,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Kuş Gözlemi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci taş kulede ne zamandır beyaz pelikanları izliyor?",
@@ -13867,7 +13867,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Kurabiye Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için beş kutu taze fındıklı kurabiye paketledi.",
@@ -13916,7 +13916,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('five boxes of fresh hazelnut cookies'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda İp Atlama Antrenmanı (Perfect Continuous)",
     "tr": "Genç sporcular saat dörtten beri kapalı salonda sarı iplerle atlıyorlar.",
@@ -13965,7 +13965,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Kayısı Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Teyzen bugün köşedeki pazardan kaç tane tatlı sarı kayısı satın aldı?",
@@ -14014,7 +14014,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
     "tr": "Büyükannem otuz dakikadır güneşli arka bahçedeki beyaz papatyaları suluyor.",
@@ -14063,7 +14063,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості поливу ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Çantası ve Terazisi Sahipliği (Stative Verb 'have')",
     "tr": "Yaşlı fırıncı 2016 yılından beri fırın tezgahında bu eski pirinç teraziye sahip.",
@@ -14112,7 +14112,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Tekne Boyama Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç marangoz küçük iskelede ne zamandır ahşap sandalı beyaza boyuyor?",
@@ -14161,7 +14161,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Kitap Damgalama (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni masal kitabına mühür bastı.",
@@ -14210,7 +14210,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine new storybooks'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Marangoz Atölyesinde Rendeleme (Perfect Continuous)",
     "tr": "Genç marangoz otuz beş dakikadır ahşap tezgahta kalın çam tahtasını rendeliyor.",
@@ -14259,7 +14259,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Leo ve kuzeni geçen kıştan beri şehir satranç kulübüne üyeler (aitler).",
@@ -14308,7 +14308,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Balık İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci taş iskelede ne zamandır küçük gümüş balıkları izliyor?",
@@ -14357,7 +14357,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Kurabiye Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu taze bademli kurabiye paketledi.",
@@ -14406,7 +14406,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four boxes of fresh almond cookies'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda İp Atlama Antrenmanı (Perfect Continuous)",
     "tr": "Genç sporcular saat dörtten beri kapalı salonda mavi iplerle atlıyorlar.",
@@ -14455,7 +14455,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Elma Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Teyzen bugün köşedeki pazardan kaç tane tatlı kırmızı elma satın aldı?",
@@ -14504,7 +14504,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
     "tr": "Büyükannem otuz dakikadır güneşli ön bahçedeki beyaz zambakları suluyor.",
@@ -14553,7 +14553,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості поливу ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Dükkan ve Saat Sahipliği (Stative Verb 'have')",
     "tr": "Yaşlı saatçi 2015 yılından beri dükkanında bu küçük altın cep saatine sahip.",
@@ -14602,7 +14602,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Ahşap Köprüde Vadi Çizimi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç ressam ahşap köprüde ne zamandır geniş yeşil vadiyi çiziyor?",
@@ -14651,7 +14651,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Dergi Damgalama (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni bilim dergisine mühür bastı.",
@@ -14700,7 +14700,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine new science magazines'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Terzi Atölyesinde Düğme Dikme (Perfect Continuous)",
     "tr": "Genç terzi otuz dakikadır kalın yün paltoya mavi düğmeler dikiyor.",
@@ -14749,7 +14749,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Ella ve erkek kardeşi geçen sonbahardan beri şehir tiyatro kulübüne üyeler (aitler).",
@@ -14798,7 +14798,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Orman Patikasında Yürüyüş Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç yürüyüşçü dar orman patikası boyunca ne zamandır yürüyor?",
@@ -14847,7 +14847,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Çiçekçi Dükkanında Buket Hazırlama (Perfect Simple)",
     "tr": "Çiçekçi bugün sabah müşteriler için dört buket beyaz zambak paketledi.",
@@ -14896,7 +14896,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four bouquets of white lilies'), акцент робиться на результаті, тому вживається 'has + V3 (wrapped)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kapalı Havuzda Yüzme Antrenmanı (Perfect Continuous)",
     "tr": "Genç yüzücüler saat beşten beri sıcak kapalı havuzda sırtüstü yüzme çalışıyorlar.",
@@ -14945,7 +14945,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since five o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Köy Pazarında İncir Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köy pazarından kaç tane tatlı mor incir satın aldı?",
@@ -14994,7 +14994,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Çalışma Masasında Pirinç Teleskop Parlatma (Perfect Continuous)",
     "tr": "Büyükbabam yirmi beş dakikadır ahşap masada eski pirinç teleskobu parlatıyor.",
@@ -15043,7 +15043,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості полірування ('for twenty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Kütüphane Masası ve Anahtar Sahipliği (Stative Verb 'have')",
     "tr": "Yaşlı kütüphaneci 2016 yılından beri çekmecesinde bu ağır gümüş anahtara sahip.",
@@ -15092,7 +15092,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Heykel Atölyesinde Kil Şekillendirme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç heykeltıraş aydınlık atölyede ne zamandır yumuşak gri kili şekillendiriyor?",
@@ -15141,7 +15141,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Postanede Koli Tartma (Perfect Simple)",
     "tr": "Postane görevlisi bugün sabah müşteriler için dokuz küçük kahverengi koli tarttı.",
@@ -15190,7 +15190,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine small brown parcels'), акцент робиться на результаті, тому вживається третя форма дієслова 'has weighed'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Seramik Atölyesinde Kase Boyama (Perfect Continuous)",
     "tr": "Genç sanatçı otuz beş dakikadır ahşap masada beyaz kil kaseleri boyuyor.",
@@ -15239,7 +15239,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Mila ve kız kardeşi geçen kıştan beri şehir müzik kulübüne üyeler (aitler).",
@@ -15288,7 +15288,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Kuğu İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç fotoğrafçı taş köprüde ne zamandır beyaz kuğuları izliyor?",
@@ -15337,7 +15337,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Çörek Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu sıcak tarçınlı çörek paketledi.",
@@ -15386,7 +15386,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four boxes of warm cinnamon rolls'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda Esneme ve Isınma (Perfect Continuous)",
     "tr": "Genç dansçılar saat beşten beri aydınlık salonda yavaş esneme hareketleri yapıyorlar.",
@@ -15435,7 +15435,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since five o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Kiraz Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane küçük kırmızı kiraz sepeti satın aldı?",
@@ -15484,7 +15484,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
     "tr": "Büyükannem otuz dakikadır güneşli arka bahçedeki mor menekşeleri suluyor.",
@@ -15533,7 +15533,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості поливу ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Atölye ve Alet Sahipliği (Stative Verb 'have')",
     "tr": "Yaşlı ayakkabıcı 2016 yılından beri küçük dükkanında bu ağır demir örse sahip.",
@@ -15582,7 +15582,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Tekne Boyama Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç marangoz küçük rıhtımda ne zamandır eski ahşap kayığı yeşile boyuyor?",
@@ -15631,7 +15631,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Okul Kütüphanesinde Sözlük Damgalama (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni resimli sözlüğe mühür bastı.",
@@ -15680,7 +15680,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine new picture dictionaries'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Seramik Atölyesinde Kupa Boyama (Perfect Continuous)",
     "tr": "Genç çömlekçi yirmi dakikadır ahşap tezgahta yeşil seramik kupaları boyuyor.",
@@ -15729,7 +15729,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Nora ve erkek kardeşi geçen sonbahardan beri şehir sanat kulübüne üyeler (aitler).",
@@ -15778,7 +15778,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Balık İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç balıkçı ahşap iskelede ne zamandır küçük gümüş balıkları izliyor?",
@@ -15827,7 +15827,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Turta Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu sıcak şeftalili turta paketledi.",
@@ -15876,7 +15876,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four boxes of warm peach tarts'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda Denge Çalışması (Perfect Continuous)",
     "tr": "Genç jimnastikçiler saat beşten beri yeşil minderlerin üzerinde denge hareketleri çalışıyorlar.",
@@ -15925,7 +15925,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since five o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Çilek Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane küçük tatlı çilek sepeti satın aldı?",
@@ -15974,7 +15974,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
     "tr": "Büyükannem otuz dakikadır güneşli ön bahçedeki kırmızı sardunyaları suluyor.",
@@ -16023,7 +16023,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості поливу ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Atölye ve Antika Eşya Sahipliği (Stative Verb 'have')",
     "tr": "Yaşlı saatçi 2016 yılından beri rafında bu eski bakır çana sahip.",
@@ -16072,7 +16072,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Nehir Kenarında Eskiz Çizimi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç ressam nehir kenarında ne zamandır eski taş değirmeni çiziyor?",
@@ -16121,7 +16121,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Ansiklopedi Damgalama (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni hayvan ansiklopedisine mühür bastı.",
@@ -16170,7 +16170,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine new animal encyclopedias'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Dokuma Atölyesinde Kilim Dokuma (Perfect Continuous)",
     "tr": "Genç dokumacı otuz beş dakikadır ahşap tezgahta kırmızı yün kilim dokuyor.",
@@ -16219,7 +16219,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Owen ve kız kardeşi geçen yazdan beri şehir fotoğrafçılık kulübüne üyeler (aitler).",
@@ -16268,7 +16268,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Parkta Uçurtma Uçurma Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç kardeş rüzgarlı tepede ne zamandır sarı uçurtmayı uçuruyor?",
@@ -16317,7 +16317,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Muffin Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu sıcak yaban mersinli kek paketledi.",
@@ -16366,7 +16366,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four boxes of warm blueberry muffins'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda Eskrim Çalışması (Perfect Continuous)",
     "tr": "Genç sporcular saat beşten beri kapalı salonda temel adım çalışmaları yapıyorlar.",
@@ -16415,7 +16415,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since five o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Şeftali Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane küçük tatlı kavun satın aldı?",
@@ -16464,7 +16464,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
     "tr": "Büyükannem otuz dakikadır güneşli ön bahçedeki pembe şakayıkları suluyor.",
@@ -16513,7 +16513,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості поливу ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Atölye ve Antika Pusula Sahipliği (Stative Verb 'have')",
     "tr": "Yaşlı denizci 2016 yılından beri masasında bu küçük pirinç pusulaya sahip.",
@@ -16562,7 +16562,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Nehir Kenarında Eskiz Çizimi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç ressam nehir kenarında ne zamandır eski ahşap köprüyü çiziyor?",
@@ -16611,7 +16611,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Harita Damgalama (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni dünya haritasına mühür bastı.",
@@ -16660,7 +16660,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine new world maps'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Cam Atölyesinde Şişe Boyama (Perfect Continuous)",
     "tr": "Genç sanatçı yirmi dakikadır ahşap masada mavi cam şişeleri boyuyor.",
@@ -16709,7 +16709,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Liam ve kız kardeşi geçen sonbahardan beri şehir okçuluk kulübüne üyeler (aitler).",
@@ -16758,7 +16758,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Kuş İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci ahşap kulede ne zamandır gri yaban ördeklerini izliyor?",
@@ -16807,7 +16807,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Çörek Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu sıcak elmalı çörek paketledi.",
@@ -16856,7 +16856,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four boxes of warm apple buns'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda Esneme Çalışması (Perfect Continuous)",
     "tr": "Genç koşucular saat beşten beri kapalı pistte yavaş esneme hareketleri yapıyorlar.",
@@ -16905,7 +16905,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since five o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Erik Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane küçük tatlı sarı erik sepeti satın aldı?",
@@ -16954,7 +16954,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
     "tr": "Büyükannem otuz dakikadır güneşli ön bahçedeki beyaz papatyaları suluyor.",
@@ -17003,7 +17003,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості поливу ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Atölye ve Antika Anahtar Sahipliği (Stative Verb 'have')",
     "tr": "Yaşlı marangoz 2016 yılından beri çekmecesinde bu küçük pirinç anahtara sahip.",
@@ -17052,7 +17052,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Nehir Kenarında Eskiz Çizimi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç ressam nehir kenarında ne zamandır eski taş kuleyi çiziyor?",
@@ -17101,7 +17101,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Takvim Damgalama (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni duvar takvimine mühür bastı.",
@@ -17150,7 +17150,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine new wall calendars'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Cam Atölyesinde Vazo Boyama (Perfect Continuous)",
     "tr": "Genç sanatçı yirmi beş dakikadır ahşap masada yeşil cam vazoları boyuyor.",
@@ -17199,7 +17199,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Ruby ve erkek kardeşi geçen kıştan beri şehir yüzme kulübüne üyeler (aitler).",
@@ -17248,7 +17248,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Kuş İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci taş kulede ne zamandır beyaz martıları izliyor?",
@@ -17297,7 +17297,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Çörek Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu sıcak tarçınlı rulo paketledi.",
@@ -17346,7 +17346,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four boxes of warm cinnamon rolls'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda Isınma Egzersizi (Perfect Continuous)",
     "tr": "Genç tenisçiler saat beşten beri kapalı kortta yavaş ısınma hareketleri yapıyorlar.",
@@ -17395,7 +17395,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since five o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Üzüm Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane küçük tatlı yeşil üzüm salkımı satın aldı?",
@@ -17444,7 +17444,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
     "tr": "Büyükannem otuz dakikadır güneşli ön bahçedeki sarı nergisleri suluyor.",
@@ -17493,7 +17493,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості поливу ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Atölye ve Antika Kilit Sahipliği (Stative Verb 'have')",
     "tr": "Yaşlı demirci 2016 yılından beri rafında bu ağır pirinç asma kilide sahip.",
@@ -17542,7 +17542,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Tepe Yamacında Manzara Çizimi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç ressam yeşil tepede ne zamandır eski taş yel değirmenini çiziyor?",
@@ -17591,7 +17591,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Defter Damgalama (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni okuma günlüğüne mühür bastı.",
@@ -17640,7 +17640,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine new reading journals'), акцент робиться на результаті, тому вживається третя форма дієслова 'has stamped'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Seramik Atölyesinde Tabak Boyama (Perfect Continuous)",
     "tr": "Genç sanatçı otuz dakikadır ahşap masada beyaz porselen tabakları boyuyor.",
@@ -17689,7 +17689,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Clara ve erkek kardeşi geçen sonbahardan beri şehir astronomi kulübüne üyeler (aitler).",
@@ -17738,7 +17738,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; членство в клубі зі словом 'since' у множині виражається через 'have + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Göl Kenarında Kuş İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci ahşap iskelede ne zamandır küçük beyaz kazları izliyor?",
@@ -17787,7 +17787,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Çörek Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için beş kutu sıcak çikolatalı çörek paketledi.",
@@ -17836,7 +17836,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('five boxes of warm chocolate buns'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Mutfakta Hamur İşleri ve Un İzi (Perfect Continuous)",
     "tr": "Kıyafetlerin neden beyaz unla kaplı? Mutfakta ekmek mi pişiriyordun?",
@@ -17885,7 +17885,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію, що залишила видимий слід ('covered in white flour'), вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - İş Yeri ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "David ve iş arkadaşı, şirkete katıldıklarından beri yeni proje yöneticisini tanıyorlar.",
@@ -17934,7 +17934,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Spor Merkezinde Yüzme Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kız kardeşin spor merkezinde ne zamandır yüzme dersi alıyor?",
@@ -18032,7 +18032,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть якщо є 'since nine o'clock', питання 'How many...?' про завершену кількість вимагає форми 'has + підмет + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Yağmur Altında Adres Arama Süreci (Perfect Continuous)",
     "tr": "Kurye şoförü son iki saattir yağmurun altında dar sokağı arıyor.",
@@ -18081,7 +18081,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для однини вживається 'has been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - İstek ve İhtiyaç Bildirimi (Stative Verb 'want')",
     "tr": "Emma geçen sonbahardan beri çalışma odası için daha büyük ahşap bir kitaplık istiyor.",
@@ -18130,7 +18130,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Want' є дієсловом стану і не приймає '-ing'; бажання, що триває зі словом 'since', в однині виражається через 'has + V3 (wanted)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Islak Parkta Futbol Oyunu (Perfect Continuous)",
     "tr": "Çocukların botları neden bu kadar çamurlu? Islak parkta futbol mu oynuyorlardı?",
@@ -18179,7 +18179,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('boots so muddy') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Deneyim ve Miktar - Okul Gezileri (Perfect Simple)",
     "tr": "Coğrafya öğretmenimiz bu yıl öğrencileriyle üç farklı sahil kasabasını ziyaret etti.",
@@ -18228,7 +18228,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('three different coastal towns') у межах незавершеного періоду ('this year') вживається 'has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Uyku Düzeni (Negative Perfect Continuous)",
     "tr": "Komşum dışarıdaki gürültülü trafik yüzünden son zamanlarda iyi uyumuyor.",
@@ -18326,7 +18326,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('has/have + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Mutfakta Soğan Doğrama ve Göz Yaşarması (Perfect Continuous)",
     "tr": "Gözlerin neden bu kadar kırmızı? Mutfakta soğan mı doğruyordun?",
@@ -18375,7 +18375,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим результатом у теперішньому ('eyes so red') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Yeni İş ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Hannah ve ekibi, yeni okul binasına taşındıklarından beri nazik güvenlik görevlisini tanıyorlar.",
@@ -18424,7 +18424,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Garajda Bisiklet Tamiri Süresi (Perfect Continuous Wh-)",
     "tr": "Ağabeyin garajda eski mavi bisikleti ne zamandır tamir ediyor?",
@@ -18522,7 +18522,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since lunch', коли питання 'How many pages...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Oturma Odası Duvarlarını Boyama (Perfect Continuous)",
     "tr": "Babam ve amcam son üç saattir oturma odasının duvarlarını beyaza boyuyorlar.",
@@ -18571,7 +18571,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the past three hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu küçük taş kır evi 1998 yılından beri büyükanne ve büyükbabamıza ait.",
@@ -18620,7 +18620,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Nefes Nefese Kalma ve Koşu (Perfect Continuous)",
     "tr": "Neden bu kadar nefes nefesesin? Gölün etrafında hafif tempoda koşu mu yapıyordun?",
@@ -18669,7 +18669,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('out of breath') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Tamir Atölyesi (Perfect Simple)",
     "tr": "Deneyimli tamirci bu hafta atölyede altı bozuk arabayı tamir etti.",
@@ -18718,7 +18718,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six broken cars') у межах незавершеного періоду ('this week') вживається 'has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Beslenme Alışkanlığı (Negative Perfect Continuous)",
     "tr": "Küçük kuzenim dişleri yüzünden son zamanlarda fazla tatlı yemiyor.",
@@ -18767,7 +18767,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'recently' або 'lately' для опису тимчасових поточних звичок вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Müze Ziyareti (Perfect Simple 'How many times')",
     "tr": "Anne baban bu yıl yeni sanat müzesini kaç kez ziyaret etti?",
@@ -18816,7 +18816,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Bahçede Çim Biçme ve Yeşil Lekeler (Perfect Continuous)",
     "tr": "Pantolonun neden yeşil çim lekeleriyle kaplı? Ön bahçede çimleri mi biçiyordun?",
@@ -18865,7 +18865,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('green grass stains') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mahalle ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Daniel ve sınıf arkadaşları, bu kasabaya taşındıklarından beri yaşlı posta memurunu tanıyorlar.",
@@ -18914,7 +18914,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Müzik Okulunda Keman Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük erkek kardeşin sanat merkezinde ne zamandır keman dersi alıyor?",
@@ -18963,7 +18963,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Okunan Masal Bölümü Miktarı (Perfect Simple Wh-)",
     "tr": "Emily kahvaltıdan beri macera romanının kaç bölümünü okudu?",
@@ -19012,7 +19012,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many chapters...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kütüphanede Sınav Hazırlığı (Perfect Continuous)",
     "tr": "Öğrenciler son iki saattir sessiz okuma salonunda yarınki sınava hazırlanıyorlar.",
@@ -19110,7 +19110,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Yüzün Kızarması ve Bahçe İşi (Perfect Continuous)",
     "tr": "Yüzün neden bu kadar kızarmış? Güneşli bahçede çiçek mi dikiyordun?",
@@ -19159,7 +19159,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('face so red') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Marangoz Atölyesi (Perfect Simple)",
     "tr": "Yetenekli marangoz bu ay atölyede dört sağlam meşe masa yaptı.",
@@ -19208,7 +19208,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('four sturdy oak tables') у межах незавершеного періоду ('this month') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Egzersiz Alışkanlığı (Negative Perfect Continuous)",
     "tr": "Kuzenim yoğun okul projesi yüzünden son zamanlarda tenis oynamıyor.",
@@ -19306,7 +19306,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('has/have + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Arka Bahçede Çit Boyama ve Boya Lekesi (Perfect Continuous)",
     "tr": "Ellerin neden mavi boyayla kaplı? Arka bahçedeki ahşap çiti mi boyuyordun?",
@@ -19355,7 +19355,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in blue paint') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mahalle ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Olivia ve ev arkadaşı, bu mahalleye taşındıklarından beri güler yüzlü eczacıyı tanıyorlar.",
@@ -19404,7 +19404,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Toplum Merkezinde Çömlekçilik Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin toplum merkezinde ne zamandır çömlekçilik dersi alıyor?",
@@ -19502,7 +19502,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since morning coffee', коли питання 'How many science articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Liman Yakınında Sahil Temizliği (Perfect Continuous)",
     "tr": "Gönüllüler son iki saattir liman yakınındaki kumlu plajı temizliyorlar.",
@@ -19600,7 +19600,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Islak Saçlar ve Yüzme (Perfect Continuous)",
     "tr": "Saçların neden bu kadar ıslak? Açık havuzda mı yüzüyordun?",
@@ -19649,7 +19649,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('hair so wet') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Pastane Üretimi (Perfect Simple)",
     "tr": "Pasta şefi bu hafta fırında beş büyük çilekli pasta pişirdi.",
@@ -19698,7 +19698,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('five large strawberry cakes') у межах незавершеного періоду ('this week') вживається 'has + V3 (baked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Ulaşım Alışkanlığı (Negative Perfect Continuous)",
     "tr": "Ablam yoğun yol çalışması yüzünden son zamanlarda işe arabayla gitmiyor.",
@@ -19747,7 +19747,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Bahçe Ziyareti (Perfect Simple 'How many times')",
     "tr": "Amcan bu bahar botanik bahçesini kaç kez ziyaret etti?",
@@ -19796,7 +19796,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('has/have + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Eski Tavan Arasını Temizleme ve Toz İzi (Perfect Continuous)",
     "tr": "Ceketin neden gri tozla kaplı? Eski tavan arasını mı temizliyordun?",
@@ -19845,7 +19845,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in gray dust') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Spor Kulübü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Lucas ve takım arkadaşı, yerel kulübe katıldıklarından beri deneyimli antrenörü tanıyorlar.",
@@ -19894,7 +19894,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Müzik Akademisinde Gitar Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kız kardeşin müzik akademisinde ne zamandır gitar dersi alıyor?",
@@ -19943,7 +19943,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Okunan Coğrafya Kitabı Sayfası Miktarı (Perfect Simple Wh-)",
     "tr": "Daniel akşam yemeğinden beri coğrafya ders kitabının kaç sayfasını okudu?",
@@ -19992,7 +19992,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since dinner', коли питання 'How many pages...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Nehir Yakınında Taş Köprü Onarımı (Perfect Continuous)",
     "tr": "İşçiler son iki saattir nehir yakınındaki eski taş köprüyü onarıyorlar.",
@@ -20090,7 +20090,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Yorgun Gözler ve Loş Odada Okuma (Perfect Continuous)",
     "tr": "Gözlerin neden bu kadar yorgun görünüyor? Loş odada küçük yazıları mı okuyordun?",
@@ -20139,7 +20139,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('eyes look so tired') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Mutfakta Turta Pişirme (Perfect Simple)",
     "tr": "Genç fırıncı bu hafta mutfakta altı taze elmalı turta pişirdi.",
@@ -20188,7 +20188,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six fresh apple pies') у межах незавершеного періоду ('this week') вживається 'has + V3 (baked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Bisiklet Kullanımı (Negative Perfect Continuous)",
     "tr": "Küçük erkek kardeşim soğuk yağmur yüzünden son zamanlarda okula bisikletiyle gitmiyor.",
@@ -20286,7 +20286,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Seramik Atölyesinde Kil Çalışması ve Kirli Eller (Perfect Continuous)",
     "tr": "Parmakların neden gri kille kaplı? Sanat atölyesinde vazo mu şekillendiriyordun?",
@@ -20335,7 +20335,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in gray clay') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mahalle ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Sophia ve komşusu, bu sokağa taşındıklarından beri yaşlı saat tamircisini tanıyorlar.",
@@ -20384,7 +20384,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Dil Okulunda İspanyolca Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin dil okulunda ne zamandır İspanyolca dersi alıyor?",
@@ -20482,7 +20482,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many pages...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - İstasyon Yakınında Yol Onarımı (Perfect Continuous)",
     "tr": "İşçiler son iki saattir tren istasyonu yakınındaki taş kaldırımı onarıyorlar.",
@@ -20531,7 +20531,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika pirinç pusula 1972 yılından beri denizci büyükbabama ait.",
@@ -20580,7 +20580,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Terli Alın ve Bisiklet Sürme (Perfect Continuous)",
     "tr": "Yüzün neden bu kadar terli? Dik tepede bisiklet mi sürüyordun?",
@@ -20629,7 +20629,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('face so sweaty') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Terzi Atölyesi Üretimi (Perfect Simple)",
     "tr": "Deneyimli terzi bu hafta atölyede altı sıcak yün atkı dikti.",
@@ -20678,7 +20678,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six warm wool scarves') у межах незавершеного періоду ('this week') вживається 'has + V3 (sewn)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Kahve Tüketimi (Negative Perfect Continuous)",
     "tr": "Babam doktorunun tavsiyesi yüzünden son zamanlarda sert kahve içmiyor.",
@@ -20776,7 +20776,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Marangoz Atölyesinde Talaş İzi (Perfect Continuous)",
     "tr": "Kazağın neden ince talaşla kaplı? Garajda ahşap rafları mı zımparalıyordun?",
@@ -20825,7 +20825,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in fine sawdust') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Kırsal Kesim ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Liam ve kız kardeşi, kırsal kesime taşındıklarından beri nazik arıcıyı tanıyorlar.",
@@ -20874,7 +20874,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Kültür Merkezinde Fotoğrafçılık Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Ablan kültür merkezinde ne zamandır fotoğrafçılık dersi alıyor?",
@@ -20972,7 +20972,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since lunch', коли питання 'How many short stories...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Botanik Parkta Gül Çalılarını Budama (Perfect Continuous)",
     "tr": "Bahçıvanlar son iki saattir botanik parktaki gül çalılarını buduyorlar.",
@@ -21021,7 +21021,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika pirinç teleskop 1982 yılından beri amcama ait.",
@@ -21070,7 +21070,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Dağınık Saçlar ve Rüzgarlı Sahil Yürüyüşü (Perfect Continuous)",
     "tr": "Saçların neden bu kadar dağınık? Rüzgarlı sahil boyunca mı yürüyordun?",
@@ -21119,7 +21119,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('hair so messy') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Çömlek Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli çömlekçi bu hafta atölyede altı el yapımı kil kase yaptı.",
@@ -21217,7 +21217,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Planetaryum Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu dönem şehir planetaryumunu kaç kez ziyaret etti?",
@@ -21266,7 +21266,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Mutfakta Hamur Yoğurma ve Un İzi (Perfect Continuous)",
     "tr": "Önlüğün neden beyaz unla kaplı? Mutfakta taze ekmek hamuru mu yoğuruyordun?",
@@ -21315,7 +21315,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in white flour') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Sahil Kasabası ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Noah ve kuzeni, bu liman kasabasına taşındıklarından beri yaşlı fener bekçisini tanıyorlar.",
@@ -21364,7 +21364,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Gençlik Merkezinde Satranç Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük erkek kardeşin gençlik merkezinde ne zamandır satranç dersi alıyor?",
@@ -21462,7 +21462,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since morning coffee', коли питання 'How many travel articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Köy Meydanında Çeşme Onarımı (Perfect Continuous)",
     "tr": "Taş ustaları son iki saattir köy meydanındaki eski çeşmeyi onarıyorlar.",
@@ -21511,7 +21511,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika bakır çaydanlık 1975 yılından beri büyükanneme ait.",
@@ -21560,7 +21560,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Kızarmış Yanaklar ve Kış Yürüyüşü (Perfect Continuous)",
     "tr": "Yanakların neden bu kadar kırmızı? Karlı parkta hızlı mı yürüyordun?",
@@ -21609,7 +21609,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('cheeks so red') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Dokuma Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli dokumacı bu hafta atölyede altı yumuşak pamuklu şal dokudu.",
@@ -21658,7 +21658,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six soft cotton shawls') у межах незавершеного періоду ('this week') вживається 'has + V3 (woven)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Bilgisayar Oyunu Alışkanlığı (Negative Perfect Continuous)",
     "tr": "Kuzenim yaklaşan müzik yarışması yüzünden son zamanlarda bilgisayar oyunları oynamıyor.",
@@ -21707,7 +21707,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Doğa Tarihi Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Öğrenciler bu yıl doğa tarihi müzesini kaç kez ziyaret etti?",
@@ -21756,7 +21756,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Serada Toprak İşleme ve Çamurlu Eldivenler (Perfect Continuous)",
     "tr": "Bahçe eldivenlerin neden ıslak toprakla kaplı? Arka serada domates fideleri mi dikiyordun?",
@@ -21805,7 +21805,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in wet soil') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Dağ Köyü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Ethan ve kız kardeşi, bu dağ köyüne taşındıklarından beri yaşlı marangozu tanıyorlar.",
@@ -21854,7 +21854,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Denizcilik Kulübünde Yelken Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin denizcilik kulübünde ne zamandır yelken dersi alıyor?",
@@ -21903,7 +21903,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Okunan Astronomi Makalesi Miktarı (Perfect Simple Wh-)",
     "tr": "Maya sabah kahvaltısından beri kaç tane astronomi makalesi okudu?",
@@ -21952,7 +21952,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many astronomy articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Tarihi Kalede Taş Duvar Onarımı (Perfect Continuous)",
     "tr": "Ustalar son iki saattir tepedeki eski kalenin taş duvarını onarıyorlar.",
@@ -22050,7 +22050,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Kızarmış Burun ve Soğuk Havada Paten Kayma (Perfect Continuous)",
     "tr": "Burnun neden bu kadar kırmızı? Açık buz pistinde paten mi kayıyordun?",
@@ -22099,7 +22099,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('nose so red') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Cam Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli cam ustası bu hafta atölyede altı renkli cam vazo yaptı.",
@@ -22148,7 +22148,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six colorful glass vases') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Sosyal Medya Kullanımı (Negative Perfect Continuous)",
     "tr": "Ablam yaklaşan üniversite sınavları yüzünden son zamanlarda telefonuna bakmıyor.",
@@ -22246,7 +22246,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Bahçe Kulübesinde Bisiklet Onarımı ve Yağ İzi (Perfect Continuous)",
     "tr": "Gömlek kolların neden siyah yağla kaplı? Bahçe kulübesinde bisiklet zincirini mi tamir ediyordun?",
@@ -22295,7 +22295,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in black grease') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Sahil Köyü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Chloe ve kuzeni, bu sahil köyüne taşındıklarından beri güler yüzlü fırıncıyı tanıyorlar.",
@@ -22344,7 +22344,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Sanat Akademisinde Heykel Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kız kardeşin sanat akademisinde ne zamandır heykel dersi alıyor?",
@@ -22442,7 +22442,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many history magazines...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Şehir Parkında Ahşap Bank Onarımı (Perfect Continuous)",
     "tr": "Marangozlar son iki saattir şehir parkındaki ahşap bankları onarıyorlar.",
@@ -22491,7 +22491,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika gümüş şamdan 1965 yılından beri büyükanneme ait.",
@@ -22540,7 +22540,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Soğuktan Kızarmış Eller ve Kardan Adam Yapma (Perfect Continuous)",
     "tr": "Ellerin neden bu kadar kırmızı? Bahçede eldivensiz kardan adam mı yapıyordun?",
@@ -22589,7 +22589,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('hands so red') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Marangoz Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli marangoz bu hafta atölyede altı ahşap kitaplık inşa etti.",
@@ -22638,7 +22638,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six wooden bookshelves') у межах незавершеного періоду ('this week') вживається 'has + V3 (built)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Gazlı İçecek Tüketimi (Negative Perfect Continuous)",
     "tr": "Küçük erkek kardeşim diş muayenesi yüzünden son zamanlarda şekerli gazoz içmiyor.",
@@ -22687,7 +22687,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Demiryolu Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl demiryolu müzesini kaç kez ziyaret etti?",
@@ -22736,7 +22736,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Mutfakta Meyve Reçeli Yapımı ve Mor Lekeler (Perfect Continuous)",
     "tr": "Parmakların neden mor meyve suyuyla kaplı? Mutfakta böğürtlen reçeli mi yapıyordun?",
@@ -22785,7 +22785,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in purple juice') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Nehir Kasabası ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Grace ve erkek kardeşi, bu nehir kasabasına taşındıklarından beri yaşlı feribot kaptanını tanıyorlar.",
@@ -22834,7 +22834,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Spor Akademisinde Okçuluk Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin spor akademisinde ne zamandır okçuluk dersi alıyor?",
@@ -22932,7 +22932,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many geography articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kıyı Kasabasında Taş İskele Onarımı (Perfect Continuous)",
     "tr": "Ustalar son iki saattir kıyı kasabasındaki eski taş iskeleyi onarıyorlar.",
@@ -22981,7 +22981,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika pirinç dürbün 1974 yılından beri büyükbabama ait.",
@@ -23030,7 +23030,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Islak Yağmurluk ve Fırtınalı Havada Yürüyüş (Perfect Continuous)",
     "tr": "Yağmurluğun neden tamamen ıslak? Sahil boyunca yağmurun altında mı yürüyordun?",
@@ -23079,7 +23079,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('raincoat so wet') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Sepet Örme Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli zanaatkar bu hafta atölyede altı sağlam hasır sepet ördü.",
@@ -23128,7 +23128,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six sturdy wicker baskets') у межах незавершеного періоду ('this week') вживається 'has + V3 (woven)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Gece Geç Saatlere Kadar Çalışma (Negative Perfect Continuous)",
     "tr": "Ağabeyim doktorunun tavsiyesi yüzünden son zamanlarda gece geç saatlere kadar ders çalışmıyor.",
@@ -23177,7 +23177,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Havacılık Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl havacılık müzesini kaç kez ziyaret etti?",
@@ -23226,7 +23226,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Resim Atölyesinde Suluboya Çalışması ve Boya İzleri (Perfect Continuous)",
     "tr": "Ellerin neden parlak mavi boyayla kaplı? Atölyede deniz manzarası mı boyuyordun?",
@@ -23275,7 +23275,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in bright blue paint') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Orman Kasabası ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Henry ve kız kardeşi, bu orman kasabasına taşındıklarından beri yaşlı orman korucusunu tanıyorlar.",
@@ -23324,7 +23324,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Müzik Okulunda Flüt Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin müzik okulunda ne zamandır flüt dersi alıyor?",
@@ -23373,7 +23373,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Okunan Biyografi Bölümü Miktarı (Perfect Simple Wh-)",
     "tr": "Clara sabah kahvaltısından beri biyografi kitabının kaç bölümünü okudu?",
@@ -23422,7 +23422,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many chapters...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Eski Limanda Ahşap İskele Onarımı (Perfect Continuous)",
     "tr": "Marangozlar son iki saattir eski limandaki ahşap iskeleyi onarıyorlar.",
@@ -23471,7 +23471,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika pirinç terazi 1962 yılından beri büyükbabama ait.",
@@ -23520,7 +23520,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Tozlu Ayakkabılar ve Kuru Patika Yürüyüşü (Perfect Continuous)",
     "tr": "Ayakkabıların neden beyaz tozla kaplı? Kuru orman patikasında mı yürüyordun?",
@@ -23569,7 +23569,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('shoes covered in white dust') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Deri Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli zanaatkar bu hafta atölyede altı sağlam deri çanta dikti.",
@@ -23618,7 +23618,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six sturdy leather bags') у межах незавершеного періоду ('this week') вживається 'has + V3 (sewn)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Tatlı Tüketimi (Negative Perfect Continuous)",
     "tr": "Ablam yaklaşan yüzme yarışı yüzünden son zamanlarda şekerli kekler yemiyor.",
@@ -23667,7 +23667,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Teknoloji Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl teknoloji müzesini kaç kez ziyaret etti?",
@@ -23716,7 +23716,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Balkonda Saksı Değişimi ve Toprak İzi (Perfect Continuous)",
     "tr": "Ellerin neden koyu renkli toprakla kaplı? Balkondaki ev bitkilerinin saksısını mı değiştiriyordun?",
@@ -23765,7 +23765,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in dark soil') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Sakin Banliyö ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Alice ve kuzeni, bu sakin banliyöye taşındıklarından beri güler yüzlü veterineri tanıyorlar.",
@@ -23814,7 +23814,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Toplum Merkezinde Davul Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük erkek kardeşin toplum merkezinde ne zamandır davul dersi alıyor?",
@@ -23863,7 +23863,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Okunan Yaban Hayatı Makalesi Miktarı (Perfect Simple Wh-)",
     "tr": "Leo sabah kahvaltısından beri kaç tane yaban hayatı makalesi okudu?",
@@ -23912,7 +23912,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many wildlife articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Belediye Binası Yakınında Sokak Lambası Onarımı (Perfect Continuous)",
     "tr": "Teknisyenler son iki saattir belediye binası yakınındaki sokak lambalarını onarıyorlar.",
@@ -24010,7 +24010,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Koridorda Tavan Onarımı ve Beyaz Alçı İzi (Perfect Continuous)",
     "tr": "Kıyafetlerin neden beyaz alçıyla kaplı? Koridordaki çatlak tavanı mı tamir ediyordun?",
@@ -24059,7 +24059,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('covered in white plaster') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Fırın Üretimi (Perfect Simple)",
     "tr": "Yetenekli fırıncı bu hafta fırında altı taze ekşi mayalı ekmek pişirdi.",
@@ -24108,7 +24108,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six fresh sourdough loaves') у межах незавершеного періоду ('this week') вживається 'has + V3 (baked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Baharatlı Yiyecek Tüketimi (Negative Perfect Continuous)",
     "tr": "Ablam hafif mide ağrısı yüzünden son zamanlarda baharatlı yiyecekler yemiyor.",
@@ -24157,7 +24157,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Botanik Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl botanik müzesini kaç kez ziyaret etti?",
@@ -24206,7 +24206,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Meyve Bahçesinde Ağaç Budama ve Yaprak İzi (Perfect Continuous)",
     "tr": "Ceketin neden kuru yapraklarla kaplı? Meyve bahçesindeki yaşlı elma ağaçlarını mı buduyordun?",
@@ -24255,7 +24255,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in dry leaves') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Vadi Köyü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Ruby ve erkek kardeşi, bu yeşil vadi köyüne taşındıklarından beri yaşlı değirmenciyi tanıyorlar.",
@@ -24304,7 +24304,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Denizcilik Okulunda Kürek Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin denizcilik okulunda ne zamandır kürek dersi alıyor?",
@@ -24402,7 +24402,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many architecture articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Eski Köprüde Taş Korkuluk Onarımı (Perfect Continuous)",
     "tr": "Taş ustaları son iki saattir nehir üzerindeki eski köprünün korkuluklarını onarıyorlar.",
@@ -24451,7 +24451,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika pirinç barometre 1966 yılından beri büyükbabama ait.",
@@ -24500,7 +24500,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Çamurlu Bahçe Botları ve Sebze Bahçesi (Perfect Continuous)",
     "tr": "Bahçe botların neden kalın çamurla kaplı? Yağmurdan sonra sebze bahçesini mi kazıyordun?",
@@ -24549,7 +24549,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('boots covered in thick mud') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Ahşap Oyuncak Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli oyuncak ustası bu hafta atölyede altı boyalı ahşap tren yaptı.",
@@ -24598,7 +24598,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six painted wooden trains') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Bilgisayar Ekranına Bakma (Negative Perfect Continuous)",
     "tr": "Ablam göz doktorunun tavsiyesi yüzünden son zamanlarda akşamları bilgisayar kullanmıyor.",
@@ -24647,7 +24647,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Jeoloji Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl jeoloji müzesini kaç kez ziyaret etti?",
@@ -24696,7 +24696,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Seramik Atölyesinde Sır Uygulaması ve Beyaz Lekeler (Perfect Continuous)",
     "tr": "Gömlek kolların neden beyaz sırla kaplı? Atölyede seramik sürahileri mi sırlıyordun?",
@@ -24745,7 +24745,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in white glaze') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Kıyı Köyü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Maya ve kuzeni, bu balıkçı köyüne taşındıklarından beri yaşlı tekne yapımcısını tanıyorlar.",
@@ -24794,7 +24794,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Gençlik Merkezinde Çello Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kız kardeşin gençlik merkezinde ne zamandır çello dersi alıyor?",
@@ -24892,7 +24892,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many botany magazines...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Tarihi Meydanda Taş Kaldırım Onarımı (Perfect Continuous)",
     "tr": "Taş ustaları son iki saattir tarihi meydandaki taş kaldırımı onarıyorlar.",
@@ -24990,7 +24990,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Islak Kış Eldivenleri ve Kar Küreme (Perfect Continuous)",
     "tr": "Kış eldivenlerin neden bu kadar ıslak? Ön bahçede kar mı kürüyordun?",
@@ -25039,7 +25039,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('winter gloves so wet') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Marangoz Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli marangoz bu hafta atölyede altı oymalı ahşap sandalye yaptı.",
@@ -25088,7 +25088,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six carved wooden chairs') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Çay Tüketimi (Negative Perfect Continuous)",
     "tr": "Ağabeyim doktorunun tavsiyesi yüzünden son zamanlarda demli çay içmiyor.",
@@ -25137,7 +25137,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Bilim Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl bilim müzesini kaç kez ziyaret etti?",
@@ -25186,7 +25186,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Bahçede Ayçiçeği Ekimi ve Sarı Polen İzi (Perfect Continuous)",
     "tr": "Ellerin neden sarı polenle kaplı? Güneşli bahçede ayçiçeği tohumları mı ekiyordun?",
@@ -25235,7 +25235,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in yellow pollen') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Dağ Kasabası ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Oliver ve kız kardeşi, bu dağ kasabasına taşındıklarından beri yaşlı saat ustasını tanıyorlar.",
@@ -25284,7 +25284,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Kültür Merkezinde Piyano Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin kültür merkezinde ne zamandır piyano dersi alıyor?",
@@ -25333,7 +25333,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Okunan Astronomi Dergisi Miktarı (Perfect Simple Wh-)",
     "tr": "Sophia sabah kahvaltısından beri kaç tane astronomi dergisi okudu?",
@@ -25382,7 +25382,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many astronomy magazines...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Botanik Bahçesinde Taş Çeşme Onarımı (Perfect Continuous)",
     "tr": "Taş ustaları son iki saattir botanik bahçesindeki taş çeşmeyi onarıyorlar.",
@@ -25480,7 +25480,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Islak Kumla Kaplı Botlar ve Sahil Yürüyüşü (Perfect Continuous)",
     "tr": "Botların neden ıslak kumla kaplı? Deniz kenarındaki kumsalda mı yürüyordun?",
@@ -25529,7 +25529,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('boots covered in wet sand') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Cam Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli cam ustası bu hafta atölyede altı renkli cam lamba yaptı.",
@@ -25578,7 +25578,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six colorful glass lamps') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Enerji İçeceği Tüketimi (Negative Perfect Continuous)",
     "tr": "Ağabeyim diş hekiminin tavsiyesi yüzünden son zamanlarda şekerli enerji içecekleri içmiyor.",
@@ -25627,7 +25627,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Etnografya Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl etnografya müzesini kaç kez ziyaret etti?",
@@ -25676,7 +25676,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Serada Orkide Bakımı ve Islak Eller (Perfect Continuous)",
     "tr": "Ellerin neden ıslak toprak ve yosunla kaplı? Serada yeni orkide saksılarını mı hazırlıyordun?",
@@ -25725,7 +25725,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in wet soil and moss') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Göl Kasabası ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Daniel ve kız kardeşi, bu göl kasabasına taşındıklarından beri yaşlı balıkçıyı tanıyorlar.",
@@ -25774,7 +25774,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Müzik Akademisinde Keman Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin müzik akademisinde ne zamandır keman dersi alıyor?",
@@ -25823,7 +25823,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Okunan Arkeoloji Dergisi Miktarı (Perfect Simple Wh-)",
     "tr": "Emma sabah kahvaltısından beri kaç tane arkeoloji makalesi okudu?",
@@ -25872,7 +25872,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many archaeology articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Eski Köy Kilisesinde Taş Merdiven Onarımı (Perfect Continuous)",
     "tr": "Taş ustaları son iki saattir tepedeki eski kilisenin taş merdivenlerini onarıyorlar.",
@@ -25970,7 +25970,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Terli Alın ve Kumsal Boyunca Koşu (Perfect Continuous)",
     "tr": "Alnın neden bu kadar terli? Deniz kenarındaki kumsal boyunca hafif tempoda koşu mu yapıyordun?",
@@ -26019,7 +26019,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('forehead so sweaty') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Marangoz Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli marangoz bu hafta atölyede altı sağlam meşe sandık yaptı.",
@@ -26068,7 +26068,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six sturdy oak chests') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Gece Geç Saatlere Kadar Okuma (Negative Perfect Continuous)",
     "tr": "Ağabeyim göz doktorunun tavsiyesi yüzünden son zamanlarda yatakta geç saatlere kadar kitap okumuyor.",
@@ -26117,7 +26117,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Havacılık Tarihi Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl havacılık tarihi müzesini kaç kez ziyaret etti?",
@@ -26166,7 +26166,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Toplum Salonunda Duvar Resmi Boyama (Perfect Continuous)",
     "tr": "Gömlek kolların neden parlak yeşil boyayla kaplı? Toplum salonunda duvar resmi mi boyuyordun?",
@@ -26215,7 +26215,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in bright green paint') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Vadi Kasabası ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Hannah ve erkek kardeşi, bu vadi kasabasına taşındıklarından beri yaşlı fırıncıyı tanıyorlar.",
@@ -26264,7 +26264,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Sanat Atölyesinde Çömlekçilik Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin sanat atölyesinde ne zamandır çömlekçilik dersi alıyor?",
@@ -26362,7 +26362,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many biology articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Eski Köy Çeşmesinde Taş Onarımı (Perfect Continuous)",
     "tr": "Taş ustaları son iki saattir meydandaki eski taş çeşmeyi onarıyorlar.",
@@ -26411,7 +26411,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika pirinç teleskop 1963 yılından beri büyükbabama ait.",
@@ -26460,7 +26460,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Çamurlu Yürüyüş Botları ve Orman Patikası (Perfect Continuous)",
     "tr": "Yürüyüş botların neden çamurla kaplı? Yağmurdan sonra orman patikasında mı yürüyordun?",
@@ -26509,7 +26509,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('hiking boots covered in mud') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Marangoz Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli marangoz bu hafta atölyede altı sağlam ceviz raf yaptı.",
@@ -26558,7 +26558,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six sturdy walnut shelves') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Şekerli İçecek Tüketimi (Negative Perfect Continuous)",
     "tr": "Ağabeyim diş hekiminin tavsiyesi yüzünden son zamanlarda şekerli gazoz içmiyor.",
@@ -26607,7 +26607,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Denizcilik Tarihi Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl denizcilik tarihi müzesini kaç kez ziyaret etti?",
@@ -26656,7 +26656,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Serada Kaktüs Bakımı ve Toprak İzi (Perfect Continuous)",
     "tr": "Bahçe eldivenlerin neden kuru kumla kaplı? Cam serada küçük kaktüslerin saksısını mı değiştiriyordun?",
@@ -26705,7 +26705,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in dry sand') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Nehir Vadisi ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Lucas ve kız kardeşi, bu nehir vadisine taşındıklarından beri yaşlı arıcıyı tanıyorlar.",
@@ -26754,7 +26754,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Gençlik Merkezinde Resim Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin gençlik merkezinde ne zamandır yağlı boya dersi alıyor?",
@@ -26803,7 +26803,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Okunan Jeoloji Makalesi Miktarı (Perfect Simple Wh-)",
     "tr": "Owen sabah kahvaltısından beri kaç tane jeoloji makalesi okudu?",
@@ -26852,7 +26852,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many geology articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Tarihi Kalede Taş Kemer Onarımı (Perfect Continuous)",
     "tr": "Taş ustaları son iki saattir eski kalenin girişindeki taş kemeri onarıyorlar.",
@@ -26950,7 +26950,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Kızarmış Yanaklar ve Rüzgarlı Tepede Koşu (Perfect Continuous)",
     "tr": "Yanakların neden bu kadar kırmızı? Rüzgarlı tepede hafif tempoda koşu mu yapıyordun?",
@@ -26999,7 +26999,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('cheeks so red') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Marangoz Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli marangoz bu hafta atölyede altı sağlam çam tezgah yaptı.",
@@ -27048,7 +27048,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six sturdy pine workbenches') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Gece Geç Saatlere Kadar Oyun Oynama (Negative Perfect Continuous)",
     "tr": "Ağabeyim göz doktorunun tavsiyesi yüzünden son zamanlarda gece geç saatlere kadar video oyunları oynamıyor.",
@@ -27097,7 +27097,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Doğa Tarihi Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl doğa tarihi müzesini kaç kez ziyaret etti?",
@@ -27146,7 +27146,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Çiçek Bahçesinde Gül Dikimi ve Toprak Lekesi (Perfect Continuous)",
     "tr": "Bahçe eldivenlerin neden nemli toprakla kaplı? Arka bahçede yeni gül fidanları mı dikiyordun?",
@@ -27195,7 +27195,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in damp soil') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Sahil Kasabası ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Emily ve erkek kardeşi, bu sahil kasabasına taşındıklarından beri yaşlı fener bekçisini tanıyorlar.",
@@ -27244,7 +27244,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Kültür Merkezinde Seramik Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin kültür merkezinde ne zamandır seramik dersi alıyor?",
@@ -27342,7 +27342,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many history articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Tarihi Limanda Taş Duvar Onarımı (Perfect Continuous)",
     "tr": "Taş ustaları son iki saattir eski limandaki taş duvarı onarıyorlar.",
@@ -27440,7 +27440,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Terli Yüz ve Orman Yolunda Koşu (Perfect Continuous)",
     "tr": "Yüzün neden bu kadar terli? Orman yolunda hafif tempoda koşu mu yapıyordun?",
@@ -27489,7 +27489,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('face so sweaty') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Marangoz Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli marangoz bu hafta atölyede altı sağlam meşe tabure yaptı.",
@@ -27538,7 +27538,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six sturdy oak stools') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Gece Geç Saatlere Kadar Televizyon İzleme (Negative Perfect Continuous)",
     "tr": "Ağabeyim göz doktorunun tavsiyesi yüzünden son zamanlarda gece geç saatlere kadar televizyon izlemiyor.",
@@ -27587,7 +27587,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Bilim Tarihi Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl bilim tarihi müzesini kaç kez ziyaret etti?",
@@ -27636,7 +27636,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Serada Lale Soğanı Ekimi ve Islak Eldivenler (Perfect Continuous)",
     "tr": "Bahçe eldivenlerin neden ıslak kil toprağıyla kaplı? Cam serada lale soğanları mı ekiyordun?",
@@ -27685,7 +27685,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in wet clay soil') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Liman Kasabası ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Grace ve erkek kardeşi, bu liman kasabasına taşındıklarından beri yaşlı saat tamircisini tanıyorlar.",
@@ -27734,7 +27734,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Sanat Akademisinde Heykel Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin sanat akademisinde ne zamandır heykel dersi alıyor?",
@@ -27832,7 +27832,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since breakfast', коли питання 'How many geography articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Köy Meydanında Taş Çeşme Onarımı (Perfect Continuous)",
     "tr": "Taş ustaları son iki saattir köy meydanındaki eski taş çeşmeyi onarıyorlar.",
@@ -27930,7 +27930,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Dizlerde Çimen Lekesi ve Çiçek Tarhı Bakımı (Perfect Continuous)",
     "tr": "Dizlerin neden yeşil çimen lekeleriyle kaplı? Ön bahçedeki çiçek tarhlarının otlarını mı ayıklıyordun?",
@@ -27979,7 +27979,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('knees covered in green grass stains') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Marangoz Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli marangoz bu hafta atölyede altı sağlam meşe bank yaptı.",
@@ -28028,7 +28028,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six sturdy oak benches') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Gece Geç Saatlere Kadar Ders Çalışma (Negative Perfect Continuous)",
     "tr": "Ağabeyim doktorunun tavsiyesi yüzünden son zamanlarda gece geç saatlere kadar tarih çalışmıyor.",
@@ -28077,7 +28077,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Etnografya Tarihi Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl etnografya tarihi müzesini kaç kez ziyaret etti?",
@@ -28126,7 +28126,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Sınıfta Tebeşir Tozu ve Harita Çizimi (Perfect Continuous)",
     "tr": "Ellerin neden beyaz tebeşir tozuyla kaplı? Sınıf tahtasına büyük bir harita mı çiziyordun?",
@@ -28175,7 +28175,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in white chalk dust') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Ada Köyü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Maya ve erkek kardeşi, bu sakin ada köyüne taşındıklarından beri yaşlı posta müdürünü tanıyorlar.",
@@ -28224,7 +28224,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Spor Kulübünde Eskrim Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel spor kulübünde ne zamandır eskrim dersi alıyor?",
@@ -28273,7 +28273,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Okunan Botanik Makalesi Miktarı (Perfect Simple Wh-)",
     "tr": "Chloe sabah çayından beri kaç tane botanik makalesi okudu?",
@@ -28322,7 +28322,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since morning tea', коли питання 'How many botanical articles...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Dar Dere Üzerinde Taş Köprü Onarımı (Perfect Continuous)",
     "tr": "Taş ustaları son iki saattir dar dere üzerindeki eski taş köprüyü onarıyorlar.",
@@ -28420,7 +28420,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Dağınık Saçlar ve Rüzgarlı Kıyı Yolunda Bisiklet Sürme (Perfect Continuous)",
     "tr": "Saçların neden bu kadar dağınık? Rüzgarlı kıyı yolu boyunca bisiklet mi sürüyordun?",
@@ -28469,7 +28469,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('hair so messy') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Marangoz Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli marangoz bu hafta atölyede altı sağlam sedir sandık yaptı.",
@@ -28518,7 +28518,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six sturdy cedar chests') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Gece Geç Saatlere Kadar Bilgisayar Oyunu Oynama (Negative Perfect Continuous)",
     "tr": "Ağabeyim göz doktorunun tavsiyesi yüzünden son zamanlarda gece geç saatlere kadar bilgisayar oyunları oynamıyor.",
@@ -28567,7 +28567,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Doğa Bilimleri Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl doğa bilimleri müzesini kaç kez ziyaret etti?",
@@ -28616,7 +28616,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Bahçede Ahududu Toplama ve Kırmızı Lekeler (Perfect Continuous)",
     "tr": "Parmakların neden kırmızı meyve lekeleriyle kaplı? Arka bahçede taze ahududu mu topluyordun?",
@@ -28665,7 +28665,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in red berry stains') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Tepe Köyü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Sofia ve erkek kardeşi, bu sakin tepe köyüne taşındıklarından beri yaşlı çömlekçiyi tanıyorlar.",
@@ -28714,7 +28714,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Kültür Merkezinde Kaligrafi Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel kültür merkezinde ne zamandır kaligrafi dersi alıyor?",
@@ -28812,7 +28812,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since morning coffee', коли питання 'How many short stories...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Eski Tren İstasyonunda Kiremit Çatı Onarımı (Perfect Continuous)",
     "tr": "Ustalar son iki saattir eski tren istasyonunun kiremit çatısını onarıyorlar.",
@@ -28910,7 +28910,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Islak Pantolon Paçaları ve Taş Teras Yıkama (Perfect Continuous)",
     "tr": "Pantolon paçaların neden tamamen ıslak? Arka bahçedeki taş terası mı fırçalıyordun?",
@@ -28959,7 +28959,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('trouser cuffs completely wet') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Terzi Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli terzi bu hafta atölyede altı sıcak yün palto dikti.",
@@ -29008,7 +29008,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six warm wool coats') у межах незавершеного періоду ('this week') вживається 'has + V3 (sewn)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Çikolatalı Bisküvi Tüketimi (Negative Perfect Continuous)",
     "tr": "Küçük kız kardeşim diş hekiminin tavsiyesi yüzünden son zamanlarda çikolatalı bisküvi yemiyor.",
@@ -29057,7 +29057,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Ulaşım Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl ulaşım müzesini kaç kez ziyaret etti?",
@@ -29106,7 +29106,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Şömine Temizliği ve Kurum Lekeleri (Perfect Continuous)",
     "tr": "Ellerin ve yanakların neden siyah kurumla kaplı? Oturma odasındaki eski taş şömineyi mi temizliyordun?",
@@ -29155,7 +29155,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in black soot') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Tarihi Kasaba ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Lucas ve kız kardeşi, bu tarihi kasabaya taşındıklarından beri yaşlı keman yapımcısını tanıyorlar.",
@@ -29204,7 +29204,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Kapalı Yüzme Havuzunda Yüzme Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin kapalı yüzme havuzunda ne zamandır yüzme dersi alıyor?",
@@ -29302,7 +29302,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since lunch', коли питання 'How many science essays...?' стосується завершеної кількості, вживається 'has + підмет + V3 (written)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - İskelede Eski Feribot Motoru Onarımı (Perfect Continuous)",
     "tr": "Makinistler son iki saattir iskeledeki eski feribotun motorunu onarıyorlar.",
@@ -29351,7 +29351,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika bakır semaver 1959 yılından beri büyükanneme ait.",
@@ -29400,7 +29400,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Karlı Botlar ve Garaj Yolunu Küreme (Perfect Continuous)",
     "tr": "Botların neden beyaz karla kaplı? Kürekle ön garaj yolundaki karları mı temizliyordun?",
@@ -29449,7 +29449,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('boots covered in white snow') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Seramik Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli çömlekçi bu hafta atölyede altı sırlı seramik kase yaptı.",
@@ -29498,7 +29498,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six glazed ceramic bowls') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Soğuk İçecek Tüketimi (Negative Perfect Continuous)",
     "tr": "Küçük erkek kardeşim boğaz ağrısı yüzünden son zamanlarda soğuk sütlü içecekler içmiyor.",
@@ -29547,7 +29547,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Tekstil Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl tekstil müzesini kaç kez ziyaret etti?",
@@ -29596,7 +29596,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Marangoz Atölyesinde Talaş ve Ahşap Zımparalama (Perfect Continuous)",
     "tr": "Gömleğin neden ince ahşap talaşıyla kaplı? Atölyede eski ceviz masayı mı zımparalıyordun?",
@@ -29645,7 +29645,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in fine wood dust') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Kuzey Köyü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Liam ve kız kardeşi, bu sakin kuzey köyüne taşındıklarından beri yaşlı demirciyi tanıyorlar.",
@@ -29694,7 +29694,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Denizcilik Okulunda Düğüm Atma Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel denizcilik okulunda ne zamandır navigasyon dersi alıyor?",
@@ -29792,7 +29792,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since lunch', коли питання 'How many travel reports...?' стосується завершеної кількості, вживається 'has + підмет + V3 (written)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Eski Gözlemevinde Bakır Kubbe Onarımı (Perfect Continuous)",
     "tr": "Ustalar son iki saattir tepedeki eski gözlemevinin bakır kubbesini onarıyorlar.",
@@ -29890,7 +29890,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Kuru Yapraklarla Kaplı Ceket ve Bahçe Süpürme (Perfect Continuous)",
     "tr": "Ceketin neden kuru yapraklarla kaplı? Bahçe tırmığıyla ön bahçedeki yaprakları mı topluyordun?",
@@ -29939,7 +29939,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('jacket covered in dry leaves') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Bakır Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli bakırcı bu hafta atölyede altı parlak bakır sürahi yaptı.",
@@ -29988,7 +29988,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six shiny copper pitchers') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Kızarmış Atıştırmalık Tüketimi (Negative Perfect Continuous)",
     "tr": "Küçük erkek kardeşim mide rahatsızlığı yüzünden son zamanlarda yağlı patates kızartması yemiyor.",
@@ -30037,7 +30037,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Seramik Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl seramik müzesini kaç kez ziyaret etti?",
@@ -30086,7 +30086,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Arka Bahçede Çit Boyama ve Beyaz Boya Lekeleri (Perfect Continuous)",
     "tr": "Pantolonun neden beyaz boya lekeleriyle kaplı? Arka bahçedeki ahşap çiti mi boyuyordun?",
@@ -30135,7 +30135,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in white paint stains') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Güney Köyü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Sophie ve erkek kardeşi, bu güneşli güney köyüne taşındıklarından beri yaşlı zeytin üreticisini tanıyorlar.",
@@ -30184,7 +30184,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Müzik Merkezinde Gitar Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel müzik merkezinde ne zamandır klasik gitar dersi alıyor?",
@@ -30233,7 +30233,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Yazılan Doğa Şiiri Miktarı (Perfect Simple Wh-)",
     "tr": "Emma sabah kahvaltısından beri kaç tane kısa doğa şiiri yazdı?",
@@ -30282,7 +30282,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since morning breakfast', коли питання 'How many short nature poems...?' стосується завершеної кількості, вживається 'has + підмет + V3 (written)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Tarihi Kütüphanede Ahşap Raf Onarımı (Perfect Continuous)",
     "tr": "Marangozlar son iki saattir eski şehir kütüphanesinin okuma salonundaki ahşap rafları onarıyorlar.",
@@ -30331,7 +30331,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika pirinç kahve değirmeni 1956 yılından beri büyükanneme ait.",
@@ -30380,7 +30380,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Çamurlu Dizler ve Bahçede Yabani Ot Temizliği (Perfect Continuous)",
     "tr": "Pantolonunun dizleri neden çamurla kaplı? Yağmurdan sonra sebze tarhındaki yabani otları mı temizliyordun?",
@@ -30429,7 +30429,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('knees of your trousers covered in mud') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Cam Üfleme Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli cam ustası bu hafta atölyede altı zarif kristal sürahi yaptı.",
@@ -30478,7 +30478,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six elegant crystal pitchers') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Kahve Tüketimi (Negative Perfect Continuous)",
     "tr": "Ağabeyim doktorunun tavsiyesi yüzünden son zamanlarda akşam yemeğinden sonra sert kahve içmiyor.",
@@ -30527,7 +30527,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Müzik Aletleri Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl müzik aletleri müzesini kaç kez ziyaret etti?",
@@ -30576,7 +30576,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Çömlekçi Çarkında Kil Şekillendirme ve Gri Kil İzi (Perfect Continuous)",
     "tr": "Ellerin neden gri kille kaplı? Çömlekçi çarkında seramik vazolar mı şekillendiriyordun?",
@@ -30625,7 +30625,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in gray clay') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Dağ Köyü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Natalie ve erkek kardeşi, bu sakin dağ köyüne taşındıklarından beri yaşlı dokumacıyı tanıyorlar.",
@@ -30674,7 +30674,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Spor Merkezinde Okçuluk Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel spor merkezinde ne zamandır okçuluk dersi alıyor?",
@@ -30772,7 +30772,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since morning coffee', коли питання 'How many nature reports...?' стосується завершеної кількості, вживається 'has + підмет + V3 (written)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Eski Deniz Fenerinde Taş Merdiven Onarımı (Perfect Continuous)",
     "tr": "Taş ustaları son iki saattir kayalıktaki eski deniz fenerinin taş merdivenlerini onarıyorlar.",
@@ -30870,7 +30870,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Karlı Omuzlar ve Ahşap Verandayı Süpürme (Perfect Continuous)",
     "tr": "Saçların ve omuzların neden beyaz karla kaplı? Ahşap verandadaki karları mı süpürüyordun?",
@@ -30919,7 +30919,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('covered in white snow') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Dokuma Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli dokumacı bu hafta atölyede altı renkli yün kilim dokudu.",
@@ -30968,7 +30968,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six colorful wool rugs') у межах незавершеного періоду ('this week') вживається 'has + V3 (woven)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Tatlı Meyve Suyu Tüketimi (Negative Perfect Continuous)",
     "tr": "Ağabeyim diş hekiminin tavsiyesi yüzünden son zamanlarda şekerli meyve suları içmiyor.",
@@ -31017,7 +31017,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Şehir Planetaryumu Ziyareti (Perfect Simple 'How many times')",
     "tr": "Kuzenlerin bu sezon şehir planetaryumunu kaç kez ziyaret etti?",
@@ -31066,7 +31066,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Arka Bahçede Kümes Boyama ve Mavi Boya İzi (Perfect Continuous)",
     "tr": "Gömlek kolların neden açık mavi boyayla kaplı? Arka bahçedeki ahşap tavuk kümesini mi boyuyordun?",
@@ -31115,7 +31115,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in light blue paint') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Kıyı Kasabası ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Freya ve erkek kardeşi, bu rüzgarlı kıyı kasabasına taşındıklarından beri yaşlı yelken tamircisini tanıyorlar.",
@@ -31164,7 +31164,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Sanat Merkezinde Suluboya Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel sanat merkezinde ne zamandır suluboya dersi alıyor?",
@@ -31213,7 +31213,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Yazılan Kitap Özeti Miktarı (Perfect Simple Wh-)",
     "tr": "Lucas sabah kahvesinden beri kaç tane kitap özeti yazdı?",
@@ -31262,7 +31262,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since morning coffee', коли питання 'How many book summaries...?' стосується завершеної кількості, вживається 'has + підмет + V3 (written)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Eski Yel Değirmeninde Ahşap Kanat Onarımı (Perfect Continuous)",
     "tr": "Marangozlar son iki saattir tepedeki eski yel değirmeninin ahşap kanatlarını onarıyorlar.",
@@ -31360,7 +31360,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Tozlu Eldivenler ve Tavan Arası Kitap Kolileri (Perfect Continuous)",
     "tr": "Eldivenlerin neden gri tozla kaplı? Tavan arasındaki eski kitap kolilerini mi düzenliyordun?",
@@ -31409,7 +31409,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('gloves covered in gray dust') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Sepetçilik Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli sepet ustası bu hafta atölyede altı sağlam söğüt sepet ördü.",
@@ -31458,7 +31458,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six sturdy willow baskets') у межах незавершеного періоду ('this week') вживається 'has + V3 (woven)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Tatlı Pasta Tüketimi (Negative Perfect Continuous)",
     "tr": "Ağabeyim doktorunun tavsiyesi yüzünden son zamanlarda akşamları kremalı pasta yemiyor.",
@@ -31507,7 +31507,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Saatçilik Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl saatçilik müzesini kaç kez ziyaret etti?",
@@ -31556,7 +31556,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Arka Bahçede Pergola Boyama ve Krem Boya İzi (Perfect Continuous)",
     "tr": "Ellerin ve bileklerin neden krem rengi boyayla kaplı? Arka bahçedeki ahşap pergolayı mı boyuyordun?",
@@ -31605,7 +31605,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in cream paint') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Vadi Köyü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Arthur ve kız kardeşi, bu yeşil vadi köyüne taşındıklarından beri yaşlı meyve yetiştiricisini tanıyorlar.",
@@ -31654,7 +31654,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Müzik Okulunda Çello Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel müzik okulunda ne zamandır çello dersi alıyor?",
@@ -31703,7 +31703,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Yazılan Müze İncelemesi Miktarı (Perfect Simple Wh-)",
     "tr": "Sofia sabah kahvesinden beri kaç tane sergi incelemesi yazdı?",
@@ -31752,7 +31752,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since morning coffee', коли питання 'How many exhibition reviews...?' стосується завершеної кількості, вживається 'has + підмет + V3 (written)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Tarihi Saat Kulesinde Ahşap Balkon Onarımı (Perfect Continuous)",
     "tr": "Marangozlar son iki saattir meydandaki eski saat kulesinin ahşap balkonunu onarıyorlar.",
@@ -31850,7 +31850,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Talaşla Kaplı Ayakkabılar ve Odunluk Düzenleme (Perfect Continuous)",
     "tr": "Ayakkabıların neden ince odun talaşıyla kaplı? Arka bahçedeki odunlukta odunları mı diziyordun?",
@@ -31899,7 +31899,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('shoes covered in fine wood shavings') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Deri Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli deri ustası bu hafta atölyede altı sağlam el yapımı çanta dikti.",
@@ -31948,7 +31948,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six sturdy handmade bags') у межах незавершеного періоду ('this week') вживається 'has + V3 (sewn)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Tuzlu Atıştırmalık Tüketimi (Negative Perfect Continuous)",
     "tr": "Ağabeyim doktorunun tavsiyesi yüzünden son zamanlarda akşamları tuzlu cips yemiyor.",
@@ -31997,7 +31997,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Deniz Akvaryumu Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl şehir akvaryumunu kaç kez ziyaret etti?",
@@ -32046,7 +32046,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Serada Orkide Saksısı Boyama ve Turuncu Boya İzi (Perfect Continuous)",
     "tr": "Parmakların neden parlak turuncu boyayla kaplı? Cam serada pişmiş toprak çiçek saksılarını mı boyuyordun?",
@@ -32095,7 +32095,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in bright orange paint') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Nehir Kasabası ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Elena ve erkek kardeşi, bu eski nehir kasabasına taşındıklarından beri yaşlı marangozu tanıyorlar.",
@@ -32144,7 +32144,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Müzik Akademisinde Flüt Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel müzik akademisinde ne zamandır yan flüt dersi alıyor?",
@@ -32242,7 +32242,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since morning coffee', коли питання 'How many short film reviews...?' стосується завершеної кількості, вживається 'has + підмет + V3 (written)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Eski Su Değirmeninde Ahşap Çark Onarımı (Perfect Continuous)",
     "tr": "Marangozlar son iki saattir nehir kıyısındaki eski su değirmeninin ahşap çarkını onarıyorlar.",
@@ -32291,7 +32291,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika bakır fener 1945 yılından beri büyükbabama ait.",
@@ -32340,7 +32340,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Kömür Tozuyla Kaplı Eldivenler ve Bahçe Mangalı Temizliği (Perfect Continuous)",
     "tr": "Eldivenlerin neden siyah kömür tozuyla kaplı? Arka bahçedeki taş mangalı mı temizliyordun?",
@@ -32389,7 +32389,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('gloves covered in black charcoal dust') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Keçe Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli keçe ustası bu hafta atölyede altı sıcak yün şapka yaptı.",
@@ -32438,7 +32438,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six warm wool hats') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Baharatlı Yemek Tüketimi (Negative Perfect Continuous)",
     "tr": "Ağabeyim doktorunun tavsiyesi yüzünden son zamanlarda akşamları acı baharatlı yemekler yemiyor.",
@@ -32487,7 +32487,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Botanik Konservatuvarı Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl botanik konservatuvarını kaç kez ziyaret etti?",
@@ -32536,7 +32536,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Küçük Matbaada Davetiye Basımı ve Mürekkep İzi (Perfect Continuous)",
     "tr": "Ellerin neden koyu mor mürekkeple kaplı? Küçük matbaada düğün davetiyeleri mi basıyordun?",
@@ -32585,7 +32585,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in dark purple ink') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Yamaç Kasabası ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Isabella ve erkek kardeşi, bu sakin yamaç kasabasına taşındıklarından beri yaşlı saat tamircisini tanıyorlar.",
@@ -32634,7 +32634,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Halk Müziği Kulübünde Akordeon Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel halk müziği kulübünde ne zamandır akordeon dersi alıyor?",
@@ -32683,7 +32683,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Okunan Tarihi Biyografi Miktarı (Perfect Simple Wh-)",
     "tr": "Julian sabah kahvesinden beri kaç tane tarihi biyografi okudu?",
@@ -32732,7 +32732,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since morning coffee', коли питання 'How many historical biographies...?' стосується завершеної кількості, вживається 'has + підмет + V3 (read)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Eski Belediye Binasında Kayrak Çatı Onarımı (Perfect Continuous)",
     "tr": "Çatı ustaları son iki saattir eski belediye binasının kayrak çatısını onarıyorlar.",
@@ -32830,7 +32830,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Kuru Samanla Kaplı Botlar ve Ahır Temizliği (Perfect Continuous)",
     "tr": "Botların neden kuru sarı samanla kaplı? Ahırdaki at bölmesini mi temizliyordun?",
@@ -32879,7 +32879,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('boots covered in dry yellow straw') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Ahşap Oyma Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli ahşap oymacısı bu hafta atölyede altı ayrıntılı ahşap figür oydu.",
@@ -32928,7 +32928,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six detailed wooden figurines') у межах незавершеного періоду ('this week') вживається 'has + V3 (carved)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Tatlı Fırın Keki Tüketimi (Negative Perfect Continuous)",
     "tr": "Ağabeyim doktorunun tavsiyesi yüzünden son zamanlarda akşamları tatlı fırın kekleri yemiyor.",
@@ -32977,7 +32977,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Havacılık ve Uzay Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Sınıf arkadaşların bu yıl havacılık ve uzay müzesini kaç kez ziyaret etti?",
@@ -33026,7 +33026,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Pastane Mutfağında Çikolatalı Trüf Hazırlama (Perfect Continuous)",
     "tr": "Önlüğün neden erimiş çikolatayla kaplı? Pastane mutfağında çikolatalı trüf mü hazırlıyordun?",
@@ -33075,7 +33075,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in melted chocolate') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Meyve Bahçesi Köyü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Mia ve ikiz kız kardeşi, bu sakin meyve bahçesi köyüne taşındıklarından beri yerel arıcıyı tanıyorlar.",
@@ -33124,7 +33124,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Şehir Konservatuvarında Arp Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Büyük yeğenin şehir konservatuvarında ne zamandır arp dersi alıyor?",
@@ -33173,7 +33173,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Yazılan Hava Durumu Raporu Miktarı (Perfect Simple Wh-)",
     "tr": "Aria öğle vaktinden beri kaç tane hava durumu raporu yazdı?",
@@ -33222,7 +33222,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since early noon', коли питання 'How many weather reports...?' стосується завершеної кількості, вживається 'has + підмет + V3 (written)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Saray Avlusunda Şimşir Çit Budama (Perfect Continuous)",
     "tr": "Bahçıvanlar son üç saattir saray avlusundaki uzun şimşir çitleri buduyorlar.",
@@ -33271,7 +33271,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the past three hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika pirinç barometre 1974 yılından beri amcama ait.",
@@ -33320,7 +33320,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Kollarında Çizikler ve Dikenli Böğürtlen Çalıları Budama (Perfect Continuous)",
     "tr": "Kolların neden küçük çiziklerle kaplı? Bahçe duvarı boyunca dikenli böğürtlen çalılarını mı buduyordun?",
@@ -33369,7 +33369,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('arms covered in tiny scratches') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Fırında Susamlı Ekmek Üretimi (Perfect Simple)",
     "tr": "Yetenekli fırıncı bu sabah fırında dört örgü susamlı ekmek pişirdi.",
@@ -33418,7 +33418,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('four braided sesame loaves') у межах незавершеного періоду ('this morning') вживається 'has + V3 (baked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Ekşi Şekerleme Tüketimi (Negative Perfect Continuous)",
     "tr": "Küçük yeğenim hassas dişleri yüzünden son zamanlarda ekşi narenciye şekerleri yemiyor.",
@@ -33467,7 +33467,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Açık Hava Heykel Parkı Ziyareti (Perfect Simple 'How many times')",
     "tr": "Komşuların bu yaz açık hava heykel parkını kaç kez ziyaret etti?",
@@ -33516,7 +33516,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Serada Zencefilli Kurabiye Süsleme ve Pudra Şekeri (Perfect Continuous)",
     "tr": "Ellerin neden beyaz pudra şekeriyle kaplı? Mutfakta taze zencefilli kurabiyeleri mi süslüyordun?",
@@ -33565,7 +33565,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in white icing sugar') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Liman Kasabası ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Hannah ve ikiz erkek kardeşi, bu sakin balıkçı köyüne taşındıklarından beri yaşlı deniz feneri bekçisini tanıyorlar.",
@@ -33614,7 +33614,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - Belediye Sanat Okulunda Heykel Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Büyük yeğenin belediye sanat okulunda ne zamandır kil heykel dersi alıyor?",
@@ -33663,7 +33663,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Yazılan Tiyatro Eleştirisi Miktarı (Perfect Simple Wh-)",
     "tr": "Ethan öğle vaktinden beri kaç tane tiyatro oyunu eleştirisi yazdı?",
@@ -33712,7 +33712,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since early noon', коли питання 'How many theater play reviews...?' стосується завершеної кількості, вживається 'has + підмет + V3 (written)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Manastır Bahçesinde Lavanta Tarhı Çapalama (Perfect Continuous)",
     "tr": "Bahçıvanlar son üç saattir taş manastır avlusundaki geniş lavanta tarhlarını çapalıyorlar.",
@@ -33761,7 +33761,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the past three hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika pirinç deniz pusulası 1968 yılından beri amcama ait.",
@@ -33810,7 +33810,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Kollarında Çam Reçinesi ve Çam Dalları Budama (Perfect Continuous)",
     "tr": "Ellerin neden yapışkan çam reçinesiyle kaplı? Arka bahçedeki yaşlı çam ağacının kuru dallarını mı buduyordun?",
@@ -33859,7 +33859,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('hands covered in sticky pine resin') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Fırında Tarçınlı Çörek Üretimi (Perfect Simple)",
     "tr": "Yetenekli fırıncı bu sabah fırında dört sıcak tarçınlı çörek tepsisi pişirdi.",
@@ -33908,7 +33908,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('four warm trays of cinnamon rolls') у межах незавершеного періоду ('this morning') вживається 'has + V3 (baked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Kızarmış Hamur Tatlısı Tüketimi (Negative Perfect Continuous)",
     "tr": "Küçük yeğenim diş telinin bakımı yüzünden son zamanlarda sert karamelli şekerler yemiyor.",
@@ -33957,7 +33957,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Denizcilik Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Komşuların bu yaz tarihi denizcilik müzesini kaç kez ziyaret etti?",
@@ -34006,7 +34006,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і будується у Present Perfect Simple ('have/has + підмет + V3')."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Güneşli Atölyede Pastel Portre Çizimi ve Toz İzi (Perfect Continuous)",
     "tr": "Gömlek kolların neden mavi pastel tozuyla kaplı? Güneşli atölyede pastel portreler mi çiziyordun?",
@@ -34055,7 +34055,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in blue pastel dust') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Orman Köyü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Amelia ve ikiz erkek kardeşi, bu sakin orman köyüne taşındıklarından beri yaşlı şifalı bitki uzmanını tanıyorlar.",
@@ -34104,7 +34104,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Wh- Sorusu - El Sanatları Merkezinde Çömlekçilik Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Büyük yeğenin toplum el sanatları merkezinde ne zamandır çömlekçilik dersi alıyor?",
@@ -34153,7 +34153,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' вимірює тривалість процесу і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Yazılan Gezi Denemesi Miktarı (Perfect Simple Wh-)",
     "tr": "Liam öğle vaktinden beri kaç tane gezi denemesi yazdı?",
@@ -34202,7 +34202,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Навіть зі словом 'since early noon', коли питання 'How many travel essays...?' стосується завершеної кількості, вживається 'has + підмет + V3 (written)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Tarihi Su Kemerinde Taş Kemer Restorasyonu (Perfect Continuous)",
     "tr": "Taş ustaları son üç saattir vadideki eski su kemerinin taş kemerlerini restore ediyorlar.",
@@ -34251,7 +34251,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the past three hours' для множини вживається 'have been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mülkiyet ve Aidiyet (Stative Verb 'belong to')",
     "tr": "Bu antika pirinç usturlap 1962 yılından beri amcama ait.",
@@ -34300,7 +34300,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Görünen İz - Çamurlu Bahçe Çizmeleri ve Meyve Bahçesinde Fidan Çukuru Kazma (Perfect Continuous)",
     "tr": "Bahçe çizmelerin neden ıslak çamurla kaplı? Meyve bahçesinde genç fidanlar için çukur mu kazıyordun?",
@@ -34349,7 +34349,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('garden boots covered in wet mud') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Cam Üfleme Atölyesinde Kadeh Üretimi (Perfect Simple)",
     "tr": "Yetenekli cam üfleme ustası bu hafta atölyede beş narin kristal kadeh şekillendirdi.",
@@ -34398,7 +34398,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('five delicate crystal goblets') у межах незавершеного періоду ('this week') вживається 'has + V3 (shaped)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Buzlu Gazlı İçecek Tüketimi (Negative Perfect Continuous)",
     "tr": "Ablam boğaz tahrişi yüzünden son zamanlarda buzlu gazlı içecekler içmiyor.",
@@ -34447,7 +34447,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Bölge Halk Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Komşuların bu yıl bölge halk müzesini kaç kez ziyaret etti?",
