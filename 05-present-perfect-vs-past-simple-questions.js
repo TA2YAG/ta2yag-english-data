@@ -1,6 +1,6 @@
-const PPPS_QUESTION_BANK = [
+  const PPPS_QUESTION_BANK = [
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu (Present Perfect - ever)",
     "tr": "Hiç feribotla başka bir adaya yolculuk yaptın mı?",
@@ -49,7 +49,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід без вказівки точного часу, використовується конструкція 'Have / Has + підмет + ever + V3'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç (Present Perfect - just)",
     "tr": "Tren istasyonuna az önce vardık, şimdi peronda bekliyoruz.",
@@ -58,8 +58,8 @@ const PPPS_QUESTION_BANK = [
     "correctIndex": 1,
     "options": [
       {
-        "en": "We have just arrived at the train station yesterday.",
-        "pron": "vii hev cast ıRAYVD et dı treyn STEYşın YEStırdey",
+        "en": "We have just arrived at the train station yesterday, and we are waiting on the platform.",
+        "pron": "vii hev cast ıRAYVD et dı treyn STEYşın YEStırdey, end vii aar VEYting on dı PLETform",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'yesterday' (dün) kesin bir geçmiş zaman zarfıdır; 'have + V3' (Present Perfect) ile aynı cümlede kullanılamaz."
@@ -72,22 +72,22 @@ const PPPS_QUESTION_BANK = [
         "whyNotTR": ""
       },
       {
-        "en": "We arrived at the train station two hours ago.",
-        "pron": "vii ıRAYVD et dı treyn STEYşın tuu AUrZ ıGOU",
+        "en": "We arrived at the train station two hours ago, and we waited on the platform then.",
+        "pron": "vii ıRAYVD et dı treyn STEYşın tuu AUrZ ıGOU, end vii VEYtıd on dı PLETform den",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Bu seçenek iki saat önce gerçekleşmiş bir olayı bildiren Past Simple cümlesidir; 'az önce' anlamı vermez."
       },
       {
-        "en": "We has just arrived at the train station now.",
-        "pron": "vii hez cast ıRAYVD et dı treyn STEYşın nau",
+        "en": "We has just arrived at the train station, and we are waiting on the platform now.",
+        "pron": "vii hez cast ıRAYVD et dı treyn STEYşın, end vii aar VEYting on dı PLETform nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'We' öznesiyle 'has' değil 'have' yardımcı fiili kullanılır."
       },
       {
-        "en": "We are just arrive at the train station now.",
-        "pron": "vii aar cast ıRAYV et dı treyn STEYşın nau",
+        "en": "We are just arrive at the train station, and we are waiting on the platform now.",
+        "pron": "vii aar cast ıRAYV et dı treyn STEYşın, end vii aar VEYting on dı PLETform nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Present Perfect yapısı 'am/is/are' ile değil 'have/has + V3' ile kurulur."
@@ -98,7 +98,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Конструкція 'have / has + just + V3' підкреслює, що дія завершилася щойно і її результат актуальний зараз."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem (Present Perfect - yet)",
     "tr": "Uçağımız henüz iniş yapmadı, kapıda heyecanla bekliyoruz.",
@@ -147,7 +147,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Слово 'yet' (ще) ставиться в кінці заперечних речень Present Perfect, а для однини вживається 'hasn't + V3'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem (Present Perfect - already)",
     "tr": "Yolcular biniş kartlarını çoktan görevliye gösterdiler.",
@@ -196,7 +196,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "'Already' (вже) вживається у стверджувальних реченнях Present Perfect між 'have/has' та дієприкметником ('have already shown')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Hiç Yapılmamış Deneyim (Present Perfect - never)",
     "tr": "Kardeşim hayatında hiç deniz kenarındaki bu kafeyi ziyaret etmedi.",
@@ -245,7 +245,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб розповісти про досвід, якого ніколи не було в житті, вживається 'have / has + never + V3' без частки 'not'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Yıl/Süre (Present Perfect - for)",
     "tr": "En yakın arkadaşımla birbirimizi on iki yıldır tanıyoruz.",
@@ -294,7 +294,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для станів, що почалися в минулому й тривають досі, з періодом часу ('for twelve years') вживається 'have / has + V3'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Sorusu (Present Perfect - How long)",
     "tr": "Bu spor salonunda ne zamandır düzenli antrenman yapıyorsun?",
@@ -343,7 +343,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість дії, яка почалася в минулому й триває досі, вживається 'How long + have / has + підмет + V3'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Noktası Bildirme (Present Perfect - since)",
     "tr": "Ekibimiz sabah saat dokuzdan beri havaalanı terminalinde bekliyor.",
@@ -392,7 +392,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується точний момент початку тривалої дії ('since nine o'clock'), вживається 'have / has + V3 + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Hafta/Ay (Present Perfect - for)",
     "tr": "Onlar üç haftadır yeni şehirdeki bu küçük restoranda çalışıyorlar.",
@@ -441,7 +441,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З виразом тривалості 'for three weeks' (три тижні) вживається конструкція 'have / has + V3'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme (Present Perfect - since)",
     "tr": "Yolcular 2022'den beri bu hızlı feribot hattını kullanıyorlar.",
@@ -490,7 +490,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, що тривають від певного року ('since 2022') дотепер, використовується 'have / has + V3 + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem (Past Simple - last summer)",
     "tr": "Geçen yaz arkadaşlarımızla birlikte Varşova'yı ziyaret ettik.",
@@ -539,7 +539,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last summer', завжди використовується Past Simple (V2: visited)."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu (Past Simple - When did...?)",
     "tr": "Dün akşam havaalanından otele taksiyle saat kaçta vardınız?",
@@ -588,7 +588,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли запитується про точний час у минулому ('What time... last night?'), використовується 'did + підмет + початкове дієслово'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Belirsiz Geçmiş Sonuç (Present Perfect - V3)",
     "tr": "Yolcu tren biletini kaybetti, bu yüzden şimdi gişede yenisini alıyor.",
@@ -597,15 +597,15 @@ const PPPS_QUESTION_BANK = [
     "correctIndex": 2,
     "options": [
       {
-        "en": "The passenger lost his train ticket yesterday morning.",
-        "pron": "dı PEsıncır lost hiz treyn Tİkıt YEStırdey MOORning",
+        "en": "The passenger lost his train ticket yesterday morning, so he bought a new one at the counter.",
+        "pron": "dı PEsıncır lost hiz treyn Tİkıt YEStırdey MOORning, sou hii boot ı nyuu van et dı KAUNtır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Bu seçenek biletin dün sabah kaybolduğunu bildiren Past Simple cümlesidir; şu anki sonuca vurgu yapmaz."
       },
       {
-        "en": "The passenger has lose his train ticket, so he is buying a new one now.",
-        "pron": "dı PEsıncır hez luuz hiz treyn Tİkıt, sou hii iz BAYing ı nyuu van nau",
+        "en": "The passenger has lose his train ticket, so he is buying a new one at the counter now.",
+        "pron": "dı PEsıncır hez luuz hiz treyn Tİkıt, sou hii iz BAYing ı nyuu van et dı KAUNtır nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'has' yardımcı fiilinden sonra fiilin yalın hali ('lose') değil 3. hali ('lost') kullanılmalıdır."
@@ -618,15 +618,15 @@ const PPPS_QUESTION_BANK = [
         "whyNotTR": ""
       },
       {
-        "en": "The passenger have lost his train ticket, so he is buying a new one now.",
-        "pron": "dı PEsıncır hev lost hiz treyn Tİkıt, sou hii iz BAYing ı nyuu van nau",
+        "en": "The passenger have lost his train ticket, so he is buying a new one at the counter now.",
+        "pron": "dı PEsıncır hev lost hiz treyn Tİkıt, sou hii iz BAYing ı nyuu van et dı KAUNtır nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'The passenger' tekil özne olduğu için 'have' yerine 'has' kullanılmalıdır."
       },
       {
-        "en": "The passenger has lost his train ticket two days ago.",
-        "pron": "dı PEsıncır hez lost hiz treyn Tİkıt tuu deyz ıGOU",
+        "en": "The passenger has lost his train ticket two days ago, so he bought a new one there.",
+        "pron": "dı PEsıncır hez lost hiz treyn Tİkıt tuu deyz ıGOU, sou hii boot ı nyuu van deır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'two days ago' (iki gün önce) kesin geçmiş zaman zarfıdır; 'has lost' ile kullanılamaz."
@@ -637,7 +637,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Present Perfect вживається, коли точний час дії не вказано, але її результат безпосередньо впливає на теперішній момент."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V2 vs. V3 (Past Simple - yesterday)",
     "tr": "Dün sabah parkta beş kilometre koştuk ve ardından kafede kahve içtik.",
@@ -646,22 +646,22 @@ const PPPS_QUESTION_BANK = [
     "correctIndex": 3,
     "options": [
       {
-        "en": "We have run five kilometers in the park yesterday morning.",
-        "pron": "vii hev ran fayv kiLAmıtırz in dı paark YEStırdey MOORning",
+        "en": "We have run five kilometers in the park and drunk coffee at the cafe yesterday.",
+        "pron": "vii hev ran fayv kiLAmıtırz in dı paark end drangk KAfi et dı kaFEY YEStırdey",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'have run' kullanılamaz; fiil V2 ('ran') olmalıdır."
+        "whyNotTR": "'yesterday' (dün) kesin geçmiş zaman zarfı olduğu için 'have run' kullanılamaz; fiil V2 ('ran') olmalıdır."
       },
       {
-        "en": "We have already run five kilometers in the park today.",
-        "pron": "vii hev oolREdi ran fayv kiLAmıtırz in dı paark tıDEY",
+        "en": "We have already run five kilometers in the park and drunk coffee at the cafe.",
+        "pron": "vii hev oolREdi ran fayv kiLAmıtırz in dı paark end drangk KAfi et dı kaFEY",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Bu seçenek bugün çoktan beş kilometre koşulduğunu bildiren Present Perfect cümlesidir; 'dün sabah' anlamını vermez."
+        "whyNotTR": "Bu seçenek bugün çoktan beş kilometre koşulup kahve içildiğini bildiren Present Perfect cümlesidir; 'dün sabah' anlamını vermez."
       },
       {
-        "en": "We runned five kilometers in the park and drank coffee yesterday morning.",
-        "pron": "vii rand fayv kiLAmıtırz in dı paark end drenk KAfi YEStırdey MOORning",
+        "en": "We runned five kilometers in the park and drank coffee at the cafe yesterday morning.",
+        "pron": "vii rand fayv kiLAmıtırz in dı paark end drenk KAfi et dı kaFEY YEStırdey MOORning",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'run' düzensiz bir fiildir; 2. hali '-ed' alarak 'runned' değil 'ran' olur."
@@ -674,8 +674,8 @@ const PPPS_QUESTION_BANK = [
         "whyNotTR": ""
       },
       {
-        "en": "We run five kilometers in the park and drink coffee yesterday morning.",
-        "pron": "vii ran fayv kiLAmıtırz in dı paark end drink KAfi YEStırdey MOORning",
+        "en": "We run five kilometers in the park and drink coffee at the cafe yesterday morning.",
+        "pron": "vii ran fayv kiLAmıtırz in dı paark end drink KAfi et dı kaFEY YEStırdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'yesterday morning' geçmiş zamanı gösterdiği için fiiller yalın halde değil 2. halde ('ran', 'drank') olmalıdır."
@@ -686,7 +686,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З виразом 'yesterday morning' для завершених дій вживаються форми Past Simple (V2) неправильних дієслів ('ran', 'drank')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 (Present Perfect - written/seen)",
     "tr": "Arkadaşım az önce bana yeni seyahat planını mesajla yazdı.",
@@ -735,7 +735,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів завжди використовується третя форма (write - wrote - written)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Sanat ve Müze (Present Perfect - ever)",
     "tr": "Kuzenin hiç yerel müzedeki eski tabloları gördü mü?",
@@ -784,7 +784,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань про життєвий досвід з підметом в однині використовується 'Has + підмет + ever + V3 (seen)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Fırın (Present Perfect - just)",
     "tr": "Fırıncı az önce sıcak elmalı turtaları fırından çıkardı.",
@@ -833,7 +833,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, вживається 'has + just + V3 (taken)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Kütüphane (Present Perfect - already)",
     "tr": "Öğrenciler bugün yeni tarih kitaplarını çoktan ödünç aldılar.",
@@ -882,7 +882,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З підметом у множині у стверджувальних реченнях вживається 'have already + V3 (borrowed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Bisiklet (Present Perfect - yet)",
     "tr": "Emma henüz yeni bisiklet kaskını açmadı.",
@@ -931,7 +931,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися, з підметом в однині вживається 'hasn't + V3 + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Mahalle ve Yaşam (Present Perfect - for)",
     "tr": "Komşularımız altı yıldır bu sessiz mahallede yaşıyorlar.",
@@ -980,7 +980,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для тривалого проживання, що почалося в минулому й триває досі ('for six years'), вживається 'have / has + V3'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Günü Bildirme - Müzik Okulu (Present Perfect - since)",
     "tr": "Liam pazartesiden beri bu müzik okulunda gitar çalıyor.",
@@ -1029,7 +1029,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується конкретний день початку тривалої дії ('since Monday'), вживається 'has + V3 + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Yüzme Kulübü (Present Perfect - How long)",
     "tr": "Chloe ve Maya ne zamandır aynı kulüpte yüzüyorlar?",
@@ -1078,7 +1078,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість дії з підметом у множині, використовується 'How long + have + підмет + V3 (swum)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Tiyatro (Past Simple - yesterday afternoon)",
     "tr": "Dün öğleden sonra şehir tiyatrosunda harika bir oyun izledik.",
@@ -1127,7 +1127,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З конкретними вказівниками минулого часу, такими як 'yesterday afternoon', завжди вживається Past Simple (V2: watched)."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Posta ve Teslimat (Past Simple - When did...?)",
     "tr": "Postacı ağır hediye paketini ne zaman teslim etti?",
@@ -1176,7 +1176,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час у минулому вживається 'When + did + підмет + початкове дієслово (deliver)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Alışveriş ve Hediye (Present Perfect - chosen)",
     "tr": "Noah az önce arkadaşı için güzel bir doğum günü kartı seçti.",
@@ -1225,7 +1225,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів завжди використовується третя форма (choose - chose - chosen)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V2 - Pazar Alışverişi (Past Simple - last weekend)",
     "tr": "Geçen hafta sonu çiftçi pazarından taze sebzeler satın aldık.",
@@ -1274,7 +1274,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З виразом 'last weekend' для завершених у минулому дій використовується друга форма неправильного дієслова ('bought')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Ev Yapımı Pizza (Present Perfect - ever)",
     "tr": "Oliver hiç arkadaşları için ev yapımı pizza pişirdi mi?",
@@ -1323,7 +1323,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (baked)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Gün Batımı Fotoğrafı (Present Perfect - just)",
     "tr": "Sophia az önce parlak bir gün batımı fotoğrafı çekti.",
@@ -1372,48 +1372,48 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (captured)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Macera Romanı (Present Perfect - yet)",
-    "tr": "Lucas henüz yeni macera romanını bitirmedi.",
-    "ua": "Лу́кас ще не дочита́в свій нови́й приго́дницький рома́н.",
-    "uaPron": "LUkas şçe ne doçıTAV sviy noVIY prıHODnıtskıy roMAN",
+    "category": "Henüz Tamamlanmamış Eylem - Hobi ve Sanat (Present Perfect - yet)",
+    "tr": "David henüz yeni suluboya resmini bitirmedi.",
+    "ua": "Де́від ще не закінчи́в свою́ нову́ акваре́льну карти́ну.",
+    "uaPron": "DEvid şçe ne zakinÇIV svoYU noVU akvaRELnu karTInu",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Lucas hasn't finished his new adventure novel yet.",
-        "pron": "LUUkıs HEzınt Fİnişt hiz nyuu ıdVENçır NAvıl yet",
+        "en": "David hasn't finished his new watercolor painting yet.",
+        "pron": "DEYvıd HEzınt Fİnişt hiz nyuu VOtırkalır PEYNting yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Lucas didn't finished his new adventure novel yet.",
-        "pron": "LUUkıs Dİdınt Fİnişt hiz nyuu ıdVENçır NAvıl yet",
+        "en": "David didn't finished his new watercolor painting yet.",
+        "pron": "DEYvıd Dİdınt Fİnişt hiz nyuu VOtırkalır PEYNting yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "Lucas finished his thrilling adventure novel two days ago.",
-        "pron": "LUUkıs Fİnişt hiz ΘRİling ıdVENçır NAvıl tuu deyz ıGOU",
+        "en": "David finished his new watercolor painting two days ago.",
+        "pron": "DEYvıd Fİnişt hiz nyuu VOtırkalır PEYNting tuu deyz ıGOU",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Bu cümle kitabın iki gün önce bittiğini bildiren olumlu bir Past Simple cümlesidir."
+        "whyNotTR": "Bu cümle resmin iki gün önce bittiğini bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "Lucas hasn't already finished his new adventure novel yet.",
-        "pron": "LUUkıs HEzınt oolREdi Fİnişt hiz nyuu ıdVENçır NAvıl yet",
+        "en": "David hasn't already finished his new watercolor painting yet.",
+        "pron": "DEYvıd HEzınt oolREdi Fİnişt hiz nyuu VOtırkalır PEYNting yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "Lucas haven't finished his new adventure novel yet.",
-        "pron": "LUUkıs HEvınt Fİnişt hiz nyuu ıdVENçır NAvıl yet",
+        "en": "David haven't finished his new watercolor painting yet.",
+        "pron": "DEYvıd HEvınt Fİnişt hiz nyuu VOtırkalır PEYNting yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Lucas' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'David' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       }
     ],
     "expTR": "Henüz gerçekleşmemiş eylemleri anlatırken tekil öznelerle 'hasn't + V3 + yet' kalıbı kullanılır.",
@@ -1421,7 +1421,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не завершилися дотепер, з підметом в однині вживається 'hasn't + V3 + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Tenis Antrenmanı (Present Perfect - for)",
     "tr": "Mia sekiz aydır antrenörüyle tenis çalışıyor.",
@@ -1470,7 +1470,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для діяльності, що почалася в минулому й триває дотепер ('for eight months'), вживається 'has + V3'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Zamanı Bildirme - Sokak Portreleri (Present Perfect - since)",
     "tr": "Leo geçen bahardan beri renkli sokak portreleri çiziyor.",
@@ -1519,7 +1519,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується початковий момент тривалої дії ('since last spring'), вживається 'has + V3 (drawn) + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Orman Yürüyüşü (Present Perfect - How long)",
     "tr": "Clara ve Zoe ne zamandır orman patikalarında yürüyüş yapıyorlar?",
@@ -1568,7 +1568,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість дії з підметом у множині, використовується 'How long + have + підмет + V3 (hiked)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Akvaryum Gezisi (Past Simple - yesterday)",
     "tr": "Çocuklar dün akvaryumda oyuncu yunusları izlediler.",
@@ -1617,7 +1617,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'yesterday', завжди вживається Past Simple (V2: watched)."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Konser Biletleri (Past Simple - When did...?)",
     "tr": "Ethan ön sıra konser biletlerini ne zaman satın aldı?",
@@ -1666,7 +1666,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час у минулому вживається 'When + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Çoktan Tamamlanan Hazırlık - Seyahat Bavulu (Present Perfect - already)",
     "tr": "Nora Madrid seyahati için kırmızı bavulunu çoktan hazırladı.",
@@ -1715,7 +1715,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях, щоб показати, що дія вже завершилася, вживається 'has already + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V2 - Sahil ve Deniz Kabukları (Past Simple - yesterday)",
     "tr": "Jack dün kumsalda beş tane parlak deniz kabuğu buldu.",
@@ -1764,7 +1764,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Зі словом 'yesterday' для завершених у минулому дій вживається друга форма неправильного дієслова 'find' ('found')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Kayak ve Kış Sporları (Present Perfect - ever)",
     "tr": "Hannah hiç yüksek bir dağda kayak yapmayı denedi mi?",
@@ -1813,7 +1813,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (tried)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve İçecek (Present Perfect - just)",
     "tr": "Garson az önce masamıza iki fincan sıcak kakao getirdi.",
@@ -1862,7 +1862,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (brought)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Yurt Dışı Seyahat (Present Perfect - already)",
     "tr": "Daniel bugün pasaportunu ve uçak biletlerini çoktan kontrol etti.",
@@ -1911,7 +1911,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях, щоб показати, що дія вже завершилася, вживається 'has already + V3 (checked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Fotoğrafçılık Kulübü (Present Perfect - for)",
     "tr": "Grace beş aydır şehir fotoğrafçılık kulübüne üye.",
@@ -1960,7 +1960,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для станів, що почалися в минулому й тривають дотепер ('for five months'), вживається 'has been + for'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Gönüllü Çalışma (Present Perfect - since)",
     "tr": "Samuel ocak ayından beri hayvan barınağında gönüllü yardım ediyor.",
@@ -2009,7 +2009,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since January'), вживається 'has + V3 (volunteered) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - İspanyolca Kursu (Present Perfect - How long)",
     "tr": "Henry ve Alice ne zamandır akşam kursunda İspanyolca öğreniyorlar?",
@@ -2058,7 +2058,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість навчання з підметом у множині, вживається 'How long + have + підмет + V3 (learned)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Tekne Turu (Past Simple - last Sunday)",
     "tr": "Ailemiz geçen pazar günü sakin gölde küçük bir tekne kiraladı.",
@@ -2107,7 +2107,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З конкретними виразами минулого часу, такими як 'last Sunday', завжди вживається Past Simple (V2: rented)."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Doğum Günü Hediyesi (Past Simple - Where did...?)",
     "tr": "Lily dün annesi için renkli ipek eşarbı nereden satın aldı?",
@@ -2156,7 +2156,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про завершену дію в минулому ('yesterday') вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Henüz Tamamlanmamış Hazırlık - Kamp Gezisi (Present Perfect - yet)",
     "tr": "İzciler henüz nehir kıyısındaki büyük çadırlarını kurmadılar.",
@@ -2205,7 +2205,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З підметом у множині для дій, які ще не завершилися, вживається 'haven't + V3 (set up) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V2 - Mektup ve Haberleşme (Past Simple - two days ago)",
     "tr": "Clara iki gün önce Kanada'daki büyükbabasına uzun bir mektup gönderdi.",
@@ -2254,7 +2254,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З виразами минулого часу зі словом 'ago' ('two days ago') завжди вживається Past Simple (V2: sent)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Hiç Yapılmamış Deneyim - El Sanatları (Present Perfect - never)",
     "tr": "Owen hayatında hiç el yapımı çömlek yapmadı.",
@@ -2352,7 +2352,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися, з підметом в однині вживається 'hasn't + V3 (painted) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Ev Düzeni (Present Perfect - already)",
     "tr": "İkizler bugün oyun odalarını çoktan temizlediler.",
@@ -2401,7 +2401,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З підметом у множині, щоб показати, що дія вже завершена, вживається 'have already + V3 (cleaned)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Saat Tamiri ve Zanaat (Present Perfect - for)",
     "tr": "Büyükbabam kırk yıldır eski saatleri onarıyor.",
@@ -2450,7 +2450,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для діяльності, що почалася в минулому й триває досі ('for forty years'), вживається 'has + V3'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Günü Bildirme - Çiçekçi Dükkanı (Present Perfect - since)",
     "tr": "Caleb salı gününden beri bu çiçekçi dükkanında çalışıyor.",
@@ -2499,7 +2499,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується конкретний день початку тривалої роботи ('since Tuesday'), вживається 'has + V3 (worked) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Satranç Kulübü (Present Perfect - How long)",
     "tr": "Zoe ve Max ne zamandır okul satranç kulübündeler?",
@@ -2548,7 +2548,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість стану з підметом у множині, використовується 'How long + have + підмет + been'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Hayvanat Bahçesi (Past Simple - last month)",
     "tr": "Geçen ay yerel hayvanat bahçesinde sevimli pandalar gördük.",
@@ -2597,7 +2597,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З конкретними виразами минулого часу, такими як 'last month', завжди вживається Past Simple (V2: saw)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Akşam Yemeği Hazırlığı (Past Simple - What did...?)",
     "tr": "Nora dün akşam misafirleri için ne pişirdi?",
@@ -2646,7 +2646,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'What' про завершену дію в минулому ('last night') вживається 'What + did + підмет + початкове дієслово (cook)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Kazara Kırılma (Present Perfect - broken)",
     "tr": "Leo az önce mutfak penceresini yanlışlıkla kırdı.",
@@ -2695,7 +2695,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів завжди використовується третя форма (break - broke - broken)."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Bahçecilik (Past Simple - three days ago)",
     "tr": "Halam üç gün önce bahçeye sarı laleler dikti.",
@@ -2744,7 +2744,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З виразами минулого часу зі словом 'ago' ('three days ago') завжди вживається Past Simple (V2: planted)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Buz Pateni (Present Perfect - ever)",
     "tr": "Clara hiç şehir pistinde buz pateni yapmayı denedi mi?",
@@ -2793,7 +2793,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (tried)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Evcil Hayvan Sahiplenme (Present Perfect - just)",
     "tr": "Komşularımız az önce oyuncu bir altın sarısı yavru köpek sahiplendi.",
@@ -2842,7 +2842,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом у множині вживається 'have + just + V3 (adopted)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Kayıp Anahtarlar (Present Perfect - yet)",
     "tr": "Julian henüz kayıp daire anahtarlarını bulamadı.",
@@ -2891,7 +2891,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не завершилися дотепер, з підметом в однині вживається 'hasn't + V3 (found) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Kartpostal Koleksiyonu (Present Perfect - for)",
     "tr": "Elena yedi yıldır renkli nostaljik kartpostallar biriktiriyor.",
@@ -2940,7 +2940,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для хобі, що почалося в минулому й триває дотепер ('for seven years'), вживається 'has + V3 (collected)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Bilim Müzesi (Present Perfect - since)",
     "tr": "Yeni bilim müzesi nisan ayından beri ziyaretçileri ağırlıyor.",
@@ -2989,7 +2989,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since April'), в однині вживається 'has + V3 (welcomed) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Elektrikli Skuter (Present Perfect - How long)",
     "tr": "David bu mavi elektrikli skutera ne zamandır sahip?",
@@ -3038,7 +3038,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість володіння з підметом в однині, використовується 'How long + has + підмет + V3 (owned)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Yıldız Gözlemi (Past Simple - last night)",
     "tr": "Dün gece teleskopla parlak yıldızları izledik.",
@@ -3087,7 +3087,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last night', завжди вживається Past Simple (V2: watched)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kışlık Eldivenler (Past Simple - Where did...?)",
     "tr": "Maya dün o sıcak tutan kışlık eldivenleri nereden satın aldı?",
@@ -3136,7 +3136,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про завершену покупку вчора ('yesterday') вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Çoktan Tamamlanan Düzenleme - Sınıf Kitaplığı (Present Perfect - already)",
     "tr": "Öğrenciler bugün sınıf kitaplıklarını çoktan düzenlediler.",
@@ -3185,7 +3185,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (organized)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V2 - Meyveli İçecek (Past Simple - yesterday)",
     "tr": "Arthur dün kuzenleriyle birlikte taze çilekli smoothie içti.",
@@ -3234,7 +3234,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Зі словом 'yesterday' для завершених у минулому дій вживається друга форма неправильного дієслова 'drink' ('drank')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Manzara (Present Perfect - ever)",
     "tr": "Hiç bir tepe noktasından gün doğumunu izledin mi?",
@@ -3283,7 +3283,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід без точного часу, використовується 'Have + you + ever + V3 (watched)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve İkram (Present Perfect - just)",
     "tr": "Barista az önce iki tane sıcak tarçınlı çörek servis etti.",
@@ -3332,7 +3332,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (served)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Voleybol Maçı (Present Perfect - already)",
     "tr": "Takımımız şimdiden üç dostluk voleybol maçı kazandı.",
@@ -3430,7 +3430,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (washed) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müzik Öğretmenliği (Present Perfect - for)",
     "tr": "Bayan Taylor dokuz yıldır okulumuzda müzik dersi veriyor.",
@@ -3479,7 +3479,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for nine years'), вживається 'has + V3 (taught)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Dağ Bisikleti (Present Perfect - since)",
     "tr": "Lucas ekim ayından beri yeşil dağ bisikletine biniyor.",
@@ -3528,7 +3528,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since October'), в однині вживається 'has + V3 (ridden) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Dil Merkezi (Present Perfect - How long)",
     "tr": "Dil merkezinde ne zamandır Fransızca çalışıyorsun?",
@@ -3577,7 +3577,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість навчання, яке триває досі, використовується 'How long + have + you + V3 (studied)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Liman Restoranı (Past Simple - yesterday)",
     "tr": "Dün liman kenarında lezzetli ızgara balık yedik.",
@@ -3626,7 +3626,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Зі словом 'yesterday' для завершених у минулому дій вживається друга форма неправильного дієслова 'eat' ('ate')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Tren Seferi (Past Simple - When did...?)",
     "tr": "Ekspres tren merkez istasyondan ne zaman ayrıldı?",
@@ -3675,7 +3675,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час відправлення в минулому вживається 'When + did + підмет + початкове дієслово (leave)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Sabah Otobüsü (Present Perfect - forgotten)",
     "tr": "Olivia mavi şemsiyesini sabah otobüsünde unuttu.",
@@ -3724,7 +3724,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів завжди використовується третя форма (forget - forgot - forgotten)."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Şelale (Present Perfect - ever)",
     "tr": "Shasha ve kız kardeşi hiç büyük bir şelale gördüler mi?",
@@ -3773,7 +3773,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (seen)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kütüphane ve Masa (Present Perfect - just)",
     "tr": "Kütüphaneci az önce çalışma masasına yeni dergiler koydu.",
@@ -3822,7 +3822,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (placed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Hediye Paketleme (Present Perfect - already)",
     "tr": "Ella doğum günü hediyesini renkli kağıtla çoktan paketledi.",
@@ -3871,7 +3871,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом в однині для завершеної дії вживається 'has already + V3 (wrapped)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Otobüs Kartı (Present Perfect - yet)",
     "tr": "Yolcular henüz yeni mavi otobüs kartlarını doldurmadılar.",
@@ -3920,7 +3920,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом у множині вживається 'haven't + V3 (refilled) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Mahalle Fırını (Present Perfect - for)",
     "tr": "Bu aile fırını yirmi yıldır taze çavdar ekmeği satıyor.",
@@ -3969,7 +3969,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для діяльності, що почалася в минулому й триває дотепер ('for twenty years'), вживається 'has + V3 (sold)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Günü Bildirme - Basketbol Takımı (Present Perfect - since)",
     "tr": "Kuzey çarşamba gününden beri okul basketbol takımıyla antrenman yapıyor.",
@@ -4018,7 +4018,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується день початку тривалої дії ('since Wednesday'), в однині вживається 'has + V3 (practiced) + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Ekip (Present Perfect - How long)",
     "tr": "Gönüllüler ne zamandır plajdaki plastik şişeleri topluyorlar?",
@@ -4067,7 +4067,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість дії з підметом у множині, використовується 'How long + have + підмет + V3 (collected)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Vapur ve Martılar (Past Simple - yesterday)",
     "tr": "Dün öğleden sonra vapurda aç martılara simit attık.",
@@ -4116,7 +4116,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Зі словом 'yesterday' для завершених у минулому дій вживається друга форма неправильного дієслова 'throw' ('threw')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Uçuş ve Bagaj Teslimi (Past Simple - When did...?)",
     "tr": "Yolcular mavi bavullarını bagaj bandından ne zaman aldılar?",
@@ -4165,7 +4165,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час у минулому вживається 'When + did + підмет + початкове дієслово (pick up)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Spor Salonu ve Havlu (Present Perfect - brought)",
     "tr": "Chloe bugün spor salonuna temiz bir spor havlusu getirdi.",
@@ -4214,7 +4214,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, що відбулися в незавершений період часу ('today'), вживається 'has + V3 (brought)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Sıcak Hava Balonu (Present Perfect - ever)",
     "tr": "Nathan hiç sıcak hava balonuna bindi mi?",
@@ -4263,7 +4263,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (ridden)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Posta ve Teslimat (Present Perfect - just)",
     "tr": "Postacı az önce dışarıya küçük bir kutu bıraktı.",
@@ -4312,7 +4312,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (left)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Mutfak ve Çorba (Present Perfect - already)",
     "tr": "Aşçı taze domates çorbasını çoktan hazırladı.",
@@ -4361,7 +4361,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом в однині для завершеної дії вживається 'has already + V3 (prepared)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Ev Dekorasyonu (Present Perfect - yet)",
     "tr": "Kız kardeşler henüz yeni yatak odası perdelerini asmadılar.",
@@ -4410,7 +4410,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом у множині вживається 'haven't + V3 (hung) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Küçük Kitapçı (Present Perfect - for)",
     "tr": "Amcam on beş yıldır küçük bir kitapçı işletiyor.",
@@ -4459,7 +4459,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для діяльності, що почалася в минулому й триває дотепер ('for fifteen years'), вживається 'has + V3 (run)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Örgü ve El İşi (Present Perfect - since)",
     "tr": "Büyükannem eylül ayından beri renkli yün atkılar örüyor.",
@@ -4508,56 +4508,56 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since September'), в однині вживається 'has + V3 (knitted) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
-    "category": "Süreç Wh- Sorusu - Spor Takımı (Present Perfect - How long)",
-    "tr": "Liam ve Noah ne zamandır bu takımda oynuyorlar?",
-    "ua": "Як до́вго Ліа́м та Но́а гра́ють у цій кома́нді?",
-    "uaPron": "yak DOVho liAM ta NOa HRAyut u tsiy koMANdi",
+    "category": "Süreç Wh- Sorusu - Ev ve Günlük Hayat (Present Perfect - How long)",
+    "tr": "Mia ve Emma ne zamandır bu dairede yaşıyorlar?",
+    "ua": "Як до́вго Мі́а та Е́мма живу́ть у цій кварти́рі?",
+    "uaPron": "yak DOVho Mİa ta EMma jıVUT u tsiy kvarTIri",
     "correctIndex": 2,
     "options": [
       {
-        "en": "How long do Liam and Noah play on this team?",
-        "pron": "hau long duu Lİİım end NOuı pley on dis tiim",
+        "en": "How long do Mia and Emma live in this apartment?",
+        "pron": "hau long duu Mİİı end Emı liv in dis ıPAARTmınt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Eylemin ne zamandır devam ettiğini soran 'How long' sorularında Geniş Zaman ('do ... play') kullanılmaz."
+        "whyNotTR": "Eylemin ne zamandır devam ettiğini soran 'How long' sorularında Geniş Zaman ('do ... live') kullanılmaz."
       },
       {
-        "en": "How long did Liam and Noah played on this team?",
-        "pron": "hau long did Lİİım end NOuı pleyd on dis tiim",
+        "en": "How long did Mia and Emma lived in this apartment?",
+        "pron": "hau long did Mİİı end Emı livd in dis ıPAARTmınt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca devam eden sürecin uzunluğu 'have + özne + V3' ile sorulur."
       },
       {
-        "en": "How long have Liam and Noah played on this team?",
-        "pron": "hau long hev Lİİım end NOuı pleyd on dis tiim",
+        "en": "How long have Mia and Emma lived in this apartment?",
+        "pron": "hau long hev Mİİı end Emı livd in dis ıPAARTmınt",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "When did Liam and Noah join this basketball team?",
-        "pron": "ven did Lİİım end NOuı coyn dis BESkıtbool tiim",
+        "en": "When did Mia and Emma move into this apartment?",
+        "pron": "ven did Mİİı end Emı muuv İNtu dis ıPAARTmınt",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Bu seçenek takıma ne zaman katıldıklarını soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        "whyNotTR": "Bu seçenek daireye ne zaman taşındıklarını soran kurallı bir Past Simple sorusudur; süreyi sormaz."
       },
       {
-        "en": "How long has Liam and Noah played on this team?",
-        "pron": "hau long hez Lİİım end NOuı pleyd on dis tiim",
+        "en": "How long has Mia and Emma lived in this apartment?",
+        "pron": "hau long hez Mİİı end Emı livd in dis ıPAARTmınt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Liam and Noah' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Mia and Emma' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Devam eden bir faaliyetin süresini sorarken çoğul öznelerle 'How long + have + özne + V3 (played)' kalıbı kullanılır.",
-    "expEN": "Use 'How long + have + plural subject + V3 (played)' to ask about the duration of an ongoing activity.",
-    "expUA": "Щоб запитати про тривалість дії з підметом у множині, використовується 'How long + have + підмет + V3 (played)'."
+    "expTR": "Devam eden bir durumun süresini sorarken çoğul öznelerle 'How long + have + özne + V3 (lived)' kalıbı kullanılır.",
+    "expEN": "Use 'How long + have + plural subject + V3 (lived)' to ask about the duration of an ongoing situation.",
+    "expUA": "Щоб запитати про тривалість стану з підметом у множині, використовується 'How long + have + підмет + V3 (lived)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Botanik Bahçesi (Past Simple - last week)",
     "tr": "Geçen hafta bahçede nadir orkide çiçekleri fotoğrafladık.",
@@ -4606,7 +4606,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last week', завжди вживається Past Simple (V2: photographed)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Seramik Kupa (Past Simple - Where did...?)",
     "tr": "Maya dün o güzel seramik kupayı nereden satın aldı?",
@@ -4655,7 +4655,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про завершену покупку вчора ('yesterday') вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul Müdürüyle Görüşme (Present Perfect - spoken)",
     "tr": "Bayan Clark az önce okul müdürüyle konuştu.",
@@ -4704,7 +4704,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів завжди використовується третя форма (speak - spoke - spoken)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Nehir Sporları (Present Perfect - ever)",
     "tr": "Caleb hiç sakin bir nehirde kano yaptı mı?",
@@ -4753,7 +4753,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (kayaked)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Çiçek Aranjmanı (Present Perfect - just)",
     "tr": "Çiçekçi az önce taze beyaz zambakları vazoya düzenledi.",
@@ -4802,7 +4802,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (arranged)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Yardım Koşusu (Present Perfect - already)",
     "tr": "Koşucular sabahki yardım koşusunu çoktan tamamladılar.",
@@ -4851,7 +4851,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (finished)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Günlük Hazırlık (Present Perfect - yet)",
     "tr": "Mia henüz temiz beyaz gömleğini ütülemedi.",
@@ -4900,7 +4900,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (ironed) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Hobi ve Koleksiyon (Present Perfect - for)",
     "tr": "Kız kardeşim sekiz yıldır ahşap satranç taşları biriktiriyor.",
@@ -4949,7 +4949,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для хобі, що почалося в минулому й триває дотепер ('for eight years'), вживається 'has + V3 (collected)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Saati Bildirme - Kasaba Fırını (Present Perfect - since)",
     "tr": "Kasaba fırını sabah saat altıdan beri açık.",
@@ -4998,7 +4998,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для станів, що почалися в конкретний час ('since six o'clock') і тривають досі, вживається 'has been + прикметник + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Ev Arkadaşlığı (Present Perfect - How long)",
     "tr": "Oliver ve Jack bu şirin daireyi ne zamandır paylaşıyorlar?",
@@ -5047,7 +5047,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість спільного проживання з підметом у множині, вживається 'How long + have + підмет + V3 (shared)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Şehir Meydanı (Past Simple - last night)",
     "tr": "Dün gece şehir meydanında renkli havai fişekler izledik.",
@@ -5145,7 +5145,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час повернення в минулому вживається 'When + did + підмет + початкове дієслово (return)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Ödül Töreni (Present Perfect - given)",
     "tr": "Antrenör az önce kazananlara gümüş madalyalarını verdi.",
@@ -5243,7 +5243,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (slept)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe Servisi (Present Perfect - just)",
     "tr": "Garson az önce bardaklara taze portakal suyu doldurdu.",
@@ -5292,7 +5292,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (poured)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Sınıf Hazırlığı (Present Perfect - already)",
     "tr": "Öğrenciler renkli sınıf posterlerini çoktan yazdırdılar.",
@@ -5341,7 +5341,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (printed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Kıyafet Düzeni (Present Perfect - yet)",
     "tr": "Hannah henüz temiz kazaklarını katlamadı.",
@@ -5390,7 +5390,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (folded) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Sebze Bahçesi (Present Perfect - for)",
     "tr": "Büyükbabam on yıldır burada sebze yetiştiriyor.",
@@ -5439,7 +5439,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для діяльності, що почалася в минулому й триває дотепер ('for ten years'), вживається 'has + V3 (grown)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Okul Orkestrası (Present Perfect - since)",
     "tr": "Julian aralık ayından beri grupta bateri çalıyor.",
@@ -5488,7 +5488,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since December'), в однині вживається 'has + V3 (played) + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Dans Stüdyosu (Present Perfect - How long)",
     "tr": "Elena ve Grace ne zamandır bu stüdyoda dans ediyorlar?",
@@ -5537,7 +5537,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість дії з підметом у множині, використовується 'How long + have + підмет + V3 (danced)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Kamp Ateşi (Past Simple - last Friday)",
     "tr": "Geçen cuma sahilde kamp ateşinin etrafında şarkılar söyledik.",
@@ -5586,7 +5586,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З виразом 'last Friday' для завершених у минулому дій вживається друга форма неправильного дієслова 'sing' ('sang')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Ansiklopedi Ödünç Alma (Past Simple - Where did...?)",
     "tr": "Lucas dün o kalın tarih ansiklopedisini nereden ödünç aldı?",
@@ -5635,7 +5635,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про завершену дію в минулому ('yesterday') вживається 'Where + did + підмет + початкове дієслово (borrow)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Sahil Oyunu (Present Perfect - built)",
     "tr": "Çocuklar az önce kumsalda büyük bir kumdan kale yaptılar.",
@@ -5684,7 +5684,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (build - built - built)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Egzotik Meyveler (Present Perfect - ever)",
     "tr": "Owen hiç tatlı ejder meyvesi tattı mı?",
@@ -5782,7 +5782,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (blow - blew - blown)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Düğün Töreni (Present Perfect - already)",
     "tr": "Misafirler düğün anı defterini çoktan imzaladılar.",
@@ -5880,7 +5880,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (watered) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Şehir Yaşamı (Present Perfect - for)",
     "tr": "Kuzenlerimiz dört yıldır Seattle şehrinde yaşıyorlar.",
@@ -5929,7 +5929,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для тривалого проживання, що почалося в минулому й триває дотепер ('for four years'), у множині вживається 'have + V3 (lived)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Şehir Hastanesi (Present Perfect - since)",
     "tr": "Henry mayıs ayından beri şehir hastanesinde çalışıyor.",
@@ -5978,7 +5978,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої роботи ('since May'), в однині вживається 'has + V3 (worked) + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Aile Albümü (Present Perfect - How long)",
     "tr": "Bu eski fotoğraf albümünü ne zamandır saklıyorsun?",
@@ -6027,7 +6027,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість стану, використовується 'How long + have + you + V3 (keep - kept - kept)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Şehirler Arası Yolculuk (Past Simple - yesterday)",
     "tr": "Babam dün mavi kamyonetini Boston şehrine sürdü.",
@@ -6076,7 +6076,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Зі словом 'yesterday' для завершених у минулому дій вживається друга форма неправильного дієслова 'drive' ('drove')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Bahçe Onarımı (Past Simple - When did...?)",
     "tr": "Ethan kırık ahşap bahçe çitini ne zaman onardı?",
@@ -6174,7 +6174,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (meet - met - met)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Deniz Yaşamı (Present Perfect - ever)",
     "tr": "Maya hiç mercan resifinin yakınında renkli balıklar gördü mü?",
@@ -6223,7 +6223,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (seen)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Sanat Galerisi (Present Perfect - just)",
     "tr": "Ressam az önce parlak bir manzara tablosu astı.",
@@ -6272,7 +6272,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (hang - hung - hung)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Piknik Hazırlığı (Present Perfect - already)",
     "tr": "Arkadaşlarımız piknik için taze sandviçleri çoktan paketlediler.",
@@ -6321,7 +6321,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Doğa Yürüyüşü (Present Perfect - yet)",
     "tr": "Caleb henüz sıcak su geçirmez ceketinin fermuarını çekmedi.",
@@ -6370,7 +6370,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (zipped) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Mahalle Bostanı (Present Perfect - for)",
     "tr": "Olivia üç yıldır mahalle bostanında gönüllü yardım ediyor.",
@@ -6419,7 +6419,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для діяльності, що почалася в минулому й триває дотепер ('for three years'), в однині вживається 'has + V3 (helped)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Seramik Kursu (Present Perfect - since)",
     "tr": "Daniel kasım ayından beri kültür merkezinde seramik dersleri alıyor.",
@@ -6468,7 +6468,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since November'), в однині вживається 'has + V3 (take - took - taken) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Kulüp Üyeliği (Present Perfect - How long)",
     "tr": "Mia ve Leo ne zamandır bu koşu kulübüne üyeler?",
@@ -6517,7 +6517,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість членства з підметом у множині, використовується 'How long + have + підмет + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Hayvanat Bahçesi (Past Simple - last Saturday)",
     "tr": "Geçen cumartesi şehir hayvanat bahçesinde uzun zürafaları besledik.",
@@ -6566,7 +6566,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З виразом 'last Saturday' для завершених у минулому дій вживається друга форма неправильного дієслова 'feed' ('fed')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Piyano Resitali (Past Simple - When did...?)",
     "tr": "Genç piyanist solo performansını ne zaman bitirdi?",
@@ -6615,7 +6615,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час завершення в минулому вживається 'When + did + підмет + початкове дієслово (finish)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Kafe Hesabı (Present Perfect - paid)",
     "tr": "Grace az önce sıcak bitki çaylarımızın hesabını ödedi.",
@@ -6664,7 +6664,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (pay - paid - paid)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Uzay ve Bilim (Present Perfect - ever)",
     "tr": "Liam hiç planetaryumda parlak gezegenleri gözlemledi mi?",
@@ -6713,48 +6713,48 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (observed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
-    "category": "Az Önce Tamamlanan Sonuç - Kafe Mutfağı (Present Perfect - just)",
-    "tr": "Fırıncı az önce tepsiye sıcak tarçınlı kurabiyeler dizdi.",
-    "ua": "Пе́кар що́йно ви́клав те́пле кори́чне пе́чиво на де́ко.",
-    "uaPron": "PEkar ŞÇOYno VIklav TEple koRIÇne PEçıvo na DEko",
+    "category": "Az Önce Tamamlanan Sonuç - Ev ve Günlük Hayat (Present Perfect - just)",
+    "tr": "Annem az önce masanın üzerine taze çiçekler koydu.",
+    "ua": "Ма́ма що́йно поста́вила сві́жі кві́ти на стіл.",
+    "uaPron": "MAma ŞÇOYno posTAvıla SVİji KVİtı na stil",
     "correctIndex": 0,
     "options": [
       {
-        "en": "The baker has just placed warm cinnamon cookies on the tray.",
-        "pron": "dı BEYkır hez cast pleyst voorm Sİnımun KUkiz on dı trey",
+        "en": "My mom has just placed fresh flowers on the table.",
+        "pron": "may mam hez cast pleyst freş FLAUırz on dı TEYbıl",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The baker has just place warm cinnamon cookies on the tray.",
-        "pron": "dı BEYkır hez cast pleys voorm Sİnımun KUkiz on dı trey",
+        "en": "My mom has just place fresh flowers on the table.",
+        "pron": "may mam hez cast pleys freş FLAUırz on dı TEYbıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'has' yardımcı fiilinden sonra ana fiilin yalın hali ('place') değil 3. hali ('placed') kullanılmalıdır."
       },
       {
-        "en": "The baker placed warm cinnamon cookies on the tray yesterday.",
-        "pron": "dı BEYkır pleyst voorm Sİnımun KUkiz on dı trey YEStırdey",
+        "en": "My mom placed fresh flowers on the table yesterday.",
+        "pron": "may mam pleyst freş FLAUırz on dı TEYbıl YEStırdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Bu seçenek kurabiyelerin dün dizildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        "whyNotTR": "Bu seçenek çiçeklerin dün konulduğunu bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The baker has just placed warm cinnamon cookies yesterday.",
-        "pron": "dı BEYkır hez cast pleyst voorm Sİnımun KUkiz YEStırdey",
+        "en": "My mom has just placed fresh flowers on the table yesterday.",
+        "pron": "may mam hez cast pleyst freş FLAUırz on dı TEYbıl YEStırdey",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'yesterday' (dün) kesin geçmiş zaman zarfı olduğu için 'has + V3' ile aynı cümlede kullanılamaz."
       },
       {
-        "en": "The baker have just placed warm cinnamon cookies on the tray.",
-        "pron": "dı BEYkır hev cast pleyst voorm Sİnımun KUkiz on dı trey",
+        "en": "My mom have just placed fresh flowers on the table.",
+        "pron": "may mam hev cast pleyst freş FLAUırz on dı TEYbıl",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The baker' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My mom' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "Eylemin az önce tamamlandığını vurgulamak için tekil öznelerle 'has + just + V3 (placed)' kalıbı kullanılır.",
@@ -6762,7 +6762,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (placed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Müzik Provası (Present Perfect - already)",
     "tr": "Müzisyenler akşamki konser için sahneyi çoktan hazırladılar.",
@@ -6811,7 +6811,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (prepared)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Kış Hazırlığı (Present Perfect - yet)",
     "tr": "Clara henüz yeni yün beresini takmadı.",
@@ -6860,7 +6860,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (wear - wore - worn) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Şehir İtfaiyesi (Present Perfect - for)",
     "tr": "Amcam on dört yıldır cesur bir itfaiyeci olarak görev yapıyor.",
@@ -6909,7 +6909,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for fourteen years'), в однині вживається 'has + V3 (served)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Günü Bildirme - Halk Kütüphanesi (Present Perfect - since)",
     "tr": "Halk kütüphanesi perşembe sabahından beri sessiz çalışma odaları sunuyor.",
@@ -6958,7 +6958,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується точний час початку тривалої дії ('since Thursday morning'), в однині вживається 'has + V3 (offered) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Ekip (Present Perfect - How long)",
     "tr": "Oliver ve Emma ne zamandır bu yaşlı komşuya yardım ediyorlar?",
@@ -7007,7 +7007,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість допомоги з підметом у множині, використовується 'How long + have + підмет + V3 (helped)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Tekne Gezisi (Past Simple - yesterday morning)",
     "tr": "Dün sabah sakin gölde ördeklere taze ekmek kırıntıları attık.",
@@ -7056,7 +7056,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З виразом 'yesterday morning' для завершених у минулому дій вживається друга форма неправильного дієслова 'feed' ('fed')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Doğa Fotoğrafçılığı (Past Simple - Where did...?)",
     "tr": "Shasha dün sabah o renkli kelebeği nerede fotoğrafladı?",
@@ -7105,7 +7105,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної дії в минулому вживається 'Where + did + підмет + початкове дієслово (photograph)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul Gezisi (Present Perfect - chosen)",
     "tr": "Öğrenciler az önce okul gezisi için bilim müzesini seçtiler.",
@@ -7154,7 +7154,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (choose - chose - chosen)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Macera (Present Perfect - ever)",
     "tr": "Chloe hiç uzun bir ahşap asma köprüden geçti mi?",
@@ -7203,7 +7203,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (crossed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Terzi Atölyesi (Present Perfect - just)",
     "tr": "Terzi az önce koyu mavi yün paltomu kısalttı.",
@@ -7252,7 +7252,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (shortened)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Yardım Kampanyası (Present Perfect - already)",
     "tr": "Gönüllüler bağışlanan kışlık kıyafetleri çoktan ayırdılar.",
@@ -7301,7 +7301,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (sorted)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Elektronik Cihaz (Present Perfect - yet)",
     "tr": "Noah henüz kablosuz kulaklığını şarj etmedi.",
@@ -7350,7 +7350,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (charged) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Spor Antrenörlüğü (Present Perfect - for)",
     "tr": "Halam on bir yıldır gençlere jimnastik antrenörlüğü yapıyor.",
@@ -7399,7 +7399,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for eleven years'), в однині вживається 'has + V3 (coached)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarihi Deniz Feneri (Present Perfect - since)",
     "tr": "Bu tarihi deniz feneri 1890'dan beri kayalıkta duruyor.",
@@ -7448,7 +7448,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 1890'), в однині вживається 'has + V3 (stand - stood - stood) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Vintage Fotoğraf Makinesi (Present Perfect - How long)",
     "tr": "Mia ve Jack bu nostaljik fotoğraf makinesine ne zamandır sahipler?",
@@ -7497,7 +7497,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість володіння з підметом у множині, використовується 'How long + have + підмет + V3 (owned)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Kış Etkinliği (Past Simple - last winter)",
     "tr": "Geçen kış parkta uzun bir kardan adam yaptık.",
@@ -7546,7 +7546,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З виразом 'last winter' для завершених у минулому дій вживається друга форма неправильного дієслова 'build' ('built')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Satranç Turnuvası (Past Simple - When did...?)",
     "tr": "Oliver yerel satranç turnuvasını ne zaman kazandı?",
@@ -7595,7 +7595,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час перемоги в минулому вживається 'When + did + підмет + початкове дієслово (win)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul Dayanışması (Present Perfect - lent)",
     "tr": "Sophia az önce bir sınıf arkadaşına şemsiyesini ödünç verdi.",
@@ -7644,7 +7644,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (lend - lent - lent)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Lezzetler (Present Perfect - ever)",
     "tr": "Grace hiç yerel pazarda el yapımı peynir tattı mı?",
@@ -7693,7 +7693,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (tasted)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kütüphane Rafları (Present Perfect - just)",
     "tr": "Kütüphaneci az önce yeni seyahat rehberlerini raflara yerleştirdi.",
@@ -7742,7 +7742,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (placed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Kamp Hazırlığı (Present Perfect - already)",
     "tr": "İzciler akşam yemeği için kamp ateşini çoktan yaktılar.",
@@ -7791,7 +7791,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (light - lit - lit)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Koşu Hazırlığı (Present Perfect - yet)",
     "tr": "Liam henüz yeni koşu ayakkabılarını bağlamadı.",
@@ -7840,7 +7840,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (tied) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Kasaba Yaşamı (Present Perfect - for)",
     "tr": "Büyükbabam on sekiz yıldır bu sakin kasabada yaşıyor.",
@@ -7889,7 +7889,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для тривалого проживання, що почалося в минулому й триває дотепер ('for eighteen years'), в однині вживається 'has + V3 (lived)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Mahalle Fırını (Present Perfect - since)",
     "tr": "Bayan Miller şubat ayından beri bu fırında ekmek pişiriyor.",
@@ -7940,54 +7940,54 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "DURATION",
-    "category": "Süreç Wh- Sorusu - Spor Takımı (Present Perfect - How long)",
-    "tr": "Lucas ve Noah ne zamandır bu takımda oynuyorlar?",
-    "ua": "Як до́вго Лу́кас та Но́а гра́ють у тій кома́нді?",
-    "uaPron": "yak DOVho LUkas ta NOa HRAyut u tiy koMANdi",
+    "category": "Süreç Wh- Sorusu - Eğitim ve Dil (Present Perfect - How long)",
+    "tr": "Sam ve Leo ne zamandır İspanyolca çalışıyorlar?",
+    "ua": "Як до́вго Сем та Ле́о вивча́ють іспа́нську мо́ву?",
+    "uaPron": "yak DOVho sem ta LEo vıvÇAyut isPANsku MOvu",
     "correctIndex": 3,
     "options": [
       {
-        "en": "How long do Lucas and Noah play on that team?",
-        "pron": "hau long duu LUUkıs end NOuı pley on det tiim",
+        "en": "How long do Sam and Leo study Spanish?",
+        "pron": "hau long duu sem end Lİİou STAdi SPEniş",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Eylemin ne zamandır devam ettiğini soran 'How long' sorularında Geniş Zaman ('do ... play') kullanılmaz."
+        "whyNotTR": "Eylemin ne zamandır devam ettiğini soran 'How long' sorularında Geniş Zaman ('do ... study') kullanılmaz."
       },
       {
-        "en": "How long did Lucas and Noah played on that team?",
-        "pron": "hau long did LUUkıs end NOuı pleyd on det tiim",
+        "en": "How long did Sam and Leo studied Spanish?",
+        "pron": "hau long did sem end Lİİou STAdid SPEniş",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden sürecin uzunluğu 'have + özne + V3' ile sorulur."
       },
       {
-        "en": "When did Lucas and Noah join that local sports team?",
-        "pron": "ven did LUUkıs end NOuı coyn det LOUkıl sports tiim",
+        "en": "When did Sam and Leo start their Spanish course?",
+        "pron": "ven did sem end Lİİou staart deır SPEniş koors",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Bu seçenek takıma ne zaman katıldıklarını soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        "whyNotTR": "Bu seçenek kursa ne zaman başladıklarını soran kurallı bir Past Simple sorusudur; süreyi sormaz."
       },
       {
-        "en": "How long have Lucas and Noah played on that team?",
-        "pron": "hau long hev LUUkıs end NOuı pleyd on det tiim",
+        "en": "How long have Sam and Leo studied Spanish?",
+        "pron": "hau long hev sem end Lİİou STAdid SPEniş",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "How long has Lucas and Noah played on that team?",
-        "pron": "hau long hez LUUkıs end NOuı pleyd on det tiim",
+        "en": "How long has Sam and Leo studied Spanish?",
+        "pron": "hau long hez sem end Lİİou STAdid SPEniş",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Lucas and Noah' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Sam and Leo' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Devam eden bir faaliyetin süresini sorarken çoğul öznelerle 'How long + have + özne + V3 (played)' kalıbı kullanılır.",
-    "expEN": "Use 'How long + have + plural subject + V3 (played)' to ask about the duration of an ongoing activity.",
-    "expUA": "Щоб запитати про тривалість дії з підметом у множині, використовується 'How long + have + підмет + V3 (played)'."
+    "expTR": "Devam eden bir faaliyetin süresini sorarken çoğul öznelerle 'How long + have + özne + V3 (studied)' kalıbı kullanılır.",
+    "expEN": "Use 'How long + have + plural subject + V3 (studied)' to ask about the duration of an ongoing activity.",
+    "expUA": "Щоб запитати про тривалість дії з підметом у множині, використовується 'How long + have + підмет + V3 (studied)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Açık Hava Etkinliği (Past Simple - yesterday afternoon)",
     "tr": "Dün öğleden sonra nehir kıyısında renkli uçurtmalar uçurduk.",
@@ -8036,7 +8036,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З виразом 'yesterday afternoon' для завершених у минулому дій вживається друга форма неправильного дієслова 'fly' ('flew')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Takı ve Hediye (Past Simple - Where did...?)",
     "tr": "Emma o güzel gümüş kolyeyi dün nereden satın aldı?",
@@ -8085,7 +8085,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про завершену покупку вчора ('yesterday') вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Seyahat Hatırası (Present Perfect - written)",
     "tr": "Hannah az önce arkadaşı Mia'ya uzun bir kartpostal yazdı.",
@@ -8134,7 +8134,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (write - wrote - written)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Tarihi Gezi (Present Perfect - ever)",
     "tr": "Olivia hiç eski bir kale kulesine tırmandı mı?",
@@ -8183,7 +8183,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (climbed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Pastane Mutfağı (Present Perfect - just)",
     "tr": "Şef az önce taze limonlu turtayı dilimledi.",
@@ -8232,7 +8232,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (sliced)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Sergi Ziyareti (Present Perfect - already)",
     "tr": "Ziyaretçiler sanat galerisi broşürlerini çoktan aldılar.",
@@ -8330,7 +8330,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (unpacked) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Resim Öğretmenliği (Present Perfect - for)",
     "tr": "Bayan Brooks yedi yıldır bu okulda resim öğretiyor.",
@@ -8379,7 +8379,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for seven years'), в однині вживається 'has + V3 (taught)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Sağlıklı Alışkanlık (Present Perfect - since)",
     "tr": "Leo ocak ayından beri her sabah soğuk duş alıyor.",
@@ -8428,7 +8428,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since January'), в однині вживається 'has + V3 (take - took - taken) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Kitap Kulübü (Present Perfect - How long)",
     "tr": "Mia ve Grace ne zamandır aynı kitap kulübündeler?",
@@ -8477,7 +8477,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість членства з підметом у множині, використовується 'How long + have + підмет + been'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Yürüyüşü (Past Simple - last Sunday)",
     "tr": "Geçen pazar günü güneşli tepede rengarenk kır çiçekleri topladık.",
@@ -8526,7 +8526,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last Sunday', завжди вживається Past Simple (V2: picked)."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Yeni Daire Anahtarları (Past Simple - When did...?)",
     "tr": "Daniel yeni daire anahtarlarını ev sahibinden ne zaman teslim aldı?",
@@ -8575,7 +8575,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час у минулому вживається 'When + did + підмет + початкове дієслово (receive)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Kütüphane Eşyası (Present Perfect - lost)",
     "tr": "Nora az önce kütüphanede gümüş kalemini kaybetti.",
@@ -8624,7 +8624,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (lose - lost - lost)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Botanik Bahçesi (Present Perfect - ever)",
     "tr": "Julian hiç büyük bir botanik bahçesini ziyaret etti mi?",
@@ -8673,7 +8673,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (visited)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Çiçekçi Dükkanı (Present Perfect - just)",
     "tr": "Çiçekçi az önce taze kırmızı gülleri suladı.",
@@ -8722,7 +8722,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (watered)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Bahçe Bakımı (Present Perfect - already)",
     "tr": "Komşularımız ahşap bahçe kapılarını çoktan boyadılar.",
@@ -8771,7 +8771,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (painted)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Kış Hazırlığı (Present Perfect - yet)",
     "tr": "Chloe henüz sıcak kışlık eldivenlerini bavula koymadı.",
@@ -8820,7 +8820,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (packed) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Gençlik Futbol Takımı (Present Perfect - for)",
     "tr": "David altı yıldır gençlik futbol takımına antrenörlük yapıyor.",
@@ -8869,7 +8869,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for six years'), в однині вживається 'has + V3 (coached)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Şehir Kütüphanesi (Present Perfect - since)",
     "tr": "Elena mart ayından beri şehir kütüphanesinde çalışıyor.",
@@ -8918,7 +8918,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої роботи ('since March'), в однині вживається 'has + V3 (worked) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Kafe İşletmeciliği (Present Perfect - How long)",
     "tr": "Mia ve Noah bu şirin kafeye ne zamandır sahipler?",
@@ -8967,7 +8967,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість володіння з підметом у множині, використовується 'How long + have + підмет + V3 (owned)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Sabah Pazarı (Past Simple - yesterday morning)",
     "tr": "Dün sabah pazardan taze çilekler satın aldık.",
@@ -9065,7 +9065,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час завершення в минулому вживається 'When + did + підмет + початкове дієслово (finish)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Yeni Elektrikli Araba (Present Perfect - driven)",
     "tr": "Amcam az önce yeni elektrikli arabasını sürdü.",
@@ -9163,7 +9163,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (tried)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Pastane Mutfağı (Present Perfect - just)",
     "tr": "Fırıncı az önce çikolatalı pastayı süsledi.",
@@ -9212,7 +9212,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (decorated)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Okul Projesi (Present Perfect - already)",
     "tr": "Öğrenciler fen posterlerini çoktan bitirdiler.",
@@ -9261,7 +9261,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (finished)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Havuz Hazırlığı (Present Perfect - yet)",
     "tr": "Hannah henüz mavi yüzme gözlüğünü çantasına koymadı.",
@@ -9310,7 +9310,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (packed) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Mahalle İşletmesi (Present Perfect - for)",
     "tr": "Komşularımız on iki yıldır bu fırının sahipleri.",
@@ -9359,7 +9359,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для володіння, що почалося в минулому й триває дотепер ('for twelve years'), у множині вживається 'have + V3 (owned)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Müzik Çalışması (Present Perfect - since)",
     "tr": "Liam geçen eylül ayından beri çello çalışıyor.",
@@ -9408,7 +9408,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since last September'), в однині вживається 'has + V3 (practiced) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Arkadaşlık Süresi (Present Perfect - How long)",
     "tr": "Mia ve Ella birbirlerini ne zamandır tanıyorlar?",
@@ -9555,7 +9555,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час покупки в минулому вживається 'When + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Kayıp Bileklik (Present Perfect - found)",
     "tr": "Nora az önce kayıp gümüş bilekliğini buldu.",
@@ -9604,7 +9604,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (find - found - found)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Nostaljik Yolculuk (Present Perfect - ever)",
     "tr": "Ella hiç tarihi bir buharlı trene bindi mi?",
@@ -9653,7 +9653,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (ride - rode - ridden)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Liman ve Feribot (Present Perfect - just)",
     "tr": "Kaptan az önce küçük ahşap feribotu iskeleye bağladı.",
@@ -9702,7 +9702,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (tied)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Tren İstasyonu (Present Perfect - already)",
     "tr": "Yolcular kağıt biletlerini turnikede çoktan okuttular.",
@@ -9751,7 +9751,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (scanned)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Tenis Ekipmanı (Present Perfect - yet)",
     "tr": "Julian henüz yeni tenis raketinin kılıfını açmadı.",
@@ -9800,7 +9800,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (opened) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Sörf Okulu (Present Perfect - for)",
     "tr": "Kuzenimiz beş yıldır kıyı şehrinde bir sörf okulu işletiyor.",
@@ -9849,7 +9849,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для справи, що почалася в минулому й триває дотепер ('for five years'), в однині вживається 'has + V3 (run - ran - run)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Yoga Dersleri (Present Perfect - since)",
     "tr": "Bayan Carter nisan ayından beri toplum merkezinde yoga öğretiyor.",
@@ -9898,7 +9898,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since April'), в однині вживається 'has + V3 (teach - taught - taught) + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Kürek Kulübü (Present Perfect - How long)",
     "tr": "Grace ve Daniel bu nehir kulübünde ne zamandır kürek çekiyorlar?",
@@ -9947,7 +9947,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість занять спортом з підметом у множині, використовується 'How long + have + підмет + V3 (rowed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Göl Kenarı Kahvaltısı (Past Simple - yesterday)",
     "tr": "Dün göl kıyısında sıcak kahve içtik ve taze kruvasan yedik.",
@@ -9996,7 +9996,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Зі словом 'yesterday' для завершених у минулому дій вживається друга форма неправильного дієслова 'have' ('had')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Sarı Yağmurluk Alışverişi (Past Simple - Which... did...?)",
     "tr": "Elena yeni sarı yağmurluğunu dün hangi mağazadan satın aldı?",
@@ -10045,7 +10045,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Which store' про завершену покупку вчора ('yesterday') вживається 'Which store + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğum Günü Hediyesi (Present Perfect - sent)",
     "tr": "Caleb az önce en yakın arkadaşına doğum günü hediyesi gönderdi.",
@@ -10094,7 +10094,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (send - sent - sent)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Açık Hava Kampı (Present Perfect - ever)",
     "tr": "Shasha hiç açık havada yıldızların altında uyudu mu?",
@@ -10143,7 +10143,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (slept)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe Hazırlığı (Present Perfect - just)",
     "tr": "Barista az önce iki fincan taze kahve demledi.",
@@ -10192,7 +10192,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (brewed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Tatil Yolculuğu (Present Perfect - already)",
     "tr": "Komşularımız bavullarını arabaya çoktan yüklediler.",
@@ -10241,7 +10241,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (loaded)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Bisiklet Güvenliği (Present Perfect - yet)",
     "tr": "Olivia henüz yeni kırmızı bisiklet kaskını denemedi.",
@@ -10290,7 +10290,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (tried) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Yüzme Sporu (Present Perfect - for)",
     "tr": "Erkek kardeşim sekiz yıldır yerel kulüpte yüzüyor.",
@@ -10339,7 +10339,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для діяльності, що почалася в минулому й триває дотепер ('for eight years'), в однині вживається 'has + V3 (swim - swam - swum)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Saati Bildirme - Halk Pazarı (Present Perfect - since)",
     "tr": "Halk pazarı sabah saat yediden beri taze meyve satıyor.",
@@ -10388,7 +10388,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується точна година початку тривалої дії ('since seven o'clock'), в однині вживається 'has + V3 (sell - sold - sold) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Kasaba Yaşamı (Present Perfect - How long)",
     "tr": "Hannah ve Liam bu şirin kasabada ne zamandır yaşıyorlar?",
@@ -10437,7 +10437,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість проживання з підметом у множині, використовується 'How long + have + підмет + V3 (lived)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Park Oyunu (Past Simple - yesterday)",
     "tr": "Dün arkadaşlarımızla parkta renkli bir frizbi oynadık.",
@@ -10486,7 +10486,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'yesterday', завжди вживається Past Simple (V2: played)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Spor Ayakkabı Alışverişi (Past Simple - When did...?)",
     "tr": "Nora yeni pembe koşu ayakkabılarını ne zaman satın aldı?",
@@ -10535,7 +10535,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час покупки в минулому вживається 'When + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul Gezisi Kararı (Present Perfect - chosen)",
     "tr": "Öğrenciler az önce okul gezisi için hayvanat bahçesini seçtiler.",
@@ -10584,7 +10584,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (choose - chose - chosen)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Akvaryum ve Deniz Canlıları (Present Perfect - ever)",
     "tr": "Daniel hiç büyük bir deniz akvaryumunu ziyaret etti mi?",
@@ -10633,56 +10633,56 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (visited)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Az Önce Tamamlanan Sonuç - Kafe Hazırlığı (Present Perfect - just)",
-    "tr": "Fırıncı az önce tepsiye sıcak tarçınlı çörekler dizdi.",
-    "ua": "Пе́кар що́йно ви́клав те́плі бу́лочки з кори́цею на де́ко.",
-    "uaPron": "PEkar ŞÇOYno VIklav TEPli BUloçkı z koRItseyu na DEko",
+    "category": "Az Önce Tamamlanan Sonuç - Ev ve Günlük Hayat (Present Perfect - just)",
+    "tr": "Erkek kardeşim az önce bahçedeki kırmızı arabayı yıkadı.",
+    "ua": "Мій брат що́йно поми́в черво́ну маши́ну на подві́р'ї.",
+    "uaPron": "miy brat ŞÇOYno poMIV çerVOnu maŞInu na podVİRyi",
     "correctIndex": 0,
     "options": [
       {
-        "en": "The baker has just placed warm cinnamon rolls on the tray.",
-        "pron": "dı BEYkır hez cast pleyst voorm Sİnımun roulz on dı trey",
+        "en": "My brother has just washed the red car in the yard.",
+        "pron": "may BRAdır hez cast voşt dı red kaar in dı yard",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The baker has just place warm cinnamon rolls on the tray.",
-        "pron": "dı BEYkır hez cast pleys voorm Sİnımun roulz on dı trey",
+        "en": "My brother has just wash the red car in the yard.",
+        "pron": "may BRAdır hez cast voş dı red kaar in dı yard",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'has' yardımcı fiilinden sonra ana fiilin yalın hali ('place') değil 3. hali ('placed') kullanılmalıdır."
+        "whyNotTR": "'has' yardımcı fiilinden sonra ana fiilin yalın hali ('wash') değil 3. hali ('washed') kullanılmalıdır."
       },
       {
-        "en": "The baker placed warm cinnamon rolls on the tray ten minutes ago.",
-        "pron": "dı BEYkır pleyst voorm Sİnımun roulz on dı trey ten Mİnıts ıGOU",
+        "en": "My brother washed the red car in the yard ten minutes ago.",
+        "pron": "may BRAdır voşt dı red kaar in dı yard ten Mİnıts ıGOU",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Bu seçenek çöreklerin on dakika önce dizildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        "whyNotTR": "Bu seçenek arabanın on dakika önce yıkandığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The baker has just placed warm cinnamon rolls yesterday.",
-        "pron": "dı BEYkır hez cast pleyst voorm Sİnımun roulz YEStırdey",
+        "en": "My brother has just washed the red car yesterday.",
+        "pron": "may BRAdır hez cast voşt dı red kaar YEStırdey",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'yesterday' (dün) kesin geçmiş zaman zarfı olduğu için 'has + V3' ile aynı cümlede kullanılamaz."
       },
       {
-        "en": "The baker have just placed warm cinnamon rolls on the tray.",
-        "pron": "dı BEYkır hev cast pleyst voorm Sİnımun roulz on dı trey",
+        "en": "My brother have just washed the red car in the yard.",
+        "pron": "may BRAdır hev cast voşt dı red kaar in dı yard",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The baker' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My brother' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Eylemin az önce tamamlandığını vurgulamak için tekil öznelerle 'has + just + V3 (placed)' kalıbı kullanılır.",
-    "expEN": "Use 'has + just + V3 (placed)' with singular subjects to emphasize an action completed moments ago.",
-    "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (placed)'."
+    "expTR": "Eylemin az önce tamamlandığını vurgulamak için tekil öznelerle 'has + just + V3 (washed)' kalıbı kullanılır.",
+    "expEN": "Use 'has + just + V3 (washed)' with singular subjects to emphasize an action completed moments ago.",
+    "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (washed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Müzik Etkinliği (Present Perfect - already)",
     "tr": "Yolcular feribot biletlerini telefonlarına çoktan indirdiler.",
@@ -10731,56 +10731,56 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (downloaded)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Kitap Kulübü (Present Perfect - yet)",
-    "tr": "Clara henüz yeni macera romanını bitirmedi.",
-    "ua": "Кла́ра ще не дочита́ла свій нови́й приго́дницький рома́н.",
-    "uaPron": "KLAra şçe ne doçıTAla sviy noVIY prıHODnıtskıy roMAN",
+    "category": "Henüz Tamamlanmamış Eylem - Seyahat Hazırlığı (Present Perfect - yet)",
+    "tr": "Hannah henüz hafta sonu bavulunu hazırlamadı.",
+    "ua": "Га́нна ще не спакува́ла свою́ валі́зу на вихідні́.",
+    "uaPron": "HANna şçe ne spakuVAla svoYU vaLİzu na vıhidNİ",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Clara didn't finished her new adventure novel yet.",
-        "pron": "KLErı Dİdınt Fİnişt hör nyuu ıdVENçır NAvıl yet",
+        "en": "Hannah didn't packed her weekend suitcase yet.",
+        "pron": "HEnı Dİdınt pekt hör VİİKend SUUTkeys yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "Clara hasn't finished her new adventure novel yet.",
-        "pron": "KLErı HEzınt Fİnişt hör nyuu ıdVENçır NAvıl yet",
+        "en": "Hannah hasn't packed her weekend suitcase yet.",
+        "pron": "HEnı HEzınt pekt hör VİİKend SUUTkeys yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Clara finished her new adventure novel two days ago.",
-        "pron": "KLErı Fİnişt hör nyuu ıdVENçır NAvıl tuu deyz ıGOU",
+        "en": "Hannah packed her weekend suitcase two days ago.",
+        "pron": "HEnı pekt hör VİİKend SUUTkeys tuu deyz ıGOU",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Bu seçenek romanın iki gün önce bitirildiğini bildiren olumlu bir Past Simple cümlesidir."
+        "whyNotTR": "Bu seçenek bavulun iki gün önce hazırlandığını bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "Clara hasn't already finished her new adventure novel yet.",
-        "pron": "KLErı HEzınt oolREdi Fİnişt hör nyuu ıdVENçır NAvıl yet",
+        "en": "Hannah hasn't already packed her weekend suitcase yet.",
+        "pron": "HEnı HEzınt oolREdi pekt hör VİİKend SUUTkeys yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "Clara haven't finished her new adventure novel yet.",
-        "pron": "KLErı HEvınt Fİnişt hör nyuu ıdVENçır NAvıl yet",
+        "en": "Hannah haven't packed her weekend suitcase yet.",
+        "pron": "HEnı HEvınt pekt hör VİİKend SUUTkeys yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Clara' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'Hannah' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       }
     ],
-    "expTR": "Henüz gerçekleşmemiş eylemleri anlatırken tekil öznelerle 'hasn't + V3 (finished) + yet' kalıbı kullanılır.",
-    "expEN": "For actions not completed up to now, use 'hasn't + V3 (finished) + yet' with singular subjects.",
-    "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (finished) + yet'."
+    "expTR": "Henüz gerçekleşmemiş eylemleri anlatırken tekil öznelerle 'hasn't + V3 (packed) + yet' kalıbı kullanılır.",
+    "expEN": "For actions not completed up to now, use 'hasn't + V3 (packed) + yet' with singular subjects.",
+    "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (packed) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Gönüllü Öğretmenlik (Present Perfect - for)",
     "tr": "Halam dört yıldır toplum merkezinde gönüllü ders veriyor.",
@@ -10829,7 +10829,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для діяльності, що почалася в минулому й триває дотепер ('for four years'), в однині вживається 'has + V3 (volunteered)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Günü Bildirme - Kütüphane Çalışması (Present Perfect - since)",
     "tr": "Oliver pazartesi gününden beri tarih sınavına hazırlanıyor.",
@@ -10878,7 +10878,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується день початку тривалої дії ('since Monday'), в однині вживається 'has + V3 (studied) + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Ekip (Present Perfect - How long)",
     "tr": "Ethan ve Sophia ne zamandır bu gençlik orkestrasında çalıyorlar?",
@@ -10927,7 +10927,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість участі в оркестрі з підметом у множині, використовується 'How long + have + підмет + V3 (played)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Akşam Sineması (Past Simple - last night)",
     "tr": "Dün gece şehir sinemasında heyecanlı bir macera filmi izledik.",
@@ -10976,7 +10976,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last night', завжди вживається Past Simple (V2: watched)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Tren Biletleri (Past Simple - When did...?)",
     "tr": "Yolcular ekspres tren biletlerini istasyondan ne zaman aldılar?",
@@ -11025,7 +11025,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час покупки в минулому вживається 'When + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Sanat Dersi (Present Perfect - drawn)",
     "tr": "Lucas az önce defterine renkli bir sıcak hava balonu çizdi.",
@@ -11074,7 +11074,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (draw - drew - drawn)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Ev Yapımı Hamur İşi (Present Perfect - ever)",
     "tr": "Amelia hiç evde taze yaban mersinli kek pişirdi mi?",
@@ -11123,7 +11123,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (baked)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Bahçe Düzenlemesi (Present Perfect - just)",
     "tr": "Bahçıvan az önce bahçe kapısının yanına sarı laleler dikti.",
@@ -11172,7 +11172,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (planted)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Kış Tatili Hazırlığı (Present Perfect - already)",
     "tr": "Kuzenlerimiz kalın kışlık paltolarını çoktan bavullarına koydular.",
@@ -11221,7 +11221,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (packed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Futbol Antrenmanı (Present Perfect - yet)",
     "tr": "Henry henüz çamurlu futbol kramponlarını yıkamadı.",
@@ -11270,7 +11270,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (washed) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Mahalle Esnafı (Present Perfect - for)",
     "tr": "Amcam dokuz yıldır küçük bir hırdavat dükkanının sahibi.",
@@ -11319,7 +11319,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для володіння, що почалося в минулому й триває дотепер ('for nine years'), в однині вживається 'has + V3 (owned)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Okul Müzik Grubu (Present Perfect - since)",
     "tr": "Zoe ekim ayından beri okulda yan flüt çalışıyor.",
@@ -11368,7 +11368,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since October'), в однині вживається 'has + V3 (practiced) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Çalışma Ortamı (Present Perfect - How long)",
     "tr": "Liam ve Ella bu güneşli ofisi ne zamandır paylaşıyorlar?",
@@ -11417,7 +11417,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість спільного користування офісом у множині, використовується 'How long + have + підмет + V3 (shared)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Göl Sporları (Past Simple - last Sunday)",
     "tr": "Geçen pazar günü gölde iki tane mavi kano kiraladık.",
@@ -11466,7 +11466,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last Sunday', завжди вживається Past Simple (V2: rented)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Yeni Sırt Çantası (Past Simple - When did...?)",
     "tr": "Arthur yeni deri sırt çantasını ne zaman satın aldı?",
@@ -11515,7 +11515,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час покупки в минулому вживається 'When + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Teşekkür Notu (Present Perfect - written)",
     "tr": "Sophia az önce teyzesine kısa bir teşekkür notu yazdı.",
@@ -11564,7 +11564,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (write - wrote - written)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Gece Gökyüzü (Present Perfect - ever)",
     "tr": "Nathan hiç gece gökyüzünde parlak bir kayan yıldız gördü mü?",
@@ -11613,7 +11613,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (see - saw - seen)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe Servisi (Present Perfect - just)",
     "tr": "Barista az önce seramik kupalara sıcak çikolata doldurdu.",
@@ -11662,7 +11662,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (poured)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Ada Gezisi (Present Perfect - already)",
     "tr": "Arkadaşlarımız sabah feribotu için biletleri çoktan satın aldılar.",
@@ -11711,7 +11711,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (buy - bought - bought)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Doğum Günü Hazırlığı (Present Perfect - yet)",
     "tr": "Mia henüz annesinin doğum günü hediyesini paketlemedi.",
@@ -11760,7 +11760,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (wrapped) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Zanaat Atölyesi (Present Perfect - for)",
     "tr": "Büyükbabam otuz yıldır antika saatleri tamir ediyor.",
@@ -11809,7 +11809,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для ремесла, що почалося в минулому й триває дотепер ('for thirty years'), в однині вживається 'has + V3 (repaired)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Okul Orkestrası (Present Perfect - since)",
     "tr": "Liam eylül ayından beri okulda keman çalışıyor.",
@@ -11858,7 +11858,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since September'), в однині вживається 'has + V3 (practiced) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Yakın Arkadaşlık (Present Perfect - How long)",
     "tr": "Ella ve Zoe birbirlerini ne zamandır tanıyorlar?",
@@ -11907,7 +11907,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість знайомства з підметом у множині, використовується 'How long + have + підмет + V3 (know - knew - known)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Hafta Sonu Etkinliği (Past Simple - last Saturday)",
     "tr": "Geçen cumartesi şehir merkezinde eğlenceli bir kukla gösterisi izledik.",
@@ -11956,7 +11956,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last Saturday', завжди вживається Past Simple (V2: watched)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Yağmurlu Gün Alışverişi (Past Simple - When did...?)",
     "tr": "Caleb yeni sarı yağmur çizmelerini ne zaman satın aldı?",
@@ -12005,7 +12005,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час покупки в минулому вживається 'When + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Toplu Taşıma (Present Perfect - lost)",
     "tr": "Olivia az önce şehir merkezinde mavi otobüs kartını kaybetti.",
@@ -12054,7 +12054,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (lose - lost - lost)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Ev Mutfağı (Present Perfect - ever)",
     "tr": "Julia hiç evde taze tarçınlı çörek pişirdi mi?",
@@ -12103,7 +12103,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (baked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Posta Teslimatı (Present Perfect - just)",
     "tr": "Postacı az önce küçük kahverengi bir paket teslim etti.",
@@ -12152,7 +12152,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (delivered)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Maç Hazırlığı (Present Perfect - already)",
     "tr": "Takım arkadaşlarımız yarın için temiz formalarını çoktan hazırladılar.",
@@ -12250,7 +12250,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (washed) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Üniversite Eğitimi (Present Perfect - for)",
     "tr": "Halam altı yıldır bu kolejde İspanyolca öğretiyor.",
@@ -12299,7 +12299,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for six years'), в однині вживається 'has + V3 (teach - taught - taught)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Saati Bildirme - Köşe Çiçekçisi (Present Perfect - since)",
     "tr": "Köşedeki çiçekçi dükkanı saat yediden beri açık kaldı.",
@@ -12348,7 +12348,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується точна година початку тривалого стану ('since seven o'clock'), в однині вживається 'has + V3 (stayed) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Ev Arkadaşlığı (Present Perfect - How long)",
     "tr": "Chloe ve Sam bu güneşli daireyi ne zamandır paylaşıyorlar?",
@@ -12397,7 +12397,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість спільного проживання з підметом у множині, використовується 'How long + have + підмет + V3 (shared)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Bisiklet Gezisi (Past Simple - last Sunday)",
     "tr": "Geçen pazar günü bisikletle sakin bir kıyı köyünü keşfettik.",
@@ -12446,7 +12446,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last Sunday', завжди вживається Past Simple (V2: explored)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kayıp Eşya (Past Simple - Where did...?)",
     "tr": "Elena dün gece kayıp gümüş bilekliğini nerede buldu?",
@@ -12495,7 +12495,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної події в минулому вживається 'Where + did + підмет + початкове дієслово (find)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Ev Kazası (Present Perfect - broken)",
     "tr": "Noah az önce en sevdiği seramik kahve kupasını kırdı.",
@@ -12544,7 +12544,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (break - broke - broken)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Pazar ve El Sanatları (Present Perfect - ever)",
     "tr": "Elin hiç yerel zanaat pazarından ahşap bir oyuncak satın aldı mı?",
@@ -12593,7 +12593,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (buy - bought - bought)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kütüphane ve Kitaplar (Present Perfect - just)",
     "tr": "Kütüphaneci az önce yeni macera romanlarını alt rafa yerleştirdi.",
@@ -12642,7 +12642,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (placed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Piknik Hazırlığı (Present Perfect - already)",
     "tr": "Kuzenlerimiz öğle pikniği için taze meyveleri çoktan yıkadılar.",
@@ -12691,7 +12691,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (washed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Clara henüz yeni pasaport cüzdanını çantasına koymadı.",
@@ -12740,7 +12740,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (put - put - put) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze Rehberliği (Present Perfect - for)",
     "tr": "Amcam sekiz yıldır şehir sanat müzesinde rehber olarak çalışıyor.",
@@ -12789,7 +12789,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for eight years'), в однині вживається 'has + V3 (worked)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Müzik Kulübü (Present Perfect - since)",
     "tr": "Hannah kasım ayından beri okul korosunda şarkı söylüyor.",
@@ -12838,7 +12838,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since November'), в однині вживається 'has + V3 (sing - sang - sung) + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Çalışma (Present Perfect - How long)",
     "tr": "Daniel ve Zoe bu hayvan barınağında ne zamandır gönüllü çalışıyorlar?",
@@ -12887,7 +12887,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість волонтерської діяльності з підметом у множині, використовується 'How long + have + підмет + V3 (volunteered)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Tekne Gezisi (Past Simple - yesterday afternoon)",
     "tr": "Dün öğleden sonra nehir kıyısındaki ahşap iskelede balık tuttuk.",
@@ -12936,7 +12936,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'yesterday afternoon', завжди вживається Past Simple (V2: fished)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Müzik Mağazası (Past Simple - When did...?)",
     "tr": "Oliver yeni akustik gitarını müzik mağazasından ne zaman satın aldı?",
@@ -12985,7 +12985,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час покупки в минулому вживається 'When + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve İletişim (Present Perfect - spoken)",
     "tr": "Bayan Adams az önce yeni öğrencinin velisiyle konuştu.",
@@ -13034,7 +13034,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (speak - spoke - spoken)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Nehir Kenarı Kampı (Present Perfect - ever)",
     "tr": "Ella hiç nehir kenarında bir kamp çadırı kurdu mu?",
@@ -13083,7 +13083,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (pitched)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Sıcak Çorba Servisi (Present Perfect - just)",
     "tr": "Aşçı az önce iki kase sıcak balkabağı çorbası servis etti.",
@@ -13132,7 +13132,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (served)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Bahar Festivali (Present Perfect - already)",
     "tr": "Komşularımız bahar festivali için renkli fenerleri çoktan astılar.",
@@ -13181,7 +13181,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (hang - hung - hung)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Spor Ayakkabı Bakımı (Present Perfect - yet)",
     "tr": "Liam henüz yeni beyaz tenis ayakkabılarını temizlemedi.",
@@ -13230,7 +13230,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (cleaned) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Seramik Eğitmenliği (Present Perfect - for)",
     "tr": "Büyükannem on beş yıldır bu mahallede seramik dersleri veriyor.",
@@ -13279,7 +13279,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for fifteen years'), в однині вживається 'has + V3 (teach - taught - taught)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Sabah Koşusu (Present Perfect - since)",
     "tr": "Arthur şubat ayından beri her sabah sahilde koşu yapıyor.",
@@ -13328,7 +13328,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since February'), в однині вживається 'has + V3 (jogged) + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Sanat Atölyesi (Present Perfect - How long)",
     "tr": "Grace ve Maya bu resim atölyesinde ne zamandır birlikte çalışıyorlar?",
@@ -13377,7 +13377,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість спільної роботи з підметом у множині, використовується 'How long + have + підмет + V3 (worked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Park ve Doğa (Past Simple - yesterday)",
     "tr": "Dün sabah parkta sevimli sincaplara taze ceviz verdik.",
@@ -13426,7 +13426,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'yesterday', завжди вживається Past Simple (V2: give - gave - given)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp Ekipmanı Alışverişi (Past Simple - Where did...?)",
     "tr": "Caleb yeni mavi kamp sandalyesini nereden satın aldı?",
@@ -13475,7 +13475,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Kütüphane Seçimi (Present Perfect - chosen)",
     "tr": "Sophia az önce kütüphane masasındaki kitabını seçti.",
@@ -13524,7 +13524,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (choose - chose - chosen)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa Keşfi (Present Perfect - ever)",
     "tr": "Daniel hiç kireçtaşı mağarasının içinde yürüdü mü?",
@@ -13573,7 +13573,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (walked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe Servisi (Present Perfect - just)",
     "tr": "Garson az önce masaya bir sürahi soğuk limonata getirdi.",
@@ -13622,7 +13622,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (bring - brought - brought)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Uçuş Hazırlığı (Present Perfect - already)",
     "tr": "Yolcular ağır valizlerini biniş kapısında çoktan tarttılar.",
@@ -13671,7 +13671,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (weighed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Masa Tenisi (Present Perfect - yet)",
     "tr": "Mason henüz yeni masa tenisi raketlerini kutusundan çıkarmadı.",
@@ -13720,7 +13720,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (unpacked) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Yemek Kitabı Yazımı (Present Perfect - for)",
     "tr": "Kuzenim yedi yıldır sağlıklı fırın tarifleri yazıyor.",
@@ -13769,7 +13769,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для діяльності, що почалася в минулому й триває дотепер ('for seven years'), в однині вживається 'has + V3 (write - wrote - written)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Yabancı Dil Kursu (Present Perfect - since)",
     "tr": "Clara nisan ayından beri akşam kursunda İtalyanca öğreniyor.",
@@ -13818,7 +13818,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since April'), в однині вживається 'has + V3 (studied) + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Botanik Ekibi (Present Perfect - How long)",
     "tr": "Oliver ve Julia bu botanik parkında ne zamandır gönüllü yardım ediyorlar?",
@@ -13867,7 +13867,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість волонтерства з підметом у множині, використовується 'How long + have + підмет + V3 (helped)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Tekne Gezisi (Past Simple - yesterday morning)",
     "tr": "Dün sabah sakin körfezde beyaz bir yelkenli tekne gördük.",
@@ -13916,7 +13916,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З виразом 'yesterday morning' для завершених подій у минулому вживається друга форма неправильного дієслова 'see' ('saw')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Hızlı Tren Bileti (Past Simple - When did...?)",
     "tr": "Hannah Paris'e giden hızlı tren biletini ne zaman ayırttı?",
@@ -13965,7 +13965,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час бронювання в минулому вживається 'When + did + підмет + початкове дієслово (book)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Mektuplaşma (Present Perfect - sent)",
     "tr": "Leo az önce Kanada'daki mektup arkadaşına bir kartpostal gönderdi.",
@@ -14014,7 +14014,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (send - sent - sent)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Tarihi Deniz Feneri (Present Perfect - ever)",
     "tr": "Clara hiç eski bir taş deniz fenerinin tepesine çıktı mı?",
@@ -14065,54 +14065,54 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "EXPERIENCE",
-    "category": "Az Önce Tamamlanan Sonuç - Kafe Servisi (Present Perfect - just)",
-    "tr": "Fırıncı az önce tepsiye sıcak peynirli poğaçalar dizdi.",
-    "ua": "Пе́кар що́йно ви́клав те́плі си́рні бу́лочки на де́ко.",
-    "uaPron": "PEkar ŞÇOYno VIklav TEPli SIRni BUloçkı na DEko",
+    "category": "Az Önce Tamamlanan Sonuç - Ev ve Günlük Hayat (Present Perfect - just)",
+    "tr": "Sarah az önce ön kapıyı kilitledi.",
+    "ua": "Са́ра що́йно замкну́ла вхідні́ две́рі.",
+    "uaPron": "SAra ŞÇOYno zamKNUla vhidNİ DVEri",
     "correctIndex": 0,
     "options": [
       {
-        "en": "The baker has just placed warm cheese rolls on the tray.",
-        "pron": "dı BEYkır hez cast pleyst voorm çiiz roulz on dı trey",
+        "en": "Sarah has just locked the front door.",
+        "pron": "SErı hez cast lakt dı frant door",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The baker has just place warm cheese rolls on the tray.",
-        "pron": "dı BEYkır hez cast pleys voorm çiiz roulz on dı trey",
+        "en": "Sarah has just lock the front door.",
+        "pron": "SErı hez cast lak dı frant door",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'has' yardımcı fiilinden sonra ana fiilin yalın hali ('place') değil 3. hali ('placed') kullanılmalıdır."
+        "whyNotTR": "'has' yardımcı fiilinden sonra ana fiilin yalın hali ('lock') değil 3. hali ('locked') kullanılmalıdır."
       },
       {
-        "en": "The baker placed warm cheese rolls on the tray ten minutes ago.",
-        "pron": "dı BEYkır pleyst voorm çiiz roulz on dı trey ten Mİnıts ıGOU",
+        "en": "Sarah locked the front door ten minutes ago.",
+        "pron": "SErı lakt dı frant door ten Mİnıts ıGOU",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Bu seçenek poğaçaların on dakika önce dizildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        "whyNotTR": "Bu seçenek kapının on dakika önce kilitlendiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The baker has just placed warm cheese rolls yesterday morning.",
-        "pron": "dı BEYkır hez cast pleyst voorm çiiz roulz YEStırdey MOORning",
+        "en": "Sarah has just locked the front door yesterday morning.",
+        "pron": "SErı hez cast lakt dı frant door YEStırdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has + V3' ile aynı cümlede kullanılamaz."
       },
       {
-        "en": "The baker have just placed warm cheese rolls on the tray.",
-        "pron": "dı BEYkır hev cast pleyst voorm çiiz roulz on dı trey",
+        "en": "Sarah have just locked the front door.",
+        "pron": "SErı hev cast lakt dı frant door",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The baker' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Sarah' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Eylemin az önce tamamlandığını vurgulamak için tekil öznelerle 'has + just + V3 (placed)' kalıbı kullanılır.",
-    "expEN": "Use 'has + just + V3 (placed)' with singular subjects to emphasize an action completed moments ago.",
-    "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (placed)'."
+    "expTR": "Eylemin az önce tamamlandığını vurgulamak için tekil öznelerle 'has + just + V3 (locked)' kalıbı kullanılır.",
+    "expEN": "Use 'has + just + V3 (locked)' with singular subjects to emphasize an action completed moments ago.",
+    "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (locked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Spor Kulübü (Present Perfect - already)",
     "tr": "Yüzücüler yarıştan önce havuz kulvarlarını çoktan kontrol ettiler.",
@@ -14161,7 +14161,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (checked)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Kitap Okuma (Present Perfect - yet)",
     "tr": "Julian henüz yeni bilim kurgu romanını bitirmedi.",
@@ -14210,7 +14210,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (finished) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze Çalışması (Present Perfect - for)",
     "tr": "Kuzenim on bir yıldır şehir tarih müzesinde rehberlik yapıyor.",
@@ -14259,7 +14259,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for eleven years'), в однині вживається 'has + V3 (worked)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Müzik Okulu (Present Perfect - since)",
     "tr": "Nora ocak ayından beri akşam okulunda piyano çalışıyor.",
@@ -14308,7 +14308,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since January'), в однині вживається 'has + V3 (practiced) + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Barınak Ekibi (Present Perfect - How long)",
     "tr": "Leo ve Maya bu köpek barınağında ne zamandır gönüllü çalışıyorlar?",
@@ -14357,7 +14357,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість волонтерської діяльності з підметом у множині, використовується 'How long + have + підмет + V3 (volunteered)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Sahil Gezisi (Past Simple - yesterday afternoon)",
     "tr": "Dün öğleden sonra sahilde beyaz deniz kabukları topladık.",
@@ -14406,7 +14406,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'yesterday afternoon', завжди вживається Past Simple (V2: collected)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Yeni Bisiklet Alışverişi (Past Simple - When did...?)",
     "tr": "Arthur yeni yeşil şehir bisikletini ne zaman satın aldı?",
@@ -14455,7 +14455,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час покупки в минулому вживається 'When + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Mektuplaşma (Present Perfect - given)",
     "tr": "Öğretmen az önce öğrencilere yeni okuma kitaplarını verdi.",
@@ -14504,7 +14504,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (give - gave - given)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Pazar ve Baharat (Present Perfect - ever)",
     "tr": "Hannah hiç eski baharat çarşısından taze zencefil satın aldı mı?",
@@ -14553,7 +14553,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (buy - bought - bought)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kütüphane Görevi (Present Perfect - just)",
     "tr": "Kütüphaneci az önce iade edilen kitapları ön arabaya yerleştirdi.",
@@ -14602,7 +14602,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (placed)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Tren Yolculuğu (Present Perfect - already)",
     "tr": "Yolcular ağır sırt çantalarını üst raflara çoktan koydular.",
@@ -14651,7 +14651,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (put - put - put)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Mutfak Hazırlığı (Present Perfect - yet)",
     "tr": "Mason henüz taze portakalları kahvaltı için sıkmadı.",
@@ -14700,7 +14700,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (squeezed) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Yabancı Dil Kulübü (Present Perfect - for)",
     "tr": "Kız kardeşim beş yıldır kulüpte Almanca konuşma pratiği yapıyor.",
@@ -14749,7 +14749,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для практики, що почалася в минулому й триває дотепер ('for five years'), в однині вживається 'has + V3 (practiced)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Gönüllü Bakım (Present Perfect - since)",
     "tr": "Olivia kasım ayından beri toplum bahçesinde genç ağaçları suluyor.",
@@ -14798,7 +14798,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since November'), в однині вживається 'has + V3 (watered) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Müzik Ekibi (Present Perfect - How long)",
     "tr": "Sophia ve Ethan bu şehir korosunda ne zamandır şarkı söylüyorlar?",
@@ -14847,7 +14847,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість співу в хорі з підметом у множині, використовується 'How long + have + підмет + V3 (sing - sang - sung)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Liman Gezisi (Past Simple - yesterday)",
     "tr": "Dün akşam liman kenarındaki küçük restoranda taze karides yedik.",
@@ -14896,7 +14896,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Зі словом 'yesterday' для завершених прийомів їжі в минулому вживається друга форма неправильного дієслова 'eat' ('ate')."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Doğa Fotoğrafı (Past Simple - When did...?)",
     "tr": "Caleb ormanda o nadir beyaz baykuşu ne zaman fotoğrafladı?",
@@ -14945,7 +14945,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час у минулому вживається 'When + did + підмет + початкове дієслово (photograph)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Havaalanı Karşılaması (Present Perfect - met)",
     "tr": "Amcam az önce varış kapısında Kanadalı misafirleriyle buluştu.",
@@ -14994,7 +14994,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (meet - met - met)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Müzik ve Enstrüman (Present Perfect - ever)",
     "tr": "Owen hiç küçük bir köy meydanında akordeon çaldı mı?",
@@ -15043,7 +15043,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (played)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe Hazırlığı (Present Perfect - just)",
     "tr": "Garson az önce tahta masaya taze nane limonatası koydu.",
@@ -15092,7 +15092,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (set - set - set)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Okul Sergisi (Present Perfect - already)",
     "tr": "Öğrenciler suluboya manzara resimlerini duvar panosuna çoktan astılar.",
@@ -15141,7 +15141,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (hang - hung - hung)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Kışlık Eşyalar (Present Perfect - yet)",
     "tr": "Amelia henüz kalın yün atkısını dolaptan çıkarmadı.",
@@ -15190,7 +15190,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (take - took - taken) + yet'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Mahalle Fırını (Present Perfect - for)",
     "tr": "Kuzenim dört yıldır bu küçük fırında çavdar ekmeği pişiriyor.",
@@ -15239,7 +15239,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for four years'), в однині вживається 'has + V3 (baked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Yabancı Dil Kursu (Present Perfect - since)",
     "tr": "Daniel mart ayından beri toplum merkezinde Japonca öğreniyor.",
@@ -15288,7 +15288,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since March'), в однині вживається 'has + V3 (learned) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Ekip (Present Perfect - How long)",
     "tr": "Grace ve Lucas bu sahil parkını ne zamandır temizliyorlar?",
@@ -15337,7 +15337,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість прибирання з підметом у множині, використовується 'How long + have + підмет + V3 (cleaned)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Sabah Yürüyüşü (Past Simple - yesterday morning)",
     "tr": "Dün sabah eski taş köprünün altında beyaz kuğular gördük.",
@@ -15386,7 +15386,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З виразом 'yesterday morning' для завершених подій у минулому вживається друга форма неправильного дієслова 'see' ('saw')."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Yeni Sırt Çantası (Past Simple - Where did...?)",
     "tr": "Mason o mavi su geçirmez sırt çantasını nereden satın aldı?",
@@ -15435,7 +15435,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Mektuplaşma (Present Perfect - written)",
     "tr": "Clara az önce Londra'daki kuzenine uzun bir kartpostal yazdı.",
@@ -15484,7 +15484,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (write - wrote - written)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Pazar ve Fırın (Present Perfect - ever)",
     "tr": "Hannah hiç taş fırında sıcak zeytinli ekmek pişirdi mi?",
@@ -15533,7 +15533,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (baked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe Servisi (Present Perfect - just)",
     "tr": "Barista az önce tezgaha iki fincan sıcak kakao koydu.",
@@ -15582,7 +15582,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (put - put - put)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Tren İstasyonu (Present Perfect - already)",
     "tr": "Yolcular mavi bavullarını vagonun bagaj rafına çoktan yerleştirdiler.",
@@ -15631,7 +15631,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (placed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Masa Hazırlığı (Present Perfect - yet)",
     "tr": "Ethan henüz renkli seramik tabakları yemek masasına dizmedi.",
@@ -15680,7 +15680,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (arranged) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Gönüllü Kütüphane (Present Perfect - for)",
     "tr": "Teyzem dokuz yıldır mahalle kütüphanesinde hikaye saatleri düzenliyor.",
@@ -15729,7 +15729,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для діяльності, що почалася в минулому й триває дотепер ('for nine years'), в однині вживається 'has + V3 (lead - led - led)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Botanik Serası (Present Perfect - since)",
     "tr": "Leo mayıs ayından beri cam serada küçük orkideler yetiştiriyor.",
@@ -15778,7 +15778,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since May'), в однині вживається 'has + V3 (grow - grew - grown) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Yelken Kulübü (Present Perfect - How long)",
     "tr": "Maya ve Owen bu kıyı yelken kulübüne ne zamandır üyeler?",
@@ -15827,7 +15827,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість членства з підметом у множині, використовується 'How long + have + підмет + V3 (belonged)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Açık Hava Konseri (Past Simple - last Friday)",
     "tr": "Geçen cuma şehir meydanında canlı bir caz konseri dinledik.",
@@ -15876,7 +15876,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last Friday', завжди вживається Past Simple (V2: listened)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Doğa Yürüyüşü Ekipmanı (Past Simple - Where did...?)",
     "tr": "Daniel o hafif katlanır yürüyüş batonlarını nereden satın aldı?",
@@ -15925,7 +15925,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Sanat (Present Perfect - drawn)",
     "tr": "Amelia az önce çizim defterine sevimli bir deniz kaplumbağası çizdi.",
@@ -15974,7 +15974,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (draw - drew - drawn)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Macera (Present Perfect - ever)",
     "tr": "Clara hiç yüksek bir dağ gölünde kano küreği çekti mi?",
@@ -16023,7 +16023,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (paddled)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe Servisi (Present Perfect - just)",
     "tr": "Aşçı az önce iki tabak sıcak elmalı krep servis etti.",
@@ -16072,7 +16072,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (served)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Havaalanı Yolculuğu (Present Perfect - already)",
     "tr": "Yolcular biniş kartlarını havaalanı kapısında çoktan gösterdiler.",
@@ -16121,7 +16121,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (show - showed - shown)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Kış Hazırlığı (Present Perfect - yet)",
     "tr": "Nora henüz yeni yeşil yün eldivenlerini giymedi.",
@@ -16170,7 +16170,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (wear - wore - worn) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Şehir İtfaiyesi (Present Perfect - for)",
     "tr": "Amcam on üç yıldır şehir merkezindeki itfaiye istasyonunda çalışıyor.",
@@ -16219,7 +16219,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for thirteen years'), в однині вживається 'has + V3 (worked)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Yabancı Dil Eğitimi (Present Perfect - since)",
     "tr": "Julian nisan ayından beri halk eğitim merkezinde Korece öğreniyor.",
@@ -16268,7 +16268,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since April'), в однині вживається 'has + V3 (studied) + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Botanik Ekibi (Present Perfect - How long)",
     "tr": "Ella ve Caleb bu gül bahçesinde ne zamandır gönüllü çalışıyorlar?",
@@ -16317,7 +16317,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість волонтерської діяльності з підметом у множині, використовується 'How long + have + підмет + V3 (volunteered)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Gökyüzü Gözlemi (Past Simple - last night)",
     "tr": "Dün gece tepedeki gözlemevinde parlak bir kuyruklu yıldız gördük.",
@@ -16366,7 +16366,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last night', завжди вживається Past Simple (V2: see - saw - seen)."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Yeni Masa Lambası (Past Simple - Where did...?)",
     "tr": "Liam o sarı metal masa lambasını nereden satın aldı?",
@@ -16415,7 +16415,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Mektuplaşma (Present Perfect - written)",
     "tr": "Sophia az önce büyükannesine kısa bir doğum günü mektubu yazdı.",
@@ -16464,7 +16464,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (write - wrote - written)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Pazar ve Sanat (Present Perfect - ever)",
     "tr": "Owen hiç eski kasaba meydanında renkli bir duvar resmi boyadı mı?",
@@ -16513,7 +16513,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (painted)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe Hazırlığı (Present Perfect - just)",
     "tr": "Fırıncı az önce tezgaha taze susamlı simitler bıraktı.",
@@ -16562,7 +16562,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (leave - left - left)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Tren İstasyonu (Present Perfect - already)",
     "tr": "Yolcular ekspres tren biletlerini telefonlarında çoktan açtılar.",
@@ -16611,7 +16611,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (opened)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Mason henüz mavi su şişesini sırt çantasına koymadı.",
@@ -16660,7 +16660,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (packed) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Sanat (Present Perfect - for)",
     "tr": "Kuzenim on altı yıldır şehir sanat galerisinde rehberlik yapıyor.",
@@ -16709,7 +16709,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for sixteen years'), в однині вживається 'has + V3 (guided)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Spor Kulübü (Present Perfect - since)",
     "tr": "Hannah ekim ayından beri okul takımında voleybol oynuyor.",
@@ -16758,7 +16758,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since October'), в однині вживається 'has + V3 (played) + since'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Kütüphane (Present Perfect - How long)",
     "tr": "Leo ve Amelia bu çocuk kütüphanesinde ne zamandır gönüllü çalışıyorlar?",
@@ -16807,7 +16807,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість волонтерської діяльності з підметом у множині, використовується 'How long + have + підмет + V3 (volunteered)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Tekne Turu (Past Simple - yesterday afternoon)",
     "tr": "Dün öğleden sonra nehir teknesiyle eski taş köprünün altından geçtik.",
@@ -16856,7 +16856,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'yesterday afternoon', завжди вживається Past Simple (V2: sailed)."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp Ekipmanı (Past Simple - Where did...?)",
     "tr": "Arthur o hafif katlanır kamp masasını nereden satın aldı?",
@@ -16905,7 +16905,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve İletişim (Present Perfect - spoken)",
     "tr": "Müdür az önce yeni öğrencilerle okul bahçesinde konuştu.",
@@ -16954,7 +16954,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (speak - spoke - spoken)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Tarihi Şehir Gezisi (Present Perfect - ever)",
     "tr": "Grace hiç tarihi bir saat kulesinin içinde yürüdü mü?",
@@ -17003,7 +17003,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (walked)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Bahçe ve Doğa (Present Perfect - found)",
     "tr": "Daniel az önce bahçe duvarının yanında parlak bir anahtar buldu.",
@@ -17052,7 +17052,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (find - found - found)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Kıyı Gezisi (Present Perfect - ever)",
     "tr": "Maya hiç küçük bir ahşap balıkçı teknesine bindi mi?",
@@ -17101,7 +17101,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (ride - rode - ridden)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe Servisi (Present Perfect - just)",
     "tr": "Garson az önce masaya bir sepet sıcak sarımsaklı ekmek getirdi.",
@@ -17150,7 +17150,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно, з підметом в однині вживається 'has + just + V3 (bring - brought - brought)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Doğa Kampı (Present Perfect - already)",
     "tr": "İzciler akşam yemeği için kuru odunları çadırın yanına çoktan topladılar.",
@@ -17199,7 +17199,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (gathered)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Mutfak Hazırlığı (Present Perfect - yet)",
     "tr": "Clara henüz taze çilekleri beyaz porselen kasede yıkamadı.",
@@ -17248,7 +17248,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (washed) + yet'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Mühendislik ve Tasarım (Present Perfect - for)",
     "tr": "Babam on yedi yıldır bu şirkette ahşap köprüler tasarlıyor.",
@@ -17297,7 +17297,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for seventeen years'), в однині вживається 'has + V3 (designed)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Başlangıç Ayı Bildirme - Müzik Okulu (Present Perfect - since)",
     "tr": "Nora şubat ayından beri şehir konservatuvarında yan flüt çalışıyor.",
@@ -17346,7 +17346,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується місяць початку тривалої дії ('since February'), в однині вживається 'has + V3 (practiced) + since'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Koşu Kulübü (Present Perfect - How long)",
     "tr": "Ella ve Lucas bu sabah koşu grubunda ne zamandır koşuyorlar?",
@@ -17395,7 +17395,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість бігу з підметом у множині, використовується 'How long + have + підмет + V3 (run - ran - run)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Yürüyüşü (Past Simple - last Sunday)",
     "tr": "Geçen pazar günü ormanda yüksek şelalenin yanında öğle yemeği yedik.",
@@ -17444,7 +17444,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last Sunday', завжди вживається Past Simple (V2: eat - ate - eaten)."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Yeni Sırt Çantası (Past Simple - Where did...?)",
     "tr": "Caleb o yeşil kanvas seyahat çantasını nereden satın aldı?",
@@ -17493,7 +17493,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Mektuplaşma (Present Perfect - chosen)",
     "tr": "Sophia az önce okul kütüphanesinde yeni bir tarih kitabı seçti.",
@@ -17542,7 +17542,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (choose - chose - chosen)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Macera (Present Perfect - ever)",
     "tr": "Liam hiç güneşli bir vadide renkli bir sıcak hava balonu gördü mü?",
@@ -17591,7 +17591,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (see - saw - seen)'."
   },
   {
-    "level": "A1",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Sanat ve Hatıra (Present Perfect - given)",
     "tr": "Teyzem az önce küçük kardeşime mavi bir suluboya kutusu verdi.",
@@ -17640,7 +17640,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (give - gave - given)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Uluslararası Seyahat (Present Perfect - ever)",
     "tr": "Daniel ve kız kardeşi hiç gece treniyle sınır geçtiler mi?",
@@ -17689,7 +17689,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (crossed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Havaalanı Varışı (Present Perfect - just)",
     "tr": "Yolcular az önce gümrük kontrolünden geçip bagaj teslim salonuna ulaştılar.",
@@ -17738,7 +17738,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, у множині вживається 'have + just + V3 (reached)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Müze Ziyareti (Present Perfect - already)",
     "tr": "Öğrenciler rehber gelmeden önce tarihi mozaik sergisini çoktan gezdiler.",
@@ -17787,7 +17787,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (explored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Otel Rezervasyonu (Present Perfect - yet)",
     "tr": "Clara henüz kıyı otelinden rezervasyon onay e-postasını almadı.",
@@ -17885,7 +17885,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дружби, що почалася в минулому й триває дотепер ('for nine years'), у множині вживається 'have + been'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Spor Kulübü Üyeliği (Present Perfect - since)",
     "tr": "Antrenörümüz 2019 yılından beri bölgesel yüzme takımını çalıştırıyor.",
@@ -17983,7 +17983,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість участі в проєкті з підметом у множині, використовується 'How long + have + підмет + V3 (worked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Şehir Gezisi (Past Simple - last summer)",
     "tr": "Geçen yaz arkadaş grubumuzla Lizbon'un tarihi tramvaylarına bindik.",
@@ -18179,7 +18179,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (take - took - taken)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Seyahat ve Ulaşım (Present Perfect - chosen)",
     "tr": "Komşularımız az önce yaz tatili için sakin bir sahil kasabası seçtiler.",
@@ -18228,7 +18228,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (choose - chose - chosen)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa Kampı (Present Perfect - ever)",
     "tr": "Nora ve Leo hiç büyük bir buzulun yanında kamp yaptılar mı?",
@@ -18277,7 +18277,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (camped)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Tren İstasyonu (Present Perfect - just)",
     "tr": "Kondüktör az önce ekspres tren için peron değişikliğini anons etti.",
@@ -18424,7 +18424,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (repaired) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Kulüp Üyeliği (Present Perfect - for)",
     "tr": "Erkek kardeşim ve takım arkadaşı sekiz yıldır bu satranç kulübünde oynuyorlar.",
@@ -18473,7 +18473,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для діяльності, що почалася в минулому й триває дотепер ('for eight years'), у множині вживається 'have + V3 (played)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Yerel İşletme (Present Perfect - since)",
     "tr": "Komşumuz 2021 yılından beri mahalledeki organik pazarı yönetiyor.",
@@ -18522,7 +18522,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2021'), в однині вживається 'has + V3 (managed) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Akademik Eğitim (Present Perfect - How long)",
     "tr": "Clara ve Liam kıyı enstitüsünde ne zamandır deniz biyolojisi okuyorlar?",
@@ -18620,7 +18620,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last autumn', завжди вживається Past Simple (V2: visited)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Şehir İçi Ulaşım (Past Simple - When did...?)",
     "tr": "Owen ve Grace şehir merkezinde elektrikli skuterlerini ne zaman kiraladılar?",
@@ -18669,7 +18669,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час оренди в минулому вживається 'When + did + підмет + початкове дієслово (rent)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Resmi İşlemler (Present Perfect - sent)",
     "tr": "Daniel az önce imzalı kira sözleşmesini ev sahibine gönderdi.",
@@ -18718,7 +18718,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (send - sent - sent)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Müzik ve Kültür (Present Perfect - ever)",
     "tr": "Amelia hiç Viyana'da açık hava klasik müzik konserine katıldı mı?",
@@ -18767,7 +18767,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (attended)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Spor ve Dayanışma (Present Perfect - lent)",
     "tr": "Antrenörümüz az önce yeni koşucuya yedek kronometresini ödünç verdi.",
@@ -18865,7 +18865,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (sailed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kargo Teslimatı (Present Perfect - just)",
     "tr": "Kurye az önce giriş kapısına imzalı bir ekspres paket bıraktı.",
@@ -18963,7 +18963,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (checked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Pasaport İşlemleri (Present Perfect - yet)",
     "tr": "Julian henüz yenilenmiş pasaportunu konsolosluk ofisinden teslim almadı.",
@@ -19012,7 +19012,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (collected) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Gönüllü Ekip Üyeliği (Present Perfect - for)",
     "tr": "Kuzenim ve iş arkadaşı altı yıldır bu kurtarma ekibinde gönüllü çalışıyorlar.",
@@ -19061,7 +19061,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для волонтерської діяльності, що почалася в минулому й триває дотепер ('for six years'), у множині вживається 'have + V3 (volunteered)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Sanat Atölyesi (Present Perfect - since)",
     "tr": "Halam 2018 yılından beri tarihi şehir merkezinde bir seramik stüdyosu işletiyor.",
@@ -19110,7 +19110,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2018'), в однині вживається 'has + V3 (run - ran - run) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Spor Takımı (Present Perfect - How long)",
     "tr": "Ella ve Mason bölgesel kürek takımında ne zamandır birlikte antrenman yapıyorlar?",
@@ -19159,7 +19159,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість тренувань у команді з підметом у множині, використовується 'How long + have + підмет + V3 (trained)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last spring)",
     "tr": "Geçen ilkbahar kuzey fiyortlarında iki gün boyunca feribotla seyahat ettik.",
@@ -19257,7 +19257,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної події в минулому вживається 'Where + did + підмет + початкове дієслово (find)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - İş ve İletişim (Present Perfect - spoken)",
     "tr": "Müdürümüz az önce Berlin'deki yeni proje ortaklarıyla telefonda konuştu.",
@@ -19306,7 +19306,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (speak - spoke - spoken)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Deneyim (Present Perfect - ever)",
     "tr": "Clara hiç geleneksel bir taş değirmende taze buğday öğüttü mü?",
@@ -19355,7 +19355,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (grind - ground - ground)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Kültür ve Gezi (Present Perfect - bought)",
     "tr": "Yolcular az önce müze mağazasından üç adet resimli şehir rehberi satın aldılar.",
@@ -19404,7 +19404,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (buy - bought - bought)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yaban Hayatı ve Doğa (Present Perfect - ever)",
     "tr": "Maya ve erkek kardeşi hiç kuzey ormanında vahşi bir ren geyiği gördüler mi?",
@@ -19453,7 +19453,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (see - saw - seen)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Fırıncı az önce tezgaha sıcak bademli kruvasan tepsisini çıkardı.",
@@ -19502,7 +19502,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (bring - brought - brought)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Uçuş Hazırlığı (Present Perfect - already)",
     "tr": "Yolcular uçağa binmeden önce bagaj etiketlerini valizlerine çoktan bağladılar.",
@@ -19551,7 +19551,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (attached)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Ev Taşınma Hazırlığı (Present Perfect - yet)",
     "tr": "Arthur henüz kırılacak mutfak eşyalarını karton kutulara sarmadı.",
@@ -19600,7 +19600,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (wrapped) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Arşiv Çalışması (Present Perfect - for)",
     "tr": "Kuzenim ve ekip arkadaşı yedi yıldır bu denizcilik müzesinde eski haritaları onarıyorlar.",
@@ -19649,7 +19649,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for seven years'), у множині вживається 'have + V3 (restored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Topluluk Bahçesi (Present Perfect - since)",
     "tr": "Komşumuz 2020 yılından beri mahalledeki güneş enerjili seraya bakıyor.",
@@ -19698,7 +19698,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2020'), в однині вживається 'has + V3 (cared) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Müzik ve Sahne (Present Perfect - How long)",
     "tr": "Hannah ve Leo şehir senfoni orkestrasında ne zamandır çello çalıyorlar?",
@@ -19747,7 +19747,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість гри в оркестрі з підметом у множині, використовується 'How long + have + підмет + V3 (played)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Yürüyüşü (Past Simple - last October)",
     "tr": "Geçen ekim ayında kızılçam ormanındaki dik patikada beş saat yürüdük.",
@@ -19796,7 +19796,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last October', завжди вживається Past Simple (V2: hiked)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Teknoloji Alışverişi (Past Simple - Where did...?)",
     "tr": "Oliver ve Daniel taşınabilir güneş panellerini dün öğleden sonra nereden satın aldılar?",
@@ -19845,7 +19845,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - won)",
     "tr": "Okul robotik takımımız az önce bölgesel bilim yarışmasında birincilik ödülünü kazandı.",
@@ -19943,7 +19943,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (blow - blew - blown)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Toplu Taşıma ve Rota (Present Perfect - taken)",
     "tr": "Gezginler az önce eski kale tepesine çıkan dik füniküler hattına bindiler.",
@@ -19992,7 +19992,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (take - took - taken)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Gezi (Present Perfect - ever)",
     "tr": "Liam ve kız kardeşi hiç gece boyunca sıcak bir çöl kampında uyudular mı?",
@@ -20041,7 +20041,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (sleep - slept - slept)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve İçecek (Present Perfect - just)",
     "tr": "Barista az önce buzlu meyve çayını uzun cam bardaklara döktü.",
@@ -20090,7 +20090,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (poured)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Kütüphane Görevi (Present Perfect - already)",
     "tr": "Gönüllüler yeni bağışlanan çocuk kitaplarını ahşap raflara çoktan dizdiler.",
@@ -20139,7 +20139,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (arranged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Nora henüz eski analog kamerasının pillerini yenileriyle değiştirmedi.",
@@ -20188,7 +20188,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (replaced) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Eğitim (Present Perfect - for)",
     "tr": "Teyzem ve meslektaşı on bir yıldır bu doğa tarihi müzesinde ders veriyorlar.",
@@ -20286,7 +20286,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2017'), в однині вживається 'has + V3 (coached) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Doğa Çalışması (Present Perfect - How long)",
     "tr": "Amelia ve Owen bu kıyı kuş gözlem istasyonunda ne zamandır veri kaydediyorlar?",
@@ -20384,7 +20384,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last November', завжди вживається Past Simple (V2: take - took - taken)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp Hazırlığı (Past Simple - Where did...?)",
     "tr": "Sophia ve Ethan su geçirmez uyku tulumlarını dün sabah nereden kiraladılar?",
@@ -20482,7 +20482,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (build - built - built)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Deneyim (Present Perfect - ever)",
     "tr": "Clara hiç geleneksel bir el tezgahında yün kilim dokudu mu?",
@@ -20580,7 +20580,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (swim - swam - swum)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Macera (Present Perfect - ever)",
     "tr": "Owen ve erkek kardeşi hiç derin bir kanyonun üzerinden teleferikle geçtiler mi?",
@@ -20629,7 +20629,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (ride - rode - ridden)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Eczane Hizmeti (Present Perfect - just)",
     "tr": "Eczacı az önce müşteri için bitkisel öksürük şurubunu hazırladı.",
@@ -20727,7 +20727,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (uploaded)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Şehir Hizmetleri (Present Perfect - yet)",
     "tr": "Maya henüz süresi dolan şehir kütüphanesi kartını yenilemedi.",
@@ -20776,7 +20776,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (renewed) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Bilim ve Topluluk (Present Perfect - for)",
     "tr": "Erkek kardeşim ve komşusu on yıldır mahalledeki hava ölçüm istasyonunun bakımını yapıyorlar.",
@@ -20874,7 +20874,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2016'), в однині вживається 'has + V3 (designed) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Teknik Onarım (Present Perfect - How long)",
     "tr": "Daniel ve Nora eski daktiloları ne zamandır birlikte onarıyorlar?",
@@ -20923,7 +20923,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість реставрації з підметом у множині, використовується 'How long + have + підмет + V3 (restored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Olayı (Past Simple - last December)",
     "tr": "Geçen aralık ayında donmuş bir gölün üzerinde parlak kuzey ışıklarını izledik.",
@@ -21021,7 +21021,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної дії в минулому вживається 'Where + did + підмет + початкове дієслово (store)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Bilim (Present Perfect - grown)",
     "tr": "Biyoloji sınıfımız az önce laboratuvarda renkli tuz kristalleri büyüttü.",
@@ -21070,7 +21070,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (grow - grew - grown)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Ulaşım ve Sürüş (Present Perfect - ever)",
     "tr": "Ethan hiç karlı yollarda elektrikli bir teslimat minibüsü kullandı mı?",
@@ -21119,7 +21119,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (drive - drove - driven)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Denizcilik ve Keşif (Present Perfect - found)",
     "tr": "Kurtarma dalgıçları az önce mercan resifinin yakınında eski ahşap bir çapa buldular.",
@@ -21168,7 +21168,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (find - found - found)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Macera (Present Perfect - ever)",
     "tr": "Hannah ve kuzeni hiç donmuş bir fiyortta buzkıran gemisiyle yolculuk yaptılar mı?",
@@ -21217,7 +21217,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (sailed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Pastacı şef az önce taze yaban mersinli turtanın üzerine pudra şekeri serpti.",
@@ -21266,7 +21266,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (sprinkled)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Çevre ve Bahçecilik (Present Perfect - already)",
     "tr": "Öğrenciler yağmur suyu varillerini okulun çatı bahçesine çoktan kurdular.",
@@ -21364,7 +21364,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (cleaned) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Arıcılık ve Doğa (Present Perfect - for)",
     "tr": "Amcam ve oğlu on iki yıldır tepedeki meyve bahçesinde arı kovanlarına bakıyorlar.",
@@ -21413,7 +21413,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for twelve years'), у множині вживається 'have + V3 (tended)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Sanat ve Zanaat (Present Perfect - since)",
     "tr": "Kuzenim 2015 yılından beri eski kitap ciltlerini deri kapaklarla onarıyor.",
@@ -21462,7 +21462,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2015'), в однині вживається 'has + V3 (bind - bound - bound) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Spor ve Buz Pisti (Present Perfect - How long)",
     "tr": "Nora ve Caleb şehir buz pistinde ne zamandır artistik patinaj çalışıyorlar?",
@@ -21511,7 +21511,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість занять фігурним катанням з підметом у множині, використовується 'How long + have + підмет + V3 (practiced)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa ve Jeotermal (Past Simple - last January)",
     "tr": "Geçen ocak ayında kar yağışı altında açık hava kaplıca havuzunda yüzdük.",
@@ -21560,7 +21560,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last January', завжди вживається Past Simple (V2: swim - swam - swum)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kültür Festivali (Past Simple - When did...?)",
     "tr": "Amelia ve Daniel geleneksel halk dansları festivali için biletlerini ne zaman aldılar?",
@@ -21609,7 +21609,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'When' про точний час покупки в минулому вживається 'When + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Sanat ve İllüstrasyon (Present Perfect - drawn)",
     "tr": "Sanat öğrencimiz az önce saha defterine nadir bir kır çiçeği çizdi.",
@@ -21658,7 +21658,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (draw - drew - drawn)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Cam Sanatı (Present Perfect - ever)",
     "tr": "Mason hiç bir katedral atölyesinde renkli vitray cam kesti mi?",
@@ -21707,7 +21707,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (cut - cut - cut)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Denizcilik ve Çevre (Present Perfect - caught)",
     "tr": "Balıkçılar az önce kıyı ağlarında yanlışlıkla yakalanan küçük bir deniz kaplumbağasını serbest bıraktılar.",
@@ -21756,7 +21756,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (catch - caught - caught)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Clara ve erkek kardeşi hiç volkanik bir adada siyah kumlu bir plajda yürüdüler mi?",
@@ -21805,7 +21805,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (walked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Mutfak (Present Perfect - just)",
     "tr": "Aşçı az önce fırından taze biberiyeli focaccia ekmeğini çıkardı.",
@@ -21854,56 +21854,56 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (take - took - taken)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Çoktan Tamamlanan Eylem - Çevre ve Teknoloji (Present Perfect - already)",
-    "tr": "Teknisyenler yeni rüzgar türbini sensörlerini kıyı tepesine çoktan monte ettiler.",
-    "ua": "Те́хніки вже встанови́ли нові́ да́тчики вітрово́ї турбі́ни на прибере́жному па́горбі.",
-    "uaPron": "TEHnikı vje vstanoVIlı noVİ DATçıkı vitroVOyi turBInı na prıbeREJnomu PAhorbi",
+    "category": "Çoktan Tamamlanan Eylem - Ev ve Günlük Hayat (Present Perfect - already)",
+    "tr": "Komşularımız yeni bahçe ışıklarını bahçeye çoktan taktılar.",
+    "ua": "На́ші сусі́ди вже встанови́ли нові́ садо́ві ліхтарі́ на подві́р'ї.",
+    "uaPron": "NAşi suSİdı vje vstanoVIlı noVİ saDOvi lihtaRİ na podVİRyi",
     "correctIndex": 0,
     "options": [
       {
-        "en": "The technicians have already mounted the new wind turbine sensors on the hill.",
-        "pron": "dı tekNİşınz hev oolREdi MAUNtıd dı nyuu vind TÖRbayn SENsırz on dı hil",
+        "en": "Our neighbors have already installed the new garden lights in the yard.",
+        "pron": "AUR NEYbırz hev oolREdi inSTOOLD dı nyuu GARdın layts in dı yard",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The technicians already mount the new wind turbine sensors on the hill today.",
-        "pron": "dı tekNİşınz oolREdi maunt dı nyuu vind TÖRbayn SENsırz on dı hil tıDEY",
+        "en": "Our neighbors already install the new garden lights in the yard today.",
+        "pron": "AUR NEYbırz oolREdi inSTOOL dı nyuu GARdın layts in dı yard tıDEY",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Tamamlanmış bir montaj sonucunu anlatmak için Geniş Zaman ('mount') değil Present Perfect ('have already mounted') kullanılmalıdır."
+        "whyNotTR": "Tamamlanmış bir kurulum sonucunu anlatmak için Geniş Zaman ('install') değil Present Perfect ('have already installed') kullanılmalıdır."
       },
       {
-        "en": "The technicians mounted the new wind turbine sensors on the hill last week.",
-        "pron": "dı tekNİşınz MAUNtıd dı nyuu vind TÖRbayn SENsırz on dı hil lest viik",
+        "en": "Our neighbors installed the new garden lights in the yard last week.",
+        "pron": "AUR NEYbırz inSTOOLD dı nyuu GARdın layts in dı yard lest viik",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek sensörlerin geçen hafta monte edildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek ışıkların geçen hafta takıldığını bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "The technicians have mounted the new wind turbine sensors on the hill yet.",
-        "pron": "dı tekNİşınz hev MAUNtıd dı nyuu vind TÖRbayn SENsırz on dı hil yet",
+        "en": "Our neighbors have installed the new garden lights in the yard yet.",
+        "pron": "AUR NEYbırz hev inSTOOLD dı nyuu GARdın layts in dı yard yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "The technicians has already mounted the new wind turbine sensors on the hill.",
-        "pron": "dı tekNİşınz hez oolREdi MAUNtıd dı nyuu vind TÖRbayn SENsırz on dı hil",
+        "en": "Our neighbors has already installed the new garden lights in the yard.",
+        "pron": "AUR NEYbırz hez oolREdi inSTOOLD dı nyuu GARdın layts in dı yard",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The technicians' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our neighbors' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Olumlu cümlelerde eylemin beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (mounted)' kullanılır.",
-    "expEN": "In positive sentences with plural subjects, use 'have already + V3 (mounted)' to show an action is already finished.",
-    "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (mounted)'."
+    "expTR": "Olumlu cümlelerde eylemin beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (installed)' kullanılır.",
+    "expEN": "In positive sentences with plural subjects, use 'have already + V3 (installed)' to show an action is already finished.",
+    "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (installed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Oliver henüz su geçirmez yürüyüş botlarının bağcıklarını değiştirmedi.",
@@ -21952,7 +21952,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (changed) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Denizcilik ve Liman (Present Perfect - for)",
     "tr": "Kuzenim ve ortağı on dört yıldır eski limanda ahşap yelkenli tekneler onarıyorlar.",
@@ -22001,7 +22001,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for fourteen years'), у множині вживається 'have + V3 (repaired)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Astronomi ve Eğitim (Present Perfect - since)",
     "tr": "Öğretmenimiz 2014 yılından beri şehir planetaryumunda akşam gökyüzü dersleri veriyor.",
@@ -22050,7 +22050,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2014'), в однині вживається 'has + V3 (give - gave - given) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Doğa Çalışması (Present Perfect - How long)",
     "tr": "Maya ve Arthur bu botanik koruma alanında ne zamandır nadir tohumları katalogluyorlar?",
@@ -22099,7 +22099,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість роботи з насінням з підметом у множині, використовується 'How long + have + підмет + V3 (cataloged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last February)",
     "tr": "Geçen şubat ayında kar ayakkabılarıyla sessiz huş ormanında uzun bir yürüyüş yaptık.",
@@ -22197,7 +22197,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної події в минулому вживається 'Where + did + підмет + початкове дієслово (get)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Kültür ve Müzik (Present Perfect - sung)",
     "tr": "Gençlik koromuz az önce şehir tiyatrosunda geleneksel halk şarkısını söyledi.",
@@ -22246,7 +22246,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (sing - sang - sung)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Atölye (Present Perfect - ever)",
     "tr": "Julian hiç açık hava demirci atölyesinde kızgın demiri çekiçle şekillendirdi mi?",
@@ -22295,7 +22295,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (forged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - dug)",
     "tr": "Gönüllüler az önce kum tepesinin altında kalan ahşap yürüyüş yolunu küreklerle açtılar.",
@@ -22344,7 +22344,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (dig - dug - dug)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Maya ve kuzeni hiç büyük bir kireçtaşı mağarasının içinde yeraltı nehrinde kürek çektiler mi?",
@@ -22393,7 +22393,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (paddled)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Barista az önce sıcak tarçınlı elma şırasını seramik kupalara doldurdu.",
@@ -22442,7 +22442,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (filled)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Ulaşım ve Feribot (Present Perfect - already)",
     "tr": "Yolcular sabah feribotuna binmeden önce araç biletlerini gişede çoktan onaylattılar.",
@@ -22451,29 +22451,29 @@ const PPPS_QUESTION_BANK = [
     "correctIndex": 4,
     "options": [
       {
-        "en": "The passengers already validate their vehicle tickets before boarding the morning ferry.",
-        "pron": "dı PEsıncırz oolREdi VElıdeyt deır Vİİıkıl Tİkıts biFOOR BOORding dı MOORning FEri",
+        "en": "The passengers already validate their vehicle tickets at the booth before boarding the morning ferry.",
+        "pron": "dı PEsıncırz oolREdi VElıdeyt deır Vİİıkıl Tİkıts et dı buuθ biFOOR BOORding dı MOORning FEri",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Tamamlanmış bir onaylama sonucunu anlatmak için Geniş Zaman ('validate') değil Present Perfect ('have already validated') kullanılmalıdır."
       },
       {
-        "en": "The passengers validated their vehicle tickets before boarding the ferry yesterday morning.",
-        "pron": "dı PEsıncırz VElıdeytıd deır Vİİıkıl Tİkıts biFOOR BOORding dı FEri YEStırdey MOORning",
+        "en": "The passengers validated their vehicle tickets at the booth before boarding the ferry yesterday morning.",
+        "pron": "dı PEsıncırz VElıdeytıd deır Vİİıkıl Tİkıts et dı buuθ biFOOR BOORding dı FEri YEStırdey MOORning",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Bu seçenek dün sabah gerçekleşmiş bitmiş bir olayı bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "The passengers have validated their vehicle tickets before boarding the morning ferry yet.",
-        "pron": "dı PEsıncırz hev VElıdeytıd deır Vİİıkıl Tİkıts biFOOR BOORding dı MOORning FEri yet",
+        "en": "The passengers have validated their vehicle tickets at the booth before boarding the morning ferry yet.",
+        "pron": "dı PEsıncırz hev VElıdeytıd deır Vİİıkıl Tİkıts et dı buuθ biFOOR BOORding dı MOORning FEri yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "The passengers has already validated their vehicle tickets before boarding the morning ferry.",
-        "pron": "dı PEsıncırz hez oolREdi VElıdeytıd deır Vİİıkıl Tİkıts biFOOR BOORding dı MOORning FEri",
+        "en": "The passengers has already validated their vehicle tickets at the booth before boarding the morning ferry.",
+        "pron": "dı PEsıncırz hez oolREdi VElıdeytıd deır Vİİıkıl Tİkıts et dı buuθ biFOOR BOORding dı MOORning FEri",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'The passengers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
@@ -22491,7 +22491,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (validated)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Ev ve Bahçe Bakımı (Present Perfect - yet)",
     "tr": "Liam henüz kış fırtınasından sonra arka bahçedeki ahşap çiti boyamadı.",
@@ -22540,7 +22540,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (painted) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Eğitim (Present Perfect - for)",
     "tr": "Halam ve iş arkadaşı on beş yıldır bu şehir müzesinde okul gruplarına rehberlik ediyorlar.",
@@ -22589,7 +22589,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for fifteen years'), у множині вживається 'have + V3 (guided)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Yerel Üretim ve Tarım (Present Perfect - since)",
     "tr": "Komşumuz 2013 yılından beri vadi çiftliğinde organik lavanta yağı üretiyor.",
@@ -22638,7 +22638,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2013'), в однині вживається 'has + V3 (produced) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Ella ve Julian bu kıyı fenerinde deniz kaplumbağası yuvalarını ne zamandır izliyorlar?",
@@ -22736,7 +22736,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last March', завжди вживається Past Simple (V2: kayaked)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Bilim ve Gözlem (Past Simple - Where did...?)",
     "tr": "Grace ve Owen taşınabilir teleskoplarını dün gece gözlem için nereye kurdular?",
@@ -22787,46 +22787,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - broken)",
-    "tr": "Okul yüzme takımımız az önce bölge şampiyonasında yeni bir bayrak yarışı rekoru kırdı.",
-    "ua": "На́ша шкільна́ кома́нда з пла́вання що́йно поби́ла нови́й реко́рд естафе́ти на чемпіона́ті.",
-    "uaPron": "NAşa şkilNA koMANda z PLAvannya ŞÇOYno poBIla noVIY reKORD estaFEtı na çempioNAti",
+    "category": "Düzensiz Fiil V3 - Ev ve Aile (Present Perfect - broken)",
+    "tr": "Küçük yeğenim az önce en sevdiğim kahve kupasını kırdı.",
+    "ua": "Мій мале́нький племі́нник що́йно розби́в мою́ улю́блену ча́шку для ка́ви.",
+    "uaPron": "miy maLENkıy pleMİNnık ŞÇOYno rozBIV moYU uLYUBlenu ÇAŞku dlya KAvı",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Our school swim team has just broke a new relay record at the finals.",
-        "pron": "aur skuul svim tiim hez cast brouk ı nyuu Rİİley REkırd et dı FAYnılz",
+        "en": "My little nephew has just broke my favorite coffee mug.",
+        "pron": "may Lİtıl NEfyuu hez cast brouk may FEYvrıt KOfi mag",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('broke') değil 3. hali ('broken') kullanılmalıdır."
       },
       {
-        "en": "Our school swim team broke a new relay record at the finals last month.",
-        "pron": "aur skuul svim tiim brouk ı nyuu Rİİley REkırd et dı FAYnılz lest manθ",
+        "en": "My little nephew broke my favorite coffee mug last month.",
+        "pron": "may Lİtıl NEfyuu brouk may FEYvrıt KOfi mag lest manθ",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek rekorun geçen ay kırıldığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kupanın geçen ay kırıldığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "Our school swim team has just broken a new relay record at the finals.",
-        "pron": "aur skuul svim tiim hez cast BROUkın ı nyuu Rİİley REkırd et dı FAYnılz",
+        "en": "My little nephew has just broken my favorite coffee mug.",
+        "pron": "may Lİtıl NEfyuu hez cast BROUkın may FEYvrıt KOfi mag",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Our school swim team has just broken a new relay record yesterday.",
-        "pron": "aur skuul svim tiim hez cast BROUkın ı nyuu Rİİley REkırd YEStırdey",
+        "en": "My little nephew has just broken my favorite coffee mug yesterday.",
+        "pron": "may Lİtıl NEfyuu hez cast BROUkın may FEYvrıt KOfi mag YEStırdey",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday' (dün) kesin geçmiş zaman zarfı olduğu için 'has broken' ile kullanılamaz."
       },
       {
-        "en": "Our school swim team have just broken a new relay record at the finals.",
-        "pron": "aur skuul svim tiim hev cast BROUkın ı nyuu Rİİley REkırd et dı FAYnılz",
+        "en": "My little nephew have just broken my favorite coffee mug.",
+        "pron": "may Lİtıl NEfyuu hev cast BROUkın may FEYvrıt KOfi mag",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Our school swim team' tekil bir topluluk adı olduğu için Amerikan İngilizcesinde 'have' yerine 'has' yardımcı fiili tercih edilir."
+        "whyNotTR": "'My little nephew' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "Düzensiz fiillerde Present Perfect kurulurken tekil öznelerle 'has + just + V3 (break - broke - broken)' kullanılır.",
@@ -22834,7 +22834,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (break - broke - broken)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Müzik (Present Perfect - ever)",
     "tr": "Arthur hiç ahşap bir atölyede kendi akustik gitar gövdesini oyarak şekillendirdi mi?",
@@ -22883,7 +22883,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (carved)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Toplu Taşıma ve Rota (Present Perfect - chosen)",
     "tr": "Yolcular az önce fırtına yüzünden sahil yolu yerine iç kesimdeki dağ rotasını seçtiler.",
@@ -23030,7 +23030,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (arranged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Doğa Sporları (Present Perfect - already)",
     "tr": "Dağcılar dik kireçtaşı kayalığına tırmanmadan önce emniyet kemerlerini çoktan kontrol ettiler.",
@@ -23079,7 +23079,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (inspected)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yürüyüş Hazırlığı (Present Perfect - yet)",
     "tr": "Grace henüz çelik termosunu günlük yürüyüş sırt çantasına yerleştirmedi.",
@@ -23128,7 +23128,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (packed) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Topluluk ve Dayanışma (Present Perfect - for)",
     "tr": "Amcam ve eski sınıf arkadaşı altı yıldır mahalledeki ücretsiz onarım kafesini işletiyorlar.",
@@ -23226,7 +23226,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2019'), в однині вживається 'has + V3 (grow - grew - grown) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Doğa Koruma (Present Perfect - How long)",
     "tr": "Nora ve Mason yaban hayatı rehabilitasyon merkezinde ne zamandır gönüllü çalışıyorlar?",
@@ -23275,7 +23275,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість волонтерської роботи з підметом у множині, використовується 'How long + have + підмет + V3 (volunteered)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa ve Keşif (Past Simple - last April)",
     "tr": "Geçen nisan ayında güney Fransa'daki antik kireçtaşı mağaralarını keşfettik.",
@@ -23324,7 +23324,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last April', завжди вживається Past Simple (V2: explored)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Seyahat Planlaması (Past Simple - When did...?)",
     "tr": "Clara ve Ethan ada gezisi için feribot biletlerini ne zaman ayırttılar?",
@@ -23520,7 +23520,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (sell - sold - sold)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Daniel ve kuzeni hiç güneşin batışını izlemek için eski bir deniz fenerine tırmandılar mı?",
@@ -23569,7 +23569,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (climbed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Fırıncı az önce susamlı ekmek somunlarını taş fırından dışarı çıkardı.",
@@ -23618,7 +23618,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (take - took - taken)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Sanat Sergisi Hazırlığı (Present Perfect - already)",
     "tr": "Küratörler sergi açılışından önce suluboya tabloları galeri duvarlarına çoktan astılar.",
@@ -23716,7 +23716,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (downloaded) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Arkeoloji (Present Perfect - for)",
     "tr": "Teyzem ve araştırma ortağı dokuz yıldır bu kıyı kazı alanında antik sikkeleri inceliyorlar.",
@@ -23765,7 +23765,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дослідження, що почалося в минулому й триває дотепер ('for nine years'), у множині вживається 'have + V3 (studied)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Yerel Fırın ve Zanaat (Present Perfect - since)",
     "tr": "Komşumuz 2012 yılından beri eski taş değirmende organik çavdar unu üretiyor.",
@@ -23814,7 +23814,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2012'), в однині вживається 'has + V3 (milled) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Çevre Çalışması (Present Perfect - How long)",
     "tr": "Hannah ve Caleb bu dağ koruma bölgesinde yürüyüş patikalarını ne zamandır işaretliyorlar?",
@@ -23863,7 +23863,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість маркування стежок з підметом у множині, використовується 'How long + have + підмет + V3 (marked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last September)",
     "tr": "Geçen eylül ayında İrlanda'nın batı kıyısındaki yüksek falezlerde uzun bir yürüyüş yaptık.",
@@ -23912,7 +23912,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last September', завжди вживається Past Simple (V2: walked)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Bilim ve Gözlem (Past Simple - Where did...?)",
     "tr": "Liam ve Nora katlanabilir kamp sandalyelerini dün öğleden sonra nereden satın aldılar?",
@@ -23961,7 +23961,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Kültür ve Müzik (Present Perfect - begun)",
     "tr": "Şehir yaylı çalgılar dörtlüsü az önce tarihi belediye salonunda akşam konserine başladı.",
@@ -24010,7 +24010,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (begin - began - begun)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Dokuma (Present Perfect - ever)",
     "tr": "Maya hiç geleneksel bir taş atölyede doğal bitki kökleriyle yün iplik boyadı mı?",
@@ -24059,7 +24059,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (dyed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - fed)",
     "tr": "Korucular az önce kış fırtınasından sonra barınaktaki genç dağ keçilerini beslediler.",
@@ -24108,7 +24108,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (feed - fed - fed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Oliver ve kız kardeşi hiç fırtınalı bir gecede tarihi bir gözetleme kulesinde kaldılar mı?",
@@ -24157,7 +24157,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (stayed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Şef az önce taze incirli tartın üzerine kavrulmuş ceviz parçaları serpti.",
@@ -24206,7 +24206,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (scattered)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Ulaşım ve Liman (Present Perfect - already)",
     "tr": "Mürettebat fırtına uyarısından önce can yeleklerini güverte dolaplarına çoktan yerleştirdi.",
@@ -24255,7 +24255,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (placed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Ev ve Bakım (Present Perfect - yet)",
     "tr": "Clara henüz yağmurdan sonra tıkanan çatı oluklarını temizlemedi.",
@@ -24304,56 +24304,56 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (cleared) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
-    "category": "Süreç Bildirme - Müze ve Arşiv (Present Perfect - for)",
-    "tr": "Kuzenim ve meslektaşı sekiz yıldır bu şehir arşivinde eski el yazmalarını dijitalleştiriyorlar.",
-    "ua": "Мій двою́рідний брат і його́ коле́га оцифро́вують старі́ руко́писи в місько́му архі́ві ві́сім ро́ків.",
-    "uaPron": "miy dvoYUridnıy brat i yoHO koLEha otsıfROvuyut staRİ ruKOpısı v misKOmu arHİvi Vİsim ROkiv",
+    "category": "Süreç Bildirme - İş ve Günlük Hayat (Present Perfect - for)",
+    "tr": "Kuzenim ve iş arkadaşı sekiz yıldır bu mahalledeki kafede çalışıyorlar.",
+    "ua": "Мій двою́рідний брат і його́ коле́га працю́ють у цьо́му місце́вому кафе́ ві́сім ро́ків.",
+    "uaPron": "miy dvoYUridnıy brat i yoHO koLEha praTSYUyut u TSYOmu misTSEvomu kaFE Vİsim ROkiv",
     "correctIndex": 2,
     "options": [
       {
-        "en": "My cousin and his colleague digitize old manuscripts at this archive for eight years.",
-        "pron": "may KAzın end hiz KAliig Dİcıtayz ould MENyuskripts et dis AARkayv for eyt yiırz",
+        "en": "My cousin and his colleague work at this local cafe for eight years.",
+        "pron": "may KAzın end hiz KAliig vörk et dis LOUkıl keFEY for eyt yiırz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Süreçte Geniş Zaman hatası: 'for eight years' (sekiz yıldır) geçmişten bugüne süren bir işi anlatır; Geniş Zaman ('digitize') kullanılmaz."
+        "whyNotTR": "Süreçte Geniş Zaman hatası: 'for eight years' (sekiz yıldır) geçmişten bugüne süren bir işi anlatır; Geniş Zaman ('work') kullanılmaz."
       },
       {
-        "en": "My cousin and his colleague have digitized old manuscripts here since eight years.",
-        "pron": "may KAzın end hiz KAliig hev Dİcıtayzd ould MENyuskripts hiır sins eyt yiırz",
+        "en": "My cousin and his colleague have worked at this local cafe since eight years.",
+        "pron": "may KAzın end hiz KAliig hev vörkt et dis LOUkıl keFEY sins eyt yiırz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'eight years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
       },
       {
-        "en": "My cousin and his colleague have digitized old manuscripts at this archive for eight years.",
-        "pron": "may KAzın end hiz KAliig hev Dİcıtayzd ould MENyuskripts et dis AARkayv for eyt yiırz",
+        "en": "My cousin and his colleague have worked at this local cafe for eight years.",
+        "pron": "may KAzın end hiz KAliig hev vörkt et dis LOUkıl keFEY for eyt yiırz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "My cousin and his colleague joined this city archive team eight years ago.",
-        "pron": "may KAzın end hiz KAliig coynd dis Sİti AARkayv tiim eyt yiırz ıGOU",
+        "en": "My cousin and his colleague started working at this local cafe eight years ago.",
+        "pron": "may KAzın end hiz KAliig STARtıd VÖRking et dis LOUkıl keFEY eyt yiırz ıGOU",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek arşiv ekibine katılma anının sekiz yıl önce gerçekleştiğini bildiren bitmiş bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kafede çalışmaya başlama anının sekiz yıl önce gerçekleştiğini bildiren bitmiş bir Past Simple cümlesidir."
       },
       {
-        "en": "My cousin and his colleague has digitized old manuscripts at this archive for eight years.",
-        "pron": "may KAzın end hiz KAliig hez Dİcıtayzd ould MENyuskripts et dis AARkayv for eyt yiırz",
+        "en": "My cousin and his colleague has worked at this local cafe for eight years.",
+        "pron": "may KAzın end hiz KAliig hez vörkt et dis LOUkıl keFEY for eyt yiırz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'My cousin and his colleague' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte başlayıp günümüzde devam eden toplam çalışma sürelerini ('for eight years') ifade ederken çoğul öznelerle 'have + V3 (digitized)' kullanılır.",
-    "expEN": "Use 'have + V3 (digitized)' with plural subjects and 'for eight years' for work continuing into the present.",
-    "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for eight years'), у множині вживається 'have + V3 (digitized)'."
+    "expTR": "Geçmişte başlayıp günümüzde devam eden toplam çalışma sürelerini ('for eight years') ifade ederken çoğul öznelerle 'have + V3 (worked)' kullanılır.",
+    "expEN": "Use 'have + V3 (worked)' with plural subjects and 'for eight years' for work continuing into the present.",
+    "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for eight years'), у множині вживається 'have + V3 (worked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Zanaat ve Atölye (Present Perfect - since)",
     "tr": "Amcam 2011 yılından beri nehir kıyısındaki atölyesinde geleneksel ahşap kanolar yapıyor.",
@@ -24402,7 +24402,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2011'), в однині вживається 'has + V3 (build - built - built) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Grace ve Julian bu kıyı fiyordunda fok popülasyonunu ne zamandır gözlemliyorlar?",
@@ -24451,7 +24451,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість спостереження за тюленями з підметом у множині, використовується 'How long + have + підмет + V3 (observed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last May)",
     "tr": "Geçen mayıs ayında güneşli bir taşra yolunda kiralık tandem bisikletle otuz kilometre sürdük.",
@@ -24500,7 +24500,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last May', завжди вживається Past Simple (V2: ride - rode - ridden)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Bilim ve Gözlem (Past Simple - Where did...?)",
     "tr": "Mason ve Ella su geçirmez harita kılıflarını dün sabah nereden satın aldılar?",
@@ -24549,7 +24549,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - chosen)",
     "tr": "Öğrenci konseyi az önce bahar bilim fuarı için yeni bir çevre teması seçti.",
@@ -24598,7 +24598,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (choose - chose - chosen)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Seramik (Present Perfect - ever)",
     "tr": "Nora hiç geleneksel bir çömlekçi çarkında kendi kil çaydanlığını şekillendirdi mi?",
@@ -24647,7 +24647,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (shaped)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa veKurtarma (Present Perfect - swept)",
     "tr": "Gönüllüler az önce sabah fırtınasından sonra ahşap iskeledeki ıslak yaprakları süpürdüler.",
@@ -24696,7 +24696,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (sweep - swept - swept)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Clara ve kuzeni hiç güneşin doğuşunu izlemek için yüksek bir gözetleme balonuna bindiler mi?",
@@ -24745,7 +24745,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (fly - flew - flown)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Mutfak (Present Perfect - just)",
     "tr": "Fırıncı az önce taze yulaflı kurabiyeleri soğutma telinin üzerine dizdi.",
@@ -24794,7 +24794,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (placed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Kütüphane ve Arşiv (Present Perfect - already)",
     "tr": "Görevliler sabah açılışından önce yeni gelen tarih dergilerini raflara çoktan yerleştirdiler.",
@@ -24843,7 +24843,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (shelved)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Daniel henüz kamp ocağı için yedek gaz kartuşunu sırt çantasına koymadı.",
@@ -24892,7 +24892,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (packed) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Bilim ve Denizcilik (Present Perfect - for)",
     "tr": "Kuzenim ve ekip arkadaşı yedi yıldır bu deniz araştırma gemisinde mercan örnekleri topluyorlar.",
@@ -24941,7 +24941,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дослідження, що почалося в минулому й триває дотепер ('for seven years'), у множині вживається 'have + V3 (collected)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Sanat ve Zanaat (Present Perfect - since)",
     "tr": "Halam 2010 yılından beri eski saat kulesinin altındaki atölyede mekanik saatler onarıyor.",
@@ -24990,7 +24990,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2010'), в однині вживається 'has + V3 (repaired) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Kültür Çalışması (Present Perfect - How long)",
     "tr": "Oliver ve Maya bu tarihi açık hava tiyatrosunda kostümleri ne zamandır dikiyorlar?",
@@ -25088,7 +25088,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last August', завжди вживається Past Simple (V2: paddled)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Bilim ve Doğa (Past Simple - Where did...?)",
     "tr": "Amelia ve Leo taşınabilir su filtrelerini dün öğleden sonra nereden satın aldılar?",
@@ -25137,7 +25137,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - spoken)",
     "tr": "Konuk astronot az önce okul konferans salonunda uzay istasyonu görevleri hakkında konuştu.",
@@ -25186,7 +25186,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (speak - spoke - spoken)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Cam Sanatı (Present Perfect - ever)",
     "tr": "Hannah hiç eski bir liman atölyesinde geleneksel bir gemi pusulası onardı mı?",
@@ -25235,7 +25235,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (repaired)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Keşif (Present Perfect - found)",
     "tr": "Dağ rehberleri az önce sisli geçidin yakınında eski taş bir yön tabelası buldular.",
@@ -25284,7 +25284,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (find - found - found)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Mason ve kız kardeşi hiç gece boyunca sıcak bir jeotermal kaynakta yüzdüler mi?",
@@ -25333,7 +25333,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (swim - swam - swum)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Mutfak (Present Perfect - just)",
     "tr": "Aşçı az önce taze fesleğen sosunu sıcak ev yapımı makarnanın üzerine döktü.",
@@ -25382,7 +25382,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (poured)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Ulaşım ve Liman (Present Perfect - already)",
     "tr": "Kaptanlar fırtına başlamadan önce yelkenli tekneleri iç limana çoktan demirlediler.",
@@ -25431,7 +25431,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (anchored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Ev ve Bakım (Present Perfect - yet)",
     "tr": "Leo henüz kış rüzgarından sonra gevşeyen ahşap pencere kepenklerini sıkmadı.",
@@ -25480,7 +25480,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (tightened) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Restorasyon (Present Perfect - for)",
     "tr": "Teyzem ve meslektaşı on yıldır bu saray müzesinde tarihi duvar halılarını onarıyorlar.",
@@ -25529,7 +25529,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для реставраційної роботи, що почалася в минулому й триває дотепер ('for ten years'), у множині вживається 'have + V3 (restored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Zanaat ve Müzik (Present Perfect - since)",
     "tr": "Komşumuz 2013 yılından beri dağ köyündeki atölyesinde el yapımı kemanlar üretiyor.",
@@ -25578,7 +25578,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2013'), в однині вживається 'has + V3 (crafted) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Amelia ve Owen bu nehir havzasında su kalitesi örneklerini ne zamandır test ediyorlar?",
@@ -25627,7 +25627,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість перевірки якості води з підметом у множині, використовується 'How long + have + підмет + V3 (tested)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last June)",
     "tr": "Geçen haziran ayında dolunay altında antik bir taş dairenin yanında yıldızları izledik.",
@@ -25725,7 +25725,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної події в минулому вживається 'Where + did + підмет + початкове дієслово (place)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - kept)",
     "tr": "Öğrenci laboratuvar ekibi az önce tüm deney sıcaklıklarını sabit seviyede tuttu.",
@@ -25774,7 +25774,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (keep - kept - kept)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Metal İşleme (Present Perfect - ever)",
     "tr": "Grace hiç geleneksel bir atölyede ince bakır levhalardan el yapımı fener dövdü mü?",
@@ -25823,7 +25823,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (hammered)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - brought)",
     "tr": "Kurtarma ekipleri az önce sisli yayladaki kayıp yürüyüşçüleri güvenli şekilde ana kampa getirdiler.",
@@ -25872,7 +25872,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (bring - brought - brought)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Caleb ve kuzeni hiç donmuş bir şelalenin arkasındaki buz mağarasında yürüdüler mi?",
@@ -25921,7 +25921,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (walked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Fırıncı az önce taze kakuleli çöreklerin üzerine portakal kabuğu rendesi serpti.",
@@ -25970,7 +25970,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (grated)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Doğa Gözlemi ve Kamp (Present Perfect - already)",
     "tr": "Araştırmacılar gece yağmurundan önce güneş enerjili kameraları orman patikasına çoktan yerleştirdiler.",
@@ -26019,7 +26019,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (positioned)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Amelia henüz kıyı yürüyüşü için yedek pusulasını yan cebine koymadı.",
@@ -26068,7 +26068,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (placed) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Zanaat (Present Perfect - for)",
     "tr": "Amcam ve iş arkadaşı on üç yıldır bu denizcilik müzesinde tarihi gemi maketleri yapıyorlar.",
@@ -26117,7 +26117,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for thirteen years'), у множині вживається 'have + V3 (build - built - built)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Üretim (Present Perfect - since)",
     "tr": "Komşumuz 2015 yılından beri güneşli yamaçtaki bağında organik üzüm suyu üretiyor.",
@@ -26166,7 +26166,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2015'), в однині вживається 'has + V3 (pressed) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Doğa Çalışması (Present Perfect - How long)",
     "tr": "Clara ve Arthur bu kıyı lagününde göçmen kuşların halkalarını ne zamandır kontrol ediyorlar?",
@@ -26264,7 +26264,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last July', завжди вживається Past Simple (V2: cruised)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Owen ve Maya katlanabilir güneş enerjili lambalarını dün öğleden sonra nereden aldılar?",
@@ -26313,7 +26313,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - sent)",
     "tr": "Okul astronomi kulübümüz az önce gece gökyüzü fotoğraflarını ulusal yarışmaya gönderdi.",
@@ -26411,7 +26411,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (make - made - made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - lent)",
     "tr": "Park korucuları az önce yağmur fırtınasına yakalanan yürüyüşçülere kuru pançolar ödünç verdiler.",
@@ -26509,7 +26509,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (dived)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Fırıncı az önce taze tarçınlı rulo çöreklerin üzerine vanilyalı krema sürdü.",
@@ -26607,7 +26607,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (tested)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Seyahat ve Hazırlık (Present Perfect - yet)",
     "tr": "Clara henüz kıyı kampı için su geçirmez çadır direklerini çantaya yerleştirmedi.",
@@ -26656,7 +26656,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (packed) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Eğitim (Present Perfect - for)",
     "tr": "Kuzenim ve iş arkadaşı on altı yıldır bu doğa tarihi müzesinde fosil sergileri hazırlıyorlar.",
@@ -26705,7 +26705,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи в музеї, що почалася в минулому й триває дотепер ('for sixteen years'), у множині вживається 'have + V3 (prepared)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Halam 2014 yılından beri tepe çiftliğinde doğal bal mumu mumları üretiyor.",
@@ -26754,7 +26754,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2014'), в однині вживається 'has + V3 (make - made - made) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Daniel ve Maya bu sulak alan parkında göçmen su kuşlarını ne zamandır sayıyorlar?",
@@ -26803,7 +26803,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість підрахунку птахів з підметом у множині, використовується 'How long + have + підмет + V3 (counted)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last October)",
     "tr": "Geçen ekim ayında Kanada'daki akçaağaç ormanında göl kıyısındaki patikada bisiklet sürdük.",
@@ -26852,7 +26852,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last October', завжди вживається Past Simple (V2: ride - rode - ridden)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Bilim ve Gözlem (Past Simple - Where did...?)",
     "tr": "Leo ve Arthur katlanabilir güneş enerjili şarj cihazlarını dün sabah nereden satın aldılar?",
@@ -26901,7 +26901,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - won)",
     "tr": "Okul satranç kulübümüz az önce bölgesel turnuvada birincilik kupasını kazandı.",
@@ -26950,7 +26950,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (win - won - won)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Sepet Örücülüğü (Present Perfect - ever)",
     "tr": "Sophia hiç geleneksel bir köy atölyesinde söğüt dallarından piknik sepeti ördü mü?",
@@ -26999,7 +26999,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (weave - wove - woven)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - dug)",
     "tr": "Koruma gönüllüleri az önce nehir kıyısındaki erozyon bölgesine elli genç söğüt fidanı dikmek için çukurlar kazdılar.",
@@ -27048,7 +27048,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (dig - dug - dug)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Konaklama (Present Perfect - ever)",
     "tr": "Nora ve Julian hiç yağmur ormanında ahşap bir ağaç evde uyudular mı?",
@@ -27097,7 +27097,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (sleep - slept - slept)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Çikolata Atölyesi (Present Perfect - just)",
     "tr": "Çikolata ustası az önce eritilmiş bitter çikolatayı fındıklı kalıplara döktü.",
@@ -27146,7 +27146,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (poured)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Botanik Bahçesi (Present Perfect - already)",
     "tr": "Bahçıvanlar ilk dondan önce kışlık lale soğanlarını botanik tarhlarına çoktan diktiler.",
@@ -27195,7 +27195,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (planted)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Denizcilik ve Bakım (Present Perfect - yet)",
     "tr": "Owen henüz sabahki göl gezisinden önce ahşap küreklerini keten yağıyla yağlamadı.",
@@ -27244,7 +27244,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (oiled) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Zanaat ve Ulaşım (Present Perfect - for)",
     "tr": "Amcam ve eski arkadaşı on yedi yıldır bu mahalle atölyesinde klasik bisikletleri onarıyorlar.",
@@ -27293,7 +27293,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for seventeen years'), у множині вживається 'have + V3 (repaired)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Fırıncılık ve Gelenek (Present Perfect - since)",
     "tr": "Komşumuz 2016 yılından beri taş fırınında ekşi mayalı köy ekmeği pişiriyor.",
@@ -27342,7 +27342,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2016'), в однині вживається 'has + V3 (baked) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Deniz Biyolojisi (Present Perfect - How long)",
     "tr": "Hannah ve Mason kayalık kıyı şeridindeki gelgit havuzlarını ne zamandır inceliyorlar?",
@@ -27391,7 +27391,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість вивчення припливних басейнів з підметом у множині, використовується 'How long + have + підмет + V3 (studied)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last November)",
     "tr": "Geçen kasım ayında sisli bir dağ geçidinin üzerindeki asma köprüden geçtik.",
@@ -27440,7 +27440,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last November', завжди вживається Past Simple (V2: crossed)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Seyahat Ekipmanı (Past Simple - Where did...?)",
     "tr": "Clara ve Ethan yalıtımlı seyahat termoslarını dün sabah nereden satın aldılar?",
@@ -27489,7 +27489,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Sanat (Present Perfect - chosen)",
     "tr": "Okul tiyatro kulübümüz az önce kış festivali için klasik bir oyun seçti.",
@@ -27538,7 +27538,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (choose - chose - chosen)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Kış Sporları ve Macera (Present Perfect - ever)",
     "tr": "Liam hiç karlı bir dağ patikasında kalın lastikli kar bisikleti sürdü mü?",
@@ -27587,7 +27587,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (ride - rode - ridden)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Deniz Bilimi ve Keşif (Present Perfect - found)",
     "tr": "Deniz biyologları az önce ahşap iskelenin yakınında nadir bir biyolüminesans denizanası buldular.",
@@ -27636,7 +27636,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (find - found - found)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Daniel ve kuzeni hiç güneşin batışını izlemek için ahşap bir yelkenli tekneyle körfezde gezdiler mi?",
@@ -27685,7 +27685,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (sailed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Fırıncı az önce taze limonlu keklerin üzerine ince şeker şurubu gezdirdi.",
@@ -27734,7 +27734,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (drizzled)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Gözlemevi ve Bilim (Present Perfect - already)",
     "tr": "Gökbilimciler gece gözleminden önce teleskop aynalarının koruyucu kapaklarını çoktan açtılar.",
@@ -27783,7 +27783,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (opened)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Maya henüz kıyı kano gezisi için su geçirmez telefon kılıfını kapatmadı.",
@@ -27832,7 +27832,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (sealed) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Zanaat (Present Perfect - for)",
     "tr": "Halam ve iş arkadaşı on sekiz yıldır bu tekstil müzesinde eski dokuma tezgahlarını koruyorlar.",
@@ -27881,7 +27881,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи в музеї, що почалася в минулому й триває дотепер ('for eighteen years'), у множині вживається 'have + V3 (preserved)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Üretim (Present Perfect - since)",
     "tr": "Komşumuz 2017 yılından beri kıyı bahçesinde organik deniz tuzu ve biberiye karışımları hazırlıyor.",
@@ -27930,7 +27930,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2017'), в однині вживається 'has + V3 (blended) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Leo ve Grace bu dağ gölünde su sıcaklığı sensörlerini ne zamandır kontrol ediyorlar?",
@@ -27979,7 +27979,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість перевірки датчиків води з підметом у множині, використовується 'How long + have + підмет + V3 (checked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last December)",
     "tr": "Geçen aralık ayında Avusturya Alpleri'ndeki karlı vadide atlı kızakla yolculuk yaptık.",
@@ -28028,7 +28028,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last December', завжди вживається Past Simple (V2: ride - rode - ridden)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Mason ve Nora katlanabilir kamp ocaklarını dün öğleden sonra nereden satın aldılar?",
@@ -28077,7 +28077,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - built)",
     "tr": "Okul mühendislik kulübümüz az önce güneş enerjili küçük bir model tekne inşa etti.",
@@ -28126,7 +28126,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (build - built - built)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Cam Sanatı (Present Perfect - ever)",
     "tr": "Caleb hiç geleneksel bir taş atölyesinde kendi el yapımı mozaik lambasını tasarladı mı?",
@@ -28175,7 +28175,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (crafted)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - brought)",
     "tr": "Gönüllüler az önce kıyı temizliğinden sonra geri dönüşüm merkezine yirmi çuval plastik topladılar.",
@@ -28224,7 +28224,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (bring - brought - brought)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Oliver ve kuzeni hiç gece boyunca kıyıdaki eski bir taş deniz fenerinde nöbet tuttular mı?",
@@ -28273,7 +28273,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (keep - kept - kept)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Barista az önce sıcak fındıklı sütü taze demlenmiş espressonun üzerine döktü.",
@@ -28322,7 +28322,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (poured)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Ulaşım ve Havaalanı (Present Perfect - already)",
     "tr": "Teknisyenler sabah kalkışından önce bölgesel yolcu uçağının kanat buz çözücüsünü çoktan kontrol ettiler.",
@@ -28371,7 +28371,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (inspected)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Arthur henüz gece treni yolculuğu için katlanır boyun yastığını şişirmedi.",
@@ -28420,56 +28420,56 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (inflated) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
-    "category": "Süreç Bildirme - Müze ve Eğitim (Present Perfect - for)",
-    "tr": "Kuzenim ve iş arkadaşı on dokuz yıldır bu denizcilik müzesinde tarihi seyir defterlerini koruyorlar.",
-    "ua": "Мій двою́рідний брат і його́ коле́га зберіга́ють старови́нні судно́ві журнали́ в музе́ї дев'ятна́дцять ро́ків.",
-    "uaPron": "miy dvoYUridnıy brat i yoHO koLEha zberiHAyut staroVINni sudnoVİ jurNAlı v muZEyi devyatNADtsyat ROkiv",
+    "category": "Süreç Bildirme - Eğitim ve Günlük Hayat (Present Perfect - for)",
+    "tr": "Teyzem ve arkadaşı on dokuz yıldır bu okulda piyano dersi veriyorlar.",
+    "ua": "Моя́ ті́тка та її́ подру́га виклада́ють гру на піані́но в цій шко́лі дев'ятна́дцять ро́ків.",
+    "uaPron": "moYA TİTka ta yiYİ podRUha vıklaDAyut hru na piaNİno v tsiy ŞKOli devyatNADtsyat ROkiv",
     "correctIndex": 3,
     "options": [
       {
-        "en": "My cousin and his colleague preserve old ship logbooks at this museum for nineteen years.",
-        "pron": "may KAzın end hiz KAliig priZÖRV ould şip LOGbuks et dis myuuZİİım for naynTİİN yiırz",
+        "en": "My aunt and her friend teach piano at this school for nineteen years.",
+        "pron": "may ant end hör frend tiiç piEnou et dis skuul for naynTİİN yiırz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Süreçte Geniş Zaman hatası: 'for nineteen years' (on dokuz yıldır) geçmişten bugüne süren bir işi anlatır; Geniş Zaman ('preserve') kullanılmaz."
+        "whyNotTR": "Süreçte Geniş Zaman hatası: 'for nineteen years' (on dokuz yıldır) geçmişten bugüne süren bir işi anlatır; Geniş Zaman ('teach') kullanılmaz."
       },
       {
-        "en": "My cousin and his colleague have preserved old ship logbooks here since nineteen years.",
-        "pron": "may KAzın end hiz KAliig hev priZÖRVD ould şip LOGbuks hiır sins naynTİİN yiırz",
+        "en": "My aunt and her friend have taught piano here since nineteen years.",
+        "pron": "may ant end hör frend hev toot piEnou hiır sins naynTİİN yiırz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'nineteen years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
       },
       {
-        "en": "My cousin and his colleague joined this maritime archive team nineteen years ago.",
-        "pron": "may KAzın end hiz KAliig coynd dis MErıtaym AARkayv tiim naynTİİN yiırz ıGOU",
+        "en": "My aunt and her friend started teaching piano at this school nineteen years ago.",
+        "pron": "may ant end hör frend STARtıd Tİİçing piEnou et dis skuul naynTİİN yiırz ıGOU",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek arşiv ekibine katılma anının on dokuz yıl önce gerçekleştiğini bildiren bitmiş bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek piyano dersi vermeye başlama anının on dokuz yıl önce gerçekleştiğini bildiren bitmiş bir Past Simple cümlesidir."
       },
       {
-        "en": "My cousin and his colleague have preserved old ship logbooks at this museum for nineteen years.",
-        "pron": "may KAzın end hiz KAliig hev priZÖRVD ould şip LOGbuks et dis myuuZİİım for naynTİİN yiırz",
+        "en": "My aunt and her friend have taught piano at this school for nineteen years.",
+        "pron": "may ant end hör frend hev toot piEnou et dis skuul for naynTİİN yiırz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "My cousin and his colleague has preserved old ship logbooks at this museum for nineteen years.",
-        "pron": "may KAzın end hiz KAliig hez priZÖRVD ould şip LOGbuks et dis myuuZİİım for naynTİİN yiırz",
+        "en": "My aunt and her friend has taught piano at this school for nineteen years.",
+        "pron": "may ant end hör frend hez toot piEnou et dis skuul for naynTİİN yiırz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'My cousin and his colleague' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My aunt and her friend' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte başlayıp günümüzde devam eden toplam çalışma sürelerini ('for nineteen years') ifade ederken çoğul öznelerle 'have + V3 (preserved)' kullanılır.",
-    "expEN": "Use 'have + V3 (preserved)' with plural subjects and 'for nineteen years' for archive work continuing into the present.",
-    "expUA": "Для роботи в архіві, що почалася в минулому й триває дотепер ('for nineteen years'), у множині вживається 'have + V3 (preserved)'."
+    "expTR": "Geçmişte başlayıp günümüzde devam eden toplam çalışma sürelerini ('for nineteen years') ifade ederken çoğul öznelerle 'have + V3 (taught)' kullanılır.",
+    "expEN": "Use 'have + V3 (taught)' with plural subjects and 'for nineteen years' for teaching work continuing into the present.",
+    "expUA": "Для роботи, що почалася в минулому й триває дотепер ('for nineteen years'), у множині вживається 'have + V3 (taught)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Halam 2018 yılından beri kıyı bahçesinde doğal deniz yosunu sabunu üretiyor.",
@@ -28518,7 +28518,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2018'), в однині вживається 'has + V3 (crafted) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Ella ve Ethan bu kıyı bataklığında nadir kurbağa türlerini ne zamandır kaydediyorlar?",
@@ -28567,7 +28567,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість спостереження за рідкісними видами з підметом у множині, використовується 'How long + have + підмет + V3 (recorded)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last January)",
     "tr": "Geçen ocak ayında buz tutmuş bir dağ nehrinin yanındaki ahşap patikada yürüdük.",
@@ -28616,7 +28616,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last January', завжди вживається Past Simple (V2: walked)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Grace ve Caleb katlanabilir güneş panelli fenerlerini dün sabah nereden satın aldılar?",
@@ -28665,7 +28665,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - drawn)",
     "tr": "Okul tasarım kulübümüz az önce yeni güneş enerjili otobüs durağı için ayrıntılı bir plan çizdi.",
@@ -28714,7 +28714,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (draw - drew - drawn)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Metal Sanatı (Present Perfect - ever)",
     "tr": "Mason hiç geleneksel bir atölyede ince gümüş tellerden el yapımı broş ördü mü?",
@@ -28763,7 +28763,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (weave - wove - woven)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - fed)",
     "tr": "Gönüllüler az önce kar fırtınasından sonra orman kenarındaki yemliklerdeki yaban kuşlarını beslediler.",
@@ -28812,7 +28812,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (feed - fed - fed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Liam ve kuzeni hiç berrak bir dağ deresinde geleneksel yöntemlerle altın aradılar mı?",
@@ -28861,7 +28861,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (panned)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Mutfak (Present Perfect - just)",
     "tr": "Aşçı az önce taze haşlanmış enginarların üzerine zeytinyağı ve limon suyu gezdirdi.",
@@ -28910,7 +28910,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (drizzled)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Ulaşım ve Liman (Present Perfect - already)",
     "tr": "Görevliler sabah seferinden önce feribotun araç rampalarını çoktan indirdiler.",
@@ -28959,7 +28959,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (lowered)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Daniel henüz sabahki dağ bisikleti sürüşünden önce kask kamerasını şarj etmedi.",
@@ -29008,7 +29008,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (charged) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Zanaat (Present Perfect - for)",
     "tr": "Kuzenim ve iş arkadaşı yirmi yıldır bu ulusal arşivde tarihi haritaları katalogluyorlar.",
@@ -29057,7 +29057,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи в архіві, що почалася в минулому й триває дотепер ('for twenty years'), у множині вживається 'have + V3 (cataloged)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Halam 2015 yılından beri güneşli tepedeki bahçesinde organik bitki çayları harmanlıyor.",
@@ -29106,7 +29106,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2015'), в однині вживається 'has + V3 (blended) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Clara ve Oliver bu kıyı koruma alanında kumul bitkilerini ne zamandır haritalıyorlar?",
@@ -29204,7 +29204,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last March', завжди вживається Past Simple (V2: watched)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Hannah ve Ethan su geçirmez yürüyüş tozluklarını dün öğleden sonra nereden satın aldılar?",
@@ -29253,7 +29253,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - written)",
     "tr": "Okul gazetecilik kulübümüz az önce tarihi belediye kütüphanesi hakkında özel bir sayı yazdı.",
@@ -29302,7 +29302,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (write - wrote - written)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Cam Sanatı (Present Perfect - ever)",
     "tr": "Nora hiç geleneksel bir köy atölyesinde kendi el yapımı mumlu keten bezini hazırladı mı?",
@@ -29351,7 +29351,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (make - made - made)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - sold)",
     "tr": "Yerel çiftçiler az önce hafta sonu pazarındaki son kavanoz organik kestane balını sattılar.",
@@ -29400,7 +29400,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (sell - sold - sold)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Mason ve kuzeni hiç güneş tutulmasını izlemek için yüksek bir dağ gözlemevinde gecelediler mi?",
@@ -29449,7 +29449,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (stayed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Pastacı şef az önce taze çilekli tartın üzerine badem fileleri serpti.",
@@ -29498,7 +29498,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (sprinkled)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Ulaşım ve İstasyon (Present Perfect - already)",
     "tr": "Görevliler sabah ekspresinden önce dağ hattındaki makas ısıtıcılarını çoktan kontrol ettiler.",
@@ -29547,7 +29547,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (checked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Ella henüz kıyı yürüyüşünden önce su geçirmez yağmurluğunun fermuarını yağlamadı.",
@@ -29596,7 +29596,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (waxed) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Zanaat (Present Perfect - for)",
     "tr": "Amcam ve iş arkadaşı on beş yıldır bu denizcilik müzesinde tarihi pusulaları onarıyorlar.",
@@ -29645,7 +29645,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для реставраційної роботи, що почалася в минулому й триває дотепер ('for fifteen years'), у множині вживається 'have + V3 (restored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Komşumuz 2014 yılından beri vadi bahçesinde organik kestane reçeli hazırlıyor.",
@@ -29694,7 +29694,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2014'), в однині вживається 'has + V3 (cooked) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Arthur ve Sophia bu yüksek dağ geçidinde kar kalınlığını ne zamandır ölçüyorlar?",
@@ -29792,7 +29792,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last April', завжди вживається Past Simple (V2: observed)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Leo ve Maya katlanabilir güneş enerjili ocaklarını dün sabah nereden satın aldılar?",
@@ -29841,7 +29841,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - built)",
     "tr": "Okul robotik takımımız az önce kurtarma görevleri için güneş enerjili küçük bir arazi aracı inşa etti.",
@@ -29890,45 +29890,45 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (build - built - built)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Deneyim Sorusu - Yerel Zanaat ve Cam Sanatı (Present Perfect - ever)",
-    "tr": "Julian hiç geleneksel bir taş atölyesinde kendi el yapımı güneş saatini oydu mu?",
-    "ua": "Джу́ліан коли́-не́будь виріза́в вла́сний со́нячний годи́нник у традиці́йній кам'яні́й майсте́рні?",
-    "uaPron": "DJUlian koLI NEbud vıriZAV VLASnıy SOnyaçnıy hoDINnık u tradıTSİYniy kamyaNİY maySTERni",
+    "category": "Deneyim Sorusu - Hobi ve El Sanatları (Present Perfect - ever)",
+    "tr": "Julian hiç yerel bir atölyede kendi tahta kaşığını oydu mu?",
+    "ua": "Джу́ліан коли́-не́будь виріза́в вла́сну дерев'я́ну ло́жку в місце́вій майсте́рні?",
+    "uaPron": "DJUlian koLI NEbud vıriZAV VLASnu derevYAnu LOJku v misTSEviy maySTERni",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Has Julian ever carved his own stone sundial in a traditional workshop?",
-        "pron": "hez CUUliın Evır kaarvd hiz oun stoun SANdayıl in ı trıDİşınıl VÖRKşap",
+        "en": "Has Julian ever carved his own wooden spoon in a local workshop?",
+        "pron": "hez CUUliın Evır kaarvd hiz oun VUdın spuun in ı LOUkıl VÖRKşap",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Did Julian ever carved his own stone sundial in a traditional workshop?",
-        "pron": "did CUUliın Evır kaarvd hiz oun stoun SANdayıl in ı trıDİşınıl VÖRKşap",
+        "en": "Did Julian ever carved his own wooden spoon in a local workshop?",
+        "pron": "did CUUliın Evır kaarvd hiz oun VUdın spuun in ı LOUkıl VÖRKşap",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen hayat deneyimleri 'Has + özne + ever + V3' ile sorulur."
       },
       {
-        "en": "Julian carved his own stone sundial in Bath during his trip last May.",
-        "pron": "CUUliın kaarvd hiz oun stoun SANdayıl in beθ DUring hiz trip lest mey",
+        "en": "Julian carved his own wooden spoon in Bath during his trip last May.",
+        "pron": "CUUliın kaarvd hiz oun VUdın spuun in beθ DUring hiz trip lest mey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen mayıs ayındaki gezide gerçekleşmiş bitmiş bir olayı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
       },
       {
-        "en": "Have Julian ever carved his own stone sundial in a traditional workshop?",
-        "pron": "hev CUUliın Evır kaarvd hiz oun stoun SANdayıl in ı trıDİşınıl VÖRKşap",
+        "en": "Have Julian ever carved his own wooden spoon in a local workshop?",
+        "pron": "hev CUUliın Evır kaarvd hiz oun VUdın spuun in ı LOUkıl VÖRKşap",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'Julian' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Has Julian never carved his own stone sundial in a traditional workshop?",
-        "pron": "hez CUUliın NEvır kaarvd hiz oun stoun SANdayıl in ı trıDİşınıl VÖRKşap",
+        "en": "Has Julian never carved his own wooden spoon in a local workshop?",
+        "pron": "hez CUUliın NEvır kaarvd hiz oun VUdın spuun in ı LOUkıl VÖRKşap",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
@@ -29939,7 +29939,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (carved)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - kept)",
     "tr": "Park korucuları az önce kış fırtınası sırasında kıyı fenerinin yedek jeneratörünü çalışır durumda tuttular.",
@@ -29988,7 +29988,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (keep - kept - kept)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Clara ve kuzeni hiç donmuş bir gölün üzerinde gece boyunca kuzey ışıklarını izlediler mi?",
@@ -30037,7 +30037,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (watched)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Fırıncı az önce taze yaban mersinli çöreklerin üzerine akçaağaç şurubu sürdü.",
@@ -30086,7 +30086,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (brushed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Ulaşım ve Liman (Present Perfect - already)",
     "tr": "Mürettebat gece seferinden önce araştırma gemisinin güverte vinçlerini çoktan yağladı.",
@@ -30135,7 +30135,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (greased)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Nora henüz sabahki vadi yürüyüşünden önce katlanabilir yürüyüş batonlarını ayarlamadı.",
@@ -30184,7 +30184,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (adjusted) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Zanaat (Present Perfect - for)",
     "tr": "Halam ve iş arkadaşı yirmi iki yıldır bu ulusal müzede tarihi ahşap heykelleri koruyorlar.",
@@ -30233,7 +30233,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для реставраційної роботи, що почалася в минулому й триває дотепер ('for twenty-two years'), у множині вживається 'have + V3 (restored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Komşumuz 2013 yılından beri tepe çiftliğinde organik fındık ezmesi üretiyor.",
@@ -30282,7 +30282,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2013'), в однині вживається 'has + V3 (make - made - made) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Daniel ve Ella bu kıyı resifinde deniz çayırlarının büyümesini ne zamandır izliyorlar?",
@@ -30331,7 +30331,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість спостереження за морською травою з підметом у множині, використовується 'How long + have + підмет + V3 (monitored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last May)",
     "tr": "Geçen mayıs ayında güneşli bir Toskana tepesindeki taş gözlem kulesine tırmandık.",
@@ -30380,7 +30380,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last May', завжди вживається Past Simple (V2: climbed)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Liam ve Grace katlanabilir güneş enerjili su ısıtıcılarını dün sabah nereden satın aldılar?",
@@ -30429,7 +30429,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - sung)",
     "tr": "Okul oda koromuz az önce tarihi taş şapelde geleneksel kış ilahisini söyledi.",
@@ -30478,7 +30478,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (sing - sang - sung)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Dokuma (Present Perfect - ever)",
     "tr": "Amelia hiç geleneksel bir köy atölyesinde kendi el yapımı keten masa örtüsünü dokudu mu?",
@@ -30527,7 +30527,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (weave - wove - woven)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - swept)",
     "tr": "Gönüllüler az önce sabah fırtınasından sonra taş deniz fenerinin avlusundaki ıslak yosunları süpürdüler.",
@@ -30576,7 +30576,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (sweep - swept - swept)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Ethan ve kuzeni hiç berrak bir dağ deresinde taşlardan küçük bir baraj inşa ettiler mi?",
@@ -30625,7 +30625,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (build - built - built)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Aşçı az önce taze kavrulmuş balkabağı dilimlerinin üzerine susam taneleri serpti.",
@@ -30676,54 +30676,54 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "EXPERIENCE",
-    "category": "Çoktan Tamamlanan Eylem - Gözlemevi ve Bilim (Present Perfect - already)",
-    "tr": "Araştırmacılar gece fırtınasından önce dağ sırtındaki rüzgar türbini direklerini çoktan sabitlediler.",
-    "ua": "Дослі́дники вже закріпи́ли що́гли вітрови́х турбі́н на гірсько́му хребті́ пе́ред нічни́м штормом.",
-    "uaPron": "dosLİDnıkı vje zakriPIlı ŞÇOHlı vitroVIH turBİN na hirsKOmu hrebTİ PEred niçNIM ŞTORmom",
+    "category": "Çoktan Tamamlanan Eylem - Ev ve Günlük Hayat (Present Perfect - already)",
+    "tr": "Komşularımız fırtınadan önce verandadaki sandalyeleri çoktan bağladılar.",
+    "ua": "На́ші сусі́ди вже прив'яза́ли стільці́ на вера́нді пе́ред грозо́ю.",
+    "uaPron": "NAşi suSİdı vje prıvyaZAlı stilTSİ na veRANdi PEred hroZOyu",
     "correctIndex": 4,
     "options": [
       {
-        "en": "The researchers already secure the wind turbine masts on the ridge today.",
-        "pron": "dı riSÖRçırz oolREdi sıKYUUR dı vind TÖRbayn mests on dı ric tıDEY",
+        "en": "Our neighbors already tie down the patio chairs before the storm today.",
+        "pron": "AUR NEYbırz oolREdi tay daun dı PEtiou çeırz biFOR dı storm tıDEY",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Tamamlanmış bir sabitleme sonucunu anlatmak için Geniş Zaman ('secure') değil Present Perfect ('have already secured') kullanılmalıdır."
+        "whyNotTR": "Tamamlanmış bir eylem sonucunu anlatmak için Geniş Zaman ('tie down') değil Present Perfect ('have already tied down') kullanılmalıdır."
       },
       {
-        "en": "The researchers secured the wind turbine masts on the ridge yesterday evening.",
-        "pron": "dı riSÖRçırz sıKYUURD dı vind TÖRbayn mests on dı ric YEStırdey İİVning",
+        "en": "Our neighbors tied down the patio chairs yesterday evening.",
+        "pron": "AUR NEYbırz tayd daun dı PEtiou çeırz YEStırdey İİVning",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek direklerin dün akşam sabitlendiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek sandalyelerin dün akşam bağlandığını bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "The researchers have secured the wind turbine masts on the ridge yet.",
-        "pron": "dı riSÖRçırz hev sıKYUURD dı vind TÖRbayn mests on dı ric yet",
+        "en": "Our neighbors have tied down the patio chairs before the storm yet.",
+        "pron": "AUR NEYbırz hev tayd daun dı PEtiou çeırz biFOR dı storm yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "The researchers has already secured the wind turbine masts on the ridge.",
-        "pron": "dı riSÖRçırz hez oolREdi sıKYUURD dı vind TÖRbayn mests on dı ric",
+        "en": "Our neighbors has already tied down the patio chairs before the storm.",
+        "pron": "AUR NEYbırz hez oolREdi tayd daun dı PEtiou çeırz biFOR dı storm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The researchers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our neighbors' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "The researchers have already secured the wind turbine masts on the ridge.",
-        "pron": "dı riSÖRçırz hev oolREdi sıKYUURD dı vind TÖRbayn mests on dı ric",
+        "en": "Our neighbors have already tied down the patio chairs before the storm.",
+        "pron": "AUR NEYbırz hev oolREdi tayd daun dı PEtiou çeırz biFOR dı storm",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Olumlu cümlelerde eylemin beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (secured)' kullanılır.",
-    "expEN": "In positive sentences with plural subjects, use 'have already + V3 (secured)' to show an action is already finished.",
-    "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (secured)'."
+    "expTR": "Olumlu cümlelerde eylemin beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (tied down)' kullanılır.",
+    "expEN": "In positive sentences with plural subjects, use 'have already + V3 (tied down)' to show an action is already finished.",
+    "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (tied down)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Seyahat ve Hazırlık (Present Perfect - yet)",
     "tr": "Oliver henüz sabahki kıyı tekne gezisinden önce su geçirmez dürbün kılıfını kapatmadı.",
@@ -30772,7 +30772,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (fastened) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Eğitim (Present Perfect - for)",
     "tr": "Halam ve iş arkadaşı on dört yıldır bu doğa müzesinde mineraller koleksiyonunu düzenliyorlar.",
@@ -30821,7 +30821,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи в музеї, що почалася в минулому й триває дотепер ('for fourteen years'), у множині вживається 'have + V3 (organized)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Komşumuz 2012 yılından beri kıyı bahçesinde doğal lavanta balı topluyor.",
@@ -30870,7 +30870,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2012'), в однині вживається 'has + V3 (harvested) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Hannah ve Caleb bu yüksek yaylada yaban çiçeklerinin açma zamanlarını ne zamandır kaydediyorlar?",
@@ -30919,7 +30919,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість спостереження за квітами з підметом у множині, використовується 'How long + have + підмет + V3 (recorded)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last September)",
     "tr": "Geçen eylül ayında İskoçya'daki sakin bir göl kıyısında antik taş kalıntıların fotoğrafını çektik.",
@@ -30968,7 +30968,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last September', завжди вживається Past Simple (V2: photographed)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Sophia ve Arthur su geçirmez harita tüplerini dün sabah nereden satın aldılar?",
@@ -31019,46 +31019,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "A2",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - broken)",
-    "tr": "Okul atletizm takımımız az önce bölge şampiyonasında yeni bir bayrak yarışı rekoru kırdı.",
-    "ua": "На́ша шкільна́ легкоатлети́чна кома́нда що́йно поби́ла нови́й реко́рд естафе́ти на чемпіона́ті.",
-    "uaPron": "NAşa şkilNA lehkoatleTIÇna koMANda ŞÇOYno poBIla noVIY reKORD estaFEtı na çempioNAti",
+    "category": "Düzensiz Fiil V3 - Günlük Teknoloji (Present Perfect - broken)",
+    "tr": "Sophie az önce tabletinin ekranını kırdı.",
+    "ua": "Софі́ що́йно розби́ла екра́н свого́ планше́та.",
+    "uaPron": "soFİ ŞÇOYno rozBIla ekRAN svoHO planŞEta",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Our school track team has just broke a new relay record at the regional meet.",
-        "pron": "aur skuul trek tiim hez cast brouk ı nyuu Rİİley REkırd et dı Rİİcınıl miit",
+        "en": "Sophie has just broke the screen of her tablet.",
+        "pron": "SOUfi hez cast brouk dı skriin ov hör TEblıt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('broke') değil 3. hali ('broken') kullanılmalıdır."
       },
       {
-        "en": "Our school track team broke a new relay record at the regional meet last month.",
-        "pron": "aur skuul trek tiim brouk ı nyuu Rİİley REkırd et dı Rİİcınıl miit lest manθ",
+        "en": "Sophie broke the screen of her tablet last month.",
+        "pron": "SOUfi brouk dı skriin ov hör TEblıt lest manθ",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek rekorun geçen ay kırıldığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek ekranın geçen ay kırıldığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "Our school track team has just broken a new relay record at the regional meet.",
-        "pron": "aur skuul trek tiim hez cast BROUkın ı nyuu Rİİley REkırd et dı Rİİcınıl miit",
+        "en": "Sophie has just broken the screen of her tablet.",
+        "pron": "SOUfi hez cast BROUkın dı skriin ov hör TEblıt",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Our school track team has just broken a new relay record yesterday afternoon.",
-        "pron": "aur skuul trek tiim hez cast BROUkın ı nyuu Rİİley REkırd YEStırdey eftırNUUN",
+        "en": "Sophie has just broken the screen of her tablet yesterday afternoon.",
+        "pron": "SOUfi hez cast BROUkın dı skriin ov hör TEblıt YEStırdey eftırNUUN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday afternoon' (dün öğleden sonra) kesin geçmiş zaman zarfı olduğu için 'has broken' ile kullanılamaz."
       },
       {
-        "en": "Our school track team have just broken a new relay record at the regional meet.",
-        "pron": "aur skuul trek tiim hev cast BROUkın ı nyuu Rİİley REkırd et dı Rİİcınıl miit",
+        "en": "Sophie have just broken the screen of her tablet.",
+        "pron": "SOUfi hev cast BROUkın dı skriin ov hör TEblıt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Our school track team' tekil bir topluluk adı olduğu için Amerikan İngilizcesinde 'have' yerine 'has' yardımcı fiili tercih edilir."
+        "whyNotTR": "'Sophie' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "Düzensiz fiillerde Present Perfect kurulurken tekil öznelerle 'has + just + V3 (break - broke - broken)' kullanılır.",
@@ -31066,7 +31066,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (break - broke - broken)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Cam Sanatı (Present Perfect - ever)",
     "tr": "Owen hiç geleneksel bir köy atölyesinde kendi el yapımı ahşap kasesini oydu mu?",
@@ -31115,7 +31115,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (carved)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - dug)",
     "tr": "Koruma gönüllüleri az önce sahil kumulundaki yaralı deniz kaplumbağası yuvasının etrafındaki kumu kazdılar.",
@@ -31164,7 +31164,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (dig - dug - dug)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Hannah ve kuzeni hiç güneşin batışını izlemek için eski bir yel değirmeninin balkonuna çıktılar mı?",
@@ -31213,7 +31213,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (climbed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Fırıncı az önce taze kızarmış ekşi mayalı ekmek dilimlerinin üzerine biberiyeli zeytinyağı sürdü.",
@@ -31262,7 +31262,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (brushed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Gözlemevi ve Bilim (Present Perfect - already)",
     "tr": "Görevliler gece fırtınasından önce sahil istasyonundaki gelgit ölçüm şamandıralarını çoktan kontrol ettiler.",
@@ -31311,7 +31311,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (inspected)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Seyahat ve Hazırlık (Present Perfect - yet)",
     "tr": "Clara henüz sabahki dağ yürüyüşünden önce su geçirmez harita kılıfını kapatmadı.",
@@ -31360,7 +31360,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (sealed) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Eğitim (Present Perfect - for)",
     "tr": "Halam ve iş arkadaşı yirmi dört yıldır bu tarih müzesinde eski parşömen belgeleri koruyorlar.",
@@ -31409,7 +31409,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи в музеї, що почалася в минулому й триває дотепер ('for twenty-four years'), у множині вживається 'have + V3 (preserved)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Komşumuz 2011 yılından beri vadi bahçesinde organik elma sirkesi üretiyor.",
@@ -31458,7 +31458,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2011'), в однині вживається 'has + V3 (produced) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Julian ve Nora bu kıyı yarımadasında göçmen deniz kırlangıçlarını ne zamandır izliyorlar?",
@@ -31556,7 +31556,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last August', завжди вживається Past Simple (V2: paddled)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Daniel ve Amelia su geçirmez kamp fenerlerini dün sabah nereden satın aldılar?",
@@ -31605,7 +31605,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - chosen)",
     "tr": "Okul müzik kulübümüz az önce bahar konseri için klasik bir yaylı dörtlü eseri seçti.",
@@ -31654,7 +31654,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (choose - chose - chosen)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Cam Sanatı (Present Perfect - ever)",
     "tr": "Arthur hiç geleneksel bir köy atölyesinde kendi el yapımı ahşap flütünü oydu mu?",
@@ -31703,7 +31703,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (carved)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - swept)",
     "tr": "Gönüllüler az önce sabah yağmurundan sonra taş köprünün üzerindeki ıslak yaprakları süpürdüler.",
@@ -31752,7 +31752,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (sweep - swept - swept)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Caleb ve kuzeni hiç güneşin doğuşunu izlemek için eski bir taş köprünün kemerinden nehri izlediler mi?",
@@ -31801,7 +31801,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (watched)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Fırıncı az önce taze kavrulmuş bademli keklerin üzerine sıcak bal şurubu gezdirdi.",
@@ -31850,7 +31850,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (drizzled)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Gözlemevi ve Bilim (Present Perfect - already)",
     "tr": "Görevliler sabah seferinden önce kıyı istasyonundaki sis düdüklerini çoktan test ettiler.",
@@ -31899,7 +31899,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (tested)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Seyahat ve Hazırlık (Present Perfect - yet)",
     "tr": "Maya henüz sabahki vadi yürüyüşünden önce su geçirmez pusula kılıfını kapatmadı.",
@@ -31948,7 +31948,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (fastened) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Eğitim (Present Perfect - for)",
     "tr": "Halam ve iş arkadaşı yirmi beş yıldır bu doğa tarihi müzesinde eski bitki örneklerini koruyorlar.",
@@ -31997,7 +31997,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи в музеї, що почалася в минулому й триває дотепер ('for twenty-five years'), у множині вживається 'have + V3 (preserved)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Komşumuz 2010 yılından beri güneşli tepedeki bahçesinde organik incir reçeli üretiyor.",
@@ -32046,7 +32046,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2010'), в однині вживається 'has + V3 (cooked) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Oliver ve Grace bu dağ gölünde nadir su bitkilerinin büyümesini ne zamandır izliyorlar?",
@@ -32095,7 +32095,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість спостереження за водними рослинами з підметом у множині, використовується 'How long + have + підмет + V3 (monitored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last July)",
     "tr": "Geçen temmuz ayında Norveç kıyısındaki sessiz bir koyda ahşap bir sandalda kürek çektik.",
@@ -32144,7 +32144,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last July', завжди вживається Past Simple (V2: rowed)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Leo ve Hannah su geçirmez kamp matlarını dün sabah nereden satın aldılar?",
@@ -32193,7 +32193,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - drawn)",
     "tr": "Okul mimarlık kulübümüz az önce yeni güneş enerjili sera için ayrıntılı bir kesit planı çizdi.",
@@ -32242,7 +32242,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (draw - drew - drawn)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Cam Sanatı (Present Perfect - ever)",
     "tr": "Mason hiç geleneksel bir köy atölyesinde kendi el yapımı ahşap kaşığı oydu mu?",
@@ -32291,7 +32291,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (carved)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - fed)",
     "tr": "Koruma gönüllüleri az önce kış fırtınasından sonra kıyı barınağındaki kurtarılmış pelikanları beslediler.",
@@ -32340,7 +32340,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (feed - fed - fed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Ulaşım (Present Perfect - ever)",
     "tr": "Nora ve erkek kardeşi hiç dik bir dağın zirvesine dişli dağ treniyle çıktılar mı?",
@@ -32438,7 +32438,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (grated)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Enerji ve Dağ Evi (Present Perfect - already)",
     "tr": "Teknisyenler kış sezonundan önce dağ kulübesinin çatısındaki güneş panellerini çoktan kontrol ettiler.",
@@ -32487,7 +32487,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (checked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Julian henüz sabahki orman yürüyüşünden önce su geçirmez yağmurluk kılıfını sırt çantasına koymadı.",
@@ -32536,7 +32536,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (packed) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Zanaat ve Restorasyon (Present Perfect - for)",
     "tr": "Amcam ve iş ortağı yirmi altı yıldır bu mahalle atölyesinde antika ahşap saatleri onarıyorlar.",
@@ -32585,7 +32585,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для реставраційної роботи, що почалася в минулому й триває дотепер ('for twenty-six years'), у множині вживається 'have + V3 (restored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Komşumuz 2012 yılından beri tepedeki çiftliğinde organik lavanta sabunu üretiyor.",
@@ -32634,7 +32634,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2012'), в однині вживається 'has + V3 (make - made - made) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Maya ve Leo bu kıyı körfezinde deniz samurlarını ne zamandır gözlemliyorlar?",
@@ -32732,7 +32732,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last June', завжди вживається Past Simple (V2: kayaked)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Clara ve Daniel katlanabilir kamp fenerlerini dün sabah nereden satın aldılar?",
@@ -32781,7 +32781,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - taken)",
     "tr": "Okul astronomi kulübümüz az önce ay tutulmasının net fotoğraflarını çekti.",
@@ -32830,7 +32830,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (take - took - taken)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Dokuma (Present Perfect - ever)",
     "tr": "Grace hiç geleneksel bir ahşap tezgahta kendi yün atkısını dokudu mu?",
@@ -32879,7 +32879,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (weave - wove - woven)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - brought)",
     "tr": "Park korucuları az önce dağ sığınağındaki yürüyüşçülere kuru battaniyeler getirdiler.",
@@ -32928,7 +32928,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (bring - brought - brought)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Macera (Present Perfect - ever)",
     "tr": "Oliver ve kuzeni hiç berrak bir buzul nehrinde ahşap bir salla akıntıya karşı kürek çektiler mi?",
@@ -32977,7 +32977,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (ride - rode - ridden)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Fırıncı az önce sıcak çavdarlı sandviç ekmeklerinin üzerine kavrulmuş ay çekirdeği serpti.",
@@ -33075,7 +33075,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (emptied)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Seyahat ve Hazırlık (Present Perfect - yet)",
     "tr": "Ethan henüz sabahki kanyon yürüyüşünden önce su geçirmez ilk yardım çantasını kapatmadı.",
@@ -33124,7 +33124,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (zipped) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Eğitim (Present Perfect - for)",
     "tr": "Halam ve iş arkadaşı on sekiz yıldır bu denizcilik müzesinde tarihi yelken planlarını onarıyorlar.",
@@ -33173,7 +33173,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для роботи в музеї, що почалася в минулому й триває дотепер ('for eighteen years'), у множині вживається 'have + V3 (restored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Komşumuz 2015 yılından beri güneşli tepedeki bahçesinde organik adaçayı yağı damıtıyor.",
@@ -33222,7 +33222,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2015'), в однині вживається 'has + V3 (distilled) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Clara ve Julian bu kıyı adasında deniz kuşlarının yuvalarını ne zamandır haritalıyorlar?",
@@ -33271,7 +33271,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість картографування гнізд з підметом у множині, використовується 'How long + have + підмет + V3 (mapped)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last October)",
     "tr": "Geçen ekim ayında İskoçya'daki sisli bir vadide eski taş kemerli su kemerinin altından yürüdük.",
@@ -33320,7 +33320,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last October', завжди вживається Past Simple (V2: walked)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Leo ve Maya su geçirmez harita defterlerini dün sabah nereden satın aldılar?",
@@ -33369,7 +33369,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - built)",
     "tr": "Okul bilim kulübümüz az önce rüzgar tüneli deneyi için hafif bir ahşap planör kanadı inşa etti.",
@@ -33418,7 +33418,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (build - built - built)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Cam Sanatı (Present Perfect - ever)",
     "tr": "Sophia hiç geleneksel bir köy atölyesinde kendi el yapımı ahşap kasesini tornada şekillendirdi mi?",
@@ -33467,7 +33467,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (shaped)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - kept)",
     "tr": "Gönüllüler az önce gece fırtınası sırasında kıyı istasyonundaki yedek telsizleri açık tuttular.",
@@ -33516,7 +33516,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (keep - kept - kept)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Liam ve kuzeni hiç dolunay gecesinde eski bir taş değirmenin çatısından baykuşları izlediler mi?",
@@ -33565,7 +33565,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (watched)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Fırıncı az önce sıcak elmalı galetlerin üzerine kavrulmuş ceviz ve tarçın serpti.",
@@ -33614,7 +33614,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (sprinkled)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Gözlemevi ve Bilim (Present Perfect - already)",
     "tr": "Görevliler gece fırtınasından önce yüksek geçitteki hava durumu kameralarını çoktan temizlediler.",
@@ -33663,7 +33663,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (cleaned)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Seyahat ve Hazırlık (Present Perfect - yet)",
     "tr": "Arthur henüz sabahki kıyı yürüyüşünden önce su geçirmez el fenerinin pillerini değiştirmedi.",
@@ -33712,7 +33712,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (replaced) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Eğitim (Present Perfect - for)",
     "tr": "Halam ve iş arkadaşı yirmi yedi yıldır bu denizcilik müzesinde eski gemi fenerlerini koruyorlar.",
@@ -33761,7 +33761,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для реставраційної роботи, що почалася в минулому й триває дотепер ('for twenty-seven years'), у множині вживається 'have + V3 (restored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Komşumuz 2016 yılından beri vadi bahçesinde organik böğürtlen şurubu hazırlıyor.",
@@ -33810,7 +33810,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2016'), в однині вживається 'has + V3 (make - made - made) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Hannah ve Owen bu yüksek vadide yaban arılarının hareketlerini ne zamandır izliyorlar?",
@@ -33859,7 +33859,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість спостереження за дикими бджолами з підметом у множині, використовується 'How long + have + підмет + V3 (monitored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last September)",
     "tr": "Geçen eylül ayında İskoçya'daki sisli bir koyda eski taş iskelenin yanında balık tuttuk.",
@@ -33908,7 +33908,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last September', завжди вживається Past Simple (V2: fished)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Maya ve Daniel su geçirmez kamp yastıklarını dün sabah nereden satın aldılar?",
@@ -33957,7 +33957,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - written)",
     "tr": "Okul tarih kulübümüz az önce eski taş köprünün restorasyonu hakkında kısa bir rapor yazdı.",
@@ -34006,7 +34006,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (write - wrote - written)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Cam Sanatı (Present Perfect - ever)",
     "tr": "Clara hiç geleneksel bir köy atölyesinde kendi el yapımı ahşap kutusunu oydu mu?",
@@ -34055,7 +34055,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (carved)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - swept)",
     "tr": "Gönüllüler az önce sabah fırtınasından sonra taş yürüyüş yolundaki ıslak çam iğnelerini süpürdüler.",
@@ -34104,7 +34104,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (sweep - swept - swept)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Daniel ve kuzeni hiç donmuş bir fiyordun kıyısında ahşap bir kızakla yolculuk yaptılar mı?",
@@ -34153,7 +34153,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (ride - rode - ridden)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Fırıncı az önce taze üzümlü çöreklerin üzerine hafif tarçınlı şeker serpti.",
@@ -34202,7 +34202,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (sprinkled)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Ulaşım ve Liman (Present Perfect - already)",
     "tr": "Görevliler sabah seferinden önce kıyı feribotunun cankurtaran botlarını çoktan kontrol ettiler.",
@@ -34251,7 +34251,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (inspected)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Yolculuk Hazırlığı (Present Perfect - yet)",
     "tr": "Nora henüz sabahki kumsal yürüyüşünden önce su geçirmez dürbün kayışını bağlamadı.",
@@ -34300,7 +34300,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (attached) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Eğitim (Present Perfect - for)",
     "tr": "Halam ve iş arkadaşı yirmi sekiz yıldır bu denizcilik müzesinde tarihi deniz haritalarını onarıyorlar.",
@@ -34349,7 +34349,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для реставраційної роботи, що почалася в минулому й триває дотепер ('for twenty-eight years'), у множині вживається 'have + V3 (restored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Komşumuz 2017 yılından beri tepe bahçesinde organik kuşburnu marmelatı üretiyor.",
@@ -34398,7 +34398,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2017'), в однині вживається 'has + V3 (cooked) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Liam ve Sophia bu kıyı fiyordunda göçmen balinaların rotalarını ne zamandır izliyorlar?",
@@ -34447,7 +34447,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість спостереження за китами з підметом у множині, використовується 'How long + have + підмет + V3 (tracked)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last April)",
     "tr": "Geçen nisan ayında Galler'deki yeşil bir vadide eski taş köprünün yanındaki patikada bisiklet sürdük.",
@@ -34496,7 +34496,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last April', завжди вживається Past Simple (V2: ride - rode - ridden)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Grace ve Owen su geçirmez uyku tulumu kılıflarını dün sabah nereden satın aldılar?",
@@ -34545,7 +34545,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - chosen)",
     "tr": "Okul fotoğrafçılık kulübümüz az önce sonbahar sergisi için en iyi doğa karelerini seçti.",
@@ -34594,7 +34594,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (choose - chose - chosen)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Cam Sanatı (Present Perfect - ever)",
     "tr": "Hannah hiç geleneksel bir köy atölyesinde kendi el yapımı mumluk fenerini tasarladı mı?",
@@ -34643,7 +34643,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (crafted)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - brought)",
     "tr": "Gönüllüler az önce sabah fırtınasından sonra dağ kulübesindeki yürüyüşçülere sıcak çay termosları getirdiler.",
@@ -34692,7 +34692,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом у множині вживається 'have + just + V3 (bring - brought - brought)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Doğa ve Keşif (Present Perfect - ever)",
     "tr": "Clara ve kuzeni hiç güneşin batışını izlemek için eski bir deniz fenerinin taş merdivenlerinden zirveye çıktılar mı?",
@@ -34741,7 +34741,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом у множині без точного часу, використовується 'Have + підмет + ever + V3 (climbed)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Kafe ve Pastane (Present Perfect - just)",
     "tr": "Fırıncı az önce sıcak tarçınlı elma galetlerinin üzerine kavrulmuş fındık parçaları serpti.",
@@ -34790,7 +34790,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має результат тепер, в однині вживається 'has + just + V3 (sprinkled)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Çoktan Tamamlanan Eylem - Gözlemevi ve Bilim (Present Perfect - already)",
     "tr": "Görevliler gece fırtınasından önce dağ sırtındaki güneş enerjili hava istasyonlarını çoktan sabitlediler.",
@@ -34839,7 +34839,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (secured)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Henüz Tamamlanmamış Eylem - Seyahat ve Hazırlık (Present Perfect - yet)",
     "tr": "Oliver henüz sabahki vadi yürüyüşünden önce su geçirmez yürüyüş haritasını katlamadı.",
@@ -34888,7 +34888,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для дій, які ще не відбулися дотепер, з підметом в однині вживається 'hasn't + V3 (folded) + yet'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Bildirme - Müze ve Eğitim (Present Perfect - for)",
     "tr": "Halam ve iş arkadaşı otuz yıldır bu denizcilik müzesinde tarihi ahşap dümenleri koruyorlar.",
@@ -34937,7 +34937,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для реставраційної роботи, що почалася в минулому й триває дотепер ('for thirty years'), у множині вживається 'have + V3 (restored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Başlangıç Yılı Bildirme - Tarım ve Zanaat (Present Perfect - since)",
     "tr": "Komşumuz 2018 yılından beri güneşli tepedeki bahçesinde organik kızılcık şurubu üretiyor.",
@@ -34986,7 +34986,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Коли вказується рік початку тривалої дії ('since 2018'), в однині вживається 'has + V3 (make - made - made) + since'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "DURATION",
     "category": "Süreç Wh- Sorusu - Gönüllü Bilim Çalışması (Present Perfect - How long)",
     "tr": "Amelia ve Caleb bu kıyı lagününde göçmen kıyı kuşlarını ne zamandır izliyorlar?",
@@ -35035,7 +35035,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість спостереження за птахами з підметом у множині, використовується 'How long + have + підмет + V3 (monitored)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zamanı Belli Geçmiş Eylem - Doğa Gezisi (Past Simple - last May)",
     "tr": "Geçen mayıs ayında İrlanda'nın batı kıyısındaki yeşil tepelerde eski taş kaleyi gezdik.",
@@ -35084,7 +35084,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "З точними вказівниками минулого часу, такими як 'last May', завжди вживається Past Simple (V2: explored)."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Zaman Sorusu - Kamp ve Ekipman (Past Simple - Where did...?)",
     "tr": "Ethan ve Nora su geçirmez harita çantalarını dün sabah nereden satın aldılar?",
@@ -35133,7 +35133,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для запитань із 'Where' про місце завершеної покупки в минулому вживається 'Where + did + підмет + початкове дієслово (buy)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Okul ve Başarı (Present Perfect - won)",
     "tr": "Okul robotik takımımız az önce ulusal yarışmada en iyi yenilikçi tasarım ödülünü kazandı.",
@@ -35182,7 +35182,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "При утворенні Present Perfect для неправильних дієслів із підметом в однині вживається 'has + just + V3 (win - won - won)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Yerel Zanaat ve Dokuma (Present Perfect - ever)",
     "tr": "Maya hiç geleneksel bir köy atölyesinde kendi el yapımı keten çantasını dikti mi?",
@@ -35231,7 +35231,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (sew - sewed - sewn)'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "CONTRAST",
     "category": "Düzensiz Fiil V3 - Doğa ve Kurtarma (Present Perfect - brought)",
     "tr": "Gönüllüler az önce sabah fırtınasından sonra kıyı istasyonundaki kurtarılmış deniz kuşlarına taze balık getirdiler.",
@@ -35674,51 +35674,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Kültür (Past Simple - in 2018)",
-    "tr": "Arkeologlar batık ticaret gemisinin ambarındaki sağlam amforaları 2018 yılında gün yüzüne çıkardılar.",
-    "ua": "Архео́логи підня́ли вцілі́лі а́мфори з трю́му зато́нулого торго́вого су́дна у 2018 ро́ці.",
-    "uaPron": "arheOlohı pidNYAlı vtsiLİli AMforı z TRYUmu zaTOnuloho torHOvoho SUDna u 2018 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - İş ve Günlük Hayat (Past Simple - in 2018)",
+    "tr": "Ağabeyim şehir merkezindeki ilk küçük fırınını 2018 yılında açtı.",
+    "ua": "Мій ста́рший брат відкри́в свою́ пе́ршу неве́личку пека́рню в це́нтрі мі́ста у 2018 ро́ці.",
+    "uaPron": "miy STARşıy brat vidKRIV svoYU PERşu neVElıçku peKARnyu v TSENtri MİSta u 2018 ROtsi",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Archaeologists have recovered intact amphorae from the sunken merchant ship in 2018.",
-        "pron": "aarkiALıcists hev riKAvırd inTEKT EMfırii fram dı SANGkın MÖRçınt şip in TVENti eyTİİN",
+        "en": "My older brother has opened his first small bakery in the city center in 2018.",
+        "pron": "may OULdır BRAdır hez OUpınd hiz först smool BEYkıri in dı Sİti SENtır in TVENti eyTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Zaman zarfı çakışması: 'in 2018' (2018 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have recovered') ile kullanılamaz."
+        "whyNotTR": "Zaman zarfı çakışması: 'in 2018' (2018 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('has opened') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists recovered intact amphorae from the sunken merchant ship in 2018.",
-        "pron": "aarkiALıcists riKAvırd inTEKT EMfırii fram dı SANGkın MÖRçınt şip in TVENti eyTİİN",
+        "en": "My older brother opened his first small bakery in the city center in 2018.",
+        "pron": "may OULdır BRAdır OUpınd hiz först smool BEYkıri in dı Sİti SENtır in TVENti eyTİİN",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists have recovered dozens of intact amphorae from Mediterranean wrecks.",
-        "pron": "aarkiALıcists hev riKAvırd DAzınz ov inTEKT EMfırii fram medıtıREYniın reks",
+        "en": "My older brother has opened two small bakeries in the city center over the years.",
+        "pron": "may OULdır BRAdır hez OUpınd tuu smool BEYkıriiz in dı Sİti SENtır OUvır dı yiırz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz batıklarından çıkarılan amforaları genel bir başarı olarak sunan Present Perfect cümlesidir; '2018 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden yıllar içinde açılan iki fırını genel bir başarı olarak sunan Present Perfect cümlesidir; '2018 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did recovered intact amphorae from the sunken merchant ship in 2018.",
-        "pron": "aarkiALıcists did riKAvırd inTEKT EMfırii fram dı SANGkın MÖRçınt şip in TVENti eyTİİN",
+        "en": "My older brother did opened his first small bakery in the city center in 2018.",
+        "pron": "may OULdır BRAdır did OUpınd hiz först smool BEYkıri in dı Sİti SENtır in TVENti eyTİİN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('recovered') kullanılır."
+        "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('opened') kullanılır."
       },
       {
-        "en": "Archaeologists recover intact amphorae from the sunken merchant ship in 2018.",
-        "pron": "aarkiALıcists riKAvır inTEKT EMfırii fram dı SANGkın MÖRçınt şip in TVENti eyTİİN",
+        "en": "My older brother opens his first small bakery in the city center in 2018.",
+        "pron": "may OULdır BRAdır OUpınz hiz först smool BEYkıri in dı Sİti SENtır in TVENti eyTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'in 2018' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('recover') değil Past Simple ('recovered') kullanılmalıdır."
+        "whyNotTR": "'in 2018' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('opens') değil Past Simple ('opened') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2018') gerçekleşip tamamlanmış tarihsel veya bilimsel keşifler daima Past Simple (V2: recovered) ile ifade edilir.",
-    "expEN": "Completed past discoveries tied to a specific year ('in 2018') always require the Past Simple (V2: recovered).",
-    "expUA": "Завершені відкриття в минулому, прив'язані до конкретного року ('in 2018'), завжди потребують Past Simple (V2: recovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2018') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: opened) ile ifade edilir.",
+    "expEN": "Completed past events tied to a specific year ('in 2018') always require the Past Simple (V2: opened).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2018'), завжди потребують Past Simple (V2: opened)."
   },
   {
     "level": "B1",
@@ -35821,46 +35821,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Kültür ve Koruma (Present Perfect - withdrawn)",
-    "tr": "Ulusal müze az önce hassas restorasyon çalışmaları nedeniyle ortaçağ el yazmalarını sergiden geri çekti.",
-    "ua": "Націона́льний музе́й що́йно зняв з експози́ції середньові́чні руко́писи че́рез деліка́тну реставра́цію.",
-    "uaPron": "natsioNALnıy muZEY ŞÇOYno znyav z ekspoZItsiyi serednyoVİÇni ruKOpısı ÇErez deliKATnu restavRAtsiyu",
+    "category": "Düzensiz Fiil V3 - Günlük Hayat ve Bankacılık (Present Perfect - withdrawn)",
+    "tr": "Arkadaşım az önce köşedeki bankamatikten biraz nakit para çekti.",
+    "ua": "Мій друг що́йно зняв тро́хи готі́вки в банкома́ті на розі́.",
+    "uaPron": "miy druh ŞÇOYno znyav TROhı hoTİVkı v bankoMAti na roZİ",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The national museum has just withdrew the medieval manuscripts from display.",
-        "pron": "dı NEşınıl myuuZİİım hez cast vidDRUU dı medıİİvıl MENyuskripts fram diSPLEY",
+        "en": "My friend has just withdrew some cash from the corner ATM.",
+        "pron": "may frend hez cast vidDRUU sam keş fram dı KORnır ey-tii-em",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('withdrew') değil 3. hali ('withdrawn') kullanılmalıdır."
       },
       {
-        "en": "The national museum withdrew the medieval manuscripts from display last Monday.",
-        "pron": "dı NEşınıl myuuZİİım vidDRUU dı medıİİvıl MENyuskripts fram diSPLEY lest MANdey",
+        "en": "My friend withdrew some cash from the corner ATM last Monday.",
+        "pron": "may frend vidDRUU sam keş fram dı KORnır ey-tii-em lest MANdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek el yazmalarının geçen pazartesi sergiden çekildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek paranın geçen pazartesi çekildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The national museum has just withdrawn the manuscripts yesterday morning.",
-        "pron": "dı NEşınıl myuuZİİım hez cast vidDROON dı MENyuskripts YEStırdey MOORning",
+        "en": "My friend has just withdrawn some cash from the ATM yesterday morning.",
+        "pron": "may frend hez cast vidDROON sam keş fram dı ey-tii-em YEStırdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has withdrawn' ile kullanılamaz."
       },
       {
-        "en": "The national museum has just withdrawn the medieval manuscripts from display.",
-        "pron": "dı NEşınıl myuuZİİım hez cast vidDROON dı medıİİvıl MENyuskripts fram diSPLEY",
+        "en": "My friend has just withdrawn some cash from the corner ATM.",
+        "pron": "may frend hez cast vidDROON sam keş fram dı KORnır ey-tii-em",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The national museum have just withdrawn the medieval manuscripts from display.",
-        "pron": "dı NEşınıl myuuZİİım hev cast vidDROON dı medıİİvıl MENyuskripts fram diSPLEY",
+        "en": "My friend have just withdrawn some cash from the corner ATM.",
+        "pron": "may frend hev cast vidDROON sam keş fram dı KORnır ey-tii-em",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The national museum' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My friend' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (withdraw - withdrew - withdrawn)' kullanılır.",
@@ -36227,29 +36227,29 @@ const PPPS_QUESTION_BANK = [
         "whyNotTR": ""
       },
       {
-        "en": "Our independent press translated six classic science histories so far this year.",
-        "pron": "aur indıPENdınt pres trenZLEYtıd siks KLEsık SAYıns HİStəriz sou faar dis yiır",
+        "en": "Our independent press translated six classic science histories into three languages so far this year.",
+        "pron": "aur indıPENdınt pres trenZLEYtıd siks KLEsık SAYıns HİStəriz İNtu θrii LENgvıcız sou faar dis yiır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('translated') değil Present Perfect ('has translated') gerektirir."
       },
       {
-        "en": "Our independent press translated six classic science histories last year.",
-        "pron": "aur indıPENdınt pres trenZLEYtıd siks KLEsık SAYıns HİStəriz lest yiır",
+        "en": "Our independent press translated six classic science histories into three different languages last year.",
+        "pron": "aur indıPENdınt pres trenZLEYtıd siks KLEsık SAYıns HİStəriz İNtu θrii Dİfrınt LENgvıcız lest yiır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek çevirilerin geçen yıl (tamamlanmış bir yılda) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
       },
       {
-        "en": "Our independent press translates six classic science histories so far this year.",
-        "pron": "aur indıPENdınt pres trenZLEYTS siks KLEsık SAYıns HİStəriz sou faar dis yiır",
+        "en": "Our independent press translates six classic science histories into three languages so far this year.",
+        "pron": "aur indıPENdınt pres trenZLEYTS siks KLEsık SAYıns HİStəriz İNtu θrii LENgvıcız sou faar dis yiır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('translates') kullanılmaz."
       },
       {
-        "en": "Our independent press have translated six classic science histories so far this year.",
-        "pron": "aur indıPENdınt pres hev trenZLEYtıd siks KLEsık SAYıns HİStəriz sou faar dis yiır",
+        "en": "Our independent press have translated six classic science histories into three languages so far this year.",
+        "pron": "aur indıPENdınt pres hev trenZLEYtıd siks KLEsık SAYıns HİStəriz İNtu θrii LENgvıcız sou faar dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'Our independent press' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
@@ -36358,7 +36358,7 @@ const PPPS_QUESTION_BANK = [
     "expUA": "Для опису перетворень, що відбулися в межах незавершеного періоду ('this year'), вживається 'has + V3 (undergo - underwent - undergone)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
     "category": "Deneyim Sorusu - Keşif ve Ulaşım (Present Perfect - ever)",
     "tr": "Kaptan Lindqvist hiç tipili bir kutup gecesinde paletli bir kar aracını buzul sırtından geçirdi mi?",
@@ -37095,100 +37095,100 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Az Önce Tamamlanan Sonuç - Yenilenebilir Enerji (Present Perfect - just)",
-    "tr": "Kontrol merkezi az önce açık denizdeki rüzgar türbinlerini kıyı elektrik şebekesine bağladı.",
-    "ua": "Диспе́тчерський центр що́йно підключи́в морські́ вітрові́ турбі́ни до берегово́ї електромере́жі.",
-    "uaPron": "dısPETçerskıy tsentr ŞÇOYno pidklyuÇIV morSKİ vitroVİ turBInı do berehoVOyi elektromeREji",
+    "category": "Az Önce Tamamlanan Sonuç - Ev ve Günlük Teknoloji (Present Perfect - just)",
+    "tr": "Kardeşim az önce yeni akıllı televizyonu evin Wi-Fi ağına bağladı.",
+    "ua": "Мій брат що́йно підключи́в нови́й сма́рт-телеві́зор до дома́шнього Wi-Fi.",
+    "uaPron": "miy brat ŞÇOYno pidklyuÇIV noVIY smart teleVİzor do doMAŞnyoho vay-fay",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The control center has just connect the offshore wind turbines to the coastal grid.",
-        "pron": "dı kınTROUL SENtır hez cast kıNEKT di oofŞOOR vind TÖRbaynz tu dı KOUS-tıl grid",
+        "en": "My brother has just connect the new smart TV to the home Wi-Fi.",
+        "pron": "may BRAdır hez cast kıNEKT dı nyuu smart tii-vii tu dı houm vay-fay",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra fiilin yalın hali ('connect') değil 3. hali ('connected') kullanılmalıdır."
       },
       {
-        "en": "The control center connected the offshore wind turbines to the grid ten minutes ago.",
-        "pron": "dı kınTROUL SENtır kıNEKtıd di oofŞOOR vind TÖRbaynz tu dı grid ten Mİnıts ıGOU",
+        "en": "My brother connected the new smart TV to the Wi-Fi ten minutes ago.",
+        "pron": "may BRAdır kıNEKtıd dı nyuu smart tii-vii tu dı vay-fay ten Mİnıts ıGOU",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek bağlantının on dakika önce kurulduğunu bildiren Past Simple cümlesidir; 'az önce' vurgusunu taşımaz."
       },
       {
-        "en": "The control center has just connected the wind turbines yesterday afternoon.",
-        "pron": "dı kınTROUL SENtır hez cast kıNEKtıd dı vind TÖRbaynz YEStırdey eftırNUUN",
+        "en": "My brother has just connected the new smart TV yesterday afternoon.",
+        "pron": "may BRAdır hez cast kıNEKtıd dı nyuu smart tii-vii YEStırdey eftırNUUN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday afternoon' (dün öğleden sonra) kesin geçmiş zaman zarfı olduğu için 'has + just + V3' ile kullanılamaz."
       },
       {
-        "en": "The control center has just connected the offshore wind turbines to the coastal grid.",
-        "pron": "dı kınTROUL SENtır hez cast kıNEKtıd di oofŞOOR vind TÖRbaynz tu dı KOUS-tıl grid",
+        "en": "My brother has just connected the new smart TV to the home Wi-Fi.",
+        "pron": "may BRAdır hez cast kıNEKtıd dı nyuu smart tii-vii tu dı houm vay-fay",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The control center have just connected the offshore wind turbines to the coastal grid.",
-        "pron": "dı kınTROUL SENtır hev cast kıNEKtıd di oofŞOOR vind TÖRbaynz tu dı KOUS-tıl grid",
+        "en": "My brother have just connected the new smart TV to the home Wi-Fi.",
+        "pron": "may BRAdır hev cast kıNEKtıd dı nyuu smart tii-vii tu dı houm vay-fay",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The control center' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My brother' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Eylemin az önce tamamlandığını ve sistemin şu an enerji ürettiğini göstermek için tekil öznelerle 'has + just + V3 (connected)' kullanılır.",
-    "expEN": "Use 'has + just + V3 (connected)' with singular subjects to emphasize a recent technical connection whose result is active now.",
+    "expTR": "Eylemin az önce tamamlandığını ve sonucunun şu an geçerli olduğunu göstermek için tekil öznelerle 'has + just + V3 (connected)' kullanılır.",
+    "expEN": "Use 'has + just + V3 (connected)' with singular subjects to emphasize a recent action whose result is active now.",
     "expUA": "Щоб підкреслити дію, що завершилася щойно і має актуальний результат, в однині вживається 'has + just + V3 (connected)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
-    "category": "Çoktan Tamamlanan Eylem - Tarım ve Gıda Güvenliği (Present Perfect - already)",
-    "tr": "Tarım uzmanları bahar ekimi başlamadan önce yerel tahıl tohumlarını iklim kontrollü mahzenlerde çoktan depoladı.",
-    "ua": "Агроно́ми вже закла́ли на зберіга́ння місце́ве насі́ння зернови́х у клімати́чних схо́вищах пе́ред весня́ною сівбо́ю.",
-    "uaPron": "ahroNOmı vje zakLAlı na zberiHANnya misTSEve naSİNnya zernoVIH u klimaTIÇnıh SHOvışçah PEred vesNYAnoyu sivBOyu",
+    "category": "Çoktan Tamamlanan Eylem - Ev ve Günlük Hayat (Present Perfect - already)",
+    "tr": "Annem ve babam kışlık montları koridordaki dolaba çoktan kaldırdılar.",
+    "ua": "Мої́ батьки́ вже скла́ли зимо́ві па́льта в ша́фу в коридо́рі.",
+    "uaPron": "moYİ batKI vje SKLAlı zıMOvi PALta v ŞAfu v korıDOri",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Agronomists have already stored the heirloom grain seeds in climate-controlled vaults.",
-        "pron": "ıGRAnımists hev oolREdi stoord di EİRluum greyn siidz in KLAYmıt-kınTROULD voolts",
+        "en": "My parents have already stored the winter coats in the hallway closet.",
+        "pron": "may PErınts hev oolREdi stoord dı VİNtır kouts in dı HOOLvey KLAzıt",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Agronomists already store the heirloom grain seeds in climate-controlled vaults.",
-        "pron": "ıGRAnımists oolREdi stoor di EİRluum greyn siidz in KLAYmıt-kınTROULD voolts",
+        "en": "My parents already store the winter coats in the hallway closet.",
+        "pron": "may PErınts oolREdi stoor dı VİNtır kouts in dı HOOLvey KLAzıt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Tamamlanmış bir depolama sonucunu anlatmak için Geniş Zaman ('store') değil Present Perfect ('have already stored') kullanılmalıdır."
+        "whyNotTR": "Tamamlanmış bir eylem sonucunu anlatmak için Geniş Zaman ('store') değil Present Perfect ('have already stored') kullanılmalıdır."
       },
       {
-        "en": "Agronomists stored the heirloom grain seeds in the vaults last November.",
-        "pron": "ıGRAnımists stoord di EİRluum greyn siidz in dı voolts lest nouVEMbır",
+        "en": "My parents stored the winter coats in the hallway closet last November.",
+        "pron": "may PErınts stoord dı VİNtır kouts in dı HOOLvey KLAzıt lest nouVEMbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek tohumların geçen kasımda depolandığını bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek montların geçen kasımda dolaba kaldırıldığını bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "Agronomists have stored the heirloom grain seeds in climate-controlled vaults yet.",
-        "pron": "ıGRAnımists hev stoord di EİRluum greyn siidz in KLAYmıt-kınTROULD voolts yet",
+        "en": "My parents have stored the winter coats in the hallway closet yet.",
+        "pron": "may PErınts hev stoord dı VİNtır kouts in dı HOOLvey KLAzıt yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "Agronomists has already stored the heirloom grain seeds in climate-controlled vaults.",
-        "pron": "ıGRAnımists hez oolREdi stoord di EİRluum greyn siidz in KLAYmıt-kınTROULD voolts",
+        "en": "My parents has already stored the winter coats in the hallway closet.",
+        "pron": "may PErınts hez oolREdi stoord dı VİNtır kouts in dı HOOLvey KLAzıt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Agronomists' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My parents' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Olumlu cümlelerde koruma sürecinin beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (stored)' kullanılır.",
-    "expEN": "In positive sentences with plural subjects, use 'have already + V3 (stored)' to show preservation work is already completed.",
-    "expUA": "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (stored)'."
+    "expTR": "Olumlu cümlelerde eylemin beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (stored)' kullanılır.",
+    "expEN": "In positive sentences with plural subjects, use 'have already + V3 (stored)' to show an action is already completed.",
+    "expUA": "У стверджувальних реченнях з підметом у множині для завершеної дії вживається 'have already + V3 (stored)'."
   },
   {
     "level": "B1",
@@ -37634,51 +37634,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Deneyim Sorusu - Arkeoloji ve Keşif (Present Perfect - ever)",
-    "tr": "Dr. Halstead ve saha ekibi hiç yoğun bir yağmur ormanının altındaki gömülü bir taş tapınağı kazdılar mı?",
-    "ua": "До́ктор Га́лстед та її́ польова́ гру́па коли́-не́будь розко́пували заси́паний ка́м'яний храм у густо́му тропі́чному лі́сі?",
-    "uaPron": "DOKtor HALsted ta yiYİ polyoVA HRUpa koLI NEbud rozKOpuvalı zaSIpanıy KAMyanıy hram u husTOmu troPİÇnomu Lİsi",
+    "category": "Deneyim Sorusu - Günlük Hayat ve İş Birliği (Present Perfect - ever)",
+    "tr": "Hannah ve arkadaşları hiç göl kenarındaki eski bir kulübeyi yenilediler mi?",
+    "ua": "Га́нна та її́ дру́зі коли́-не́будь ремонтува́ли стару́ хати́ну бі́ля о́зера?",
+    "uaPron": "HANna ta yiYİ DRUzi koLI NEbud remontuVAlı staRU haTInu Bİlya Ozera",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Did Dr. Halstead and her field crew ever excavated a buried temple in a rainforest?",
-        "pron": "did DOKtır HELsted end hör fiild kruu Evır EKskıveytıd ı BErid TEMpıl in ı REYNforıst",
+        "en": "Did Hannah and her friends ever renovated an old cabin by the lake?",
+        "pron": "did HEnı end hör frendz Evır REnıveytıd en ould KEbin bay dı leyk",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen hayat deneyimleri 'Have + özne + ever + V3' ile sorulur."
       },
       {
-        "en": "Dr. Halstead and her field crew excavated a buried temple in Belize last April.",
-        "pron": "DOKtır HELsted end hör fiild kruu EKskıveytıd ı BErid TEMpıl in bıLİİZ lest EYprıl",
+        "en": "Hannah and her friends renovated an old cabin by the lake last April.",
+        "pron": "HEnı end hör frendz REnıveytıd en ould KEbin bay dı leyk lest EYprıl",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen nisanda Belize'de gerçekleşmiş bitmiş bir kazıyı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen nisanda göl kenarında gerçekleşmiş bitmiş bir yenilemeyi bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
       },
       {
-        "en": "Have Dr. Halstead and her field crew ever excavated a buried temple in a rainforest?",
-        "pron": "hev DOKtır HELsted end hör fiild kruu Evır EKskıveytıd ı BErid TEMpıl in ı REYNforıst",
+        "en": "Have Hannah and her friends ever renovated an old cabin by the lake?",
+        "pron": "hev HEnı end hör frendz Evır REnıveytıd en ould KEbin bay dı leyk",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Has Dr. Halstead and her field crew ever excavated a buried temple in a rainforest?",
-        "pron": "hez DOKtır HELsted end hör fiild kruu Evır EKskıveytıd ı BErid TEMpıl in ı REYNforıst",
+        "en": "Has Hannah and her friends ever renovated an old cabin by the lake?",
+        "pron": "hez HEnı end hör frendz Evır REnıveytıd en ould KEbin bay dı leyk",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Dr. Halstead and her field crew' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Hannah and her friends' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Have Dr. Halstead and her field crew never excavated a buried temple in a rainforest?",
-        "pron": "hev DOKtır HELsted end hör fiild kruu NEvır EKskıveytıd ı BErid TEMpıl in ı REYNforıst",
+        "en": "Have Hannah and her friends never renovated an old cabin by the lake?",
+        "pron": "hev HEnı end hör frendz NEvır REnıveytıd en ould KEbin bay dı leyk",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
       }
     ],
-    "expTR": "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (excavated)' kalıbı kullanılır.",
-    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (excavated)' to ask about field experiences without a specific past time.",
-    "expUA": "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (excavated)'."
+    "expTR": "B1 düzeyinde deneyimleri sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (renovated)' kalıbı kullanılır.",
+    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (renovated)' to ask about life experiences without a specific past time.",
+    "expUA": "На рівні B1 для запитань про життєвий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (renovated)'."
   },
   {
     "level": "B1",
@@ -37781,51 +37781,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Arşivcilik ve Kültür (Present Perfect - yet)",
-    "tr": "Müze arşivi henüz on dokuzuncu yüzyıldan kalma nadir denizcilik seyir defterlerini dijital ortama aktarmadı.",
-    "ua": "Музе́йний архі́в ще не оцифрува́в рі́дкісні судно́ві журнали́ дев'ятна́дцятого столі́ття.",
-    "uaPron": "muZEYnıy arHİV şçe ne otsıfruVAV RİDkisni sudnoVİ jurNAlı devyatNADtsyatoho stoLİTtya",
+    "category": "Henüz Tamamlanmamış Eylem - Aile ve Günlük Hayat (Present Perfect - yet)",
+    "tr": "Kız kardeşim henüz büyükannemizin eski aile fotoğraf albümlerini taramadı.",
+    "ua": "Моя́ сестра́ ще не відсканува́ла старі́ сіме́йні фотоальбо́ми на́шої бабу́сі.",
+    "uaPron": "moYA sesTRA şçe ne vidskanuVAla staRİ siMEYni fotoalBOmı NAşoyi baBUsi",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The museum archive didn't digitized the rare nineteenth-century maritime logbooks yet.",
-        "pron": "dı myuuZİİım AARkayv Dİdınt Dİcıtayzd dı reır naynTİİNΘ-SENçəri MErıtaym LOGbuks yet",
+        "en": "My sister didn't scanned our grandmother's old family photo albums yet.",
+        "pron": "may SİStır Dİdınt skend aur GRENDmadırz ould FEmıli FOUtou ELbımz yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "The museum archive hasn't digitized the rare nineteenth-century maritime logbooks yet.",
-        "pron": "dı myuuZİİım AARkayv HEzınt Dİcıtayzd dı reır naynTİİNΘ-SENçəri MErıtaym LOGbuks yet",
+        "en": "My sister hasn't scanned our grandmother's old family photo albums yet.",
+        "pron": "may SİStır HEzınt skend aur GRENDmadırz ould FEmıli FOUtou ELbımz yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The museum archive digitized the rare maritime logbooks last Wednesday.",
-        "pron": "dı myuuZİİım AARkayv Dİcıtayzd dı reır MErıtaym LOGbuks lest VENZdey",
+        "en": "My sister scanned the old family photo albums last Wednesday.",
+        "pron": "may SİStır skend di ould FEmıli FOUtou ELbımz lest VENZdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek seyir defterlerinin geçen çarşamba dijitalleştirildiğini bildiren olumlu bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek albümlerin geçen çarşamba tarandığını bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "The museum archive hasn't already digitized the rare maritime logbooks yet.",
-        "pron": "dı myuuZİİım AARkayv HEzınt oolREdi Dİcıtayzd dı reır MErıtaym LOGbuks yet",
+        "en": "My sister hasn't already scanned our grandmother's old family photo albums yet.",
+        "pron": "may SİStır HEzınt oolREdi skend aur GRENDmadırz ould FEmıli FOUtou ELbımz yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "The museum archive haven't digitized the rare nineteenth-century maritime logbooks yet.",
-        "pron": "dı myuuZİİım AARkayv HEvınt Dİcıtayzd dı reır naynTİİNΘ-SENçəri MErıtaym LOGbuks yet",
+        "en": "My sister haven't scanned our grandmother's old family photo albums yet.",
+        "pron": "may SİStır HEvınt skend aur GRENDmadırz ould FEmıli FOUtou ELbımz yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The museum archive' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'My sister' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       }
     ],
-    "expTR": "Beklenen bir arşivleme işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (digitized) + yet' kalıbı kullanılır.",
-    "expEN": "Use 'hasn't + V3 (digitized) + yet' with singular subjects to state that an expected archiving task is not finished yet.",
-    "expUA": "Щоб повідомити, що очікувану архівну роботу ще не завершено, в однині вживається 'hasn't + V3 (digitized) + yet'."
+    "expTR": "Beklenen bir işlemin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (scanned) + yet' kalıbı kullanılır.",
+    "expEN": "Use 'hasn't + V3 (scanned) + yet' with singular subjects to state that an expected task is not finished yet.",
+    "expUA": "Щоб повідомити, що очікувану справу ще не завершено, в однині вживається 'hasn't + V3 (scanned) + yet'."
   },
   {
     "level": "B1",
@@ -38565,100 +38565,100 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Ulaşım ve Teknoloji (so far this year vs last year)",
-    "tr": "Denizcilik tersanemiz bu yıl şimdiye kadar kıyı feribotları için beş hibrit tahrik sistemi üretti.",
-    "ua": "На́ша суднобуді́вна верф цьо́го ро́ку наразі вигото́вила п'ять гібри́дних силови́х устано́вок для поро́мів.",
-    "uaPron": "NAşa sudnobuDİVna verf TSYOho ROku naRAzi vıhoTOvıla pyat hıbRIDnıh sıloVIH ustaNOvok dlya poROmiv",
+    "category": "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - El Sanatları ve Günlük Hayat (so far this year vs last year)",
+    "tr": "Küçük atölyemiz bu yıl şimdiye kadar mahalledeki aileler için beş el yapımı ahşap masa üretti.",
+    "ua": "На́ша неве́личка майсте́рня цьо́го ро́ку нара́зі зроби́ла п'ять дерев'я́них столі́в ручно́ї робо́ти для місце́вих ро́дин.",
+    "uaPron": "NAşa neVElıçka maySTERnya TSYOho ROku naRAzi zroBIla pyat derevYAnıh stoLİV ruçNOyi roBOtı dlya misTSEvıh roDIN",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Our shipyard has produced five hybrid propulsion systems for coastal ferries so far this year.",
-        "pron": "aur ŞİPyaard hez prıDYUUST fayv HAYbrıd prıPALşın SİStımz for KOUS-tıl FEriz sou faar dis yiır",
+        "en": "Our little workshop has made five handmade wooden tables for local families so far this year.",
+        "pron": "aur Lİtıl VÖRKşap hez meyd fayv HENDmeyd VUdın TEYbılz for LOUkıl FEmıliiz sou faar dis yiır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Our shipyard produced five hybrid propulsion systems for coastal ferries so far this year.",
-        "pron": "aur ŞİPyaard prıDYUUST fayv HAYbrıd prıPALşın SİStımz for KOUS-tıl FEriz sou faar dis yiır",
+        "en": "Our little workshop made five handmade wooden tables for local families so far this year.",
+        "pron": "aur Lİtıl VÖRKşap meyd fayv HENDmeyd VUdın TEYbılz for LOUkıl FEmıliiz sou faar dis yiır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('produced') değil Present Perfect ('has produced') gerektirir."
+        "whyNotTR": "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('made') değil Present Perfect ('has made') gerektirir."
       },
       {
-        "en": "Our shipyard produced five hybrid propulsion systems for coastal ferries last year.",
-        "pron": "aur ŞİPyaard prıDYUUST fayv HAYbrıd prıPALşın SİStımz for KOUS-tıl FEriz lest yiır",
+        "en": "Our little workshop made five handmade wooden tables for local families last year.",
+        "pron": "aur Lİtıl VÖRKşap meyd fayv HENDmeyd VUdın TEYbılz for LOUkıl FEmıliiz lest yiır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek sistemlerin geçen yıl (tamamlanmış bir dönemde) üretildiğini bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek masaların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
       },
       {
-        "en": "Our shipyard produces five hybrid propulsion systems for coastal ferries so far this year.",
-        "pron": "aur ŞİPyaard prıDYUUsız fayv HAYbrıd prıPALşın SİStımz for KOUS-tıl FEriz sou faar dis yiır",
+        "en": "Our little workshop makes five handmade wooden tables for local families so far this year.",
+        "pron": "aur Lİtıl VÖRKşap meyks fayv HENDmeyd VUdın TEYbılz for LOUkıl FEmıliiz sou faar dis yiır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('produces') kullanılmaz."
+        "whyNotTR": "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('makes') kullanılmaz."
       },
       {
-        "en": "Our shipyard have produced five hybrid propulsion systems for coastal ferries so far this year.",
-        "pron": "aur ŞİPyaard hev prıDYUUST fayv HAYbrıd prıPALşın SİStımz for KOUS-tıl FEriz sou faar dis yiır",
+        "en": "Our little workshop have made five handmade wooden tables for local families so far this year.",
+        "pron": "aur Lİtıl VÖRKşap hev meyd fayv HENDmeyd VUdın TEYbılz for LOUkıl FEmıliiz sou faar dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Our shipyard' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our little workshop' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has produced') kullanılır.",
-    "expEN": "Use Present Perfect ('has produced') with unfinished time periods like 'so far this year' to express cumulative production.",
-    "expUA": "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого виробництва вживається Present Perfect ('has produced')."
+    "expTR": "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has made') kullanılır.",
+    "expEN": "Use Present Perfect ('has made') with unfinished time periods like 'so far this year' to express cumulative results.",
+    "expUA": "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has made')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2013)",
-    "tr": "Arkeologlar eski Roma limanının kalıntıları altında iyi korunmuş ahşap bir yük teknesi 2013 yılında buldu.",
-    "ua": "Архео́логи знайшли́ до́бре збере́жене дерев'я́не ванта́жне су́дно під руї́нами ри́мського по́рту у 2013 ро́ці.",
-    "uaPron": "arheOlohı znayŞLI DOBre zbeREjene derevYAne vanTAJne SUDno pid ruYInamı RIMskoho PORtu u 2013 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Ev ve Günlük Hayat (Past Simple - in 2013)",
+    "tr": "Annem ve babam 2013 yılında parkın yakınında sıcak ve şirin bir daire buldular.",
+    "ua": "Мої́ батьки́ знайшли́ за́тишну неве́личку кварти́ру бі́ля па́рку у 2013 ро́ці.",
+    "uaPron": "moYİ batKI znayŞLI ZAtışnu neVElıçku kvarTIru Bİlya PARku u 2013 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have found a well-preserved Roman wooden cargo boat under the harbor in 2013.",
-        "pron": "aarkiALıcists hev faund ı vel-priZÖRVD ROUmın VUdın KAARgou bout ANdır dı HAARbır in TVENti θörTİİN",
+        "en": "My parents have found a cozy little apartment near the park in 2013.",
+        "pron": "may PErınts hev faund ı KOUzi Lİtıl ıPAARTmınt niır dı paark in TVENti θörTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2013' (2013 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have found') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have found several well-preserved wooden boats in ancient Mediterranean ports.",
-        "pron": "aarkiALıcists hev faund SEvrıl vel-priZÖRVD VUdın bouts in EYNşınt medıtıREYniın poorts",
+        "en": "My parents have found several cozy apartments in this neighborhood over the years.",
+        "pron": "may PErınts hev faund SEvrıl KOUzi ıPAARTmınts in dis NEYbırhud OUvır dı yiırz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden antik limanlarda bulunan tekneleri genel bir başarı olarak sunan Present Perfect cümlesidir; '2013 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden yıllar içinde bu mahallede bulunan daireleri genel olarak anlatan Present Perfect cümlesidir; '2013 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists finded a well-preserved Roman wooden cargo boat under the harbor in 2013.",
-        "pron": "aarkiALıcists FAYNdıd ı vel-priZÖRVD ROUmın VUdın KAARgou bout ANdır dı HAARbır in TVENti θörTİİN",
+        "en": "My parents finded a cozy little apartment near the park in 2013.",
+        "pron": "may PErınts FAYNdıd ı KOUzi Lİtıl ıPAARTmınt niır dı paark in TVENti θörTİİN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'find' düzensiz bir fiildir; 2. hali '-ed' alarak 'finded' değil 'found' olur."
       },
       {
-        "en": "Archaeologists found a well-preserved Roman wooden cargo boat under the harbor in 2013.",
-        "pron": "aarkiALıcists faund ı vel-priZÖRVD ROUmın VUdın KAARgou bout ANdır dı HAARbır in TVENti θörTİİN",
+        "en": "My parents found a cozy little apartment near the park in 2013.",
+        "pron": "may PErınts faund ı KOUzi Lİtıl ıPAARTmınt niır dı paark in TVENti θörTİİN",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists find a well-preserved Roman wooden cargo boat under the harbor in 2013.",
-        "pron": "aarkiALıcists faynd ı vel-priZÖRVD ROUmın VUdın KAARgou bout ANdır dı HAARbır in TVENti θörTİİN",
+        "en": "My parents find a cozy little apartment near the park in 2013.",
+        "pron": "may PErınts faynd ı KOUzi Lİtıl ıPAARTmınt niır dı paark in TVENti θörTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 2013' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('find') değil Past Simple ('found') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2013') gerçekleşip tamamlanmış arkeolojik keşifler daima Past Simple (V2: find - found - found) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 2013') always require the Past Simple (V2: find - found - found).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2013'), завжди потребують Past Simple (V2: find - found - found)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2013') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: find - found - found) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2013') always require the Past Simple (V2: find - found - found).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2013'), завжди потребують Past Simple (V2: find - found - found)."
   },
   {
     "level": "B1",
@@ -38761,46 +38761,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Teknoloji ve Bilim (Present Perfect - upheld)",
-    "tr": "Uluslararası standartlar kurulu az önce açık deniz rüzgar türbinleri için yeni güvenlik kurallarını onayladı.",
-    "ua": "Міжнаро́дна ра́да станда́ртів що́йно підтри́мала но́ві пра́вила безпе́ки для морськи́х вітрови́х турбі́н.",
-    "uaPron": "mijnaRODna RAda stanDARtiv ŞÇOYno pidTRImala NOvi PRAvıla bezPEkı dlya morSKIH vitroVIH turBİN",
+    "category": "Düzensiz Fiil V3 - Spor ve Günlük Hayat (Present Perfect - upheld)",
+    "tr": "Kulüp komitesi az önce hafta sonu maçlarımız için yeni kuralları onayladı.",
+    "ua": "Клу́бний коміте́т що́йно підтри́мав нові́ пра́вила для на́ших і́гор на вихідни́х.",
+    "uaPron": "KLUBnıy komiTET ŞÇOYno pidTRImav noVİ PRAvıla dlya NAşıh İhor na vıhidNIH",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The standards board has just upholded the new safety rules for offshore wind turbines.",
-        "pron": "dı STENdırdz boord hez cast apHOULdıd dı nyuu SEYFti ruulz for oofŞOOR vind TÖRbaynz",
+        "en": "The club committee has just upholded the new rules for our weekend games.",
+        "pron": "dı klab kıMİti hez cast apHOULdıd dı nyuu ruulz for aur VİİKend geymz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'uphold' düzensiz bir fiildir; 3. hali '-ed' alarak 'upholded' değil 'upheld' olur."
       },
       {
-        "en": "The standards board upheld the new safety rules for wind turbines last Tuesday.",
-        "pron": "dı STENdırdz boord apHELD dı nyuu SEYFti ruulz for vind TÖRbaynz lest TUUZdey",
+        "en": "The club committee upheld the new rules for our weekend games last Tuesday.",
+        "pron": "dı klab kıMİti apHELD dı nyuu ruulz for aur VİİKend geymz lest TUUZdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kuralların geçen salı onaylandığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The standards board has just upheld the new safety rules yesterday morning.",
-        "pron": "dı STENdırdz boord hez cast apHELD dı nyuu SEYFti ruulz YEStırdey MOORning",
+        "en": "The club committee has just upheld the new rules yesterday morning.",
+        "pron": "dı klab kıMİti hez cast apHELD dı nyuu ruulz YEStırdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has upheld' ile kullanılamaz."
       },
       {
-        "en": "The standards board has just upheld the new safety rules for offshore wind turbines.",
-        "pron": "dı STENdırdz boord hez cast apHELD dı nyuu SEYFti ruulz for oofŞOOR vind TÖRbaynz",
+        "en": "The club committee has just upheld the new rules for our weekend games.",
+        "pron": "dı klab kıMİti hez cast apHELD dı nyuu ruulz for aur VİİKend geymz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The standards board have just upheld the new safety rules for offshore wind turbines.",
-        "pron": "dı STENdırdz boord hev cast apHELD dı nyuu SEYFti ruulz for oofŞOOR vind TÖRbaynz",
+        "en": "The club committee have just upheld the new rules for our weekend games.",
+        "pron": "dı klab kıMİti hev cast apHELD dı nyuu ruulz for aur VİİKend geymz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The standards board' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The club committee' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (uphold - upheld - upheld)' kullanılır.",
@@ -39153,51 +39153,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Yenilenebilir Enerji (so far this quarter vs last quarter)",
-    "tr": "Yenilenebilir enerji konsorsiyumumuz bu çeyrekte şimdiye kadar kıyı boyunca yedi rüzgar türbinini devreye aldı.",
-    "ua": "Наш консорціум відновлюваної енергетики цього кварталу наразі ввів в експлуатацію сім вітрових турбін.",
-    "uaPron": "naş konSORtsium vidNOVlyuvanoyi enerHEtıkı TSYOho kvarTAlu naRAzi vviv v ekspluaTAtsiyu sim vitroVIH turBİN",
+    "category": "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Toplum ve Günlük Hayat (so far this quarter vs last quarter)",
+    "tr": "Mahalle kültür merkezimiz bu dönem şimdiye kadar yedi ücretsiz yemek kursu düzenledi.",
+    "ua": "Наш місце́вий грома́дський центр цьо́го кварта́лу нара́зі організува́в сім безкошто́вних куліна́рних ма́йстер-кла́сів.",
+    "uaPron": "naş misTSEvıy hroMADskıy tsentr TSYOho kvarTAlu naRAzi orhanizuVAV sim bezkoşTOVnıh kuliNARnıh MAYster-KLAsiv",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Our renewable energy consortium has commissioned seven wind turbines so far this quarter.",
-        "pron": "aur riNYUUıbıl ENırcı kınSOORşiım hez kıMİşınd SEvın vind TÖRbaynz sou faar dis KVOORtır",
+        "en": "Our community center has organized seven free cooking classes so far this quarter.",
+        "pron": "aur kıMYUUnıti SENtır hez OORgınayzd SEvın frii KUking KLEsız sou faar dis KVOORtır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Our renewable energy consortium commissioned seven wind turbines so far this quarter.",
-        "pron": "aur riNYUUıbıl ENırcı kınSOORşiım kıMİşınd SEvın vind TÖRbaynz sou faar dis KVOORtır",
+        "en": "Our community center organized seven free cooking classes so far this quarter.",
+        "pron": "aur kıMYUUnıti SENtır OORgınayzd SEvın frii KUking KLEsız sou faar dis KVOORtır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this quarter' (bu çeyrekte şimdiye kadar) henüz bitmemiş bir çeyreği ifade eder; Past Simple ('commissioned') değil Present Perfect ('has commissioned') gerektirir."
+        "whyNotTR": "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this quarter' (bu dönem şimdiye kadar) henüz bitmemiş bir zaman dilimini ifade eder; Past Simple ('organized') değil Present Perfect ('has organized') gerektirir."
       },
       {
-        "en": "Our renewable energy consortium commissioned seven wind turbines last quarter.",
-        "pron": "aur riNYUUıbıl ENırcı kınSOORşiım kıMİşınd SEvın vind TÖRbaynz lest KVOORtır",
+        "en": "Our community center organized seven free cooking classes last quarter.",
+        "pron": "aur kıMYUUnıti SENtır OORgınayzd SEvın frii KUking KLEsız lest KVOORtır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek türbinlerin geçen çeyrekte (tamamlanmış bir dönemde) devreye alındığını bildiren Past Simple cümlesidir; 'bu çeyrekte şimdiye kadar' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kursların geçen dönem (tamamlanmış bir zamanda) düzenlendiğini bildiren Past Simple cümlesidir; 'bu dönem şimdiye kadar' anlamını vermez."
       },
       {
-        "en": "Our renewable energy consortium commissions seven wind turbines so far this quarter.",
-        "pron": "aur riNYUUıbıl ENırcı kınSOORşiım kıMİşınz SEvın vind TÖRbaynz sou faar dis KVOORtır",
+        "en": "Our community center organizes seven free cooking classes so far this quarter.",
+        "pron": "aur kıMYUUnıti SENtır OORgınayzız SEvın frii KUking KLEsız sou faar dis KVOORtır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'so far this quarter' (bu çeyrekte şimdiye kadar) geçmişten şu ana biriken başarıyı anlatır; Geniş Zaman ('commissions') kullanılmaz."
+        "whyNotTR": "'so far this quarter' (bu dönem şimdiye kadar) geçmişten şu ana biriken sayıyı anlatır; Geniş Zaman ('organizes') kullanılmaz."
       },
       {
-        "en": "Our renewable energy consortium have commissioned seven wind turbines so far this quarter.",
-        "pron": "aur riNYUUıbıl ENırcı kınSOORşiım hev kıMİşınd SEvın vind TÖRbaynz sou faar dis KVOORtır",
+        "en": "Our community center have organized seven free cooking classes so far this quarter.",
+        "pron": "aur kıMYUUnıti SENtır hev OORgınayzd SEvın frii KUking KLEsız sou faar dis KVOORtır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Our renewable energy consortium' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our community center' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "'So far this quarter' (bu çeyrekte şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has commissioned') kullanılır.",
-    "expEN": "Use Present Perfect ('has commissioned') with unfinished time periods like 'so far this quarter' to express cumulative milestones.",
-    "expUA": "Із незавершеними періодами часу на кшталт 'so far this quarter' для накопиченого результату вживається Present Perfect ('has commissioned')."
+    "expTR": "'So far this quarter' (bu dönem şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has organized') kullanılır.",
+    "expEN": "Use Present Perfect ('has organized') with unfinished time periods like 'so far this quarter' to express cumulative totals.",
+    "expUA": "Із незавершеними періодами часу на кшталт 'so far this quarter' для накопиченого результату вживається Present Perfect ('has organized')."
   },
   {
     "level": "B1",
@@ -39496,46 +39496,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Çoktan Tamamlanan Eylem - Tarım ve Ekoloji (Present Perfect - already)",
-    "tr": "Tarım uzmanları kurak yaz mevsimi başlamadan önce vadi meyve bahçelerine damla sulama sensörlerini çoktan yerleştirdi.",
-    "ua": "Агроно́ми вже встанови́ли да́тчики крапе́льного зро́шення у фрукто́вих сада́х доли́ни пе́ред посу́шливим лі́том.",
-    "uaPron": "ahroNOmı vje vstanoVIlı DATçıkı kraPELnoho ZROşennya u frukTOvıh saDAH doLInı PEred poSUŞlıvım Lİtom",
+    "category": "Çoktan Tamamlanan Eylem - Ev ve Bahçe (Present Perfect - already)",
+    "tr": "Komşularımız sıcak yaz başlamadan önce bahçedeki çiçeklere sulama sistemini çoktan kurdu.",
+    "ua": "На́ші сусі́ди вже встанови́ли систе́му поли́ву для кві́тів у саду́ пе́ред спеко́тним лі́том.",
+    "uaPron": "NAşi suSİdı vje vstanoVIlı sısTEmu poLIvu dlya KVİtiv u saDU PEred speKOTnım Lİtom",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Agronomists have already installed drip irrigation sensors in the valley orchards.",
-        "pron": "ıGRAnımists hev oolREdi inSTOOLD drip irıGEYşın SENsırz in dı VEli OORçırdz",
+        "en": "Our neighbors have already installed a watering system in the garden.",
+        "pron": "aur NEYbırz hev oolREdi inSTOOLD ı VOtırıng SİStım in dı GAARdın",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Agronomists already install drip irrigation sensors in the valley orchards.",
-        "pron": "ıGRAnımists oolREdi inSTOOL drip irıGEYşın SENsırz in dı VEli OORçırdz",
+        "en": "Our neighbors already install a watering system in the garden.",
+        "pron": "aur NEYbırz oolREdi inSTOOL ı VOtırıng SİStım in dı GAARdın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Tamamlanmış bir kurulum sonucunu anlatmak için Geniş Zaman ('install') değil Present Perfect ('have already installed') kullanılmalıdır."
       },
       {
-        "en": "Agronomists installed drip irrigation sensors in the orchards last April.",
-        "pron": "ıGRAnımists inSTOOLD drip irıGEYşın SENsırz in di OORçırdz lest EYprıl",
+        "en": "Our neighbors installed a watering system in the garden last April.",
+        "pron": "aur NEYbırz inSTOOLD ı VOtırıng SİStım in dı GAARdın lest EYprıl",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek sensörlerin geçen nisanda yerleştirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek sistemin geçen nisanda kurulduğunu bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "Agronomists have installed drip irrigation sensors in the valley orchards yet.",
-        "pron": "ıGRAnımists hev inSTOOLD drip irıGEYşın SENsırz in dı VEli OORçırdz yet",
+        "en": "Our neighbors have installed a watering system in the garden yet.",
+        "pron": "aur NEYbırz hev inSTOOLD ı VOtırıng SİStım in dı GAARdın yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "Agronomists has already installed drip irrigation sensors in the valley orchards.",
-        "pron": "ıGRAnımists hez oolREdi inSTOOLD drip irıGEYşın SENsırz in dı VEli OORçırdz",
+        "en": "Our neighbors has already installed a watering system in the garden.",
+        "pron": "aur NEYbırz hez oolREdi inSTOOLD ı VOtırıng SİStım in dı GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Agronomists' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our neighbors' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "Olumlu cümlelerde önleyici bir hazırlığın beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (installed)' kullanılır.",
@@ -39692,51 +39692,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "DURATION",
-    "category": "Süreç Wh- Sorusu - Deniz Bilimi (Present Perfect - How long)",
-    "tr": "Sualtı gözlem istasyonu derin fiyort tabanındaki hidrotermal bacaların sıcaklığını ne zamandır kaydediyor?",
-    "ua": "Як до́вго підво́дна спостережна́ ста́нція фіксу́є температу́ру гідротерма́льних джере́л на дні фіо́рду?",
-    "uaPron": "yak DOVho pidVODna sposterejNA STANtsiya fikSUye temperaTUru hidroterMALnıh djeREL na dni fiORdu",
+    "category": "Süreç Wh- Sorusu - Ev ve Günlük Hayat (Present Perfect - How long)",
+    "tr": "Bu küçük cihaz ne zamandır oturma odasındaki oda sıcaklığını kaydediyor?",
+    "ua": "Як до́вго цей неве́личкий при́лад фіксу́є кімна́тну температу́ру у віта́льні?",
+    "uaPron": "yak DOVho tsey neVElıçkıy PRIlad fikSUye kimNATnu temperaTUru u viTALni",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How long does the underwater station record vent temperatures on the fjord floor?",
-        "pron": "hau long daz di andırVOtır STEYşın riKOORD vent TEMprıçırz on dı fyoord floor",
+        "en": "How long does this little device record room temperatures in the living room?",
+        "pron": "hau long daz dis Lİtıl diVAYS riKOORD ruum TEMprıçırz in dı Lİving ruum",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Kayıt çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... record') kullanılmaz."
+        "whyNotTR": "Kayıt işleminin ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... record') kullanılmaz."
       },
       {
-        "en": "How long did the underwater station recorded vent temperatures on the fjord floor?",
-        "pron": "hau long did di andırVOtır STEYşın riKOORdıd vent TEMprıçırz on dı fyoord floor",
+        "en": "How long did this little device recorded room temperatures in the living room?",
+        "pron": "hau long did dis Lİtıl diVAYS riKOORdıd ruum TEMprıçırz in dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        "whyNotTR": "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden sürecin süresi 'has + özne + V3' ile sorulur."
       },
       {
-        "en": "When did engineers anchor the underwater station on the deep fjord floor?",
-        "pron": "ven did encıNİİRZ ENGkır di andırVOtır STEYşın on dı diip fyoord floor",
+        "en": "When did your brother put this little device in the living room?",
+        "pron": "ven did yoor BRAdır put dis Lİtıl diVAYS in dı Lİving ruum",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek istasyonun ne zaman demirlendiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek cihazın ne zaman konulduğunu soran kurallı bir Past Simple sorusudur; süreyi sormaz."
       },
       {
-        "en": "How long have the underwater station recorded vent temperatures on the fjord floor?",
-        "pron": "hau long hev di andırVOtır STEYşın riKOORdıd vent TEMprıçırz on dı fyoord floor",
+        "en": "How long have this little device recorded room temperatures in the living room?",
+        "pron": "hau long hev dis Lİtıl diVAYS riKOORdıd ruum TEMprıçırz in dı Lİving ruum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The underwater station' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'This little device' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "How long has the underwater station recorded vent temperatures on the fjord floor?",
-        "pron": "hau long hez di andırVOtır STEYşın riKOORdıd vent TEMprıçırz on dı fyoord floor",
+        "en": "How long has this little device recorded room temperatures in the living room?",
+        "pron": "hau long hez dis Lİtıl diVAYS riKOORdıd ruum TEMprıçırz in dı Lİving ruum",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Halen devam eden bir oşinografik ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (recorded)' kalıbı kullanılır.",
-    "expEN": "Use 'How long + has + singular subject + V3 (recorded)' to ask about the duration of ongoing underwater measurements.",
-    "expUA": "Щоб запитати про тривалість підводних вимірювань з підметом в однині, використовується 'How long + has + підмет + V3 (recorded)'."
+    "expTR": "Halen devam eden bir ölçüm sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (recorded)' kalıbı kullanılır.",
+    "expEN": "Use 'How long + has + singular subject + V3 (recorded)' to ask about the duration of an ongoing measurement.",
+    "expUA": "Щоб запитати про тривалість вимірювань з підметом в однині, використовується 'How long + has + підмет + V3 (recorded)'."
   },
   {
     "level": "B1",
@@ -39790,51 +39790,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2011)",
-    "tr": "Arkeologlar eski sahil tapınağının avlusunda oymalı bir güneş takvimi taşı 2011 yılında ortaya çıkardı.",
-    "ua": "Архео́логи ви́явили різьбле́ний ка́мінь со́нячного календаря́ на подві́р'ї старода́внього хра́му у 2011 ро́ці.",
-    "uaPron": "arheOlohı VIyavılı rizBLEnıy KAmin SOnyaçnoho kalendaRYA na podVİRYi staroDAVnyoho HRAmu u 2011 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Aile ve Günlük Hayat (Past Simple - in 2011)",
+    "tr": "Amcam ve babam 2011 yılında eski bahçe duvarının altında güzel bir taş çeşme ortaya çıkardı.",
+    "ua": "Мій дя́дько й ба́тько ви́явили гарни́й ка́м'яний фонта́н під ста́рою садо́вою стіно́ю у 2011 ро́ці.",
+    "uaPron": "miy DYADko y BATko VIyavılı HARnıy KAMyanıy fonTAN pid staROyu saDOvoyu stiNOyu u 2011 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have uncovered a carved solar calendar stone in the temple courtyard in 2011.",
-        "pron": "aarkiALıcists hev anKAvırd ı kaarvd SOUlır KElındır stoun in dı TEMpıl KOORTyaard in TVENti iLEvın",
+        "en": "My uncle and dad have uncovered a lovely stone fountain in the yard in 2011.",
+        "pron": "may ANGkıl end ded hev anKAvırd ı LAVli stoun FAUNtın in dı yard in TVENti iLEvın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2011' (2011 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have uncovered several ancient calendar stones in coastal temples.",
-        "pron": "aarkiALıcists hev anKAvırd SEvrıl EYNşınt KElındır stounz in KOUS-tıl TEMpılz",
+        "en": "My uncle and dad have uncovered several old stone fountains in village gardens.",
+        "pron": "may ANGkıl end ded hev anKAvırd SEvrıl ould stoun FAUNtınz in Vİlıc GAARdınz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı tapınaklarında bulunan taşları genel bir başarı olarak sunan Present Perfect cümlesidir; '2011 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden köy bahçelerinde bulunan çeşmeleri genel bir deneyim olarak anlatan Present Perfect cümlesidir; '2011 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did uncovered a carved solar calendar stone in the courtyard in 2011.",
-        "pron": "aarkiALıcists did anKAvırd ı kaarvd SOUlır KElındır stoun in dı KOORTyaard in TVENti iLEvın",
+        "en": "My uncle and dad did uncovered a lovely stone fountain in the yard in 2011.",
+        "pron": "may ANGkıl end ded did anKAvırd ı LAVli stoun FAUNtın in dı yard in TVENti iLEvın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Archaeologists uncovered a carved solar calendar stone in the temple courtyard in 2011.",
-        "pron": "aarkiALıcists anKAvırd ı kaarvd SOUlır KElındır stoun in dı TEMpıl KOORTyaard in TVENti iLEvın",
+        "en": "My uncle and dad uncovered a lovely stone fountain in the yard in 2011.",
+        "pron": "may ANGkıl end ded anKAvırd ı LAVli stoun FAUNtın in dı yard in TVENti iLEvın",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists uncover a carved solar calendar stone in the temple courtyard in 2011.",
-        "pron": "aarkiALıcists anKAvır ı kaarvd SOUlır KElındır stoun in dı TEMpıl KOORTyaard in TVENti iLEvın",
+        "en": "My uncle and dad uncover a lovely stone fountain in the yard in 2011.",
+        "pron": "may ANGkıl end ded anKAvır ı LAVli stoun FAUNtın in dı yard in TVENti iLEvın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 2011' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2011') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 2011') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2011'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2011') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2011') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2011'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
@@ -40133,51 +40133,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Müzecilik ve Kültür (Present Perfect - yet)",
-    "tr": "Denizcilik müzesi henüz on yedinci yüzyıldan kalma bronz gemi pusulası için yeni cam vitrini kurmadı.",
-    "ua": "Морськи́й музе́й ще не встанови́в нову́ скляну́ вітри́ну для бро́нзового корабе́льного ко́мпаса сімна́дцятого столі́ття.",
-    "uaPron": "morSKIY muZEY şçe ne vstanoVIV noVU sklyaNU vitRInu dlya BRONzovoho koraBELnoho KOMpasa simNADtsyatoho stoLİTtya",
+    "category": "Henüz Tamamlanmamış Eylem - İş ve Günlük Hayat (Present Perfect - yet)",
+    "tr": "Küçük pastane henüz yeni doğum günü pastaları için cam vitrini kurmadı.",
+    "ua": "Неве́личка конди́терська ще не встанови́ла нову́ скляну́ вітри́ну для торті́в.",
+    "uaPron": "neVElıçka konDIterska şçe ne vstanoVIla noVU sklyaNU vitRInu dlya torTİV",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The maritime museum didn't installed the new glass display case for the compass yet.",
-        "pron": "dı MErıtaym myuuZİİım Dİdınt inSTOOLD dı nyuu gles diSPLEY keys for dı KAMpıs yet",
+        "en": "The little bakery didn't installed the new glass display case for cakes yet.",
+        "pron": "dı Lİtıl BEYkıri Dİdınt inSTOOLD dı nyuu gles diSPLEY keys for keyks yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "The maritime museum hasn't installed the new glass display case for the compass yet.",
-        "pron": "dı MErıtaym myuuZİİım HEzınt inSTOOLD dı nyuu gles diSPLEY keys for dı KAMpıs yet",
+        "en": "The little bakery hasn't installed the new glass display case for cakes yet.",
+        "pron": "dı Lİtıl BEYkıri HEzınt inSTOOLD dı nyuu gles diSPLEY keys for keyks yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The maritime museum installed the new glass display case last Wednesday.",
-        "pron": "dı MErıtaym myuuZİİım inSTOOLD dı nyuu gles diSPLEY keys lest VENZdey",
+        "en": "The little bakery installed the new glass display case last Wednesday.",
+        "pron": "dı Lİtıl BEYkıri inSTOOLD dı nyuu gles diSPLEY keys lest VENZdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek vitrinin geçen çarşamba kurulduğunu bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "The maritime museum hasn't already installed the new glass display case yet.",
-        "pron": "dı MErıtaym myuuZİİım HEzınt oolREdi inSTOOLD dı nyuu gles diSPLEY keys yet",
+        "en": "The little bakery hasn't already installed the new glass display case yet.",
+        "pron": "dı Lİtıl BEYkıri HEzınt oolREdi inSTOOLD dı nyuu gles diSPLEY keys yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "The maritime museum haven't installed the new glass display case for the compass yet.",
-        "pron": "dı MErıtaym myuuZİİım HEvınt inSTOOLD dı nyuu gles diSPLEY keys for dı KAMpıs yet",
+        "en": "The little bakery haven't installed the new glass display case for cakes yet.",
+        "pron": "dı Lİtıl BEYkıri HEvınt inSTOOLD dı nyuu gles diSPLEY keys for keyks yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The maritime museum' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'The little bakery' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       }
     ],
-    "expTR": "Beklenen bir sergi hazırlığının henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (installed) + yet' kalıbı kullanılır.",
-    "expEN": "Use 'hasn't + V3 (installed) + yet' with singular subjects to state that an expected exhibition setup is not finished yet.",
-    "expUA": "Щоб повідомити, що очікувану підготовку експозиції ще не завершено, в однині вживається 'hasn't + V3 (installed) + yet'."
+    "expTR": "Beklenen bir hazırlığın henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (installed) + yet' kalıbı kullanılır.",
+    "expEN": "Use 'hasn't + V3 (installed) + yet' with singular subjects to state that an expected setup is not finished yet.",
+    "expUA": "Щоб повідомити, що очікувану підготовку ще не завершено, в однині вживається 'hasn't + V3 (installed) + yet'."
   },
   {
     "level": "B1",
@@ -40378,51 +40378,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Sanat Tarihi (Past Simple - in 2010)",
-    "tr": "Restoratörler eski taş kilisenin sıva tabakası altında on üçüncü yüzyıldan kalma parlak freskler 2010 yılında ortaya çıkardı.",
-    "ua": "Реставра́тори ви́явили я́скраві фре́ски трина́дцятого столі́ття під ша́ром штукату́рки старо́ї ка́м'яної це́ркви у 2010 ро́ці.",
-    "uaPron": "restavRAtorı VIyavılı yasKRAvi FRESkı trıNADtsyatoho stoLİTtya pid ŞArom ştukaTURkı staROyi KAMyanoyi TSERkvı u 2010 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Ev ve Yenileme (Past Simple - in 2010)",
+    "tr": "Ustalar 2010 yılında eski mutfaktaki duvar kağıdının altında renkli bir duvar resmi ortaya çıkardı.",
+    "ua": "Майстри́ ви́явили я́скравий ма́люнок під шпале́рами на старі́й ку́хні у 2010 ро́ці.",
+    "uaPron": "maysTRI VIyavılı yasKRAvıy maLYUnok pid şpaLEramı na staRİY KUHni u 2010 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Restorers have uncovered vibrant thirteenth-century frescoes beneath the plaster in 2010.",
-        "pron": "riSTOOrırz hev anKAvırd VAYbrınt θörTİİNΘ-SENçəri FRESkouz biNİİθ dı PLEStır in TVENti ten",
+        "en": "The workers have uncovered a colorful wall painting beneath the wallpaper in 2010.",
+        "pron": "dı VÖRKırz hev anKAvırd ı KAlırfıl vool PEYNting biNİİθ dı VOOLpeypır in TVENti ten",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2010' (2010 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Restorers have uncovered several medieval wall paintings in historic stone churches.",
-        "pron": "riSTOOrırz hev anKAvırd SEvrıl medıİİvıl vool PEYNtingz in hiSTOrik stoun ÇÖRçız",
+        "en": "The workers have uncovered several old wall paintings in family homes.",
+        "pron": "dı VÖRKırz hev anKAvırd SEvrıl ould vool PEYNtingz in FEmıli houmz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden tarihi kiliselerde bulunan duvar resimlerini genel bir başarı olarak sunan Present Perfect cümlesidir; '2010 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden eski evlerde bulunan duvar resimlerini genel olarak anlatan Present Perfect cümlesidir; '2010 yılında' bilgisini vermez."
       },
       {
-        "en": "Restorers did uncovered vibrant thirteenth-century frescoes beneath the plaster in 2010.",
-        "pron": "riSTOOrırz did anKAvırd VAYbrınt θörTİİNΘ-SENçəri FRESkouz biNİİθ dı PLEStır in TVENti ten",
+        "en": "The workers did uncovered a colorful wall painting beneath the wallpaper in 2010.",
+        "pron": "dı VÖRKırz did anKAvırd ı KAlırfıl vool PEYNting biNİİθ dı VOOLpeypır in TVENti ten",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Restorers uncovered vibrant thirteenth-century frescoes beneath the plaster in 2010.",
-        "pron": "riSTOOrırz anKAvırd VAYbrınt θörTİİNΘ-SENçəri FRESkouz biNİİθ dı PLEStır in TVENti ten",
+        "en": "The workers uncovered a colorful wall painting beneath the wallpaper in 2010.",
+        "pron": "dı VÖRKırz anKAvırd ı KAlırfıl vool PEYNting biNİİθ dı VOOLpeypır in TVENti ten",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Restorers uncover vibrant thirteenth-century frescoes beneath the plaster in 2010.",
-        "pron": "riSTOOrırz anKAvır VAYbrınt θörTİİNΘ-SENçəri FRESkouz biNİİθ dı PLEStır in TVENti ten",
+        "en": "The workers uncover a colorful wall painting beneath the wallpaper in 2010.",
+        "pron": "dı VÖRKırz anKAvır ı KAlırfıl vool PEYNting biNİİθ dı VOOLpeypır in TVENti ten",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 2010' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2010') gerçekleşip tamamlanmış sanat tarihi bulguları daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed art-historical discoveries tied to a specific past year ('in 2010') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені мистецтвознавчі відкриття в минулому, прив'язані до конкретного року ('in 2010'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2010') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2010') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2010'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
@@ -40966,51 +40966,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 2013)",
-    "tr": "Arkeologlar batık ticaret gemisinin içinde iyi korunmuş bir ortaçağ usturlabını 2013 yılında gün yüzüne çıkardı.",
-    "ua": "Архео́логи ви́явили до́бре збере́жену середньові́чну астроля́бію всере́дині зато́нулого торго́вого су́дна у 2013 ро́ці.",
-    "uaPron": "arheOlohı VIyavılı DOBre zbeREjenu serednyoVİÇnu astroLYAbiyu vseREdıni zaTOnuloho torHOvoho SUDna u 2013 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Aile ve Hatıralar (Past Simple - in 2013)",
+    "tr": "Kardeşlerim 2013 yılında dedemin eski tavan arasında el yapımı bir ahşap satranç takımı buldu.",
+    "ua": "Мої́ брати́ й се́стри знайшли́ дерев'я́ні ша́хи ручно́ї робо́ти на гори́щі дідуся́ у 2013 ро́ці.",
+    "uaPron": "moYİ braTI y SEStrı znayŞLI derevYAni ŞAhı ruçNOyi roBOtı na hoRIşçi diduSYA u 2013 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have uncovered a well-preserved medieval astrolabe inside the sunken vessel in 2013.",
-        "pron": "aarkiALıcists hev anKAvırd ı vel-priZÖRVD medıİİvıl EStrıleyb inSAYD dı SANGkın VEsıl in TVENti θörTİİN",
+        "en": "My siblings have uncovered a handmade wooden chess set in Grandpa's attic in 2013.",
+        "pron": "may SİBlingz hev anKAvırd ı HENDmeyd VUdın çes set in GRENpaaz Etik in TVENti θörTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2013' (2013 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have uncovered several medieval navigation tools inside historic wrecks.",
-        "pron": "aarkiALıcists hev anKAvırd SEvrıl medıİİvıl nevıGEYşın tuulz inSAYD hiSTOrik reks",
+        "en": "My siblings have uncovered several old family keepsakes in Grandpa's attic.",
+        "pron": "may SİBlingz hev anKAvırd SEvrıl ould FEmıli KİİPseyks in GRENpaaz Etik",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden tarihi batıklarda bulunan aletleri genel bir başarı olarak sunan Present Perfect cümlesidir; '2013 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden tavan arasında bulunan hatıraları genel olarak anlatan Present Perfect cümlesidir; '2013 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did uncovered a well-preserved medieval astrolabe inside the vessel in 2013.",
-        "pron": "aarkiALıcists did anKAvırd ı vel-priZÖRVD medıİİvıl EStrıleyb inSAYD dı VEsıl in TVENti θörTİİN",
+        "en": "My siblings did uncovered a handmade wooden chess set in Grandpa's attic in 2013.",
+        "pron": "may SİBlingz did anKAvırd ı HENDmeyd VUdın çes set in GRENpaaz Etik in TVENti θörTİİN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Archaeologists uncovered a well-preserved medieval astrolabe inside the sunken vessel in 2013.",
-        "pron": "aarkiALıcists anKAvırd ı vel-priZÖRVD medıİİvıl EStrıleyb inSAYD dı SANGkın VEsıl in TVENti θörTİİN",
+        "en": "My siblings uncovered a handmade wooden chess set in Grandpa's attic in 2013.",
+        "pron": "may SİBlingz anKAvırd ı HENDmeyd VUdın çes set in GRENpaaz Etik in TVENti θörTİİN",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists uncover a well-preserved medieval astrolabe inside the sunken vessel in 2013.",
-        "pron": "aarkiALıcists anKAvır ı vel-priZÖRVD medıİİvıl EStrıleyb inSAYD dı SANGkın VEsıl in TVENti θörTİİN",
+        "en": "My siblings uncover a handmade wooden chess set in Grandpa's attic in 2013.",
+        "pron": "may SİBlingz anKAvır ı HENDmeyd VUdın çes set in GRENpaaz Etik in TVENti θörTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 2013' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2013') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 2013') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2013'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2013') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2013') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2013'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
@@ -41162,51 +41162,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Deneyim Sorusu - Keşif ve Denizcilik (Present Perfect - ever)",
-    "tr": "Kaptan Holm ve oşinografi ekibi hiç kutup gecesinde derin bir fiyortta insansız bir denizaltı aracı yönlendirdiler mi?",
-    "ua": "Капіта́н Гольм та її́ океанографі́чна гру́па коли́-не́будь керува́ли безпіло́тним підво́дним апара́том у глибо́кому фіо́рді поля́рної но́чі?",
-    "uaPron": "kapiTAN holm ta yiYİ okeanohraFİÇna HRUpa koLI NEbud keruVAlı bezpiLOTnım pidVODnım apaRAtom u hlıBOkomu fiORdi poLYARnoyi NOçi",
+    "category": "Deneyim Sorusu - Tatil ve Günlük Hayat (Present Perfect - ever)",
+    "tr": "Emma ve arkadaşları hiç sakin bir nehirde küçük bir tekne sürdüler mi?",
+    "ua": "Е́мма та її́ дру́зі коли́-не́будь керува́ли неве́ликим човно́м на спокі́йній рі́чці?",
+    "uaPron": "EMma ta yiYİ DRUzi koLI NEbud keruVAlı neVElıkım çovNOM na spoKİYniy RİÇtsi",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Did Captain Holm and her crew ever steered an unmanned submersible in a polar fjord?",
-        "pron": "did KEPtın holm end hör kruu Evır stiırd en anMEND sıbMÖRsıbıl in ı POUlır fyoord",
+        "en": "Did Emma and her friends ever steered a small boat on a quiet river?",
+        "pron": "did Emı end hör frendz Evır stiırd ı smool bout on ı KVAYıt Rİvır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen hayat deneyimleri 'Have + özne + ever + V3' ile sorulur."
       },
       {
-        "en": "Captain Holm and her crew steered an unmanned submersible in Norway last December.",
-        "pron": "KEPtın holm end hör kruu stiırd en anMEND sıbMÖRsıbıl in NOORvey lest diSEMbır",
+        "en": "Emma and her friends steered a small boat on a river last December.",
+        "pron": "Emı end hör frendz stiırd ı smool bout on ı Rİvır lest diSEMbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen aralıkta Norveç'te gerçekleşmiş bitmiş bir görevi bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen aralıkta nehirde gerçekleşmiş bitmiş bir olayı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
       },
       {
-        "en": "Have Captain Holm and her crew ever steered an unmanned submersible in a polar fjord?",
-        "pron": "hev KEPtın holm end hör kruu Evır stiırd en anMEND sıbMÖRsıbıl in ı POUlır fyoord",
+        "en": "Have Emma and her friends ever steered a small boat on a quiet river?",
+        "pron": "hev Emı end hör frendz Evır stiırd ı smool bout on ı KVAYıt Rİvır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Has Captain Holm and her crew ever steered an unmanned submersible in a polar fjord?",
-        "pron": "hez KEPtın holm end hör kruu Evır stiırd en anMEND sıbMÖRsıbıl in ı POUlır fyoord",
+        "en": "Has Emma and her friends ever steered a small boat on a quiet river?",
+        "pron": "hez Emı end hör frendz Evır stiırd ı smool bout on ı KVAYıt Rİvır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Captain Holm and her crew' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Emma and her friends' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Have Captain Holm and her crew never steered an unmanned submersible in a polar fjord?",
-        "pron": "hev KEPtın holm end hör kruu NEvır stiırd en anMEND sıbMÖRsıbıl in ı POUlır fyoord",
+        "en": "Have Emma and her friends never steered a small boat on a quiet river?",
+        "pron": "hev Emı end hör frendz NEvır stiırd ı smool bout on ı KVAYıt Rİvır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
       }
     ],
-    "expTR": "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (steered)' kalıbı kullanılır.",
-    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (steered)' to ask about maritime experiences without a specific past time.",
-    "expUA": "На рівні B1 для запитань про морський досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (steered)'."
+    "expTR": "B1 düzeyinde deneyimleri sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (steered)' kalıbı kullanılır.",
+    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (steered)' to ask about life experiences without a specific past time.",
+    "expUA": "На рівні B1 для запитань про життєвий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (steered)'."
   },
   {
     "level": "B1",
@@ -41554,100 +41554,100 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2009)",
-    "tr": "Arkeologlar eski sahil kalesinin sarnıcında iyi korunmuş bronz bir su saati mekanizmasını 2009 yılında ortaya çıkardı.",
-    "ua": "Архео́логи ви́явили до́бре збере́жений бро́нзовий механі́зм водяно́го годи́нника в цисте́рні старода́вньої форте́ці у 2009 ро́ці.",
-    "uaPron": "arheOlohı VIyavılı DOBre zbeREjenıy BRONzovıy mehaNİZM vodyaNOho hoDINnıka v tsısTERni staroDAVnyoyi forTEtsi u 2009 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Aile ve Günlük Hayat (Past Simple - in 2009)",
+    "tr": "Teyzemler 2009 yılında eski taş evin kilerinde antika bir duvar saati buldu.",
+    "ua": "Ро́дина моє́ї ті́тки знайшла́ антиква́рний насті́нний годи́нник у підва́лі старо́го буди́нку у 2009 ро́ці.",
+    "uaPron": "roDIna moYEyi TİTki znayŞLA antıkVARnıy nasTİNnıy hoDINnık u pidVAli staROho buDINku u 2009 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have uncovered a bronze water-clock mechanism inside the fortress cistern in 2009.",
-        "pron": "aarkiALıcists hev anKAvırd ı branz VOtır-klak MEkınızım inSAYD dı FOORtrıs SİStırn in TVENti nayn",
+        "en": "My aunt and uncle have uncovered an antique wall clock in the cellar in 2009.",
+        "pron": "may ant end ANGkıl hev anKAvırd en enTİİK vool klak in dı SElır in TVENti nayn",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2009' (2009 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have uncovered several ancient timekeeping devices in coastal fortresses.",
-        "pron": "aarkiALıcists hev anKAvırd SEvrıl EYNşınt TAYMkiiping diVAYsız in KOUS-tıl FOORtrısız",
+        "en": "My aunt and uncle have uncovered several antique clocks in old country houses.",
+        "pron": "may ant end ANGkıl hev anKAvırd SEvrıl enTİİK klaks in ould KANtri HAUzız",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı kalelerinde bulunan aletleri genel bir başarı olarak sunan Present Perfect cümlesidir; '2009 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden eski evlerde bulunan saatleri genel olarak anlatan Present Perfect cümlesidir; '2009 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did uncovered a bronze water-clock mechanism inside the cistern in 2009.",
-        "pron": "aarkiALıcists did anKAvırd ı branz VOtır-klak MEkınızım inSAYD dı SİStırn in TVENti nayn",
+        "en": "My aunt and uncle did uncovered an antique wall clock in the cellar in 2009.",
+        "pron": "may ant end ANGkıl did anKAvırd en enTİİK vool klak in dı SElır in TVENti nayn",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Archaeologists uncovered a bronze water-clock mechanism inside the fortress cistern in 2009.",
-        "pron": "aarkiALıcists anKAvırd ı branz VOtır-klak MEkınızım inSAYD dı FOORtrıs SİStırn in TVENti nayn",
+        "en": "My aunt and uncle uncovered an antique wall clock in the cellar in 2009.",
+        "pron": "may ant end ANGkıl anKAvırd en enTİİK vool klak in dı SElır in TVENti nayn",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists uncover a bronze water-clock mechanism inside the fortress cistern in 2009.",
-        "pron": "aarkiALıcists anKAvır ı branz VOtır-klak MEkınızım inSAYD dı FOORtrıs SİStırn in TVENti nayn",
+        "en": "My aunt and uncle uncover an antique wall clock in the cellar in 2009.",
+        "pron": "may ant end ANGkıl anKAvır en enTİİK vool klak in dı SElır in TVENti nayn",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 2009' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2009') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 2009') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2009'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2009') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2009') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2009'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - İklim ve Hidroloji (Present Perfect - sunk)",
-    "tr": "Kurak vadideki yer altı su seviyesi bu on yılda ardışık kurak yazlar nedeniyle neredeyse üç metre alçaldı.",
-    "ua": "Рі́вень ґрунто́вих вод у посу́шливій доли́ні опусти́вся ма́йже на три ме́три за це десятилі́ття.",
-    "uaPron": "Rİven hrunTOvıh vod u poSUŞlıviy doLİni opusTIVsya MAYje na trı MEtrı za tse desyatıLİTtya",
+    "category": "Düzensiz Fiil V3 - Doğa ve Günlük Hayat (Present Perfect - sunk)",
+    "tr": "Köyümüzün yakınındaki gölün su seviyesi bu on yılda kurak yazlar nedeniyle neredeyse üç metre düştü.",
+    "ua": "Рі́вень води́ в о́зері бі́ля на́шого села́ опусти́вся ма́йже на три ме́три за це десятилі́ття.",
+    "uaPron": "Rİven voDI v Ozeri Bİlya NAşoho seLA opusTIVsya MAYje na trı MEtrı za tse desyatıLİTtya",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The groundwater level in the arid valley has sank by nearly three meters this decade.",
-        "pron": "dı GRAUNDvotır LEvıl in di Erıd VEli hez sengk bay NİİRli θrii Mİİtırz dis DEkeyd",
+        "en": "The water level in our village lake has sank by nearly three meters this decade.",
+        "pron": "dı VOtır LEvıl in aur Vİlıc leyk hez sengk bay NİİRli θrii Mİİtırz dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('sank') değil 3. hali ('sunk') kullanılmalıdır."
       },
       {
-        "en": "The groundwater level in the arid valley sank by three meters last decade.",
-        "pron": "dı GRAUNDvotır LEvıl in di Erıd VEli sengk bay θrii Mİİtırz lest DEkeyd",
+        "en": "The water level in our village lake sank by three meters last decade.",
+        "pron": "dı VOtır LEvıl in aur Vİlıc leyk sengk bay θrii Mİİtırz lest DEkeyd",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek düşüşün geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
       },
       {
-        "en": "The groundwater level in the arid valley has sunk by nearly three meters this decade.",
-        "pron": "dı GRAUNDvotır LEvıl in di Erıd VEli hez sangk bay NİİRli θrii Mİİtırz dis DEkeyd",
+        "en": "The water level in our village lake has sunk by nearly three meters this decade.",
+        "pron": "dı VOtır LEvıl in aur Vİlıc leyk hez sangk bay NİİRli θrii Mİİtırz dis DEkeyd",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The groundwater level in the arid valley has sunk by three meters in 2014.",
-        "pron": "dı GRAUNDvotır LEvıl in di Erıd VEli hez sangk bay θrii Mİİtırz in TVENti foorTİİN",
+        "en": "The water level in our village lake has sunk by three meters in 2014.",
+        "pron": "dı VOtır LEvıl in aur Vİlıc leyk hez sangk bay θrii Mİİtırz in TVENti foorTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2014' kesin geçmiş zaman zarfı olduğu için 'has sunk' ile kullanılamaz."
       },
       {
-        "en": "The groundwater level in the arid valley have sunk by nearly three meters this decade.",
-        "pron": "dı GRAUNDvotır LEvıl in di Erıd VEli hev sangk bay NİİRli θrii Mİİtırz dis DEkeyd",
+        "en": "The water level in our village lake have sunk by nearly three meters this decade.",
+        "pron": "dı VOtır LEvıl in aur Vİlıc leyk hev sangk bay NİİRli θrii Mİİtırz dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The groundwater level' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The water level' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen çevresel değişimleri anlatırken düzensiz fiilin 3. haliyle 'has + V3 (sink - sank - sunk)' kullanılır.",
-    "expEN": "Use 'has + V3 (sink - sank - sunk)' with singular subjects to report environmental changes within an unfinished period ('this decade').",
-    "expUA": "Для опису екологічних змін, що відбулися в межах незавершеного періоду ('this decade'), в однині вживається 'has + V3 (sink - sank - sunk)'."
+    "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen değişimleri anlatırken düzensiz fiilin 3. haliyle 'has + V3 (sink - sank - sunk)' kullanılır.",
+    "expEN": "Use 'has + V3 (sink - sank - sunk)' with singular subjects to report changes within an unfinished period ('this decade').",
+    "expUA": "Для опису змін, що відбулися в межах незавершеного періоду ('this decade'), в однині вживається 'has + V3 (sink - sank - sunk)'."
   },
   {
     "level": "B1",
@@ -41757,44 +41757,44 @@ const PPPS_QUESTION_BANK = [
     "correctIndex": 1,
     "options": [
       {
-        "en": "Did Dr. Falk and her team ever deployed thermal sensors near an active lava dome?",
-        "pron": "did DOKtır foolk end hör tiim Evır diPLOYD ΘÖRmıl SENsırz niır en EKtiv LAAvı doum",
+        "en": "Did Dr. Falk and her team ever placed thermal sensors near an active lava dome?",
+        "pron": "did DOKtır foolk end hör tiim Evır pleyst ΘÖRmıl SENsırz niır en EKtiv LAAvı doum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
       },
       {
-        "en": "Have Dr. Falk and her team ever deployed thermal sensors near an active lava dome?",
-        "pron": "hev DOKtır foolk end hör tiim Evır diPLOYD ΘÖRmıl SENsırz niır en EKtiv LAAvı doum",
+        "en": "Have Dr. Falk and her team ever placed thermal sensors near an active lava dome?",
+        "pron": "hev DOKtır foolk end hör tiim Evır pleyst ΘÖRmıl SENsırz niır en EKtiv LAAvı doum",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Dr. Falk and her team deployed thermal sensors in Sicily last October.",
-        "pron": "DOKtır foolk end hör tiim diPLOYD ΘÖRmıl SENsırz in Sİsıli lest akTOUbır",
+        "en": "Dr. Falk and her team placed thermal sensors in Sicily last October.",
+        "pron": "DOKtır foolk end hör tiim pleyst ΘÖRmıl SENsırz in Sİsıli lest akTOUbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen ekimde Sicilya'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
       },
       {
-        "en": "Has Dr. Falk and her team ever deployed thermal sensors near an active lava dome?",
-        "pron": "hez DOKtır foolk end hör tiim Evır diPLOYD ΘÖRmıl SENsırz niır en EKtiv LAAvı doum",
+        "en": "Has Dr. Falk and her team ever placed thermal sensors near an active lava dome?",
+        "pron": "hez DOKtır foolk end hör tiim Evır pleyst ΘÖRmıl SENsırz niır en EKtiv LAAvı doum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'Dr. Falk and her team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Have Dr. Falk and her team never deployed thermal sensors near an active lava dome?",
-        "pron": "hev DOKtır foolk end hör tiim NEvır diPLOYD ΘÖRmıl SENsırz niır en EKtiv LAAvı doum",
+        "en": "Have Dr. Falk and her team never placed thermal sensors near an active lava dome?",
+        "pron": "hev DOKtır foolk end hör tiim NEvır pleyst ΘÖRmıl SENsırz niır en EKtiv LAAvı doum",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
       }
     ],
-    "expTR": "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (deployed)' kalıbı kullanılır.",
-    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (deployed)' to ask about field experiences without a specific past time.",
-    "expUA": "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (deployed)'."
+    "expTR": "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (placed)' kalıbı kullanılır.",
+    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (placed)' to ask about field experiences without a specific past time.",
+    "expUA": "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (placed)'."
   },
   {
     "level": "B1",
@@ -41848,46 +41848,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Çoktan Tamamlanan Eylem - Enerji ve Altyapı (Present Perfect - already)",
-    "tr": "Şebeke mühendisleri kış soğukları başlamadan önce dağ kasabasındaki yüksek gerilim trafolarını çoktan yalıttı.",
-    "ua": "Мереже́ві інжене́ри вже ізолюва́ли високово́льтні трансформа́тори в гірсько́му місте́чку пе́ред зимо́вими моро́зами.",
-    "uaPron": "mereJEvi injeNErı vje izolyuVAlı vısokoVOLTni transforMAtorı v hirsKOmu misTEÇku PEred zıMOvımı moROzamı",
+    "category": "Çoktan Tamamlanan Eylem - Ev ve Kış Hazırlığı (Present Perfect - already)",
+    "tr": "Ustalar soğuk havalar başlamadan önce dağdaki evin su borularını çoktan yalıttı.",
+    "ua": "Майстри́ вже утепли́ли водопрові́дні тру́би в буди́нку в гора́х пе́ред холода́ми.",
+    "uaPron": "maysTRI vje utepLIlı vodoproVİDni TRUbi v buDINku v hoRAH PEred holoDAmı",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Grid engineers have already insulated the high-voltage transformers in the mountain town.",
-        "pron": "grid encıNİİRZ hev oolREdi İNsıleytıd dı hay-VOULtıc trensFOORmırz in dı MAUNtın taun",
+        "en": "The workers have already insulated the water pipes in our mountain house.",
+        "pron": "dı VÖRKırz hev oolREdi İNsıleytıd dı VOtır payps in aur MAUNtın haus",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Grid engineers already insulate the high-voltage transformers in the mountain town.",
-        "pron": "grid encıNİİRZ oolREdi İNsıleyt dı hay-VOULtıc trensFOORmırz in dı MAUNtın taun",
+        "en": "The workers already insulate the water pipes in our mountain house.",
+        "pron": "dı VÖRKırz oolREdi İNsıleyt dı VOtır payps in aur MAUNtın haus",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Tamamlanmış bir yalıtım sonucunu anlatmak için Geniş Zaman ('insulate') değil Present Perfect ('have already insulated') kullanılmalıdır."
       },
       {
-        "en": "Grid engineers insulated the high-voltage transformers in the town last November.",
-        "pron": "grid encıNİİRZ İNsıleytıd dı hay-VOULtıc trensFOORmırz in dı taun lest nouVEMbır",
+        "en": "The workers insulated the water pipes in our house last November.",
+        "pron": "dı VÖRKırz İNsıleytıd dı VOtır payps in aur haus lest nouVEMbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek trafoların geçen kasımda yalıtıldığını bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek boruların geçen kasımda yalıtıldığını bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "Grid engineers have insulated the high-voltage transformers in the mountain town yet.",
-        "pron": "grid encıNİİRZ hev İNsıleytıd dı hay-VOULtıc trensFOORmırz in dı MAUNtın taun yet",
+        "en": "The workers have insulated the water pipes in our mountain house yet.",
+        "pron": "dı VÖRKırz hev İNsıleytıd dı VOtır payps in aur MAUNtın haus yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "Grid engineers has already insulated the high-voltage transformers in the mountain town.",
-        "pron": "grid encıNİİRZ hez oolREdi İNsıleytıd dı hay-VOULtıc trensFOORmırz in dı MAUNtın taun",
+        "en": "The workers has already insulated the water pipes in our mountain house.",
+        "pron": "dı VÖRKırz hez oolREdi İNsıleytıd dı VOtır payps in aur MAUNtın haus",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Grid engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The workers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "Olumlu cümlelerde önleyici bir çalışmanın beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (insulated)' kullanılır.",
@@ -41995,51 +41995,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "DURATION",
-    "category": "Başlangıç Noktası Bildirme - Enerji ve Şehir (Present Perfect - since + Past Simple)",
-    "tr": "Belediye 2021 yılında kıyı bölgesi için gelgit türbini çiftliğini devreye aldığından beri yerel karbon ayak izi belirgin biçimde azaldı.",
-    "ua": "Місце́вий вуглеце́вий слід помі́тно зме́ншився відто́ді, як мі́сто запусти́ло припли́вну електроста́нцію у 2021 ро́ці.",
-    "uaPron": "misTSEvıy vuhleTSEvıy slid poMİTno ZMENşıvsya vidTOdi yak MİSto zapusTIlo prıpLIVnu elektroSTANtsiyu u 2021 ROtsi",
+    "category": "Başlangıç Noktası Bildirme - Şehir ve Günlük Hayat (Present Perfect - since + Past Simple)",
+    "tr": "Belediye 2021 yılında merkezde bisiklet yolunu açtığından beri trafik gürültüsü belirgin biçimde azaldı.",
+    "ua": "Шум від тра́нспорту помі́тно зме́ншився відто́ді, як мі́сто відкри́ло велодорі́жку в це́нтрі у 2021 ро́ці.",
+    "uaPron": "şum vid TRANsportu poMİTno ZMENşıvsya vidTOdi yak MİSto vidKRIlo velodoRİJku v TSENtri u 2021 ROtsi",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The local carbon footprint shrinks noticeably since the city launched the tidal turbine farm in 2021.",
-        "pron": "dı LOUkıl KAARbın FUTprint şringks NOUtısıbli sins dı Sİti loonçt dı TAYdıl TÖRbayn faarm in TVENti TVENti-van",
+        "en": "The traffic noise shrinks noticeably since the city opened the bike lane in 2021.",
+        "pron": "dı TREfik noyz şringks NOUtısıbli sins dı Sİti OUpınd dı bayk leyn in TVENti TVENti-van",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'since + Past Simple' yan cümlesi geçmişteki bir kurulum anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('shrinks') kullanılmaz."
+        "whyNotTR": "'since + Past Simple' yan cümlesi geçmişteki bir olaydan bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('shrinks') kullanılmaz."
       },
       {
-        "en": "The local carbon footprint has shrunk noticeably since the city launched the tidal turbine farm in 2021.",
-        "pron": "dı LOUkıl KAARbın FUTprint hez şrangk NOUtısıbli sins dı Sİti loonçt dı TAYdıl TÖRbayn faarm in TVENti TVENti-van",
+        "en": "The traffic noise has shrunk noticeably since the city opened the bike lane in 2021.",
+        "pron": "dı TREfik noyz hez şrangk NOUtısıbli sins dı Sİti OUpınd dı bayk leyn in TVENti TVENti-van",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The local carbon footprint has shrunk noticeably for the city launched the turbine farm in 2021.",
-        "pron": "dı LOUkıl KAARbın FUTprint hez şrangk NOUtısıbli for dı Sİti loonçt dı TÖRbayn faarm in TVENti TVENti-van",
+        "en": "The traffic noise has shrunk noticeably for the city opened the bike lane in 2021.",
+        "pron": "dı TREfik noyz hez şrangk NOUtısıbli for dı Sİti OUpınd dı bayk leyn in TVENti TVENti-van",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
       },
       {
-        "en": "The city council launched the offshore tidal turbine farm along the strait in 2021.",
-        "pron": "dı Sİti KAUNsıl loonçt di oofŞOOR TAYdıl TÖRbayn faarm ıLONG dı streyt in TVENti TVENti-van",
+        "en": "The city council opened a new bike lane near the park in 2021.",
+        "pron": "dı Sİti KAUNsıl OUpınd ı nyuu bayk leyn niır dı paark in TVENti TVENti-van",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek yalnızca türbin çiftliğinin 2021'de açıldığını bildiren bitmiş bir Past Simple cümlesidir; süregelen ayak izi düşüşünü anlatmaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek yalnızca bisiklet yolunun 2021'de açıldığını bildiren bitmiş bir Past Simple cümlesidir; süregelen azalmayı anlatmaz."
       },
       {
-        "en": "The local carbon footprint has shrunk since the city has launched the turbine farm in 2021.",
-        "pron": "dı LOUkıl KAARbın FUTprint hez şrangk sins dı Sİti hez loonçt dı TÖRbayn faarm in TVENti TVENti-van",
+        "en": "The traffic noise has shrunk since the city has opened the bike lane in 2021.",
+        "pron": "dı TREfik noyz hez şrangk sins dı Sİti hez OUpınd dı bayk leyn in TVENti TVENti-van",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has launched') değil Past Simple ('launched') kullanılır."
+        "whyNotTR": "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has opened') değil Past Simple ('opened') kullanılır."
       }
     ],
-    "expTR": "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren azalmayı göstermek için düzensiz fiilin 3. haliyle Present Perfect ('has shrunk'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('launched') kullanılır.",
-    "expEN": "When 'since' introduces a clause, use Present Perfect ('has shrunk') in the main clause and Past Simple ('launched') in the 'since' clause.",
-    "expUA": "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has shrunk'), а після 'since' — Past Simple ('launched')."
+    "expTR": "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren azalmayı göstermek için düzensiz fiilin 3. haliyle Present Perfect ('has shrunk'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('opened') kullanılır.",
+    "expEN": "When 'since' introduces a clause, use Present Perfect ('has shrunk') in the main clause and Past Simple ('opened') in the 'since' clause.",
+    "expUA": "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has shrunk'), а після 'since' — Past Simple ('opened')."
   },
   {
     "level": "B1",
@@ -42142,98 +42142,98 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2008)",
-    "tr": "Arkeologlar eski sahil manastırının mahzeninde iyi korunmuş bir astronomik usturlap diski 2008 yılında ortaya çıkardı.",
-    "ua": "Архео́логи ви́явили до́бре збере́жений астрономі́чний диск астроля́бії у підва́лі старода́внього монастиря́ у 2008 ро́ці.",
-    "uaPron": "arheOlohı VIyavılı DOBre zbeREjenıy astronoMİÇnıy dısk astroLYAbiyi u pidVAli staroDAVnyoho monastıRYA u 2008 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Aile ve Hatıralar (Past Simple - in 2008)",
+    "tr": "Babam ve kardeşim 2008 yılında eski kilerde güzel bir gümüş çaydanlık buldu.",
+    "ua": "Мій ба́тько й брат знайшли́ гарни́й срі́бний ча́йник у старо́му підва́лі у 2008 ро́ці.",
+    "uaPron": "miy BATko y brat znayŞLI HARnıy SRİBnıy ÇAYnık u staROmu pidVAli u 2008 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have uncovered a well-preserved astrolabe disc in the abbey cellar in 2008.",
-        "pron": "aarkiALıcists hev anKAvırd ı vel-priZÖRVD EStrıleyb disk in di Ebi SElır in TVENti eyt",
+        "en": "My dad and brother have uncovered a lovely silver teapot in the cellar in 2008.",
+        "pron": "may ded end BRAdır hev anKAvırd ı LAVli SİLvır Tİİpat in dı SElır in TVENti eyt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2008' (2008 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have uncovered several medieval astronomical instruments in coastal abbeys.",
-        "pron": "aarkiALıcists hev anKAvırd SEvrıl medıİİvıl estrıNAmıkıl İNstrımınts in KOUS-tıl Ebiz",
+        "en": "My dad and brother have uncovered several old family items in our cellar.",
+        "pron": "may ded end BRAdır hev anKAvırd SEvrıl ould FEmıli AYtımz in aur SElır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı manastırlarında bulunan aletleri genel bir başarı olarak sunan Present Perfect cümlesidir; '2008 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kilerde bulunan eski eşyaları genel olarak anlatan Present Perfect cümlesidir; '2008 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did uncovered a well-preserved astrolabe disc in the cellar in 2008.",
-        "pron": "aarkiALıcists did anKAvırd ı vel-priZÖRVD EStrıleyb disk in dı SElır in TVENti eyt",
+        "en": "My dad and brother did uncovered a lovely silver teapot in the cellar in 2008.",
+        "pron": "may ded end BRAdır did anKAvırd ı LAVli SİLvır Tİİpat in dı SElır in TVENti eyt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Archaeologists uncovered a well-preserved astrolabe disc in the abbey cellar in 2008.",
-        "pron": "aarkiALıcists anKAvırd ı vel-priZÖRVD EStrıleyb disk in di Ebi SElır in TVENti eyt",
+        "en": "My dad and brother uncovered a lovely silver teapot in the cellar in 2008.",
+        "pron": "may ded end BRAdır anKAvırd ı LAVli SİLvır Tİİpat in dı SElır in TVENti eyt",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists uncover a well-preserved astrolabe disc in the abbey cellar in 2008.",
-        "pron": "aarkiALıcists anKAvır ı vel-priZÖRVD EStrıleyb disk in di Ebi SElır in TVENti eyt",
+        "en": "My dad and brother uncover a lovely silver teapot in the cellar in 2008.",
+        "pron": "may ded end BRAdır anKAvır ı LAVli SİLvır Tİİpat in dı SElır in TVENti eyt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 2008' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2008') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 2008') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2008'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2008') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2008') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2008'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Ekonomi ve Enerji (Present Perfect - overtaken)",
-    "tr": "Açık deniz rüzgar enerjisi üretimi bu yıl ilk kez bölgedeki doğal gaz santrallerinin üretimini geçti.",
-    "ua": "Виробі́ток морсько́ї вітрово́ї енерге́тики цьо́го ро́ку вперше переве́ршив виробі́ток газо́вих станцій у регіо́ні.",
-    "uaPron": "vıroBİtok morSKOyi vitroVOyi enerHEtıkı TSYOho ROku VPERşe pereVERşıv vıroBİtok haZOvıh STANtsiy u rehiOni",
+    "category": "Düzensiz Fiil V3 - Alışveriş ve Günlük Hayat (Present Perfect - overtaken)",
+    "tr": "Bu yıl kasabamızda internetten yemek siparişi ilk kez restoran ziyaretlerini geçti.",
+    "ua": "Цьо́го ро́ку в на́шому мі́сті онла́йн-замо́влення ї́жі впе́рше переве́ршили відві́дування рестора́нів.",
+    "uaPron": "TSYOho ROku v NAşomu MİSti onLAYN zaMOVlennya Yİji VPERşe pereVERşılı vidVİduvannya restoRAniv",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Offshore wind power generation has overtook natural gas plants in the region this year.",
-        "pron": "oofŞOOR vind PAUır cenıREYşın hez ouvırTUK NEçrıl ges plents in dı Rİİcın dis yiır",
+        "en": "Online food ordering has overtook restaurant visits in our town this year.",
+        "pron": "ONlayn fuud OORdırıng hez ouvırTUK REstırant Vİzıts in aur taun dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('overtook') değil 3. hali ('overtaken') kullanılmalıdır."
       },
       {
-        "en": "Offshore wind power generation overtook natural gas plants in the region last year.",
-        "pron": "oofŞOOR vind PAUır cenıREYşın ouvırTUK NEçrıl ges plents in dı Rİİcın lest yiır",
+        "en": "Online food ordering overtook restaurant visits in our town last year.",
+        "pron": "ONlayn fuud OORdırıng ouvırTUK REstırant Vİzıts in aur taun lest yiır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçişin geçen yıl (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu yıl' anlamını vermez."
       },
       {
-        "en": "Offshore wind power generation has overtaken natural gas plants in the region this year.",
-        "pron": "oofŞOOR vind PAUır cenıREYşın hez ouvırTEYkın NEçrıl ges plents in dı Rİİcın dis yiır",
+        "en": "Online food ordering has overtaken restaurant visits in our town this year.",
+        "pron": "ONlayn fuud OORdırıng hez ouvırTEYkın REstırant Vİzıts in aur taun dis yiır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Offshore wind power generation has overtaken natural gas plants in the region in 2019.",
-        "pron": "oofŞOOR vind PAUır cenıREYşın hez ouvırTEYkın NEçrıl ges plents in dı Rİİcın in TVENti NAYNtİİN",
+        "en": "Online food ordering has overtaken restaurant visits in our town in 2019.",
+        "pron": "ONlayn fuud OORdırıng hez ouvırTEYkın REstırant Vİzıts in aur taun in TVENti NAYNtİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2019' kesin geçmiş zaman zarfı olduğu için 'has overtaken' ile kullanılamaz."
       },
       {
-        "en": "Offshore wind power generation have overtaken natural gas plants in the region this year.",
-        "pron": "oofŞOOR vind PAUır cenıREYşın hev ouvırTEYkın NEçrıl ges plents in dı Rİİcın dis yiır",
+        "en": "Online food ordering have overtaken restaurant visits in our town this year.",
+        "pron": "ONlayn fuud OORdırıng hev ouvırTEYkın REstırant Vİzıts in aur taun dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Offshore wind power generation' sayılamayan tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Online food ordering' sayılamayan tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Henüz bitmemiş bir dönem ('this year') içinde ulaşılan yeni bir dönüm noktasını anlatırken düzensiz fiilin 3. haliyle 'has + V3 (overtake - overtook - overtaken)' kullanılır.",
+    "expTR": "Henüz bitmemiş bir dönem ('this year') içinde ulaşılan yeni bir durumu anlatırken düzensiz fiilin 3. haliyle 'has + V3 (overtake - overtook - overtaken)' kullanılır.",
     "expEN": "Use 'has + V3 (overtake - overtook - overtaken)' to report a milestone reached within an unfinished period ('this year').",
     "expUA": "Для повідомлення про досягнення нового рубежу в межах незавершеного періоду ('this year') вживається 'has + V3 (overtake - overtook - overtaken)'."
   },
@@ -42730,51 +42730,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 2007)",
-    "tr": "Deniz arkeologları sığ koyun kum tabakası altında sağlam bir Fenike ticaret gemisini 2007 yılında kazıp çıkardı.",
-    "ua": "Морські́ архео́логи розкопа́ли вцілі́ле фінікі́йське торго́ве су́дно під ша́ром піску́ в мі́лкій бу́хті у 2007 ро́ці.",
-    "uaPron": "morSKİ arheOlohı rozkoPAlı vtsiLİle finiKİYske torHOve SUDno pid ŞArom pisKU v milKİY BUHti u 2007 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Çocukluk ve Günlük Hayat (Past Simple - in 2007)",
+    "tr": "Çocuklar 2007 yılında sahildeki kumun altında küçük bir oyuncak tekne buldu.",
+    "ua": "Ді́ти знайшли́ мале́нький іграшко́вий чо́вен під піско́м на пля́жі у 2007 ро́ці.",
+    "uaPron": "Dİtı znayŞLI maLENkıy ihraşKOvıy ÇOven pid pisKOM na PLYAji u 2007 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Marine archaeologists have excavated an intact Phoenician trading vessel in the bay in 2007.",
-        "pron": "mıRİİN aarkiALıcists hev EKskıveytıd en inTEKT fıNİİşın TREYding VEsıl in dı bey in TVENti SEvın",
+        "en": "The kids have found a little toy boat under the sand at the beach in 2007.",
+        "pron": "dı kidz hev faund ı Lİtıl toy bout ANdır dı send et dı biiç in TVENti SEvın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Zaman zarfı çakışması: 'in 2007' (2007 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have excavated') ile kullanılamaz."
+        "whyNotTR": "Zaman zarfı çakışması: 'in 2007' (2007 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have found') ile kullanılamaz."
       },
       {
-        "en": "Marine archaeologists have excavated several ancient Mediterranean trading ships.",
-        "pron": "mıRİİN aarkiALıcists hev EKskıveytıd SEvrıl EYNşınt medıtıREYniın TREYding şips",
+        "en": "The kids have found several colorful shells and toys at the beach.",
+        "pron": "dı kidz hev faund SEvrıl KAlırfıl şelz end toyz et dı biiç",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz'de çıkarılan gemileri genel bir başarı olarak sunan Present Perfect cümlesidir; '2007 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden sahilde bulunan deniz kabuklarını ve oyuncakları genel olarak anlatan Present Perfect cümlesidir; '2007 yılında' bilgisini vermez."
       },
       {
-        "en": "Marine archaeologists did excavated an intact Phoenician trading vessel in the bay in 2007.",
-        "pron": "mıRİİN aarkiALıcists did EKskıveytıd en inTEKT fıNİİşın TREYding VEsıl in dı bey in TVENti SEvın",
+        "en": "The kids did found a little toy boat under the sand at the beach in 2007.",
+        "pron": "dı kidz did faund ı Lİtıl toy bout ANdır dı send et dı biiç in TVENti SEvın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('excavated') kullanılır."
+        "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('found') kullanılır."
       },
       {
-        "en": "Marine archaeologists excavated an intact Phoenician trading vessel in the bay in 2007.",
-        "pron": "mıRİİN aarkiALıcists EKskıveytıd en inTEKT fıNİİşın TREYding VEsıl in dı bey in TVENti SEvın",
+        "en": "The kids found a little toy boat under the sand at the beach in 2007.",
+        "pron": "dı kidz faund ı Lİtıl toy bout ANdır dı send et dı biiç in TVENti SEvın",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Marine archaeologists excavate an intact Phoenician trading vessel in the bay in 2007.",
-        "pron": "mıRİİN aarkiALıcists EKskıveyt en inTEKT fıNİİşın TREYding VEsıl in dı bey in TVENti SEvın",
+        "en": "The kids find a little toy boat under the sand at the beach in 2007.",
+        "pron": "dı kidz faynd ı Lİtıl toy bout ANdır dı send et dı biiç in TVENti SEvın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'in 2007' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('excavate') değil Past Simple ('excavated') kullanılmalıdır."
+        "whyNotTR": "'in 2007' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('find') değil Past Simple ('found') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2007') gerçekleşip tamamlanmış arkeolojik kazılar daima Past Simple (V2: excavated) ile ifade edilir.",
-    "expEN": "Completed archaeological excavations tied to a specific past year ('in 2007') always require the Past Simple (V2: excavated).",
-    "expUA": "Завершені археологічні розкопки в минулому, прив'язані до конкретного року ('in 2007'), завжди потребують Past Simple (V2: excavated)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2007') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: find - found - found) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2007') always require the Past Simple (V2: find - found - found).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2007'), завжди потребують Past Simple (V2: find - found - found)."
   },
   {
     "level": "B1",
@@ -42828,51 +42828,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Deneyim Sorusu - Kutup Keşfi ve Teknoloji (Present Perfect - ever / driven)",
-    "tr": "Kaşif Dr. Novak hiç erimekte olan kutup tundrası boyunca amfibik bir araştırma aracı sürdü mü?",
-    "ua": "Дослі́дник до́ктор Но́вак коли́-не́будь керува́в амфі́бійним дослі́дницьким всюдихо́дом по аркти́чній ту́ндрі?",
-    "uaPron": "dosLİDnık DOKtor NOvak koLI NEbud keruVAV amFİbiynım dosLİDnıtskım vsyudıHOdom po arkTIÇniy TUNdri",
+    "category": "Deneyim Sorusu - Seyahat ve Günlük Hayat (Present Perfect - ever / driven)",
+    "tr": "Kuzenim Mark hiç karlı dağ yolunda büyük bir karavan sürdü mü?",
+    "ua": "Мій двою́рідний брат Марк коли́-не́будь керува́в вели́ким буди́нком на коле́сах засні́женою гірсько́ю доро́гою?",
+    "uaPron": "miy dvoYUridnıy brat mark koLI NEbud keruVAV veLIkım buDINkom na koLEsah zasNİjenoyu hirsKOyu doROhoyu",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Did explorer Dr. Novak ever driven an amphibious research rover across thawing tundra?",
-        "pron": "did ikSPLOOrır DOKtır NOUvak Evır DRİvın en emFİbiıs riSÖRÇ ROUvır ıKROOS ΘOOing TANDrı",
+        "en": "Did my cousin Mark ever driven a big camper van on a snowy mountain road?",
+        "pron": "did may KAzın maark Evır DRİvın ı big KEMpır ven on ı SNOUii MAUNtın roud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('driven') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        "whyNotTR": "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('driven') kullanılmaz; ayrıca zaman belirtilmeyen hayat deneyimleri 'Has + özne + ever + V3' ile sorulur."
       },
       {
-        "en": "Has explorer Dr. Novak ever driven an amphibious research rover across thawing tundra?",
-        "pron": "hez ikSPLOOrır DOKtır NOUvak Evır DRİvın en emFİbiıs riSÖRÇ ROUvır ıKROOS ΘOOing TANDrı",
+        "en": "Has my cousin Mark ever driven a big camper van on a snowy mountain road?",
+        "pron": "hez may KAzın maark Evır DRİvın ı big KEMpır ven on ı SNOUii MAUNtın roud",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Explorer Dr. Novak drove an amphibious rover across Siberia during his mission last June.",
-        "pron": "ikSPLOOrır DOKtır NOUvak drouv en emFİbiıs ROUvır ıKROOS sayBİİriı DUring hiz Mİşın lest cuun",
+        "en": "My cousin Mark drove a big camper van through the mountains during his trip last June.",
+        "pron": "may KAzın maark drouv ı big KEMpır ven θruu dı MAUNtınz DUring hiz trip lest cuun",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen haziranda Sibirya'daki görevde gerçekleşmiş bitmiş bir sürüşü bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen hazirandaki gezide gerçekleşmiş bitmiş bir sürüşü bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
       },
       {
-        "en": "Have explorer Dr. Novak ever driven an amphibious research rover across thawing tundra?",
-        "pron": "hev ikSPLOOrır DOKtır NOUvak Evır DRİvın en emFİbiıs riSÖRÇ ROUvır ıKROOS ΘOOing TANDrı",
+        "en": "Have my cousin Mark ever driven a big camper van on a snowy mountain road?",
+        "pron": "hev may KAzın maark Evır DRİvın ı big KEMpır ven on ı SNOUii MAUNtın roud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Explorer Dr. Novak' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My cousin Mark' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Has explorer Dr. Novak never driven an amphibious research rover across thawing tundra?",
-        "pron": "hez ikSPLOOrır DOKtır NOUvak NEvır DRİvın en emFİbiıs riSÖRÇ ROUvır ıKROOS ΘOOing TANDrı",
+        "en": "Has my cousin Mark never driven a big camper van on a snowy mountain road?",
+        "pron": "hez may KAzın maark NEvır DRİvın ı big KEMpır ven on ı SNOUii MAUNtın roud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
       }
     ],
-    "expTR": "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (drive - drove - driven)' kalıbı kullanılır.",
-    "expEN": "Use 'Has + singular subject + ever + V3 (drive - drove - driven)' to ask about career experiences without a specific past time.",
-    "expUA": "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (drive - drove - driven)'."
+    "expTR": "Tekil öznelerle hayat boyu edinilen deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (drive - drove - driven)' kalıbı kullanılır.",
+    "expEN": "Use 'Has + singular subject + ever + V3 (drive - drove - driven)' to ask about life experiences without a specific past time.",
+    "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (drive - drove - driven)'."
   },
   {
     "level": "B1",
@@ -43024,46 +43024,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Çoktan Tamamlanan Eylem - Enerji ve Altyapı (Present Perfect - already)",
-    "tr": "Kıyı mühendisleri kış fırtınaları başlamadan önce açık deniz rüzgar türbini temellerini çoktan güçlendirdi.",
-    "ua": "Берегові́ інжене́ри вже зміцни́ли фунда́менти морськи́х вітрови́х турбі́н пе́ред зимо́вими што́рмами.",
-    "uaPron": "berehoVİ injeNErı vje zmitsNIlı funDAmentı morSKIH vitroVIH turBİN PEred zıMOvımı ŞTORmamı",
+    "category": "Çoktan Tamamlanan Eylem - Ev ve Bahçe (Present Perfect - already)",
+    "tr": "Babam ve amcam kış fırtınaları başlamadan önce eski bahçe çitini çoktan güçlendirdi.",
+    "ua": "Мій та́то й дя́дько вже зміцни́ли стару́ садо́ву огоро́жу пе́ред зимо́вими што́рмами.",
+    "uaPron": "miy TAto y DYADko vje zmitsNIlı staRU saDOvu ohoROju PEred zıMOvımı ŞTORmamı",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Coastal engineers have already strengthened the offshore wind turbine foundations.",
-        "pron": "KOUS-tıl encıNİİRZ hev oolREdi STRENGθınd di oofŞOOR vind TÖRbayn faunDEYşınz",
+        "en": "My dad and uncle have already strengthened the old garden fence.",
+        "pron": "may ded end ANGkıl hev oolREdi STRENGθınd di ould GAARdın fens",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Coastal engineers already strengthen the offshore wind turbine foundations.",
-        "pron": "KOUS-tıl encıNİİRZ oolREdi STRENGθın di oofŞOOR vind TÖRbayn faunDEYşınz",
+        "en": "My dad and uncle already strengthen the old garden fence.",
+        "pron": "may ded end ANGkıl oolREdi STRENGθın di ould GAARdın fens",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('strengthen') değil Present Perfect ('have already strengthened') kullanılmalıdır."
       },
       {
-        "en": "Coastal engineers strengthened the wind turbine foundations last October.",
-        "pron": "KOUS-tıl encıNİİRZ STRENGθınd dı vind TÖRbayn faunDEYşınz lest akTOUbır",
+        "en": "My dad and uncle strengthened the old garden fence last October.",
+        "pron": "may ded end ANGkıl STRENGθınd di ould GAARdın fens lest akTOUbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek temellerin geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek çitin geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "Coastal engineers have strengthened the offshore wind turbine foundations yet.",
-        "pron": "KOUS-tıl encıNİİRZ hev STRENGθınd di oofŞOOR vind TÖRbayn faunDEYşınz yet",
+        "en": "My dad and uncle have strengthened the old garden fence yet.",
+        "pron": "may ded end ANGkıl hev STRENGθınd di ould GAARdın fens yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "Coastal engineers has already strengthened the offshore wind turbine foundations.",
-        "pron": "KOUS-tıl encıNİİRZ hez oolREdi STRENGθınd di oofŞOOR vind TÖRbayn faunDEYşınz",
+        "en": "My dad and uncle has already strengthened the old garden fence.",
+        "pron": "may ded end ANGkıl hez oolREdi STRENGθınd di ould GAARdın fens",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Coastal engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My dad and uncle' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "Olumlu cümlelerde önleyici bir çalışmanın beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (strengthened)' kullanılır.",
@@ -43318,51 +43318,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2006)",
-    "tr": "Arkeologlar antik liman deposunun tabanı altında mühürlü bir zeytinyağı amforası koleksiyonu 2006 yılında gün yüzüne çıkardı.",
-    "ua": "Архео́логи ви́явили коле́кцію запеча́таних а́мфор для оливково́ї олі́ї під підло́гою анти́чного скла́ду у 2006 ро́ці.",
-    "uaPron": "arheOlohı VIyavılı koLEKtsiyu zapeÇAtanıh AMfor dlya oLIVkovoyi oLİyi pid pidLOHoyu anTIÇnoho SKLAdu u 2006 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Aile ve Hatıralar (Past Simple - in 2006)",
+    "tr": "Büyükanne ve büyükbabam 2006 yılında eski döşeme tahtalarının altında bir kutu aile mektubu ortaya çıkardı.",
+    "ua": "Мої́ бабу́ся й діду́сь знайшли́ коро́бку сіме́йних листі́в під ста́рими до́шками у 2006 ро́ці.",
+    "uaPron": "moYİ baBUsya y diDUS znayŞLI koROBku siMEYnıh lısTİV pid staRImı DOŞkamı u 2006 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have uncovered a collection of sealed olive-oil amphorae beneath the warehouse in 2006.",
-        "pron": "aarkiALıcists hev anKAvırd ı kıLEKşın ov siild ALıv-oyl EMfırii biNİİθ dı VEIRhaus in TVENti siks",
+        "en": "My grandparents have uncovered a box of old family letters beneath the floorboards in 2006.",
+        "pron": "may GRENDperınts hev anKAvırd ı baks ov ould FEmıli LEtırz biNİİθ dı FLOORboordz in TVENti siks",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2006' (2006 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have uncovered several collections of ancient amphorae in Mediterranean ports.",
-        "pron": "aarkiALıcists hev anKAvırd SEvrıl kıLEKşınz ov EYNşınt EMfırii in medıtıREYniın poorts",
+        "en": "My grandparents have uncovered several boxes of old family letters in the house.",
+        "pron": "may GRENDperınts hev anKAvırd SEvrıl BAKsız ov ould FEmıli LEtırz in dı haus",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan amforaları genel bir başarı olarak sunan Present Perfect cümlesidir; '2006 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden evde bulunan mektup kutularını genel olarak anlatan Present Perfect cümlesidir; '2006 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did uncovered a collection of sealed amphorae beneath the warehouse in 2006.",
-        "pron": "aarkiALıcists did anKAvırd ı kıLEKşın ov siild EMfırii biNİİθ dı VEIRhaus in TVENti siks",
+        "en": "My grandparents did uncovered a box of old family letters beneath the floorboards in 2006.",
+        "pron": "may GRENDperınts did anKAvırd ı baks ov ould FEmıli LEtırz biNİİθ dı FLOORboordz in TVENti siks",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Archaeologists uncovered a collection of sealed olive-oil amphorae beneath the warehouse in 2006.",
-        "pron": "aarkiALıcists anKAvırd ı kıLEKşın ov siild ALıv-oyl EMfırii biNİİθ dı VEIRhaus in TVENti siks",
+        "en": "My grandparents uncovered a box of old family letters beneath the floorboards in 2006.",
+        "pron": "may GRENDperınts anKAvırd ı baks ov ould FEmıli LEtırz biNİİθ dı FLOORboordz in TVENti siks",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists uncover a collection of sealed olive-oil amphorae beneath the warehouse in 2006.",
-        "pron": "aarkiALıcists anKAvır ı kıLEKşın ov siild ALıv-oyl EMfırii biNİİθ dı VEIRhaus in TVENti siks",
+        "en": "My grandparents uncover a box of old family letters beneath the floorboards in 2006.",
+        "pron": "may GRENDperınts anKAvır ı baks ov ould FEmıli LEtırz biNİİθ dı FLOORboordz in TVENti siks",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 2006' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2006') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 2006') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2006'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2006') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2006') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2006'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
@@ -43465,46 +43465,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Denizcilik ve Yönetim (Present Perfect - upheld)",
-    "tr": "Denizcilik düzenleme kurulu az önce korunan balina üreme sularında gemi hız sınırlarını sıkılaştıran kuralı onayladı.",
-    "ua": "Морська́ регулято́рна ра́да що́йно підтри́мала пра́вило, яке́ поси́лює обме́ження шви́дкості су́ден у зо́нах розмно́ження киті́в.",
-    "uaPron": "morSKA rehulyaTORna RAda ŞÇOYno pidTRImala PRAvılo yaKE poSIlyuye obMEjennya ŞVIDkosti SUden u ZOnah rozmNOjennya kıTİV",
+    "category": "Düzensiz Fiil V3 - Okul ve Günlük Hayat (Present Perfect - upheld)",
+    "tr": "Okul komitesi az önce oyun alanının yakınında araba hız sınırlarını sıkılaştıran kuralı onayladı.",
+    "ua": "Шкільни́й коміте́т що́йно підтри́мав пра́вило, яке́ поси́лює обме́ження шви́дкості авто́ бі́ля майда́нчика.",
+    "uaPron": "şkilNIY komiTET ŞÇOYno pidTRImav PRAvılo yaKE poSIlyuye obMEjennya ŞVIDkosti avTO Bİlya mayDANçıka",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The maritime regulatory board has just upholded the rule tightening ship speed limits in whale zones.",
-        "pron": "dı MErıtaym REGyulıtoori boord hez cast apHOULdıd dı ruul TAYtning şip spiid Lİmıts in veyl zounz",
+        "en": "The school committee has just upholded the rule tightening car speed limits near the playground.",
+        "pron": "dı skuul kıMİti hez cast apHOULdıd dı ruul TAYtning kaar spiid Lİmıts niır dı PLEYgraund",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'uphold' düzensiz bir fiildir; 3. hali '-ed' alarak 'upholded' değil 'upheld' olur."
       },
       {
-        "en": "The maritime regulatory board upheld the rule tightening ship speed limits last Tuesday.",
-        "pron": "dı MErıtaym REGyulıtoori boord apHELD dı ruul TAYtning şip spiid Lİmıts lest TUUZdey",
+        "en": "The school committee upheld the rule tightening car speed limits last Tuesday.",
+        "pron": "dı skuul kıMİti apHELD dı ruul TAYtning kaar spiid Lİmıts lest TUUZdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kuralın geçen salı onaylandığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The maritime regulatory board has just upheld the rule yesterday morning.",
-        "pron": "dı MErıtaym REGyulıtoori boord hez cast apHELD dı ruul YEStırdey MOORning",
+        "en": "The school committee has just upheld the rule yesterday morning.",
+        "pron": "dı skuul kıMİti hez cast apHELD dı ruul YEStırdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has upheld' ile kullanılamaz."
       },
       {
-        "en": "The maritime regulatory board has just upheld the rule tightening ship speed limits in whale zones.",
-        "pron": "dı MErıtaym REGyulıtoori boord hez cast apHELD dı ruul TAYtning şip spiid Lİmıts in veyl zounz",
+        "en": "The school committee has just upheld the rule tightening car speed limits near the playground.",
+        "pron": "dı skuul kıMİti hez cast apHELD dı ruul TAYtning kaar spiid Lİmıts niır dı PLEYgraund",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The maritime regulatory board have just upheld the rule tightening ship speed limits in whale zones.",
-        "pron": "dı MErıtaym REGyulıtoori boord hev cast apHELD dı ruul TAYtning şip spiid Lİmıts in veyl zounz",
+        "en": "The school committee have just upheld the rule tightening car speed limits near the playground.",
+        "pron": "dı skuul kıMİti hev cast apHELD dı ruul TAYtning kaar spiid Lİmıts niır dı PLEYgraund",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The maritime regulatory board' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The school committee' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (uphold - upheld - upheld)' kullanılır.",
@@ -43661,51 +43661,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Denizcilik Tarihi ve Koruma (Present Perfect - yet)",
-    "tr": "Denizcilik mirası arşivi henüz amiral gemisi batığından çıkarılan on sekizinci yüzyıl bronz sekstantını restore etmedi.",
-    "ua": "Архі́в морсько́ї спа́дщини ще не відреставрува́в бро́нзовий секста́нт вісімна́дцятого столі́ття із зато́нулого фла́гмана.",
-    "uaPron": "arHİV morSKOyi SPADşçını şçe ne vidrestavruVAV BRONzovıy sekSTANT visimNADtsyatoho stoLİTtya iz zaTOnuloho FLAHmana",
+    "category": "Henüz Tamamlanmamış Eylem - Aile ve Günlük Hayat (Present Perfect - yet)",
+    "tr": "Mahalledeki tamirci henüz dedemin eski ahşap radyosunu restore etmedi.",
+    "ua": "Місце́ва майсте́рня ще не відреставрува́ла старе́ дерев'я́не ра́діо мого́ дідуся́.",
+    "uaPron": "misTSEva maySTERnya şçe ne vidrestavruVAla staRE derevYAne RAdio moHO diduSYA",
     "correctIndex": 4,
     "options": [
       {
-        "en": "The maritime heritage archive didn't restored the eighteenth-century bronze sextant yet.",
-        "pron": "dı MErıtaym HErıtıc AARkayv Dİdınt riSTOORD di eyTİİNΘ-SENçəri branz SEKStınt yet",
+        "en": "The local repair shop didn't restored my grandfather's old wooden radio yet.",
+        "pron": "dı LOUkıl riPEİR şap Dİdınt riSTOORD may GRENDfaadırz ould VUdın REYdiou yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "The maritime heritage archive restored the bronze sextant last Friday.",
-        "pron": "dı MErıtaym HErıtıc AARkayv riSTOORD dı branz SEKStınt lest FRAYdey",
+        "en": "The local repair shop restored the old wooden radio last Friday.",
+        "pron": "dı LOUkıl riPEİR şap riSTOORD di ould VUdın REYdiou lest FRAYdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek sekstantın geçen cuma restore edildiğini bildiren olumlu bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek radyonun geçen cuma restore edildiğini bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "The maritime heritage archive hasn't already restored the bronze sextant yet.",
-        "pron": "dı MErıtaym HErıtıc AARkayv HEzınt oolREdi riSTOORD dı branz SEKStınt yet",
+        "en": "The local repair shop hasn't already restored the old wooden radio yet.",
+        "pron": "dı LOUkıl riPEİR şap HEzınt oolREdi riSTOORD di ould VUdın REYdiou yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "The maritime heritage archive haven't restored the eighteenth-century bronze sextant yet.",
-        "pron": "dı MErıtaym HErıtıc AARkayv HEvınt riSTOORD di eyTİİNΘ-SENçəri branz SEKStınt yet",
+        "en": "The local repair shop haven't restored my grandfather's old wooden radio yet.",
+        "pron": "dı LOUkıl riPEİR şap HEvınt riSTOORD may GRENDfaadırz ould VUdın REYdiou yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The maritime heritage archive' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'The local repair shop' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       },
       {
-        "en": "The maritime heritage archive hasn't restored the eighteenth-century bronze sextant yet.",
-        "pron": "dı MErıtaym HErıtıc AARkayv HEzınt riSTOORD di eyTİİNΘ-SENçəri branz SEKStınt yet",
+        "en": "The local repair shop hasn't restored my grandfather's old wooden radio yet.",
+        "pron": "dı LOUkıl riPEİR şap HEzınt riSTOORD may GRENDfaadırz ould VUdın REYdiou yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Beklenen bir koruma işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (restored) + yet' kalıbı kullanılır.",
-    "expEN": "Use 'hasn't + V3 (restored) + yet' with singular subjects to state that an expected restoration task is not finished yet.",
-    "expUA": "Щоб повідомити, що очікувану реставрацію ще не завершено, в однині вживається 'hasn't + V3 (restored) + yet'."
+    "expTR": "Beklenen bir onarım işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (restored) + yet' kalıbı kullanılır.",
+    "expEN": "Use 'hasn't + V3 (restored) + yet' with singular subjects to state that an expected repair task is not finished yet.",
+    "expUA": "Щоб повідомити, що очікуваний ремонт ще не завершено, в однині вживається 'hasn't + V3 (restored) + yet'."
   },
   {
     "level": "B1",
@@ -43857,100 +43857,100 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Yenilenebilir Enerji (so far this year vs last year)",
-    "tr": "Yenilenebilir enerji kooperatifimiz bu yıl şimdiye kadar dağ akarsularına on dokuz mikro hidroelektrik türbini devreye aldı.",
-    "ua": "Наш кооперати́в відновлюваної енерге́тики цьо́го ро́ку наразі ввів в експлуата́цію дев'ятна́дцять мі́кро-ГЕС на гірськи́х стру́мках.",
-    "uaPron": "naş kooperaTIV vidNOVlyuvanoyi enerHEtıkı TSYOho ROku naRAzi vviv v ekspluaTAtsiyu devyatNADtsyat MİKro-hes na hirsKIH STRUMkah",
+    "category": "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Mahalle ve Günlük Hayat (so far this year vs last year)",
+    "tr": "Mahalle grubumuz bu yıl şimdiye kadar parkta on dokuz yeni bank kurdu.",
+    "ua": "На́ша сусі́дська гру́па цьо́го ро́ку нара́зі встанови́ла дев'ятна́дцять нови́х ла́вок у па́рку.",
+    "uaPron": "NAşa suSİDska HRUpa TSYOho ROku naRAzi vstanoVIla devyatNADtsyat noVIH LAvok u PARku",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Our renewable grid cooperative has commissioned nineteen micro-hydro turbines on mountain streams so far this year.",
-        "pron": "aur riNYUUıbıl grid kouAPrıtiv hez kıMİşınd naynTİİN MAYkrou-HAYdrou TÖRbaynz on MAUNtın striimz sou faar dis yiır",
+        "en": "Our neighborhood group has installed nineteen new benches in the park so far this year.",
+        "pron": "aur NEYbırhud gruup hez inSTOOLD naynTİİN nyuu BENçız in dı paark sou faar dis yiır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Our renewable grid cooperative commissioned nineteen micro-hydro turbines on mountain streams so far this year.",
-        "pron": "aur riNYUUıbıl grid kouAPrıtiv kıMİşınd naynTİİN MAYkrou-HAYdrou TÖRbaynz on MAUNtın striimz sou faar dis yiır",
+        "en": "Our neighborhood group installed nineteen new benches in the park so far this year.",
+        "pron": "aur NEYbırhud gruup inSTOOLD naynTİİN nyuu BENçız in dı paark sou faar dis yiır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('commissioned') değil Present Perfect ('has commissioned') gerektirir."
+        "whyNotTR": "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('installed') değil Present Perfect ('has installed') gerektirir."
       },
       {
-        "en": "Our renewable grid cooperative commissioned nineteen micro-hydro turbines on mountain streams last year.",
-        "pron": "aur riNYUUıbıl grid kouAPrıtiv kıMİşınd naynTİİN MAYkrou-HAYdrou TÖRbaynz on MAUNtın striimz lest yiır",
+        "en": "Our neighborhood group installed nineteen new benches in the park last year.",
+        "pron": "aur NEYbırhud gruup inSTOOLD naynTİİN nyuu BENçız in dı paark lest yiır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek türbinlerin geçen yıl (tamamlanmış bir dönemde) devreye alındığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek bankların geçen yıl (tamamlanmış bir dönemde) kurulduğunu bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
       },
       {
-        "en": "Our renewable grid cooperative commissions nineteen micro-hydro turbines on mountain streams so far this year.",
-        "pron": "aur riNYUUıbıl grid kouAPrıtiv kıMİşınz naynTİİN MAYkrou-HAYdrou TÖRbaynz on MAUNtın striimz sou faar dis yiır",
+        "en": "Our neighborhood group installs nineteen new benches in the park so far this year.",
+        "pron": "aur NEYbırhud gruup inSTOOLZ naynTİİN nyuu BENçız in dı paark sou faar dis yiır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('commissions') kullanılmaz."
+        "whyNotTR": "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken sayıyı anlatır; Geniş Zaman ('installs') kullanılmaz."
       },
       {
-        "en": "Our renewable grid cooperative have commissioned nineteen micro-hydro turbines on mountain streams so far this year.",
-        "pron": "aur riNYUUıbıl grid kouAPrıtiv hev kıMİşınd naynTİİN MAYkrou-HAYdrou TÖRbaynz on MAUNtın striimz sou faar dis yiır",
+        "en": "Our neighborhood group have installed nineteen new benches in the park so far this year.",
+        "pron": "aur NEYbırhud gruup hev inSTOOLD naynTİİN nyuu BENçız in dı paark sou faar dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Our renewable grid cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our neighborhood group' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has commissioned') kullanılır.",
-    "expEN": "Use Present Perfect ('has commissioned') with unfinished time periods like 'so far this year' to express cumulative installations.",
-    "expUA": "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has commissioned')."
+    "expTR": "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has installed') kullanılır.",
+    "expEN": "Use Present Perfect ('has installed') with unfinished time periods like 'so far this year' to express cumulative results.",
+    "expUA": "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has installed')."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 2005)",
-    "tr": "Deniz arkeologları eski liman çamurunun içinden mühürlü bir Roma bakır pusula kutusunu 2005 yılında çıkardı.",
-    "ua": "Морські́ архео́логи діста́ли запеча́тану ри́мську мі́дну скри́ньку для ко́мпаса з по́ртового му́лу у 2005 ро́ці.",
-    "uaPron": "morSKİ arheOlohı disTAlı zapeÇAtanu RIMsku MİDnu SKRINku dlya KOMpasa z PORtovoho MUlu u 2005 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Günlük Hayat ve Aile (Past Simple - in 2005)",
+    "tr": "Kuzenim 2005 yılında çamurlu göletten düşürdüğü araba anahtarlarını çıkardı.",
+    "ua": "Мій двою́рідний брат діста́в ключі́ від маши́ни з каламу́тного ста́вка у 2005 ро́ці.",
+    "uaPron": "miy dvoYUridnıy brat disTAV klyuÇİ vid maŞInı z kalaMUTnoho stavKA u 2005 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Marine archaeologists have retrieved a sealed Roman copper compass box from the harbor silt in 2005.",
-        "pron": "mıRİİN aarkiALıcists hev riTRİİVD ı siild ROUmın KApır KAMpıs baks fram dı HAARbır silt in TVENti fayv",
+        "en": "My cousin has retrieved his dropped car keys from the muddy pond in 2005.",
+        "pron": "may KAzın hez riTRİİVD hiz drapt kaar kiiz fram dı MAdi pand in TVENti fayv",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Zaman zarfı çakışması: 'in 2005' (2005 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have retrieved') ile kullanılamaz."
+        "whyNotTR": "Zaman zarfı çakışması: 'in 2005' (2005 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('has retrieved') ile kullanılamaz."
       },
       {
-        "en": "Marine archaeologists have retrieved several Roman navigation instruments from ancient harbors.",
-        "pron": "mıRİİN aarkiALıcists hev riTRİİVD SEvrıl ROUmın nevıGEYşın İNstrımınts fram EYNşınt HAARbırz",
+        "en": "My cousin has retrieved several lost items from that muddy pond.",
+        "pron": "may KAzın hez riTRİİVD SEvrıl loost AYtımz fram det MAdi pand",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden antik limanlardan çıkarılan aletleri genel bir başarı olarak sunan Present Perfect cümlesidir; '2005 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden göletten çıkarılan kayıp eşyaları genel olarak anlatan Present Perfect cümlesidir; '2005 yılında' bilgisini vermez."
       },
       {
-        "en": "Marine archaeologists did retrieved a sealed Roman compass box from the silt in 2005.",
-        "pron": "mıRİİN aarkiALıcists did riTRİİVD ı siild ROUmın KAMpıs baks fram dı silt in TVENti fayv",
+        "en": "My cousin did retrieved his dropped car keys from the muddy pond in 2005.",
+        "pron": "may KAzın did riTRİİVD hiz drapt kaar kiiz fram dı MAdi pand in TVENti fayv",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('retrieved') kullanılır."
       },
       {
-        "en": "Marine archaeologists retrieved a sealed Roman copper compass box from the harbor silt in 2005.",
-        "pron": "mıRİİN aarkiALıcists riTRİİVD ı siild ROUmın KApır KAMpıs baks fram dı HAARbır silt in TVENti fayv",
+        "en": "My cousin retrieved his dropped car keys from the muddy pond in 2005.",
+        "pron": "may KAzın riTRİİVD hiz drapt kaar kiiz fram dı MAdi pand in TVENti fayv",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Marine archaeologists retrieve a sealed Roman copper compass box from the harbor silt in 2005.",
-        "pron": "mıRİİN aarkiALıcists riTRİİV ı siild ROUmın KApır KAMpıs baks fram dı HAARbır silt in TVENti fayv",
+        "en": "My cousin retrieves his dropped car keys from the muddy pond in 2005.",
+        "pron": "may KAzın riTRİİVZ hiz drapt kaar kiiz fram dı MAdi pand in TVENti fayv",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'in 2005' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('retrieve') değil Past Simple ('retrieved') kullanılmalıdır."
+        "whyNotTR": "'in 2005' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('retrieves') değil Past Simple ('retrieved') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2005') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: retrieved) ile ifade edilir.",
-    "expEN": "Completed archaeological recoveries tied to a specific past year ('in 2005') always require the Past Simple (V2: retrieved).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2005'), завжди потребують Past Simple (V2: retrieved)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2005') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: retrieved) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2005') always require the Past Simple (V2: retrieved).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2005'), завжди потребують Past Simple (V2: retrieved)."
   },
   {
     "level": "B1",
@@ -44053,46 +44053,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Altyapı ve Mühendislik (Present Perfect - overcome)",
-    "tr": "Kuzey demiryolu konsorsiyumu az önce kutup hattı boyunca ciddi donmuş toprak dengesizliği sorunlarının üstesinden geldi.",
-    "ua": "Півні́чний залізни́чний консо́рціум що́йно подола́в серйо́зну нестабі́льність ві́чної мерзлоти́ вздовж аркти́чної лі́нії.",
-    "uaPron": "pivNİÇnıy zalizNIÇnıy konSORtsium ŞÇOYno podoLAV serYOZnu nestaBİLlist VİÇnoyi merzloTI vzdovj arkTIÇnoyi Lİniyi",
+    "category": "Düzensiz Fiil V3 - Spor ve Günlük Hayat (Present Perfect - overcome)",
+    "tr": "Yerel tenis kulübümüz az önce açık kortlardaki ciddi su birikintisi sorunlarının üstesinden geldi.",
+    "ua": "Наш місце́вий те́нісний клуб що́йно подола́в серйо́зні пробле́ми з відве́денням води́ на відкри́тих ко́ртах.",
+    "uaPron": "naş misTSEvıy TEnisnıy klub ŞÇOYno podoLAV serYOZni probLEmı z vidVEdennyam voDI na vidKRItıh KORtah",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The northern rail consortium has just overcame severe permafrost instability along the Arctic line.",
-        "pron": "dı NOORdırn reyl kınSOORşiım hez cast ouvırKEYM sıVİİR PÖRmıfrost instıBİLİti ıLONG di AARKtik layn",
+        "en": "Our local tennis club has just overcame serious drainage problems on the outdoor courts.",
+        "pron": "aur LOUkıl TEnıs klab hez cast ouvırKEYM Sİİriıs DREYnic PRABlımz on di AUTdoor koorts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('overcame') değil 3. hali ('overcome') kullanılmalıdır ('overcome - overcame - overcome')."
       },
       {
-        "en": "The northern rail consortium overcame severe permafrost instability last Tuesday.",
-        "pron": "dı NOORdırn reyl kınSOORşiım ouvırKEYM sıVİİR PÖRmıfrost instıBİLİti lest TUUZdey",
+        "en": "Our local tennis club overcame serious drainage problems last Tuesday.",
+        "pron": "aur LOUkıl TEnıs klab ouvırKEYM Sİİriıs DREYnic PRABlımz lest TUUZdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek sorunun geçen salı aşıldığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The northern rail consortium has just overcome permafrost instability yesterday morning.",
-        "pron": "dı NOORdırn reyl kınSOORşiım hez cast ouvırKAM PÖRmıfrost instıBİLİti YEStırdey MOORning",
+        "en": "Our local tennis club has just overcome drainage problems yesterday morning.",
+        "pron": "aur LOUkıl TEnıs klab hez cast ouvırKAM DREYnic PRABlımz YEStırdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has overcome' ile kullanılamaz."
       },
       {
-        "en": "The northern rail consortium has just overcome severe permafrost instability along the Arctic line.",
-        "pron": "dı NOORdırn reyl kınSOORşiım hez cast ouvırKAM sıVİİR PÖRmıfrost instıBİLİti ıLONG di AARKtik layn",
+        "en": "Our local tennis club has just overcome serious drainage problems on the outdoor courts.",
+        "pron": "aur LOUkıl TEnıs klab hez cast ouvırKAM Sİİriıs DREYnic PRABlımz on di AUTdoor koorts",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The northern rail consortium have just overcome severe permafrost instability along the Arctic line.",
-        "pron": "dı NOORdırn reyl kınSOORşiım hev cast ouvırKAM sıVİİR PÖRmıfrost instıBİLİti ıLONG di AARKtik layn",
+        "en": "Our local tennis club have just overcome serious drainage problems on the outdoor courts.",
+        "pron": "aur LOUkıl TEnıs klab hev cast ouvırKAM Sİİriıs DREYnic PRABlımz on di AUTdoor koorts",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The northern rail consortium' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our local tennis club' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (overcome - overcame - overcome)' kullanılır.",
@@ -44298,51 +44298,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "DURATION",
-    "category": "Süreç Bildirme - Ekoloji ve Koruma (Present Perfect - for)",
-    "tr": "Kuzey yaban hayatı merkezi neredeyse yirmi altı yıldır yüksek tundra göllerindeki göçmen kuğu sürülerini izliyor.",
-    "ua": "Півні́чний центр ди́кої приро́ди відсте́жує згра́ї перелі́тних лебеді́в на висо́ких ту́ндрових озе́рах ма́йже два́дцять шість ро́ків.",
-    "uaPron": "pivNİÇnıy tsentr DIkoyi prıROdı vidSTEjuye ZHRAyi pereLİTnıh lebeDİV na vıSOkıh TUNdrovıh oZErah MAYje DVADtsyat şist ROkiv",
+    "category": "Süreç Bildirme - Hobi ve Doğa (Present Perfect - for)",
+    "tr": "Yerel kuş gözlem kulübümüz neredeyse yirmi altı yıldır kasaba gölündeki kuğu ailelerini izliyor.",
+    "ua": "Наш місце́вий клуб спостере́ження за птаха́ми сте́жить за сім'я́ми лебеді́в на місько́му о́зері ма́йже два́дцять шість ро́ків.",
+    "uaPron": "naş misTSEvıy klub sposteREjennya za ptaHAmı STEjıt za simYAmı lebeDİV na misKOmu Ozeri MAYje DVADtsyat şist ROkiv",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The northern wildlife center monitors migratory swan flocks on tundra lakes for nearly twenty-six years.",
-        "pron": "dı NOORdırn VAYLDlayf SENtır MAnıtırz MAYgrıtoori svan flaks on TANDrı leyks for NİİRli TVENti-siks yiırz",
+        "en": "Our local birdwatching club monitors the swan families on the town lake for nearly twenty-six years.",
+        "pron": "aur LOUkıl BÖRDvaçing klab MAnıtırz dı svan FEmıliiz on dı taun leyk for NİİRli TVENti-siks yiırz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Süreçte Geniş Zaman hatası: 'for nearly twenty-six years' (neredeyse yirmi altı yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        "whyNotTR": "Süreçte Geniş Zaman hatası: 'for nearly twenty-six years' (neredeyse yirmi altı yıldır) geçmişten bugüne süren bir gözlemi anlatır; Geniş Zaman ('monitors') kullanılmaz."
       },
       {
-        "en": "The northern wildlife center has monitored swan flocks here since nearly twenty-six years.",
-        "pron": "dı NOORdırn VAYLDlayf SENtır hez MAnıtırd svan flaks hiır sins NİİRli TVENti-siks yiırz",
+        "en": "Our local birdwatching club has monitored swan families here since nearly twenty-six years.",
+        "pron": "aur LOUkıl BÖRDvaçing klab hez MAnıtırd svan FEmıliiz hiır sins NİİRli TVENti-siks yiırz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'nearly twenty-six years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
       },
       {
-        "en": "The northern wildlife center has monitored migratory swan flocks on tundra lakes for nearly twenty-six years.",
-        "pron": "dı NOORdırn VAYLDlayf SENtır hez MAnıtırd MAYgrıtoori svan flaks on TANDrı leyks for NİİRli TVENti-siks yiırz",
+        "en": "Our local birdwatching club has monitored the swan families on the town lake for nearly twenty-six years.",
+        "pron": "aur LOUkıl BÖRDvaçing klab hez MAnıtırd dı svan FEmıliiz on dı taun leyk for NİİRli TVENti-siks yiırz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The northern wildlife center launched its Arctic waterfowl survey nearly twenty-six years ago.",
-        "pron": "dı NOORdırn VAYLDlayf SENtır loonçt its AARKtik VOtırfaul SÖRvey NİİRli TVENti-siks yiırz ıGOU",
+        "en": "Our local birdwatching club started watching the town lake swans nearly twenty-six years ago.",
+        "pron": "aur LOUkıl BÖRDvaçing klab STARtıd VAçing dı taun leyk svanz NİİRli TVENti-siks yiırz ıGOU",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse yirmi altı yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek gözlemin neredeyse yirmi altı yıl önce başladığını bildiren bitmiş bir Past Simple cümlesidir."
       },
       {
-        "en": "The northern wildlife center have monitored migratory swan flocks on tundra lakes for nearly twenty-six years.",
-        "pron": "dı NOORdırn VAYLDlayf SENtır hev MAnıtırd MAYgrıtoori svan flaks on TANDrı leyks for NİİRli TVENti-siks yiırz",
+        "en": "Our local birdwatching club have monitored the swan families on the town lake for nearly twenty-six years.",
+        "pron": "aur LOUkıl BÖRDvaçing klab hev MAnıtırd dı svan FEmıliiz on dı taun leyk for NİİRli TVENti-siks yiırz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The northern wildlife center' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our local birdwatching club' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly twenty-six years') belirtirken 'has + V3 (monitored)' kullanılır.",
-    "expEN": "Use 'has + V3 (monitored)' with 'for nearly twenty-six years' to describe long-term wildlife tracking continuing into the present.",
-    "expUA": "Для опису тривалого моніторингу дикої природи, що триває дотепер ('for nearly twenty-six years'), вживається 'has + V3 (monitored)'."
+    "expTR": "Geçmişte başlayıp günümüzde devam eden uzun soluklu gözlemlerin toplam süresini ('for nearly twenty-six years') belirtirken 'has + V3 (monitored)' kullanılır.",
+    "expEN": "Use 'has + V3 (monitored)' with 'for nearly twenty-six years' to describe long-term tracking continuing into the present.",
+    "expUA": "Для опису тривалого спостереження, що триває дотепер ('for nearly twenty-six years'), вживається 'has + V3 (monitored)'."
   },
   {
     "level": "B1",
@@ -44494,51 +44494,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2004)",
-    "tr": "Arkeologlar eski taş gözlemevinin avlusunda oymalı bir güneş tutulması hesaplama diski 2004 yılında ortaya çıkardı.",
-    "ua": "Архео́логи ви́явили різьбле́ний диск для обчи́слення со́нячних зате́мнень на подві́р'ї старо́ї обсервато́рії у 2004 ро́ці.",
-    "uaPron": "arheOlohı VIyavılı rizBLEnıy dısk dlya obÇISlennya SOnyaçnıh zaTEMnen na podVİRYi staROyi observaTOriyi u 2004 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Ev ve Bahçe (Past Simple - in 2004)",
+    "tr": "Annem ve babam 2004 yılında arka bahçede eski bir taş patika ortaya çıkardı.",
+    "ua": "Мої́ батьки́ ви́явили стару́ ка́м'яну сте́жку на за́дньому дво́рі у 2004 ро́ці.",
+    "uaPron": "moYİ batKI VIyavılı staRU KAMyanu STEjku na ZADnyomu dvoRİ u 2004 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have uncovered a carved eclipse-calculating disc in the observatory courtyard in 2004.",
-        "pron": "aarkiALıcists hev anKAvırd ı kaarvd iKLİPS-KELkyuleyting disk in di ıbZÖRvıtoori KOORTyaard in TVENti foor",
+        "en": "My parents have uncovered an old stone path in the backyard in 2004.",
+        "pron": "may PErınts hev anKAvırd en ould stoun peθ in dı BEKyaard in TVENti foor",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2004' (2004 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have uncovered several astronomical calculating discs in ancient observatories.",
-        "pron": "aarkiALıcists hev anKAvırd SEvrıl estrıNAmıkıl KELkyuleyting disks in EYNşınt ıbZÖRvıtooriz",
+        "en": "My parents have uncovered several old stepping stones in our garden.",
+        "pron": "may PErınts hev anKAvırd SEvrıl ould STEping stounz in aur GAARdın",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden antik gözlemevlerinde bulunan diskleri genel bir başarı olarak sunan Present Perfect cümlesidir; '2004 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden bahçede bulunan taşları genel olarak anlatan Present Perfect cümlesidir; '2004 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did uncovered a carved eclipse-calculating disc in the courtyard in 2004.",
-        "pron": "aarkiALıcists did anKAvırd ı kaarvd iKLİPS-KELkyuleyting disk in dı KOORTyaard in TVENti foor",
+        "en": "My parents did uncovered an old stone path in the backyard in 2004.",
+        "pron": "may PErınts did anKAvırd en ould stoun peθ in dı BEKyaard in TVENti foor",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Archaeologists uncovered a carved eclipse-calculating disc in the observatory courtyard in 2004.",
-        "pron": "aarkiALıcists anKAvırd ı kaarvd iKLİPS-KELkyuleyting disk in di ıbZÖRvıtoori KOORTyaard in TVENti foor",
+        "en": "My parents uncovered an old stone path in the backyard in 2004.",
+        "pron": "may PErınts anKAvırd en ould stoun peθ in dı BEKyaard in TVENti foor",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists uncover a carved eclipse-calculating disc in the observatory courtyard in 2004.",
-        "pron": "aarkiALıcists anKAvır ı kaarvd iKLİPS-KELkyuleyting disk in di ıbZÖRvıtoori KOORTyaard in TVENti foor",
+        "en": "My parents uncover an old stone path in the backyard in 2004.",
+        "pron": "may PErınts anKAvır en ould stoun peθ in dı BEKyaard in TVENti foor",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 2004' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2004') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 2004') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2004'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2004') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2004') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2004'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
@@ -44690,51 +44690,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Deneyim Sorusu - Jeoloji ve Keşif (Present Perfect - ever)",
-    "tr": "Dr. Lindholm ve saha ekibi hiç aktif bir volkanik kraterin yamacındaki buhar menfezlerinden gaz örnekleri topladılar mı?",
-    "ua": "До́ктор Лі́ндгольм та її́ польова́ гру́па коли́-не́будь збира́ли про́би га́зу з парови́х фумаро́л на схи́лі вулкані́чного кра́тера?",
-    "uaPron": "DOKtor LİNDholm ta yiYİ polyoVA HRUpa koLI NEbud zbıRAlı PRObı HAzu z paroVIH fumaROL na SHIli vulkaNİÇnoho KRAtera",
+    "category": "Deneyim Sorusu - Okul ve Doğa (Present Perfect - ever)",
+    "tr": "Lena ve sınıf arkadaşları hiç mahalledeki nehirden su örnekleri topladılar mı?",
+    "ua": "Ле́на та її́ однокла́сники коли́-не́будь збира́ли про́би води́ з місце́вої рі́чки?",
+    "uaPron": "LEna ta yiYİ odnoKLASnıkı koLI NEbud zbıRAlı PRObı voDI z misTSEvoyi RİÇkı",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Did Dr. Lindholm and her field team ever collected gas samples from volcanic steam vents?",
-        "pron": "did DOKtır LİNDholm end hör fiild tiim Evır kıLEKtıd ges SEMpılz fram valKEnik stiim vents",
+        "en": "Did Lena and her classmates ever collected water samples from the local river?",
+        "pron": "did Lİİnı end hör KLESmeyts Evır kıLEKtıd VOtır SEMpılz fram dı LOUkıl Rİvır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen deneyimler 'Have + özne + ever + V3' ile sorulur."
       },
       {
-        "en": "Dr. Lindholm and her field team collected gas samples in Kamchatka last August.",
-        "pron": "DOKtır LİNDholm end hör fiild tiim kıLEKtıd ges SEMpılz in kemÇETkı lest OOgıst",
+        "en": "Lena and her classmates collected water samples from the river last August.",
+        "pron": "Lİİnı end hör KLESmeyts kıLEKtıd VOtır SEMpılz fram dı Rİvır lest OOgıst",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen ağustosta Kamçatka'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen ağustosta gerçekleşmiş bitmiş bir olayı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
       },
       {
-        "en": "Have Dr. Lindholm and her field team ever collected gas samples from volcanic steam vents?",
-        "pron": "hev DOKtır LİNDholm end hör fiild tiim Evır kıLEKtıd ges SEMpılz fram valKEnik stiim vents",
+        "en": "Have Lena and her classmates ever collected water samples from the local river?",
+        "pron": "hev Lİİnı end hör KLESmeyts Evır kıLEKtıd VOtır SEMpılz fram dı LOUkıl Rİvır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Has Dr. Lindholm and her field team ever collected gas samples from volcanic steam vents?",
-        "pron": "hez DOKtır LİNDholm end hör fiild tiim Evır kıLEKtıd ges SEMpılz fram valKEnik stiim vents",
+        "en": "Has Lena and her classmates ever collected water samples from the local river?",
+        "pron": "hez Lİİnı end hör KLESmeyts Evır kıLEKtıd VOtır SEMpılz fram dı LOUkıl Rİvır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Dr. Lindholm and her field team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Lena and her classmates' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Have Dr. Lindholm and her field team never collected gas samples from volcanic steam vents?",
-        "pron": "hev DOKtır LİNDholm end hör fiild tiim NEvır kıLEKtıd ges SEMpılz fram valKEnik stiim vents",
+        "en": "Have Lena and her classmates never collected water samples from the local river?",
+        "pron": "hev Lİİnı end hör KLESmeyts NEvır kıLEKtıd VOtır SEMpılz fram dı LOUkıl Rİvır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
       }
     ],
-    "expTR": "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (collected)' kalıbı kullanılır.",
-    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (collected)' to ask about field experiences without a specific past time.",
-    "expUA": "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (collected)'."
+    "expTR": "B1 düzeyinde deneyimleri sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (collected)' kalıbı kullanılır.",
+    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (collected)' to ask about experiences without a specific past time.",
+    "expUA": "На рівні B1 для запитань про досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (collected)'."
   },
   {
     "level": "B1",
@@ -45033,46 +45033,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Ulaşım ve Enerji (so far this year vs last year)",
-    "tr": "Bölgesel denizcilik kooperatifimiz bu yıl şimdiye kadar takımadalar arasına on üç güneş enerjili yolcu teknesi kattı.",
-    "ua": "Наш регіона́льний морськи́й кооперати́в цьо́го ро́ку наразі додав трина́дцять со́нячних пасажи́рських су́ден між острова́ми.",
-    "uaPron": "naş rehioNALnıy morSKIY kooperaTIV TSYOho ROku naRAzi doDAV trıNADtsyat SOnyaçnıh pasaJIRskıh SUden mij ostroVAmı",
+    "category": "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Toplum ve Eğitim (so far this year vs last year)",
+    "tr": "Kasaba kütüphanemiz bu yıl şimdiye kadar çocuklar için on üç yeni sesli kitap ekledi.",
+    "ua": "На́ша міська́ бібліоте́ка цьо́го ро́ку нара́зі додала́ трина́дцять нови́х а́удіокниг для діте́й.",
+    "uaPron": "NAşa misKA biblioTEka TSYOho ROku naRAzi dodaLA trıNADtsyat noVIH audioKNIH dlya diTEY",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Our regional maritime cooperative has added thirteen solar passenger boats between the islands so far this year.",
-        "pron": "aur Rİİcınıl MErıtaym kouAPrıtiv hez Edıd θörTİİN SOUlır PEsıncır bouts biTVİİN di AYlındz sou faar dis yiır",
+        "en": "Our town library has added thirteen new audiobooks for kids so far this year.",
+        "pron": "aur taun LAYbrıri hez Edıd θörTİİN nyuu OOdıoubuks for kidz sou faar dis yiır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Our regional maritime cooperative added thirteen solar passenger boats between the islands so far this year.",
-        "pron": "aur Rİİcınıl MErıtaym kouAPrıtiv Edıd θörTİİN SOUlır PEsıncır bouts biTVİİN di AYlındz sou faar dis yiır",
+        "en": "Our town library added thirteen new audiobooks for kids so far this year.",
+        "pron": "aur taun LAYbrıri Edıd θörTİİN nyuu OOdıoubuks for kidz sou faar dis yiır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('added') değil Present Perfect ('has added') gerektirir."
       },
       {
-        "en": "Our regional maritime cooperative added thirteen solar passenger boats between the islands last year.",
-        "pron": "aur Rİİcınıl MErıtaym kouAPrıtiv Edıd θörTİİN SOUlır PEsıncır bouts biTVİİN di AYlındz lest yiır",
+        "en": "Our town library added thirteen new audiobooks for kids last year.",
+        "pron": "aur taun LAYbrıri Edıd θörTİİN nyuu OOdıoubuks for kidz lest yiır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek teknelerin geçen yıl (tamamlanmış bir dönemde) eklendiğini bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kitapların geçen yıl (tamamlanmış bir dönemde) eklendiğini bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
       },
       {
-        "en": "Our regional maritime cooperative adds thirteen solar passenger boats between the islands so far this year.",
-        "pron": "aur Rİİcınıl MErıtaym kouAPrıtiv edz θörTİİN SOUlır PEsıncır bouts biTVİİN di AYlındz sou faar dis yiır",
+        "en": "Our town library adds thirteen new audiobooks for kids so far this year.",
+        "pron": "aur taun LAYbrıri edz θörTİİN nyuu OOdıoubuks for kidz sou faar dis yiır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('adds') kullanılmaz."
+        "whyNotTR": "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken sayıyı anlatır; Geniş Zaman ('adds') kullanılmaz."
       },
       {
-        "en": "Our regional maritime cooperative have added thirteen solar passenger boats between the islands so far this year.",
-        "pron": "aur Rİİcınıl MErıtaym kouAPrıtiv hev Edıd θörTİİN SOUlır PEsıncır bouts biTVİİN di AYlındz sou faar dis yiır",
+        "en": "Our town library have added thirteen new audiobooks for kids so far this year.",
+        "pron": "aur taun LAYbrıri hev Edıd θörTİİN nyuu OOdıoubuks for kidz sou faar dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Our regional maritime cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our town library' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has added') kullanılır.",
@@ -45082,100 +45082,100 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2003)",
-    "tr": "Arkeologlar eski liman kulesinin bodrumunda iyi korunmuş bir Bizans cam ağırlık setini 2003 yılında ortaya çıkardı.",
-    "ua": "Архео́логи ви́явили до́бре збере́жений набі́р візанті́йських скляни́х гир у підва́лі по́ртової ве́жі у 2003 ро́ці.",
-    "uaPron": "arheOlohı VIyavılı DOBre zbeREjenıy naBİR vizanTİYskıh sklyaNIH hır u pidVAli PORtovoyi VEji u 2003 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Aile ve Hatıralar (Past Simple - in 2003)",
+    "tr": "Amcam 2003 yılında bodrumda eski bir kutu cam misket buldu.",
+    "ua": "Мій дя́дько знайшо́в коро́бку стари́х скляни́х ку́льок у підва́лі у 2003 ро́ці.",
+    "uaPron": "miy DYADko znayŞOV koROBku staRIH sklyaNIH KUlyok u pidVAli u 2003 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have uncovered a well-preserved set of Byzantine glass weights in the tower in 2003.",
-        "pron": "aarkiALıcists hev anKAvırd ı vel-priZÖRVD set ov bıZENtayn gles veyts in dı TAUır in TVENti θrii",
+        "en": "My uncle has uncovered a box of old glass marbles in the basement in 2003.",
+        "pron": "may ANGkıl hez anKAvırd ı baks ov ould gles MAARbılz in dı BEYSmınt in TVENti θrii",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Zaman zarfı çakışması: 'in 2003' (2003 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        "whyNotTR": "Zaman zarfı çakışması: 'in 2003' (2003 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('has uncovered') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have uncovered several sets of ancient trade weights in coastal towers.",
-        "pron": "aarkiALıcists hev anKAvırd SEvrıl sets ov EYNşınt treyd veyts in KOUS-tıl TAUırz",
+        "en": "My uncle has uncovered several old toys in the basement over the years.",
+        "pron": "may ANGkıl hez anKAvırd SEvrıl ould toyz in dı BEYSmınt OUvır dı yiırz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı kulelerinde bulunan ağırlıkları genel bir başarı olarak sunan Present Perfect cümlesidir; '2003 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden bodrumda bulunan oyuncakları genel olarak anlatan Present Perfect cümlesidir; '2003 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did uncovered a well-preserved set of glass weights in the tower in 2003.",
-        "pron": "aarkiALıcists did anKAvırd ı vel-priZÖRVD set ov gles veyts in dı TAUır in TVENti θrii",
+        "en": "My uncle did uncovered a box of old glass marbles in the basement in 2003.",
+        "pron": "may ANGkıl did anKAvırd ı baks ov ould gles MAARbılz in dı BEYSmınt in TVENti θrii",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Archaeologists uncovered a well-preserved set of Byzantine glass weights in the tower in 2003.",
-        "pron": "aarkiALıcists anKAvırd ı vel-priZÖRVD set ov bıZENtayn gles veyts in dı TAUır in TVENti θrii",
+        "en": "My uncle uncovered a box of old glass marbles in the basement in 2003.",
+        "pron": "may ANGkıl anKAvırd ı baks ov ould gles MAARbılz in dı BEYSmınt in TVENti θrii",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists uncover a well-preserved set of Byzantine glass weights in the tower in 2003.",
-        "pron": "aarkiALıcists anKAvır ı vel-priZÖRVD set ov bıZENtayn gles veyts in dı TAUır in TVENti θrii",
+        "en": "My uncle uncovers a box of old glass marbles in the basement in 2003.",
+        "pron": "may ANGkıl anKAvırz ı baks ov ould gles MAARbılz in dı BEYSmınt in TVENti θrii",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'in 2003' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        "whyNotTR": "'in 2003' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncovers') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2003') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 2003') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2003'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2003') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2003') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2003'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Ekonomi ve Enerji (Present Perfect - fallen)",
-    "tr": "Açık deniz rüzgar enerjisi üretim maliyetleri bu on yılda teknolojik gelişmeler sayesinde neredeyse yarıya düştü.",
-    "ua": "Витра́ти на виро́бництво морсько́ї вітрово́ї енерге́тики впа́ли ма́йже вдві́чі за це десятилі́ття.",
-    "uaPron": "vıTRAtı na vırobNITStvo morSKOyi vitroVOyi enerHEtıkı VPAlı MAYje VDVİçi za tse desyatıLİTtya",
+    "category": "Düzensiz Fiil V3 - Ev ve Ekonomi (Present Perfect - fallen)",
+    "tr": "Ev ısıtma faturaları bu on yılda daha iyi pencereler sayesinde neredeyse yarıya düştü.",
+    "ua": "Раху́нки за опа́лення буди́нку впа́ли ма́йже вдві́чі за це десятилі́ття за́вдяки кра́щим ві́кнам.",
+    "uaPron": "raHUNkı za oPAlennya buDINku VPAlı MAYje VDVİçi za tse desyatıLİTtya ZAVdyakı KRAşçım VİKnam",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Offshore wind generation costs have fell by nearly half this decade due to technical advances.",
-        "pron": "oofŞOOR vind cenıREYşın kosts hev fel bay NİİRli hef dis DEkeyd dyuu tu TEKnıkıl edVENSız",
+        "en": "Home heating bills have fell by nearly half this decade due to better windows.",
+        "pron": "houm Hİİting bilz hev fel bay NİİRli hef dis DEkeyd dyuu tu BEtır VİNdouz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'have' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('fell') değil 3. hali ('fallen') kullanılmalıdır."
       },
       {
-        "en": "Offshore wind generation costs fell by nearly half last decade.",
-        "pron": "oofŞOOR vind cenıREYşın kosts fel bay NİİRli hef lest DEkeyd",
+        "en": "Home heating bills fell by nearly half last decade.",
+        "pron": "houm Hİİting bilz fel bay NİİRli hef lest DEkeyd",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek düşüşün geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
       },
       {
-        "en": "Offshore wind generation costs have fallen by nearly half this decade due to technical advances.",
-        "pron": "oofŞOOR vind cenıREYşın kosts hev FOOLın bay NİİRli hef dis DEkeyd dyuu tu TEKnıkıl edVENSız",
+        "en": "Home heating bills have fallen by nearly half this decade due to better windows.",
+        "pron": "houm Hİİting bilz hev FOOLın bay NİİRli hef dis DEkeyd dyuu tu BEtır VİNdouz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Offshore wind generation costs have fallen by nearly half in 2016.",
-        "pron": "oofŞOOR vind cenıREYşın kosts hev FOOLın bay NİİRli hef in TVENti siksTİİN",
+        "en": "Home heating bills have fallen by nearly half in 2016.",
+        "pron": "houm Hİİting bilz hev FOOLın bay NİİRli hef in TVENti siksTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2016' kesin geçmiş zaman zarfı olduğu için 'have fallen' ile kullanılamaz."
       },
       {
-        "en": "Offshore wind generation costs has fallen by nearly half this decade due to technical advances.",
-        "pron": "oofŞOOR vind cenıREYşın kosts hez FOOLın bay NİİRli hef dis DEkeyd dyuu tu TEKnıkıl edVENSız",
+        "en": "Home heating bills has fallen by nearly half this decade due to better windows.",
+        "pron": "houm Hİİting bilz hez FOOLın bay NİİRli hef dis DEkeyd dyuu tu BEtır VİNdouz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Offshore wind generation costs' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Home heating bills' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen maliyet düşüşlerini anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
-    "expEN": "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report cost declines occurring within an unfinished period ('this decade').",
-    "expUA": "Для опису зниження витрат, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
+    "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen düşüşleri anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
+    "expEN": "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report declines occurring within an unfinished period ('this decade').",
+    "expUA": "Для опису зниження, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
   },
   {
     "level": "B1",
@@ -45376,46 +45376,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Çoktan Tamamlanan Eylem - Ulaşım ve Altyapı (Present Perfect - already)",
-    "tr": "Tünel mühendisleri kış donları başlamadan önce dağ geçidi altındaki havalandırma fanlarını çoktan yeniledi.",
-    "ua": "Туне́льні інжене́ри вже онови́ли вентиляці́йні турбі́ни під гірськи́м перева́лом пе́ред зимо́вими моро́зами.",
-    "uaPron": "tuNELni injeNErı vje onoVIlı ventılyaTSİYni turBInı pid hirsKIM pereVAlom PEred zıMOvımı moROzamı",
+    "category": "Çoktan Tamamlanan Eylem - Ev ve Günlük Hayat (Present Perfect - already)",
+    "tr": "Komşularımız kış donları başlamadan önce koridordaki eski ısıtıcıları çoktan yeniledi.",
+    "ua": "На́ші сусі́ди вже онови́ли старі́ обігрівачі́ в коридо́рі пе́ред зимо́вими моро́зами.",
+    "uaPron": "NAşi suSİdı vje onoVIlı staRİ obihrivaÇİ v korıDOri PEred zıMOvımı moROzamı",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Tunnel engineers have already upgraded the ventilation fans beneath the mountain pass.",
-        "pron": "TAnıl encıNİİRZ hev oolREdi apGREYdId dı ventıLEYşın fenz biNİİθ dı MAUNtın pes",
+        "en": "Our neighbors have already upgraded the old heaters in the hallway.",
+        "pron": "aur NEYbırz hev oolREdi apGREYdId di ould Hİİtırz in dı HOOLvey",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Tunnel engineers already upgrade the ventilation fans beneath the mountain pass.",
-        "pron": "TAnıl encıNİİRZ oolREdi apGREYD dı ventıLEYşın fenz biNİİθ dı MAUNtın pes",
+        "en": "Our neighbors already upgrade the old heaters in the hallway.",
+        "pron": "aur NEYbırz oolREdi apGREYD di ould Hİİtırz in dı HOOLvey",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Tamamlanmış bir yenileme sonucunu anlatmak için Geniş Zaman ('upgrade') değil Present Perfect ('have already upgraded') kullanılmalıdır."
       },
       {
-        "en": "Tunnel engineers upgraded the ventilation fans beneath the pass last November.",
-        "pron": "TAnıl encıNİİRZ apGREYdId dı ventıLEYşın fenz biNİİθ dı pes lest nouVEMbır",
+        "en": "Our neighbors upgraded the old heaters in the hallway last November.",
+        "pron": "aur NEYbırz apGREYdId di ould Hİİtırz in dı HOOLvey lest nouVEMbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek fanların geçen kasımda yenilendiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek ısıtıcıların geçen kasımda yenilendiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "Tunnel engineers have upgraded the ventilation fans beneath the mountain pass yet.",
-        "pron": "TAnıl encıNİİRZ hev apGREYdId dı ventıLEYşın fenz biNİİθ dı MAUNtın pes yet",
+        "en": "Our neighbors have upgraded the old heaters in the hallway yet.",
+        "pron": "aur NEYbırz hev apGREYdId di ould Hİİtırz in dı HOOLvey yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "Tunnel engineers has already upgraded the ventilation fans beneath the mountain pass.",
-        "pron": "TAnıl encıNİİRZ hez oolREdi apGREYdId dı ventıLEYşın fenz biNİİθ dı MAUNtın pes",
+        "en": "Our neighbors has already upgraded the old heaters in the hallway.",
+        "pron": "aur NEYbırz hez oolREdi apGREYdId di ould Hİİtırz in dı HOOLvey",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Tunnel engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our neighbors' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "Olumlu cümlelerde önleyici bir çalışmanın beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (upgraded)' kullanılır.",
@@ -45523,43 +45523,43 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "DURATION",
-    "category": "Başlangıç Noktası Bildirme - Tarım ve İklim (Present Perfect - since + Past Simple)",
-    "tr": "Kooperatif 2022 yılında teraslı yamaçlara yağmur suyu toplama sarnıçları inşa ettiğinden beri meyve bahçelerinin kuraklık direnci önemli ölçüde arttı.",
-    "ua": "Посухості́йкість фрукто́вих саді́в зна́чно зросла́ відто́ді, як кооперати́в збудува́в дощові́ цисте́рни на тера́сах у 2022 ро́ці.",
-    "uaPron": "posuhoSTİYkist frukTOvıh saDİV ZNAÇno zrosLA vidTOdi yak kooperaTIV zbuduVAV doşçoVİ tsısTERnı na teRAsah u 2022 ROtsi",
+    "category": "Başlangıç Noktası Bildirme - Ev ve Bahçe (Present Perfect - since + Past Simple)",
+    "tr": "Babam 2022 yılında yağmur suyu fıçısı yaptığından beri bahçemizin su rezervi önemli ölçüde arttı.",
+    "ua": "Запа́с води́ для на́шого са́ду зна́чно зріс відто́ді, як та́то зроби́в бо́чку для дощово́ї води́ у 2022 ро́ці.",
+    "uaPron": "zaPAS voDI dlya NAşoho SAdu ZNAÇno zris vidTOdi yak TAto zroBIV BOÇku dlya doşçoVOyi voDI u 2022 ROtsi",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Orchard drought resilience rises significantly since the cooperative built rainwater cisterns in 2022.",
-        "pron": "OORçırd draut riZİlyıns RAYzız sigNİfıkıntli sins dı kouAPrıtiv bilt REYNvotır SİStırnz in TVENti TVENti-tuu",
+        "en": "Our garden's water supply rises significantly since my dad built a rain barrel in 2022.",
+        "pron": "aur GAARdınz VOtır sıPLAY RAYzız sigNİfıkıntli sins may ded bilt ı reyn BErıl in TVENti TVENti-tuu",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'since + Past Simple' yan cümlesi geçmişteki bir inşa anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('rises') kullanılmaz."
+        "whyNotTR": "'since + Past Simple' yan cümlesi geçmişteki bir yapım anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('rises') kullanılmaz."
       },
       {
-        "en": "Orchard drought resilience has risen significantly since the cooperative built rainwater cisterns in 2022.",
-        "pron": "OORçırd draut riZİlyıns hez Rİzın sigNİfıkıntli sins dı kouAPrıtiv bilt REYNvotır SİStırnz in TVENti TVENti-tuu",
+        "en": "Our garden's water supply has risen significantly since my dad built a rain barrel in 2022.",
+        "pron": "aur GAARdınz VOtır sıPLAY hez Rİzın sigNİfıkıntli sins may ded bilt ı reyn BErıl in TVENti TVENti-tuu",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Orchard drought resilience has risen significantly for the cooperative built rainwater cisterns in 2022.",
-        "pron": "OORçırd draut riZİlyıns hez Rİzın sigNİfıkıntli for dı kouAPrıtiv bilt REYNvotır SİStırnz in TVENti TVENti-tuu",
+        "en": "Our garden's water supply has risen significantly for my dad built a rain barrel in 2022.",
+        "pron": "aur GAARdınz VOtır sıPLAY hez Rİzın sigNİfıkıntli for may ded bilt ı reyn BErıl in TVENti TVENti-tuu",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
       },
       {
-        "en": "The farming cooperative built stone rainwater cisterns along the terraced slopes in 2022.",
-        "pron": "dı FAARming kouAPrıtiv bilt stoun REYNvotır SİStırnz ıLONG dı TErıst sloups in TVENti TVENti-tuu",
+        "en": "My dad built a wooden rain barrel beside the garden shed in 2022.",
+        "pron": "may ded bilt ı VUdın reyn BErıl biSAYD dı GAARdın şed in TVENti TVENti-tuu",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek yalnızca sarnıçların 2022'de inşa edildiğini bildiren bitmiş bir Past Simple cümlesidir; süregelen direnç artışını anlatmaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek yalnızca fıçının 2022'de yapıldığını bildiren bitmiş bir Past Simple cümlesidir; süregelen su rezervi artışını anlatmaz."
       },
       {
-        "en": "Orchard drought resilience has risen since the cooperative has built rainwater cisterns in 2022.",
-        "pron": "OORçırd draut riZİlyıns hez Rİzın sins dı kouAPrıtiv hez bilt REYNvotır SİStırnz in TVENti TVENti-tuu",
+        "en": "Our garden's water supply has risen since my dad has built a rain barrel in 2022.",
+        "pron": "aur GAARdınz VOtır sıPLAY hez Rİzın sins may ded hez bilt ı reyn BErıl in TVENti TVENti-tuu",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has built') değil Past Simple ('built') kullanılır."
@@ -45670,51 +45670,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2002)",
-    "tr": "Arkeologlar eski sahil tapınağının hazine odasında oymalı bir yeşim deniz pusulası tılsımı 2002 yılında ortaya çıkardı.",
-    "ua": "Архео́логи ви́явили різьбле́ний нефри́товий морськи́й амуле́т-ко́мпас у скарбни́ці старода́внього хра́му у 2002 ро́ці.",
-    "uaPron": "arheOlohı VIyavılı rizBLEnıy nefRItovıy morSKIY amuLET-KOMpas u skarbNItsi staroDAVnyoho HRAmu u 2002 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Aile ve Hatıralar (Past Simple - in 2002)",
+    "tr": "Dedem ve amcam 2002 yılında eski sandığın içinde oymalı bir ahşap kolye kutusu ortaya çıkardı.",
+    "ua": "Мій діду́сь і дя́дько знайшли́ різьбле́ну дерев'я́ну скри́ньку для прикра́с у старі́й скри́ні у 2002 ро́ці.",
+    "uaPron": "miy diDUS i DYADko znayŞLI rizBLEnu derevYAnu SKRINku dlya prıKRAS u staRİY SKRIni u 2002 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have uncovered a carved jade mariner amulet in the temple treasury in 2002.",
-        "pron": "aarkiALıcists hev anKAvırd ı kaarvd ceyd MErınır EMyulıt in dı TEMpıl TREjəri in TVENti tuu",
+        "en": "My grandpa and uncle have uncovered a carved wooden jewelry box in the old chest in 2002.",
+        "pron": "may GRENpa end ANGkıl hev anKAvırd ı kaarvd VUdın CUUılri baks in di ould çest in TVENti tuu",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2002' (2002 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have uncovered several carved jade artifacts in coastal temple ruins.",
-        "pron": "aarkiALıcists hev anKAvırd SEvrıl kaarvd ceyd AARtıfekts in KOUS-tıl TEMpıl RUUınz",
+        "en": "My grandpa and uncle have uncovered several carved wooden boxes in the old house.",
+        "pron": "may GRENpa end ANGkıl hev anKAvırd SEvrıl kaarvd VUdın BAKsız in di ould haus",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı tapınağı kalıntılarında bulunan eserleri genel bir başarı olarak sunan Present Perfect cümlesidir; '2002 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden evde bulunan kutuları genel olarak anlatan Present Perfect cümlesidir; '2002 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did uncovered a carved jade mariner amulet in the treasury in 2002.",
-        "pron": "aarkiALıcists did anKAvırd ı kaarvd ceyd MErınır EMyulıt in dı TREjəri in TVENti tuu",
+        "en": "My grandpa and uncle did uncovered a carved wooden jewelry box in the chest in 2002.",
+        "pron": "may GRENpa end ANGkıl did anKAvırd ı kaarvd VUdın CUUılri baks in dı çest in TVENti tuu",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Archaeologists uncovered a carved jade mariner amulet in the temple treasury in 2002.",
-        "pron": "aarkiALıcists anKAvırd ı kaarvd ceyd MErınır EMyulıt in dı TEMpıl TREjəri in TVENti tuu",
+        "en": "My grandpa and uncle uncovered a carved wooden jewelry box in the old chest in 2002.",
+        "pron": "may GRENpa end ANGkıl anKAvırd ı kaarvd VUdın CUUılri baks in di ould çest in TVENti tuu",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists uncover a carved jade mariner amulet in the temple treasury in 2002.",
-        "pron": "aarkiALıcists anKAvır ı kaarvd ceyd MErınır EMyulıt in dı TEMpıl TREjəri in TVENti tuu",
+        "en": "My grandpa and uncle uncover a carved wooden jewelry box in the old chest in 2002.",
+        "pron": "may GRENpa end ANGkıl anKAvır ı kaarvd VUdın CUUılri baks in di ould çest in TVENti tuu",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 2002' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2002') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 2002') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2002'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2002') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2002') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2002'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
@@ -45866,6 +45866,55 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
+    "category": "Deneyim Sorusu - Doğa ve Günlük Hayat (Present Perfect - ever)",
+    "tr": "Sara ve kuzenleri hiç soğuk bir dağ gölünün derinliklerinden su numunesi aldılar mı?",
+    "ua": "Са́ра та її́ двою́рідні брати́ й се́стри коли́-не́будь бра́ли про́би води́ з холо́дного гірсько́го о́зера?",
+    "uaPron": "SAra ta yiYİ dvoYUridni braTI y SEStrı koLI NEbud BRAlı PRObı voDI z hoLODnoho hirsKOho Ozera",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Sara and her cousins ever sampled water from a cold mountain lake?",
+        "pron": "did SErı end hör KAzınz Evır SEMpıld VOtır fram ı kould MAUNtın leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen deneyimler 'Have + özne + ever + V3' ile sorulur."
+      },
+      {
+        "en": "Sara and her cousins sampled water from a mountain lake last January.",
+        "pron": "SErı end hör KAzınz SEMpıld VOtır fram ı MAUNtın leyk lest CENyueri",
+        "tag": "Past Simple",
+        "tagClass": "kt-past",
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen ocakta gerçekleşmiş bitmiş bir olayı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+      },
+      {
+        "en": "Have Sara and her cousins ever sampled water from a cold mountain lake?",
+        "pron": "hev SErı end hör KAzınz Evır SEMpıld VOtır fram ı kould MAUNtın leyk",
+        "tag": "Present Perfect",
+        "tagClass": "kt-perfect",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Has Sara and her cousins ever sampled water from a cold mountain lake?",
+        "pron": "hez SErı end hör KAzınz Evır SEMpıld VOtır fram ı kould MAUNtın leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Sara and her cousins' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Have Sara and her cousins never sampled water from a cold mountain lake?",
+        "pron": "hev SErı end hör KAzınz NEvır SEMpıld VOtır fram ı kould MAUNtın leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+      }
+    ],
+    "expTR": "B1 düzeyinde deneyimleri sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (sampled)' kalıbı kullanılır.",
+    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (sampled)' to ask about life experiences without a specific past time.",
+    "expUA": "На рівні B1 для запитань про досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (sampled)'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EXPERIENCE",
     "category": "Az Önce Tamamlanan Sonuç - Uydu ve Meteoroloji (Present Perfect - just)",
     "tr": "Yer istasyonu az önce kutup yörüngesindeki meteoroloji uydusundan gelen atmosferik basınç haritalarını işledi.",
     "ua": "Назе́мна ста́нція що́йно оброби́ла ка́рти атмосфе́рного ти́ску з поля́рного метеорологі́чного супу́тника.",
@@ -45915,43 +45964,43 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Çoktan Tamamlanan Eylem - Enerji ve Altyapı (Present Perfect - already)",
-    "tr": "Kıyı mühendisleri kış fırtınaları başlamadan önce açık deniz rüzgar türbini kulelerini korozyon önleyici kaplamayla çoktan kapladı.",
-    "ua": "Берегові́ інжене́ри вже вкри́ли ве́жі морськи́х вітрови́х турбі́н антикорозі́йним покриття́м пе́ред зимо́вими што́рмами.",
-    "uaPron": "berehoVİ injeNErı vje VKRIlı VEji morSKIH vitroVIH turBİN antıkoroZİYnım pokrıtTYAM PEred zıMOvımı ŞTORmamı",
+    "category": "Çoktan Tamamlanan Eylem - Ev ve Günlük Hayat (Present Perfect - already)",
+    "tr": "Ustalar kış yağmurları başlamadan önce bahçe kapılarını koruyucu boyayla çoktan boyadı.",
+    "ua": "Майстри́ вже пофарбува́ли садо́ві воро́та захи́сною фа́рбою пе́ред зимо́вими доща́ми.",
+    "uaPron": "maysTRI vje pofarbuVAlı saDOvi voROta zaHISnoyu FARboyu PEred zıMOvımı doşÇAmı",
     "correctIndex": 4,
     "options": [
       {
-        "en": "Coastal engineers already coat the offshore wind turbine towers with anti-corrosion paint.",
-        "pron": "KOUS-tıl encıNİİRZ oolREdi kout di oofŞOOR vind TÖRbayn TAUırz vid ENti-kıROUjın peynt",
+        "en": "The painters already coat the garden gates with protective paint.",
+        "pron": "dı PEYNtırz oolREdi kout dı GAARdın geyts vid prıTEKtiv peynt",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Tamamlanmış bir kaplama sonucunu anlatmak için Geniş Zaman ('coat') değil Present Perfect ('have already coated') kullanılmalıdır."
+        "whyNotTR": "Tamamlanmış bir boyama sonucunu anlatmak için Geniş Zaman ('coat') değil Present Perfect ('have already coated') kullanılmalıdır."
       },
       {
-        "en": "Coastal engineers coated the offshore wind turbine towers last October.",
-        "pron": "KOUS-tıl encıNİİRZ KOUtıd di oofŞOOR vind TÖRbayn TAUırz lest akTOUbır",
+        "en": "The painters coated the garden gates last October.",
+        "pron": "dı PEYNtırz KOUtıd dı GAARdın geyts lest akTOUbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kulelerin geçen ekimde kaplandığını bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kapıların geçen ekimde boyandığını bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "Coastal engineers have coated the offshore wind turbine towers with protective paint yet.",
-        "pron": "KOUS-tıl encıNİİRZ hev KOUtıd di oofŞOOR vind TÖRbayn TAUırz vid prıTEKtiv peynt yet",
+        "en": "The painters have coated the garden gates with protective paint yet.",
+        "pron": "dı PEYNtırz hev KOUtıd dı GAARdın geyts vid prıTEKtiv peynt yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "Coastal engineers has already coated the offshore wind turbine towers with protective paint.",
-        "pron": "KOUS-tıl encıNİİRZ hez oolREdi KOUtıd di oofŞOOR vind TÖRbayn TAUırz vid prıTEKtiv peynt",
+        "en": "The painters has already coated the garden gates with protective paint.",
+        "pron": "dı PEYNtırz hez oolREdi KOUtıd dı GAARdın geyts vid prıTEKtiv peynt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Coastal engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The painters' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Coastal engineers have already coated the offshore wind turbine towers with protective paint.",
-        "pron": "KOUS-tıl encıNİİRZ hev oolREdi KOUtıd di oofŞOOR vind TÖRbayn TAUırz vid prıTEKtiv peynt",
+        "en": "The painters have already coated the garden gates with protective paint.",
+        "pron": "dı PEYNtırz hev oolREdi KOUtıd dı GAARdın geyts vid prıTEKtiv peynt",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
@@ -45964,46 +46013,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Arkeoloji ve Müze (Present Perfect - yet)",
-    "tr": "Denizcilik müzesi henüz batık ticaret gemisinden kurtarılan antik bakır sikkelerin kataloğunu yayımlamadı.",
-    "ua": "Морськи́й музе́й ще не опублікува́в катало́г анти́чних мі́дних моне́т, підня́тих із зато́нулого торго́вого су́дна.",
-    "uaPron": "morSKIY muZEY şçe ne opublikuVAV kataLOH anTIÇnıh MİDnıh moNET pidNYAtıh iz zaTOnuloho torHOvoho SUDna",
+    "category": "Henüz Tamamlanmamış Eylem - Kitap ve Günlük Hayat (Present Perfect - yet)",
+    "tr": "Kasabadaki kitapçı henüz yeni yaz kitaplarının listesini yayımlamadı.",
+    "ua": "Місце́ва книга́рня ще не опублікува́ла спи́сок нови́х лі́тніх книжо́к.",
+    "uaPron": "misTSEva knıHARnya şçe ne opublikuVAla SPIsok noVIH LİTnih knıJOK",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The maritime museum didn't published the catalog of ancient copper coins from the shipwreck yet.",
-        "pron": "dı MErıtaym myuuZİİım Dİdınt PABlişt dı KEtılog ov EYNşınt KApır koynz fram dı ŞİPrek yet",
+        "en": "The local bookstore didn't published the list of new summer books yet.",
+        "pron": "dı LOUkıl BUKstoor Dİdınt PABlişt dı list ov nyuu SAmır buks yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "The maritime museum hasn't published the catalog of ancient copper coins from the shipwreck yet.",
-        "pron": "dı MErıtaym myuuZİİım HEzınt PABlişt dı KEtılog ov EYNşınt KApır koynz fram dı ŞİPrek yet",
+        "en": "The local bookstore hasn't published the list of new summer books yet.",
+        "pron": "dı LOUkıl BUKstoor HEzınt PABlişt dı list ov nyuu SAmır buks yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The maritime museum published the catalog of ancient copper coins last Friday.",
-        "pron": "dı MErıtaym myuuZİİım PABlişt dı KEtılog ov EYNşınt KApır koynz lest FRAYdey",
+        "en": "The local bookstore published the list of new summer books last Friday.",
+        "pron": "dı LOUkıl BUKstoor PABlişt dı list ov nyuu SAmır buks lest FRAYdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kataloğun geçen cuma yayımlandığını bildiren olumlu bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek listenin geçen cuma yayımlandığını bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "The maritime museum hasn't already published the catalog of ancient copper coins yet.",
-        "pron": "dı MErıtaym myuuZİİım HEzınt oolREdi PABlişt dı KEtılog ov EYNşınt KApır koynz yet",
+        "en": "The local bookstore hasn't already published the list of new summer books yet.",
+        "pron": "dı LOUkıl BUKstoor HEzınt oolREdi PABlişt dı list ov nyuu SAmır buks yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "The maritime museum haven't published the catalog of ancient copper coins from the shipwreck yet.",
-        "pron": "dı MErıtaym myuuZİİım HEvınt PABlişt dı KEtılog ov EYNşınt KApır koynz fram dı ŞİPrek yet",
+        "en": "The local bookstore haven't published the list of new summer books yet.",
+        "pron": "dı LOUkıl BUKstoor HEvınt PABlişt dı list ov nyuu SAmır buks yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The maritime museum' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'The local bookstore' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       }
     ],
     "expTR": "Beklenen bir yayının henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (published) + yet' kalıbı kullanılır.",
@@ -46209,100 +46258,100 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 2001)",
-    "tr": "Arkeologlar eski liman kalesinin sarnıcında iyi korunmuş bir Roma su değirmeni çarkı 2001 yılında ortaya çıkardı.",
-    "ua": "Архео́логи ви́явили до́бре збере́жене ри́мське водяне́ млино́ве ко́лесо в цисте́рні по́ртової форте́ці у 2001 ро́ці.",
-    "uaPron": "arheOlohı VIyavılı DOBre zbeREjene RIMske vodyaNE mlıNOve KOleso v tsısTERni PORtovoyi forTEtsi u 2001 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Köy ve Hatıralar (Past Simple - in 2001)",
+    "tr": "Ailem 2001 yılında nehir kenarındaki eski değirmenin arkasında ahşap bir su çarkı buldu.",
+    "ua": "Моя́ ро́дина знайшла́ старе́ дерев'я́не водяне́ ко́лесо за млино́м бі́ля рі́чки у 2001 ро́ці.",
+    "uaPron": "moYA roDIna znayŞLA staRE derevYAne vodyaNE KOleso za mlıNOM Bİlya RİÇkı u 2001 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have uncovered a well-preserved Roman watermill wheel inside the fortress cistern in 2001.",
-        "pron": "aarkiALıcists hev anKAvırd ı vel-priZÖRVD ROUmın VOtırmil viil inSAYD dı FOORtrıs SİStırn in TVENti van",
+        "en": "My family has uncovered an old wooden water wheel behind the mill in 2001.",
+        "pron": "may FEmıli hez anKAvırd en ould VUdın VOtır viil biHAYND dı mil in TVENti van",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Zaman zarfı çakışması: 'in 2001' (2001 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        "whyNotTR": "Zaman zarfı çakışması: 'in 2001' (2001 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('has uncovered') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have uncovered several Roman wooden engineering artifacts in coastal fortresses.",
-        "pron": "aarkiALıcists hev anKAvırd SEvrıl ROUmın VUdın encıNİİring AARtıfekts in KOUS-tıl FOORtrısız",
+        "en": "My family has uncovered several old wooden tools around the village.",
+        "pron": "may FEmıli hez anKAvırd SEvrıl ould VUdın tuulz ıRAUND dı Vİlıc",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı kalelerinde bulunan eserleri genel bir başarı olarak sunan Present Perfect cümlesidir; '2001 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden köyde bulunan aletleri genel olarak anlatan Present Perfect cümlesidir; '2001 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did uncovered a well-preserved Roman watermill wheel in the cistern in 2001.",
-        "pron": "aarkiALıcists did anKAvırd ı vel-priZÖRVD ROUmın VOtırmil viil in dı SİStırn in TVENti van",
+        "en": "My family did uncovered an old wooden water wheel behind the mill in 2001.",
+        "pron": "may FEmıli did anKAvırd en ould VUdın VOtır viil biHAYND dı mil in TVENti van",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Archaeologists uncovered a well-preserved Roman watermill wheel inside the fortress cistern in 2001.",
-        "pron": "aarkiALıcists anKAvırd ı vel-priZÖRVD ROUmın VOtırmil viil inSAYD dı FOORtrıs SİStırn in TVENti van",
+        "en": "My family uncovered an old wooden water wheel behind the mill in 2001.",
+        "pron": "may FEmıli anKAvırd en ould VUdın VOtır viil biHAYND dı mil in TVENti van",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists uncover a well-preserved Roman watermill wheel inside the fortress cistern in 2001.",
-        "pron": "aarkiALıcists anKAvır ı vel-priZÖRVD ROUmın VOtırmil viil inSAYD dı FOORtrıs SİStırn in TVENti van",
+        "en": "My family uncovers an old wooden water wheel behind the mill in 2001.",
+        "pron": "may FEmıli anKAvırz en ould VUdın VOtır viil biHAYND dı mil in TVENti van",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'in 2001' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        "whyNotTR": "'in 2001' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncovers') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2001') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 2001') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2001'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2001') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2001') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2001'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Ekonomi ve İklim (Present Perfect - fallen)",
-    "tr": "Güneş enerjili su tuzdan arındırma tesislerinin işletme maliyetleri bu on yılda neredeyse üçte bir oranında düştü.",
-    "ua": "Експлуатаці́йні витра́ти со́нячних опрі́снювальних ста́нцій впа́ли ма́йже на трети́ну за це десятилі́ття.",
-    "uaPron": "ekspluataTSİYni vıTRAtı SOnyaçnıh opRİSnyuvalnıh STANtsiy VPAlı MAYje na treTInu za tse desyatıLİTtya",
+    "category": "Düzensiz Fiil V3 - Ekonomi ve Günlük Hayat (Present Perfect - fallen)",
+    "tr": "Küçük işletmeler için güneş paneli fiyatları bu on yılda neredeyse üçte bir oranında düştü.",
+    "ua": "Ці́ни на со́нячні пане́лі для мало́го бі́знесу впа́ли ма́йже на трети́ну за це десятилі́ття.",
+    "uaPron": "TSİnı na SOnyaçni paNEli dlya maLOho BİZnesu VPAlı MAYje na treTInu za tse desyatıLİTtya",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Operating costs for solar desalination plants have fell by nearly a third this decade.",
-        "pron": "Apıreyting kosts for SOUlır diiselıNEYşın plents hev fel bay NİİRli ı θörd dis DEkeyd",
+        "en": "Prices for solar panels for small shops have fell by nearly a third this decade.",
+        "pron": "PRAYsız for SOUlır PEnılz for smool şaps hev fel bay NİİRli ı θörd dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'have' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('fell') değil 3. hali ('fallen') kullanılmalıdır."
       },
       {
-        "en": "Operating costs for solar desalination plants fell by nearly a third last decade.",
-        "pron": "Apıreyting kosts for SOUlır diiselıNEYşın plents fel bay NİİRli ı θörd lest DEkeyd",
+        "en": "Prices for solar panels for small shops fell by nearly a third last decade.",
+        "pron": "PRAYsız for SOUlır PEnılz for smool şaps fel bay NİİRli ı θörd lest DEkeyd",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek düşüşün geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
       },
       {
-        "en": "Operating costs for solar desalination plants have fallen by nearly a third this decade.",
-        "pron": "Apıreyting kosts for SOUlır diiselıNEYşın plents hev FOOLın bay NİİRli ı θörd dis DEkeyd",
+        "en": "Prices for solar panels for small shops have fallen by nearly a third this decade.",
+        "pron": "PRAYsız for SOUlır PEnılz for smool şaps hev FOOLın bay NİİRli ı θörd dis DEkeyd",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Operating costs for solar desalination plants have fallen by nearly a third in 2015.",
-        "pron": "Apıreyting kosts for SOUlır diiselıNEYşın plents hev FOOLın bay NİİRli ı θörd in TVENti fifTİİN",
+        "en": "Prices for solar panels for small shops have fallen by nearly a third in 2015.",
+        "pron": "PRAYsız for SOUlır PEnılz for smool şaps hev FOOLın bay NİİRli ı θörd in TVENti fifTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2015' kesin geçmiş zaman zarfı olduğu için 'have fallen' ile kullanılamaz."
       },
       {
-        "en": "Operating costs for solar desalination plants has fallen by nearly a third this decade.",
-        "pron": "Apıreyting kosts for SOUlır diiselıNEYşın plents hez FOOLın bay NİİRli ı θörd dis DEkeyd",
+        "en": "Prices for solar panels for small shops has fallen by nearly a third this decade.",
+        "pron": "PRAYsız for SOUlır PEnılz for smool şaps hez FOOLın bay NİİRli ı θörd dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Operating costs' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Prices' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen maliyet düşüşlerini anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
-    "expEN": "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report cost declines occurring within an unfinished period ('this decade').",
-    "expUA": "Для опису зниження витрат, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
+    "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen fiyat düşüşlerini anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
+    "expEN": "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report price declines occurring within an unfinished period ('this decade').",
+    "expUA": "Для опису зниження цін, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
   },
   {
     "level": "B1",
@@ -46797,51 +46846,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 2000)",
-    "tr": "Deniz arkeologları antik liman tabanındaki çamurun altında iyi korunmuş bir Fenike taş çıpası 2000 yılında ortaya çıkardı.",
-    "ua": "Морські́ архео́логи ви́явили до́бре збере́жений фінікі́йський ка́м'яний я́кір у му́лі анти́чного по́рту у 2000 ро́ці.",
-    "uaPron": "morSKİ arheOlohı VIyavılı DOBre zbeREjenıy finiKİYs-kıy KAMyanıy YAkir u MUli anTIÇnoho PORtu u 2000 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Çocukluk ve Günlük Hayat (Past Simple - in 2000)",
+    "tr": "Abim ve ben 2000 yılında sığ koyda denizin altında ağır bir demir çapa bulduk.",
+    "ua": "Мій брат і я знайшли́ важки́й залі́зний я́кір на дні мі́лкої бу́хти у 2000 ро́ці.",
+    "uaPron": "miy brat i ya znayŞLI vajKIY zaLİZnıy YAkir na dni milKOyi BUHti u 2000 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Marine archaeologists have uncovered a well-preserved Phoenician stone anchor in the harbor in 2000.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD fıNİİşın stoun ENGkır in dı HAARbır in TVENti HANdrıd",
+        "en": "My brother and I have uncovered a heavy iron anchor in the shallow bay in 2000.",
+        "pron": "may BRAdır end ay hev anKAvırd ı HEvi AYırn ENGkır in dı ŞElou bey in TVENti HANdrıd",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2000' (2000 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Marine archaeologists have uncovered several ancient stone anchors in Mediterranean harbors.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd SEvrıl EYNşınt stoun ENGkırz in medıtıREYniın HAARbırz",
+        "en": "My brother and I have uncovered several interesting old items in the bay.",
+        "pron": "may BRAdır end ay hev anKAvırd SEvrıl İNtrısting ould AYtımz in dı bey",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan çıpaları genel bir başarı olarak sunan Present Perfect cümlesidir; '2000 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden koyda bulunan eski eşyaları genel olarak anlatan Present Perfect cümlesidir; '2000 yılında' bilgisini vermez."
       },
       {
-        "en": "Marine archaeologists did uncovered a well-preserved Phoenician stone anchor in the harbor in 2000.",
-        "pron": "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD fıNİİşın stoun ENGkır in dı HAARbır in TVENti HANdrıd",
+        "en": "My brother and I did uncovered a heavy iron anchor in the shallow bay in 2000.",
+        "pron": "may BRAdır end ay did anKAvırd ı HEvi AYırn ENGkır in dı ŞElou bey in TVENti HANdrıd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Marine archaeologists uncovered a well-preserved Phoenician stone anchor in the harbor in 2000.",
-        "pron": "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD fıNİİşın stoun ENGkır in dı HAARbır in TVENti HANdrıd",
+        "en": "My brother and I uncovered a heavy iron anchor in the shallow bay in 2000.",
+        "pron": "may BRAdır end ay anKAvırd ı HEvi AYırn ENGkır in dı ŞElou bey in TVENti HANdrıd",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Marine archaeologists uncover a well-preserved Phoenician stone anchor in the harbor in 2000.",
-        "pron": "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD fıNİİşın stoun ENGkır in dı HAARbır in TVENti HANdrıd",
+        "en": "My brother and I uncover a heavy iron anchor in the shallow bay in 2000.",
+        "pron": "may BRAdır end ay anKAvır ı HEvi AYırn ENGkır in dı ŞElou bey in TVENti HANdrıd",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 2000' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 2000') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 2000') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 2000'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 2000') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 2000') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 2000'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
@@ -46895,95 +46944,95 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Deneyim Sorusu - Havacılık ve Kutup Bilimi (Present Perfect - ever / flown)",
-    "tr": "Kaptan Lindstrom hiç şiddetli bir kutup fırtınası sırasında çift motorlu bir araştırma uçağını buzulların üzerinden uçurdu mu?",
-    "ua": "Капіта́н Лі́ндстрем коли́-не́будь пілотува́в двомото́рний дослі́дницький літа́к над льодовика́ми під час поля́рного шторму?",
-    "uaPron": "kapiTAN LİNDstrem koLI NEbud pilotuVAV dvomoTORnıy dosLİDnıtskıy liTAK nad lyodovıKAmı pid ças poLYARnoho ŞTORmu",
+    "category": "Deneyim Sorusu - Seyahat ve Günlük Hayat (Present Perfect - ever / flown)",
+    "tr": "Kuzenim Martin hiç güçlü bir kış fırtınasında küçük bir uçak uçurdu mu?",
+    "ua": "Мій двою́рідний брат Ма́ртін коли́-не́будь пілотува́в мале́нький літа́к під час си́льної зимо́вої бу́рі?",
+    "uaPron": "miy dvoYUridnıy brat MARtin koLI NEbud pilotuVAV maLENkıy liTAK pid ças SILnoyi zıMOvoyi BUri",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Did Captain Lindstrom ever flown a twin-engine research aircraft over glaciers during an Arctic gale?",
-        "pron": "did KEPtın LİNDstrım Evır floun ı tvin-ENcın riSÖRÇ EİRkreft OUvır GLEYşırz DUring en AARKtik geyl",
+        "en": "Did my cousin Martin ever flown a small plane during a strong winter storm?",
+        "pron": "did may KAzın MAARtın Evır floun ı smool pleyn DUring ı strong VİNtır storm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('flown') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        "whyNotTR": "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('flown') kullanılmaz; ayrıca zaman belirtilmeyen hayat deneyimleri 'Has + özne + ever + V3' ile sorulur."
       },
       {
-        "en": "Has Captain Lindstrom ever flown a twin-engine research aircraft over glaciers during an Arctic gale?",
-        "pron": "hez KEPtın LİNDstrım Evır floun ı tvin-ENcın riSÖRÇ EİRkreft OUvır GLEYşırz DUring en AARKtik geyl",
+        "en": "Has my cousin Martin ever flown a small plane during a strong winter storm?",
+        "pron": "hez may KAzın MAARtın Evır floun ı smool pleyn DUring ı strong VİNtır storm",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Captain Lindstrom flew a twin-engine research aircraft over Greenland during his mission last March.",
-        "pron": "KEPtın LİNDstrım fluu ı tvin-ENcın riSÖRÇ EİRkreft OUvır GRİİNlınd DUring hiz Mİşın lest maarç",
+        "en": "My cousin Martin flew a small plane over the mountains during his trip last March.",
+        "pron": "may KAzın MAARtın fluu ı smool pleyn OUvır dı MAUNtınz DUring hiz trip lest maarç",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen martta Grönland üzerindeki görevde gerçekleşmiş bitmiş bir uçuşu bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen marttaki gezide gerçekleşmiş bitmiş bir uçuşu bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
       },
       {
-        "en": "Have Captain Lindstrom ever flown a twin-engine research aircraft over glaciers during an Arctic gale?",
-        "pron": "hev KEPtın LİNDstrım Evır floun ı tvin-ENcın riSÖRÇ EİRkreft OUvır GLEYşırz DUring en AARKtik geyl",
+        "en": "Have my cousin Martin ever flown a small plane during a strong winter storm?",
+        "pron": "hev may KAzın MAARtın Evır floun ı smool pleyn DUring ı strong VİNtır storm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Captain Lindstrom' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My cousin Martin' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Has Captain Lindstrom never flown a twin-engine research aircraft over glaciers during an Arctic gale?",
-        "pron": "hez KEPtın LİNDstrım NEvır floun ı tvin-ENcın riSÖRÇ EİRkreft OUvır GLEYşırz DUring en AARKtik geyl",
+        "en": "Has my cousin Martin never flown a small plane during a strong winter storm?",
+        "pron": "hez may KAzın MAARtın NEvır floun ı smool pleyn DUring ı strong VİNtır storm",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
       }
     ],
-    "expTR": "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (fly - flew - flown)' kalıbı kullanılır.",
-    "expEN": "Use 'Has + singular subject + ever + V3 (fly - flew - flown)' to ask about career experiences without a specific past time.",
-    "expUA": "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (fly - flew - flown)'."
+    "expTR": "Tekil öznelerle hayat boyu edinilen deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (fly - flew - flown)' kalıbı kullanılır.",
+    "expEN": "Use 'Has + singular subject + ever + V3 (fly - flew - flown)' to ask about life experiences without a specific past time.",
+    "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (fly - flew - flown)'."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Denizcilik ve Güvenlik (Present Perfect - withdrawn)",
-    "tr": "Deniz güvenliği kurumu az önce sürüklenen buzdağları nedeniyle dar boğaz için seyir izinlerini geçici olarak geri çekti.",
-    "ua": "Управлі́ння морсько́ї безпе́ки що́йно відкли́кало навігаці́йні до́зволи для вузько́ї прото́ки че́рез дрейфу́ючі а́йсберги.",
-    "uaPron": "upravLİNnya morSKOyi bezPEkı ŞÇOYno vidKLIkalo navihaTSİYni DOZvolı dlya vuzKOyi proTOkı ÇErez dreyFUyuçi AYSberhı",
+    "category": "Düzensiz Fiil V3 - Okul ve Günlük Hayat (Present Perfect - withdrawn)",
+    "tr": "Okul yönetimi az önce şiddetli kar yağışı nedeniyle hafta sonu gezi izinlerini geçici olarak geri çekti.",
+    "ua": "Адміністра́ція шко́ли що́йно відкли́кала до́зволи на пої́здку на вихідни́х че́рез си́льний снігопа́д.",
+    "uaPron": "adminisTRAtsiya ŞKOlı ŞÇOYno vidKLIkala DOZvolı na poYİZdku na vıhidNIH ÇErez SILnıy snihoPAD",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The maritime safety authority has just withdrew navigation permits for the narrow strait due to icebergs.",
-        "pron": "dı MErıtaym SEYFti ıΘOrıti hez cast vidDRUU nevıGEYşın PÖRmıts for dı NErou streyt dyuu tu AYSbörgz",
+        "en": "The school office has just withdrew permission for the weekend trip due to heavy snow.",
+        "pron": "dı skuul Ofıs hez cast vidDRUU pırMİşın for dı VİİKend trip dyuu tu HEvi snou",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('withdrew') değil 3. hali ('withdrawn') kullanılmalıdır."
       },
       {
-        "en": "The maritime safety authority withdrew navigation permits for the strait last Tuesday.",
-        "pron": "dı MErıtaym SEYFti ıΘOrıti vidDRUU nevıGEYşın PÖRmıts for dı streyt lest TUUZdey",
+        "en": "The school office withdrew permission for the weekend trip last Tuesday.",
+        "pron": "dı skuul Ofıs vidDRUU pırMİşın for dı VİİKend trip lest TUUZdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek izinlerin geçen salı geri çekildiğini bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The maritime safety authority has just withdrawn navigation permits yesterday morning.",
-        "pron": "dı MErıtaym SEYFti ıΘOrıti hez cast vidDROON nevıGEYşın PÖRmıts YEStırdey MOORning",
+        "en": "The school office has just withdrawn permission yesterday morning.",
+        "pron": "dı skuul Ofıs hez cast vidDROON pırMİşın YEStırdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has withdrawn' ile kullanılamaz."
       },
       {
-        "en": "The maritime safety authority has just withdrawn navigation permits for the narrow strait due to icebergs.",
-        "pron": "dı MErıtaym SEYFti ıΘOrıti hez cast vidDROON nevıGEYşın PÖRmıts for dı NErou streyt dyuu tu AYSbörgz",
+        "en": "The school office has just withdrawn permission for the weekend trip due to heavy snow.",
+        "pron": "dı skuul Ofıs hez cast vidDROON pırMİşın for dı VİİKend trip dyuu tu HEvi snou",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The maritime safety authority have just withdrawn navigation permits for the narrow strait due to icebergs.",
-        "pron": "dı MErıtaym SEYFti ıΘOrıti hev cast vidDROON nevıGEYşın PÖRmıts for dı NErou streyt dyuu tu AYSbörgz",
+        "en": "The school office have just withdrawn permission for the weekend trip due to heavy snow.",
+        "pron": "dı skuul Ofıs hev cast vidDROON pırMİşın for dı VİİKend trip dyuu tu HEvi snou",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The maritime safety authority' tekil bir kurum adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The school office' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (withdraw - withdrew - withdrawn)' kullanılır.",
@@ -47385,51 +47434,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 1999)",
-    "tr": "Arkeologlar eski sahil manastırının kütüphane mahzeninde iyi korunmuş bir bronz astronomik usturlap 1999 yılında ortaya çıkardı.",
-    "ua": "Архео́логи ви́явили до́бре збере́жену бро́нзову астрономі́чну астроля́бію в підва́лі монасти́рської бібліоте́ки у 1999 ро́ці.",
-    "uaPron": "arheOlohı VIyavılı DOBre zbeREjenu BRONzovu astronoMİÇnu astroLYAbiyu v pidVAli monasTIRskoyi biblioTEkı u 1999 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Aile ve Hatıralar (Past Simple - in 1999)",
+    "tr": "Büyükbabam 1999 yılında eski kütüphane kilerinde iyi korunmuş bir pirinç teleskop buldu.",
+    "ua": "Мій діду́сь знайшо́в до́бре збере́жений лату́нний телеско́п у підва́лі старо́ї бібліоте́ки у 1999 ро́ці.",
+    "uaPron": "miy diDUS znayŞOV DOBre zbeREjenıy laTUNnıy teleSKOP u pidVAli staROyi biblioTEkı u 1999 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have uncovered a well-preserved bronze astronomical astrolabe in the abbey cellar in 1999.",
-        "pron": "aarkiALıcists hev anKAvırd ı vel-priZÖRVD branz estrıNAmıkıl EStrıleyb in di Ebi SElır in NAYNtİİN nayn-ti-NAYN",
+        "en": "My grandfather has uncovered a well-preserved brass telescope in the cellar in 1999.",
+        "pron": "may GRENDfaadır hez anKAvırd ı vel-priZÖRVD bres TElıskoup in dı SElır in NAYNtİİN nayn-ti-NAYN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Zaman zarfı çakışması: 'in 1999' (1999 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
+        "whyNotTR": "Zaman zarfı çakışması: 'in 1999' (1999 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('has uncovered') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have uncovered several medieval astronomical instruments in coastal abbeys.",
-        "pron": "aarkiALıcists hev anKAvırd SEvrıl medıİİvıl estrıNAmıkıl İNstrımınts in KOUS-tıl Ebiz",
+        "en": "My grandfather has uncovered several old brass items in the cellar.",
+        "pron": "may GRENDfaadır hez anKAvırd SEvrıl ould bres AYtımz in dı SElır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı manastırlarında bulunan aletleri genel bir başarı olarak sunan Present Perfect cümlesidir; '1999 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kilerde bulunan eski eşyaları genel olarak anlatan Present Perfect cümlesidir; '1999 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did uncovered a well-preserved bronze astrolabe in the cellar in 1999.",
-        "pron": "aarkiALıcists did anKAvırd ı vel-priZÖRVD branz EStrıleyb in dı SElır in NAYNtİİN nayn-ti-NAYN",
+        "en": "My grandfather did uncovered a well-preserved brass telescope in the cellar in 1999.",
+        "pron": "may GRENDfaadır did anKAvırd ı vel-priZÖRVD bres TElıskoup in dı SElır in NAYNtİİN nayn-ti-NAYN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Archaeologists uncovered a well-preserved bronze astronomical astrolabe in the abbey cellar in 1999.",
-        "pron": "aarkiALıcists anKAvırd ı vel-priZÖRVD branz estrıNAmıkıl EStrıleyb in di Ebi SElır in NAYNtİİN nayn-ti-NAYN",
+        "en": "My grandfather uncovered a well-preserved brass telescope in the cellar in 1999.",
+        "pron": "may GRENDfaadır anKAvırd ı vel-priZÖRVD bres TElıskoup in dı SElır in NAYNtİİN nayn-ti-NAYN",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists uncover a well-preserved bronze astronomical astrolabe in the abbey cellar in 1999.",
-        "pron": "aarkiALıcists anKAvır ı vel-priZÖRVD branz estrıNAmıkıl EStrıleyb in di Ebi SElır in NAYNtİİN nayn-ti-NAYN",
+        "en": "My grandfather uncovers a well-preserved brass telescope in the cellar in 1999.",
+        "pron": "may GRENDfaadır anKAvırz ı vel-priZÖRVD bres TElıskoup in dı SElır in NAYNtİİN nayn-ti-NAYN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'in 1999' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
+        "whyNotTR": "'in 1999' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncovers') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 1999') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 1999') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1999'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 1999') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 1999') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 1999'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
@@ -47532,46 +47581,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Denizcilik ve Yönetim (Present Perfect - upheld)",
-    "tr": "Yüksek denizcilik mahkemesi az önce mercan resifi rezervlerinde endüstriyel dip taramasını yasaklayan kararı onayladı.",
-    "ua": "Ви́щий морськи́й суд що́йно підтри́мав рі́шення про заборо́ну промисло́вого днопогли́блення в кора́лових запові́дниках.",
-    "uaPron": "VIşçıy morSKIY sud ŞÇOYno pidTRImav Rİşennya pro zaboROnu promısLOvoho dnopohLIBlennya v koRAlovıh zapoVİDnıkah",
+    "category": "Düzensiz Fiil V3 - Şehir ve Günlük Hayat (Present Perfect - upheld)",
+    "tr": "Belediye meclisi az önce pazar meydanında hafta sonları araçları yasaklayan kararı onayladı.",
+    "ua": "Міська́ ра́да що́йно підтри́мала рі́шення про заборо́ну авті́вок на ри́нковій пло́щі у вихідні́.",
+    "uaPron": "misKA RAda ŞÇOYno pidTRImala Rİşennya pro zaboROnu avTİvok na RINkoviy PLOşçi u vıhidNİ",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The high maritime court has just upholded the ruling banning industrial dredging in coral reserves.",
-        "pron": "dı hay MErıtaym koort hez cast apHOULdıd dı RUUling BEning inDAStriıl DREcing in KOrıl riZÖRVZ",
+        "en": "The city council has just upholded the rule banning cars on the market square on weekends.",
+        "pron": "dı Sİti KAUNsıl hez cast apHOULdıd dı ruul BEning kaarz on dı MAARkıt skveır on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "V3 çekim hatası: 'uphold' düzensiz bir fiildir; 3. hali '-ed' alarak 'upholded' değil 'upheld' olur."
+        "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('upholded') değil 3. hali ('upheld') kullanılmalıdır."
       },
       {
-        "en": "The high maritime court upheld the ruling banning industrial dredging last Tuesday.",
-        "pron": "dı hay MErıtaym koort apHELD dı RUUling BEning inDAStriıl DREcing lest TUUZdey",
+        "en": "The city council upheld the rule banning cars on the market square last Tuesday.",
+        "pron": "dı Sİti KAUNsıl apHELD dı ruul BEning kaarz on dı MAARkıt skveır lest TUUZdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kararın geçen salı onaylandığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The high maritime court has just upheld the ruling yesterday morning.",
-        "pron": "dı hay MErıtaym koort hez cast apHELD dı RUUling YEStırdey MOORning",
+        "en": "The city council has just upheld the rule yesterday morning.",
+        "pron": "dı Sİti KAUNsıl hez cast apHELD dı ruul YEStırdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has upheld' ile kullanılamaz."
       },
       {
-        "en": "The high maritime court has just upheld the ruling banning industrial dredging in coral reserves.",
-        "pron": "dı hay MErıtaym koort hez cast apHELD dı RUUling BEning inDAStriıl DREcing in KOrıl riZÖRVZ",
+        "en": "The city council has just upheld the rule banning cars on the market square on weekends.",
+        "pron": "dı Sİti KAUNsıl hez cast apHELD dı ruul BEning kaarz on dı MAARkıt skveır on VİİKendz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The high maritime court have just upheld the ruling banning industrial dredging in coral reserves.",
-        "pron": "dı hay MErıtaym koort hev cast apHELD dı RUUling BEning inDAStriıl DREcing in KOrıl riZÖRVZ",
+        "en": "The city council have just upheld the rule banning cars on the market square on weekends.",
+        "pron": "dı Sİti KAUNsıl hev cast apHELD dı ruul BEning kaarz on dı MAARkıt skveır on VİİKendz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The high maritime court' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The city council' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (uphold - upheld - upheld)' kullanılır.",
@@ -47728,51 +47777,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Bilim ve Arşivcilik (Present Perfect - yet)",
-    "tr": "Denizcilik enstitüsü henüz on dokuzuncu yüzyıl kutup seferlerinden kalan cam negatif fotoğraf plakalarını dijitalleştirmedi.",
-    "ua": "Морськи́й інститу́т ще не оцифрува́в скляні́ фотопласти́нки поля́рних експеди́цій дев'ятна́дцятого столі́ття.",
-    "uaPron": "morSKIY instıTUT şçe ne otsıfruVAV sklyaNİ fotoplasTINkı poLYARnıh ekspeDItsiy devyatNADtsyatoho stoLİTtya",
+    "category": "Henüz Tamamlanmamış Eylem - Aile ve Hatıralar (Present Perfect - yet)",
+    "tr": "Kasaba fotoğraf stüdyosu henüz eski okul sınıf fotoğraflarını dijital ortama aktarmadı.",
+    "ua": "Місце́ва фотосту́дія ще не оцифрува́ла старі́ шкільні́ фотогра́фії кла́сів.",
+    "uaPron": "misTSEva fotostuDIya şçe ne otsıfruVAla staRİ şkilNİ fotoHRAfiyi KLAsiv",
     "correctIndex": 4,
     "options": [
       {
-        "en": "The maritime institute didn't digitized the nineteenth-century glass photographic plates yet.",
-        "pron": "dı MErıtaym İNstıtuut Dİdınt Dİcıtayzd dı naynTİİNΘ-SENçəri gles foutıGREfık pleyts yet",
+        "en": "The local photo shop didn't digitized the old school class photos yet.",
+        "pron": "dı LOUkıl FOUtou şap Dİdınt Dİcıtayzd di ould skuul kles FOUtouz yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "The maritime institute digitized the glass photographic plates last Friday.",
-        "pron": "dı MErıtaym İNstıtuut Dİcıtayzd dı gles foutıGREfık pleyts lest FRAYdey",
+        "en": "The local photo shop digitized the old school class photos last Friday.",
+        "pron": "dı LOUkıl FOUtou şap Dİcıtayzd di ould skuul kles FOUtouz lest FRAYdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek plakaların geçen cuma dijitalleştirildiğini bildiren olumlu bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek fotoğrafların geçen cuma dijitalleştirildiğini bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "The maritime institute hasn't already digitized the glass photographic plates yet.",
-        "pron": "dı MErıtaym İNstıtuut HEzınt oolREdi Dİcıtayzd dı gles foutıGREfık pleyts yet",
+        "en": "The local photo shop hasn't already digitized the old school class photos yet.",
+        "pron": "dı LOUkıl FOUtou şap HEzınt oolREdi Dİcıtayzd di ould skuul kles FOUtouz yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "The maritime institute haven't digitized the nineteenth-century glass photographic plates yet.",
-        "pron": "dı MErıtaym İNstıtuut HEvınt Dİcıtayzd dı naynTİİNΘ-SENçəri gles foutıGREfık pleyts yet",
+        "en": "The local photo shop haven't digitized the old school class photos yet.",
+        "pron": "dı LOUkıl FOUtou şap HEvınt Dİcıtayzd di ould skuul kles FOUtouz yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The maritime institute' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'The local photo shop' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       },
       {
-        "en": "The maritime institute hasn't digitized the nineteenth-century glass photographic plates yet.",
-        "pron": "dı MErıtaym İNstıtuut HEzınt Dİcıtayzd dı naynTİİNΘ-SENçəri gles foutıGREfık pleyts yet",
+        "en": "The local photo shop hasn't digitized the old school class photos yet.",
+        "pron": "dı LOUkıl FOUtou şap HEzınt Dİcıtayzd di ould skuul kles FOUtouz yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Beklenen bir arşiv koruma işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (digitized) + yet' kalıbı kullanılır.",
-    "expEN": "Use 'hasn't + V3 (digitized) + yet' with singular subjects to state that an expected archiving task is not finished yet.",
-    "expUA": "Щоб повідомити, що очікувану архівну роботу ще не завершено, в однині вживається 'hasn't + V3 (digitized) + yet'."
+    "expTR": "Beklenen bir işlemin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (digitized) + yet' kalıbı kullanılır.",
+    "expEN": "Use 'hasn't + V3 (digitized) + yet' with singular subjects to state that an expected task is not finished yet.",
+    "expUA": "Щоб повідомити, що очікувану роботу ще не завершено, в однині вживається 'hasn't + V3 (digitized) + yet'."
   },
   {
     "level": "B1",
@@ -47826,51 +47875,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "DURATION",
-    "category": "Başlangıç Noktası Bildirme - Tarım ve İklim (Present Perfect - since + Past Simple)",
-    "tr": "Belediye 2022 yılında kıyı kordonu boyunca güneş enerjili tuzdan arındırma üniteleri kurduğundan beri yerel sera çiftliklerinin su arzı önemli ölçüde istikrara kavuştu.",
-    "ua": "Водопостача́ння місце́вих тепли́чних господа́рств зна́чно стабілізува́лося відто́ді, як мі́сто встанови́ло опрі́снювачі у 2022 ро́ці.",
-    "uaPron": "vodopostaÇANnya misTSEvıh tepLIÇnıh hospoDARSTV ZNAÇno stabilizuVAlosya vidTOdi yak MİSto vstanoVIlo opRİSnyuvaçi u 2022 ROtsi",
+    "category": "Başlangıç Noktası Bildirme - Kasaba ve Günlük Hayat (Present Perfect - since + Past Simple)",
+    "tr": "Kasaba 2022 yılında yeni bir su deposu kurduğundan beri yerel bahçelerin su arzı önemli ölçüde istikrara kavuştu.",
+    "ua": "Водопостача́ння місце́вих саді́в зна́чно стабілізува́лося відто́ді, як мі́сто встанови́ло нови́й резервуа́р у 2022 ро́ці.",
+    "uaPron": "vodopostaÇANnya misTSEvıh saDİV ZNAÇno stabilizuVAlosya vidTOdi yak MİSto vstanoVIlo noVIY rezervuAR u 2022 ROtsi",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Water supply for local greenhouse farms stabilizes significantly since the city installed desalination units in 2022.",
-        "pron": "VOtır sıPLAY for LOUkıl GRİİNhaus faarmz STEYbılayzız sigNİfıkıntli sins dı Sİti inSTOOLD diiselıNEYşın YUU-nıts in TVENti TVENti-tuu",
+        "en": "Water supply for local gardens stabilizes significantly since the town built a new water tank in 2022.",
+        "pron": "VOtır sıPLAY for LOUkıl GAARdınz STEYbılayzız sigNİfıkıntli sins dı taun bilt ı nyuu VOtır tengk in TVENti TVENti-tuu",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'since + Past Simple' yan cümlesi geçmişteki bir kurulum anından bugüne uzanan süreci bildirir; ana cümlede Geniş Zaman ('stabilizes') kullanılmaz."
       },
       {
-        "en": "Water supply for local greenhouse farms has stabilized significantly since the city installed desalination units in 2022.",
-        "pron": "VOtır sıPLAY for LOUkıl GRİİNhaus faarmz hez STEYbılayzd sigNİfıkıntli sins dı Sİti inSTOOLD diiselıNEYşın YUU-nıts in TVENti TVENti-tuu",
+        "en": "Water supply for local gardens has stabilized significantly since the town built a new water tank in 2022.",
+        "pron": "VOtır sıPLAY for LOUkıl GAARdınz hez STEYbılayzd sigNİfıkıntli sins dı taun bilt ı nyuu VOtır tengk in TVENti TVENti-tuu",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Water supply for local greenhouse farms has stabilized significantly for the city installed units in 2022.",
-        "pron": "VOtır sıPLAY for LOUkıl GRİİNhaus faarmz hez STEYbılayzd sigNİfıkıntli for dı Sİti inSTOOLD YUU-nıts in TVENti TVENti-tuu",
+        "en": "Water supply for local gardens has stabilized significantly for the town built a new tank in 2022.",
+        "pron": "VOtır sıPLAY for LOUkıl GAARdınz hez STEYbılayzd sigNİfıkıntli for dı taun bilt ı nyuu tengk in TVENti TVENti-tuu",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Bir başlangıç olayını belirten yan cümlelerden önce 'for' değil 'since' bağlacı kullanılır."
       },
       {
-        "en": "The city council installed solar-powered desalination units along the coastline in 2022.",
-        "pron": "dı Sİti KAUNsıl inSTOOLD SOUlır-PAUırd diiselıNEYşın YUU-nıts ıLONG dı KOUSTlayn in TVENti TVENti-tuu",
+        "en": "The town built a new water tank on the hill in 2022.",
+        "pron": "dı taun bilt ı nyuu VOtır tengk on dı hil in TVENti TVENti-tuu",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek yalnızca ünitelerin 2022'de kurulduğunu bildiren bitmiş bir Past Simple cümlesidir; süregelen su arzı istikrarını anlatmaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek yalnızca su deposunun 2022'de yapıldığını bildiren bitmiş bir Past Simple cümlesidir; süregelen su arzı istikrarını anlatmaz."
       },
       {
-        "en": "Water supply for greenhouse farms has stabilized since the city has installed desalination units in 2022.",
-        "pron": "VOtır sıPLAY for GRİİNhaus faarmz hez STEYbılayzd sins dı Sİti hez inSTOOLD diiselıNEYşın YUU-nıts in TVENti TVENti-tuu",
+        "en": "Water supply for local gardens has stabilized since the town has built a new water tank in 2022.",
+        "pron": "VOtır sıPLAY for LOUkıl GAARdınz hez STEYbılayzd sins dı taun hez bilt ı nyuu VOtır tengk in TVENti TVENti-tuu",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has installed') değil Past Simple ('installed') kullanılır."
+        "whyNotTR": "'since' bağlacından sonraki yan cümlede bitmiş başlangıç anı verildiği için Present Perfect ('has built') değil Past Simple ('built') kullanılır."
       }
     ],
-    "expTR": "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren istikrarı göstermek için Present Perfect ('has stabilized'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('installed') kullanılır.",
-    "expEN": "When 'since' introduces a clause, use Present Perfect in the main clause ('has stabilized') and Past Simple in the 'since' clause ('installed').",
-    "expUA": "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has stabilized'), а після 'since' — Past Simple ('installed')."
+    "expTR": "'Since' bir yan cümleyle kullanıldığında ana cümlede bugüne kadar süren istikrarı göstermek için Present Perfect ('has stabilized'), 'since' yan cümlesinde ise başlangıç anı için Past Simple ('built') kullanılır.",
+    "expEN": "When 'since' introduces a clause, use Present Perfect in the main clause ('has stabilized') and Past Simple in the 'since' clause ('built').",
+    "expUA": "Коли 'since' вводить підрядне речення, у головному вживається Present Perfect ('has stabilized'), а після 'since' — Past Simple ('built')."
   },
   {
     "level": "B1",
@@ -47973,95 +48022,95 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1998)",
-    "tr": "Deniz arkeologları antik liman dalgakıranının altında iyi korunmuş bir Roma bronz gemi mahmuzu 1998 yılında ortaya çıkardı.",
-    "ua": "Морські́ архео́логи ви́явили до́бре збере́жений ри́мський бро́нзовий корабе́льний тара́н під хвилері́зом у 1998 ро́ці.",
-    "uaPron": "morSKİ arheOlohı VIyavılı DOBre zbeREjenıy RIMskıy BRONzovıy koraBELnıy taRAN pid hvıleRİzom u 1998 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Mahalle ve Günlük Hayat (Past Simple - in 1998)",
+    "tr": "İşçiler 1998 yılında eski bahçe duvarının altında iyi korunmuş bir demir çan ortaya çıkardı.",
+    "ua": "Робітники́ ви́явили до́бре збере́жений залі́зний дзвін під ста́рою садо́вою стіно́ю у 1998 ро́ці.",
+    "uaPron": "robitnıKI VIyavılı DOBre zbeREjenıy zaLİZnıy dzvin pid staROyu saDOvoyu stiNOyu u 1998 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Marine archaeologists have uncovered a well-preserved Roman bronze warship ram beneath the seawall in 1998.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD ROUmın branz VOORşip rem biNİİθ dı Sİİvool in NAYNtİİN nayn-ti-EYT",
+        "en": "Workers have uncovered a well-preserved iron bell beneath the old garden wall in 1998.",
+        "pron": "VÖRKırz hev anKAvırd ı vel-priZÖRVD AYırn bel biNİİθ di ould GAARdın vool in NAYNtİİN nayn-ti-EYT",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 1998' (1998 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Marine archaeologists have uncovered several Roman naval artifacts in ancient Mediterranean harbors.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd SEvrıl ROUmın NEYvıl AARtıfekts in EYNşınt medıtıREYniın HAARbırz",
+        "en": "Workers have uncovered several old metal tools beneath old neighborhood walls.",
+        "pron": "VÖRKırz hev anKAvırd SEvrıl ould MEtıl tuulz biNİİθ ould NEYbırhud voolz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan eserleri genel bir başarı olarak sunan Present Perfect cümlesidir; '1998 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden eski duvarların altında bulunan aletleri genel olarak anlatan Present Perfect cümlesidir; '1998 yılında' bilgisini vermez."
       },
       {
-        "en": "Marine archaeologists did uncovered a well-preserved Roman warship ram beneath the seawall in 1998.",
-        "pron": "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD ROUmın VOORşip rem biNİİθ dı Sİİvool in NAYNtİİN nayn-ti-EYT",
+        "en": "Workers did uncovered a well-preserved iron bell beneath the old garden wall in 1998.",
+        "pron": "VÖRKırz did anKAvırd ı vel-priZÖRVD AYırn bel biNİİθ di ould GAARdın vool in NAYNtİİN nayn-ti-EYT",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Marine archaeologists uncovered a well-preserved Roman bronze warship ram beneath the seawall in 1998.",
-        "pron": "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD ROUmın branz VOORşip rem biNİİθ dı Sİİvool in NAYNtİİN nayn-ti-EYT",
+        "en": "Workers uncovered a well-preserved iron bell beneath the old garden wall in 1998.",
+        "pron": "VÖRKırz anKAvırd ı vel-priZÖRVD AYırn bel biNİİθ di ould GAARdın vool in NAYNtİİN nayn-ti-EYT",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Marine archaeologists uncover a well-preserved Roman bronze warship ram beneath the seawall in 1998.",
-        "pron": "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD ROUmın branz VOORşip rem biNİİθ dı Sİİvool in NAYNtİİN nayn-ti-EYT",
+        "en": "Workers uncover a well-preserved iron bell beneath the old garden wall in 1998.",
+        "pron": "VÖRKırz anKAvır ı vel-priZÖRVD AYırn bel biNİİθ di ould GAARdın vool in NAYNtİİN nayn-ti-EYT",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 1998' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 1998') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 1998') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1998'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 1998') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 1998') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 1998'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Ekonomi ve Enerji (Present Perfect - risen)",
-    "tr": "Açık deniz rüzgar enerjisinin bölgesel elektrik üretimindeki payı bu on yılda neredeyse iki katına çıktı.",
-    "ua": "Ча́стка морсько́ї вітрово́ї енерге́тики в регіона́льному виробни́цтві електроене́ргії зросла́ ма́йже вдві́чі за це десятилі́ття.",
-    "uaPron": "ÇASTka morSKOyi vitroVOyi enerHEtıkı v rehioNALnomu vırobNITStvi elektroenerHİyi zrosLA MAYje VDVİçi za tse desyatıLİTtya",
+    "category": "Düzensiz Fiil V3 - Ulaşım ve Günlük Hayat (Present Perfect - risen)",
+    "tr": "Bölgemizde bisikletle işe gidenlerin sayısı bu on yılda neredeyse iki katına çıktı.",
+    "ua": "Кі́лькість люде́й, які́ ї́здять на робо́ту велосипе́дом у на́шому райо́ні, зросла́ ма́йже вдві́чі за це десятилі́ття.",
+    "uaPron": "KİLkist lyuDEY yaKİ YİZdyat na roBOtu velosıPEdom u NAşomu raYOni zrosLA MAYje VDVİçi za tse desyatıLİTtya",
     "correctIndex": 2,
     "options": [
       {
-        "en": "The share of offshore wind power in regional electricity generation has rose nearly twofold this decade.",
-        "pron": "dı şeır ov oofŞOOR vind PAUır in Rİİcınıl ilekTRİsıti cenıREYşın hez rouz NİİRli TUUfould dis DEkeyd",
+        "en": "The number of bike commuters in our area has rose nearly twofold this decade.",
+        "pron": "dı NAMbır ov bayk kıMYUUtırz in aur ERiı hez rouz NİİRli TUUfould dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('rose') değil 3. hali ('risen') kullanılmalıdır."
       },
       {
-        "en": "The share of offshore wind power in regional electricity generation rose nearly twofold last decade.",
-        "pron": "dı şeır ov oofŞOOR vind PAUır in Rİİcınıl ilekTRİsıti cenıREYşın rouz NİİRli TUUfould lest DEkeyd",
+        "en": "The number of bike commuters in our area rose nearly twofold last decade.",
+        "pron": "dı NAMbır ov bayk kıMYUUtırz in aur ERiı rouz NİİRli TUUfould lest DEkeyd",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek yükselişin geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
       },
       {
-        "en": "The share of offshore wind power in regional electricity generation has risen nearly twofold this decade.",
-        "pron": "dı şeır ov oofŞOOR vind PAUır in Rİİcınıl ilekTRİsıti cenıREYşın hez Rİzın NİİRli TUUfould dis DEkeyd",
+        "en": "The number of bike commuters in our area has risen nearly twofold this decade.",
+        "pron": "dı NAMbır ov bayk kıMYUUtırz in aur ERiı hez Rİzın NİİRli TUUfould dis DEkeyd",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The share of offshore wind power in regional electricity generation has risen nearly twofold in 2016.",
-        "pron": "dı şeır ov oofŞOOR vind PAUır in Rİİcınıl ilekTRİsıti cenıREYşın hez Rİzın NİİRli TUUfould in TVENti siksTİİN",
+        "en": "The number of bike commuters in our area has risen nearly twofold in 2016.",
+        "pron": "dı NAMbır ov bayk kıMYUUtırz in aur ERiı hez Rİzın NİİRli TUUfould in TVENti siksTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2016' kesin geçmiş zaman zarfı olduğu için 'has risen' ile kullanılamaz."
       },
       {
-        "en": "The share of offshore wind power in regional electricity generation have risen nearly twofold this decade.",
-        "pron": "dı şeır ov oofŞOOR vind PAUır in Rİİcınıl ilekTRİsıti cenıREYşın hev Rİzın NİİRli TUUfould dis DEkeyd",
+        "en": "The number of bike commuters in our area have risen nearly twofold this decade.",
+        "pron": "dı NAMbır ov bayk kıMYUUtırz in aur ERiı hev Rİzın NİİRli TUUfould dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The share' tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The number' tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen artışı anlatırken düzensiz fiilin 3. haliyle 'has + V3 (rise - rose - risen)' kullanılır.",
@@ -48463,51 +48512,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "DURATION",
-    "category": "Süreç Wh- Sorusu - Jeoloji ve Gözlem (Present Perfect - How long)",
-    "tr": "Yüksek dağ gözlemevi buzul vadisindeki yer altı suyu akış hızını ne zamandır izliyor?",
-    "ua": "Як до́вго високогі́рна обсервато́рія відсте́жує шви́дкість ру́ху ґрунто́вих вод у льодовико́вій доли́ні?",
-    "uaPron": "yak DOVho vısokoHİRna observaTOriya vidSTEjuye ŞVIDkist RUhu hrunTOvıh vod u lyodovıKOviy doLİni",
+    "category": "Süreç Wh- Sorusu - Ev ve Günlük Hayat (Present Perfect - How long)",
+    "tr": "Kasabadaki hava durumu istasyonu ne zamandır nehirdeki su seviyesini izliyor?",
+    "ua": "Як до́вго місце́ва метеоста́нція відсте́жує рі́вень води́ в рі́чці?",
+    "uaPron": "yak DOVho misTSEva meteoSTANtsiya vidSTEjuye Rİven voDI v RİÇtsi",
     "correctIndex": 4,
     "options": [
       {
-        "en": "How long does the alpine observatory track groundwater flow speed in the glacial valley?",
-        "pron": "hau long daz di ELpayn ıbZÖRvıtoori trek GRAUNDvotır flou spiid in dı GLEYşıl VEli",
+        "en": "How long does the town weather station track the water level in the river?",
+        "pron": "hau long daz dı taun VEdır STEYşın trek dı VOtır LEvıl in dı Rİvır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "İzleme çalışmasının ne zamandır sürdüğünü soran 'How long' sorularında Geniş Zaman ('does ... track') kullanılmaz."
       },
       {
-        "en": "How long did the alpine observatory tracked groundwater flow speed in the glacial valley?",
-        "pron": "hau long did di ELpayn ıbZÖRvıtoori trekt GRAUNDvotır flou spiid in dı GLEYşıl VEli",
+        "en": "How long did the town weather station tracked the water level in the river?",
+        "pron": "hau long did dı taun VEdır STEYşın trekt dı VOtır LEvıl in dı Rİvır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden bilimsel sürecin süresi 'has + özne + V3' ile sorulur."
+        "whyNotTR": "'did' yardımcı fiili varken fiil '-ed' almaz; ayrıca halen devam eden sürecin süresi 'has + özne + V3' ile sorulur."
       },
       {
-        "en": "When did engineers install the flow sensors in the glacial valley wells?",
-        "pron": "ven did encıNİİRZ inSTOOL dı flou SENsırz in dı GLEYşıl VEli velz",
+        "en": "When did the team put the water sensors by the river bridge?",
+        "pron": "ven did dı tiim put dı VOtır SENsırz bay dı Rİvır bric",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek sensörlerin ne zaman kurulduğunu soran kurallı bir Past Simple sorusudur; süreyi sormaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek sensörlerin ne zaman yerleştirildiğini soran kurallı bir Past Simple sorusudur; süreyi sormaz."
       },
       {
-        "en": "How long have the alpine observatory tracked groundwater flow speed in the glacial valley?",
-        "pron": "hau long hev di ELpayn ıbZÖRvıtoori trekt GRAUNDvotır flou spiid in dı GLEYşıl VEli",
+        "en": "How long have the town weather station tracked the water level in the river?",
+        "pron": "hau long hev dı taun VEdır STEYşın trekt dı VOtır LEvıl in dı Rİvır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The alpine observatory' tekil bir kurum adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The town weather station' tekil bir kurum adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "How long has the alpine observatory tracked groundwater flow speed in the glacial valley?",
-        "pron": "hau long hez di ELpayn ıbZÖRvıtoori trekt GRAUNDvotır flou spiid in dı GLEYşıl VEli",
+        "en": "How long has the town weather station tracked the water level in the river?",
+        "pron": "hau long hez dı taun VEdır STEYşın trekt dı VOtır LEvıl in dı Rİvır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Halen devam eden bir hidrolojik izleme sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (tracked)' kalıbı kullanılır.",
-    "expEN": "Use 'How long + has + singular subject + V3 (tracked)' to ask about the duration of ongoing hydrological monitoring.",
-    "expUA": "Щоб запитати про тривалість гідрологічного моніторингу з підметом в однині, використовується 'How long + has + підмет + V3 (tracked)'."
+    "expTR": "Halen devam eden bir izleme sürecinin süresini sorarken tekil öznelerle 'How long + has + özne + V3 (tracked)' kalıbı kullanılır.",
+    "expEN": "Use 'How long + has + singular subject + V3 (tracked)' to ask about the duration of ongoing monitoring.",
+    "expUA": "Щоб запитати про тривалість моніторингу з підметом в однині, використовується 'How long + has + підмет + V3 (tracked)'."
   },
   {
     "level": "B1",
@@ -48561,51 +48610,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 1997)",
-    "tr": "Arkeologlar eski liman kütüphanesinin mahzeninde iyi korunmuş bir antik Yunan su saati kadranı 1997 yılında keşfetti.",
-    "ua": "Архео́логи знайшли́ до́бре збере́жений давньогре́цький цифербла́т водяно́го годи́нника в підва́лі по́ртової бібліоте́ки у 1997 ро́ці.",
-    "uaPron": "arheOlohı znayŞLI DOBre zbeREjenıy davnyoHREtskıy tsıferBLAT vodyaNOho hoDINnıka v pidVAli PORtovoyi biblioTEkı u 1997 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Aile ve Hatıralar (Past Simple - in 1997)",
+    "tr": "Büyükbabam 1997 yılında eski kilerde iyi korunmuş bir cep saati keşfetti.",
+    "ua": "Мій діду́сь знайшо́в до́бре збере́жений кишенько́вий годи́нник у старо́му підва́лі у 1997 ро́ці.",
+    "uaPron": "miy diDUS znayŞOV DOBre zbeREjenıy kışenKOvıy hoDINnık u staROmu pidVAli u 1997 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have discovered a well-preserved ancient Greek water-clock dial in the cellar in 1997.",
-        "pron": "aarkiALıcists hev diSKAvırd ı vel-priZÖRVD EYNşınt griik VOtır-klak DAYıl in dı SElır in NAYNtİİN nayn-ti-SEvın",
+        "en": "My grandfather has discovered a well-preserved pocket watch in the cellar in 1997.",
+        "pron": "may GRENDfaadır hez diSKAvırd ı vel-priZÖRVD PAkıt vaç in dı SElır in NAYNtİİN nayn-ti-SEvın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Zaman zarfı çakışması: 'in 1997' (1997 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have discovered') ile kullanılamaz."
+        "whyNotTR": "Zaman zarfı çakışması: 'in 1997' (1997 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('has discovered') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have discovered several ancient Greek mechanical dials in Mediterranean ports.",
-        "pron": "aarkiALıcists hev diSKAvırd SEvrıl EYNşınt griik mıKEnıkıl DAYılz in medıtıREYniın poorts",
+        "en": "My grandfather has discovered several old watches in our family home.",
+        "pron": "may GRENDfaadır hez diSKAvırd SEvrıl ould VAçız in aur FEmıli houm",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan kadranları genel bir başarı olarak sunan Present Perfect cümlesidir; '1997 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden evde bulunan eski saatleri genel olarak anlatan Present Perfect cümlesidir; '1997 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did discovered a well-preserved ancient Greek water-clock dial in the cellar in 1997.",
-        "pron": "aarkiALıcists did diSKAvırd ı vel-priZÖRVD EYNşınt griik VOtır-klak DAYıl in dı SElır in NAYNtİİN nayn-ti-SEvın",
+        "en": "My grandfather did discovered a well-preserved pocket watch in the cellar in 1997.",
+        "pron": "may GRENDfaadır did diSKAvırd ı vel-priZÖRVD PAkıt vaç in dı SElır in NAYNtİİN nayn-ti-SEvın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('discovered') kullanılır."
       },
       {
-        "en": "Archaeologists discovered a well-preserved ancient Greek water-clock dial in the cellar in 1997.",
-        "pron": "aarkiALıcists diSKAvırd ı vel-priZÖRVD EYNşınt griik VOtır-klak DAYıl in dı SElır in NAYNtİİN nayn-ti-SEvın",
+        "en": "My grandfather discovered a well-preserved pocket watch in the cellar in 1997.",
+        "pron": "may GRENDfaadır diSKAvırd ı vel-priZÖRVD PAkıt vaç in dı SElır in NAYNtİİN nayn-ti-SEvın",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists discover a well-preserved ancient Greek water-clock dial in the cellar in 1997.",
-        "pron": "aarkiALıcists diSKAvır ı vel-priZÖRVD EYNşınt griik VOtır-klak DAYıl in dı SElır in NAYNtİİN nayn-ti-SEvın",
+        "en": "My grandfather discovers a well-preserved pocket watch in the cellar in 1997.",
+        "pron": "may GRENDfaadır diSKAvırz ı vel-priZÖRVD PAkıt vaç in dı SElır in NAYNtİİN nayn-ti-SEvın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'in 1997' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('discover') değil Past Simple ('discovered') kullanılmalıdır."
+        "whyNotTR": "'in 1997' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('discovers') değil Past Simple ('discovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 1997') gerçekleşip tamamlanmış arkeolojik keşifler daima Past Simple (V2: discovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 1997') always require the Past Simple (V2: discovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1997'), завжди потребують Past Simple (V2: discovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 1997') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: discovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 1997') always require the Past Simple (V2: discovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 1997'), завжди потребують Past Simple (V2: discovered)."
   },
   {
     "level": "B1",
@@ -48708,46 +48757,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Doğa Koruma ve Politika (Present Perfect - withheld)",
-    "tr": "Bölgesel çevre kurulu az önce yer altı suyu seviyelerinin düşmesi nedeniyle vadi taş ocağı genişletme izinlerini geçici olarak askıya aldı.",
-    "ua": "Регіона́льна екологі́чна ра́да що́йно призупини́ла ви́дачу до́зволів на розши́рення кар'є́ру че́рез паді́ння рі́вня ґрунто́вих вод.",
-    "uaPron": "rehioNALna ekoloHİÇna RAda ŞÇOYno prızupıNIla VIdaçu DOZvoliv na rozŞIrennya karYEru ÇErez paDİNnya RİVnya hrunTOvıh vod",
+    "category": "Düzensiz Fiil V3 - Okul ve Günlük Hayat (Present Perfect - withheld)",
+    "tr": "Yönetim kurulu az önce güvenlik kontrolleri bitmediği için yeni oyun parkının açılış iznini geçici olarak askıya aldı.",
+    "ua": "Правлі́ння що́йно призупини́ло до́звіл на відкриття́ ново́го дитя́чого майда́нчика че́рез незаве́ршену переві́рку безпе́ки.",
+    "uaPron": "pravLİNnya ŞÇOYno prızupıNIlo DOZvil na vidkrıtTYA noVOho dıTYAçoho mayDANçıka ÇErez nezaVERşenu pereVİRku bezPEkı",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The regional environmental board has just withholded quarry expansion permits due to falling groundwater.",
-        "pron": "dı Rİİcınıl invayrınMENtıl boord hez cast vidHOULdıd KVOOri ikSPENşın PÖRmıts dyuu tu FOOLing GRAUNDvotır",
+        "en": "The local board has just withholded permission to open the new playground due to safety checks.",
+        "pron": "dı LOUkıl boord hez cast vidHOULdıd pırMİşın tu OUpın dı nyuu PLEYgraund dyuu tu SEYFti çeks",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'withhold' düzensiz bir fiildir; 3. hali '-ed' alarak 'withholded' değil 'withheld' olur."
       },
       {
-        "en": "The regional environmental board withheld quarry expansion permits in the valley last Tuesday.",
-        "pron": "dı Rİİcınıl invayrınMENtıl boord vidHELD KVOOri ikSPENşın PÖRmıts in dı VEli lest TUUZdey",
+        "en": "The local board withheld permission to open the new playground last Tuesday.",
+        "pron": "dı LOUkıl boord vidHELD pırMİşın tu OUpın dı nyuu PLEYgraund lest TUUZdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek izinlerin geçen salı askıya alındığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek iznin geçen salı askıya alındığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The regional environmental board has just withheld quarry expansion permits yesterday morning.",
-        "pron": "dı Rİİcınıl invayrınMENtıl boord hez cast vidHELD KVOOri ikSPENşın PÖRmıts YEStırdey MOORning",
+        "en": "The local board has just withheld permission to open the playground yesterday morning.",
+        "pron": "dı LOUkıl boord hez cast vidHELD pırMİşın tu OUpın dı PLEYgraund YEStırdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has withheld' ile kullanılamaz."
       },
       {
-        "en": "The regional environmental board has just withheld quarry expansion permits due to falling groundwater.",
-        "pron": "dı Rİİcınıl invayrınMENtıl boord hez cast vidHELD KVOOri ikSPENşın PÖRmıts dyuu tu FOOLing GRAUNDvotır",
+        "en": "The local board has just withheld permission to open the new playground due to safety checks.",
+        "pron": "dı LOUkıl boord hez cast vidHELD pırMİşın tu OUpın dı nyuu PLEYgraund dyuu tu SEYFti çeks",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The regional environmental board have just withheld quarry expansion permits due to falling groundwater.",
-        "pron": "dı Rİİcınıl invayrınMENtıl boord hev cast vidHELD KVOOri ikSPENşın PÖRmıts dyuu tu FOOLing GRAUNDvotır",
+        "en": "The local board have just withheld permission to open the new playground due to safety checks.",
+        "pron": "dı LOUkıl boord hev cast vidHELD pırMİşın tu OUpın dı nyuu PLEYgraund dyuu tu SEYFti çeks",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The regional environmental board' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The local board' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (withhold - withheld - withheld)' kullanılır.",
@@ -48904,51 +48953,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Denizcilik Tarihi ve Arşivcilik (Present Perfect - yet)",
-    "tr": "Denizcilik arşivi henüz on sekizinci yüzyıldan kalma kutup balina avı seyir defterlerinin yazıya dökümünü tamamlamadı.",
-    "ua": "Морськи́й архі́в ще не заверши́в транскрибува́ння поля́рних суднови́х журналі́в вісімна́дцятого столі́ття.",
-    "uaPron": "morSKIY arHİV şçe ne zaverŞIV transkrıbuVANnya poLYARnıh sudnoVIH jurNAliv visimNADtsyatoho stoLİTtya",
+    "category": "Henüz Tamamlanmamış Eylem - Aile ve Günlük Hayat (Present Perfect - yet)",
+    "tr": "Kız kardeşim henüz dün yapılan aile toplantısının notlarını bilgisayara geçirmedi.",
+    "ua": "Моя́ сестра́ ще не набрала́ нота́тки вчора́шніх сіме́йних збо́рів.",
+    "uaPron": "moYA sesTRA şçe ne nabraLA noTATkı vçoRAŞnih siMEYnıh ZBOriv",
     "correctIndex": 4,
     "options": [
       {
-        "en": "The maritime archive didn't transcribed the eighteenth-century Arctic whaling logbooks yet.",
-        "pron": "dı MErıtaym AARkayv Dİdınt trenSKRAYBD di eyTİİNΘ-SENçəri AARKtik VEYling LOGbuks yet",
+        "en": "My sister didn't typed up the notes from yesterday's family meeting yet.",
+        "pron": "may SİStır Dİdınt taypt ap dı nouts fram YEStırdeyz FEmıli Mİİting yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "The maritime archive transcribed the Arctic whaling logbooks last Friday.",
-        "pron": "dı MErıtaym AARkayv trenSKRAYBD di AARKtik VEYling LOGbuks lest FRAYdey",
+        "en": "My sister typed up the notes from the meeting last Friday.",
+        "pron": "may SİStır taypt ap dı nouts fram dı Mİİting lest FRAYdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek seyir defterlerinin geçen cuma yazıya döküldüğünü bildiren olumlu bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek notların geçen cuma bilgisayara geçirildiğini bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "The maritime archive hasn't already transcribed the Arctic whaling logbooks yet.",
-        "pron": "dı MErıtaym AARkayv HEzınt oolREdi trenSKRAYBD di AARKtik VEYling LOGbuks yet",
+        "en": "My sister hasn't already typed up the notes from the meeting yet.",
+        "pron": "may SİStır HEzınt oolREdi taypt ap dı nouts fram dı Mİİting yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "The maritime archive haven't transcribed the eighteenth-century Arctic whaling logbooks yet.",
-        "pron": "dı MErıtaym AARkayv HEvınt trenSKRAYBD di eyTİİNΘ-SENçəri AARKtik VEYling LOGbuks yet",
+        "en": "My sister haven't typed up the notes from yesterday's family meeting yet.",
+        "pron": "may SİStır HEvınt taypt ap dı nouts fram YEStırdeyz FEmıli Mİİting yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The maritime archive' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'My sister' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       },
       {
-        "en": "The maritime archive hasn't transcribed the eighteenth-century Arctic whaling logbooks yet.",
-        "pron": "dı MErıtaym AARkayv HEzınt trenSKRAYBD di eyTİİNΘ-SENçəri AARKtik VEYling LOGbuks yet",
+        "en": "My sister hasn't typed up the notes from yesterday's family meeting yet.",
+        "pron": "may SİStır HEzınt taypt ap dı nouts fram YEStırdeyz FEmıli Mİİting yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Beklenen bir arşivleme işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (transcribed) + yet' kalıbı kullanılır.",
-    "expEN": "Use 'hasn't + V3 (transcribed) + yet' with singular subjects to state that an expected archiving task is not finished yet.",
-    "expUA": "Щоб повідомити, що очікувану архівну роботу ще не завершено, в однині вживається 'hasn't + V3 (transcribed) + yet'."
+    "expTR": "Beklenen bir işlemin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (typed up) + yet' kalıbı kullanılır.",
+    "expEN": "Use 'hasn't + V3 (typed up) + yet' with singular subjects to state that an expected task is not finished yet.",
+    "expUA": "Щоб повідомити, що очікувану роботу ще не завершено, в однині вживається 'hasn't + V3 (typed up) + yet'."
   },
   {
     "level": "B1",
@@ -49149,51 +49198,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1996)",
-    "tr": "Deniz arkeologları eski liman çamurunun altında iyi korunmuş bir Roma bronz dümen küreğini 1996 yılında ortaya çıkardı.",
-    "ua": "Морські́ архео́логи ви́явили до́бре збере́жене ри́мське бро́нзове стернове́ весло́ під по́ртовим му́лом у 1996 ро́ці.",
-    "uaPron": "morSKİ arheOlohı VIyavılı DOBre zbeREjene RIMske BRONzove sternoVE vesLO pid PORtovım MUlom u 1996 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Çocukluk ve Günlük Hayat (Past Simple - in 1996)",
+    "tr": "Babam ve arkadaşları 1996 yılında gölün çamurlu kıyısında eski bir tahta kürek buldu.",
+    "ua": "Мій та́то та його́ дру́зі знайшли́ старе́ дерев'я́не весло́ бі́ля му́лкого бе́рега о́зера у 1996 ро́ці.",
+    "uaPron": "miy TAto ta yoHO DRUzi znayŞLI staRE derevYAne vesLO Bİlya MULkoho BEreha Ozera u 1996 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Marine archaeologists have uncovered a well-preserved Roman bronze steering oar beneath the harbor silt in 1996.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD ROUmın branz STİİring oor biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-SİKS",
+        "en": "My dad and his friends have uncovered an old wooden oar near the lake shore in 1996.",
+        "pron": "may ded end hiz frendz hev anKAvırd en ould VUdın oor niır dı leyk şoor in NAYNtİİN nayn-ti-SİKS",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 1996' (1996 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Marine archaeologists have uncovered several Roman naval steering oars in ancient Mediterranean harbors.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd SEvrıl ROUmın NEYvıl STİİring oorz in EYNşınt medıtıREYniın HAARbırz",
+        "en": "My dad and his friends have uncovered several old wooden items near the lake.",
+        "pron": "may ded end hiz frendz hev anKAvırd SEvrıl ould VUdın AYtımz niır dı leyk",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan kürekleri genel bir başarı olarak sunan Present Perfect cümlesidir; '1996 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden göl yakınında bulunan eski eşyaları genel olarak anlatan Present Perfect cümlesidir; '1996 yılında' bilgisini vermez."
       },
       {
-        "en": "Marine archaeologists did uncovered a well-preserved Roman bronze steering oar beneath the silt in 1996.",
-        "pron": "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD ROUmın branz STİİring oor biNİİθ dı silt in NAYNtİİN nayn-ti-SİKS",
+        "en": "My dad and his friends did uncovered an old wooden oar near the lake shore in 1996.",
+        "pron": "may ded end hiz frendz did anKAvırd en ould VUdın oor niır dı leyk şoor in NAYNtİİN nayn-ti-SİKS",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Marine archaeologists uncovered a well-preserved Roman bronze steering oar beneath the harbor silt in 1996.",
-        "pron": "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD ROUmın branz STİİring oor biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-SİKS",
+        "en": "My dad and his friends uncovered an old wooden oar near the lake shore in 1996.",
+        "pron": "may ded end hiz frendz anKAvırd en ould VUdın oor niır dı leyk şoor in NAYNtİİN nayn-ti-SİKS",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Marine archaeologists uncover a well-preserved Roman bronze steering oar beneath the harbor silt in 1996.",
-        "pron": "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD ROUmın branz STİİring oor biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-SİKS",
+        "en": "My dad and his friends uncover an old wooden oar near the lake shore in 1996.",
+        "pron": "may ded end hiz frendz anKAvır en ould VUdın oor niır dı leyk şoor in NAYNtİİN nayn-ti-SİKS",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 1996' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 1996') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 1996') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1996'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 1996') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 1996') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 1996'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
@@ -49443,46 +49492,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Çoktan Tamamlanan Eylem - Enerji ve Altyapı (Present Perfect - already)",
-    "tr": "Kıyı mühendisleri kış fırtınaları başlamadan önce açık deniz trafo merkezinin dalga kalkanlarını çoktan güçlendirdi.",
-    "ua": "Берегові́ інжене́ри вже зміцни́ли хвилезахисні́ екра́ни морсько́ї підста́нції пе́ред зимо́вими што́рмами.",
-    "uaPron": "berehoVİ injeNErı vje zmitsNIlı hvılezahısNİ ekRAnı morSKOyi pidSTANtsiyi PEred zıMOvımı ŞTORmamı",
+    "category": "Çoktan Tamamlanan Eylem - Ev ve Günlük Hayat (Present Perfect - already)",
+    "tr": "Ustalar kış fırtınaları başlamadan önce evin bahçe duvarlarını çoktan güçlendirdi.",
+    "ua": "Майстри́ вже зміцни́ли садо́ві сті́ни буди́нку пе́ред зимо́вими што́рмами.",
+    "uaPron": "maysTRI vje zmitsNIlı saDOvi STİnı buDINku PEred zıMOvımı ŞTORmamı",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Coastal engineers have already strengthened the wave shields of the offshore substation.",
-        "pron": "KOUS-tıl encıNİİRZ hev oolREdi STRENGθınd dı veyv şiildz ov di oofŞOOR SABsteyşın",
+        "en": "The builders have already strengthened the garden walls of our house.",
+        "pron": "dı BİLdırs hev oolREdi STRENGθınd dı GAARdın voolz ov aur haus",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Coastal engineers already strengthen the wave shields of the offshore substation.",
-        "pron": "KOUS-tıl encıNİİRZ oolREdi STRENGθın dı veyv şiildz ov di oofŞOOR SABsteyşın",
+        "en": "The builders already strengthen the garden walls of our house.",
+        "pron": "dı BİLdırs oolREdi STRENGθın dı GAARdın voolz ov aur haus",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('strengthen') değil Present Perfect ('have already strengthened') kullanılmalıdır."
       },
       {
-        "en": "Coastal engineers strengthened the wave shields of the substation last October.",
-        "pron": "KOUS-tıl encıNİİRZ STRENGθınd dı veyv şiildz ov dı SABsteyşın lest akTOUbır",
+        "en": "The builders strengthened the garden walls of our house last October.",
+        "pron": "dı BİLdırs STRENGθınd dı GAARdın voolz ov aur haus lest akTOUbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kalkanların geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek duvarların geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "Coastal engineers have strengthened the wave shields of the offshore substation yet.",
-        "pron": "KOUS-tıl encıNİİRZ hev STRENGθınd dı veyv şiildz ov di oofŞOOR SABsteyşın yet",
+        "en": "The builders have strengthened the garden walls of our house yet.",
+        "pron": "dı BİLdırs hev STRENGθınd dı GAARdın voolz ov aur haus yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "Coastal engineers has already strengthened the wave shields of the offshore substation.",
-        "pron": "KOUS-tıl encıNİİRZ hez oolREdi STRENGθınd dı veyv şiildz ov di oofŞOOR SABsteyşın",
+        "en": "The builders has already strengthened the garden walls of our house.",
+        "pron": "dı BİLdırs hez oolREdi STRENGθınd dı GAARdın voolz ov aur haus",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Coastal engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The builders' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "Olumlu cümlelerde önleyici bir koruma işleminin beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (strengthened)' kullanılır.",
@@ -49492,51 +49541,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Arkeoloji ve Bilim (Present Perfect - yet)",
-    "tr": "Denizcilik müzesi henüz antik ticaret gemisinden çıkarılan bronz gemi çanının restorasyonunu tamamlamadı.",
-    "ua": "Морськи́й музе́й ще не заверши́в реставра́цію бро́нзового корабе́льного дзво́на із зато́нулого торго́вого су́дна.",
-    "uaPron": "morSKIY muZEY şçe ne zaverŞIV restavRAtsiyu BRONzovoho koraBELnoho DZVOna iz zaTOnuloho torHOvoho SUDna",
+    "category": "Henüz Tamamlanmamış Eylem - Ev ve Günlük Hayat (Present Perfect - yet)",
+    "tr": "Tamirci henüz büyükannemden kalan eski pirinç kapı zilini onarmayı bitirmedi.",
+    "ua": "Ма́йстер ще не закінчи́в ремонтувати ста́рий лату́нний дзвіно́к моє́ї бабу́сі.",
+    "uaPron": "MAYster şçe ne zakinÇIV remontuVAtı staRIY laTUNnıy dzviNOK moYEyi baBUsi",
     "correctIndex": 4,
     "options": [
       {
-        "en": "The maritime museum didn't finished restoring the bronze ship bell from the merchant wreck yet.",
-        "pron": "dı MErıtaym myuuZİİım Dİdınt Fİnişt riSTOOring dı branz şip bel fram dı MÖRçınt rek yet",
+        "en": "The repair shop didn't finished fixing my grandmother's old brass doorbell yet.",
+        "pron": "dı riPEİR şap Dİdınt Fİnişt FİKsing may GRENDmadırz ould bres DOORbel yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "The maritime museum finished restoring the bronze ship bell last Friday.",
-        "pron": "dı MErıtaym myuuZİİım Fİnişt riSTOOring dı branz şip bel lest FRAYdey",
+        "en": "The repair shop finished fixing the old brass doorbell last Friday.",
+        "pron": "dı riPEİR şap Fİnişt FİKsing di ould bres DOORbel lest FRAYdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek restorasyonun geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek onarımın geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "The maritime museum hasn't already finished restoring the bronze ship bell yet.",
-        "pron": "dı MErıtaym myuuZİİım HEzınt oolREdi Fİnişt riSTOOring dı branz şip bel yet",
+        "en": "The repair shop hasn't already finished fixing the old brass doorbell yet.",
+        "pron": "dı riPEİR şap HEzınt oolREdi Fİnişt FİKsing di ould bres DOORbel yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "The maritime museum haven't finished restoring the bronze ship bell from the merchant wreck yet.",
-        "pron": "dı MErıtaym myuuZİİım HEvınt Fİnişt riSTOOring dı branz şip bel fram dı MÖRçınt rek yet",
+        "en": "The repair shop haven't finished fixing my grandmother's old brass doorbell yet.",
+        "pron": "dı riPEİR şap HEvınt Fİnişt FİKsing may GRENDmadırz ould bres DOORbel yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The maritime museum' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'The repair shop' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       },
       {
-        "en": "The maritime museum hasn't finished restoring the bronze ship bell from the merchant wreck yet.",
-        "pron": "dı MErıtaym myuuZİİım HEzınt Fİnişt riSTOOring dı branz şip bel fram dı MÖRçınt rek yet",
+        "en": "The repair shop hasn't finished fixing my grandmother's old brass doorbell yet.",
+        "pron": "dı riPEİR şap HEzınt Fİnişt FİKsing may GRENDmadırz ould bres DOORbel yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Beklenen bir restorasyon işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (finished) + yet' kalıbı kullanılır.",
-    "expEN": "Use 'hasn't + V3 (finished) + yet' with singular subjects to state that an expected restoration task is not finished yet.",
-    "expUA": "Щоб повідомити, що очікувану реставраційну роботу ще не завершено, в однині вживається 'hasn't + V3 (finished) + yet'."
+    "expTR": "Beklenen bir onarım işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (finished) + yet' kalıbı kullanılır.",
+    "expEN": "Use 'hasn't + V3 (finished) + yet' with singular subjects to state that an expected repair task is not finished yet.",
+    "expUA": "Щоб повідомити, що очікуваний ремонт ще не завершено, в однині вживається 'hasn't + V3 (finished) + yet'."
   },
   {
     "level": "B1",
@@ -49737,100 +49786,100 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1995)",
-    "tr": "Deniz arkeologları eski liman rıhtımının altında iyi korunmuş bir Roma bronz su pompası silindirini 1995 yılında ortaya çıkardı.",
-    "ua": "Морські́ архео́логи ви́явили до́бре збере́жений ри́мський бро́нзовий цилі́ндр водяно́го насо́са під по́ртовим прича́лом у 1995 ро́ці.",
-    "uaPron": "morSKİ arheOlohı VIyavılı DOBre zbeREjenıy RIMskıy BRONzovıy tsıLİNdr vodyaNOho naSOsa pid PORtovım prıÇAlom u 1995 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Köy ve Günlük Hayat (Past Simple - in 1995)",
+    "tr": "Ustalar 1995 yılında eski bahçedeki taş kuyunun altında paslı bir su pompası parçası buldu.",
+    "ua": "Майстри́ знайшли́ іржа́ву де́таль водяно́го насо́са під ка́м'яним коло́дязем у ста́рому саду́ у 1995 ро́ці.",
+    "uaPron": "maysTRI znayŞLI irJAvu deTAL vodyaNOho naSOsa pid KAMyanım koLOdyazem u staROmu saDU u 1995 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Marine archaeologists have uncovered a well-preserved Roman bronze pump cylinder beneath the quay in 1995.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD ROUmın branz pamp Sİlındır biNİİθ dı kii in NAYNtİİN nayn-ti-FAYV",
+        "en": "The workers have uncovered a rusty water pump part beneath the old well in 1995.",
+        "pron": "dı VÖRKırz hev anKAvırd ı RASti VOtır pamp paart biNİİθ di ould vel in NAYNtİİN nayn-ti-FAYV",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 1995' (1995 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Marine archaeologists have uncovered several Roman hydraulic pump parts in ancient harbors.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd SEvrıl ROUmın hayDROOlik pamp paarts in EYNşınt HAARbırz",
+        "en": "The workers have uncovered several old metal parts in village gardens.",
+        "pron": "dı VÖRKırz hev anKAvırd SEvrıl ould MEtıl paarts in Vİlıc GAARdınz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden antik limanlarda bulunan pompa parçalarını genel bir başarı olarak sunan Present Perfect cümlesidir; '1995 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden köy bahçelerinde bulunan eski parçaları genel olarak anlatan Present Perfect cümlesidir; '1995 yılında' bilgisini vermez."
       },
       {
-        "en": "Marine archaeologists did uncovered a well-preserved Roman bronze pump cylinder beneath the quay in 1995.",
-        "pron": "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD ROUmın branz pamp Sİlındır biNİİθ dı kii in NAYNtİİN nayn-ti-FAYV",
+        "en": "The workers did uncovered a rusty water pump part beneath the old well in 1995.",
+        "pron": "dı VÖRKırz did anKAvırd ı RASti VOtır pamp paart biNİİθ di ould vel in NAYNtİİN nayn-ti-FAYV",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Marine archaeologists uncovered a well-preserved Roman bronze pump cylinder beneath the quay in 1995.",
-        "pron": "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD ROUmın branz pamp Sİlındır biNİİθ dı kii in NAYNtİİN nayn-ti-FAYV",
+        "en": "The workers uncovered a rusty water pump part beneath the old well in 1995.",
+        "pron": "dı VÖRKırz anKAvırd ı RASti VOtır pamp paart biNİİθ di ould vel in NAYNtİİN nayn-ti-FAYV",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Marine archaeologists uncover a well-preserved Roman bronze pump cylinder beneath the quay in 1995.",
-        "pron": "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD ROUmın branz pamp Sİlındır biNİİθ dı kii in NAYNtİİN nayn-ti-FAYV",
+        "en": "The workers uncover a rusty water pump part beneath the old well in 1995.",
+        "pron": "dı VÖRKırz anKAvır ı RASti VOtır pamp paart biNİİθ di ould vel in NAYNtİİN nayn-ti-FAYV",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 1995' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 1995') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 1995') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1995'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 1995') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 1995') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 1995'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Ekonomi ve Enerji (Present Perfect - fallen)",
-    "tr": "Yüksek kapasiteli denizaltı güç kablolarının üretim maliyetleri bu on yılda yeni alaşım teknikleri sayesinde neredeyse üçte bir oranında düştü.",
-    "ua": "Витра́ти на виробни́цтво підво́дних силови́х ка́белів впа́ли ма́йже на трети́ну за це десятилі́ття.",
-    "uaPron": "vıTRAtı na vırobNITStvo pidVODnıh sıloVIH KAbeliv VPAlı MAYje na treTInu za tse desyatıLİTtya",
+    "category": "Düzensiz Fiil V3 - Teknoloji ve Günlük Hayat (Present Perfect - fallen)",
+    "tr": "Hızlı ev interneti paketlerinin fiyatları bu on yılda yeni fiber hatları sayesinde neredeyse üçte bir oranında düştü.",
+    "ua": "Ці́ни на шви́дкісний дома́шній інтерне́т впа́ли ма́йже на трети́ну за це десятилі́ття.",
+    "uaPron": "TSİnı na şvidKISnıy doMAŞniy interNET VPAlı MAYje na treTInu za tse desyatıLİTtya",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Manufacturing costs for subsea power cables have fell by nearly a third this decade due to alloy advances.",
-        "pron": "menyuFEKçring kosts for SABsii PAUır KEYbılz hev fel bay NİİRli ı θörd dis DEkeyd dyuu tu Eloy edVENSız",
+        "en": "Prices for fast home internet plans have fell by nearly a third this decade.",
+        "pron": "PRAYsız for fest houm İNtırnet plenz hev fel bay NİİRli ı θörd dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'have' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('fell') değil 3. hali ('fallen') kullanılmalıdır."
       },
       {
-        "en": "Manufacturing costs for subsea power cables fell by nearly a third last decade.",
-        "pron": "menyuFEKçring kosts for SABsii PAUır KEYbılz fel bay NİİRli ı θörd lest DEkeyd",
+        "en": "Prices for fast home internet plans fell by nearly a third last decade.",
+        "pron": "PRAYsız for fest houm İNtırnet plenz fel bay NİİRli ı θörd lest DEkeyd",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek düşüşün geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
       },
       {
-        "en": "Manufacturing costs for subsea power cables have fallen by nearly a third this decade due to alloy advances.",
-        "pron": "menyuFEKçring kosts for SABsii PAUır KEYbılz hev FOOLın bay NİİRli ı θörd dis DEkeyd dyuu tu Eloy edVENSız",
+        "en": "Prices for fast home internet plans have fallen by nearly a third this decade.",
+        "pron": "PRAYsız for fest houm İNtırnet plenz hev FOOLın bay NİİRli ı θörd dis DEkeyd",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Manufacturing costs for subsea power cables have fallen by nearly a third in 2016.",
-        "pron": "menyuFEKçring kosts for SABsii PAUır KEYbılz hev FOOLın bay NİİRli ı θörd in TVENti siksTİİN",
+        "en": "Prices for fast home internet plans have fallen by nearly a third in 2016.",
+        "pron": "PRAYsız for fest houm İNtırnet plenz hev FOOLın bay NİİRli ı θörd in TVENti siksTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2016' kesin geçmiş zaman zarfı olduğu için 'have fallen' ile kullanılamaz."
       },
       {
-        "en": "Manufacturing costs for subsea power cables has fallen by nearly a third this decade due to alloy advances.",
-        "pron": "menyuFEKçring kosts for SABsii PAUır KEYbılz hez FOOLın bay NİİRli ı θörd dis DEkeyd dyuu tu Eloy edVENSız",
+        "en": "Prices for fast home internet plans has fallen by nearly a third this decade.",
+        "pron": "PRAYsız for fest houm İNtırnet plenz hez FOOLın bay NİİRli ı θörd dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Manufacturing costs' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Prices' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen maliyet düşüşlerini anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
-    "expEN": "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report cost declines occurring within an unfinished period ('this decade').",
-    "expUA": "Для опису зниження витрат, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
+    "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen fiyat düşüşlerini anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
+    "expEN": "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report price declines occurring within an unfinished period ('this decade').",
+    "expUA": "Для опису зниження цін, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
   },
   {
     "level": "B1",
@@ -49884,46 +49933,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Denizcilik ve Yönetim (Present Perfect - upheld)",
-    "tr": "Yüksek denizcilik mahkemesi az önce kutup göç koridorlarında ağır akaryakıt kullanımını yasaklayan kararı onayladı.",
-    "ua": "Ви́щий морськи́й суд що́йно підтри́мав рі́шення про заборо́ну використа́ння важко́го мазу́ту в аркти́чних міграці́йних коридо́рах.",
-    "uaPron": "VIşçıy morSKIY sud ŞÇOYno pidTRImav Rİşennya pro zaboROnu vıkorısTANnya vajKOho maZUtu v arkTIÇnıh mihraTSİYnıh korıDOrah",
+    "category": "Düzensiz Fiil V3 - Şehir ve Günlük Hayat (Present Perfect - upheld)",
+    "tr": "Şehir mahkemesi az önce parklarda geceleri yüksek sesle müzik çalmayı yasaklayan kararı onayladı.",
+    "ua": "Міськи́й суд що́йно підтри́мав рі́шення про заборо́ну гу́чної му́зики в па́рках уночі́.",
+    "uaPron": "misKIY sud ŞÇOYno pidTRImav Rİşennya pro zaboROnu huçNOyi MUzıkı v PARkah unoÇİ",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The high maritime court has just upholded the ruling banning heavy fuel oil in Arctic migration corridors.",
-        "pron": "dı hay MErıtaym koort hez cast apHOULdıd dı RUUling BEning HEvi FYUUıl oyl in AARKtik mayGREYşın KOrıdoorz",
+        "en": "The city court has just upholded the ruling banning loud music in parks at night.",
+        "pron": "dı Sİti koort hez cast apHOULdıd dı RUUling BEning laud MYUUzik in paarks et nayt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'uphold' düzensiz bir fiildir; 3. hali '-ed' alarak 'upholded' değil 'upheld' olur."
       },
       {
-        "en": "The high maritime court upheld the ruling banning heavy fuel oil last Tuesday.",
-        "pron": "dı hay MErıtaym koort apHELD dı RUUling BEning HEvi FYUUıl oyl lest TUUZdey",
+        "en": "The city court upheld the ruling banning loud music in parks last Tuesday.",
+        "pron": "dı Sİti koort apHELD dı RUUling BEning laud MYUUzik in paarks lest TUUZdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kararın geçen salı onaylandığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The high maritime court has just upheld the ruling yesterday morning.",
-        "pron": "dı hay MErıtaym koort hez cast apHELD dı RUUling YEStırdey MOORning",
+        "en": "The city court has just upheld the ruling yesterday morning.",
+        "pron": "dı Sİti koort hez cast apHELD dı RUUling YEStırdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has upheld' ile kullanılamaz."
       },
       {
-        "en": "The high maritime court has just upheld the ruling banning heavy fuel oil in Arctic migration corridors.",
-        "pron": "dı hay MErıtaym koort hez cast apHELD dı RUUling BEning HEvi FYUUıl oyl in AARKtik mayGREYşın KOrıdoorz",
+        "en": "The city court has just upheld the ruling banning loud music in parks at night.",
+        "pron": "dı Sİti koort hez cast apHELD dı RUUling BEning laud MYUUzik in paarks et nayt",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The high maritime court have just upheld the ruling banning heavy fuel oil in Arctic migration corridors.",
-        "pron": "dı hay MErıtaym koort hev cast apHELD dı RUUling BEning HEvi FYUUıl oyl in AARKtik mayGREYşın KOrıdoorz",
+        "en": "The city court have just upheld the ruling banning loud music in parks at night.",
+        "pron": "dı Sİti koort hev cast apHELD dı RUUling BEning laud MYUUzik in paarks et nayt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The high maritime court' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The city court' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (uphold - upheld - upheld)' kullanılır.",
@@ -49933,51 +49982,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Deneyim Sorusu - Keşif ve Oşinografi (Present Perfect - ever)",
-    "tr": "Dr. Lindqvist ve derin deniz ekibi hiç aktif bir su altı yanardağının kenarındaki hidrotermal bacalardan mineral kabukları topladılar mı?",
-    "ua": "До́ктор Лі́ндквіст та її́ глибоково́дна гру́па коли́-не́будь збира́ли мінера́льні кі́рки бі́ля гідротерма́льних джере́л підво́дного вулка́на?",
-    "uaPron": "DOKtor LİNDkvist ta yiYİ hlıbokoVODna HRUpa koLI NEbud zbıRAlı mineRALni KİRkı Bİlya hidroterMALnıh djeREL pidVODnoho vulKAna",
+    "category": "Deneyim Sorusu - Doğa ve Günlük Hayat (Present Perfect - ever)",
+    "tr": "Daniel ve arkadaşları hiç dağdaki doğal bir kaplıcanın kenarından renkli taşlar topladılar mı?",
+    "ua": "Да́ніель та його́ дру́зі коли́-не́будь збира́ли різнокольоро́ві камінці́ бі́ля гірсько́го гаря́чого джерела́?",
+    "uaPron": "DAniyel ta yoHO DRUzi koLI NEbud zbıRAlı riznokolyoROvi kaminTSİ Bİlya hirsKOho haRYAçoho djereLA",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Did Dr. Lindqvist and her deep-sea team ever collected mineral crusts near hydrothermal vents?",
-        "pron": "did DOKtır LİNDkvist end hör diip-sii tiim Evır kıLEKtıd Mİnrıl krasts niır haydrouΘÖRmıl vents",
+        "en": "Did Daniel and his friends ever collected colorful stones near a mountain hot spring?",
+        "pron": "did DENyıl end hiz frendz Evır kıLEKtıd KAlırfıl stounz niır ı MAUNtın hat spring",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen deneyimler 'Have + özne + ever + V3' ile sorulur."
       },
       {
-        "en": "Have Dr. Lindqvist and her deep-sea team ever collected mineral crusts near hydrothermal vents?",
-        "pron": "hev DOKtır LİNDkvist end hör diip-sii tiim Evır kıLEKtıd Mİnrıl krasts niır haydrouΘÖRmıl vents",
+        "en": "Have Daniel and his friends ever collected colorful stones near a mountain hot spring?",
+        "pron": "hev DENyıl end hiz frendz Evır kıLEKtıd KAlırfıl stounz niır ı MAUNtın hat spring",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Dr. Lindqvist and her deep-sea team collected mineral crusts off the Azores last September.",
-        "pron": "DOKtır LİNDkvist end hör diip-sii tiim kıLEKtıd Mİnrıl krasts oof di EYvoorz lest sepTEMbır",
+        "en": "Daniel and his friends collected colorful stones near a hot spring last September.",
+        "pron": "DENyıl end hiz frendz kıLEKtıd KAlırfıl stounz niır ı hat spring lest sepTEMbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen eylülde Azor Adaları açıklarında gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen eylülde gerçekleşmiş bitmiş bir olayı bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
       },
       {
-        "en": "Has Dr. Lindqvist and her deep-sea team ever collected mineral crusts near hydrothermal vents?",
-        "pron": "hez DOKtır LİNDkvist end hör diip-sii tiim Evır kıLEKtıd Mİnrıl krasts niır haydrouΘÖRmıl vents",
+        "en": "Has Daniel and his friends ever collected colorful stones near a mountain hot spring?",
+        "pron": "hez DENyıl end hiz frendz Evır kıLEKtıd KAlırfıl stounz niır ı MAUNtın hat spring",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Dr. Lindqvist and her deep-sea team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Daniel and his friends' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Have Dr. Lindqvist and her deep-sea team never collected mineral crusts near hydrothermal vents?",
-        "pron": "hev DOKtır LİNDkvist end hör diip-sii tiim NEvır kıLEKtıd Mİnrıl krasts niır haydrouΘÖRmıl vents",
+        "en": "Have Daniel and his friends never collected colorful stones near a mountain hot spring?",
+        "pron": "hev DENyıl end hiz frendz NEvır kıLEKtıd KAlırfıl stounz niır ı MAUNtın hat spring",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
       }
     ],
-    "expTR": "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (collected)' kalıbı kullanılır.",
-    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (collected)' to ask about field experiences without a specific past time.",
-    "expUA": "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (collected)'."
+    "expTR": "B1 düzeyinde deneyimleri sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (collected)' kalıbı kullanılır.",
+    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (collected)' to ask about life experiences without a specific past time.",
+    "expUA": "На рівні B1 для запитань про життєвий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (collected)'."
   },
   {
     "level": "B1",
@@ -50031,100 +50080,100 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Çoktan Tamamlanan Eylem - Ulaşım ve Altyapı (Present Perfect - already)",
-    "tr": "Kıyı mühendisleri kış fırtınaları başlamadan önce açık deniz feribot terminalinin dalgakıran duvarlarını çoktan güçlendirdi.",
-    "ua": "Берегові́ інжене́ри вже зміцни́ли хвилері́зні сті́ни морсько́го поро́много терміна́лу пе́ред зимо́вими што́рмами.",
-    "uaPron": "berehoVİ injeNErı vje zmitsNIlı hvıleRİZni STİnı morSKOho poROMnoho termiNAlu PEred zıMOvımı ŞTORmamı",
+    "category": "Çoktan Tamamlanan Eylem - Ev ve Günlük Hayat (Present Perfect - already)",
+    "tr": "Ustalar kış fırtınaları başlamadan önce mahalledeki iskelenin korkuluklarını çoktan güçlendirdi.",
+    "ua": "Майстри́ вже зміцни́ли пери́ла місце́вої при́стані пе́ред зимо́вими што́рмами.",
+    "uaPron": "maysTRI vje zmitsNIlı peRIla misTSEvoyi PRIstani PEred zıMOvımı ŞTORmamı",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Coastal engineers have already reinforced the breakwater walls at the offshore ferry terminal.",
-        "pron": "KOUS-tıl encıNİİRZ hev oolREdi riiinFOORST dı BREYKvotır voolz et di oofŞOOR FEri TÖRmınıl",
+        "en": "The workers have already reinforced the railings on the local pier.",
+        "pron": "dı VÖRKırz hev oolREdi riiinFOORST dı REYlingz on dı LOUkıl piır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Coastal engineers already reinforce the breakwater walls at the offshore ferry terminal.",
-        "pron": "KOUS-tıl encıNİİRZ oolREdi riiinFOORS dı BREYKvotır voolz et di oofŞOOR FEri TÖRmınıl",
+        "en": "The workers already reinforce the railings on the local pier.",
+        "pron": "dı VÖRKırz oolREdi riiinFOORS dı REYlingz on dı LOUkıl piır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('reinforce') değil Present Perfect ('have already reinforced') kullanılmalıdır."
       },
       {
-        "en": "Coastal engineers reinforced the breakwater walls at the terminal last October.",
-        "pron": "KOUS-tıl encıNİİRZ riiinFOORST dı BREYKvotır voolz et dı TÖRmınıl lest akTOUbır",
+        "en": "The workers reinforced the railings on the local pier last October.",
+        "pron": "dı VÖRKırz riiinFOORST dı REYlingz on dı LOUkıl piır lest akTOUbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek duvarların geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek korkulukların geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "Coastal engineers have reinforced the breakwater walls at the offshore ferry terminal yet.",
-        "pron": "KOUS-tıl encıNİİRZ hev riiinFOORST dı BREYKvotır voolz et di oofŞOOR FEri TÖRmınıl yet",
+        "en": "The workers have reinforced the railings on the local pier yet.",
+        "pron": "dı VÖRKırz hev riiinFOORST dı REYlingz on dı LOUkıl piır yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "Coastal engineers has already reinforced the breakwater walls at the offshore ferry terminal.",
-        "pron": "KOUS-tıl encıNİİRZ hez oolREdi riiinFOORST dı BREYKvotır voolz et di oofŞOOR FEri TÖRmınıl",
+        "en": "The workers has already reinforced the railings on the local pier.",
+        "pron": "dı VÖRKırz hez oolREdi riiinFOORST dı REYlingz on dı LOUkıl piır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Coastal engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The workers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Olumlu cümlelerde önleyici bir altyapı çalışmasının beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
+    "expTR": "Olumlu cümlelerde önleyici bir çalışmanın beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
     "expEN": "In positive sentences with plural subjects, use 'have already + V3 (reinforced)' to show preparatory work is already finished.",
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (reinforced)'."
   },
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Arkeoloji ve Bilim (Present Perfect - yet)",
-    "tr": "Denizcilik enstitüsü henüz antik batık gemiden çıkarılan bronz güneş kadranının konservasyonunu bitirmedi.",
-    "ua": "Морськи́й інститу́т ще не заверши́в консерва́цію бро́нзового со́нячного цифербла́та із зато́нулого су́дна.",
-    "uaPron": "morSKIY instıTUT şçe ne zaverŞIV konserVAtsiyu BRONzovoho SOnyaçnoho tsıferBLAta iz zaTOnuloho SUDna",
+    "category": "Henüz Tamamlanmamış Eylem - Hobi ve Günlük Hayat (Present Perfect - yet)",
+    "tr": "Yerel sanat atölyesi henüz teyzemin kırık porselen vazosunu onarmayı bitirmedi.",
+    "ua": "Місце́ва худо́жня майсте́рня ще не закінчи́ла ремонтува́ти розби́ту порцеля́нову ва́зу моє́ї ті́тки.",
+    "uaPron": "misTSEva huDOjnya maySTERnya şçe ne zakinÇIla remontuVAtı rozBItu portseLYAnovu VAzu moYEyi TİTki",
     "correctIndex": 4,
     "options": [
       {
-        "en": "The maritime institute didn't finished conserving the bronze sun dial from the ancient wreck yet.",
-        "pron": "dı MErıtaym İNstıtuut Dİdınt Fİnişt kınSÖRving dı branz san DAYıl fram di EYNşınt rek yet",
+        "en": "The local art shop didn't finished repairing my aunt's broken porcelain vase yet.",
+        "pron": "dı LOUkıl aart şap Dİdınt Fİnişt riPEİring may ants BROUkın POORsılın veys yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "The maritime institute finished conserving the bronze sun dial last Friday.",
-        "pron": "dı MErıtaym İNstıtuut Fİnişt kınSÖRving dı branz san DAYıl lest FRAYdey",
+        "en": "The local art shop finished repairing the broken porcelain vase last Friday.",
+        "pron": "dı LOUkıl aart şap Fİnişt riPEİring dı BROUkın POORsılın veys lest FRAYdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek konservasyonun geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek onarımın geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "The maritime institute hasn't already finished conserving the bronze sun dial yet.",
-        "pron": "dı MErıtaym İNstıtuut HEzınt oolREdi Fİnişt kınSÖRving dı branz san DAYıl yet",
+        "en": "The local art shop hasn't already finished repairing the broken porcelain vase yet.",
+        "pron": "dı LOUkıl aart şap HEzınt oolREdi Fİnişt riPEİring dı BROUkın POORsılın veys yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "The maritime institute haven't finished conserving the bronze sun dial from the ancient wreck yet.",
-        "pron": "dı MErıtaym İNstıtuut HEvınt Fİnişt kınSÖRving dı branz san DAYıl fram di EYNşınt rek yet",
+        "en": "The local art shop haven't finished repairing my aunt's broken porcelain vase yet.",
+        "pron": "dı LOUkıl aart şap HEvınt Fİnişt riPEİring may ants BROUkın POORsılın veys yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The maritime institute' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'The local art shop' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       },
       {
-        "en": "The maritime institute hasn't finished conserving the bronze sun dial from the ancient wreck yet.",
-        "pron": "dı MErıtaym İNstıtuut HEzınt Fİnişt kınSÖRving dı branz san DAYıl fram di EYNşınt rek yet",
+        "en": "The local art shop hasn't finished repairing my aunt's broken porcelain vase yet.",
+        "pron": "dı LOUkıl aart şap HEzınt Fİnişt riPEİring may ants BROUkın POORsılın veys yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Beklenen bir konservasyon işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (finished) + yet' kalıbı kullanılır.",
-    "expEN": "Use 'hasn't + V3 (finished) + yet' with singular subjects to state that an expected conservation task is not finished yet.",
-    "expUA": "Щоб повідомити, що очікувану реставраційну роботу ще не завершено, в однині вживається 'hasn't + V3 (finished) + yet'."
+    "expTR": "Beklenen bir onarım işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (finished) + yet' kalıbı kullanılır.",
+    "expEN": "Use 'hasn't + V3 (finished) + yet' with singular subjects to state that an expected repair task is not finished yet.",
+    "expUA": "Щоб повідомити, що очікуваний ремонт ще не завершено, в однині вживається 'hasn't + V3 (finished) + yet'."
   },
   {
     "level": "B1",
@@ -50325,95 +50374,95 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1994)",
-    "tr": "Deniz arkeologları eski liman surunun dibindeki kumun altında iyi korunmuş bir bronz Bizans güneş saati 1994 yılında ortaya çıkardı.",
-    "ua": "Морські́ архео́логи ви́явили до́бре збере́жений візанті́йський бро́нзовий со́нячний годи́нник під піско́м бі́ля по́ртового му́ру у 1994 ро́ці.",
-    "uaPron": "morSKİ arheOlohı VIyavılı DOBre zbeREjenıy vizanTİYskıy BRONzovıy SOnyaçnıy hoDINnık pid pisKOM Bİlya PORtovoho MUru u 1994 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Çocukluk ve Günlük Hayat (Past Simple - in 1994)",
+    "tr": "Kardeşlerim 1994 yılında plajdaki kumun altında parlak bir pirinç pusula ortaya çıkardı.",
+    "ua": "Мої́ брати́ й се́стри ви́явили блиску́чий лату́нний ко́мпас під піско́м на пля́жі у 1994 ро́ці.",
+    "uaPron": "moYİ braTI y SEStrı VIyavılı blısKUçıy laTUNnıy KOMpas pid pisKOM na PLYAji u 1994 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Marine archaeologists have uncovered a well-preserved Byzantine bronze sundial beneath the harbor sand in 1994.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD bıZENtayn branz SANdayıl biNİİθ dı HAARbır send in NAYNtİİN nayn-ti-FOOR",
+        "en": "My siblings have uncovered a shiny brass compass beneath the beach sand in 1994.",
+        "pron": "may SİBlingz hev anKAvırd ı ŞAYni bres KAMpıs biNİİθ dı biiç send in NAYNtİİN nayn-ti-FOOR",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 1994' (1994 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Marine archaeologists have uncovered several Byzantine bronze timepieces in ancient Mediterranean ports.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd SEvrıl bıZENtayn branz TAYMpiisız in EYNşınt medıtıREYniın poorts",
+        "en": "My siblings have uncovered several interesting old items at that beach.",
+        "pron": "may SİBlingz hev anKAvırd SEvrıl İNtrısting ould AYtımz et det biiç",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan saatleri genel bir başarı olarak sunan Present Perfect cümlesidir; '1994 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden o plajda bulunan eski eşyaları genel olarak anlatan Present Perfect cümlesidir; '1994 yılında' bilgisini vermez."
       },
       {
-        "en": "Marine archaeologists did uncovered a well-preserved Byzantine bronze sundial beneath the sand in 1994.",
-        "pron": "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD bıZENtayn branz SANdayıl biNİİθ dı send in NAYNtİİN nayn-ti-FOOR",
+        "en": "My siblings did uncovered a shiny brass compass beneath the beach sand in 1994.",
+        "pron": "may SİBlingz did anKAvırd ı ŞAYni bres KAMpıs biNİİθ dı biiç send in NAYNtİİN nayn-ti-FOOR",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Marine archaeologists uncovered a well-preserved Byzantine bronze sundial beneath the harbor sand in 1994.",
-        "pron": "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD bıZENtayn branz SANdayıl biNİİθ dı HAARbır send in NAYNtİİN nayn-ti-FOOR",
+        "en": "My siblings uncovered a shiny brass compass beneath the beach sand in 1994.",
+        "pron": "may SİBlingz anKAvırd ı ŞAYni bres KAMpıs biNİİθ dı biiç send in NAYNtİİN nayn-ti-FOOR",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Marine archaeologists uncover a well-preserved Byzantine bronze sundial beneath the harbor sand in 1994.",
-        "pron": "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD bıZENtayn branz SANdayıl biNİİθ dı HAARbır send in NAYNtİİN nayn-ti-FOOR",
+        "en": "My siblings uncover a shiny brass compass beneath the beach sand in 1994.",
+        "pron": "may SİBlingz anKAvır ı ŞAYni bres KAMpıs biNİİθ dı biiç send in NAYNtİİN nayn-ti-FOOR",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 1994' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 1994') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 1994') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1994'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 1994') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 1994') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 1994'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Ekonomi ve Teknoloji (Present Perfect - risen)",
-    "tr": "Yüzer açık deniz rüzgar türbinlerinin küresel kurulu gücü bu on yılda yeni derin su mühendisliği sayesinde neredeyse üç katına çıktı.",
-    "ua": "Глоба́льна встано́влена поту́жність плаву́чих морськи́х вітрови́х турбі́н зросла́ ма́йже втри́чі за це десятилі́ття.",
-    "uaPron": "hloBALna vstaNOVlena poTUJnist plaVUçıh morSKIH vitroVIH turBİN zrosLA MAYje VTRIçi za tse desyatıLİTtya",
+    "category": "Düzensiz Fiil V3 - Ulaşım ve Günlük Hayat (Present Perfect - risen)",
+    "tr": "Kasabamızdaki elektrikli bisiklet satışları bu on yılda neredeyse üç katına çıktı.",
+    "ua": "Про́дажі електровелосипе́дів у на́шому мі́сті зросли́ ма́йже втри́чі за це десятилі́ття.",
+    "uaPron": "PROdaji elektrovelosıPEdiv u NAşomu MİSti zrosLI MAYje VTRIçi za tse desyatıLİTtya",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Global installed capacity for floating offshore wind turbines has rose nearly threefold this decade.",
-        "pron": "GLOUbıl inSTOOLD kıPEsıti for FLOUting oofŞOOR vind TÖRbaynz hez rouz NİİRli ΘRİİfould dis DEkeyd",
+        "en": "Interest in electric bicycles in our town has rose nearly threefold this decade.",
+        "pron": "İNtrıst in iLEKtrik BAYsıkılz in aur taun hez rouz NİİRli ΘRİİfould dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('rose') değil 3. hali ('risen') kullanılmalıdır."
       },
       {
-        "en": "Global installed capacity for floating offshore wind turbines rose nearly threefold last decade.",
-        "pron": "GLOUbıl inSTOOLD kıPEsıti for FLOUting oofŞOOR vind TÖRbaynz rouz NİİRli ΘRİİfould lest DEkeyd",
+        "en": "Interest in electric bicycles in our town rose nearly threefold last decade.",
+        "pron": "İNtrıst in iLEKtrik BAYsıkılz in aur taun rouz NİİRli ΘRİİfould lest DEkeyd",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek yükselişin geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
       },
       {
-        "en": "Global installed capacity for floating offshore wind turbines has risen nearly threefold this decade.",
-        "pron": "GLOUbıl inSTOOLD kıPEsıti for FLOUting oofŞOOR vind TÖRbaynz hez Rİzın NİİRli ΘRİİfould dis DEkeyd",
+        "en": "Interest in electric bicycles in our town has risen nearly threefold this decade.",
+        "pron": "İNtrıst in iLEKtrik BAYsıkılz in aur taun hez Rİzın NİİRli ΘRİİfould dis DEkeyd",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Global installed capacity for floating offshore wind turbines has risen nearly threefold in 2017.",
-        "pron": "GLOUbıl inSTOOLD kıPEsıti for FLOUting oofŞOOR vind TÖRbaynz hez Rİzın NİİRli ΘRİİfould in TVENti sevınTİİN",
+        "en": "Interest in electric bicycles in our town has risen nearly threefold in 2017.",
+        "pron": "İNtrıst in iLEKtrik BAYsıkılz in aur taun hez Rİzın NİİRli ΘRİİfould in TVENti sevınTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2017' kesin geçmiş zaman zarfı olduğu için 'has risen' ile kullanılamaz."
       },
       {
-        "en": "Global installed capacity for floating offshore wind turbines have risen nearly threefold this decade.",
-        "pron": "GLOUbıl inSTOOLD kıPEsıti for FLOUting oofŞOOR vind TÖRbaynz hev Rİzın NİİRli ΘRİİfould dis DEkeyd",
+        "en": "Interest in electric bicycles in our town have risen nearly threefold this decade.",
+        "pron": "İNtrıst in iLEKtrik BAYsıkılz in aur taun hev Rİzın NİİRli ΘRİİfould dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Global installed capacity' sayılamayan tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Interest' sayılamayan tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen artışı anlatırken düzensiz fiilin 3. haliyle 'has + V3 (rise - rose - risen)' kullanılır.",
@@ -50423,51 +50472,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Deneyim Sorusu - Havacılık ve Kutup Bilimi (Present Perfect - ever / flown)",
-    "tr": "Kaptan Holm hiç şiddetli bir kutup fırtınası sırasında kızaklı bir araştırma uçağını donmuş bir fiyort buzunun üzerine indirdi mi?",
-    "ua": "Капіта́н Гольм коли́-не́будь саджа́ла ли́жний дослі́дницький літа́к на кри́гу замерзлого фіо́рду під час поля́рного шторму?",
-    "uaPron": "kapiTAN holm koLI NEbud sadJAla LIJnıy dosLİDnıtskıy liTAK na KRIhu zaMERzloho fiORdu pid ças poLYARnoho ŞTORmu",
+    "category": "Deneyim Sorusu - Seyahat ve Günlük Hayat (Present Perfect - ever / flown)",
+    "tr": "Paul amcam hiç kuvvetli rüzgârda dağların üzerinden küçük bir uçak uçurdu mu?",
+    "ua": "Мій дя́дько Пол коли́-не́будь літа́в на мале́нькому літаку́ над го́рами у си́льний ві́тер?",
+    "uaPron": "miy DYADko pol koLI NEbud liTAV na maLENkomu litaKU nad HOramı u SILnıy Vİter",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Did Captain Holm ever flown a ski-equipped research plane onto a frozen fjord during an Arctic gale?",
-        "pron": "did KEPtın holm Evır floun ı skii-iKVİPT riSÖRÇ pleyn ONtu ı FROUzın fyoord DUring en AARKtik geyl",
+        "en": "Did my uncle Paul ever flown a small plane over the mountains in strong wind?",
+        "pron": "did may ANGkıl pool Evır floun ı smool pleyn OUvır dı MAUNtınz in strong vind",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('flown') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        "whyNotTR": "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('flown') kullanılmaz; ayrıca zaman belirtilmeyen deneyimler 'Has + özne + ever + V3' ile sorulur."
       },
       {
-        "en": "Has Captain Holm ever flown a ski-equipped research plane onto a frozen fjord during an Arctic gale?",
-        "pron": "hez KEPtın holm Evır floun ı skii-iKVİPT riSÖRÇ pleyn ONtu ı FROUzın fyoord DUring en AARKtik geyl",
+        "en": "Has my uncle Paul ever flown a small plane over the mountains in strong wind?",
+        "pron": "hez may ANGkıl pool Evır floun ı smool pleyn OUvır dı MAUNtınz in strong vind",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Captain Holm flew a ski-equipped research plane in Svalbard during her mission last March.",
-        "pron": "KEPtın holm fluu ı skii-iKVİPT riSÖRÇ pleyn in SVAALbaard DUring hör Mİşın lest maarç",
+        "en": "My uncle Paul flew a small plane over the valley during his trip last March.",
+        "pron": "may ANGkıl pool fluu ı smool pleyn OUvır dı VEli DUring hiz trip lest maarç",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen martta Svalbard'daki görevde gerçekleşmiş bitmiş bir uçuşu bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen marttaki gezide gerçekleşmiş bitmiş bir uçuşu bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
       },
       {
-        "en": "Have Captain Holm ever flown a ski-equipped research plane onto a frozen fjord during an Arctic gale?",
-        "pron": "hev KEPtın holm Evır floun ı skii-iKVİPT riSÖRÇ pleyn ONtu ı FROUzın fyoord DUring en AARKtik geyl",
+        "en": "Have my uncle Paul ever flown a small plane over the mountains in strong wind?",
+        "pron": "hev may ANGkıl pool Evır floun ı smool pleyn OUvır dı MAUNtınz in strong vind",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Captain Holm' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My uncle Paul' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Has Captain Holm never flown a ski-equipped research plane onto a frozen fjord during an Arctic gale?",
-        "pron": "hez KEPtın holm NEvır floun ı skii-iKVİPT riSÖRÇ pleyn ONtu ı FROUzın fyoord DUring en AARKtik geyl",
+        "en": "Has my uncle Paul never flown a small plane over the mountains in strong wind?",
+        "pron": "hez may ANGkıl pool NEvır floun ı smool pleyn OUvır dı MAUNtınz in strong vind",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
       }
     ],
-    "expTR": "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (fly - flew - flown)' kalıbı kullanılır.",
-    "expEN": "Use 'Has + singular subject + ever + V3 (fly - flew - flown)' to ask about career experiences without a specific past time.",
-    "expUA": "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (fly - flew - flown)'."
+    "expTR": "Tekil öznelerle hayat boyu edinilen deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (fly - flew - flown)' kalıbı kullanılır.",
+    "expEN": "Use 'Has + singular subject + ever + V3 (fly - flew - flown)' to ask about life experiences without a specific past time.",
+    "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (fly - flew - flown)'."
   },
   {
     "level": "B1",
@@ -50521,51 +50570,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Deneyim Sorusu - Keşif ve Jeoloji (Present Perfect - ever)",
-    "tr": "Dr. Marchetti ve volkanoloji ekibi hiç sarp bir krater gölünün tabanındaki termal yarıkları incelemek için uzaktan kumandalı bir denizaltı kullandılar mı?",
-    "ua": "До́ктор Марке́тті та її́ вулканологі́чна гру́па коли́-не́будь використовували диста́нційно керо́ваний апара́т для дослі́дження трі́щин на дні кра́терного о́зера?",
-    "uaPron": "DOKtor marKETti ta yiYİ vulkanoloHİÇna HRUpa koLI NEbud vıkorısTOvuvalı dısTANtsiyno keROvanıy apaRAT dlya dosLİDjennya TRİşçın na dni KRAternoho Ozera",
+    "category": "Deneyim Sorusu - Hobi ve Günlük Teknoloji (Present Perfect - ever)",
+    "tr": "Tom ve arkadaşları hiç gölün üzerinde uzaktan kumandalı bir drone kullandılar mı?",
+    "ua": "Том та його́ дру́зі коли́-не́будь керува́ли дро́ном над о́зером?",
+    "uaPron": "tom ta yoHO DRUzi koLI NEbud keruVAlı DROnom nad Ozerom",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Did Dr. Marchetti and her volcanology team ever operated a remote submersible inside a crater lake?",
-        "pron": "did DOKtır maarKEti end hör valkıNAlıci tiim Evır Apıreytıd ı riMOUT sıbMÖRsıbıl inSAYD ı KREYtır leyk",
+        "en": "Did Tom and his friends ever operated a remote-controlled drone over the lake?",
+        "pron": "did tam end hiz frendz Evır Apıreytıd ı riMOUT-kınTROULD droun OUvır dı leyk",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen mesleki deneyimler 'Have + özne + ever + V3' ile sorulur."
+        "whyNotTR": "'Did' yardımcı fiilinden sonra ana fiil '-ed' almaz; ayrıca zaman belirtilmeyen deneyimler 'Have + özne + ever + V3' ile sorulur."
       },
       {
-        "en": "Dr. Marchetti and her volcanology team operated a remote submersible in Italy last September.",
-        "pron": "DOKtır maarKEti end hör valkıNAlıci tiim Apıreytıd ı riMOUT sıbMÖRsıbıl in İtıli lest sepTEMbır",
+        "en": "Tom and his friends operated a remote-controlled drone over the lake last September.",
+        "pron": "tam end hiz frendz Apıreytıd ı riMOUT-kınTROULD droun OUvır dı leyk lest sepTEMbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen eylülde İtalya'da gerçekleşmiş bitmiş bir saha görevini bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen eylülde gerçekleşmiş bitmiş bir etkinliği bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
       },
       {
-        "en": "Have Dr. Marchetti and her volcanology team ever operated a remote submersible inside a crater lake?",
-        "pron": "hev DOKtır maarKEti end hör valkıNAlıci tiim Evır Apıreytıd ı riMOUT sıbMÖRsıbıl inSAYD ı KREYtır leyk",
+        "en": "Have Tom and his friends ever operated a remote-controlled drone over the lake?",
+        "pron": "hev tam end hiz frendz Evır Apıreytıd ı riMOUT-kınTROULD droun OUvır dı leyk",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Has Dr. Marchetti and her volcanology team ever operated a remote submersible inside a crater lake?",
-        "pron": "hez DOKtır maarKEti end hör valkıNAlıci tiim Evır Apıreytıd ı riMOUT sıbMÖRsıbıl inSAYD ı KREYtır leyk",
+        "en": "Has Tom and his friends ever operated a remote-controlled drone over the lake?",
+        "pron": "hez tam end hiz frendz Evır Apıreytıd ı riMOUT-kınTROULD droun OUvır dı leyk",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Dr. Marchetti and her volcanology team' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Tom and his friends' çoğul özne olduğu için 'Has' yerine 'Have' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Have Dr. Marchetti and her volcanology team never operated a remote submersible inside a crater lake?",
-        "pron": "hev DOKtır maarKEti end hör valkıNAlıci tiim NEvır Apıreytıd ı riMOUT sıbMÖRsıbıl inSAYD ı KREYtır leyk",
+        "en": "Have Tom and his friends never operated a remote-controlled drone over the lake?",
+        "pron": "hev tam end hiz frendz NEvır Apıreytıd ı riMOUT-kınTROULD droun OUvır dı leyk",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already / Never tür hatası: Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
       }
     ],
-    "expTR": "B1 düzeyinde uzmanlık veya saha deneyimlerini sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (operated)' kalıbı kullanılır.",
-    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (operated)' to ask about field experiences without a specific past time.",
-    "expUA": "На рівні B1 для запитань про польовий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (operated)'."
+    "expTR": "B1 düzeyinde deneyimleri sorarken belirli bir geçmiş zaman verilmez ve çoğul öznelerle 'Have + özne + ever + V3 (operated)' kalıbı kullanılır.",
+    "expEN": "At B1 level, use 'Have + plural subject + ever + V3 (operated)' to ask about life experiences without a specific past time.",
+    "expUA": "На рівні B1 для запитань про життєвий досвід з підметом у множині без точного часу вживається 'Have + підмет + ever + V3 (operated)'."
   },
   {
     "level": "B1",
@@ -50913,100 +50962,149 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Arkeoloji ve Bilim (Past Simple - in 1993)",
-    "tr": "Arkeologlar eski liman kalesinin sarnıcında iyi korunmuş bir bronz Roma su terazisi 1993 yılında ortaya çıkardı.",
-    "ua": "Архео́логи ви́явили до́бре збере́жений бро́нзовий ри́мський ватерпа́с у цисте́рні по́ртової форте́ці у 1993 ро́ці.",
-    "uaPron": "arheOlohı VIyavılı DOBre zbeREjenıy BRONzovıy RIMskıy vaterPAS u tsısTERni PORtovoyi forTEtsi u 1993 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Aile ve Hatıralar (Past Simple - in 1993)",
+    "tr": "Annem ve babam 1993 yılında bahçe merdivenlerinin altında eski bir ahşap kutu ortaya çıkardı.",
+    "ua": "Мої́ батьки́ ви́явили стару́ дерев'я́ну коро́бку під садо́вими сходами у 1993 ро́ці.",
+    "uaPron": "moYİ batKI VIyavılı staRU derevYAnu koROBku pid saDOvımı SHOdamı u 1993 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Archaeologists have uncovered a well-preserved bronze Roman water level inside the fortress cistern in 1993.",
-        "pron": "aarkiALıcists hev anKAvırd ı vel-priZÖRVD branz ROUmın VOtır LEvıl inSAYD dı FOORtrıs SİStırn in NAYNtİİN nayn-ti-ΘRİİ",
+        "en": "My parents have uncovered an old wooden box under the garden stairs in 1993.",
+        "pron": "may PErınts hev anKAvırd en ould VUdın baks ANdır dı GAARdın steırz in NAYNtİİN nayn-ti-ΘRİİ",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 1993' (1993 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Archaeologists have uncovered several Roman surveying instruments in coastal fortresses.",
-        "pron": "aarkiALıcists hev anKAvırd SEvrıl ROUmın sırVEYing İNstrımınts in KOUS-tıl FOORtrısız",
+        "en": "My parents have uncovered several old wooden boxes around the house.",
+        "pron": "may PErınts hev anKAvırd SEvrıl ould VUdın BAKsız ıRAUND dı haus",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kıyı kalelerinde bulunan ölçüm aletlerini genel bir başarı olarak sunan Present Perfect cümlesidir; '1993 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden evde bulunan kutuları genel olarak anlatan Present Perfect cümlesidir; '1993 yılında' bilgisini vermez."
       },
       {
-        "en": "Archaeologists did uncovered a well-preserved bronze Roman water level in the cistern in 1993.",
-        "pron": "aarkiALıcists did anKAvırd ı vel-priZÖRVD branz ROUmın VOtır LEvıl in dı SİStırn in NAYNtİİN nayn-ti-ΘRİİ",
+        "en": "My parents did uncovered an old wooden box under the garden stairs in 1993.",
+        "pron": "may PErınts did anKAvırd en ould VUdın baks ANdır dı GAARdın steırz in NAYNtİİN nayn-ti-ΘRİİ",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Archaeologists uncovered a well-preserved bronze Roman water level inside the fortress cistern in 1993.",
-        "pron": "aarkiALıcists anKAvırd ı vel-priZÖRVD branz ROUmın VOtır LEvıl inSAYD dı FOORtrıs SİStırn in NAYNtİİN nayn-ti-ΘRİİ",
+        "en": "My parents uncovered an old wooden box under the garden stairs in 1993.",
+        "pron": "may PErınts anKAvırd en ould VUdın baks ANdır dı GAARdın steırz in NAYNtİİN nayn-ti-ΘRİİ",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Archaeologists uncover a well-preserved bronze Roman water level inside the fortress cistern in 1993.",
-        "pron": "aarkiALıcists anKAvır ı vel-priZÖRVD branz ROUmın VOtır LEvıl inSAYD dı FOORtrıs SİStırn in NAYNtİİN nayn-ti-ΘRİİ",
+        "en": "My parents uncover an old wooden box under the garden stairs in 1993.",
+        "pron": "may PErınts anKAvır en ould VUdın baks ANdır dı GAARdın steırz in NAYNtİİN nayn-ti-ΘRİİ",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 1993' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 1993') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 1993') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1993'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 1993') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 1993') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 1993'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Ekonomi ve Teknoloji (Present Perfect - grown)",
-    "tr": "Yüksek gerilimli doğru akım denizaltı kablolarının küresel kapasitesi bu on yılda yeni kıyı şebekesi bağlantılarıyla neredeyse üç kat büyüdü.",
-    "ua": "Глоба́льна поту́жність високово́льтних підво́дних ка́белів постійного стру́му зросла́ ма́йже втри́чі за це десятилі́ття.",
-    "uaPron": "hloBALna poTUJnist vısokoVOLTnıh pidVODnıh KAbeliv poSTİYnoho STRUmu zrosLA MAYje VTRIçi za tse desyatıLİTtya",
+    "category": "Düzensiz Fiil V3 - Toplum ve Günlük Hayat (Present Perfect - grown)",
+    "tr": "Kasabamızdaki yerel kitap kulübü bu on yılda neredeyse üç kat büyüdü.",
+    "ua": "Місце́вий книжко́вий клуб у на́шому мі́сті зріс ма́йже втри́чі за це десятилі́ття.",
+    "uaPron": "misTSEvıy knıjKOvıy klub u NAşomu MİSti zris MAYje VTRIçi za tse desyatıLİTtya",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Global capacity for high-voltage subsea DC cables has grew nearly threefold this decade.",
-        "pron": "GLOUbıl kıPEsıti for hay-VOULtıc SABsii dii-sii KEYbılz hez gruu NİİRli ΘRİİfould dis DEkeyd",
+        "en": "Our local book club has grew nearly threefold this decade.",
+        "pron": "aur LOUkıl buk klab hez gruu NİİRli ΘRİİfould dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('grew') değil 3. hali ('grown') kullanılmalıdır."
       },
       {
-        "en": "Global capacity for high-voltage subsea DC cables grew nearly threefold last decade.",
-        "pron": "GLOUbıl kıPEsıti for hay-VOULtıc SABsii dii-sii KEYbılz gruu NİİRli ΘRİİfould lest DEkeyd",
+        "en": "Our local book club grew nearly threefold last decade.",
+        "pron": "aur LOUkıl buk klab gruu NİİRli ΘRİİfould lest DEkeyd",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek büyümenin geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
       },
       {
-        "en": "Global capacity for high-voltage subsea DC cables has grown nearly threefold this decade.",
-        "pron": "GLOUbıl kıPEsıti for hay-VOULtıc SABsii dii-sii KEYbılz hez groun NİİRli ΘRİİfould dis DEkeyd",
+        "en": "Our local book club has grown nearly threefold this decade.",
+        "pron": "aur LOUkıl buk klab hez groun NİİRli ΘRİİfould dis DEkeyd",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Global capacity for high-voltage subsea DC cables has grown nearly threefold in 2016.",
-        "pron": "GLOUbıl kıPEsıti for hay-VOULtıc SABsii dii-sii KEYbılz hez groun NİİRli ΘRİİfould in TVENti siksTİİN",
+        "en": "Our local book club has grown nearly threefold in 2016.",
+        "pron": "aur LOUkıl buk klab hez groun NİİRli ΘRİİfould in TVENti siksTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2016' kesin geçmiş zaman zarfı olduğu için 'has grown' ile kullanılamaz."
       },
       {
-        "en": "Global capacity for high-voltage subsea DC cables have grown nearly threefold this decade.",
-        "pron": "GLOUbıl kıPEsıti for hay-VOULtıc SABsii dii-sii KEYbılz hev groun NİİRli ΘRİİfould dis DEkeyd",
+        "en": "Our local book club have grown nearly threefold this decade.",
+        "pron": "aur LOUkıl buk klab hev groun NİİRli ΘRİİfould dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Global capacity' sayılamayan tekil bir özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our local book club' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen büyümeyi anlatırken düzensiz fiilin 3. haliyle 'has + V3 (grow - grew - grown)' kullanılır.",
     "expEN": "Use 'has + V3 (grow - grew - grown)' with singular subjects to report expansion occurring within an unfinished period ('this decade').",
     "expUA": "Для опису зростання, що відбулося в межах незавершеного періоду ('this decade'), в однині вживається 'has + V3 (grow - grew - grown)'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EXPERIENCE",
+    "category": "Deneyim Sorusu - Seyahat ve Günlük Hayat (Present Perfect - ever / undertaken)",
+    "tr": "Kız kardeşim Clara hiç dağlara doğru tek başına uzun bir bisiklet yolculuğu yaptı mı?",
+    "ua": "Моя́ сестра́ Кла́ра коли́-не́будь зді́йснювала до́вгу одино́чну велопої́здку в го́ри?",
+    "uaPron": "moYA sesTRA KLAra koLI NEbud ZDİYSnyuvala DOVhu odıNOÇnu velopoYİZdku v HOry",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Did my sister Clara ever undertaken a long solo bike trip to the mountains?",
+        "pron": "did may SİStır KLAra Evır andırTEYkın ı long SOUlou bayk trip tu dı MAUNtınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('undertaken') kullanılmaz; ayrıca zaman belirtilmeyen hayat deneyimleri 'Has + özne + ever + V3' ile sorulur."
+      },
+      {
+        "en": "Has my sister Clara ever undertaken a long solo bike trip to the mountains?",
+        "pron": "hez may SİStır KLAra Evır andırTEYkın ı long SOUlou bayk trip tu dı MAUNtınz",
+        "tag": "Present Perfect",
+        "tagClass": "kt-perfect",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sister Clara undertook a long solo bike trip during her holiday last January.",
+        "pron": "may SİStır KLAra andırTUK ı long SOUlou bayk trip DUring hör HAlıdey lest CENyueri",
+        "tag": "Past Simple",
+        "tagClass": "kt-past",
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen ocaktaki tatilde gerçekleşmiş bitmiş bir yolculuğu bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+      },
+      {
+        "en": "Have my sister Clara ever undertaken a long solo bike trip to the mountains?",
+        "pron": "hev may SİStır KLAra Evır andırTEYkın ı long SOUlou bayk trip tu dı MAUNtınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'My sister Clara' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+      },
+      {
+        "en": "Has my sister Clara never undertaken a long solo bike trip to the mountains?",
+        "pron": "hez may SİStır KLAra NEvır andırTEYkın ı long SOUlou bayk trip tu dı MAUNtınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
+      }
+    ],
+    "expTR": "Tekil öznelerle hayat boyu edinilen deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (undertake - undertook - undertaken)' kalıbı kullanılır.",
+    "expEN": "Use 'Has + singular subject + ever + V3 (undertake - undertook - undertaken)' to ask about life experiences without a specific past time.",
+    "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (undertake - undertook - undertaken)'."
   },
   {
     "level": "B1",
@@ -51205,53 +51303,53 @@ const PPPS_QUESTION_BANK = [
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (retrofitted)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Arkeoloji ve Bilim (Present Perfect - yet)",
-    "tr": "Denizcilik mirası enstitüsü henüz batık ticaret gemisinden çıkarılan pirinç seyir aletlerini kataloglamadı.",
-    "ua": "Інститу́т морсько́ї спа́дщини ще не каталогізува́в лату́нні навігаці́йні при́лади, підня́ті із зато́нулого торго́вого су́дна.",
-    "uaPron": "instıTUT morSKOyi SPADşçını şçe ne katalohizuVAV laTUNni navihaTSİYni PRIladı pidNYAti iz zaTOnuloho torHOvoho SUDna",
+    "category": "Henüz Tamamlanmamış Eylem - Ev ve Aile (Present Perfect - yet)",
+    "tr": "Erkek kardeşim henüz eski aile fotoğraflarımızı düzenlemedi.",
+    "ua": "Мій брат ще не впорядкува́в на́ші старі́ сіме́йні фотогра́фії.",
+    "uaPron": "miy brat şçe ne vporyadkuVAV NAşi staRİ siMEYni fotoHRAfiyi",
     "correctIndex": 4,
     "options": [
       {
-        "en": "The maritime heritage institute didn't cataloged the salvaged brass navigation instruments yet.",
-        "pron": "dı MErıtaym HErıtıc İNstıtuut Dİdınt KEtılogd dı SELvıcd bres nevıGEYşın İNstrımınts yet",
+        "en": "My brother didn't organized our old family photos yet.",
+        "pron": "may BRAdır Dİdınt OORgınayzd aur ould FEmıli FOUtouz yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "The maritime heritage institute cataloged the salvaged brass navigation instruments last Friday.",
-        "pron": "dı MErıtaym HErıtıc İNstıtuut KEtılogd dı SELvıcd bres nevıGEYşın İNstrımınts lest FRAYdey",
+        "en": "My brother organized our old family photos last Friday.",
+        "pron": "may BRAdır OORgınayzd aur ould FEmıli FOUtouz lest FRAYdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek aletlerin geçen cuma kataloglandığını bildiren olumlu bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek fotoğrafların geçen cuma düzenlendiğini bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "The maritime heritage institute hasn't already cataloged the navigation instruments yet.",
-        "pron": "dı MErıtaym HErıtıc İNstıtuut HEzınt oolREdi KEtılogd dı nevıGEYşın İNstrımınts yet",
+        "en": "My brother hasn't already organized our old family photos yet.",
+        "pron": "may BRAdır HEzınt oolREdi OORgınayzd aur ould FEmıli FOUtouz yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "The maritime heritage institute haven't cataloged the salvaged brass navigation instruments yet.",
-        "pron": "dı MErıtaym HErıtıc İNstıtuut HEvınt KEtılogd dı SELvıcd bres nevıGEYşın İNstrımınts yet",
+        "en": "My brother haven't organized our old family photos yet.",
+        "pron": "may BRAdır HEvınt OORgınayzd aur ould FEmıli FOUtouz yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The maritime heritage institute' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'My brother' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       },
       {
-        "en": "The maritime heritage institute hasn't cataloged the salvaged brass navigation instruments yet.",
-        "pron": "dı MErıtaym HErıtıc İNstıtuut HEzınt KEtılogd dı SELvıcd bres nevıGEYşın İNstrımınts yet",
+        "en": "My brother hasn't organized our old family photos yet.",
+        "pron": "may BRAdır HEzınt OORgınayzd aur ould FEmıli FOUtouz yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Beklenen bir bilimsel kayıt işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (cataloged) + yet' kalıbı kullanılır.",
-    "expEN": "Use 'hasn't + V3 (cataloged) + yet' with singular subjects to state that an expected cataloging task is not finished yet.",
-    "expUA": "Щоб повідомити, що очікувану каталогізацію ще не завершено, в однині вживається 'hasn't + V3 (cataloged) + yet'."
+    "expTR": "Beklenen bir işlemin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (organized) + yet' kalıbı kullanılır.",
+    "expEN": "Use 'hasn't + V3 (organized) + yet' with singular subjects to state that an expected task is not finished yet.",
+    "expUA": "Щоб повідомити, що очікувану роботу ще не завершено, в однині вживається 'hasn't + V3 (organized) + yet'."
   },
   {
     "level": "B1",
@@ -51403,100 +51501,100 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Temiz Teknoloji (so far this year vs last year)",
-    "tr": "Temiz enerji kooperatifimiz bu yıl şimdiye kadar kurak kıyı adalarına kırk iki güneş enerjili tuzdan arındırma şamandırası yerleştirdi.",
-    "ua": "Наш кооперати́в чи́стої енерге́тики цьо́го ро́ку наразі розмісти́в со́рок два со́нячні опрі́снювальні буї́ бі́ля посу́шливих острові́в.",
-    "uaPron": "naş kooperaTIV ÇIStoyi enerHEtıkı TSYOho ROku naRAzi rozmisTIV SOrok dva SOnyaçni opRİSnyuvalni buYİ Bİlya poSUŞlıvıh ostroVİV",
+    "category": "Tamamlanmamış Zaman Dilimi vs Biten Geçmiş - Mahalle ve Doğa (so far this year vs last year)",
+    "tr": "Mahalle grubumuz bu yıl şimdiye kadar parka kırk iki meyve ağacı dikti.",
+    "ua": "На́ша сусі́дська гру́па цьо́го ро́ку нара́зі посади́ла со́рок два фрукто́ві де́рева в па́рку.",
+    "uaPron": "NAşa suSİDska HRUpa TSYOho ROku naRAzi posaDIla SOrok dva frukTOvi DEreva v PARku",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Our clean-energy cooperative has deployed forty-two solar desalination buoys off arid islands so far this year.",
-        "pron": "aur kliin-ENırcı kouAPrıtiv hez diPLOYD FOORti-tuu SOUlır diiselıNEYşın BUUiz oof Erıd AYlındz sou faar dis yiır",
+        "en": "Our neighborhood group has planted forty-two fruit trees in the park so far this year.",
+        "pron": "aur NEYbırhud gruup hez PLENtıd FOORti-tuu fruut triiz in dı paark sou faar dis yiır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Our clean-energy cooperative deployed forty-two solar desalination buoys off arid islands so far this year.",
-        "pron": "aur kliin-ENırcı kouAPrıtiv diPLOYD FOORti-tuu SOUlır diiselıNEYşın BUUiz oof Erıd AYlındz sou faar dis yiır",
+        "en": "Our neighborhood group planted forty-two fruit trees in the park so far this year.",
+        "pron": "aur NEYbırhud gruup PLENtıd FOORti-tuu fruut triiz in dı paark sou faar dis yiır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('deployed') değil Present Perfect ('has deployed') gerektirir."
+        "whyNotTR": "Belirsiz/devam eden süreçte Past Simple hatası: 'so far this year' (bu yıl şimdiye kadar) henüz bitmemiş bir yılı ifade eder; Past Simple ('planted') değil Present Perfect ('has planted') gerektirir."
       },
       {
-        "en": "Our clean-energy cooperative deployed forty-two solar desalination buoys off arid islands last year.",
-        "pron": "aur kliin-ENırcı kouAPrıtiv diPLOYD FOORti-tuu SOUlır diiselıNEYşın BUUiz oof Erıd AYlındz lest yiır",
+        "en": "Our neighborhood group planted forty-two fruit trees in the park last year.",
+        "pron": "aur NEYbırhud gruup PLENtıd FOORti-tuu fruut triiz in dı paark lest yiır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek kurulumların geçen yıl (tamamlanmış bir dönemde) yapıldığını bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek ağaçların geçen yıl (tamamlanmış bir dönemde) dikildiğini bildiren Past Simple cümlesidir; 'bu yıl şimdiye kadar' anlamını vermez."
       },
       {
-        "en": "Our clean-energy cooperative deploys forty-two solar desalination buoys off arid islands so far this year.",
-        "pron": "aur kliin-ENırcı kouAPrıtiv diPLOYZ FOORti-tuu SOUlır diiselıNEYşın BUUiz oof Erıd AYlındz sou faar dis yiır",
+        "en": "Our neighborhood group plants forty-two fruit trees in the park so far this year.",
+        "pron": "aur NEYbırhud gruup plents FOORti-tuu fruut triiz in dı paark sou faar dis yiır",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken üretimi anlatır; Geniş Zaman ('deploys') kullanılmaz."
+        "whyNotTR": "'so far this year' (bu yıl şimdiye kadar) geçmişten şu ana biriken sayıyı anlatır; Geniş Zaman ('plants') kullanılmaz."
       },
       {
-        "en": "Our clean-energy cooperative have deployed forty-two solar desalination buoys off arid islands so far this year.",
-        "pron": "aur kliin-ENırcı kouAPrıtiv hev diPLOYD FOORti-tuu SOUlır diiselıNEYşın BUUiz oof Erıd AYlındz sou faar dis yiır",
+        "en": "Our neighborhood group have planted forty-two fruit trees in the park so far this year.",
+        "pron": "aur NEYbırhud gruup hev PLENtıd FOORti-tuu fruut triiz in dı paark sou faar dis yiır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Our clean-energy cooperative' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our neighborhood group' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has deployed') kullanılır.",
-    "expEN": "Use Present Perfect ('has deployed') with unfinished time periods like 'so far this year' to express cumulative deployments.",
-    "expUA": "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has deployed')."
+    "expTR": "'So far this year' (bu yıl şimdiye kadar) gibi henüz kapanmamış zaman dilimlerinde gerçekleşen toplam sayıları ifade etmek için Present Perfect ('has planted') kullanılır.",
+    "expEN": "Use Present Perfect ('has planted') with unfinished time periods like 'so far this year' to express cumulative totals.",
+    "expUA": "Із незавершеними періодами часу на кшталт 'so far this year' для накопиченого результату вживається Present Perfect ('has planted')."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1992)",
-    "tr": "Deniz arkeologları eski liman rıhtımının çamur tabakası altında iyi korunmuş bir Roma bronz usturlap çerçevesini 1992 yılında kazıp çıkardı.",
-    "ua": "Морські́ архео́логи розкопа́ли до́бре збере́жену ри́мську бро́нзову ра́му астроля́бії під по́ртовим му́лом у 1992 ро́ці.",
-    "uaPron": "morSKİ arheOlohı rozkoPAlı DOBre zbeREjenu RIMsku BRONzovu RAmu astroLYAbiyi pid PORtovım MUlom u 1992 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Çocukluk ve Günlük Hayat (Past Simple - in 1992)",
+    "tr": "Çocuklar 1992 yılında kum havuzunda küçük bir oyuncak araba ortaya çıkardı.",
+    "ua": "Ді́ти ви́явили мале́ньку іграшко́ву маши́нку в пісо́чниці у 1992 ро́ці.",
+    "uaPron": "Dİtı VIyavılı maLENku ihraşKOvu maŞINku v piSOÇnıtsi u 1992 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Marine archaeologists have excavated a well-preserved Roman bronze astrolabe frame beneath the harbor silt in 1992.",
-        "pron": "mıRİİN aarkiALıcists hev EKskıveytıd ı vel-priZÖRVD ROUmın branz EStrıleyb freym biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-TUU",
+        "en": "The kids have uncovered a little toy car in the sandbox in 1992.",
+        "pron": "dı kidz hev anKAvırd ı Lİtıl toy kaar in dı SENDbaks in NAYNtİİN nayn-ti-TUU",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Zaman zarfı çakışması: 'in 1992' (1992 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have excavated') ile kullanılamaz."
+        "whyNotTR": "Zaman zarfı çakışması: 'in 1992' (1992 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Marine archaeologists have excavated several Roman bronze navigation frames in ancient harbors.",
-        "pron": "mıRİİN aarkiALıcists hev EKskıveytıd SEvrıl ROUmın branz nevıGEYşın freymz in EYNşınt HAARbırz",
+        "en": "The kids have uncovered several old toys in the backyard sandbox.",
+        "pron": "dı kidz hev anKAvırd SEvrıl ould toyz in dı BEKyaard SENDbaks",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden antik limanlarda bulunan çerçeveleri genel bir başarı olarak sunan Present Perfect cümlesidir; '1992 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden kum havuzunda bulunan eski oyuncakları genel olarak anlatan Present Perfect cümlesidir; '1992 yılında' bilgisini vermez."
       },
       {
-        "en": "Marine archaeologists did excavated a well-preserved Roman bronze astrolabe frame beneath the silt in 1992.",
-        "pron": "mıRİİN aarkiALıcists did EKskıveytıd ı vel-priZÖRVD ROUmın branz EStrıleyb freym biNİİθ dı silt in NAYNtİİN nayn-ti-TUU",
+        "en": "The kids did uncovered a little toy car in the sandbox in 1992.",
+        "pron": "dı kidz did anKAvırd ı Lİtıl toy kaar in dı SENDbaks in NAYNtİİN nayn-ti-TUU",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('excavated') kullanılır."
+        "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Marine archaeologists excavated a well-preserved Roman bronze astrolabe frame beneath the harbor silt in 1992.",
-        "pron": "mıRİİN aarkiALıcists EKskıveytıd ı vel-priZÖRVD ROUmın branz EStrıleyb freym biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-TUU",
+        "en": "The kids uncovered a little toy car in the sandbox in 1992.",
+        "pron": "dı kidz anKAvırd ı Lİtıl toy kaar in dı SENDbaks in NAYNtİİN nayn-ti-TUU",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Marine archaeologists excavate a well-preserved Roman bronze astrolabe frame beneath the harbor silt in 1992.",
-        "pron": "mıRİİN aarkiALıcists EKskıveyt ı vel-priZÖRVD ROUmın branz EStrıleyb freym biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-TUU",
+        "en": "The kids uncover a little toy car in the sandbox in 1992.",
+        "pron": "dı kidz anKAvır ı Lİtıl toy kaar in dı SENDbaks in NAYNtİİN nayn-ti-TUU",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "'in 1992' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('excavate') değil Past Simple ('excavated') kullanılmalıdır."
+        "whyNotTR": "'in 1992' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 1992') gerçekleşip tamamlanmış arkeolojik kazılar daima Past Simple (V2: excavated) ile ifade edilir.",
-    "expEN": "Completed archaeological excavations tied to a specific past year ('in 1992') always require the Past Simple (V2: excavated).",
-    "expUA": "Завершені археологічні розкопки в минулому, прив'язані до конкретного року ('in 1992'), завжди потребують Past Simple (V2: excavated)."
+    "expTR": "Geçmişte belirli bir yılda ('in 1992') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 1992') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 1992'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
@@ -51550,95 +51648,95 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Deneyim Sorusu - Kutup Keşfi ve Teknoloji (Present Perfect - ever / driven)",
-    "tr": "Jeofizikçi Dr. Halstead hiç derin yarıklarla kaplı bir kutup buzulunun üzerinde paletli bir radar kızağı sürdü mü?",
-    "ua": "Геофі́зик до́ктор Га́лстед коли́-не́будь вела́ гу́сеничні рада́рні са́ни по порі́заному трі́щинами поля́рному льодовику́?",
-    "uaPron": "heoFİzık DOKtor HALsted koLI NEbud veLA HUsenıçni raDARni SAnı po poRİzanomu TRİşçınamı poLYARnomu lyodovıKU",
+    "category": "Deneyim Sorusu - Günlük Hayat ve Taşınma (Present Perfect - ever / driven)",
+    "tr": "Ben amcam hiç dar bir köy yolunda büyük bir nakliye kamyonu sürdü mü?",
+    "ua": "Мій дя́дько Бен коли́-не́будь керува́в вели́кою вантажі́вкою вузько́ю сільсько́ю доро́гою?",
+    "uaPron": "miy DYADko ben koLI NEbud keruVAV veLIkoyu vantaJİVkoyu vuzKOyu silsKOyu doROhoyu",
     "correctIndex": 1,
     "options": [
       {
-        "en": "Did geophysicist Dr. Halstead ever driven a tracked radar sled across a crevassed polar glacier?",
-        "pron": "did ciiouFİzısist DOKtır HELsted Evır DRİvın ı trekt REYdaar sled ıKROOS ı krıVEST POUlır GLEYşır",
+        "en": "Did my uncle Ben ever driven a big moving truck along a narrow country road?",
+        "pron": "did may ANGkıl ben Evır DRİvın ı big MUUving trak ıLONG ı NErou KANtri roud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('driven') kullanılmaz; ayrıca zaman belirtilmeyen kariyer deneyimleri 'Has + özne + ever + V3' ile sorulur."
+        "whyNotTR": "'Did' yardımcı fiilinden sonra düzensiz fiilin 3. hali ('driven') kullanılmaz; ayrıca zaman belirtilmeyen hayat deneyimleri 'Has + özne + ever + V3' ile sorulur."
       },
       {
-        "en": "Has geophysicist Dr. Halstead ever driven a tracked radar sled across a crevassed polar glacier?",
-        "pron": "hez ciiouFİzısist DOKtır HELsted Evır DRİvın ı trekt REYdaar sled ıKROOS ı krıVEST POUlır GLEYşır",
+        "en": "Has my uncle Ben ever driven a big moving truck along a narrow country road?",
+        "pron": "hez may ANGkıl ben Evır DRİvın ı big MUUving trak ıLONG ı NErou KANtri roud",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Geophysicist Dr. Halstead drove a tracked radar sled in Greenland during her mission last February.",
-        "pron": "ciiouFİzısist DOKtır HELsted drouv ı trekt REYdaar sled in GRİİNlınd DUring hör Mİşın lest FEbyueri",
+        "en": "My uncle Ben drove a big moving truck to our new house last February.",
+        "pron": "may ANGkıl ben drouv ı big MUUving trak tu aur nyuu haus lest FEbyueri",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen şubatta Grönland'daki görevde gerçekleşmiş bitmiş bir sürüşü bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek geçen şubattaki taşınmada gerçekleşmiş bitmiş bir sürüşü bildiren Past Simple düz cümlesidir; genel deneyim sormaz."
       },
       {
-        "en": "Have geophysicist Dr. Halstead ever driven a tracked radar sled across a crevassed polar glacier?",
-        "pron": "hev ciiouFİzısist DOKtır HELsted Evır DRİvın ı trekt REYdaar sled ıKROOS ı krıVEST POUlır GLEYşır",
+        "en": "Have my uncle Ben ever driven a big moving truck along a narrow country road?",
+        "pron": "hev may ANGkıl ben Evır DRİvın ı big MUUving trak ıLONG ı NErou KANtri roud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Geophysicist Dr. Halstead' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My uncle Ben' tekil özne olduğu için 'Have' yerine 'Has' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Has geophysicist Dr. Halstead never driven a tracked radar sled across a crevassed polar glacier?",
-        "pron": "hez ciiouFİzısist DOKtır HELsted NEvır DRİvın ı trekt REYdaar sled ıKROOS ı krıVEST POUlır GLEYşır",
+        "en": "Has my uncle Ben never driven a big moving truck along a narrow country road?",
+        "pron": "hez may ANGkıl ben NEvır DRİvın ı big MUUving trak ıLONG ı NErou KANtri roud",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Soru cümlelerinde 'hiç' anlamı vermek için 'never' değil 'ever' zarfı kullanılır."
       }
     ],
-    "expTR": "Tekil öznelerle kariyer boyu edinilen olağanüstü deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (drive - drove - driven)' kalıbı kullanılır.",
-    "expEN": "Use 'Has + singular subject + ever + V3 (drive - drove - driven)' to ask about career experiences without a specific past time.",
-    "expUA": "Щоб запитати про кар'єрний досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (drive - drove - driven)'."
+    "expTR": "Tekil öznelerle hayat boyu edinilen deneyimleri sorarken belirli bir geçmiş zaman verilmez ve 'Has + özne + ever + V3 (drive - drove - driven)' kalıbı kullanılır.",
+    "expEN": "Use 'Has + singular subject + ever + V3 (drive - drove - driven)' to ask about life experiences without a specific past time.",
+    "expUA": "Щоб запитати про життєвий досвід з підметом в однині без точного часу, використовується 'Has + підмет + ever + V3 (drive - drove - driven)'."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Denizcilik ve Yönetim (Present Perfect - upheld)",
-    "tr": "Ulusal kıyı kurulu az önce hidrotermal bacaların yakınında derin deniz madenciliğini yasaklayan koruma kararını onayladı.",
-    "ua": "Націона́льна берегова́ ра́да що́йно підтри́мала заборо́ну на глибоково́дний видо́буток бі́ля гідротерма́льних джере́л.",
-    "uaPron": "natsioNALna berehoVA RAda ŞÇOYno pidTRImala zaboROnu na hlıbokoVODnıy vıDObutok Bİlya hidroterMALnıh djeREL",
+    "category": "Düzensiz Fiil V3 - Mahalle ve Okul (Present Perfect - upheld)",
+    "tr": "Mahalle komitesi az önce okul kapısının yanına park etmeyi yasaklayan kararı onayladı.",
+    "ua": "Місце́вий коміте́т що́йно підтри́мав заборо́ну на паркува́ння бі́ля шкільни́х ворі́т.",
+    "uaPron": "misTSEvıy komiTET ŞÇOYno pidTRImav zaboROnu na parkuVANnya Bİlya şkilNIH voRİT",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The national coastal board has just upholded the ban on deep-sea mining near hydrothermal vents.",
-        "pron": "dı NEşınıl KOUS-tıl boord hez cast apHOULdıd dı ben on diip-sii MAYning niır haydrouΘÖRmıl vents",
+        "en": "The neighborhood committee has just upholded the ban on parking near the school gate.",
+        "pron": "dı NEYbırhud kıMİti hez cast apHOULdıd dı ben on PAARking niır dı skuul geyt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "V3 çekim hatası: 'uphold' düzensiz bir fiildir; 3. hali '-ed' alarak 'upholded' değil 'upheld' olur."
+        "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('upholded') değil 3. hali ('upheld') kullanılmalıdır."
       },
       {
-        "en": "The national coastal board upheld the ban on deep-sea mining near hydrothermal vents last Tuesday.",
-        "pron": "dı NEşınıl KOUS-tıl boord apHELD dı ben on diip-sii MAYning niır haydrouΘÖRmıl vents lest TUUZdey",
+        "en": "The neighborhood committee upheld the ban on parking near the school gate last Tuesday.",
+        "pron": "dı NEYbırhud kıMİti apHELD dı ben on PAARking niır dı skuul geyt lest TUUZdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek yasağın geçen salı onaylandığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The national coastal board has just upheld the ban on deep-sea mining yesterday morning.",
-        "pron": "dı NEşınıl KOUS-tıl boord hez cast apHELD dı ben on diip-sii MAYning YEStırdey MOORning",
+        "en": "The neighborhood committee has just upheld the ban on parking yesterday morning.",
+        "pron": "dı NEYbırhud kıMİti hez cast apHELD dı ben on PAARking YEStırdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has upheld' ile kullanılamaz."
       },
       {
-        "en": "The national coastal board has just upheld the ban on deep-sea mining near hydrothermal vents.",
-        "pron": "dı NEşınıl KOUS-tıl boord hez cast apHELD dı ben on diip-sii MAYning niır haydrouΘÖRmıl vents",
+        "en": "The neighborhood committee has just upheld the ban on parking near the school gate.",
+        "pron": "dı NEYbırhud kıMİti hez cast apHELD dı ben on PAARking niır dı skuul geyt",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The national coastal board have just upheld the ban on deep-sea mining near hydrothermal vents.",
-        "pron": "dı NEşınıl KOUS-tıl boord hev cast apHELD dı ben on diip-sii MAYning niır haydrouΘÖRmıl vents",
+        "en": "The neighborhood committee have just upheld the ban on parking near the school gate.",
+        "pron": "dı NEYbırhud kıMİti hev cast apHELD dı ben on PAARking niır dı skuul geyt",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The national coastal board' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The neighborhood committee' tekil bir kurul adı olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (uphold - upheld - upheld)' kullanılır.",
@@ -51746,149 +51844,149 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Çoktan Tamamlanan Eylem - Deniz Enerjisi ve Altyapı (Present Perfect - already)",
-    "tr": "Açık deniz mühendisleri kış fırtınaları başlamadan önce yüzer rüzgar platformunun denizaltı demirleme zincirlerini çoktan güçlendirdi.",
-    "ua": "Морські́ інжене́ри вже зміцни́ли підво́дні якірні́ ланцюги́ плаву́чої вітрово́ї платфо́рми пе́ред зимо́вими што́рмами.",
-    "uaPron": "morSKİ injeNErı vje zmitsNIlı pidVODni yakirNİ lantsyuHI plaVUçoyi vitroVOyi platFORmı PEred zıMOvımı ŞTORmamı",
+    "category": "Çoktan Tamamlanan Eylem - Ev ve Bahçe (Present Perfect - already)",
+    "tr": "Ustalar kış fırtınaları başlamadan önce bahçemizin arkasındaki ahşap çiti çoktan güçlendirdi.",
+    "ua": "Майстри́ вже зміцни́ли дерев'я́ний парка́н за на́шим са́дом пе́ред зимо́вими што́рмами.",
+    "uaPron": "maysTRI vje zmitsNIlı derevYAnıy parKAN za NAşım SAdom PEred zıMOvımı ŞTORmamı",
     "correctIndex": 4,
     "options": [
       {
-        "en": "Offshore engineers already reinforce the subsea anchor chains of the floating wind platform.",
-        "pron": "oofŞOOR encıNİİRZ oolREdi riiinFOORS dı SABsii ENGkır çeynz ov dı FLOUting vind PLETfoorm",
+        "en": "The builders already reinforce the wooden fence behind our garden.",
+        "pron": "dı BİLdırs oolREdi riiinFOORS dı VUdın fens biHAYND aur GAARdın",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('reinforce') değil Present Perfect ('have already reinforced') kullanılmalıdır."
       },
       {
-        "en": "Offshore engineers reinforced the subsea anchor chains of the platform last October.",
-        "pron": "oofŞOOR encıNİİRZ riiinFOORST dı SABsii ENGkır çeynz ov dı PLETfoorm lest akTOUbır",
+        "en": "The builders reinforced the wooden fence behind our garden last October.",
+        "pron": "dı BİLdırs riiinFOORST dı VUdın fens biHAYND aur GAARdın lest akTOUbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zincirlerin geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek çitin geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "Offshore engineers have reinforced the subsea anchor chains of the floating wind platform yet.",
-        "pron": "oofŞOOR encıNİİRZ hev riiinFOORST dı SABsii ENGkır çeynz ov dı FLOUting vind PLETfoorm yet",
+        "en": "The builders have reinforced the wooden fence behind our garden yet.",
+        "pron": "dı BİLdırs hev riiinFOORST dı VUdın fens biHAYND aur GAARdın yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "Offshore engineers has already reinforced the subsea anchor chains of the floating wind platform.",
-        "pron": "oofŞOOR encıNİİRZ hez oolREdi riiinFOORST dı SABsii ENGkır çeynz ov dı FLOUting vind PLETfoorm",
+        "en": "The builders has already reinforced the wooden fence behind our garden.",
+        "pron": "dı BİLdırs hez oolREdi riiinFOORST dı VUdın fens biHAYND aur GAARdın",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Offshore engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'The builders' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Offshore engineers have already reinforced the subsea anchor chains of the floating wind platform.",
-        "pron": "oofŞOOR encıNİİRZ hev oolREdi riiinFOORST dı SABsii ENGkır çeynz ov dı FLOUting vind PLETfoorm",
+        "en": "The builders have already reinforced the wooden fence behind our garden.",
+        "pron": "dı BİLdırs hev oolREdi riiinFOORST dı VUdın fens biHAYND aur GAARdın",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Olumlu cümlelerde önleyici bir altyapı çalışmasının beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
+    "expTR": "Olumlu cümlelerde önleyici bir çalışmanın beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
     "expEN": "In positive sentences with plural subjects, use 'have already + V3 (reinforced)' to show preparatory work is already finished.",
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (reinforced)'."
   },
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Denizcilik Tarihi ve Arşivcilik (Present Perfect - yet)",
-    "tr": "Denizcilik mirası arşivi henüz on dokuzuncu yüzyıldan kalma el çizimi kutup keşif haritalarını dijitalleştirmedi.",
-    "ua": "Архі́в морсько́ї спа́дщини ще не оцифрува́в рукопи́сні ка́рти поля́рних експеди́цій дев'ятна́дцятого столі́ття.",
-    "uaPron": "arHİV morSKOyi SPADşçını şçe ne otsıfruVAV rukoPİSni KARtı poLYARnıh ekspeDItsiy devyatNADtsyatoho stoLİTtya",
+    "category": "Henüz Tamamlanmamış Eylem - Aile ve Hatıralar (Present Perfect - yet)",
+    "tr": "Teyzem henüz büyükanne ve büyükbabamın eski düğün fotoğraflarını taramadı.",
+    "ua": "Моя́ ті́тка ще не відсканува́ла старі́ весі́льні фотогра́фії бабу́сі й дідуся́.",
+    "uaPron": "moYA TİTka şçe ne vidskanuVAla staRİ veSİLni fotoHRAfiyi baBUsi y diduSYA",
     "correctIndex": 1,
     "options": [
       {
-        "en": "The maritime heritage archive didn't digitized the nineteenth-century hand-drawn polar charts yet.",
-        "pron": "dı MErıtaym HErıtıc AARkayv Dİdınt Dİcıtayzd dı naynTİİNΘ-SENçəri hend-droon POUlır çaarts yet",
+        "en": "My aunt didn't scanned our grandparents' old wedding photos yet.",
+        "pron": "may ant Dİdınt skend aur GRENDperınts ould VEding FOUtouz yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "The maritime heritage archive hasn't digitized the nineteenth-century hand-drawn polar charts yet.",
-        "pron": "dı MErıtaym HErıtıc AARkayv HEzınt Dİcıtayzd dı naynTİİNΘ-SENçəri hend-droon POUlır çaarts yet",
+        "en": "My aunt hasn't scanned our grandparents' old wedding photos yet.",
+        "pron": "may ant HEzınt skend aur GRENDperınts ould VEding FOUtouz yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The maritime heritage archive digitized the hand-drawn polar charts last Friday.",
-        "pron": "dı MErıtaym HErıtıc AARkayv Dİcıtayzd dı hend-droon POUlır çaarts lest FRAYdey",
+        "en": "My aunt scanned our grandparents' old wedding photos last Friday.",
+        "pron": "may ant skend aur GRENDperınts ould VEding FOUtouz lest FRAYdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek haritaların geçen cuma dijitalleştirildiğini bildiren olumlu bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek fotoğrafların geçen cuma tarandığını bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "The maritime heritage archive hasn't already digitized the hand-drawn polar charts yet.",
-        "pron": "dı MErıtaym HErıtıc AARkayv HEzınt oolREdi Dİcıtayzd dı hend-droon POUlır çaarts yet",
+        "en": "My aunt hasn't already scanned our grandparents' old wedding photos yet.",
+        "pron": "may ant HEzınt oolREdi skend aur GRENDperınts ould VEding FOUtouz yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "The maritime heritage archive haven't digitized the nineteenth-century hand-drawn polar charts yet.",
-        "pron": "dı MErıtaym HErıtıc AARkayv HEvınt Dİcıtayzd dı naynTİİNΘ-SENçəri hend-droon POUlır çaarts yet",
+        "en": "My aunt haven't scanned our grandparents' old wedding photos yet.",
+        "pron": "may ant HEvınt skend aur GRENDperınts ould VEding FOUtouz yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The maritime heritage archive' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'My aunt' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       }
     ],
-    "expTR": "Beklenen bir arşiv koruma işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (digitized) + yet' kalıbı kullanılır.",
-    "expEN": "Use 'hasn't + V3 (digitized) + yet' with singular subjects to state that an expected archiving task is not finished yet.",
-    "expUA": "Щоб повідомити, що очікувану архівну роботу ще не завершено, в однині вживається 'hasn't + V3 (digitized) + yet'."
+    "expTR": "Beklenen bir işlemin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (scanned) + yet' kalıbı kullanılır.",
+    "expEN": "Use 'hasn't + V3 (scanned) + yet' with singular subjects to state that an expected task is not finished yet.",
+    "expUA": "Щоб повідомити, що очікувану справу ще не завершено, в однині вживається 'hasn't + V3 (scanned) + yet'."
   },
   {
     "level": "B1",
     "sentenceType": "DURATION",
-    "category": "Süreç Bildirme - Ekoloji ve Koruma (Present Perfect - for)",
-    "tr": "Kuzey koruma vakfı neredeyse otuz yedi yıldır tundra boyunca kar baykuşu yuvalama alanlarını izliyor.",
-    "ua": "Півні́чний природоохоро́нний фонд відсте́жує мі́сця гніздува́ння бі́лих сов у ту́ндрі ма́йже три́дцять сім ро́ків.",
-    "uaPron": "pivNİÇnıy prırodoohoRONnıy fond vidSTEjuye MİS-tsya hnizduVANnya Bİlıh sov u TUNdri MAYje TRIDtsyat sim ROkiv",
+    "category": "Süreç Bildirme - Doğa ve Toplum (Present Perfect - for)",
+    "tr": "Yerel okul kulübümüz neredeyse otuz yedi yıldır parktaki ördek göletine bakıyor.",
+    "ua": "Наш місце́вий шкільни́й клуб догляда́є за качи́ним ставко́м у па́рку ма́йже три́дцять сім ро́ків.",
+    "uaPron": "naş misTSEvıy şkilNIY klub dohlyaDAye za kaÇInım stavKOM u PARku MAYje TRIDtsyat sim ROkiv",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The northern conservation trust monitors snowy owl nesting territories across the tundra for nearly thirty-seven years.",
-        "pron": "dı NOORdırn kansırVEYşın trast MAnıtırz SNOUi aul NESting TErıtooriz ıKROOS dı TANDrı for NİİRli ΘÖRti-sevın yiırz",
+        "en": "Our local school club cares for the duck pond in the park for nearly thirty-seven years.",
+        "pron": "aur LOUkıl skuul klab keırz for dı dak pand in dı paark for NİİRli ΘÖRti-sevın yiırz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
-        "whyNotTR": "Süreçte Geniş Zaman hatası: 'for nearly thirty-seven years' (neredeyse otuz yedi yıldır) geçmişten bugüne süren bir bilimsel izlemeyi anlatır; Geniş Zaman ('monitors') kullanılmaz."
+        "whyNotTR": "Süreçte Geniş Zaman hatası: 'for nearly thirty-seven years' (neredeyse otuz yedi yıldır) geçmişten bugüne süren bir işi anlatır; Geniş Zaman ('cares') kullanılmaz."
       },
       {
-        "en": "The northern conservation trust has monitored snowy owl territories here since nearly thirty-seven years.",
-        "pron": "dı NOORdırn kansırVEYşın trast hez MAnıtırd SNOUi aul TErıtooriz hiır sins NİİRli ΘÖRti-sevın yiırz",
+        "en": "Our local school club has cared for the duck pond here since nearly thirty-seven years.",
+        "pron": "aur LOUkıl skuul klab hez keırd for dı dak pand hiır sins NİİRli ΘÖRti-sevın yiırz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'nearly thirty-seven years' başlangıç noktası değil toplam süredir; 'since' yerine 'for' kullanılmalıdır."
       },
       {
-        "en": "The northern conservation trust launched its Arctic snowy owl survey nearly thirty-seven years ago.",
-        "pron": "dı NOORdırn kansırVEYşın trast loonçt its AARKtik SNOUi aul SÖRvey NİİRli ΘÖRti-sevın yiırz ıGOU",
+        "en": "Our local school club started cleaning the park's duck pond nearly thirty-seven years ago.",
+        "pron": "aur LOUkıl skuul klab STARtıd KLİİning dı paarks dak pand NİİRli ΘÖRti-sevın yiırz ıGOU",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek araştırmanın neredeyse otuz yedi yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek temizliğin neredeyse otuz yedi yıl önce başlatıldığını bildiren bitmiş bir Past Simple cümlesidir."
       },
       {
-        "en": "The northern conservation trust has monitored snowy owl nesting territories across the tundra for nearly thirty-seven years.",
-        "pron": "dı NOORdırn kansırVEYşın trast hez MAnıtırd SNOUi aul NESting TErıtooriz ıKROOS dı TANDrı for NİİRli ΘÖRti-sevın yiırz",
+        "en": "Our local school club has cared for the duck pond in the park for nearly thirty-seven years.",
+        "pron": "aur LOUkıl skuul klab hez keırd for dı dak pand in dı paark for NİİRli ΘÖRti-sevın yiırz",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The northern conservation trust have monitored snowy owl nesting territories across the tundra for nearly thirty-seven years.",
-        "pron": "dı NOORdırn kansırVEYşın trast hev MAnıtırd SNOUi aul NESting TErıtooriz ıKROOS dı TANDrı for NİİRli ΘÖRti-sevın yiırz",
+        "en": "Our local school club have cared for the duck pond in the park for nearly thirty-seven years.",
+        "pron": "aur LOUkıl skuul klab hev keırd for dı dak pand in dı paark for NİİRli ΘÖRti-sevın yiırz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The northern conservation trust' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our local school club' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte başlayıp günümüzde devam eden uzun soluklu koruma gözlemlerinin toplam süresini ('for nearly thirty-seven years') belirtirken 'has + V3 (monitored)' kullanılır.",
-    "expEN": "Use 'has + V3 (monitored)' with 'for nearly thirty-seven years' to describe long-term ecological tracking continuing into the present.",
-    "expUA": "Для опису тривалого екологічного моніторингу, що триває дотепер ('for nearly thirty-seven years'), вживається 'has + V3 (monitored)'."
+    "expTR": "Geçmişte başlayıp günümüzde devam eden uzun süreli bir çalışmanın toplam süresini ('for nearly thirty-seven years') belirtirken 'has + V3 (cared)' kullanılır.",
+    "expEN": "Use 'has + V3 (cared)' with 'for nearly thirty-seven years' to describe long-term care continuing into the present.",
+    "expUA": "Для опису тривалого догляду, що триває дотепер ('for nearly thirty-seven years'), вживається 'has + V3 (cared)'."
   },
   {
     "level": "B1",
@@ -52040,51 +52138,51 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1991)",
-    "tr": "Deniz arkeologları eski liman çamurunun altında iyi korunmuş bir Roma bronz usturlap göstergesini 1991 yılında ortaya çıkardı.",
-    "ua": "Морські́ архео́логи ви́явили до́бре збере́жений ри́мський бро́нзовий пока́жчик астроля́бії під по́ртовим му́лом у 1991 ро́ці.",
-    "uaPron": "morSKİ arheOlohı VIyavılı DOBre zbeREjenıy RIMskıy BRONzovıy poKAJçık astroLYAbiyi pid PORtovım MUlom u 1991 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Çocukluk ve Günlük Hayat (Past Simple - in 1991)",
+    "tr": "Kuzenlerim 1991 yılında büyük meşe ağacının altında eski bir metal anahtar ortaya çıkardı.",
+    "ua": "Мої́ двою́рідні брати́ й се́стри ви́явили ста́рий метале́вий ключ під вели́ким ду́бом у 1991 ро́ці.",
+    "uaPron": "moYİ dvoYUridni braTI y SEStrı VIyavılı staRIY metaLEvıy klyuç pid veLIkım DUbom u 1991 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Marine archaeologists have uncovered a well-preserved Roman bronze astrolabe pointer beneath the harbor silt in 1991.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD ROUmın branz EStrıleyb POYNtır biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-VAN",
+        "en": "My cousins have uncovered an old metal key beneath the big oak tree in 1991.",
+        "pron": "may KAzınz hev anKAvırd en ould MEtıl kii biNİİθ dı big ouk trii in NAYNtİİN nayn-ti-VAN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 1991' (1991 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Marine archaeologists have uncovered several Roman bronze navigation pointers in ancient harbors.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd SEvrıl ROUmın branz nevıGEYşın POYNtırz in EYNşınt HAARbırz",
+        "en": "My cousins have uncovered several old keys and coins under that tree.",
+        "pron": "may KAzınz hev anKAvırd SEvrıl ould kiiz end koynz ANdır det trii",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden antik limanlarda bulunan göstergeleri genel bir başarı olarak sunan Present Perfect cümlesidir; '1991 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden o ağacın altında bulunan eşyaları genel olarak anlatan Present Perfect cümlesidir; '1991 yılında' bilgisini vermez."
       },
       {
-        "en": "Marine archaeologists did uncovered a well-preserved Roman bronze astrolabe pointer beneath the silt in 1991.",
-        "pron": "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD ROUmın branz EStrıleyb POYNtır biNİİθ dı silt in NAYNtİİN nayn-ti-VAN",
+        "en": "My cousins did uncovered an old metal key beneath the big oak tree in 1991.",
+        "pron": "may KAzınz did anKAvırd en ould MEtıl kii biNİİθ dı big ouk trii in NAYNtİİN nayn-ti-VAN",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Marine archaeologists uncovered a well-preserved Roman bronze astrolabe pointer beneath the harbor silt in 1991.",
-        "pron": "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD ROUmın branz EStrıleyb POYNtır biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-VAN",
+        "en": "My cousins uncovered an old metal key beneath the big oak tree in 1991.",
+        "pron": "may KAzınz anKAvırd en ould MEtıl kii biNİİθ dı big ouk trii in NAYNtİİN nayn-ti-VAN",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Marine archaeologists uncover a well-preserved Roman bronze astrolabe pointer beneath the harbor silt in 1991.",
-        "pron": "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD ROUmın branz EStrıleyb POYNtır biNİİθ dı HAARbır silt in NAYNtİİN nayn-ti-VAN",
+        "en": "My cousins uncover an old metal key beneath the big oak tree in 1991.",
+        "pron": "may KAzınz anKAvır en ould MEtıl kii biNİİθ dı big ouk trii in NAYNtİİN nayn-ti-VAN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 1991' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 1991') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 1991') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1991'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 1991') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 1991') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 1991'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
@@ -52187,46 +52285,46 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Altyapı ve Mühendislik (Present Perfect - overcome)",
-    "tr": "Bölgesel şebeke konsorsiyumu az önce kuzey iletim hattı boyunca ciddi donmuş toprak dengesizliği sorunlarının üstesinden geldi.",
-    "ua": "Регіона́льний мереже́вий консо́рціум що́йно подола́в серйо́зну нестабі́льність ві́чної мерзлоти́ вздовж півні́чної лі́нії переда́ч.",
-    "uaPron": "rehioNALnıy mereJEvıy konSORtsium ŞÇOYno podoLAV serYOZnu nestaBİLlist VİÇnoyi merzloTI vzdovj pivNİÇnoyi Lİniyi pereDAÇ",
+    "category": "Düzensiz Fiil V3 - İş ve Günlük Hayat (Present Perfect - overcome)",
+    "tr": "Mahallemizdeki küçük fırın az önce yerel unla ilgili ciddi tedarik sorunlarının üstesinden geldi.",
+    "ua": "Неве́личка пека́рня в на́шому райо́ні що́йно подола́ла серйо́зні пробле́ми з постача́нням місце́вого бо́рошна.",
+    "uaPron": "neveLIÇka peKARnya v NAşomu raYOni ŞÇOYno podoLAla serYOZni probLEmı z postaÇANnyam misTSEvoho BOroşna",
     "correctIndex": 3,
     "options": [
       {
-        "en": "The regional grid consortium has just overcame severe permafrost instability along the northern transmission line.",
-        "pron": "dı Rİİcınıl grid kınSOORşiım hez cast ouvırKEYM sıVİİR PÖRmıfrost instıBİLİti ıLONG dı NOORdırn trenzMİşın layn",
+        "en": "Our neighborhood bakery has just overcame serious supply problems with local flour.",
+        "pron": "aur NEYbırhud BEYkıri hez cast ouvırKEYM Sİİriıs sıPLAY PRABlımz vid LOUkıl FLAUır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'has' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('overcame') değil 3. hali ('overcome') kullanılmalıdır ('overcome - overcame - overcome')."
       },
       {
-        "en": "The regional grid consortium overcame severe permafrost instability last Tuesday.",
-        "pron": "dı Rİİcınıl grid kınSOORşiım ouvırKEYM sıVİİR PÖRmıfrost instıBİLİti lest TUUZdey",
+        "en": "Our neighborhood bakery overcame serious supply problems last Tuesday.",
+        "pron": "aur NEYbırhud BEYkıri ouvırKEYM Sİİriıs sıPLAY PRABlımz lest TUUZdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek sorunun geçen salı aşıldığını bildiren Past Simple cümlesidir; 'az önce' anlamını vermez."
       },
       {
-        "en": "The regional grid consortium has just overcome permafrost instability yesterday morning.",
-        "pron": "dı Rİİcınıl grid kınSOORşiım hez cast ouvırKAM PÖRmıfrost instıBİLİti YEStırdey MOORning",
+        "en": "Our neighborhood bakery has just overcome supply problems yesterday morning.",
+        "pron": "aur NEYbırhud BEYkıri hez cast ouvırKAM sıPLAY PRABlımz YEStırdey MOORning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'yesterday morning' (dün sabah) kesin geçmiş zaman zarfı olduğu için 'has overcome' ile kullanılamaz."
       },
       {
-        "en": "The regional grid consortium has just overcome severe permafrost instability along the northern transmission line.",
-        "pron": "dı Rİİcınıl grid kınSOORşiım hez cast ouvırKAM sıVİİR PÖRmıfrost instıBİLİti ıLONG dı NOORdırn trenzMİşın layn",
+        "en": "Our neighborhood bakery has just overcome serious supply problems with local flour.",
+        "pron": "aur NEYbırhud BEYkıri hez cast ouvırKAM Sİİriıs sıPLAY PRABlımz vid LOUkıl FLAUır",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "The regional grid consortium have just overcome severe permafrost instability along the northern transmission line.",
-        "pron": "dı Rİİcınıl grid kınSOORşiım hev cast ouvırKAM sıVİİR PÖRmıfrost instıBİLİti ıLONG dı NOORdırn trenzMİşın layn",
+        "en": "Our neighborhood bakery have just overcome serious supply problems with local flour.",
+        "pron": "aur NEYbırhud BEYkıri hev cast ouvırKAM Sİİriıs sıPLAY PRABlımz vid LOUkıl FLAUır",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The regional grid consortium' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Our neighborhood bakery' tekil özne olduğu için 'have' yerine 'has' yardımcı fiili kullanılmalıdır."
       }
     ],
     "expTR": "B1 düzeyinde düzensiz fiillerle Present Perfect kurulurken 'has + just + V3 (overcome - overcame - overcome)' kullanılır.",
@@ -52334,100 +52432,100 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Çoktan Tamamlanan Eylem - Enerji ve Altyapı (Present Perfect - already)",
-    "tr": "Kıyı mühendisleri kış fırtınaları başlamadan önce açık deniz gelgit türbini istasyonunun su altı kablo bağlantılarını çoktan güçlendirdi.",
-    "ua": "Берегові́ інжене́ри вже зміцни́ли підво́дні ка́бельні з'є́днання припли́вної електроста́нції пе́ред зимо́вими што́рмами.",
-    "uaPron": "berehoVİ injeNErı vje zmitsNIlı pidVODni KAbelni ZYEDnannya prıpLIVnoyi elektroSTANtsiyi PEred zıMOvımı ŞTORmamı",
+    "category": "Çoktan Tamamlanan Eylem - Ev ve Bahçe (Present Perfect - already)",
+    "tr": "Babam ve amcam kış fırtınaları başlamadan önce bahçe kulübemizin ahşap çatısını çoktan güçlendirdi.",
+    "ua": "Мій та́то й дя́дько вже зміцни́ли дерев'я́ний дах на́шого садо́вого сара́ю пе́ред зимо́вими што́рмами.",
+    "uaPron": "miy TAto y DYADko vje zmitsNIlı derevYAnıy dah NAşoho saDOvoho saRAyu PEred zıMOvımı ŞTORmamı",
     "correctIndex": 0,
     "options": [
       {
-        "en": "Coastal engineers have already reinforced the subsea cable joints of the tidal turbine station.",
-        "pron": "KOUS-tıl encıNİİRZ hev oolREdi riiinFOORST dı SABsii KEYbıl coynts ov dı TAYdıl TÖRbayn STEYşın",
+        "en": "My dad and uncle have already reinforced the wooden roof of our garden shed.",
+        "pron": "may ded end ANGkıl hev oolREdi riiinFOORST dı VUdın ruuf ov aur GAARdın şed",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Coastal engineers already reinforce the subsea cable joints of the tidal turbine station.",
-        "pron": "KOUS-tıl encıNİİRZ oolREdi riiinFOORS dı SABsii KEYbıl coynts ov dı TAYdıl TÖRbayn STEYşın",
+        "en": "My dad and uncle already reinforce the wooden roof of our garden shed.",
+        "pron": "may ded end ANGkıl oolREdi riiinFOORS dı VUdın ruuf ov aur GAARdın şed",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Tamamlanmış bir güçlendirme sonucunu anlatmak için Geniş Zaman ('reinforce') değil Present Perfect ('have already reinforced') kullanılmalıdır."
       },
       {
-        "en": "Coastal engineers reinforced the subsea cable joints at the station last October.",
-        "pron": "KOUS-tıl encıNİİRZ riiinFOORST dı SABsii KEYbıl coynts et dı STEYşın lest akTOUbır",
+        "en": "My dad and uncle reinforced the wooden roof of our shed last October.",
+        "pron": "may ded end ANGkıl riiinFOORST dı VUdın ruuf ov aur şed lest akTOUbır",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek bağlantıların geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek çatının geçen ekimde güçlendirildiğini bildiren Past Simple cümlesidir; 'çoktan' anlamını vermez."
       },
       {
-        "en": "Coastal engineers have reinforced the subsea cable joints of the tidal turbine station yet.",
-        "pron": "KOUS-tıl encıNİİRZ hev riiinFOORST dı SABsii KEYbıl coynts ov dı TAYdıl TÖRbayn STEYşın yet",
+        "en": "My dad and uncle have reinforced the wooden roof of our garden shed yet.",
+        "pron": "may ded end ANGkıl hev riiinFOORST dı VUdın ruuf ov aur GAARdın şed yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already tür hatası: 'yet' olumlu düz cümlelerde kullanılmaz; olumlu cümlede 'already' kullanılır."
       },
       {
-        "en": "Coastal engineers has already reinforced the subsea cable joints of the tidal turbine station.",
-        "pron": "KOUS-tıl encıNİİRZ hez oolREdi riiinFOORST dı SABsii KEYbıl coynts ov dı TAYdıl TÖRbayn STEYşın",
+        "en": "My dad and uncle has already reinforced the wooden roof of our garden shed.",
+        "pron": "may ded end ANGkıl hez oolREdi riiinFOORST dı VUdın ruuf ov aur GAARdın şed",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Coastal engineers' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'My dad and uncle' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Olumlu cümlelerde önleyici bir altyapı çalışmasının beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
+    "expTR": "Olumlu cümlelerde önleyici bir çalışmanın beklenenden önce tamamlandığını göstermek için çoğul öznelerle 'have already + V3 (reinforced)' kullanılır.",
     "expEN": "In positive sentences with plural subjects, use 'have already + V3 (reinforced)' to show preparatory work is already finished.",
     "expUA": "У стверджувальних реченнях з підметом у множині для завершеної підготовчої дії вживається 'have already + V3 (reinforced)'."
   },
   {
     "level": "B1",
     "sentenceType": "EXPERIENCE",
-    "category": "Henüz Tamamlanmamış Eylem - Arkeoloji ve Bilim (Present Perfect - yet)",
-    "tr": "Denizcilik mirası enstitüsü henüz antik batık gemiden kurtarılan oymalı fildişi usturlap kutusunun konservasyonunu bitirmedi.",
-    "ua": "Інститу́т морсько́ї спа́дщини ще не заверши́в консерва́цію різьбле́ної скри́ньки зі слоно́вої кі́стки із зато́нулого су́дна.",
-    "uaPron": "instıTUT morSKOyi SPADşçını şçe ne zaverŞIV konserVAtsiyu rizBLEnoyi SKRINkı zi sloNOvoyi KİSTkı iz zaTOnuloho SUDna",
+    "category": "Henüz Tamamlanmamış Eylem - Ev ve Aile (Present Perfect - yet)",
+    "tr": "Mahalledeki çerçeveci henüz büyükannemin eski ahşap resim çerçevesini onarmayı bitirmedi.",
+    "ua": "Місце́ва майсте́рня ще не закінчи́ла ремонтувати стару́ дерев'я́ну ра́мку для фо́то моє́ї бабу́сі.",
+    "uaPron": "misTSEva maySTERnya şçe ne zakinÇIla remontuVAtı staRU derevYAnu RAMku dlya FOto moYEyi baBUsi",
     "correctIndex": 4,
     "options": [
       {
-        "en": "The maritime heritage institute didn't finished conserving the carved ivory astrolabe case yet.",
-        "pron": "dı MErıtaym HErıtıc İNstıtuut Dİdınt Fİnişt kınSÖRving dı kaarvd AYvəri EStrıleyb keys yet",
+        "en": "The local frame shop didn't finished fixing my grandmother's old wooden picture frame yet.",
+        "pron": "dı LOUkıl freym şap Dİdınt Fİnişt FİKsing may GRENDmadırz ould VUdın PİKçır freym yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'didn't' sonrası fiil '-ed' almaz; ayrıca 'yet' ile şimdiki zamanla bağlantılı olumsuzluklarda 'hasn't + V3' kullanılır."
       },
       {
-        "en": "The maritime heritage institute finished conserving the carved ivory astrolabe case last Friday.",
-        "pron": "dı MErıtaym HErıtıc İNstıtuut Fİnişt kınSÖRving dı kaarvd AYvəri EStrıleyb keys lest FRAYdey",
+        "en": "The local frame shop finished fixing the old wooden picture frame last Friday.",
+        "pron": "dı LOUkıl freym şap Fİnişt FİKsing di ould VUdın PİKçır freym lest FRAYdey",
         "tag": "Past Simple",
         "tagClass": "kt-past",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek konservasyonun geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek onarımın geçen cuma tamamlandığını bildiren olumlu bir Past Simple cümlesidir."
       },
       {
-        "en": "The maritime heritage institute hasn't already finished conserving the ivory astrolabe case yet.",
-        "pron": "dı MErıtaym HErıtıc İNstıtuut HEzınt oolREdi Fİnişt kınSÖRving di AYvəri EStrıleyb keys yet",
+        "en": "The local frame shop hasn't already finished fixing the old picture frame yet.",
+        "pron": "dı LOUkıl freym şap HEzınt oolREdi Fİnişt FİKsing di ould PİKçır freym yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Yet / Already konum ve tür hatası: 'already' ve 'yet' aynı olumsuz cümlede birlikte kullanılmaz; yalnızca cümle sonunda 'yet' kullanılır."
       },
       {
-        "en": "The maritime heritage institute haven't finished conserving the carved ivory astrolabe case yet.",
-        "pron": "dı MErıtaym HErıtıc İNstıtuut HEvınt Fİnişt kınSÖRving dı kaarvd AYvəri EStrıleyb keys yet",
+        "en": "The local frame shop haven't finished fixing my grandmother's old wooden picture frame yet.",
+        "pron": "dı LOUkıl freym şap HEvınt Fİnişt FİKsing may GRENDmadırz ould VUdın PİKçır freym yet",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'The maritime heritage institute' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
+        "whyNotTR": "'The local frame shop' tekil özne olduğu için 'haven't' yerine 'hasn't' kullanılmalıdır."
       },
       {
-        "en": "The maritime heritage institute hasn't finished conserving the carved ivory astrolabe case yet.",
-        "pron": "dı MErıtaym HErıtıc İNstıtuut HEzınt Fİnişt kınSÖRving dı kaarvd AYvəri EStrıleyb keys yet",
+        "en": "The local frame shop hasn't finished fixing my grandmother's old wooden picture frame yet.",
+        "pron": "dı LOUkıl freym şap HEzınt Fİnişt FİKsing may GRENDmadırz ould VUdın PİKçır freym yet",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       }
     ],
-    "expTR": "Beklenen bir konservasyon işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (finished) + yet' kalıbı kullanılır.",
-    "expEN": "Use 'hasn't + V3 (finished) + yet' with singular subjects to state that an expected conservation task is not finished yet.",
-    "expUA": "Щоб повідомити, що очікувану реставраційну роботу ще не завершено, в однині вживається 'hasn't + V3 (finished) + yet'."
+    "expTR": "Beklenen bir onarım işleminin henüz tamamlanmadığını ifade etmek için tekil öznelerle 'hasn't + V3 (finished) + yet' kalıbı kullanılır.",
+    "expEN": "Use 'hasn't + V3 (finished) + yet' with singular subjects to state that an expected repair task is not finished yet.",
+    "expUA": "Щоб повідомити, що очікуваний ремонт ще не завершено, в однині вживається 'hasn't + V3 (finished) + yet'."
   },
   {
     "level": "B1",
@@ -52628,100 +52726,100 @@ const PPPS_QUESTION_BANK = [
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Belirli Geçmiş Zaman vs Deneyim - Deniz Arkeolojisi (Past Simple - in 1990)",
-    "tr": "Deniz arkeologları eski liman surunun dibindeki kumun altında iyi korunmuş bir Roma bronz pusula halkasını 1990 yılında ortaya çıkardı.",
-    "ua": "Морські́ архео́логи ви́явили до́бре збере́жене ри́мське бро́нзове кільце́ ко́мпаса під піско́м бі́ля по́ртового му́ру у 1990 ро́ці.",
-    "uaPron": "morSKİ arheOlohı VIyavılı DOBre zbeREjene RIMske BRONzove kilTSE KOMpasa pid pisKOM Bİlya PORtovoho MUru u 1990 ROtsi",
+    "category": "Belirli Geçmiş Zaman vs Deneyim - Aile ve Hatıralar (Past Simple - in 1990)",
+    "tr": "Annem ve babam 1990 yılında veranda basamaklarının altında iyi korunmuş pirinç bir ev anahtarı ortaya çıkardı.",
+    "ua": "Мої́ батьки́ ви́явили до́бре збере́жений лату́нний ключ від буди́нку під схо́дами вера́нди у 1990 ро́ці.",
+    "uaPron": "moYİ batKI VIyavılı DOBre zbeREjenıy laTUNnıy klyuç vid buDINku pid SHOdamı veRANdı u 1990 ROtsi",
     "correctIndex": 3,
     "options": [
       {
-        "en": "Marine archaeologists have uncovered a well-preserved Roman bronze compass ring beneath the harbor sand in 1990.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd ı vel-priZÖRVD ROUmın branz KAMpıs ring biNİİθ dı HAARbır send in NAYNtİİN nayn-ti",
+        "en": "My parents have uncovered a well-preserved brass house key beneath the porch steps in 1990.",
+        "pron": "may PErınts hev anKAvırd ı vel-priZÖRVD bres haus kii biNİİθ dı poorç steps in NAYNtİİN nayn-ti",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 1990' (1990 yılında) kesin geçmiş zaman bildirdiği için Present Perfect ('have uncovered') ile kullanılamaz."
       },
       {
-        "en": "Marine archaeologists have uncovered several Roman bronze navigation rings in ancient Mediterranean ports.",
-        "pron": "mıRİİN aarkiALıcists hev anKAvırd SEvrıl ROUmın branz nevıGEYşın ringz in EYNşınt medıtıREYniın poorts",
+        "en": "My parents have uncovered several old keys and coins around the house.",
+        "pron": "may PErınts hev anKAvırd SEvrıl ould kiiz end koynz ıRAUND dı haus",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
-        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden Akdeniz limanlarında bulunan halkaları genel bir başarı olarak sunan Present Perfect cümlesidir; '1990 yılında' bilgisini vermez."
+        "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek zaman belirtmeden evde bulunan eski eşyaları genel olarak anlatan Present Perfect cümlesidir; '1990 yılında' bilgisini vermez."
       },
       {
-        "en": "Marine archaeologists did uncovered a well-preserved Roman bronze compass ring beneath the sand in 1990.",
-        "pron": "mıRİİN aarkiALıcists did anKAvırd ı vel-priZÖRVD ROUmın branz KAMpıs ring biNİİθ dı send in NAYNtİİN nayn-ti",
+        "en": "My parents did uncovered a well-preserved brass house key beneath the porch steps in 1990.",
+        "pron": "may PErınts did anKAvırd ı vel-priZÖRVD bres haus kii biNİİθ dı poorç steps in NAYNtİİN nayn-ti",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumlu Past Simple cümlelerinde 'did' yardımcı fiili kullanılmaz, doğrudan fiilin 2. hali ('uncovered') kullanılır."
       },
       {
-        "en": "Marine archaeologists uncovered a well-preserved Roman bronze compass ring beneath the harbor sand in 1990.",
-        "pron": "mıRİİN aarkiALıcists anKAvırd ı vel-priZÖRVD ROUmın branz KAMpıs ring biNİİθ dı HAARbır send in NAYNtİİN nayn-ti",
+        "en": "My parents uncovered a well-preserved brass house key beneath the porch steps in 1990.",
+        "pron": "may PErınts anKAvırd ı vel-priZÖRVD bres haus kii biNİİθ dı poorç steps in NAYNtİİN nayn-ti",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": ""
       },
       {
-        "en": "Marine archaeologists uncover a well-preserved Roman bronze compass ring beneath the harbor sand in 1990.",
-        "pron": "mıRİİN aarkiALıcists anKAvır ı vel-priZÖRVD ROUmın branz KAMpıs ring biNİİθ dı HAARbır send in NAYNtİİN nayn-ti",
+        "en": "My parents uncover a well-preserved brass house key beneath the porch steps in 1990.",
+        "pron": "may PErınts anKAvır ı vel-priZÖRVD bres haus kii biNİİθ dı poorç steps in NAYNtİİN nayn-ti",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'in 1990' geçmişte tamamlanmış bir yılı belirttiği için Geniş Zaman ('uncover') değil Past Simple ('uncovered') kullanılmalıdır."
       }
     ],
-    "expTR": "Geçmişte belirli bir yılda ('in 1990') gerçekleşip tamamlanmış arkeolojik bulgular daima Past Simple (V2: uncovered) ile ifade edilir.",
-    "expEN": "Completed archaeological discoveries tied to a specific past year ('in 1990') always require the Past Simple (V2: uncovered).",
-    "expUA": "Завершені археологічні знахідки в минулому, прив'язані до конкретного року ('in 1990'), завжди потребують Past Simple (V2: uncovered)."
+    "expTR": "Geçmişte belirli bir yılda ('in 1990') gerçekleşip tamamlanmış olaylar daima Past Simple (V2: uncovered) ile ifade edilir.",
+    "expEN": "Completed events tied to a specific past year ('in 1990') always require the Past Simple (V2: uncovered).",
+    "expUA": "Завершені події в минулому, прив'язані до конкретного року ('in 1990'), завжди потребують Past Simple (V2: uncovered)."
   },
   {
     "level": "B1",
     "sentenceType": "CONTRAST",
-    "category": "Düzensiz Fiil V3 - Ekonomi ve Enerji (Present Perfect - fallen)",
-    "tr": "Yüksek verimli açık deniz rüzgar türbini kanatlarının üretim maliyetleri bu on yılda kompozit malzeme yenilikleri sayesinde neredeyse yüzde kırk düştü.",
-    "ua": "Витра́ти на виробни́цтво ло́патей морськи́х вітрови́х турбі́н впа́ли ма́йже на со́рок відсо́тків за це десятилі́ття.",
-    "uaPron": "vıTRAtı na vırobNITStvo LOpatey morSKIH vitroVIH turBİN VPAlı MAYje na SOrok vidSOTkiv za tse desyatıLİTtya",
+    "category": "Düzensiz Fiil V3 - Ev ve Ekonomi (Present Perfect - fallen)",
+    "tr": "Ev tipi güneş enerjisi batarya paketlerinin fiyatları bu on yılda neredeyse yüzde kırk düştü.",
+    "ua": "Ці́ни на дома́шні со́нячні акумуля́тори впа́ли ма́йже на со́рок відсо́тків за це десятилі́ття.",
+    "uaPron": "TSİnı na doMAŞni SOnyaçni akumuLYAtorı VPAlı MAYje na SOrok vidSOTkiv za tse desyatıLİTtya",
     "correctIndex": 2,
     "options": [
       {
-        "en": "Manufacturing costs for offshore wind turbine blades have fell by nearly forty percent this decade.",
-        "pron": "menyuFEKçring kosts for oofŞOOR vind TÖRbayn bleydz hev fel bay NİİRli FOORti pırSENT dis DEkeyd",
+        "en": "Prices for home solar battery packs have fell by nearly forty percent this decade.",
+        "pron": "PRAYsız for houm SOUlır BEtıri peks hev fel bay NİİRli FOORti pırSENT dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "V3 çekim hatası: 'have' yardımcı fiilinden sonra düzensiz fiilin 2. hali ('fell') değil 3. hali ('fallen') kullanılmalıdır."
       },
       {
-        "en": "Manufacturing costs for offshore wind turbine blades fell by nearly forty percent last decade.",
-        "pron": "menyuFEKçring kosts for oofŞOOR vind TÖRbayn bleydz fel bay NİİRli FOORti pırSENT lest DEkeyd",
+        "en": "Prices for home solar battery packs fell by nearly forty percent last decade.",
+        "pron": "PRAYsız for houm SOUlır BEtıri peks fel bay NİİRli FOORti pırSENT lest DEkeyd",
         "tag": "Past Simple",
         "tagClass": "kt-past",
         "whyNotTR": "Zıt yapı çeldiricisi: Bu seçenek düşüşün geçen on yılda (tamamlanmış bir dönemde) gerçekleştiğini bildiren Past Simple cümlesidir; 'bu on yılda' anlamını vermez."
       },
       {
-        "en": "Manufacturing costs for offshore wind turbine blades have fallen by nearly forty percent this decade.",
-        "pron": "menyuFEKçring kosts for oofŞOOR vind TÖRbayn bleydz hev FOOLın bay NİİRli FOORti pırSENT dis DEkeyd",
+        "en": "Prices for home solar battery packs have fallen by nearly forty percent this decade.",
+        "pron": "PRAYsız for houm SOUlır BEtıri peks hev FOOLın bay NİİRli FOORti pırSENT dis DEkeyd",
         "tag": "Present Perfect",
         "tagClass": "kt-perfect",
         "whyNotTR": ""
       },
       {
-        "en": "Manufacturing costs for offshore wind turbine blades have fallen by nearly forty percent in 2016.",
-        "pron": "menyuFEKçring kosts for oofŞOOR vind TÖRbayn bleydz hev FOOLın bay NİİRli FOORti pırSENT in TVENti siksTİİN",
+        "en": "Prices for home solar battery packs have fallen by nearly forty percent in 2016.",
+        "pron": "PRAYsız for houm SOUlır BEtıri peks hev FOOLın bay NİİRli FOORti pırSENT in TVENti siksTİİN",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Zaman zarfı çakışması: 'in 2016' kesin geçmiş zaman zarfı olduğu için 'have fallen' ile kullanılamaz."
       },
       {
-        "en": "Manufacturing costs for offshore wind turbine blades has fallen by nearly forty percent this decade.",
-        "pron": "menyuFEKçring kosts for oofŞOOR vind TÖRbayn bleydz hez FOOLın bay NİİRli FOORti pırSENT dis DEkeyd",
+        "en": "Prices for home solar battery packs has fallen by nearly forty percent this decade.",
+        "pron": "PRAYsız for houm SOUlır BEtıri peks hez FOOLın bay NİİRli FOORti pırSENT dis DEkeyd",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
-        "whyNotTR": "'Manufacturing costs' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
+        "whyNotTR": "'Prices' çoğul özne olduğu için 'has' yerine 'have' yardımcı fiili kullanılmalıdır."
       }
     ],
-    "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen maliyet düşüşlerini anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
-    "expEN": "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report cost declines occurring within an unfinished period ('this decade').",
-    "expUA": "Для опису зниження витрат, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
+    "expTR": "Henüz bitmemiş bir dönem ('this decade') içinde gerçekleşen fiyat düşüşlerini anlatırken düzensiz fiilin 3. haliyle 'have + V3 (fall - fell - fallen)' kullanılır.",
+    "expEN": "Use 'have + V3 (fall - fell - fallen)' with plural subjects to report price declines occurring within an unfinished period ('this decade').",
+    "expUA": "Для опису зниження цін, що відбулося в межах незавершеного періоду ('this decade'), у множині вживається 'have + V3 (fall - fell - fallen)'."
   },
   {
     "level": "B1",
