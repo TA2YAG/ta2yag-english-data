@@ -99,7 +99,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Dil Öğrenme Süreci (Perfect Continuous Wh-)",
     "tr": "Arkadaşlarınla ne zamandır İngilizce öğreniyorsun?",
     "ua": "Як до́вго ти вивча́єш англі́йську мо́ву зі свої́ми дру́зями?",
@@ -196,7 +196,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано завершену кількість ('three cups'), акцент робиться на результаті, тому вживається 'has + V3 (drunk)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonu Antrenmanı (Perfect Continuous)",
     "tr": "Sabah saat sekizden beri spor salonunda antrenman yapıyorum.",
@@ -295,7 +295,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Yağmurlu Yürüyüş (Perfect Continuous)",
     "tr": "Ayakkabıların neden ıslak? Yağmurda mı yürüyordun?",
     "ua": "Чому́ твоє́ взуття́ мо́кре? Ти гуля́в під доще́м?",
@@ -392,7 +392,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли йдеться про те, скільки місць відвідано або справ завершено, вживається 'have/has + V3'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Havaalanı Bekleyişi - Gecikmeli Uçuş (Perfect Continuous)",
     "tr": "Yolcular iki saattir biniş kapısının önünde bekliyorlar.",
@@ -491,7 +491,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kafe Sohbeti ve Bekleyiş (Perfect Continuous Wh-)",
     "tr": "Beni bu köşe kafede ne kadar süredir bekliyorsun?",
     "ua": "Як до́вго ти чека́єш на ме́не в цьо́му кутово́му кафе́?",
@@ -539,7 +539,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб запитати про тривалість очікування, вживайте 'How long + have/has + підмет + been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Feribot Yolculuğu Sayısı (Perfect Simple Wh-)",
     "tr": "Bu yaz adaya feribotla kaç kez gittin?",
@@ -589,7 +589,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Olumsuz Süreç - Yeni Şehir Keşfi (Perfect Continuous Negative)",
     "tr": "Son birkaç gündür yeni şehri keşfetmiyoruz çünkü yağmur yağıyor.",
     "ua": "Ми не досліджу́ємо нове́ мі́сто оста́нні кі́лька днів, бо йде дощ.",
@@ -637,7 +637,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Заперечні речення у Present Perfect Continuous будуються за схемою 'have / has + not + been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili Tuzağı - Yeni Dil ve Gramer (Stative Verb)",
     "tr": "Bu sabah alıştırmaya başladığımızdan beri yeni gramer kuralını anlıyorum.",
@@ -686,8 +686,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Understand' — дієслово стану без '-ing'. У головному реченні зі сполучником 'since + Past Simple' вживається 'have/has + V3'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Görünen İz ve Yorgunluk (Perfect Continuous Wh-)",
     "tr": "Neden bu kadar yorgun görünüyorsun? Bütün öğleden sonra spor salonunda mı koşuyordun?",
     "ua": "Чому́ ти вигляда́єш таки́м вто́мленим? Ти бі́гав у спортза́лі весь день пі́сля обі́ду?",
@@ -735,7 +735,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Використовуйте 'have/has been + V-ing', щоб пояснити видимий теперішній стан (втомлений вигляд) нещодавньою тривалою дією."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Sonuç - Havaalanı İşlemleri (Perfect Simple)",
     "tr": "Yolcular pasaport kontrolünden zaten geçtiler ve şimdi kapıda bekliyorlar.",
@@ -785,7 +785,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tren Yolculuğu ve Okuma Süreci (Perfect Continuous Wh-)",
     "tr": "Trene bindiğimizden beri çantanda hangi kitabı okuyorsun?",
     "ua": "Яку́ кни́гу ти чита́єш у доро́зі, відко́ли ми сі́ли в по́їзд?",
@@ -980,7 +980,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для тривалості ('for two hours') вживається Continuous, а для завершеної відстані чи кількості ('twenty kilometers') — Perfect Simple ('has run')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Müzik Pratiği (Perfect Continuous)",
     "tr": "Sophia iki saattir müzik odasında piyano çalışıyor.",
@@ -1079,7 +1079,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Mutfakta Yemek Pişirme Süresi (Perfect Continuous Wh-)",
     "tr": "Kuzenlerin mutfakta ne zamandır akşam yemeği pişiriyor?",
     "ua": "Як до́вго твої́ двою́рідні брати́ готу́ють вече́рю на ку́хні?",
@@ -1274,7 +1274,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for an hour'), що почалася в минулому і триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Evcil Hayvan Sahipliği (Stative Verb)",
     "tr": "Jack ve kız kardeşi geçen yazdan beri küçük beyaz bir köpeğe sahipler.",
@@ -1324,7 +1324,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Televizyon İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "Çocuklar oturma odasında ne zamandır çizgi film izliyorlar?",
     "ua": "Як до́вго ді́ти ди́вляться мультфі́льми у віта́льні?",
@@ -1569,7 +1569,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Uyku Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kedi kanepede ne zamandır uyuyor?",
     "ua": "Як до́вго мале́нький кіт спить на дива́ні?",
@@ -1764,7 +1764,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому використовується Present Perfect Simple ('have/has + V3')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Yüzme Havuzu (Perfect Continuous)",
     "tr": "Ava sabah saat ondan beri otel havuzunda yüzüyor.",
@@ -2059,7 +2059,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Otobüs Durağında Bekleyiş (Perfect Continuous Wh-)",
     "tr": "Daniel otobüs durağında ne zamandır bekliyor?",
     "ua": "Як до́вго Де́ніел чека́є на авто́бусній зупи́нці?",
@@ -2353,7 +2353,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Dışarıda Futbol Oynama Süresi (Perfect Continuous Wh-)",
     "tr": "İkiz erkek kardeşlerin dışarıda ne zamandır futbol oynuyorlar?",
     "ua": "Як до́вго твої́ брати́-близнюки́ гра́ють у футбо́л на ву́лиці?",
@@ -2450,7 +2450,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('three broken chairs'), акцент робиться на результаті, тому вживається 'has + V3 (fixed)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Sabah Koşusu (Perfect Continuous)",
     "tr": "Hannah ve ikiz kız kardeşi yirmi beş dakikadır sahilde koşuyorlar.",
@@ -2499,7 +2499,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty-five minutes'), що триває досі, у множині вживається 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Mavi Ceket Beğenisi (Stative Verb)",
     "tr": "Caleb bu sabah mağazada gördüğünden beri o mavi ceketi beğeniyor.",
@@ -2549,7 +2549,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Bahçe Kapısını Boyama Süresi (Perfect Continuous Wh-)",
     "tr": "Büyükbaban bahçe kapısını ne zamandır yeşile boyuyor?",
     "ua": "Як до́вго твій діду́сь фарбу́є садо́ву хві́ртку в зеле́ний ко́лір?",
@@ -2597,7 +2597,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - E-posta Gönderimi (Perfect Simple)",
     "tr": "Emily bugün ofisteki müdürüne beş kısa e-posta gönderdi.",
@@ -2646,7 +2646,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('five short emails'), акцент робиться на результаті, тому вживається 'has + V3 (sent)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Salonda Dans Provası (Perfect Continuous)",
     "tr": "Genç dansçılar saat ikiden beri büyük salonda pratik yapıyorlar.",
@@ -2695,7 +2695,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since two o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Elma Toplama Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün bahçedeki ağaçtan kaç tane tatlı elma topladı?",
@@ -2744,7 +2744,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Balkonda Çay İçme ve Sohbet (Perfect Continuous)",
     "tr": "Ben ve kız kardeşim kırk dakikadır balkonda sıcak çay içiyoruz.",
@@ -2843,7 +2843,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Balık Tutma Süresi (Perfect Continuous Wh-)",
     "tr": "Erkek kardeşin göl kenarında ne zamandır balık tutuyor?",
     "ua": "Як до́вго твій брат ло́вить ри́бу бі́ля о́зера?",
@@ -3039,7 +3039,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Garajda Tamir Süresi (Perfect Continuous Wh-)",
     "tr": "Tom garajda ne zamandır eski radyosunu tamir ediyor?",
     "ua": "Як до́вго Том ремонту́є своє́ старе́ ра́діо в гаражі́?",
@@ -3136,7 +3136,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Sınıfta Şarkı Söyleme (Perfect Continuous)",
     "tr": "Öğrenciler saat dokuzdan beri sınıfta yeni şarkılar söylüyorlar.",
@@ -3234,7 +3234,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Yün Atkı Örme (Perfect Continuous)",
     "tr": "Büyükannem kırk dakikadır oturma odasında sıcak bir atkı örüyor.",
@@ -3333,7 +3333,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Bahçede Yaprak Süpürme Süresi (Perfect Continuous Wh-)",
     "tr": "Kuzenin bahçede ne zamandır kuru yaprakları süpürüyor?",
     "ua": "Як до́вго твій двою́рідний брат підміта́є сухе́ ли́стя у дворі́?",
@@ -3430,7 +3430,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('six large boxes'), акцент робиться на результаті, тому вживається 'has + V3 (delivered)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Karda Yürüyüş (Perfect Continuous)",
     "tr": "Julia ve David otuz dakikadır parktaki beyaz karda yürüyorlar.",
@@ -3529,7 +3529,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Çiçek Sulama Süresi (Perfect Continuous Wh-)",
     "tr": "Bahçıvan sabah güneşi altında ne zamandır gülleri suluyor?",
     "ua": "Як до́вго садівни́к полива́є троя́нди під ра́нковим со́нцем?",
@@ -3823,7 +3823,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Gemi Seyahati Süresi (Perfect Continuous Wh-)",
     "tr": "Mavi feribot açık denizde ne zamandır yol alıyor?",
     "ua": "Як до́вго си́ній поро́м пливе́ у відкри́тому мо́рі?",
@@ -3920,7 +3920,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('two bedrooms'), акцент робиться на результаті, тому вживається 'has + V3 (painted)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kışlık Örgü (Perfect Continuous)",
     "tr": "Clara elli dakikadır salonda kalın bir kazak örüyor.",
@@ -4018,8 +4018,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану і не приймає '-ing'; знайомство, що триває з минулого зі словом 'since', виражається через 'have + V3 (known)'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kütüphanede Okuma Süresi (Perfect Continuous Wh-)",
     "tr": "Natalie kütüphane masasında ne zamandır tarih kitabı okuyor?",
     "ua": "Як до́вго Наталі́ чита́є кни́гу з істо́рії за бібліоте́чним столо́м?",
@@ -4116,7 +4116,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four trays of apple pies'), акцент робиться на результаті, тому вживається 'has + V3 (baked)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Keman Provası (Perfect Continuous)",
     "tr": "Genç müzisyenler saat üçten beri okul salonunda keman çalıyorlar.",
@@ -4312,8 +4312,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Parkta Köpek Gezdirme Süresi (Perfect Continuous Wh-)",
     "tr": "Elena yeşil parkta ne zamandır beyaz köpeğini gezdiriyor?",
     "ua": "Як до́вго Еле́на вигу́лює свого́ бі́лого соба́ку в зеле́ному па́рку?",
@@ -4361,7 +4361,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Elma Suyu Şişeleri (Perfect Simple)",
     "tr": "Market görevlisi bugün ön raflara yedi şişe elma suyu yerleştirdi.",
@@ -4508,8 +4508,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong' є дієсловом стану і не приймає '-ing'; приналежність, що триває зі словом 'for', виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Postanede Sıra Bekleme Süresi (Perfect Continuous Wh-)",
     "tr": "Amcan şehir postanesinde ne zamandır sıra bekliyor?",
     "ua": "Як до́вго твій дя́дько чека́є в че́рзі в місько́му пошто́вому відді́ленні?",
@@ -4655,7 +4655,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Posta Pul Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Büyükbaban bugün postaneden kaç tane renkli pul satın aldı?",
@@ -4753,7 +4753,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості впорядкування ('for twenty minutes'), що триває досі, у множині вживається 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Tatil İsteği (Stative Verb 'want')",
     "tr": "Mila ve Maya geçen mayıs ayından beri İspanya'da yaz tatili istiyorlar.",
@@ -4802,8 +4802,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Want' є дієсловом стану і не приймає '-ing'; бажання, що тривають від минулого дотепер зі словом 'since', у множині виражаються через 'have + V3 (wanted)'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Koşu Süresi (Perfect Continuous Wh-)",
     "tr": "Antrenör sporcularla ne zamandır park pistinde koşuyor?",
     "ua": "Як до́вго тре́нер бі́гає зі спортсме́нами на па́рковій дорі́жці?",
@@ -4949,7 +4949,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for forty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Sadakati ve Üyelik (Stative Verb 'be')",
     "tr": "Daniel ve Oliver geçen sonbahardan beri okul yüzme takımındalar.",
@@ -4999,7 +4999,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kütüphanede Çizim Süresi (Perfect Continuous Wh-)",
     "tr": "Clara sanat masasında ne zamandır suluboya manzara resmi yapıyor?",
     "ua": "Як до́вго Кла́ра малю́є акваре́льний пейза́ж за худо́жнім столо́м?",
@@ -5194,7 +5194,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Hamur Yoğurma (Perfect Continuous)",
     "tr": "Büyükannem yirmi beş dakikadır mutfakta taze ekmek hamuru yoğuruyor.",
@@ -5243,7 +5243,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Şehir Tercihi (Stative Verb 'prefer')",
     "tr": "Teyzem buraya taşındığından beri gürültülü caddeler yerine sakin parkları tercih ediyor.",
@@ -5292,8 +5292,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Prefer' є дієсловом стану і не приймає '-ing'; уподобання, що тривають від минулого дотепер зі словом 'since', в однині виражаються через 'has + V3 (preferred)'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Fotoğraf Çekme Süresi (Perfect Continuous Wh-)",
     "tr": "Genç fotoğrafçı gün doğumundan beri iskelede ne zamandır kuşların fotoğrafını çekiyor?",
     "ua": "Як до́вго молоди́й фото́граф фотографу́є птахі́в на при́стані зі світа́нку?",
@@ -5439,7 +5439,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Evcil Hayvan Sevgisi (Stative Verb 'love')",
     "tr": "Emily ve küçük erkek kardeşi geçen bahardan beri o beyaz tavşanı çok seviyorlar.",
@@ -5489,7 +5489,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Parkta Kayak ve Kızak Süresi (Perfect Continuous Wh-)",
     "tr": "Çocuklar karlı tepede ne zamandır kırmızı kızaklarıyla kayıyorlar?",
     "ua": "Як до́вго ді́ти ката́ються на черво́них санча́тах на засні́женому па́горбі?",
@@ -5783,7 +5783,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Kamp Çadırı Kurma Süresi (Perfect Continuous Wh-)",
     "tr": "İzciler çam ormanında ne zamandır büyük çadırları kuruyorlar?",
     "ua": "Як до́вго ска́ути встановлю́ють вели́кі наме́ти в сосно́вому лі́сі?",
@@ -5880,7 +5880,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('six fresh eggs'), акцент робиться на результаті, тому вживається 'has + V3 (boiled)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Limonata Hazırlama (Perfect Continuous)",
     "tr": "Annem ve teyzem yirmi dakikadır mutfakta soğuk limonata hazırlıyorlar.",
@@ -5979,7 +5979,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Parkta Uçurtma Uçurma Süresi (Perfect Continuous Wh-)",
     "tr": "Çocuklar rüzgarlı tepede ne zamandır renkli uçurtmalarını uçuruyorlar?",
     "ua": "Як до́вго ді́ти запуска́ють кольоро́вих пові́тряних змі́їв на вітряно́му па́горбі?",
@@ -6223,7 +6223,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Sahipliği (Stative Verb 'own')",
     "tr": "Büyükbabam 2010 yılından beri göl kenarındaki o küçük ahşap tekneye sahip.",
@@ -6272,8 +6272,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від минулого дотепер зі словом 'since', в однині виражається через 'has + V3 (owned)'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Mutfakta Kahve Hazırlama Süresi (Perfect Continuous Wh-)",
     "tr": "Genç barista tezgahın arkasında ne zamandır taze kahve demliyor?",
     "ua": "Як до́вго молоди́й бари́ста зава́рює сві́жу ка́ву за сті́йкою?",
@@ -6419,7 +6419,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty minutes'), що триває досі, у множині вживається 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Şehir Bilgisi ve Tanıma (Stative Verb 'know')",
     "tr": "Otobüs şoförü 2012 yılından beri şehir merkezindeki tüm dar sokakları biliyor.",
@@ -6469,7 +6469,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "A2",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Yüzme Süresi (Perfect Continuous Wh-)",
     "tr": "Kuzenlerin berrak göl suyunda ne zamandır yüzüyorlar?",
     "ua": "Як до́вго твої́ двою́рідні брати́ пла́вають у прозо́рій озе́рній воді́?",
@@ -6517,7 +6517,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Meyve Kasası Taşıma (Perfect Simple)",
     "tr": "Çiftçi bugün sabah saatlerinde ahşap depoya altı kasa taze şeftali taşıdı.",
@@ -6615,7 +6615,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since seven in the morning') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Postanede Koli Gönderimi (Perfect Simple Wh-)",
     "tr": "Olivia bugün postaneden kaç tane küçük hediye paketi gönderdi?",
@@ -6762,8 +6762,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Parkta Kayak ve Paten Süresi (Perfect Continuous Wh-)",
     "tr": "Genç sporcular buz pistinde ne zamandır hızlı kayıyorlar?",
     "ua": "Як до́вго молоді́ спортсме́ни шви́дко ката́ються на ковза́нці?",
@@ -6909,7 +6909,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong')",
     "tr": "Daniel ve kuzeni 2019 yılından beri şehir yelken kulübüne üyeler (aitler).",
@@ -6959,7 +6959,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Gemi Güvertesinde Martı İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "Yolcular feribotun üst güvertesinde ne zamandır beyaz martıları izliyorlar?",
     "ua": "Як до́вго пасажи́ри спостеріга́ють за бі́лими ча́йками на ве́рхній па́лубі поро́ма?",
@@ -7056,7 +7056,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('seven cinnamon rolls'), акцент робиться на результаті, тому вживається 'has + V3 (placed)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Müzik Odasında Flüt Çalma (Perfect Continuous)",
     "tr": "İki genç kız saat üçten beri okul müzik odasında gümüş flüt çalıyor.",
@@ -7203,7 +7203,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for fifteen minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Kitap ve Bilgi İsteği (Stative Verb 'want')",
     "tr": "Kız kardeşim geçen yazdan beri kendi küçük odası için beyaz bir kitaplık istiyor.",
@@ -7253,7 +7253,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Bahçede Çiçek Dikme Süresi (Perfect Continuous Wh-)",
     "tr": "Teyzen güneşli ön bahçede ne zamandır sarı nergis dikiyor?",
     "ua": "Як до́вго твоя́ ті́тка са́дить жо́вті нарци́си в со́нячному паліса́днику?",
@@ -7449,7 +7449,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Kürek Çekme Süresi (Perfect Continuous Wh-)",
     "tr": "İki kardeş sakin gölde ne zamandır sarı kanoyu kürekle yürütüyor?",
     "ua": "Як до́вго дво́є браті́в веслу́ють на жо́втому кано́е по ти́хому о́зеру?",
@@ -7693,7 +7693,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Çantası ve Top Sahipliği (Stative Verb 'have')",
     "tr": "Okul basketbol takımı geçen eylül ayından beri on yeni turuncu topa sahip.",
@@ -7743,7 +7743,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kumsalda Deniz Kabuğu Toplama Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kız kardeşin güneşli sahilde ne zamandır parlak deniz kabukları topluyor?",
     "ua": "Як до́вго твоя́ моло́дша сестра́ збира́є блиску́чі му́шлі на со́нячному пля́жі?",
@@ -7939,7 +7939,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Limanda Yelkenli İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "Liman bekçisi taş rıhtımda ne zamandır beyaz yelkenli tekneleri izliyor?",
     "ua": "Як до́вго портови́й сто́рож спостеріга́є за бі́лими вітри́льниками на ка́м'яному прича́лі?",
@@ -7987,7 +7987,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для однини будується за схемою 'How long + has + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Kurabiye Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah saatlerinde müşteriler için beş kutu bademli kurabiye paketledi.",
@@ -8085,7 +8085,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Küçük Meyve Tezgahından Kavun Alma (Perfect Simple Wh-)",
     "tr": "Amcan bugün köy pazarından kaç tane tatlı sarı kavun satın aldı?",
@@ -8134,7 +8134,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Mutfakta Ceviz Kırma ve Pasta Hazırlığı (Perfect Continuous)",
     "tr": "Büyükannem yirmi dakikadır ahşap masada taze ceviz kırıyor.",
@@ -8233,7 +8233,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Balık Ağı Onarma Süresi (Perfect Continuous Wh-)",
     "tr": "İki yaşlı balıkçı taş iskelede ne zamandır mavi ağlarını onarıyor?",
     "ua": "Як до́вго дво́є лі́тніх риба́лок ла́годять свої́ си́ні сі́ті на ка́м'яній при́стані?",
@@ -8429,7 +8429,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Kuş Gözlemi Süresi (Perfect Continuous Wh-)",
     "tr": "Doğa fotoğrafçıları ahşap kulübede ne zamandır beyaz kuğuları bekliyorlar?",
     "ua": "Як до́вго фото́графи приро́ди чека́ють на бі́лих ле́бедів у дерев'я́ній хати́нці?",
@@ -8526,7 +8526,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four trays of cheese pastries'), акцент робиться на результаті, тому вживається 'has + V3 (baked)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Kütüphanede Eski Gazeteleri İnceleme (Perfect Continuous)",
     "tr": "İki tarih öğrencisi saat ikiden beri okuma salonunda eski gazeteleri okuyor.",
@@ -8673,7 +8673,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Müzik Aleti Sahipliği (Stative Verb 'own')",
     "tr": "Müzik öğretmenim 2014 yılından beri evinde bu eski kahverengi çelloya sahip.",
@@ -8723,7 +8723,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Sahil Yürüyüş Yolu Temizliği Süresi (Perfect Continuous Wh-)",
     "tr": "Park görevlileri sabah altından beri taş yürüyüş yolunu ne zamandır süpürüyorlar?",
     "ua": "Як до́вго праці́вники па́рку підміта́ють ка́м'яну пішохі́дну дорі́жку з шо́стої ра́нку?",
@@ -8771,7 +8771,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Okul Kantininde Sandviç Satışı (Perfect Simple)",
     "tr": "Kantin görevlisi bugün öğle arasında öğrencilere dokuz sıcak tost sattı.",
@@ -8869,7 +8869,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for forty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Arthur ve kuzeni geçen kıştan beri şehir bisiklet kulübüne üyeler (aitler).",
@@ -8919,7 +8919,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Gemi Güvertesinde Balık Tutma Süresi (Perfect Continuous Wh-)",
     "tr": "İki arkadaş ahşap köprüde ne zamandır küçük gümüş balıkları yakalamaya çalışıyor?",
     "ua": "Як до́вго дво́є дру́зів намага́ються впійма́ти мале́ньких срі́бних ри́бок на дерев'я́ному мосту́?",
@@ -9065,7 +9065,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since one o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Postanede Mektup Pulu Satın Alma (Perfect Simple Wh-)",
     "tr": "Ruby bugün şehir postanesinden kaç tane hatıra pulu satın aldı?",
@@ -9213,7 +9213,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Parkta Kayak Pisti Hazırlığı Süresi (Perfect Continuous Wh-)",
     "tr": "Bakım ekibi dağ yamacında ne zamandır yeni kayak pistini düzeltiyor?",
     "ua": "Як до́вго обслуго́вуюча брига́да вирівню́є нову́ ли́жну тра́су на гірсько́му схи́лі?",
@@ -9359,7 +9359,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for forty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Daniel ve kuzeni geçen bahardan beri şehir okçuluk kulübüne üyeler (aitler).",
@@ -9409,7 +9409,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Gemi Güvertesinde Dürbünle Bakma Süresi (Perfect Continuous Wh-)",
     "tr": "İki denizci ön güvertede ne zamandır uzak adalara bakıyor?",
     "ua": "Як до́вго дво́є морякі́в ди́вляться на дале́кі острови́ на пере́дній па́лубі?",
@@ -9653,7 +9653,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для підкреслення тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım Çantası ve Pusula Sahipliği (Stative Verb 'have')",
     "tr": "Dağ rehberi 2015 yılından beri sırt çantasında bu eski pirinç pusulaya sahip.",
@@ -9703,7 +9703,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Kuş Evi Boyama Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç marangoz arka bahçede ne zamandır küçük ahşap kuş evlerini boyuyor?",
     "ua": "Як до́вго дво́є молоди́х сто́лярів фарбу́ють мале́нькі дерев'я́ні шпакі́вні на за́дньому дворі́?",
@@ -9751,7 +9751,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Spor Salonunda Su Şişesi Dağıtımı (Perfect Simple)",
     "tr": "Antrenör bugün sabah antrenmanından sonra sporculara dokuz soğuk su şişesi verdi.",
@@ -9849,7 +9849,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Emma ve kuzeni geçen yazdan beri şehir satranç kulübüne üyeler (aitler).",
@@ -9899,7 +9899,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Parkta Uçurtma Uçurma Süresi (Perfect Continuous Wh-)",
     "tr": "İki küçük çocuk yeşil tepede ne zamandır kırmızı uçurtmayı uçuruyor?",
     "ua": "Як до́вго дво́є мале́ньких діте́й запуска́ють черво́ного пові́тряного змі́я на зеле́ному па́горбі?",
@@ -10045,7 +10045,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Çiçekçide Gül Buketi Hazırlama Miktarı (Perfect Simple Wh-)",
     "tr": "Çiçekçi bugün dükkanında kaç tane kırmızı gül buketi hazırladı?",
@@ -10193,7 +10193,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Tekne Boyama Süresi (Perfect Continuous Wh-)",
     "tr": "İki yaşlı balıkçı küçük iskelede ne zamandır ahşap sandalı maviye boyuyor?",
     "ua": "Як до́вго дво́є лі́тніх риба́лок фарбу́ють дерев'я́ний чо́вен у си́ній ко́лір на мале́нькій при́стані?",
@@ -10241,7 +10241,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Kitap Damgalama (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni tarih kitabına mühür bastı.",
@@ -10339,7 +10339,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Liam ve kardeşi geçen kıştan beri şehir yüzme kulübüne üyeler (aitler).",
@@ -10389,7 +10389,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Kürek Çekme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç sporcu berrak gölde ne zamandır mavi kanoyu kürekle yürütüyor?",
     "ua": "Як до́вго дво́є молоди́х спортсме́нів веслу́ють на си́ньому кано́е по прозо́рому о́зеру?",
@@ -10683,7 +10683,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kumsalda Deniz Kabuğu Arama Süresi (Perfect Continuous Wh-)",
     "tr": "İki küçük kız sabah sekizden beri yumuşak beyaz kumda ne zamandır deniz kabuğu arıyor?",
     "ua": "Як до́вго дво́є мале́ньких дівча́ток шука́ють му́шлі в м'яко́му бі́лому піску́ з восьмо́ї ра́нку?",
@@ -10780,7 +10780,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('nine lined notebooks'), акцент робиться на результаті, тому вживається третя форма дієслова 'has sold'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çiçek Sulama ve Bakım (Perfect Continuous)",
     "tr": "Yaşlı bahçıvan otuz dakikadır arka bahçedeki kırmızı gülleri suluyor.",
@@ -10878,8 +10878,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану і не приймає '-ing'; знайомство, що триває зі словом 'since', у множині виражається через 'have + V3 (known)'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Parkta Kayak ve Kızak Süresi (Perfect Continuous Wh-)",
     "tr": "İki küçük çocuk beyaz tepede ne zamandır kırmızı kızaklarıyla kayıyor?",
     "ua": "Як до́вго дво́є мале́ньких діте́й ката́ються на черво́них санча́тах на бі́лому па́горбі?",
@@ -11025,7 +11025,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since two o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Elma Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane tatlı yeşil elma satın aldı?",
@@ -11172,8 +11172,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли 'have' означає володіння, це дієслово стану без '-ing'. Для однини у Perfect Simple вживається форма 'has had'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tren İstasyonunda Bekleyiş Süresi (Perfect Continuous Wh-)",
     "tr": "Yolcular taş peronda ne zamandır sabah trenini bekliyorlar?",
     "ua": "Як до́вго пасажи́ри чека́ють на ра́нковий по́їзд на ка́м'яній платфо́рмі?",
@@ -11369,7 +11369,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Balık Tutma Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci ahşap iskelede ne zamandır küçük gümüş balıkları izliyor?",
     "ua": "Як до́вго дво́є молоди́х у́чнів спостеріга́ють за мале́нькими срі́бними ри́бками на дерев'я́ній при́стані?",
@@ -11663,7 +11663,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kumsalda Deniz Yıldızı Arama Süresi (Perfect Continuous Wh-)",
     "tr": "İki küçük çocuk sığ mavi suda ne zamandır turuncu denizyıldızı arıyor?",
     "ua": "Як до́вго дво́є мале́ньких діте́й шука́ють помаранче́вих морськи́х зіро́к на мілково́дді в си́ній воді́?",
@@ -11859,7 +11859,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Taş Sektirme Süresi (Perfect Continuous Wh-)",
     "tr": "İki erkek kardeş durgun gölde ne zamandır düz beyaz taşlar atıyor?",
     "ua": "Як до́вго дво́є браті́в кида́ють пласкі́ бі́лі ка́мінці в ти́хе о́зеро?",
@@ -12005,7 +12005,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since five o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Şeftali Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Halan bugün köy pazarından kaç tane sulu sarı şeftali satın aldı?",
@@ -12153,7 +12153,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Gemi Güvertesinde Martı Besleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç turist beyaz feribotta ne zamandır deniz kuşlarına küçük ekmek parçaları atıyor?",
     "ua": "Як до́вго дво́є молоди́х тури́стів кида́ють мале́нькі шмато́чки хлі́ба морськи́м птаха́м на бі́лому поро́мі?",
@@ -12299,7 +12299,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Noah ve kuzeni geçen kıştan beri şehir koşu kulübüne üyeler (aitler).",
@@ -12349,7 +12349,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Kuş Gözlemi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci ahşap kulede ne zamandır beyaz balıkçılları izliyor?",
     "ua": "Як до́вго дво́є молоди́х у́чнів спостеріга́ють за бі́лими ча́плями на дерев'я́ній ве́жі?",
@@ -12397,7 +12397,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Çörek Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu taze üzümlü çörek paketledi.",
@@ -12446,7 +12446,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Коли вказано точну завершену кількість ('four boxes of fresh raisin buns'), акцент робиться на результаті, тому вживається 'has + V3 (packed)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Spor Salonunda Mekik Çekme Antrenmanı (Perfect Continuous)",
     "tr": "Genç sporcular saat dörtten beri mavi minderlerin üzerinde mekik çekiyorlar.",
@@ -12495,7 +12495,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Armut Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane tatlı yeşil armut satın aldı?",
@@ -12643,7 +12643,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Tekne Onarımı Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç marangoz küçük rıhtımda ne zamandır eski ahşap sandalı zımparalıyor?",
     "ua": "Як до́вго дво́є молоди́х сто́лярів шліфу́ють ста́рий дерев'я́ний чо́вен на мале́нькому прича́лі?",
@@ -12691,7 +12691,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Spor Salonunda Havlu Dağıtımı (Perfect Simple)",
     "tr": "Kulüp görevlisi bugün sabah antrenmanından önce üyelere dokuz temiz mavi havlu verdi.",
@@ -12839,7 +12839,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Okul Bahçesinde Basketbol Atışı Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci okul bahçesinde ne zamandır beyaz basketbol potasına top atıyor?",
     "ua": "Як до́вго дво́є молоди́х у́чнів кида́ють м'яч у бі́лий баскетбо́льний ко́шик на шкільно́му подві́р'ї?",
@@ -12985,7 +12985,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since three o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Fırından Simit Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Halan bugün köşedeki fırından kaç tane sıcak susamlı simit satın aldı?",
@@ -13133,7 +13133,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Taş Köprüde Nehir Çizimi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç ressam taş köprüde ne zamandır sakin nehri çiziyor?",
     "ua": "Як до́вго дво́є молоди́х худо́жників малю́ють ти́ху рі́чку на ка́м'яному мосту́?",
@@ -13181,7 +13181,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Atlas Dağıtımı (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah saatlerinde öğrencilere sekiz yeni coğrafya atlası verdi.",
@@ -13279,7 +13279,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Owen ve kuzeni geçen kıştan beri şehir bisiklet kulübüne üyeler (aitler).",
@@ -13329,7 +13329,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Kürek Çekme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç sporcu sakin gölde ne zamandır kırmızı kanoyu kürekle yürütüyor?",
     "ua": "Як до́вго дво́є молоди́х спортсме́нів веслу́ють на черво́ному кано́е по ти́хому о́зеру?",
@@ -13475,7 +13475,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Erik Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane tatlı mor erik satın aldı?",
@@ -13623,7 +13623,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Balık Ağı Örme Süresi (Perfect Continuous Wh-)",
     "tr": "İki yaşlı balıkçı taş rıhtımda ne zamandır yeşil balık ağını onarıyor?",
     "ua": "Як до́вго дво́є лі́тніх риба́лок ла́годять зеле́ну риба́льську сі́тку на ка́м'яному прича́лі?",
@@ -13769,7 +13769,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Caleb ve kuzeni geçen bahardan beri şehir yürüyüş kulübüne üyeler (aitler).",
@@ -13819,7 +13819,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Kuş Gözlemi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci taş kulede ne zamandır beyaz pelikanları izliyor?",
     "ua": "Як до́вго дво́є молоди́х у́чнів спостеріга́ють за бі́лими пеліка́нами на ка́м'яній ве́жі?",
@@ -13867,7 +13867,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Kurabiye Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için beş kutu taze fındıklı kurabiye paketledi.",
@@ -13965,7 +13965,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Kayısı Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Teyzen bugün köşedeki pazardan kaç tane tatlı sarı kayısı satın aldı?",
@@ -14014,7 +14014,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
     "tr": "Büyükannem otuz dakikadır güneşli arka bahçedeki beyaz papatyaları suluyor.",
@@ -14113,7 +14113,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Tekne Boyama Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç marangoz küçük iskelede ne zamandır ahşap sandalı beyaza boyuyor?",
     "ua": "Як до́вго дво́є молоди́х сто́лярів фарбу́ють дерев'я́ний чо́вен у бі́лий ко́лір на мале́нькій при́стані?",
@@ -14259,7 +14259,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Leo ve kuzeni geçen kıştan beri şehir satranç kulübüne üyeler (aitler).",
@@ -14309,7 +14309,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Balık İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci taş iskelede ne zamandır küçük gümüş balıkları izliyor?",
     "ua": "Як до́вго дво́є молоди́х у́чнів спостеріга́ють за мале́нькими срі́бними ри́бками на ка́м'яній при́стані?",
@@ -14357,7 +14357,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Kurabiye Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu taze bademli kurabiye paketledi.",
@@ -14455,7 +14455,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since four o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Elma Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Teyzen bugün köşedeki pazardan kaç tane tatlı kırmızı elma satın aldı?",
@@ -14603,7 +14603,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Ahşap Köprüde Vadi Çizimi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç ressam ahşap köprüde ne zamandır geniş yeşil vadiyi çiziyor?",
     "ua": "Як до́вго дво́є молоди́х худо́жників малю́ють широ́ку зеле́ну доли́ну на дерев'я́ному мосту́?",
@@ -14651,7 +14651,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Dergi Damgalama (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni bilim dergisine mühür bastı.",
@@ -14749,7 +14749,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Ella ve erkek kardeşi geçen sonbahardan beri şehir tiyatro kulübüne üyeler (aitler).",
@@ -14799,7 +14799,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Orman Patikasında Yürüyüş Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç yürüyüşçü dar orman patikası boyunca ne zamandır yürüyor?",
     "ua": "Як до́вго дво́є молоди́х тури́стів іду́ть вузько́ю лісово́ю сте́жкою?",
@@ -14945,7 +14945,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since five o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Köy Pazarında İncir Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köy pazarından kaç tane tatlı mor incir satın aldı?",
@@ -15093,7 +15093,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Heykel Atölyesinde Kil Şekillendirme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç heykeltıraş aydınlık atölyede ne zamandır yumuşak gri kili şekillendiriyor?",
     "ua": "Як до́вго дво́є молоди́х ску́льпторів форму́ють м'яку́ сі́ру гли́ну у світлі́й майсте́рні?",
@@ -15239,7 +15239,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for thirty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Mila ve kız kardeşi geçen kıştan beri şehir müzik kulübüne üyeler (aitler).",
@@ -15289,7 +15289,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Kuğu İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç fotoğrafçı taş köprüde ne zamandır beyaz kuğuları izliyor?",
     "ua": "Як до́вго дво́є молоди́х фото́графів спостеріга́ють за бі́лими ле́бедями на ка́м'яному мосту́?",
@@ -15435,7 +15435,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since five o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Kiraz Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane küçük kırmızı kiraz sepeti satın aldı?",
@@ -15484,7 +15484,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "У питаннях 'How many...?' запитується про завершену кількість, тому для однини використовується 'How many + іменник + has + підмет + V3?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Süren Eylem - Bahçede Çiçek Sulama (Perfect Continuous)",
     "tr": "Büyükannem otuz dakikadır güneşli arka bahçedeki mor menekşeleri suluyor.",
@@ -15583,7 +15583,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Tekne Boyama Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç marangoz küçük rıhtımda ne zamandır eski ahşap kayığı yeşile boyuyor?",
     "ua": "Як до́вго дво́є молоди́х сто́лярів фарбу́ють ста́рий дерев'я́ний чо́вен у зеле́ний ко́лір на мале́нькому прича́лі?",
@@ -15631,7 +15631,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Okul Kütüphanesinde Sözlük Damgalama (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni resimli sözlüğe mühür bastı.",
@@ -15729,7 +15729,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Nora ve erkek kardeşi geçen sonbahardan beri şehir sanat kulübüne üyeler (aitler).",
@@ -15779,7 +15779,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Balık İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç balıkçı ahşap iskelede ne zamandır küçük gümüş balıkları izliyor?",
     "ua": "Як до́вго дво́є молоди́х риба́лок спостеріга́ють за мале́нькими срі́бними ри́бками на дерев'я́ній при́стані?",
@@ -15827,7 +15827,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Turta Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu sıcak şeftalili turta paketledi.",
@@ -16073,7 +16073,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Nehir Kenarında Eskiz Çizimi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç ressam nehir kenarında ne zamandır eski taş değirmeni çiziyor?",
     "ua": "Як до́вго дво́є молоди́х худо́жників малю́ють стари́й ка́м'яний млин бі́ля рі́чки?",
@@ -16269,7 +16269,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Parkta Uçurtma Uçurma Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç kardeş rüzgarlı tepede ne zamandır sarı uçurtmayı uçuruyor?",
     "ua": "Як до́вго дво́є молоди́х браті́в запуска́ють жо́втого пові́тряного змі́я на вітряно́му па́горбі?",
@@ -16415,7 +16415,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Тривалі дії зі словом 'since + початковий час' ('since five o'clock') у множині утворюються за формулою 'have been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Meyve Pazarında Şeftali Satın Alma Miktarı (Perfect Simple Wh-)",
     "tr": "Amcan bugün köşedeki pazardan kaç tane küçük tatlı kavun satın aldı?",
@@ -16563,7 +16563,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Nehir Kenarında Eskiz Çizimi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç ressam nehir kenarında ne zamandır eski ahşap köprüyü çiziyor?",
     "ua": "Як до́вго дво́є молоди́х худо́жників малю́ють ста́рий дерев'я́ний міст бі́ля рі́чки?",
@@ -16611,7 +16611,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Kütüphanede Harita Damgalama (Perfect Simple)",
     "tr": "Kütüphane görevlisi bugün sabah masasında dokuz yeni dünya haritasına mühür bastı.",
@@ -16709,7 +16709,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Liam ve kız kardeşi geçen sonbahardan beri şehir okçuluk kulübüne üyeler (aitler).",
@@ -16759,7 +16759,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Kuş İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci ahşap kulede ne zamandır gri yaban ördeklerini izliyor?",
     "ua": "Як до́вго дво́є молоди́х у́чнів спостеріга́ють за сі́рими ди́кими ка́чками на дерев'я́ній ве́жі?",
@@ -16807,7 +16807,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Çörek Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için dört kutu sıcak elmalı çörek paketledi.",
@@ -17053,7 +17053,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Nehir Kenarında Eskiz Çizimi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç ressam nehir kenarında ne zamandır eski taş kuleyi çiziyor?",
     "ua": "Як до́вго дво́є молоди́х худо́жників малю́ють стару́ ка́м'яну ве́жу бі́ля рі́чки?",
@@ -17199,7 +17199,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для вираження тривалості дії ('for twenty-five minutes'), що триває досі, в однині вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Takım ve Kulüp Bağlılığı (Stative Verb 'belong to')",
     "tr": "Ruby ve erkek kardeşi geçen kıştan beri şehir yüzme kulübüne üyeler (aitler).",
@@ -17249,7 +17249,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Kuş İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci taş kulede ne zamandır beyaz martıları izliyor?",
     "ua": "Як до́вго дво́є молоди́х у́чнів спостеріга́ють за бі́лими ча́йками на ка́м'яній ве́жі?",
@@ -17543,7 +17543,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tepe Yamacında Manzara Çizimi Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç ressam yeşil tepede ne zamandır eski taş yel değirmenini çiziyor?",
     "ua": "Як до́вго дво́є молоди́х худо́жників малю́ють ста́рий ка́м'яний вітря́к на зеле́ному па́горбі?",
@@ -17739,7 +17739,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Göl Kenarında Kuş İzleme Süresi (Perfect Continuous Wh-)",
     "tr": "İki genç öğrenci ahşap iskelede ne zamandır küçük beyaz kazları izliyor?",
     "ua": "Як до́вго дво́є молоди́х у́чнів спостеріга́ють за мале́нькими бі́лими гу́сьми на дерев'я́ній при́стані?",
@@ -17787,7 +17787,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How long...?' запитує про тривалість дії і для множини будується за схемою 'How long + have + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış Miktar - Pastanede Çörek Paketleme (Perfect Simple)",
     "tr": "Pastane çalışanı bugün sabah müşteriler için beş kutu sıcak çikolatalı çörek paketledi.",
@@ -17837,7 +17837,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Mutfakta Hamur İşleri ve Un İzi (Perfect Continuous)",
     "tr": "Kıyafetlerin neden beyaz unla kaplı? Mutfakta ekmek mi pişiriyordun?",
     "ua": "Чому́ твій о́дяг у бі́лому бо́рошні? Ти пік хліб на ку́хні?",
@@ -17885,7 +17885,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію, що залишила видимий слід ('covered in white flour'), вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - İş Yeri ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "David ve iş arkadaşı, şirkete katıldıklarından beri yeni proje yöneticisini tanıyorlar.",
@@ -17934,8 +17934,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Spor Merkezinde Yüzme Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kız kardeşin spor merkezinde ne zamandır yüzme dersi alıyor?",
     "ua": "Як до́вго твоя́ моло́дша сестра́ бере́ уро́ки пла́вання у спорти́вному це́нтрі?",
@@ -18081,7 +18081,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "З виразами безперервної тривалості на кшталт 'for the last two hours' для однини вживається 'has been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - İstek ve İhtiyaç Bildirimi (Stative Verb 'want')",
     "tr": "Emma geçen sonbahardan beri çalışma odası için daha büyük ahşap bir kitaplık istiyor.",
@@ -18131,7 +18131,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Islak Parkta Futbol Oyunu (Perfect Continuous)",
     "tr": "Çocukların botları neden bu kadar çamurlu? Islak parkta futbol mu oynuyorlardı?",
     "ua": "Чому́ череви́ки діте́й такі́ брудні́? Вони́ гра́ли у футбо́л у мо́крому па́рку?",
@@ -18228,7 +18228,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('three different coastal towns') у межах незавершеного періоду ('this year') вживається 'has + V3'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Uyku Düzeni (Negative Perfect Continuous)",
     "tr": "Komşum dışarıdaki gürültülü trafik yüzünden son zamanlarda iyi uyumuyor.",
@@ -18326,8 +18326,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Питання 'How many times...?' запитує про кількість завершених повторень і завжди будується у Present Perfect Simple ('has/have + підмет + V3')."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Mutfakta Soğan Doğrama ve Göz Yaşarması (Perfect Continuous)",
     "tr": "Gözlerin neden bu kadar kırmızı? Mutfakta soğan mı doğruyordun?",
     "ua": "Чому́ тво́ї о́чі такі́ черво́ні? Ти наріза́ла цибу́лю на ку́хні?",
@@ -18425,7 +18425,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Garajda Bisiklet Tamiri Süresi (Perfect Continuous Wh-)",
     "tr": "Ağabeyin garajda eski mavi bisikleti ne zamandır tamir ediyor?",
     "ua": "Як до́вго твій ста́рший брат ремонту́є ста́рий си́ній велосипе́д у гаражі́?",
@@ -18621,7 +18621,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Nefes Nefese Kalma ve Koşu (Perfect Continuous)",
     "tr": "Neden bu kadar nefes nefesesin? Gölün etrafında hafif tempoda koşu mu yapıyordun?",
     "ua": "Чому́ ти так захе́кався? Ти бі́гав підтю́пцем навко́ло о́зера?",
@@ -18718,7 +18718,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six broken cars') у межах незавершеного періоду ('this week') вживається 'has + V3'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Beslenme Alışkanlığı (Negative Perfect Continuous)",
     "tr": "Küçük kuzenim dişleri yüzünden son zamanlarda fazla tatlı yemiyor.",
@@ -18767,7 +18767,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'recently' або 'lately' для опису тимчасових поточних звичок вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Müze Ziyareti (Perfect Simple 'How many times')",
     "tr": "Anne baban bu yıl yeni sanat müzesini kaç kez ziyaret etti?",
@@ -18817,7 +18817,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Bahçede Çim Biçme ve Yeşil Lekeler (Perfect Continuous)",
     "tr": "Pantolonun neden yeşil çim lekeleriyle kaplı? Ön bahçede çimleri mi biçiyordun?",
     "ua": "Чому́ твої́ штани́ в зеле́них пля́мах від трави́? Ти коси́в газо́н у паліса́днику?",
@@ -18914,8 +18914,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Müzik Okulunda Keman Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük erkek kardeşin sanat merkezinde ne zamandır keman dersi alıyor?",
     "ua": "Як до́вго твій моло́дший брат бере́ уро́ки гри на скри́пці в мисте́цькому це́нтрі?",
@@ -19110,8 +19110,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Yüzün Kızarması ve Bahçe İşi (Perfect Continuous)",
     "tr": "Yüzün neden bu kadar kızarmış? Güneşli bahçede çiçek mi dikiyordun?",
     "ua": "Чому́ твоє́ обли́ччя таке́ черво́не? Ти саджа́ла кві́ти в со́нячному саду́?",
@@ -19208,7 +19208,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('four sturdy oak tables') у межах незавершеного періоду ('this month') вживається 'has + V3 (made)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Egzersiz Alışkanlığı (Negative Perfect Continuous)",
     "tr": "Kuzenim yoğun okul projesi yüzünden son zamanlarda tenis oynamıyor.",
@@ -19307,7 +19307,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Arka Bahçede Çit Boyama ve Boya Lekesi (Perfect Continuous)",
     "tr": "Ellerin neden mavi boyayla kaplı? Arka bahçedeki ahşap çiti mi boyuyordun?",
     "ua": "Чому́ тво́ї ру́ки в си́ній фа́рбі? Ти фарбува́в дерев'я́ний паркі́н на за́дньому дворі́?",
@@ -19405,7 +19405,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Toplum Merkezinde Çömlekçilik Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin toplum merkezinde ne zamandır çömlekçilik dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки гонча́рства в грома́дському це́нтрі?",
@@ -19601,7 +19601,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Islak Saçlar ve Yüzme (Perfect Continuous)",
     "tr": "Saçların neden bu kadar ıslak? Açık havuzda mı yüzüyordun?",
     "ua": "Чому́ твоє́ воло́сся таке́ мо́кре? Ти пла́вала у відкри́тому басе́йні?",
@@ -19797,7 +19797,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Eski Tavan Arasını Temizleme ve Toz İzi (Perfect Continuous)",
     "tr": "Ceketin neden gri tozla kaplı? Eski tavan arasını mı temizliyordun?",
     "ua": "Чому́ твоя́ ку́ртка в сі́рому пилу́? Ти прибира́в старе́ гори́ще?",
@@ -19845,7 +19845,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('covered in gray dust') вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Durum Fiili - Spor Kulübü ve Tanışıklık (Stative Verb 'know' + since clause)",
     "tr": "Lucas ve takım arkadaşı, yerel kulübe katıldıklarından beri deneyimli antrenörü tanıyorlar.",
@@ -19895,7 +19895,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Müzik Akademisinde Gitar Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kız kardeşin müzik akademisinde ne zamandır gitar dersi alıyor?",
     "ua": "Як до́вго твоя́ моло́дша сестра́ бере́ уро́ки гри на гіта́рі в музи́чній акаде́мії?",
@@ -20091,7 +20091,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Yorgun Gözler ve Loş Odada Okuma (Perfect Continuous)",
     "tr": "Gözlerin neden bu kadar yorgun görünüyor? Loş odada küçük yazıları mı okuyordun?",
     "ua": "Чому́ тво́ї о́чі вигляда́ють таки́ми вто́мленими? Ти чита́в дрібни́й шрифт у тьмя́ній кімна́ті?",
@@ -20287,7 +20287,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Seramik Atölyesinde Kil Çalışması ve Kirli Eller (Perfect Continuous)",
     "tr": "Parmakların neden gri kille kaplı? Sanat atölyesinde vazo mu şekillendiriyordun?",
     "ua": "Чому́ твої́ па́льці в сі́рій гли́ні? Ти ліпи́ла ва́зу в худо́жній майсте́рні?",
@@ -20384,8 +20384,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Dil Okulunda İspanyolca Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin dil okulunda ne zamandır İspanyolca dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки іспа́нської мо́ви в мо́вній шко́лі?",
@@ -20581,7 +20581,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Terli Alın ve Bisiklet Sürme (Perfect Continuous)",
     "tr": "Yüzün neden bu kadar terli? Dik tepede bisiklet mi sürüyordun?",
     "ua": "Чому́ твоє́ обли́ччя таке́ спітні́ле? Ти ї́здив на велосипе́ді на круто́му па́горбі?",
@@ -20678,7 +20678,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six warm wool scarves') у межах незавершеного періоду ('this week') вживається 'has + V3 (sewn)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Kahve Tüketimi (Negative Perfect Continuous)",
     "tr": "Babam doktorunun tavsiyesi yüzünden son zamanlarda sert kahve içmiyor.",
@@ -20777,7 +20777,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Marangoz Atölyesinde Talaş İzi (Perfect Continuous)",
     "tr": "Kazağın neden ince talaşla kaplı? Garajda ahşap rafları mı zımparalıyordun?",
     "ua": "Чому́ твій све́тр у дрі́бній ти́рсі? Ти шліфува́в дерев'я́ні поли́ці в гаражі́?",
@@ -20875,7 +20875,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kültür Merkezinde Fotoğrafçılık Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Ablan kültür merkezinde ne zamandır fotoğrafçılık dersi alıyor?",
     "ua": "Як до́вго твоя́ ста́рша сестра́ бере́ уро́ки фотогра́фії в культу́рному це́нтрі?",
@@ -21070,8 +21070,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Dağınık Saçlar ve Rüzgarlı Sahil Yürüyüşü (Perfect Continuous)",
     "tr": "Saçların neden bu kadar dağınık? Rüzgarlı sahil boyunca mı yürüyordun?",
     "ua": "Чому́ твоє́ воло́сся таке́ розкуйо́вджене? Ти гуля́ла вздовж вітряно́го узбере́жжя?",
@@ -21267,7 +21267,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Mutfakta Hamur Yoğurma ve Un İzi (Perfect Continuous)",
     "tr": "Önlüğün neden beyaz unla kaplı? Mutfakta taze ekmek hamuru mu yoğuruyordun?",
     "ua": "Чому́ твій фарту́х у бі́лому бо́рошні? Ти міси́ла сві́же хлі́бне ті́сто на ку́хні?",
@@ -21365,7 +21365,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Gençlik Merkezinde Satranç Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük erkek kardeşin gençlik merkezinde ne zamandır satranç dersi alıyor?",
     "ua": "Як до́вго твій моло́дший брат бере́ уро́ки ша́хів у молоді́жному це́нтрі?",
@@ -21560,8 +21560,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Kızarmış Yanaklar ve Kış Yürüyüşü (Perfect Continuous)",
     "tr": "Yanakların neden bu kadar kırmızı? Karlı parkta hızlı mı yürüyordun?",
     "ua": "Чому́ твої́ що́ки такі́ черво́ні? Ти шви́дко йшла по засні́женому па́рку?",
@@ -21707,7 +21707,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Зі словами 'lately' або 'recently' для опису тимчасових змін у розпорядку вживається 'hasn't/haven't been + V-ing'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tekrar Sayısı ve Doğa Tarihi Müzesi Ziyareti (Perfect Simple 'How many times')",
     "tr": "Öğrenciler bu yıl doğa tarihi müzesini kaç kez ziyaret etti?",
@@ -21757,7 +21757,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Serada Toprak İşleme ve Çamurlu Eldivenler (Perfect Continuous)",
     "tr": "Bahçe eldivenlerin neden ıslak toprakla kaplı? Arka serada domates fideleri mi dikiyordun?",
     "ua": "Чому́ твої́ садо́ві рукави́чки в мо́крій землі́? Ти саджа́ла розса́ду помідо́рів у за́дній тепли́ці?",
@@ -21854,8 +21854,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Denizcilik Kulübünde Yelken Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin denizcilik kulübünde ne zamandır yelken dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки вітри́льного спо́рту в яхт-клу́бі?",
@@ -22051,7 +22051,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Kızarmış Burun ve Soğuk Havada Paten Kayma (Perfect Continuous)",
     "tr": "Burnun neden bu kadar kırmızı? Açık buz pistinde paten mi kayıyordun?",
     "ua": "Чому́ твій ніс такий черво́ний? Ти ката́лася на ковзана́х на відкри́тій ко́взанці?",
@@ -22247,7 +22247,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Bahçe Kulübesinde Bisiklet Onarımı ve Yağ İzi (Perfect Continuous)",
     "tr": "Gömlek kolların neden siyah yağla kaplı? Bahçe kulübesinde bisiklet zincirini mi tamir ediyordun?",
     "ua": "Чому́ рукави́ твоє́ї соро́чки в чо́рному масти́лі? Ти ла́годив велосипе́дний ланцю́г у сара́ї?",
@@ -22345,7 +22345,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Sanat Akademisinde Heykel Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kız kardeşin sanat akademisinde ne zamandır heykel dersi alıyor?",
     "ua": "Як до́вго твоя́ моло́дша сестра́ бере́ уро́ки ску́льптури в мисте́цькій акаде́мії?",
@@ -22541,7 +22541,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Soğuktan Kızarmış Eller ve Kardan Adam Yapma (Perfect Continuous)",
     "tr": "Ellerin neden bu kadar kırmızı? Bahçede eldivensiz kardan adam mı yapıyordun?",
     "ua": "Чому́ твої́ ру́ки такі́ черво́ні? Ти ліпи́в сніговика́ у дворі́ без рукави́чок?",
@@ -22638,7 +22638,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six wooden bookshelves') у межах незавершеного періоду ('this week') вживається 'has + V3 (built)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Gazlı İçecek Tüketimi (Negative Perfect Continuous)",
     "tr": "Küçük erkek kardeşim diş muayenesi yüzünden son zamanlarda şekerli gazoz içmiyor.",
@@ -22737,7 +22737,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Mutfakta Meyve Reçeli Yapımı ve Mor Lekeler (Perfect Continuous)",
     "tr": "Parmakların neden mor meyve suyuyla kaplı? Mutfakta böğürtlen reçeli mi yapıyordun?",
     "ua": "Чому́ твої́ па́льці у фіоле́товому со́ку? Ти вари́ла ожи́нове варе́ння на ку́хні?",
@@ -22835,7 +22835,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Spor Akademisinde Okçuluk Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin spor akademisinde ne zamandır okçuluk dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки стрільби́ з лу́ка в спорти́вній акаде́мії?",
@@ -23031,7 +23031,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Islak Yağmurluk ve Fırtınalı Havada Yürüyüş (Perfect Continuous)",
     "tr": "Yağmurluğun neden tamamen ıslak? Sahil boyunca yağmurun altında mı yürüyordun?",
     "ua": "Чому́ твій дощови́к такий мо́крий? Ти йшла під доще́м вздовж узбере́жжя?",
@@ -23128,7 +23128,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six sturdy wicker baskets') у межах незавершеного періоду ('this week') вживається 'has + V3 (woven)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Gece Geç Saatlere Kadar Çalışma (Negative Perfect Continuous)",
     "tr": "Ağabeyim doktorunun tavsiyesi yüzünden son zamanlarda gece geç saatlere kadar ders çalışmıyor.",
@@ -23227,7 +23227,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Resim Atölyesinde Suluboya Çalışması ve Boya İzleri (Perfect Continuous)",
     "tr": "Ellerin neden parlak mavi boyayla kaplı? Atölyede deniz manzarası mı boyuyordun?",
     "ua": "Чому́ тво́ї ру́ки в яскра́во-си́ній фа́рбі? Ти малюва́ла морськи́й пейза́ж у майсте́рні?",
@@ -23324,8 +23324,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Müzik Okulunda Flüt Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin müzik okulunda ne zamandır flüt dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки гри на фле́йті в музи́чній шко́лі?",
@@ -23521,7 +23521,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Tozlu Ayakkabılar ve Kuru Patika Yürüyüşü (Perfect Continuous)",
     "tr": "Ayakkabıların neden beyaz tozla kaplı? Kuru orman patikasında mı yürüyordun?",
     "ua": "Чому́ твоє́ взуття́ в бі́лому пилу́? Ти йшла сухо́ю лісово́ю сте́жкою?",
@@ -23717,7 +23717,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Balkonda Saksı Değişimi ve Toprak İzi (Perfect Continuous)",
     "tr": "Ellerin neden koyu renkli toprakla kaplı? Balkondaki ev bitkilerinin saksısını mı değiştiriyordun?",
     "ua": "Чому́ тво́ї ру́ки в те́мній землі́? Ти переса́джувала кімна́тні росли́ни на балко́ні?",
@@ -23815,7 +23815,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Toplum Merkezinde Davul Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük erkek kardeşin toplum merkezinde ne zamandır davul dersi alıyor?",
     "ua": "Як до́вго твій моло́дший брат бере́ уро́ки гри на бараба́нах у грома́дському це́нтрі?",
@@ -24011,7 +24011,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Koridorda Tavan Onarımı ve Beyaz Alçı İzi (Perfect Continuous)",
     "tr": "Kıyafetlerin neden beyaz alçıyla kaplı? Koridordaki çatlak tavanı mı tamir ediyordun?",
     "ua": "Чому́ твій о́дяг у бі́лій штукату́рці? Ти ла́годив потрі́скану сте́лю в коридо́рі?",
@@ -24207,7 +24207,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Meyve Bahçesinde Ağaç Budama ve Yaprak İzi (Perfect Continuous)",
     "tr": "Ceketin neden kuru yapraklarla kaplı? Meyve bahçesindeki yaşlı elma ağaçlarını mı buduyordun?",
     "ua": "Чому́ твоя́ ку́ртка в сухо́му ли́сті? Ти обріза́в старі́ яблуне́ві дере́ва у фрукто́вому саду́?",
@@ -24305,7 +24305,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Denizcilik Okulunda Kürek Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin denizcilik okulunda ne zamandır kürek dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки веслува́ння в морські́й шко́лі?",
@@ -24501,7 +24501,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Çamurlu Bahçe Botları ve Sebze Bahçesi (Perfect Continuous)",
     "tr": "Bahçe botların neden kalın çamurla kaplı? Yağmurdan sonra sebze bahçesini mi kazıyordun?",
     "ua": "Чому́ твої́ садо́ві чо́боти в густо́му бру́ді? Ти копа́в горо́д пі́сля дощу́?",
@@ -24549,7 +24549,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Щоб пов'язати видимий теперішній стан ('boots covered in thick mud') із нещодавньою тривалою активністю, вживається 'Have/Has + підмет + been + V-ing?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_SIMPLE",
     "category": "Tamamlanmış İş ve Miktar - Ahşap Oyuncak Atölyesi Üretimi (Perfect Simple)",
     "tr": "Yetenekli oyuncak ustası bu hafta atölyede altı boyalı ahşap tren yaptı.",
@@ -24697,7 +24697,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Seramik Atölyesinde Sır Uygulaması ve Beyaz Lekeler (Perfect Continuous)",
     "tr": "Gömlek kolların neden beyaz sırla kaplı? Atölyede seramik sürahileri mi sırlıyordun?",
     "ua": "Чому́ рукави́ твоє́ї соро́чки в бі́лій глазу́рі? Ти глазурува́ла керамі́чні гле́чики в майсте́рні?",
@@ -24795,7 +24795,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Gençlik Merkezinde Çello Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kız kardeşin gençlik merkezinde ne zamandır çello dersi alıyor?",
     "ua": "Як до́вго твоя́ моло́дша сестра́ бере́ уро́ки гри на віолонче́лі в молоді́жному це́нтрі?",
@@ -24991,7 +24991,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Islak Kış Eldivenleri ve Kar Küreme (Perfect Continuous)",
     "tr": "Kış eldivenlerin neden bu kadar ıslak? Ön bahçede kar mı kürüyordun?",
     "ua": "Чому́ твої́ зимо́ві рукави́чки такі́ мо́крі? Ти розчища́в сніг у паліса́днику?",
@@ -25088,7 +25088,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('six carved wooden chairs') у межах незавершеного періоду ('this week') вживається 'has + V3 (made)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Çay Tüketimi (Negative Perfect Continuous)",
     "tr": "Ağabeyim doktorunun tavsiyesi yüzünden son zamanlarda demli çay içmiyor.",
@@ -25187,7 +25187,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Bahçede Ayçiçeği Ekimi ve Sarı Polen İzi (Perfect Continuous)",
     "tr": "Ellerin neden sarı polenle kaplı? Güneşli bahçede ayçiçeği tohumları mı ekiyordun?",
     "ua": "Чому́ тво́ї ру́ки в жо́втому пилку́? Ти саджа́ла насі́ння со́няшника в со́нячному саду́?",
@@ -25285,7 +25285,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kültür Merkezinde Piyano Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin kültür merkezinde ne zamandır piyano dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки гри на піані́но в культу́рному це́нтрі?",
@@ -25481,7 +25481,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Islak Kumla Kaplı Botlar ve Sahil Yürüyüşü (Perfect Continuous)",
     "tr": "Botların neden ıslak kumla kaplı? Deniz kenarındaki kumsalda mı yürüyordun?",
     "ua": "Чому́ твої́ череви́ки в мо́крому піску́? Ти гуля́ла по піща́ному пля́жу бі́ля мо́ря?",
@@ -25677,7 +25677,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Serada Orkide Bakımı ve Islak Eller (Perfect Continuous)",
     "tr": "Ellerin neden ıslak toprak ve yosunla kaplı? Serada yeni orkide saksılarını mı hazırlıyordun?",
     "ua": "Чому́ тво́ї ру́ки в мо́крій землі́ та мо́ху? Ти готува́ла нові́ горщики для орхіде́й у тепли́ці?",
@@ -25775,7 +25775,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Müzik Akademisinde Keman Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin müzik akademisinde ne zamandır keman dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки гри на скри́пці в музи́чній акаде́мії?",
@@ -25971,7 +25971,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Terli Alın ve Kumsal Boyunca Koşu (Perfect Continuous)",
     "tr": "Alnın neden bu kadar terli? Deniz kenarındaki kumsal boyunca hafif tempoda koşu mu yapıyordun?",
     "ua": "Чому́ твоє́ чоло́ таке́ спітні́ле? Ти бі́гав підтю́пцем вздовж піща́ного пля́жу бі́ля мо́ря?",
@@ -26167,7 +26167,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Toplum Salonunda Duvar Resmi Boyama (Perfect Continuous)",
     "tr": "Gömlek kolların neden parlak yeşil boyayla kaplı? Toplum salonunda duvar resmi mi boyuyordun?",
     "ua": "Чому́ рукави́ твоє́ї соро́чки в яскра́во-зеле́ній фа́рбі? Ти малюва́в насті́нний ро́зпис у грома́дському за́лі?",
@@ -26265,7 +26265,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Sanat Atölyesinde Çömlekçilik Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin sanat atölyesinde ne zamandır çömlekçilik dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки гонча́рства в худо́жній майсте́рні?",
@@ -26461,7 +26461,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Çamurlu Yürüyüş Botları ve Orman Patikası (Perfect Continuous)",
     "tr": "Yürüyüş botların neden çamurla kaplı? Yağmurdan sonra orman patikasında mı yürüyordun?",
     "ua": "Чому́ твої́ туристи́чні череви́ки в бру́ді? Ти гуля́в лісово́ю сте́жкою пі́сля дощу́?",
@@ -26657,7 +26657,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Serada Kaktüs Bakımı ve Toprak İzi (Perfect Continuous)",
     "tr": "Bahçe eldivenlerin neden kuru kumla kaplı? Cam serada küçük kaktüslerin saksısını mı değiştiriyordun?",
     "ua": "Чому́ твої́ садо́ві рукави́чки в сухо́му піску́? Ти переса́джувала мале́нькі ка́ктуси у скляні́й тепли́ці?",
@@ -26755,7 +26755,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Gençlik Merkezinde Resim Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin gençlik merkezinde ne zamandır yağlı boya dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки олі́йного жи́вопису в молоді́жному це́нтрі?",
@@ -26950,8 +26950,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Kızarmış Yanaklar ve Rüzgarlı Tepede Koşu (Perfect Continuous)",
     "tr": "Yanakların neden bu kadar kırmızı? Rüzgarlı tepede hafif tempoda koşu mu yapıyordun?",
     "ua": "Чому́ твої́ що́ки такі́ черво́ні? Ти бі́гала підтю́пцем на вітряно́му па́горбі?",
@@ -27147,7 +27147,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Çiçek Bahçesinde Gül Dikimi ve Toprak Lekesi (Perfect Continuous)",
     "tr": "Bahçe eldivenlerin neden nemli toprakla kaplı? Arka bahçede yeni gül fidanları mı dikiyordun?",
     "ua": "Чому́ твої́ садо́ві рукави́чки у воло́гій землі́? Ти саджа́ла нові́ кущі́ троя́нд на за́дньому дворі́?",
@@ -27245,7 +27245,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kültür Merkezinde Seramik Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin kültür merkezinde ne zamandır seramik dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки кера́міки в культу́рному це́нтрі?",
@@ -27440,8 +27440,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Belong to' є дієсловом стану і не приймає '-ing'; приналежність зі словом 'since' в однині виражається через 'has + V3 (belonged)'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Terli Yüz ve Orman Yolunda Koşu (Perfect Continuous)",
     "tr": "Yüzün neden bu kadar terli? Orman yolunda hafif tempoda koşu mu yapıyordun?",
     "ua": "Чому́ твоє́ обли́ччя таке́ спітні́ле? Ти бі́гав підтю́пцем лісово́ю доро́гою?",
@@ -27637,7 +27637,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Serada Lale Soğanı Ekimi ve Islak Eldivenler (Perfect Continuous)",
     "tr": "Bahçe eldivenlerin neden ıslak kil toprağıyla kaplı? Cam serada lale soğanları mı ekiyordun?",
     "ua": "Чому́ твої́ садо́ві рукави́чки у во́гкій глини́стій землі́? Ти саджа́ла цибу́лини тюльпа́нів у скляні́й тепли́ці?",
@@ -27735,7 +27735,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Sanat Akademisinde Heykel Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin sanat akademisinde ne zamandır heykel dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки ску́льптури в мисте́цькій акаде́мії?",
@@ -27931,7 +27931,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Dizlerde Çimen Lekesi ve Çiçek Tarhı Bakımı (Perfect Continuous)",
     "tr": "Dizlerin neden yeşil çimen lekeleriyle kaplı? Ön bahçedeki çiçek tarhlarının otlarını mı ayıklıyordun?",
     "ua": "Чому́ твої́ колі́на в зеле́них пля́мах від трави́? Ти поло́в бур'яни́ на квітника́х у паліса́днику?",
@@ -28127,7 +28127,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Sınıfta Tebeşir Tozu ve Harita Çizimi (Perfect Continuous)",
     "tr": "Ellerin neden beyaz tebeşir tozuyla kaplı? Sınıf tahtasına büyük bir harita mı çiziyordun?",
     "ua": "Чому́ тво́ї ру́ки в бі́лому кре́йдяному пилу́? Ти малюва́в вели́ку ка́рту на кла́сній до́шці?",
@@ -28225,7 +28225,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Spor Kulübünde Eskrim Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel spor kulübünde ne zamandır eskrim dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки фехтува́ння в місце́вому спорти́вному клу́бі?",
@@ -28421,7 +28421,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Dağınık Saçlar ve Rüzgarlı Kıyı Yolunda Bisiklet Sürme (Perfect Continuous)",
     "tr": "Saçların neden bu kadar dağınık? Rüzgarlı kıyı yolu boyunca bisiklet mi sürüyordun?",
     "ua": "Чому́ твоє́ воло́сся таке́ розкуйо́вджене? Ти ї́здила на велосипе́ді вздовж вітряно́ї берегово́ї сте́жки?",
@@ -28617,7 +28617,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Bahçede Ahududu Toplama ve Kırmızı Lekeler (Perfect Continuous)",
     "tr": "Parmakların neden kırmızı meyve lekeleriyle kaplı? Arka bahçede taze ahududu mu topluyordun?",
     "ua": "Чому́ тво́ї па́льці в черво́них я́гідних пля́мах? Ти збира́ла сві́жу мали́ну на за́дньому дворі́?",
@@ -28715,7 +28715,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kültür Merkezinde Kaligrafi Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel kültür merkezinde ne zamandır kaligrafi dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки калігра́фії в місце́вому культу́рному це́нтрі?",
@@ -28911,7 +28911,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Islak Pantolon Paçaları ve Taş Teras Yıkama (Perfect Continuous)",
     "tr": "Pantolon paçaların neden tamamen ıslak? Arka bahçedeki taş terası mı fırçalıyordun?",
     "ua": "Чому́ холо́ші твої́х штані́в зо́всім мо́крі? Ти мив ка́м'яну тера́су на за́дньому дворі́?",
@@ -29107,7 +29107,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Şömine Temizliği ve Kurum Lekeleri (Perfect Continuous)",
     "tr": "Ellerin ve yanakların neden siyah kurumla kaplı? Oturma odasındaki eski taş şömineyi mi temizliyordun?",
     "ua": "Чому́ тво́ї ру́ки та що́ки в чо́рній са́жі? Ти чи́стив ста́рий ка́м'яний камі́н у віта́льні?",
@@ -29205,7 +29205,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Kapalı Yüzme Havuzunda Yüzme Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin kapalı yüzme havuzunda ne zamandır yüzme dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки пла́вання в кри́тому басе́йні?",
@@ -29401,7 +29401,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Karlı Botlar ve Garaj Yolunu Küreme (Perfect Continuous)",
     "tr": "Botların neden beyaz karla kaplı? Kürekle ön garaj yolundaki karları mı temizliyordun?",
     "ua": "Чому́ твої́ чо́боти в бі́лому снігу́? Ти розчища́в лопа́тою сніг на під'їзні́й доро́зі до гаража́?",
@@ -29597,7 +29597,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Marangoz Atölyesinde Talaş ve Ahşap Zımparalama (Perfect Continuous)",
     "tr": "Gömleğin neden ince ahşap talaşıyla kaplı? Atölyede eski ceviz masayı mı zımparalıyordun?",
     "ua": "Чому́ твоя́ соро́чка в дрі́бній дерев'я́ній ти́рсі? Ти шліфува́в ста́рий горі́ховий стіл у майсте́рні?",
@@ -29695,7 +29695,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Denizcilik Okulunda Düğüm Atma Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel denizcilik okulunda ne zamandır navigasyon dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки навіга́ції в місце́вій морські́й шко́лі?",
@@ -29891,7 +29891,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Kuru Yapraklarla Kaplı Ceket ve Bahçe Süpürme (Perfect Continuous)",
     "tr": "Ceketin neden kuru yapraklarla kaplı? Bahçe tırmığıyla ön bahçedeki yaprakları mı topluyordun?",
     "ua": "Чому́ твоя́ ку́ртка в сухо́му ли́сті? Ти згріба́в садо́вими гра́блями ли́стя у паліса́днику?",
@@ -30087,7 +30087,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Arka Bahçede Çit Boyama ve Beyaz Boya Lekeleri (Perfect Continuous)",
     "tr": "Pantolonun neden beyaz boya lekeleriyle kaplı? Arka bahçedeki ahşap çiti mi boyuyordun?",
     "ua": "Чому́ твої́ штани́ в бі́лих пля́мах від фа́рби? Ти фарбува́в дерев'я́ний парка́н на за́дньому дворі́?",
@@ -30185,7 +30185,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Müzik Merkezinde Gitar Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel müzik merkezinde ne zamandır klasik gitar dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки класи́чної гіта́ри в місце́вому музи́чному це́нтрі?",
@@ -30381,7 +30381,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Çamurlu Dizler ve Bahçede Yabani Ot Temizliği (Perfect Continuous)",
     "tr": "Pantolonunun dizleri neden çamurla kaplı? Yağmurdan sonra sebze tarhındaki yabani otları mı temizliyordun?",
     "ua": "Чому́ колі́на твої́х штані́в у бру́ді? Ти поло́в бур'яни́ на овоче́вій гря́дці пі́сля дощу́?",
@@ -30577,7 +30577,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Çömlekçi Çarkında Kil Şekillendirme ve Gri Kil İzi (Perfect Continuous)",
     "tr": "Ellerin neden gri kille kaplı? Çömlekçi çarkında seramik vazolar mı şekillendiriyordun?",
     "ua": "Чому́ тво́ї ру́ки в сі́рій гли́ні? Ти ліпи́ла керамі́чні ва́зи на гонча́рному кру́зі?",
@@ -30674,8 +30674,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Spor Merkezinde Okçuluk Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel spor merkezinde ne zamandır okçuluk dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки стрільби́ з лу́ка в місце́вому спорти́вному це́нтрі?",
@@ -30871,7 +30871,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Karlı Omuzlar ve Ahşap Verandayı Süpürme (Perfect Continuous)",
     "tr": "Saçların ve omuzların neden beyaz karla kaplı? Ahşap verandadaki karları mı süpürüyordun?",
     "ua": "Чому́ твоє́ воло́сся та пле́чі в бі́лому снігу́? Ти зміта́в сніг із дерев'я́ної вера́нди?",
@@ -31067,7 +31067,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Arka Bahçede Kümes Boyama ve Mavi Boya İzi (Perfect Continuous)",
     "tr": "Gömlek kolların neden açık mavi boyayla kaplı? Arka bahçedeki ahşap tavuk kümesini mi boyuyordun?",
     "ua": "Чому́ рукави́ твоє́ї соро́чки в блаки́тній фа́рбі? Ти фарбува́в дерев'я́ний ку́рник на за́дньому дворі́?",
@@ -31165,7 +31165,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Sanat Merkezinde Suluboya Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel sanat merkezinde ne zamandır suluboya dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки акваре́льного жи́вопису в місце́вому мисте́цькому це́нтрі?",
@@ -31361,7 +31361,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Tozlu Eldivenler ve Tavan Arası Kitap Kolileri (Perfect Continuous)",
     "tr": "Eldivenlerin neden gri tozla kaplı? Tavan arasındaki eski kitap kolilerini mi düzenliyordun?",
     "ua": "Чому́ твої́ рукави́чки в сі́рому пилу́? Ти розбира́ла старі́ коро́бки з кни́гами на гори́щі?",
@@ -31557,7 +31557,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Arka Bahçede Pergola Boyama ve Krem Boya İzi (Perfect Continuous)",
     "tr": "Ellerin ve bileklerin neden krem rengi boyayla kaplı? Arka bahçedeki ahşap pergolayı mı boyuyordun?",
     "ua": "Чому́ тво́ї ру́ки та зап'я́стя у кре́мовій фа́рбі? Ти фарбува́в дерев'я́ну перго́лу на за́дньому дворі́?",
@@ -31654,8 +31654,8 @@ const PPCS_QUESTION_BANK = [
     "expUA": "'Know' є дієсловом стану без '-ing'; стани, що тривають від минулої події ('since + Simple Past') дотепер, передаються через 'have/has + V3'."
   },
   {
-    "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Müzik Okulunda Çello Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel müzik okulunda ne zamandır çello dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки гри на віолонче́лі в місце́вій музи́чній шко́лі?",
@@ -31851,7 +31851,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Talaşla Kaplı Ayakkabılar ve Odunluk Düzenleme (Perfect Continuous)",
     "tr": "Ayakkabıların neden ince odun talaşıyla kaplı? Arka bahçedeki odunlukta odunları mı diziyordun?",
     "ua": "Чому́ тво́ї череви́ки в дрі́бній дерев'я́ній ти́рсі? Ти склада́в дрова́ в дрові́тні на за́дньому дворі́?",
@@ -32047,7 +32047,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Serada Orkide Saksısı Boyama ve Turuncu Boya İzi (Perfect Continuous)",
     "tr": "Parmakların neden parlak turuncu boyayla kaplı? Cam serada pişmiş toprak çiçek saksılarını mı boyuyordun?",
     "ua": "Чому́ тво́ї па́льці в яскра́во-помара́нчевій фа́рбі? Ти фарбува́ла гли́няні квітко́ві го́рщики у скляні́й тепли́ці?",
@@ -32145,7 +32145,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Müzik Akademisinde Flüt Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel müzik akademisinde ne zamandır yan flüt dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки гри на фле́йті в місце́вій музи́чній акаде́мії?",
@@ -32341,7 +32341,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Kömür Tozuyla Kaplı Eldivenler ve Bahçe Mangalı Temizliği (Perfect Continuous)",
     "tr": "Eldivenlerin neden siyah kömür tozuyla kaplı? Arka bahçedeki taş mangalı mı temizliyordun?",
     "ua": "Чому́ твої́ рукави́чки в чо́рному ву́гільному пилу́? Ти чи́стив ка́м'яний манга́л на за́дньому дворі́?",
@@ -32537,7 +32537,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Küçük Matbaada Davetiye Basımı ve Mürekkep İzi (Perfect Continuous)",
     "tr": "Ellerin neden koyu mor mürekkeple kaplı? Küçük matbaada düğün davetiyeleri mi basıyordun?",
     "ua": "Чому́ тво́ї ру́ки в те́мно-фіоле́товому чорни́лі? Ти друкува́в весі́льні запро́шення в мале́нькій друка́рні?",
@@ -32635,7 +32635,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Halk Müziği Kulübünde Akordeon Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Küçük kuzenin yerel halk müziği kulübünde ne zamandır akordeon dersi alıyor?",
     "ua": "Як до́вго твій моло́дший двою́рідний брат бере́ уро́ки гри на акордео́ні в місце́вому клу́бі наро́дної му́зики?",
@@ -32831,7 +32831,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Kuru Samanla Kaplı Botlar ve Ahır Temizliği (Perfect Continuous)",
     "tr": "Botların neden kuru sarı samanla kaplı? Ahırdaki at bölmesini mi temizliyordun?",
     "ua": "Чому́ тво́ї чо́боти в сухі́й жо́втій соло́мі? Ти прибира́в коню́шню в сара́ї?",
@@ -33027,7 +33027,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Pastane Mutfağında Çikolatalı Trüf Hazırlama (Perfect Continuous)",
     "tr": "Önlüğün neden erimiş çikolatayla kaplı? Pastane mutfağında çikolatalı trüf mü hazırlıyordun?",
     "ua": "Чому́ твій фарту́х у розто́пленому шокола́ді? Ти готува́ла шокола́дні трю́фелі на ку́хні конди́терської?",
@@ -33125,7 +33125,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Şehir Konservatuvarında Arp Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Büyük yeğenin şehir konservatuvarında ne zamandır arp dersi alıyor?",
     "ua": "Як до́вго твій ста́рший племі́нник бере́ уро́ки гри на а́рфі в міські́й консервато́рії?",
@@ -33321,7 +33321,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Kollarında Çizikler ve Dikenli Böğürtlen Çalıları Budama (Perfect Continuous)",
     "tr": "Kolların neden küçük çiziklerle kaplı? Bahçe duvarı boyunca dikenli böğürtlen çalılarını mı buduyordun?",
     "ua": "Чому́ тво́ї ру́ки в дрі́бних подря́пинах? Ти обріза́в колю́чі кущі́ ожи́ни вздовж садо́вої стіни́?",
@@ -33517,7 +33517,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Serada Zencefilli Kurabiye Süsleme ve Pudra Şekeri (Perfect Continuous)",
     "tr": "Ellerin neden beyaz pudra şekeriyle kaplı? Mutfakta taze zencefilli kurabiyeleri mi süslüyordun?",
     "ua": "Чому́ тво́ї ру́ки в бі́лій цукро́вій пу́дрі? Ти прикраша́ла сві́же імби́рне пе́чиво на ку́хні?",
@@ -33615,7 +33615,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Belediye Sanat Okulunda Heykel Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Büyük yeğenin belediye sanat okulunda ne zamandır kil heykel dersi alıyor?",
     "ua": "Як до́вго твій ста́рший племі́нник бере́ уро́ки лі́плення з гли́ни в муніципа́льній худо́жній шко́лі?",
@@ -33811,7 +33811,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Kollarında Çam Reçinesi ve Çam Dalları Budama (Perfect Continuous)",
     "tr": "Ellerin neden yapışkan çam reçinesiyle kaplı? Arka bahçedeki yaşlı çam ağacının kuru dallarını mı buduyordun?",
     "ua": "Чому́ тво́ї ру́ки в ли́пкій сосно́вій смолі́? Ти обріза́в сухі́ гі́лки старо́ї сосни́ на за́дньому дворі́?",
@@ -33908,7 +33908,7 @@ const PPCS_QUESTION_BANK = [
     "expUA": "Для конкретної завершеної кількості ('four warm trays of cinnamon rolls') у межах незавершеного періоду ('this morning') вживається 'has + V3 (baked)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "PERFECT_CONT",
     "category": "Olumsuz Süreç - Son Zamanlarda Kızarmış Hamur Tatlısı Tüketimi (Negative Perfect Continuous)",
     "tr": "Küçük yeğenim diş telinin bakımı yüzünden son zamanlarda sert karamelli şekerler yemiyor.",
@@ -34007,7 +34007,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Güneşli Atölyede Pastel Portre Çizimi ve Toz İzi (Perfect Continuous)",
     "tr": "Gömlek kolların neden mavi pastel tozuyla kaplı? Güneşli atölyede pastel portreler mi çiziyordun?",
     "ua": "Чому́ рукави́ твоє́ї соро́чки в блаки́тному пасте́льному пилу́? Ти малюва́ла пасте́льні портре́ти в со́нячній сту́дії?",
@@ -34105,7 +34105,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - El Sanatları Merkezinde Çömlekçilik Dersi Süresi (Perfect Continuous Wh-)",
     "tr": "Büyük yeğenin toplum el sanatları merkezinde ne zamandır çömlekçilik dersi alıyor?",
     "ua": "Як до́вго твоя́ ста́рша племі́нниця бере́ уро́ки гонча́рства в громадсько́му це́нтрі реме́сел?",
@@ -34301,7 +34301,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz - Çamurlu Bahçe Çizmeleri ve Meyve Bahçesinde Fidan Çukuru Kazma (Perfect Continuous)",
     "tr": "Bahçe çizmelerin neden ıslak çamurla kaplı? Meyve bahçesinde genç fidanlar için çukur mu kazıyordun?",
     "ua": "Чому́ твої́ садо́ві чо́боти в мо́крому бру́ді? Ти копа́в я́ми для молоди́х са́джанців у фрукто́вому саду́?",
@@ -34595,7 +34595,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Yenilenebilir Enerji Projesinde Mühendislik Çalışması (Perfect Continuous Wh-)",
     "tr": "Çevre mühendisleri kıyıdaki rüzgar türbini çiftliğinin elektrik şebekesini ne zamandır test ediyorlar?",
     "ua": "Як до́вго інжене́ри-еко́логи тесту́ють електромере́жу прибере́жної вітрово́ї електроста́нції?",
@@ -34791,7 +34791,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Laboratuvarda Kimyasal Çözelti Karıştırma (Perfect Continuous)",
     "tr": "Laboratuvar önlüğün neden parlak sarı lekelerle kaplı? Sabahki dersten beri sülfür çözeltilerini mi karıştırıyordun?",
     "ua": "Чому́ твій лаборато́рний хала́т у яскра́во-жо́втих пля́мах? Ти змі́шував розчи́ни сі́рки з ра́нкової ле́кції?",
@@ -34987,7 +34987,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Teknik Süreç - Restorasyon Atölyesinde Fresk Onarımı (Perfect Continuous)",
     "tr": "Sanat restoratörleri, eski katedralin kubbesindeki nem hasarını tespit ettiklerinden beri duvar fresklerini dikkatle temizliyorlar.",
     "ua": "Реставра́тори мисте́цтва рете́льно очи́щують насті́нні фре́ски з того́ ча́су, як вияви́ли пошко́дження від воло́ги на ку́полі старо́го собо́ру.",
@@ -35085,7 +35085,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Lojistik ve Tedarik Zinciri Koordinasyonu (Perfect Continuous Wh-)",
     "tr": "Gümrük memurları limandaki soğutmalı kargo konteynerlerini ne zamandır denetliyorlar?",
     "ua": "Як до́вго ми́тні інспе́ктори перевіря́ють рефрижера́торні ванта́жні конте́йнери в порту́?",
@@ -35281,7 +35281,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Sera Laboratuvarında Toprak Gübresi Hazırlama (Perfect Continuous)",
     "tr": "Bahçe eldivenlerin neden koyu kahverengi torfla kaplı? Sabah yağmurundan beri gül fidanları için organik kompost mu karıştırıyordun?",
     "ua": "Чому́ тво́ї садо́ві рукави́чки в те́мно-кори́чневому то́рфі? Ти змі́шував органі́чний компо́ст для троя́нд із ра́нкового дощу́?",
@@ -35477,7 +35477,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Gözlem - Volkanoloji İstasyonunda Sismik İzleme (Perfect Continuous)",
     "tr": "Jeologlar, krater gölündeki su sıcaklığı aniden yükseldiğinden beri yer altı sarsıntılarını kesintisiz izliyorlar.",
     "ua": "Гео́логи безпере́рвно сте́жать за підзе́мними по́штовхами з того́ ча́су, як температу́ра води́ в кра́терному о́зері рапто́во підняла́ся.",
@@ -35575,7 +35575,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Konser Salonunda Akustik Kalibrasyon Süresi (Perfect Continuous Wh-)",
     "tr": "Akustik mühendisleri büyük senfoni salonundaki ses sistemini ne zamandır kalibre ediyorlar?",
     "ua": "Як до́вго інжене́ри-аку́стики калібру́ють звукову́ систе́му у вели́кому симфоні́чному за́лі?",
@@ -35771,7 +35771,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Heykel Atölyesinde Alçı Kalıp Dökümü (Perfect Continuous)",
     "tr": "Atölye önlüğün neden beyaz alçı tozuyla kaplı? Sabah toplantısından beri mimari büst kalıpları mı döküyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у бі́лому гі́псовому пилу́? Ти відлива́в гі́псові фо́рми для бю́стів із ра́нкової нара́ди?",
@@ -35967,7 +35967,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Okyanus Bilimi Laboratuvarında Akıntı Ölçümü (Perfect Continuous)",
     "tr": "Okyanus bilimciler, kuzey fiyordunda tuzluluk oranları beklenmedik şekilde düştüğünden beri derin su akıntılarını dikkatle ölçüyorlar.",
     "ua": "Океано́логи рете́льно вимі́рюють глибоково́дні те́чії з того́ ча́су, як рі́вень со́лі в півні́чному фьо́рді несподі́вано зни́зився.",
@@ -36065,7 +36065,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Tarım Araştırma Merkezinde Sulama Sistemi Testi (Perfect Continuous Wh-)",
     "tr": "Ziraat teknisyenleri kurak vadideki damla sulama pompalarını ne zamandır test ediyorlar?",
     "ua": "Як до́вго агроте́хніки тесту́ють насо́си кра́пельного зро́шення в посу́шливій доли́ні?",
@@ -36261,7 +36261,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Baskı Atölyesinde Gravür Mürekkebi Hazırlama (Perfect Continuous)",
     "tr": "İş önlüğün neden koyu lacivert baskı mürekkebiyle kaplı? Sabah seminerinden beri litografi plakaları için yağlı mürekkep mi karıştırıyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у те́мно-си́ній друка́рській фа́рбі? Ти змі́шував олі́йне чорни́ло для літогра́фії з ра́нкового семіна́ру?",
@@ -36457,7 +36457,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Atmosfer Araştırma İstasyonunda Veri Toplama (Perfect Continuous)",
     "tr": "Atmosfer bilimcileri, kıyı şeridindeki hava basıncı hızla düştüğünden beri rüzgar modellerini yakından takip ediyorlar.",
     "ua": "Атмосфе́рні вче́ні пи́льно сте́жать за вітрови́ми пото́ками з того́ ча́су, як атмосфе́рний тиск на узбере́жжі стрі́мко впав.",
@@ -36555,7 +36555,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Deniz Araştırma Ekibinde Sonar Kalibrasyonu (Perfect Continuous Wh-)",
     "tr": "Deniz teknisyenleri kuzey yarımadası açıklarındaki sonar şamandıralarını ne zamandır kalibre ediyorlar?",
     "ua": "Як до́вго морські́ те́хніки калібру́ють гідроакусти́чні буї́ бі́ля берегі́в півні́чного піво́строва?",
@@ -36751,7 +36751,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Optik Atölyesinde Mercek Parlatma (Perfect Continuous)",
     "tr": "İş tulumun neden ince bakır talaşıyla kaplı? Sabah vardiyasından beri antika teleskop merceklerini mi parlatıyordun?",
     "ua": "Чому́ твій робо́чий комбінезо́н у дрі́бній мі́дній ти́рсі? Ти полірува́в лі́нзи антиква́рного телеско́па з ра́нкової змі́ни?",
@@ -36947,7 +36947,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Hidroloji İstasyonunda Yer Altı Suyu İzleme (Perfect Continuous)",
     "tr": "Hidrologlar, bölgedeki mevsimlik yağışlar belirgin biçimde azaldığından beri yer altı suyu seviyelerini yakından izliyorlar.",
     "ua": "Гідро́логи пи́льно сте́жать за рі́внем ґрунто́вих вод з того́ ча́су, як сезо́нні о́пади в регіо́ні помі́тно зменши́лися.",
@@ -37045,7 +37045,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Altyapı Mühendisliğinde Köprü Halatı Denetimi (Perfect Continuous Wh-)",
     "tr": "İnşaat mühendisleri boğaz üzerindeki asma köprünün çelik halatlarını ne zamandır denetliyorlar?",
     "ua": "Як до́вго інжене́ри-будіве́льники перевіря́ють стале́ві тро́си підвісно́го мо́сту че́рез прото́ку?",
@@ -37241,7 +37241,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Taş Yontma Atölyesinde Mermer Kabartma (Perfect Continuous)",
     "tr": "Atölye gömleğin neden ince beyaz mermer tozuyla kaplı? Sabah vardiyasından beri katedral cephesi için taş kabartmalar mı yontuyordun?",
     "ua": "Чому́ твоя́ робо́ча соро́чка в дрі́бному бі́лому мармуро́вому пилу́? Ти виті́сував ка́м'яні барельє́фи для фаса́ду собо́ру з ра́нкової змі́ни?",
@@ -37437,7 +37437,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Orman Ekolojisi İstasyonunda Toprak Analizi (Perfect Continuous)",
     "tr": "Orman ekologları, dağ yamacındaki büyük yangın geçen yaz söndürüldüğünden beri toprak mikroorganizmalarını dikkatle inceliyorlar.",
     "ua": "Лісові́ еко́логи рете́льно досліджу́ють ґрунтові́ мікрооргані́зми з того́ ча́су, як мину́лого лі́та загаси́ли вели́ку поже́жу на гірсько́му схи́лі.",
@@ -37535,7 +37535,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Jeotermal Enerji Tesisinde Boru Hattı Denetimi (Perfect Continuous Wh-)",
     "tr": "Mekanik teknisyenleri dağ vadisindeki jeotermal tesisin basınç vanalarını ne zamandır denetliyorlar?",
     "ua": "Як до́вго меха́ніки перевіря́ють кла́пани ти́ску геотерма́льної ста́нції в гірські́й доли́ні?",
@@ -37731,7 +37731,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Seramik Sırlama Atölyesinde Mineral Boya (Perfect Continuous)",
     "tr": "Atölye önlüğün neden turkuaz mineral sırıyla kaplı? Sabahki fırın kontrolünden beri el yapımı porselen vazoları mı sırlıyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у бірюзо́вій мінера́льній глазу́рі? Ти глазурува́ла порцеля́нові ва́зи ручно́ї робо́ти з ра́нкової переві́рки пе́чі?",
@@ -37927,7 +37927,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Kutup Buzulu Sondajı ve İklim Analizi (Perfect Continuous)",
     "tr": "İklim araştırmacıları, derin buz çekirdeklerini geçen kış çıkardıklarından beri eski atmosfer gazlarını dikkatle inceliyorlar.",
     "ua": "Дослі́дники клі́мату рете́льно вивча́ють да́вні атмосфе́рні га́зи з того́ ча́су, як мину́лої зими́ ви́тягли глибо́кі льодові́ ке́рни.",
@@ -38025,7 +38025,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Telekomünikasyon Merkezinde Fiber Hat Testi (Perfect Continuous Wh-)",
     "tr": "Ağ teknisyenleri dağ geçidi boyunca uzanan fiber optik kabloları ne zamandır test ediyorlar?",
     "ua": "Як до́вго мереже́ві те́хніки тесту́ють оптоволоко́нні ка́белі вздовж гірсько́го перева́лу?",
@@ -38221,7 +38221,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Tekstil Boyama Atölyesinde Doğal İndigo Boyası (Perfect Continuous)",
     "tr": "Atölye eldivenlerin neden koyu çivit mavisi boyayla kaplı? Sabahki kalite kontrolünden beri el dokuması keten kumaşları mı boyuyordun?",
     "ua": "Чому́ твої́ робо́чі рукави́чки в те́мно-си́ній фа́рбі і́ндиго? Ти фарбува́ла домотка́ні лляні́ ткани́ни з ра́нкової переві́рки я́кості?",
@@ -38417,7 +38417,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Botanik Araştırma Merkezinde Tohum Çimlendirme İzleme (Perfect Continuous)",
     "tr": "Bitki genetikçileri, yüksek rakımlı vadiye soğuk hava dalgası ulaştığından beri nadir alp tohumlarının çimlenme oranlarını yakından takip ediyorlar.",
     "ua": "Гене́тики росли́н пи́льно сте́жать за темпа́ми пророста́ння рі́дкісного альпі́йського насі́ння з того́ ча́су, як у високогі́рну доли́ну прийшло́ похолода́ння.",
@@ -38515,7 +38515,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Denizcilik Tersanesinde Gemi Gövdesi Kaynak Kontrolü (Perfect Continuous Wh-)",
     "tr": "Gemi mühendisleri kuru havuzdaki araştırma gemisinin çelik gövdesini ne zamandır ultrasonla denetliyorlar?",
     "ua": "Як до́вго суднобудівні́ інжене́ри перевіря́ють ультразву́ком стале́вий ко́рпус дослі́дницького су́дна в сухо́му до́ку?",
@@ -38711,7 +38711,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Ciltleme Atölyesinde Altın Varak ve Tutkal (Perfect Continuous)",
     "tr": "Atölye önlüğün neden koyu amber rengi kitap tutkalıyla kaplı? Sabahki teslimattan beri nadir deri ciltli el yazmalarını mı onarıyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у те́мно-буршти́новому книжко́вому кле́ї? Ти реставрува́в рі́дкісні руко́писи в шкіряні́й паліту́рці з ра́нкової доста́вки?",
@@ -38907,7 +38907,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Kıyı Ekosistemi Araştırma İstasyonunda Göç İzleme (Perfect Continuous)",
     "tr": "Ornitologlar, kuzey sulak alanındaki su seviyesi geçen ay yükseldiğinden beri göçmen kıyı kuşlarının davranışlarını yakından gözlemliyorlar.",
     "ua": "Орніто́логи пи́льно спостеріга́ють за поведі́нкою перелі́тних берегови́х птахі́в з того́ ча́су, як мину́лого мі́сяця підня́вся рі́вень води́ в півні́чному водно-боло́тному угідді.",
@@ -39005,7 +39005,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Enerji İletim Hattında Trafo Bakımı (Perfect Continuous Wh-)",
     "tr": "Elektrik teknisyenleri dağ geçidindeki yüksek gerilim trafolarını ne zamandır denetliyorlar?",
     "ua": "Як до́вго електроте́хніки перевіря́ють високово́льтні трансформа́тори на гірсько́му перева́лі?",
@@ -39201,7 +39201,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Vitray Atölyesinde Lehim ve Kurşun Şeritler (Perfect Continuous)",
     "tr": "Atölye eldivenlerin neden gri lehim tozuyla kaplı? Sabahki kalıp kontrolünden beri katedral pencereleri için vitray cam panelleri mi lehimliyordun?",
     "ua": "Чому́ твої́ робо́чі рукави́чки в сі́рому пилу́ припо́ю? Ти спа́ював вітра́жні скляні́ пане́лі для ві́кон собо́ру з ра́нкової переві́рки шабло́нів?",
@@ -39397,7 +39397,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Sismoloji İstasyonunda Fay Hattı İzleme (Perfect Continuous)",
     "tr": "Sismologlar, geçen ay kıyı açıklarında hafif bir deprem meydana geldiğinden beri bölgesel fay hatlarını yakından izliyorlar.",
     "ua": "Сейсмо́логи пи́льно сте́жать за регіона́льними розло́мами з того́ ча́су, як мину́лого мі́сяця бі́ля узбере́жжя ста́вся слабки́й землетру́с.",
@@ -39495,7 +39495,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Uzay Teknolojileri Laboratuvarında Sensör Kalibrasyonu (Perfect Continuous Wh-)",
     "tr": "Havacılık teknisyenleri meteoroloji uydusundaki navigasyon sensörlerini ne zamandır kalibre ediyorlar?",
     "ua": "Як до́вго авіаці́йні те́хніки калібру́ють навігаці́йні да́тчики метеорологі́чного супу́тника?",
@@ -39691,7 +39691,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Çömlek Atölyesinde Kırmızı Kil Kiremit Şekillendirme (Perfect Continuous)",
     "tr": "Atölye çizmelerin neden ince kırmızı kil tozuyla kaplı? Sabahki fırın kontrolünden beri manastır çatısı için pişmiş toprak kiremitler mi şekillendiriyordun?",
     "ua": "Чому́ твої́ робо́чі чо́боти в дрі́бному черво́ному гли́няному пилу́? Ти формува́в терако́тову черепи́цю для да́ху монастиря́ з ра́нкової переві́рки пе́чі?",
@@ -39887,7 +39887,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Kıyı Buzulu Gözlem İstasyonunda Veri Kaydı (Perfect Continuous)",
     "tr": "Buzul bilimcileri, geçen baharda kuzey koyunda büyük bir buz kütlesi koptuğundan beri kıyı erime hızlarını kesintisiz kaydediyorlar.",
     "ua": "Гляціо́логи безпере́рвно фіксу́ють шви́дкість берегово́го та́нення з того́ ча́су, як мину́лої весни́ в півні́чній зато́ці відколо́лася вели́ка крижана́ бри́ла.",
@@ -39985,7 +39985,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Demiryolu Sinyalizasyon Sisteminde Bakım Süresi (Perfect Continuous Wh-)",
     "tr": "Sinyalizasyon teknisyenleri dağ tüneli boyunca uzanan otomatik ray sensörlerini ne zamandır test ediyorlar?",
     "ua": "Як до́вго те́хніки сигналіза́ції тесту́ють автомати́чні ре́йкові да́тчики вздовж гірсько́го туне́лю?",
@@ -40181,7 +40181,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Marangozluk Atölyesinde Ceviz Ağacı Zımparalama (Perfect Continuous)",
     "tr": "Atölye gömleğin neden ince ceviz ağacı talaşıyla kaplı? Sabahki teslimattan beri kütüphane okuma salonu için meşe masaları mı zımparalıyordun?",
     "ua": "Чому́ твоя́ робо́ча соро́чка в дрі́бній горі́ховій ти́рсі? Ти шліфува́в дубо́ві столи́ для чита́льного за́лу бібліоте́ки з ра́нкової доста́вки?",
@@ -40377,7 +40377,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Botanik Araştırma Laboratuvarında Tohum Filizlendirme İzleme (Perfect Continuous)",
     "tr": "Bitki fizyologları, geçen ay seranın nem kontrol sistemi arızalandığından beri nadir orkide fidelerinin yaprak gelişimini yakından takip ediyorlar.",
     "ua": "Фізіо́логи росли́н пи́льно сте́жать за ро́звитком ли́стя рі́дкісних са́джанців орхіде́ї з того́ ча́су, як мину́лого мі́сяця в тепли́ці ви́йшла з ла́ду систе́ма контро́лю воло́гості.",
@@ -40475,7 +40475,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Yenilenebilir Enerji Sahasında Rüzgar Türbini Kanat Denetimi (Perfect Continuous Wh-)",
     "tr": "Havacılık teknisyenleri açık deniz rüzgar türbinlerinin karbon fiber kanatlarını ne zamandır ultrasonla denetliyorlar?",
     "ua": "Як до́вго авіаці́йні те́хніки перевіря́ють ультразву́ком вуглепла́стикові ло́паті морськи́х вітрови́х турбі́н?",
@@ -40671,7 +40671,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Demirci Atölyesinde Kömür İsi ve Ferforje Şekillendirme (Perfect Continuous)",
     "tr": "Atölye önlüğün neden siyah kömür isiyle kaplı? Sabahki ocak yakımından beri tarihi saray kapısı için ferforje parmaklıklar mı dövüyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у чо́рній ву́гільній са́жі? Ти кува́в ко́вані ґра́ти для пала́цових ворі́т із ра́нкового розпа́лювання го́рна?",
@@ -40867,7 +40867,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Deniz Biyolojisi İstasyonunda Plankton İzleme (Perfect Continuous)",
     "tr": "Deniz mikrobiyologları, geçen ay kıyı sularının sıcaklığı belirgin biçimde değiştiğinden beri biyolüminesans plankton yoğunluğunu yakından takip ediyorlar.",
     "ua": "Морські́ мікробіо́логи пи́льно сте́жать за щі́льністю біолюмінесце́нтного планкто́ну з того́ ча́су, як мину́лого мі́сяця температу́ра прибере́жних вод помі́тно зміни́лася.",
@@ -40965,7 +40965,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Dağ Geçidi Viyadüğünde Çelik Halat Denetimi (Perfect Continuous Wh-)",
     "tr": "Demiryolu mühendisleri kanyon viyadüğü boyunca uzanan çelik taşıyıcı halatları ne zamandır denetliyorlar?",
     "ua": "Як до́вго залізни́чні інжене́ри перевіря́ють стале́ві несу́чі тро́си вздовж віаду́ка над уще́линою?",
@@ -41161,7 +41161,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Saatçilik Atölyesinde Bronz Talaşı ve Usturlap Kadranı (Perfect Continuous)",
     "tr": "Atölye önlüğün neden ince bronz talaşıyla kaplı? Sabahki denetimden beri antika usturlap kadranlarını mı parlatıyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у дрі́бній бро́нзовій стру́жці? Ти полірува́в цифербла́ти антиква́рних астроля́бій із ра́нкової переві́рки?",
@@ -41357,7 +41357,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Toprak Bilimi İstasyonunda Erozyon İzleme (Perfect Continuous)",
     "tr": "Toprak bilimcileri, geçen ay şiddetli fırtına kıyı uçurumlarını aşındırdığından beri tortu kaybı oranlarını yakından izliyorlar.",
     "ua": "Ґрунтозна́вці пи́льно сте́жать за те́мпами втра́ти оса́дових порід з того́ ча́су, як мину́лого мі́сяця си́льний шторм розми́в берегові́ ске́лі.",
@@ -41455,7 +41455,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Hidroelektrik Barajında Türbin Kontrolü (Perfect Continuous Wh-)",
     "tr": "Mekanik teknisyenleri dağ barajındaki hidroelektrik türbin şaftlarını ne zamandır ultrasonla denetliyorlar?",
     "ua": "Як до́вго меха́ніки перевіря́ють ультразву́ком ва́ли гідроелектри́чних турбі́н на гірські́й гре́блі?",
@@ -41651,7 +41651,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Bakır İşleme Atölyesinde Patina ve Oksit Tozu (Perfect Continuous)",
     "tr": "Atölye önlüğün neden yeşil bakır oksit tozuyla kaplı? Sabahki teslimattan beri tarihi kütüphane kubbesi için bakır çatı levhaları mı parlatıyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у зеле́ному пилу́ о́ксиду мі́ді? Ти полірува́в мі́дні покріве́льні листи́ для ку́пола істори́чної бібліоте́ки з ра́нкової доста́вки?",
@@ -41847,7 +41847,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Volkanoloji İstasyonunda Gaz Emisyonu İzleme (Perfect Continuous)",
     "tr": "Jeokimyacılar, geçen ay ana krater ağzında yeni bir buhar yarığı açıldığından beri volkanik gaz emisyonlarını yakından izliyorlar.",
     "ua": "Геохі́міки пи́льно сте́жать за ви́кидами вулкані́чних га́зів з того́ ча́су, як мину́лого мі́сяця на кра́ї головно́го кра́тера утвори́лася нова́ парова́ трі́щина.",
@@ -41945,7 +41945,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Aerodinamik Araştırma Tesisinde Kanat Flap Testi (Perfect Continuous Wh-)",
     "tr": "Aerodinamik teknisyenleri ses üstü rüzgar tünelindeki kanat flap aktüatörlerini ne zamandır test ediyorlar?",
     "ua": "Як до́вго аеродинамі́чні те́хніки тесту́ють при́води закри́лків у надзвукові́й аеродинамі́чній трубі́?",
@@ -42141,7 +42141,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Org Yapım Atölyesinde Kırmızı Sedir Talaşı (Perfect Continuous)",
     "tr": "Atölye gömleğin neden ince kırmızı sedir ağacı talaşıyla kaplı? Sabahki akort kontrolünden beri tarihi katedral orgu için ahşap borular mı yontuyordun?",
     "ua": "Чому́ твоя́ робо́ча соро́чка в дрі́бній ти́рсі черво́ного ке́дра? Ти виті́сував дерев'я́ні тру́би для істори́чного собо́рного орга́на з ра́нкової переві́рки настро́ювання?",
@@ -42337,7 +42337,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Buzul Gölü Hidrolojisi İzleme İstasyonu (Perfect Continuous)",
     "tr": "Hidroloji araştırmacıları, geçen ay yukarı vadideki buzul seti erimeye başladığından beri dağ nehrinin akış hızını yakından izliyorlar.",
     "ua": "Дослі́дники-гідро́логи пи́льно сте́жать за шви́дкістю течії́ гірсько́ї рі́чки з того́ ча́су, як мину́лого мі́сяця у ве́рхній доли́ні поча́в та́нути льодовико́вий бар'є́р.",
@@ -42435,7 +42435,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Deniz Tabanı Araştırma Gemisinde Akustik Sensör Kalibrasyonu (Perfect Continuous Wh-)",
     "tr": "Oşinografi teknisyenleri kuzey kıta sahanlığındaki deniz tabanı hidrofon dizilerini ne zamandır kalibre ediyorlar?",
     "ua": "Як до́вго океанографі́чні те́хніки калібру́ють до́нні гідрофо́нні реші́тки на півні́чному континента́льному ше́льфі?",
@@ -42631,7 +42631,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Çömlekçi Atölyesinde Beyaz Porselen Çamuru (Perfect Continuous)",
     "tr": "Atölye önlüğün neden ince beyaz porselen çamuruyla kaplı? Sabahki teslimattan beri müze sergisi için el yapımı seramik kaplar mı şekillendiriyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у бі́лій порцеля́новій гли́ні? Ти ліпи́в керамі́чні посу́дини ручно́ї робо́ти для музе́йної ви́ставки з ра́нкової доста́вки?",
@@ -42827,7 +42827,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Kutup Araştırma İstasyonunda Atmosferik Radyasyon İzleme (Perfect Continuous)",
     "tr": "Atmosfer fizikçileri, geçen ay yüksek enlemlerde güçlü bir jeomanyetik fırtına meydana geldiğinden beri stratosferik ozon yoğunluğunu yakından izliyorlar.",
     "ua": "Атмосфе́рні фі́зики пи́льно сте́жать за концентра́цією стратосфе́рного озо́ну з того́ ча́су, як мину́лого мі́сяця у висо́ких широ́тах ста́лася си́льна геомагні́тна бу́ря.",
@@ -42925,7 +42925,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Jeotermal Enerji Sahasında Kuyu Basıncı Kontrolü (Perfect Continuous Wh-)",
     "tr": "Jeotermal teknisyenleri volkanik platodaki derin buhar enjeksiyon kuyularını ne zamandır test ediyorlar?",
     "ua": "Як до́вго геотерма́льні те́хніки тесту́ють глибо́кі паронагніта́льні свердлови́ни на вулкані́чному плато́?",
@@ -43121,7 +43121,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Gravür Atölyesinde Gümüş Tozu ve Metal Kakma (Perfect Continuous)",
     "tr": "Atölye önlüğün neden ince gümüş talaşıyla kaplı? Sabahki teslimattan beri müze koleksiyonu için antika pirinç pusula kasaları mı oymalıyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у дрі́бній срі́бній стру́жці? Ти гравірува́в антиква́рні лату́нні ко́рпуси компасі́в для музе́йної коле́кції з ра́нкової доста́вки?",
@@ -43317,7 +43317,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Deniz Biyolojisi İstasyonunda Mercan Beyazlaması İzleme (Perfect Continuous)",
     "tr": "Deniz ekologları, geçen ay tropikal koyda yüzey suyu sıcaklığı hızla yükseldiğinden beri mercan resiflerinin ağarma oranlarını yakından izliyorlar.",
     "ua": "Морські́ еко́логи пи́льно сте́жать за те́мпами знебарвле́ння кора́лових ри́фів з того́ ча́су, як мину́лого мі́сяця в тропі́чній зато́ці стрі́мко підняла́ся температу́ра пове́рхні води́.",
@@ -43415,7 +43415,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Jeofizik Araştırma Sahasında Yer Altı Radar Kalibrasyonu (Perfect Continuous Wh-)",
     "tr": "Jeofizik teknisyenleri volkanik krater tabanındaki yer altı radar vericilerini ne zamandır kalibre ediyorlar?",
     "ua": "Як до́вго геофізи́чні те́хніки калібру́ють підзе́мні рада́рні передава́чі на дні вулкані́чного кра́тера?",
@@ -43611,7 +43611,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Taş Mozaik Atölyesinde Kireç Harcı ve Mermer Küpleri (Perfect Continuous)",
     "tr": "Atölye önlüğün neden beyaz kireç harcıyla kaplı? Sabahki teslimattan beri tarihi katedral zemini için renkli mermer mozaik küpleri mi döşüyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у бі́лому вапняно́му ро́зчині? Ти виклада́в кольоро́ві мармуро́ві мозаї́чні ку́бики для підло́ги істори́чного собо́ру з ра́нкової доста́вки?",
@@ -43807,7 +43807,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Nehir Deltası Biyoçeşitlilik İzleme İstasyonu (Perfect Continuous)",
     "tr": "Sulak alan ekologları, geçen ay nehir ağzındaki tuzlu su bariyeri onarıldığından beri sazlık kuşlarının yuvalama alışkanlıklarını yakından izliyorlar.",
     "ua": "Еко́логи водно-боло́тних угідь пи́льно сте́жать за гніздови́ми зви́чками очеретя́них птахі́в з того́ ча́су, як мину́лого мі́сяця в ги́рлі рі́чки відремонтува́ли соляни́й бар'є́р.",
@@ -43905,7 +43905,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Yenilenebilir Enerji Tesisinde Dalga Türbini Kalibrasyonu (Perfect Continuous Wh-)",
     "tr": "Deniz enerjisi teknisyenleri kayalık burun açıklarındaki dalga enerjisi dönüştürücülerini ne zamandır kalibre ediyorlar?",
     "ua": "Як до́вго те́хніки морсько́ї енерге́тики калібру́ють перетво́рювачі хвильово́ї ене́ргії бі́ля скеля́стого ми́су?",
@@ -44101,7 +44101,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Minyatür ve Fresk Atölyesinde Altın Oksit Tozu (Perfect Continuous)",
     "tr": "Atölye önlüğün neden parlak altın aşıboyası tozuyla kaplı? Sabahki teslimattan beri tarihi manastır şapeli için duvar süslemeleri mi boyuyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у яскра́вому пилу́ золотої́ во́хри? Ти розпи́сувала насті́нні орна́менти для істори́чної монасти́рської капли́ці з ра́нкової доста́вки?",
@@ -44297,7 +44297,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Alp Dağları Donmuş Toprak İzleme İstasyonu (Perfect Continuous)",
     "tr": "Jeoteknik araştırmacıları, geçen ay yüksek geçitte büyük bir kaya kayması meydana geldiğinden beri yamaç dengesini yakından izliyorlar.",
     "ua": "Геотехні́чні дослі́дники пи́льно сте́жать за стабі́льністю схи́лів з того́ ча́су, як мину́лого мі́сяця на висо́кому перева́лі ста́вся вели́кий зсув камі́ння.",
@@ -44395,7 +44395,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Dağ Zirvesi İletişim İstasyonunda Anten Kalibrasyonu (Perfect Continuous Wh-)",
     "tr": "Telekomünikasyon teknisyenleri dağ zirvesindeki mikrodalga aktarıcı antenlerini ne zamandır kalibre ediyorlar?",
     "ua": "Як до́вго те́хніки телекомуніка́цій калібру́ють мікрохвильові́ ретрансляці́йні анте́ни на гірські́й верши́ні?",
@@ -44591,7 +44591,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Denizcilik Aletleri Atölyesinde Pirinç Talaşı (Perfect Continuous)",
     "tr": "Atölye önlüğün neden ince pirinç talaşıyla kaplı? Sabahki teslimattan beri müze sergisi için antika deniz barometresi kasaları mı tornalıyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у дрі́бній лату́нній стру́жці? Ти обто́чував антиква́рні лату́нні ко́рпуси морськи́х баро́метрів для музе́йної ви́ставки з ра́нкової доста́вки?",
@@ -44787,7 +44787,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Volkanoloji İstasyonunda Lav Tüneli Sıcaklık İzleme (Perfect Continuous)",
     "tr": "Jeotermal araştırmacıları, geçen ay bazalt platosunda yeni bir gaz yarığı açıldığından beri yer altı lav tünellerindeki ısı akışını yakından izliyorlar.",
     "ua": "Геотерма́льні дослі́дники пи́льно сте́жать за теплови́м пото́ком у підзе́мних ла́вових туне́лях з того́ ча́су, як мину́лого мі́сяця на база́льтовому плато́ утвори́лася нова́ га́зова трі́щина.",
@@ -44885,7 +44885,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Denizcilik Araştırma İstasyonunda Akıntı Ölçer Kalibrasyonu (Perfect Continuous Wh-)",
     "tr": "Hidrografi teknisyenleri derin boğaz kanalındaki doppler akıntı ölçerleri ne zamandır kalibre ediyorlar?",
     "ua": "Як до́вго гідрографі́чні те́хніки калібру́ють до́плерівські вимі́рювачі течії́ в глибо́кому кана́лі прото́ки?",
@@ -45081,7 +45081,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Taş Oymacılığı Atölyesinde Beyaz Alçıtaşı Tozu (Perfect Continuous)",
     "tr": "Atölye önlüğün neden ince beyaz alçıtaşı tozuyla kaplı? Sabahki teslimattan beri tarihi katedral mihrabı için kabartma süslemeler mi oyuyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у дрі́бному бі́лому алеба́стровому пилу́? Ти вирі́зував рельє́фні прикра́си для істори́чного собо́рного вівтаря́ з ра́нкової доста́вки?",
@@ -45277,7 +45277,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Kıyı Ekosistemi İstasyonunda Gelgit Enerjisi ve Tuzluluk İzleme (Perfect Continuous)",
     "tr": "Haliç bilimcileri, geçen ay dış deniz duvarındaki sel kapakları açıldığından beri acı su tabakalaşmasını yakından izliyorlar.",
     "ua": "Естуаро́логи пи́льно сте́жать за стратифіка́цією солонува́тої води́ з того́ ча́су, як мину́лого мі́сяця відкри́ли шлю́зи на зо́внішній морські́й да́мбі.",
@@ -45375,7 +45375,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Uzay Gözlemevi Çanak Anteninde Sinyal Alıcı Kalibrasyonu (Perfect Continuous Wh-)",
     "tr": "Radyo astronomi teknisyenleri yüksek platodaki derin uzay çanak anteninin kriyojenik alıcılarını ne zamandır kalibre ediyorlar?",
     "ua": "Як до́вго радіоастрономі́чні те́хніки калібру́ють кріоге́нні приймачі́ анте́ни дале́кого ко́смосу на висо́кому плато́?",
@@ -45571,7 +45571,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Çömlekçilik Atölyesinde Kırmızı Terrakota Kil Tozu (Perfect Continuous)",
     "tr": "Atölye önlüğün neden ince kırmızı terrakota tozuyla kaplı? Sabahki teslimattan beri tarihi saray avlusu için el yapımı kil saksılar mı şekillendiriyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у дрі́бному черво́ному терако́товому пилу́? Ти ліпи́в гли́няні вазо́ни ручно́ї робо́ти для пала́цового подві́р'я з ра́нкової доста́вки?",
@@ -45767,7 +45767,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Süren Bilimsel Süreç - Mağara Hidrolojisi İstasyonunda Yer Altı Suyu Kimyası İzleme (Perfect Continuous)",
     "tr": "Mağara bilimcileri, geçen ay şiddetli muson yağmurları kireçtaşı mağarasını suyla doldurduğundan beri yer altı akifer kimyasını yakından izliyorlar.",
     "ua": "Спелео́логи пи́льно сте́жать за хімі́чним скла́дом підзе́много водоно́сного горизо́нту з того́ ча́су, як мину́лого мі́сяця си́льні мусо́нні дощі́ затопи́ли вапняко́ву пече́ру.",
@@ -45865,7 +45865,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Wh- Sorusu - Deniz Araştırma Havzasında Akustik Dönüştürücü Kalibrasyonu (Perfect Continuous Wh-)",
     "tr": "Akustik teknisyenleri derin liman havzasındaki su altı sonar dönüştürücülerini ne zamandır kalibre ediyorlar?",
     "ua": "Як до́вго акусти́чні те́хніки калібру́ють підво́дні гідроакусти́чні перетво́рювачі в глибоководні́й га́вані?",
@@ -46061,7 +46061,7 @@ const PPCS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "PERFECT_CONT",
+    "sentenceType": "PERFECT_SIMPLE",
     "category": "Görünen İz ve Sorgulama - Çini Atölyesinde Kobalt Mavisi Pigment Tozu (Perfect Continuous)",
     "tr": "Atölye önlüğün neden ince kobalt mavisi pigment tozuyla kaplı? Sabahki teslimattan beri tarihi saray kütüphanesi için el yapımı seramik karolar mı boyuyordun?",
     "ua": "Чому́ твій робо́чий фарту́х у дрі́бному ко́бальтово-си́ньому пігме́нтному пилу́? Ти розпи́сувала керамі́чні ка́хлі ручно́ї робо́ти для істори́чної пала́цової бібліоте́ки з ра́нкової доста́вки?",
