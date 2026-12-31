@@ -70316,5 +70316,2799 @@ const UTU_QUESTION_BANK = [
     "expEN": "Form present object questions with plural subjects using 'What + noun + do + subject + usually + base verb?'.",
     "expUA": "Питання про об'єкт дії в теперішньому часі для множини утворюються за формулою 'What + іменник + do + підмет + usually + початкове дієслово?'."
   },
+{
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz Soru - Yemek ve Sabah Rutini (Doesn't ... usually?)",
+    "tr": "Leo her sabah genellikle taze ekmek yemez mi?",
+    "ua": "Хіба́ Ле́о зазвича́й не їсть сві́жий хліб щора́нку?",
+    "uaPron": "hiBA LEo zazvıÇAY ne yist SVİjıy hlib şçoRANku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Doesn't Leo usually eat fresh bread every morning?",
+        "pron": "DAZınt Lİİou YUUjuıli iit freş bred EVri MOORning",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't Leo usually eat fresh bread every morning?",
+        "pron": "dount Lİİou YUUjuıli iit freş bred EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('Leo') ile olumsuz soru sorulurken 'Don't' değil 'Doesn't' kullanılır."
+      },
+      {
+        "en": "Didn't Leo use to eat fresh bread every morning?",
+        "pron": "Dİdınt Lİİou yuus tuu iit freş bred EVri MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Didn't ... use to' geçmiş zamanı sorar; şimdiki durum ('yemez mi') için 'Doesn't ... usually' gerekir."
+      },
+      {
+        "en": "Doesn't Leo usually eats fresh bread every morning?",
+        "pron": "DAZınt Lİİou YUUjuıli iits freş bred EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiili geldiğinde ana fiil '-s' takısı almaz, yalın ('eat') kullanılır."
+      },
+      {
+        "en": "Doesn't Leo usually buy fresh bread every morning?",
+        "pron": "DAZınt Lİİou YUUjuıli bay freş bred EVri MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın alır anlamındadır; Türkçe cümledeki 'yemez mi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz sorular 'Doesn't + özne + usually + yalın fiil?' kalıbıyla kurulur.",
+    "expEN": "Form negative present questions with singular subjects using 'Doesn't + subject + usually + base verb?'.",
+    "expUA": "Заперечні питання про теперішні звички в однині будуються за формулою 'Doesn't + підмет + usually + початкове дієслово?'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumlu - Okul ve Arkadaşlık (usually + V1)",
+    "tr": "Liam ve Noah okula genellikle erken gelirler.",
+    "ua": "Лі́ам і Ной зазвича́й прихо́дять до шко́ли ра́но.",
+    "uaPron": "Lİam i noy zazvıÇAY prıHOdyat do ŞKOlı RAno",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Liam and Noah usually comes to school early.",
+        "pron": "Lİİım end NOUı YUUjuıli kamz tuu skuul ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Liam and Noah') geniş zamanda fiil '-s' takısı almaz, yalın ('come') kullanılır."
+      },
+      {
+        "en": "Liam and Noah used to come to school early.",
+        "pron": "Lİİım end NOUı yuust tuu kam tuu skuul ÖRli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' geçmişte kalmış alışkanlıkları anlatır; şimdiki rutin için 'usually + V1' kullanılır."
+      },
+      {
+        "en": "Liam and Noah are usually come to school early.",
+        "pron": "Lİİım end NOUı aar YUUjuıli kam tuu skuul ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Liam and Noah usually come to school early.",
+        "pron": "Lİİım end NOUı YUUjuıli kam tuu skuul ÖRli",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Liam and Noah usually walk to school early.",
+        "pron": "Lİİım end NOUı YUUjuıli vook tuu skuul ÖRli",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürürler anlamındadır; Türkçe cümledeki 'gelirler' ('come') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Günümüzde düzenli yapılan alışkanlıklar için 'usually + geniş zaman fiili' kullanılır; çoğul öznelerde fiil yalın halde kalır.",
+    "expEN": "Use 'usually + present simple verb' for current habits; keep the verb in base form with plural subjects.",
+    "expUA": "Для теперішніх звичок вживається 'usually + дієслово в теперішньому часі'; у множині дієслово вживається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz - İçecek (doesn't usually + V1)",
+    "tr": "Emily evde genellikle siyah çay içmez.",
+    "ua": "Е́мілі зазвича́й не п'є чо́рний чай вдо́ма.",
+    "uaPron": "Emili zazvıÇAY ne pye ÇORnıy çay VDOma",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Emily don't usually drink black tea at home.",
+        "pron": "Emıli dount YUUjuıli drink blek tii et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('Emily') olumsuz yaparken 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Emily doesn't usually drink black tea at home.",
+        "pron": "Emıli DAZınt YUUjuıli drink blek tii et houm",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Emily didn't use to drink black tea at home.",
+        "pron": "Emıli Dİdınt yuus tuu drink blek tii et houm",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't use to' geçmişteki durumu anlatır; şimdiki alışkanlık ('içmez') için 'doesn't usually' gerekir."
+      },
+      {
+        "en": "Emily doesn't usually drinks black tea at home.",
+        "pron": "Emıli DAZınt YUUjuıli drinks blek tii et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra ana fiil '-s' takısı almaz, yalın ('drink') kullanılır."
+      },
+      {
+        "en": "Emily doesn't usually make black tea at home.",
+        "pron": "Emıli DAZınt YUUjuıli meyk blek tii et houm",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapar anlamındadır; Türkçe cümledeki 'içmez' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz alışkanlık cümlesi 'doesn't + usually + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form present negative habits with singular subjects using 'doesn't + usually + base verb'.",
+    "expUA": "Заперечні речення про теперішні звички в однині будуються за формулою 'doesn't + usually + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Evet/Hayır Sorusu - Günlük Hayat ve Evcil Hayvan (Do ... usually + V1?)",
+    "tr": "Çocukların genellikle küçük kediyi mi beslerler?",
+    "ua": "Чи твої́ ді́ти зазвича́й году́ють мале́нького кота́?",
+    "uaPron": "çı tvoYİ Dİtı zazvıÇAY hoDUyut maLENkoho koTA",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does your kids usually feed the small cat?",
+        "pron": "daz yor kidz YUUjuıli fiid dı smool ket",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('your kids') ile geniş zaman sorusu sorulurken 'Does' değil 'Do' kullanılır."
+      },
+      {
+        "en": "Did your kids use to feed the small cat?",
+        "pron": "did yor kidz yuus tuu fiid dı smool ket",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin için 'Do ... usually' gerekir."
+      },
+      {
+        "en": "Do your kids usually feeds the small cat?",
+        "pron": "duu yor kidz YUUjuıli fiidz dı smool ket",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soruda 'Do' kullanıldığı için ana fiil '-s' almaz, yalın halde ('feed') kalır."
+      },
+      {
+        "en": "Do your kids usually wash the small cat?",
+        "pron": "duu yor kidz YUUjuıli vaş dı smool ket",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkarlar anlamındadır; Türkçe cümledeki 'beslerler' ('feed') anlamını karşılamaz."
+      },
+      {
+        "en": "Do your kids usually feed the small cat?",
+        "pron": "duu yor kidz YUUjuıli fiid dı smool ket",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman alışkanlık soruları 'Do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present habit questions with plural subjects using 'Do + subject + usually + base verb?'.",
+    "expUA": "Питання про теперішні звички у множині утворюються за формулою 'Do + підмет + usually + початкове дієслово?'."
+  },
+
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Wh- Sorusu - Arkadaşlık ve Kişi (Who do ... usually?)",
+    "tr": "Mason ve Owen genellikle kiminle koşarlar?",
+    "ua": "З ким Ме́йсон і О́уен зазвича́й бі́гають?",
+    "uaPron": "z kım MEYson i Ouen zazvıÇAY Bİhayut",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Who does Mason and Owen usually run with?",
+        "pron": "huu daz MEYsın end OUın YUUjuıli ran vit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Mason and Owen') soru sorulurken 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Who did Mason and Owen use to run with?",
+        "pron": "huu did MEYsın end OUın yuus tuu ran vit",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin ('koşarlar') için 'do ... usually' gerekir."
+      },
+      {
+        "en": "Who do Mason and Owen usually run with?",
+        "pron": "huu duu MEYsın end OUın YUUjuıli ran vit",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who Mason and Owen do usually run with?",
+        "pron": "huu MEYsın end OUın duu YUUjuıli ran vit",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'do' yardımcı fiili özneden ('Mason and Owen') önce gelmelidir."
+      },
+      {
+        "en": "Who do Mason and Owen usually walk with?",
+        "pron": "huu duu MEYsın end OUın YUUjuıli vook vit",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürürler anlamındadır; Türkçe cümledeki 'koşarlar' ('run') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman 'Who' soruları 'Who + do + özne + usually + yalın fiil + with?' kalıbıyla sorulur.",
+    "expEN": "Form present 'Who' questions with plural subjects using 'Who + do + subject + usually + base verb + with?'.",
+    "expUA": "Питання з 'Who' в теперішньому часі для множини утворюються за формулою 'Who + do + підмет + usually + початкове дієслово + with?'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumlu - Yiyecek ve Arkadaşlık (usually + V1)",
+    "tr": "Sarah ve Ella genellikle taze meyve yerler.",
+    "ua": "Са́ра та Е́лла зазвича́й їдя́ть сві́жі фру́кти.",
+    "uaPron": "SAra ta ELla zazvıÇAY yidYAT SVİji FRUKtı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Sarah and Ella usually eats fresh fruit.",
+        "pron": "SErı end ELı YUUjuıli iits freş fruut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Sarah and Ella') geniş zamanda fiil '-s' takısı almaz, yalın ('eat') kullanılır."
+      },
+      {
+        "en": "Sarah and Ella usually eat fresh fruit.",
+        "pron": "SErı end ELı YUUjuıli iit freş fruut",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah and Ella used to eat fresh fruit.",
+        "pron": "SErı end ELı yuust tuu iit freş fruut",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' geçmişte kalmış alışkanlıkları anlatır; şimdiki rutin için 'usually + V1' kullanılır."
+      },
+      {
+        "en": "Sarah and Ella are usually eat fresh fruit.",
+        "pron": "SErı end ELı aar YUUjuıli iit freş fruut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Sarah and Ella usually buy fresh fruit.",
+        "pron": "SErı end ELı YUUjuıli bay freş fruut",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın alırlar anlamındadır; Türkçe cümledeki 'yerler' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Günümüzde düzenli yapılan alışkanlıklar için 'usually + geniş zaman fiili' kullanılır; çoğul öznelerde fiil yalın halde kalır.",
+    "expEN": "Use 'usually + present simple verb' for current habits; keep the verb in base form with plural subjects.",
+    "expUA": "Для теперішніх звичок вживається 'usually + дієслово в теперішньому часі'; у множині дієслово вживається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz - İçecek (doesn't usually + V1)",
+    "tr": "David burada genellikle ılık süt içmez.",
+    "ua": "Де́від зазвича́й не п'є те́пле молоко́ тут.",
+    "uaPron": "DEvid zazvıÇAY ne pye TEple moloKO tut",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "David don't usually drink warm milk here.",
+        "pron": "DEYvıd dount YUUjuıli drink voorm milk hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('David') olumsuz yaparken 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "David didn't use to drink warm milk here.",
+        "pron": "DEYvıd Dİdınt yuus tuu drink voorm milk hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't use to' geçmişteki durumu anlatır; şimdiki alışkanlık ('içmez') için 'doesn't usually' gerekir."
+      },
+      {
+        "en": "David doesn't usually drinks warm milk here.",
+        "pron": "DEYvıd DAZınt YUUjuıli drinks voorm milk hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra ana fiil '-s' takısı almaz, yalın ('drink') kullanılır."
+      },
+      {
+        "en": "David doesn't usually buy warm milk here.",
+        "pron": "DEYvıd DAZınt YUUjuıli bay voorm milk hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın alır anlamındadır; Türkçe cümledeki 'içmez' ('drink') anlamını karşılamaz."
+      },
+      {
+        "en": "David doesn't usually drink warm milk here.",
+        "pron": "DEYvıd DAZınt YUUjuıli drink voorm milk hiır",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz alışkanlık cümlesi 'doesn't + usually + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form present negative habits with singular subjects using 'doesn't + usually + base verb'.",
+    "expUA": "Заперечні речення про теперішні звички в однині будуються за формулою 'doesn't + usually + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Evet/Hayır Sorusu - Okul ve Yürüyüş (Do ... usually + V1?)",
+    "tr": "Arkadaşların okula genellikle yürürler mi?",
+    "ua": "Чи твої́ дру́зі зазвича́й хо́дять до шко́ли пі́шки?",
+    "uaPron": "çı tvoYİ DRUzi zazvıÇAY HOdyat do ŞKOlı PİŞkı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do your friends usually walk to school?",
+        "pron": "duu yor frendz YUUjuıli vook tuu skuul",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your friends usually walk to school?",
+        "pron": "daz yor frendz YUUjuıli vook tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('your friends') ile geniş zaman sorusu sorulurken 'Does' değil 'Do' kullanılır."
+      },
+      {
+        "en": "Did your friends use to walk to school?",
+        "pron": "did yor frendz yuus tuu vook tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin için 'Do ... usually' gerekir."
+      },
+      {
+        "en": "Do your friends usually walks to school?",
+        "pron": "duu yor frendz YUUjuıli vooks tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soruda 'Do' kullanıldığı için ana fiil '-s' almaz, yalın halde ('walk') kalır."
+      },
+      {
+        "en": "Do your friends usually drive to school?",
+        "pron": "duu yor frendz YUUjuıli drayv tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürerler anlamındadır; Türkçe cümledeki 'yürürler' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman alışkanlık soruları 'Do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present habit questions with plural subjects using 'Do + subject + usually + base verb?'.",
+    "expUA": "Питання про теперішні звички у множині утворюються за формулою 'Do + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz Soru - Okuma ve Ev (Doesn't ... usually?)",
+    "tr": "Rachel evde genellikle kitap okumaz mı?",
+    "ua": "Хіба́ Ре́йчел зазвича́й не чита́є книжки́ вдо́ма?",
+    "uaPron": "hiBA REYçel zazvıÇAY ne çıTAye knıjKI VDOma",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Don't Rachel usually read books at home?",
+        "pron": "dount REYçıl YUUjuıli riid buks et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('Rachel') ile olumsuz soru sorulurken 'Don't' değil 'Doesn't' kullanılır."
+      },
+      {
+        "en": "Didn't Rachel use to read books at home?",
+        "pron": "Dİdınt REYçıl yuus tuu riid buks et houm",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Didn't ... use to' geçmiş zamanı sorar; şimdiki durum ('okumaz mı') için 'Doesn't ... usually' gerekir."
+      },
+      {
+        "en": "Doesn't Rachel usually read books at home?",
+        "pron": "DAZınt REYçıl YUUjuıli riid buks et houm",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Rachel usually reads books at home?",
+        "pron": "DAZınt REYçıl YUUjuıli riidz buks et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiili geldiğinde ana fiil '-s' takısı almaz, yalın ('read') kullanılır."
+      },
+      {
+        "en": "Doesn't Rachel usually buy books at home?",
+        "pron": "DAZınt REYçıl YUUjuıli bay buks et houm",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın alır anlamındadır; Türkçe cümledeki 'okumaz mı' ('read') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz sorular 'Doesn't + özne + usually + yalın fiil?' kalıbıyla kurulur.",
+    "expEN": "Form negative present questions with singular subjects using 'Doesn't + subject + usually + base verb?'.",
+    "expUA": "Заперечні питання про теперішні звички в однині будуються за формулою 'Doesn't + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Wh- Sorusu - Spor ve Yer (Where do ... usually?)",
+    "tr": "Kevin ve Ryan genellikle nerede yüzerler?",
+    "ua": "Де Ке́він і Ра́ян зазвича́й пла́вають?",
+    "uaPron": "de KEvin i RAyan zazvıÇAY PLAvayut",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where does Kevin and Ryan usually swim?",
+        "pron": "veır daz KEvın end RAYın YUUjuıli svim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Kevin and Ryan') soru sorulurken 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where did Kevin and Ryan use to swim?",
+        "pron": "veır did KEvın end RAYın yuus tuu svim",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin ('yüzerler') için 'do ... usually' gerekir."
+      },
+      {
+        "en": "Where Kevin and Ryan do usually swim?",
+        "pron": "veır KEvın end RAYın duu YUUjuıli svim",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'do' yardımcı fiili özneden ('Kevin and Ryan') önce gelmelidir."
+      },
+      {
+        "en": "Where do Kevin and Ryan usually swim?",
+        "pron": "veır duu KEvın end RAYın YUUjuıli svim",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do Kevin and Ryan usually run?",
+        "pron": "veır duu KEvın end RAYın YUUjuıli ran",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'run' koşarlar anlamındadır; Türkçe cümledeki 'yüzerler' ('swim') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman yer soruları 'Where + do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present place questions with plural subjects using 'Where + do + subject + usually + base verb?'.",
+    "expUA": "Питання про місце в теперішньому часі для множини утворюються за формулою 'Where + do + підмет + usually + початкове дієслово?'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumlu - İçecek ve Arkadaşlık (usually + V1)",
+    "tr": "Hannah ve Lily birlikte genellikle ılık çay içerler.",
+    "ua": "Ха́нна та Лі́лі зазвича́й п'ють те́плий чай ра́зом.",
+    "uaPron": "HANna ta Lİli zazvıÇAY pyut TEplıy çay RAzom",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Hannah and Lily usually drinks warm tea together.",
+        "pron": "HEnı end Lİli YUUjuıli drinks voorm tii tıGEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Hannah and Lily') geniş zamanda fiil '-s' takısı almaz, yalın ('drink') kullanılır."
+      },
+      {
+        "en": "Hannah and Lily used to drink warm tea together.",
+        "pron": "HEnı end Lİli yuust tuu drink voorm tii tıGEdır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' geçmişte kalmış alışkanlıkları anlatır; şimdiki rutin için 'usually + V1' kullanılır."
+      },
+      {
+        "en": "Hannah and Lily are usually drink warm tea together.",
+        "pron": "HEnı end Lİli aar YUUjuıli drink voorm tii tıGEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Hannah and Lily usually drink warm tea together.",
+        "pron": "HEnı end Lİli YUUjuıli drink voorm tii tıGEdır",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hannah and Lily usually make warm tea together.",
+        "pron": "HEnı end Lİli YUUjuıli meyk voorm tii tıGEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yaparlar anlamındadır; Türkçe cümledeki 'içerler' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Günümüzde düzenli yapılan alışkanlıklar için 'usually + geniş zaman fiili' kullanılır; çoğul öznelerde fiil yalın halde kalır.",
+    "expEN": "Use 'usually + present simple verb' for current habits; keep the verb in base form with plural subjects.",
+    "expUA": "Для теперішніх звичок вживається 'usually + дієслово в теперішньому часі'; у множині дієслово вживається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz - Yemek ve Gece Rutini (doesn't usually + V1)",
+    "tr": "Jack geceleri genellikle soğuk ekmek yemez.",
+    "ua": "Джек зазвича́й не їсть холо́дний хліб вночі́.",
+    "uaPron": "djek zazvıÇAY ne yist hoLODnıy hlib vnoÇİ",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Jack doesn't usually eat cold bread at night.",
+        "pron": "cek DAZınt YUUjuıli iit kould bred et nayt",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Jack don't usually eat cold bread at night.",
+        "pron": "cek dount YUUjuıli iit kould bred et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('Jack') olumsuz yaparken 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Jack didn't use to eat cold bread at night.",
+        "pron": "cek Dİdınt yuus tuu iit kould bred et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't use to' geçmişteki durumu anlatır; şimdiki alışkanlık ('yemez') için 'doesn't usually' gerekir."
+      },
+      {
+        "en": "Jack doesn't usually eats cold bread at night.",
+        "pron": "cek DAZınt YUUjuıli iits kould bred et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra ana fiil '-s' takısı almaz, yalın ('eat') kullanılır."
+      },
+      {
+        "en": "Jack doesn't usually buy cold bread at night.",
+        "pron": "cek DAZınt YUUjuıli bay kould bred et nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın alır anlamındadır; Türkçe cümledeki 'yemez' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz alışkanlık cümlesi 'doesn't + usually + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form present negative habits with singular subjects using 'doesn't + usually + base verb'.",
+    "expUA": "Заперечні речення про теперішні звички в однині будуються за формулою 'doesn't + usually + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Evet/Hayır Sorusu - Spor ve Arkadaşlık (Do ... usually + V1?)",
+    "tr": "Arkadaşların genellikle parkta mı koşarlar?",
+    "ua": "Чи твої́ дру́зі зазвича́й бі́гають у па́рку?",
+    "uaPron": "çı tvoYİ DRUzi zazvıÇAY Bİhayut u PARku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does your friends usually run in the park?",
+        "pron": "daz yor frendz YUUjuıli ran in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('your friends') ile geniş zaman sorusu sorulurken 'Does' değil 'Do' kullanılır."
+      },
+      {
+        "en": "Did your friends use to run in the park?",
+        "pron": "did yor frendz yuus tuu ran in dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin için 'Do ... usually' gerekir."
+      },
+      {
+        "en": "Do your friends usually runs in the park?",
+        "pron": "duu yor frendz YUUjuıli ranz in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soruda 'Do' kullanıldığı için ana fiil '-s' almaz, yalın halde ('run') kalır."
+      },
+      {
+        "en": "Do your friends usually walk in the park?",
+        "pron": "duu yor frendz YUUjuıli vook in dı paark",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürürler anlamındadır; Türkçe cümledeki 'koşarlar' ('run') anlamını karşılamaz."
+      },
+      {
+        "en": "Do your friends usually run in the park?",
+        "pron": "duu yor frendz YUUjuıli ran in dı paark",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman alışkanlık soruları 'Do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present habit questions with plural subjects using 'Do + subject + usually + base verb?'.",
+    "expUA": "Питання про теперішні звички у множині утворюються за формулою 'Do + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz Soru - Aile ve Yardımlaşma (Doesn't ... usually?)",
+    "tr": "Daniel yaşlı babasına genellikle yardım etmez mi?",
+    "ua": "Хіба́ Даніе́ль зазвича́й не допомага́є своє́му старому́ та́тові?",
+    "uaPron": "hiBA daniYEL zazvıÇAY ne dopomaHAye svoYEmu staROmu TAtovi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Don't Daniel usually help his old dad?",
+        "pron": "dount DENyıl YUUjuıli help hiz ould ded",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('Daniel') ile olumsuz soru sorulurken 'Don't' değil 'Doesn't' kullanılır."
+      },
+      {
+        "en": "Doesn't Daniel usually help his old dad?",
+        "pron": "DAZınt DENyıl YUUjuıli help hiz ould ded",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Daniel use to help his old dad?",
+        "pron": "Dİdınt DENyıl yuus tuu help hiz ould ded",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Didn't ... use to' geçmiş zamanı sorar; şimdiki durum ('yardım etmez mi') için 'Doesn't ... usually' gerekir."
+      },
+      {
+        "en": "Doesn't Daniel usually helps his old dad?",
+        "pron": "DAZınt DENyıl YUUjuıli helps hiz ould ded",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiili geldiğinde ana fiil '-s' takısı almaz, yalın ('help') kullanılır."
+      },
+      {
+        "en": "Doesn't Daniel usually call his old dad?",
+        "pron": "DAZınt DENyıl YUUjuıli kool hiz ould ded",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' arar anlamındadır; Türkçe cümledeki 'yardım etmez mi' ('help') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz sorular 'Doesn't + özne + usually + yalın fiil?' kalıbıyla kurulur.",
+    "expEN": "Form negative present questions with singular subjects using 'Doesn't + subject + usually + base verb?'.",
+    "expUA": "Заперечні питання про теперішні звички в однині будуються за формулою 'Doesn't + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Wh- Sorusu - İş ve Ulaşım (How does ... usually?)",
+    "tr": "Emily işe genellikle nasıl gider?",
+    "ua": "Як Е́мілі зазвича́й ї́здить на робо́ту?",
+    "uaPron": "yak Emili zazvıÇAY YİZdıt na roBOtu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How do Emily usually go to work?",
+        "pron": "hau duu Emıli YUUjuıli gou tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('Emily') soru sorulurken 'do' değil 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How did Emily use to go to work?",
+        "pron": "hau did Emıli yuus tuu gou tuu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin ('gider') için 'does ... usually' gerekir."
+      },
+      {
+        "en": "How does Emily usually go to work?",
+        "pron": "hau daz Emıli YUUjuıli gou tuu vörk",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How Emily does usually go to work?",
+        "pron": "hau Emıli daz YUUjuıli gou tuu vörk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'does' yardımcı fiili özneden ('Emily') önce gelmelidir."
+      },
+      {
+        "en": "How does Emily usually walk to work?",
+        "pron": "hau daz Emıli YUUjuıli vook tuu vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürür anlamındadır; Türkçe cümledeki genel 'gider' ('go') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman yöntem soruları 'How + does + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present manner questions with singular subjects using 'How + does + subject + usually + base verb?'.",
+    "expUA": "Питання про спосіб дії в теперішньому часі для однини утворюються за формулою 'How + does + підмет + usually + початкове дієслово?'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumlu - Yemek ve Arkadaşlık (usually + V1)",
+    "tr": "Owen ve Lucas birlikte genellikle sıcak çorba içerler.",
+    "ua": "О́уен і Лу́кас зазвича́й їдя́ть те́плий суп ра́зом.",
+    "uaPron": "Ouen i LUkas zazvıÇAY yidYAT TEplıy sup RAzom",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Owen and Lucas usually eats warm soup together.",
+        "pron": "OUın end LUUkıs YUUjuıli iits voorm suup tıGEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Owen and Lucas') geniş zamanda fiil '-s' takısı almaz, yalın ('eat') kullanılır."
+      },
+      {
+        "en": "Owen and Lucas used to eat warm soup together.",
+        "pron": "OUın end LUUkıs yuust tuu iit voorm suup tıGEdır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' geçmişte kalmış alışkanlıkları anlatır; şimdiki rutin için 'usually + V1' kullanılır."
+      },
+      {
+        "en": "Owen and Lucas usually eat warm soup together.",
+        "pron": "OUın end LUUkıs YUUjuıli iit voorm suup tıGEdır",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Owen and Lucas are usually eat warm soup together.",
+        "pron": "OUın end LUUkıs aar YUUjuıli iit voorm suup tıGEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Owen and Lucas usually cook warm soup together.",
+        "pron": "OUın end LUUkıs YUUjuıli kuk voorm suup tıGEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' pişirirler anlamındadır; Türkçe cümledeki 'içerler' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Günümüzde düzenli yapılan alışkanlıklar için 'usually + geniş zaman fiili' kullanılır; çoğul öznelerde fiil yalın halde kalır.",
+    "expEN": "Use 'usually + present simple verb' for current habits; keep the verb in base form with plural subjects.",
+    "expUA": "Для теперішніх звичок вживається 'usually + дієслово в теперішньому часі'; у множині дієслово вживається в початковій формі."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz - İçecek (doesn't usually + V1)",
+    "tr": "Nora burada genellikle soğuk süt içmez.",
+    "ua": "Но́ра зазвича́й не п'є холо́дне молоко́ тут.",
+    "uaPron": "NOra zazvıÇAY ne pye hoLODne moloKO tut",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Nora doesn't usually drink cold milk here.",
+        "pron": "NOOrı DAZınt YUUjuıli drink kould milk hiır",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Nora don't usually drink cold milk here.",
+        "pron": "NOOrı dount YUUjuıli drink kould milk hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('Nora') olumsuz yaparken 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Nora didn't use to drink cold milk here.",
+        "pron": "NOOrı Dİdınt yuus tuu drink kould milk hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't use to' geçmişteki durumu anlatır; şimdiki alışkanlık ('içmez') için 'doesn't usually' gerekir."
+      },
+      {
+        "en": "Nora doesn't usually drinks cold milk here.",
+        "pron": "NOOrı DAZınt YUUjuıli drinks kould milk hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra ana fiil '-s' takısı almaz, yalın ('drink') kullanılır."
+      },
+      {
+        "en": "Nora doesn't usually buy cold milk here.",
+        "pron": "NOOrı DAZınt YUUjuıli bay kould milk hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın alır anlamındadır; Türkçe cümledeki 'içmez' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz alışkanlık cümlesi 'doesn't + usually + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form present negative habits with singular subjects using 'doesn't + usually + base verb'.",
+    "expUA": "Заперечні речення про теперішні звички в однині будуються за формулою 'doesn't + usually + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Evet/Hayır Sorusu - Aile ve Yürüyüş (Do ... usually + V1?)",
+    "tr": "Anne baban genellikle parkta mı yürürler?",
+    "ua": "Чи твої́ батьки́ зазвича́й гуля́ють у па́рку?",
+    "uaPron": "çı tvoYİ batKI zazvıÇAY huLYAyut u PARku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does your parents usually walk in the park?",
+        "pron": "daz yor PERınts YUUjuıli vook in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('your parents') ile geniş zaman sorusu sorulurken 'Does' değil 'Do' kullanılır."
+      },
+      {
+        "en": "Did your parents use to walk in the park?",
+        "pron": "did yor PERınts yuus tuu vook in dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin için 'Do ... usually' gerekir."
+      },
+      {
+        "en": "Do your parents usually walks in the park?",
+        "pron": "duu yor PERınts YUUjuıli vooks in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soruda 'Do' kullanıldığı için ana fiil '-s' almaz, yalın halde ('walk') kalır."
+      },
+      {
+        "en": "Do your parents usually run in the park?",
+        "pron": "duu yor PERınts YUUjuıli ran in dı paark",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'run' koşarlar anlamındadır; Türkçe cümledeki 'yürürler' ('walk') anlamını karşılamaz."
+      },
+      {
+        "en": "Do your parents usually walk in the park?",
+        "pron": "duu yor PERınts YUUjuıli vook in dı paark",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman alışkanlık soruları 'Do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present habit questions with plural subjects using 'Do + subject + usually + base verb?'.",
+    "expUA": "Питання про теперішні звички у множині утворюються за формулою 'Do + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz Soru - Okuma ve Gece Rutini (Doesn't ... usually?)",
+    "tr": "Ryan geceleri genellikle kitap okumaz mı?",
+    "ua": "Хіба́ Ра́ян зазвича́й не чита́є книжки́ вночі́?",
+    "uaPron": "hiBA RAyan zazvıÇAY ne çıTAye knıjKI vnoÇİ",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Don't Ryan usually read books at night?",
+        "pron": "dount RAYın YUUjuıli riid buks et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('Ryan') ile olumsuz soru sorulurken 'Don't' değil 'Doesn't' kullanılır."
+      },
+      {
+        "en": "Doesn't Ryan usually read books at night?",
+        "pron": "DAZınt RAYın YUUjuıli riid buks et nayt",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Ryan use to read books at night?",
+        "pron": "Dİdınt RAYın yuus tuu riid buks et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Didn't ... use to' geçmiş zamanı sorar; şimdiki durum ('okumaz mı') için 'Doesn't ... usually' gerekir."
+      },
+      {
+        "en": "Doesn't Ryan usually reads books at night?",
+        "pron": "DAZınt RAYın YUUjuıli riidz buks et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiili geldiğinde ana fiil '-s' takısı almaz, yalın ('read') kullanılır."
+      },
+      {
+        "en": "Doesn't Ryan usually write books at night?",
+        "pron": "DAZınt RAYın YUUjuıli rayt buks et nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'write' yazar anlamındadır; Türkçe cümledeki 'okumaz mı' ('read') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz sorular 'Doesn't + özne + usually + yalın fiil?' kalıbıyla kurulur.",
+    "expEN": "Form negative present questions with singular subjects using 'Doesn't + subject + usually + base verb?'.",
+    "expUA": "Заперечні питання про теперішні звички в однині будуються за формулою 'Doesn't + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Wh- Sorusu - Yemek ve Arkadaşlık (What do ... usually?)",
+    "tr": "Arkadaşların burada genellikle ne pişirirler?",
+    "ua": "Що твої́ дру́зі зазвича́й готу́ють тут?",
+    "uaPron": "şço tvoYİ DRUzi zazvıÇAY hoTUyut tut",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What does your friends usually cook here?",
+        "pron": "vat daz yor frendz YUUjuıli kuk hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('your friends') soru sorulurken 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What did your friends use to cook here?",
+        "pron": "vat did yor frendz yuus tuu kuk hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin ('pişirirler') için 'do ... usually' gerekir."
+      },
+      {
+        "en": "What your friends do usually cook here?",
+        "pron": "vat yor frendz duu YUUjuıli kuk hiır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'do' yardımcı fiili özneden ('your friends') önce gelmelidir."
+      },
+      {
+        "en": "What do your friends usually cook here?",
+        "pron": "vat duu yor frendz YUUjuıli kuk hiır",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What do your friends usually eat here?",
+        "pron": "vat duu yor frendz YUUjuıli iit hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yerler anlamındadır; Türkçe cümledeki 'pişirirler' ('cook') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman nesne soruları 'What + do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present object questions with plural subjects using 'What + do + subject + usually + base verb?'.",
+    "expUA": "Питання про об'єкт у теперішньому часі для множини утворюються за формулою 'What + do + підмет + usually + початкове дієслово?'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Okul ve Arkadaşlık (used to + V1)",
+    "tr": "Hannah ve Mia eskiden okula yürürlerdi.",
+    "ua": "Ха́нна та Мі́я рані́ше ходи́ли до шко́ли пі́шки.",
+    "uaPron": "HANna ta Mİya raNİşe hoDIlı do ŞKOlı PİŞkı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Hannah and Mia use to walk to school.",
+        "pron": "HEnı end Mİİı yuus tuu vook tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, geçmiş zaman takılı 'used to' kullanılır."
+      },
+      {
+        "en": "Hannah and Mia usually walk to school.",
+        "pron": "HEnı end Mİİı YUUjuıli vook tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually + V1' şimdiki alışkanlıkları anlatır; 'eskiden' anlamı için 'used to' gerekir."
+      },
+      {
+        "en": "Hannah and Mia used to walk to school.",
+        "pron": "HEnı end Mİİı yuust tuu vook tuu skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-used-to",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hannah and Mia used to walks to school.",
+        "pron": "HEnı end Mİİı yuust tuu vooks tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra gelen fiil '-s' takısı almaz, yalın halde ('walk') kullanılır."
+      },
+      {
+        "en": "Hannah and Mia used to drive to school.",
+        "pron": "HEnı end Mİİı yuust tuu drayv tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürerlerdi anlamındadır; Türkçe cümledeki 'yürürlerdi' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli yapılan ama artık bırakılmış alışkanlıklar için tüm öznelerle 'used to + yalın fiil' kullanılır.",
+    "expEN": "Use 'used to + base verb' with all subjects for past habits that no longer happen.",
+    "expUA": "Для минулих звичок, які більше не повторюються, з усіма підметами вживається 'used to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumlu - Ulaşım ve İş (usually + V1)",
+    "tr": "Sarah ve Emily yağmurlu sabahlarda işe genellikle erken otobüsle giderler.",
+    "ua": "Са́ра та Е́мілі зазвича́й ї́здять на робо́ту ра́ннім авто́бусом дощови́ми ра́нками.",
+    "uaPron": "SAra ta Emili zazvıÇAY YİZdyat na roBOtu RANnim avTObusom doşçoVImı RANkamı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Sarah and Emily usually takes the early bus to work on rainy mornings.",
+        "pron": "SErı end Emıli YUUjuıli teyks di ÖRli bas tuu vörk an REYni MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Sarah and Emily') geniş zamanda fiil '-s' takısı almaz, yalın ('take') kullanılır."
+      },
+      {
+        "en": "Sarah and Emily used to take the early bus to work on rainy mornings.",
+        "pron": "SErı end Emıli yuust tuu teyk di ÖRli bas tuu vörk an REYni MOORningz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' geçmişte kalmış alışkanlıkları anlatır; şimdiki rutin için 'usually + V1' gerekir."
+      },
+      {
+        "en": "Sarah and Emily are usually take the early bus to work on rainy mornings.",
+        "pron": "SErı end Emıli aar YUUjuıli teyk di ÖRli bas tuu vörk an REYni MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Sarah and Emily usually take the early bus to work on rainy mornings.",
+        "pron": "SErı end Emıli YUUjuıli teyk di ÖRli bas tuu vörk an REYni MOORningz",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah and Emily usually miss the early bus to work on rainy mornings.",
+        "pron": "SErı end Emıli YUUjuıli mis di ÖRli bas tuu vörk an REYni MOORningz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırırlar anlamındadır; Türkçe cümledeki 'otobüsle giderler/binerler' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Günümüzde düzenli yapılan alışkanlıklar için 'usually + geniş zaman fiili' kullanılır; çoğul öznelerde fiil yalın halde kalır.",
+    "expEN": "Use 'usually + present simple verb' for current habits; keep the verb in base form with plural subjects.",
+    "expUA": "Для теперішніх звичок вживається 'usually + дієслово в теперішньому часі'; у множині дієслово вживається в початковій формі."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz - Uyku ve İçecek (doesn't usually + V1)",
+    "tr": "Lucas gece yatmadan önce genellikle sert kahve içmez.",
+    "ua": "Лу́кас зазвича́й не п'є міцну́ ка́ву пе́ред тим, як ляга́є спа́ти вночі́.",
+    "uaPron": "LUkas zazvıÇAY ne pye mitsNU KAvu PEred tım yak lyaHAye SPAtı vnoÇİ",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Lucas don't usually drink strong coffee before he goes to bed at night.",
+        "pron": "LUUkıs dount YUUjuıli drink stroong KOOfi biFOOR hii gouz tuu bed et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('Lucas') olumsuz yaparken 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Lucas doesn't usually drink strong coffee before he goes to bed at night.",
+        "pron": "LUUkıs DAZınt YUUjuıli drink stroong KOOfi biFOOR hii gouz tuu bed et nayt",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Lucas didn't use to drink strong coffee before he went to bed at night.",
+        "pron": "LUUkıs Dİdınt yuus tuu drink stroong KOOfi biFOOR hii vent tuu bed et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't use to' geçmişteki alışkanlığı anlatır; şimdiki durum ('içmez') için 'doesn't usually' gerekir."
+      },
+      {
+        "en": "Lucas doesn't usually drinks strong coffee before he goes to bed at night.",
+        "pron": "LUUkıs DAZınt YUUjuıli drinks stroong KOOfi biFOOR hii gouz tuu bed et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra ana fiil '-s' takısı almaz, yalın ('drink') kullanılır."
+      },
+      {
+        "en": "Lucas doesn't usually make strong coffee before he goes to bed at night.",
+        "pron": "LUUkıs DAZınt YUUjuıli meyk stroong KOOfi biFOOR hii gouz tuu bed et nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapar anlamındadır; Türkçe cümledeki 'içmez' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz alışkanlık cümlesi 'doesn't + usually + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form present negative habits with singular subjects using 'doesn't + usually + base verb'.",
+    "expUA": "Заперечні речення про теперішні звички в однині будуються за формулою 'doesn't + usually + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Evet/Hayır Sorusu - Aile ve Ziyaret (Do ... usually + V1?)",
+    "tr": "Anne baban her hafta sonu küçük köydeki büyükanne ve büyükbabanı genellikle ziyaret ederler mi?",
+    "ua": "Чи твої́ батьки́ зазвича́й відві́дують твої́х дідуся́ та бабу́сю в мале́нькому селі́ щовихідни́х?",
+    "uaPron": "çı tvoYİ batKI zazvıÇAY vidVİduyut tvoYİH diduSYA ta baBUsyu v maLENkomu seLİ şçovıhidNIH",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does your parents usually visit your grandparents in the small village every weekend?",
+        "pron": "daz yor PERınts YUUjuıli Vİzit yor GRENDperınts in dı smool Vİlıc EVri VİİKend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('your parents') ile geniş zaman sorusu sorulurken 'Does' değil 'Do' kullanılır."
+      },
+      {
+        "en": "Did your parents use to visit your grandparents in the small village every weekend?",
+        "pron": "did yor PERınts yuus tuu Vİzit yor GRENDperınts in dı smool Vİlıc EVri VİİKend",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin için 'Do ... usually' gerekir."
+      },
+      {
+        "en": "Do your parents usually visits your grandparents in the small village every weekend?",
+        "pron": "duu yor PERınts YUUjuıli Vİzits yor GRENDperınts in dı smool Vİlıc EVri VİİKend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soruda 'Do' kullanıldığı için ana fiil '-s' almaz, yalın halde ('visit') kalır."
+      },
+      {
+        "en": "Do your parents usually call your grandparents in the small village every weekend?",
+        "pron": "duu yor PERınts YUUjuıli kool yor GRENDperınts in dı smool Vİlıc EVri VİİKend",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' ararlar anlamındadır; Türkçe cümledeki 'ziyaret ederler' ('visit') anlamını karşılamaz."
+      },
+      {
+        "en": "Do your parents usually visit your grandparents in the small village every weekend?",
+        "pron": "duu yor PERınts YUUjuıli Vİzit yor GRENDperınts in dı smool Vİlıc EVri VİİKend",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman alışkanlık soruları 'Do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present habit questions with plural subjects using 'Do + subject + usually + base verb?'.",
+    "expUA": "Питання про теперішні звички у множині утворюються за формулою 'Do + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz Soru - Müzik ve Ev (Doesn't ... usually?)",
+    "tr": "Daniel akşam yemeğinden sonra sessiz yatak odasında genellikle gitar çalışmaz mı?",
+    "ua": "Хіба́ Даніе́ль зазвича́й не трену́ється гра́ти на гіта́рі у свої́й ти́хій спа́льні пі́сля вече́рі?",
+    "uaPron": "hiBA daniYEL zazvıÇAY ne treNUyetsya HRAtı na hiTAri u svoYİY TIhiy SPALni PİSlya veÇEri",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Doesn't Daniel usually practice the guitar in his quiet bedroom after dinner?",
+        "pron": "DAZınt DENyıl YUUjuıli PREKtis dı giTAAR in hiz KVAYıt BEDruum AFtır Dİnır",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't Daniel usually practice the guitar in his quiet bedroom after dinner?",
+        "pron": "dount DENyıl YUUjuıli PREKtis dı giTAAR in hiz KVAYıt BEDruum AFtır Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('Daniel') ile olumsuz soru sorulurken 'Don't' değil 'Doesn't' kullanılır."
+      },
+      {
+        "en": "Didn't Daniel use to practice the guitar in his quiet bedroom after dinner?",
+        "pron": "Dİdınt DENyıl yuus tuu PREKtis dı giTAAR in hiz KVAYıt BEDruum AFtır Dİnır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Didn't ... use to' geçmiş zamanı sorar; şimdiki durum ('çalışmaz mı') için 'Doesn't ... usually' gerekir."
+      },
+      {
+        "en": "Doesn't Daniel usually practices the guitar in his quiet bedroom after dinner?",
+        "pron": "DAZınt DENyıl YUUjuıli PREKtisız dı giTAAR in hiz KVAYıt BEDruum AFtır Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiili geldiğinde ana fiil '-s' takısı almaz, yalın ('practice') kullanılır."
+      },
+      {
+        "en": "Doesn't Daniel usually clean the guitar in his quiet bedroom after dinner?",
+        "pron": "DAZınt DENyıl YUUjuıli kliin dı giTAAR in hiz KVAYıt BEDruum AFtır Dİnır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizler anlamındadır; Türkçe cümledeki 'çalışmaz mı/pratik yapmaz mı' ('practice') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz sorular 'Doesn't + özne + usually + yalın fiil?' kalıbıyla kurulur.",
+    "expEN": "Form negative present questions with singular subjects using 'Doesn't + subject + usually + base verb?'.",
+    "expUA": "Заперечні питання про теперішні звички в однині будуються за формулою 'Doesn't + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Wh- Sorusu - Alışveriş ve Aile (Where do ... usually?)",
+    "tr": "Rachel ve Chloe aile akşam yemekleri için taze sebzeleri genellikle nereden satın alırlar?",
+    "ua": "Де Ре́йчел та Хло́я зазвича́й купу́ють сві́жі о́вочі для своє́ї сіме́йної вече́рі?",
+    "uaPron": "de REYçel ta HLOya zazvıÇAY kuPUyut SVİji Ovoçi dlya svoYEyi siMEYnoyi veÇEri",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where does Rachel and Chloe usually buy fresh vegetables for their family dinner?",
+        "pron": "veır daz REYçıl end KLOUi YUUjuıli bay freş VECtıbılz for deır FEMıli Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Rachel and Chloe') soru sorulurken 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where did Rachel and Chloe use to buy fresh vegetables for their family dinner?",
+        "pron": "veır did REYçıl end KLOUi yuus tuu bay freş VECtıbılz for deır FEMıli Dİnır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin ('satın alırlar') için 'do ... usually' gerekir."
+      },
+      {
+        "en": "Where do Rachel and Chloe usually buy fresh vegetables for their family dinner?",
+        "pron": "veır duu REYçıl end KLOUi YUUjuıli bay freş VECtıbılz for deır FEMıli Dİnır",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Rachel and Chloe do usually buy fresh vegetables for their family dinner?",
+        "pron": "veır REYçıl end KLOUi duu YUUjuıli bay freş VECtıbılz for deır FEMıli Dİnır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'do' yardımcı fiili özneden ('Rachel and Chloe') önce gelmelidir."
+      },
+      {
+        "en": "Where do Rachel and Chloe usually wash fresh vegetables for their family dinner?",
+        "pron": "veır duu REYçıl end KLOUi YUUjuıli vaş freş VECtıbılz for deır FEMıli Dİnır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkarlar anlamındadır; Türkçe cümledeki 'satın alırlar' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman yer soruları 'Where + do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present place questions with plural subjects using 'Where + do + subject + usually + base verb?'.",
+    "expUA": "Питання про місце в теперішньому часі для множини утворюються за формулою 'Where + do + підмет + usually + початкове дієслово?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumlu - Spor ve Komşuluk (usually + V1)",
+    "tr": "David ve Kevin güneşli öğleden sonraları komşularıyla genellikle basketbol oynarlar.",
+    "ua": "Де́від і Ке́він зазвича́й гра́ють у баскетбо́л зі свої́ми сусі́дами со́нячними дня́ми пі́сля обі́ду.",
+    "uaPron": "DEvid i KEvin zazvıÇAY HRAyut u basketBOL zi svoYİmı suSİdamı SOnyaçnımı DNYAmı PİSlya oBİdu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "David and Kevin usually plays basketball with their neighbors on sunny afternoons.",
+        "pron": "DEYvıd end KEvın YUUjuıli pleyz BESkıtbool vit deır NEYbırz an SAni AFtırnuunz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('David and Kevin') geniş zamanda fiil '-s' takısı almaz, yalın ('play') kullanılır."
+      },
+      {
+        "en": "David and Kevin usually play basketball with their neighbors on sunny afternoons.",
+        "pron": "DEYvıd end KEvın YUUjuıli pley BESkıtbool vit deır NEYbırz an SAni AFtırnuunz",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "David and Kevin used to play basketball with their neighbors on sunny afternoons.",
+        "pron": "DEYvıd end KEvın yuust tuu pley BESkıtbool vit deır NEYbırz an SAni AFtırnuunz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' geçmişte kalmış alışkanlıkları anlatır; şimdiki rutin için 'usually + V1' gerekir."
+      },
+      {
+        "en": "David and Kevin are usually play basketball with their neighbors on sunny afternoons.",
+        "pron": "DEYvıd end KEvın aar YUUjuıli pley BESkıtbool vit deır NEYbırz an SAni AFtırnuunz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "David and Kevin usually watch basketball with their neighbors on sunny afternoons.",
+        "pron": "DEYvıd end KEvın YUUjuıli vaç BESkıtbool vit deır NEYbırz an SAni AFtırnuunz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlerler anlamındadır; Türkçe cümledeki 'oynarlar' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Günümüzde düzenli yapılan alışkanlıklar için 'usually + geniş zaman fiili' kullanılır; çoğul öznelerde fiil yalın halde kalır.",
+    "expEN": "Use 'usually + present simple verb' for current habits; keep the verb in base form with plural subjects.",
+    "expUA": "Для теперішніх звичок вживається 'usually + дієслово в теперішньому часі'; у множині дієслово вживається в початковій формі."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz - Beslenme ve Uyku (doesn't usually + V1)",
+    "tr": "Elena gece geç saatte uyumadan önce genellikle ağır yemekler yemez.",
+    "ua": "Еле́на зазвича́й не їсть важку́ ї́жу пі́зно вночі́ пе́ред сном.",
+    "uaPron": "eLEna zazvıÇAY ne yist vajKU Yİju PİZno vnoÇİ PEred snom",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Elena don't usually eat heavy meals late at night before sleeping.",
+        "pron": "eLEnı dount YUUjuıli iit HEvi miilz leyt et nayt biFOOR SLİİping",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('Elena') olumsuz yaparken 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Elena didn't use to eat heavy meals late at night before sleeping.",
+        "pron": "eLEnı Dİdınt yuus tuu iit HEvi miilz leyt et nayt biFOOR SLİİping",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't use to' geçmişteki alışkanlığı anlatır; şimdiki durum ('yemez') için 'doesn't usually' gerekir."
+      },
+      {
+        "en": "Elena doesn't usually eats heavy meals late at night before sleeping.",
+        "pron": "eLEnı DAZınt YUUjuıli iits HEvi miilz leyt et nayt biFOOR SLİİping",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra ana fiil '-s' takısı almaz, yalın ('eat') kullanılır."
+      },
+      {
+        "en": "Elena doesn't usually cook heavy meals late at night before sleeping.",
+        "pron": "eLEnı DAZınt YUUjuıli kuk HEvi miilz leyt et nayt biFOOR SLİİping",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' pişirir anlamındadır; Türkçe cümledeki 'yemez' ('eat') anlamını karşılamaz."
+      },
+      {
+        "en": "Elena doesn't usually eat heavy meals late at night before sleeping.",
+        "pron": "eLEnı DAZınt YUUjuıli iit HEvi miilz leyt et nayt biFOOR SLİİping",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz alışkanlık cümlesi 'doesn't + usually + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form present negative habits with singular subjects using 'doesn't + usually + base verb'.",
+    "expUA": "Заперечні речення про теперішні звички в однині будуються за формулою 'doesn't + usually + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Evet/Hayır Sorusu - Okul ve Arkadaşlık (Do ... usually + V1?)",
+    "tr": "Sınıf arkadaşların okul pikniğine genellikle taze meyve getirirler mi?",
+    "ua": "Чи твої́ однокла́сники зазвича́й прино́сять сві́жі фру́кти на шкільни́й пікні́к?",
+    "uaPron": "çı tvoYİ odnoKLASnıkı zazvıÇAY prıNOsyat SVİji FRUKtı na şkilNIY pikNİK",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do your classmates usually bring fresh fruit to the school picnic?",
+        "pron": "duu yor KLESmeyts YUUjuıli bring freş fruut tuu dı skuul PİKnik",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your classmates usually bring fresh fruit to the school picnic?",
+        "pron": "daz yor KLESmeyts YUUjuıli bring freş fruut tuu dı skuul PİKnik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('your classmates') ile geniş zaman sorusu sorulurken 'Does' değil 'Do' kullanılır."
+      },
+      {
+        "en": "Did your classmates use to bring fresh fruit to the school picnic?",
+        "pron": "did yor KLESmeyts yuus tuu bring freş fruut tuu dı skuul PİKnik",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin için 'Do ... usually' gerekir."
+      },
+      {
+        "en": "Do your classmates usually brings fresh fruit to the school picnic?",
+        "pron": "duu yor KLESmeyts YUUjuıli bringz freş fruut tuu dı skuul PİKnik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soruda 'Do' kullanıldığı için ana fiil '-s' almaz, yalın halde ('bring') kalır."
+      },
+      {
+        "en": "Do your classmates usually eat fresh fruit at the school picnic?",
+        "pron": "duu yor KLESmeyts YUUjuıli iit freş fruut et dı skuul PİKnik",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yerler anlamındadır; Türkçe cümledeki 'getirirler' ('bring') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman alışkanlık soruları 'Do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present habit questions with plural subjects using 'Do + subject + usually + base verb?'.",
+    "expUA": "Питання про теперішні звички у множині утворюються за формулою 'Do + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz Soru - Seyahat ve Hazırlık (Doesn't ... usually?)",
+    "tr": "Hannah evden ayrılmadan önce seyahat çantasını genellikle kontrol etmez mi?",
+    "ua": "Хіба́ Ха́нна зазвича́й не перевіря́є свою́ доро́жню су́мку пе́ред ви́ходом з до́му?",
+    "uaPron": "hiBA HANna zazvıÇAY ne pereviRYAye svoYU doROJnyu SUMku PEred VIhodom z DOmu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't Hannah usually check her travel bag before she leaves home?",
+        "pron": "dount HEnı YUUjuıli çek hör TREvıl beg biFOOR şii liivz houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('Hannah') ile olumsuz soru sorulurken 'Don't' değil 'Doesn't' kullanılır."
+      },
+      {
+        "en": "Didn't Hannah use to check her travel bag before she left home?",
+        "pron": "Dİdınt HEnı yuus tuu çek hör TREvıl beg biFOOR şii left houm",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Didn't ... use to' geçmiş zamanı sorar; şimdiki durum ('kontrol etmez mi') için 'Doesn't ... usually' gerekir."
+      },
+      {
+        "en": "Doesn't Hannah usually checks her travel bag before she leaves home?",
+        "pron": "DAZınt HEnı YUUjuıli çeks hör TREvıl beg biFOOR şii liivz houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiili geldiğinde ana fiil '-s' takısı almaz, yalın ('check') kullanılır."
+      },
+      {
+        "en": "Doesn't Hannah usually check her travel bag before she leaves home?",
+        "pron": "DAZınt HEnı YUUjuıli çek hör TREvıl beg biFOOR şii liivz houm",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Hannah usually close her travel bag before she leaves home?",
+        "pron": "DAZınt HEnı YUUjuıli klouz hör TREvıl beg biFOOR şii liivz houm",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'close' kapatır anlamındadır; Türkçe cümledeki 'kontrol etmez mi' ('check') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz sorular 'Doesn't + özne + usually + yalın fiil?' kalıbıyla kurulur.",
+    "expEN": "Form negative present questions with singular subjects using 'Doesn't + subject + usually + base verb?'.",
+    "expUA": "Заперечні питання про теперішні звички в однині будуються за формулою 'Doesn't + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Wh- Sorusu - Ulaşım ve Buluşma (What time do ... usually?)",
+    "tr": "Ryan ve Noah tren istasyonunda genellikle saat kaçta buluşurlar?",
+    "ua": "О ко́трій годи́ні Ра́ян і Ной зазвича́й зустріча́ються на залізни́чному вокза́лі?",
+    "uaPron": "o KOTriy hoDİni RAyan i noy zazvıÇAY zustriÇAyutsya na zalizNIÇnomu vokZAli",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What time does Ryan and Noah usually meet at the train station?",
+        "pron": "vat taym daz RAYın end NOUı YUUjuıli miit et dı treyn STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Ryan and Noah') soru sorulurken 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What time did Ryan and Noah use to meet at the train station?",
+        "pron": "vat taym did RAYın end NOUı yuus tuu miit et dı treyn STEYşın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin ('buluşurlar') için 'do ... usually' gerekir."
+      },
+      {
+        "en": "What time do Ryan and Noah usually meet at the train station?",
+        "pron": "vat taym duu RAYın end NOUı YUUjuıli miit et dı treyn STEYşın",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What time Ryan and Noah do usually meet at the train station?",
+        "pron": "vat taym RAYın end NOUı duu YUUjuıli miit et dı treyn STEYşın",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'do' yardımcı fiili özneden ('Ryan and Noah') önce gelmelidir."
+      },
+      {
+        "en": "What time do Ryan and Noah usually wait at the train station?",
+        "pron": "vat taym duu RAYın end NOUı YUUjuıli veyt et dı treyn STEYşın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wait' beklerler anlamındadır; Türkçe cümledeki 'buluşurlar' ('meet') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman saat soruları 'What time + do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present time questions with plural subjects using 'What time + do + subject + usually + base verb?'.",
+    "expUA": "Питання про точний час у теперішньому часі для множини утворюються за формулою 'What time + do + підмет + usually + початкове дієслово?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumlu - Alışveriş ve Hafta Sonu (usually + V1)",
+    "tr": "Grace ve Sophia pazar sabahları köşedeki fırından genellikle taze ekmek satın alırlar.",
+    "ua": "Грейс і Софі́я зазвича́й купу́ють сві́жий хліб у пека́рні на розі́ неді́льними ра́нками.",
+    "uaPron": "hreys i soFİya zazvıÇAY kuPUyut SVİjıy hlib u peKARni na roZİ neDİLnımı RANkamı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Grace and Sophia usually buys fresh bread at the corner bakery on Sunday mornings.",
+        "pron": "greys end souFİİa YUUjuıli bayz freş bred et dı KOORnır BEYkıri an SANdey MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Grace and Sophia') geniş zamanda fiil '-s' takısı almaz, yalın ('buy') kullanılır."
+      },
+      {
+        "en": "Grace and Sophia used to buy fresh bread at the corner bakery on Sunday mornings.",
+        "pron": "greys end souFİİa yuust tuu bay freş bred et dı KOORnır BEYkıri an SANdey MOORningz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' geçmişte kalmış alışkanlıkları anlatır; şimdiki rutin için 'usually + V1' gerekir."
+      },
+      {
+        "en": "Grace and Sophia usually buy fresh bread at the corner bakery on Sunday mornings.",
+        "pron": "greys end souFİİa YUUjuıli bay freş bred et dı KOORnır BEYkıri an SANdey MOORningz",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Grace and Sophia are usually buy fresh bread at the corner bakery on Sunday mornings.",
+        "pron": "greys end souFİİa aar YUUjuıli bay freş bred et dı KOORnır BEYkıri an SANdey MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Grace and Sophia usually bake fresh bread at the corner bakery on Sunday mornings.",
+        "pron": "greys end souFİİa YUUjuıli beyk freş bred et dı KOORnır BEYkıri an SANdey MOORningz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'bake' pişirirler anlamındadır; Türkçe cümledeki 'satın alırlar' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Günümüzde düzenli yapılan alışkanlıklar için 'usually + geniş zaman fiili' kullanılır; çoğul öznelerde fiil yalın halde kalır.",
+    "expEN": "Use 'usually + present simple verb' for current habits; keep the verb in base form with plural subjects.",
+    "expUA": "Для теперішніх звичок вживається 'usually + дієслово в теперішньому часі'; у множині дієслово вживається в початковій формі."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz - Giyim ve Mevsimler (doesn't usually + V1)",
+    "tr": "Ethan ılık bahar öğleden sonraları kalın kışlık paltosunu genellikle giymez.",
+    "ua": "І́тан зазвича́й не но́сить своє́ товсте́ зимо́ве пальто́ те́плими весня́ними дня́ми пі́сля обі́ду.",
+    "uaPron": "İtan zazvıÇAY ne NOsıt svoYE tovsTE zıMOve palTO TEplımı vesNYAnımı DNYAmı PİSlya oBİdu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Ethan doesn't usually wear his thick winter coat on warm spring afternoons.",
+        "pron": "İİθın DAZınt YUUjuıli veır hiz θik VİNtır kout an voorm spring AFtırnuunz",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ethan don't usually wear his thick winter coat on warm spring afternoons.",
+        "pron": "İİθın dount YUUjuıli veır hiz θik VİNtır kout an voorm spring AFtırnuunz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('Ethan') olumsuz yaparken 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Ethan didn't use to wear his thick winter coat on warm spring afternoons.",
+        "pron": "İİθın Dİdınt yuus tuu veır hiz θik VİNtır kout an voorm spring AFtırnuunz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't use to' geçmişteki alışkanlığı anlatır; şimdiki durum ('giymez') için 'doesn't usually' gerekir."
+      },
+      {
+        "en": "Ethan doesn't usually wears his thick winter coat on warm spring afternoons.",
+        "pron": "İİθın DAZınt YUUjuıli veırz hiz θik VİNtır kout an voorm spring AFtırnuunz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra ana fiil '-s' takısı almaz, yalın ('wear') kullanılır."
+      },
+      {
+        "en": "Ethan doesn't usually wash his thick winter coat on warm spring afternoons.",
+        "pron": "İİθın DAZınt YUUjuıli vaş hiz θik VİNtır kout an voorm spring AFtırnuunz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkar anlamındadır; Türkçe cümledeki 'giymez' ('wear') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz alışkanlık cümlesi 'doesn't + usually + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form present negative habits with singular subjects using 'doesn't + usually + base verb'.",
+    "expUA": "Заперечні речення про теперішні звички в однині будуються за формулою 'doesn't + usually + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Evet/Hayır Sorusu - Aile ve Gezi (Do ... usually + V1?)",
+    "tr": "Kuzenlerin yaz tatilleri boyunca yerel bilim müzesini genellikle ziyaret ederler mi?",
+    "ua": "Чи твої́ двою́рідні брати́ зазвича́й відві́дують місце́вий науко́вий музе́й під час свої́х лі́тніх кані́кул?",
+    "uaPron": "çı tvoYİ dvoYURidni braTI zazvıÇAY vidVİduyut misCEvıy nauKOvıy muZEY pid ças svoYİH LİTnih kaNİkul",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does your cousins usually visit the local science museum during their summer holidays?",
+        "pron": "daz yor KAzınz YUUjuıli Vİzit dı LOUkıl SAYıns myuuZİİım DURing deır SAmır HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('your cousins') ile geniş zaman sorusu sorulurken 'Does' değil 'Do' kullanılır."
+      },
+      {
+        "en": "Did your cousins use to visit the local science museum during their summer holidays?",
+        "pron": "did yor KAzınz yuus tuu Vİzit dı LOUkıl SAYıns myuuZİİım DURing deır SAmır HAlıdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin için 'Do ... usually' gerekir."
+      },
+      {
+        "en": "Do your cousins usually visits the local science museum during their summer holidays?",
+        "pron": "duu yor KAzınz YUUjuıli Vİzits dı LOUkıl SAYıns myuuZİİım DURing deır SAmır HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soruda 'Do' kullanıldığı için ana fiil '-s' almaz, yalın halde ('visit') kalır."
+      },
+      {
+        "en": "Do your cousins usually clean the local science museum during their summer holidays?",
+        "pron": "duu yor KAzınz YUUjuıli kliin dı LOUkıl SAYıns myuuZİİım DURing deır SAmır HAlıdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlerler anlamındadır; Türkçe cümledeki 'ziyaret ederler' ('visit') anlamını karşılamaz."
+      },
+      {
+        "en": "Do your cousins usually visit the local science museum during their summer holidays?",
+        "pron": "duu yor KAzınz YUUjuıli Vİzit dı LOUkıl SAYıns myuuZİİım DURing deır SAmır HAlıdeyz",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman alışkanlık soruları 'Do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present habit questions with plural subjects using 'Do + subject + usually + base verb?'.",
+    "expUA": "Питання про теперішні звички у множині утворюються за формулою 'Do + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz Soru - Okul ve Beslenme (Doesn't ... usually?)",
+    "tr": "Ava okula gitmeden önce genellikle sağlıklı bir öğle yemeği kutusu hazırlamaz mı?",
+    "ua": "Хіба́ А́ва зазвича́й не паку́є здоро́вий ланч-бокс пе́ред тим, як іде́ до шко́ли?",
+    "uaPron": "hiBA Ava zazvıÇAY ne paKUye zdoROvıy lanç-boks PEred tım yak iDE do ŞKOlı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Don't Ava usually pack a healthy lunch box before she goes to school?",
+        "pron": "dount EYva YUUjuıli pek ı HELθi lanç baks biFOOR şii gouz tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('Ava') ile olumsuz soru sorulurken 'Don't' değil 'Doesn't' kullanılır."
+      },
+      {
+        "en": "Doesn't Ava usually pack a healthy lunch box before she goes to school?",
+        "pron": "DAZınt EYva YUUjuıli pek ı HELθi lanç baks biFOOR şii gouz tuu skuul",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Ava use to pack a healthy lunch box before she went to school?",
+        "pron": "Dİdınt EYva yuus tuu pek ı HELθi lanç baks biFOOR şii vent tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Didn't ... use to' geçmiş zamanı sorar; şimdiki durum ('hazırlamaz mı') için 'Doesn't ... usually' gerekir."
+      },
+      {
+        "en": "Doesn't Ava usually packs a healthy lunch box before she goes to school?",
+        "pron": "DAZınt EYva YUUjuıli peks ı HELθi lanç baks biFOOR şii gouz tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiili geldiğinde ana fiil '-s' takısı almaz, yalın ('pack') kullanılır."
+      },
+      {
+        "en": "Doesn't Ava usually buy a healthy lunch box before she goes to school?",
+        "pron": "DAZınt EYva YUUjuıli bay ı HELθi lanç baks biFOOR şii gouz tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın alır anlamındadır; Türkçe cümledeki 'hazırlamaz/paketlemez mi' ('pack') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz sorular 'Doesn't + özne + usually + yalın fiil?' kalıbıyla kurulur.",
+    "expEN": "Form negative present questions with singular subjects using 'Doesn't + subject + usually + base verb?'.",
+    "expUA": "Заперечні питання про теперішні звички в однині будуються за формулою 'Doesn't + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Wh- Sorusu - İş ve Sebep (Why do ... usually?)",
+    "tr": "Liam ve Owen cuma öğleden sonraları ofislerinden genellikle neden erken ayrılırlar?",
+    "ua": "Чому́ Лі́ам і О́уен зазвича́й йдуть зі свого́ о́фісу ра́но п'я́тничними дня́ми пі́сля обі́ду?",
+    "uaPron": "çoMU Lİam i Ouen zazvıÇAY ydut zi svoHO Ofisu RAno PYATnıçnımı DNYAmı PİSlya oBİdu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why does Liam and Owen usually leave their office early on Friday afternoons?",
+        "pron": "vay daz Lİİım end OUın YUUjuıli liiv deır OOfis ÖRli an FRAYdey AFtırnuunz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Liam and Owen') soru sorulurken 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Why did Liam and Owen use to leave their office early on Friday afternoons?",
+        "pron": "vay did Lİİım end OUın yuus tuu liiv deır OOfis ÖRli an FRAYdey AFtırnuunz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin ('ayrılırlar') için 'do ... usually' gerekir."
+      },
+      {
+        "en": "Why Liam and Owen do usually leave their office early on Friday afternoons?",
+        "pron": "vay Lİİım end OUın duu YUUjuıli liiv deır OOfis ÖRli an FRAYdey AFtırnuunz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'do' yardımcı fiili özneden ('Liam and Owen') önce gelmelidir."
+      },
+      {
+        "en": "Why do Liam and Owen usually leave their office early on Friday afternoons?",
+        "pron": "vay duu Lİİım end OUın YUUjuıli liiv deır OOfis ÖRli an FRAYdey AFtırnuunz",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why do Liam and Owen usually clean their office early on Friday afternoons?",
+        "pron": "vay duu Lİİım end OUın YUUjuıli kliin deır OOfis ÖRli an FRAYdey AFtırnuunz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlerler anlamındadır; Türkçe cümledeki 'ayrılırlar' ('leave') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman sebep soruları 'Why + do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present reason questions with plural subjects using 'Why + do + subject + usually + base verb?'.",
+    "expUA": "Питання про причину в теперішньому часі для множини утворюються за формулою 'Why + do + підмет + usually + початкове дієслово?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumlu - Günlük Hayat ve Evcil Hayvan (usually + V1)",
+    "tr": "Olivia ve Julia küçük kahverengi köpeklerini sessiz parkta genellikle gezdirirler.",
+    "ua": "Олі́вія та Джу́лія зазвича́й вигу́люють свої́х мале́ньких кори́чневих соба́к у ти́хому па́рку.",
+    "uaPron": "oLİviya ta DJUliya zazvıÇAY vıHUlyuyut svoYİH maLENkıh koRIçnevıh soBAK u TIhomu PARku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Olivia and Julia usually walks their small brown dogs in the quiet park.",
+        "pron": "ıLİviı end CUUliı YUUjuıli vooks deır smool braun doogz in dı KVAYıt paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Olivia and Julia') geniş zamanda fiil '-s' takısı almaz, yalın ('walk') kullanılır."
+      },
+      {
+        "en": "Olivia and Julia used to walk their small brown dogs in the quiet park.",
+        "pron": "ıLİviı end CUUliı yuust tuu vook deır smool braun doogz in dı KVAYıt paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' geçmişte kalmış alışkanlıkları anlatır; şimdiki rutin için 'usually + V1' gerekir."
+      },
+      {
+        "en": "Olivia and Julia are usually walk their small brown dogs in the quiet park.",
+        "pron": "ıLİviı end CUUliı aar YUUjuıli vook deır smool braun doogz in dı KVAYıt paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Olivia and Julia usually wash their small brown dogs in the quiet park.",
+        "pron": "ıLİviı end CUUliı YUUjuıli vaş deır smool braun doogz in dı KVAYıt paark",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkarlar anlamındadır; Türkçe cümledeki 'gezdirirler' ('walk') anlamını karşılamaz."
+      },
+      {
+        "en": "Olivia and Julia usually walk their small brown dogs in the quiet park.",
+        "pron": "ıLİviı end CUUliı YUUjuıli vook deır smool braun doogz in dı KVAYıt paark",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Günümüzde düzenli yapılan alışkanlıklar için 'usually + geniş zaman fiili' kullanılır; çoğul öznelerde fiil yalın halde kalır.",
+    "expEN": "Use 'usually + present simple verb' for current habits; keep the verb in base form with plural subjects.",
+    "expUA": "Для теперішніх звичок вживається 'usually + дієслово в теперішньому часі'; у множині дієслово вживається в початковій формі."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz - Seyahat ve Bütçe (doesn't usually + V1)",
+    "tr": "Jack akşam treni için genellikle pahalı biletler satın almaz.",
+    "ua": "Джек зазвича́й не купу́є дорогі́ квитки́ на вечі́рній по́їзд.",
+    "uaPron": "djek zazvıÇAY ne kuPUye doroHİ kvıtKI na veÇİRniy POyizd",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Jack don't usually buy expensive tickets for the evening train.",
+        "pron": "cek dount YUUjuıli bay ikSPENsiv Tİkıts for di İİVning treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('Jack') olumsuz yaparken 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Jack didn't use to buy expensive tickets for the evening train.",
+        "pron": "cek Dİdınt yuus tuu bay ikSPENsiv Tİkıts for di İİVning treyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't use to' geçmişteki alışkanlığı anlatır; şimdiki durum ('satın almaz') için 'doesn't usually' gerekir."
+      },
+      {
+        "en": "Jack doesn't usually buy expensive tickets for the evening train.",
+        "pron": "cek DAZınt YUUjuıli bay ikSPENsiv Tİkıts for di İİVning treyn",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Jack doesn't usually buys expensive tickets for the evening train.",
+        "pron": "cek DAZınt YUUjuıli bayz ikSPENsiv Tİkıts for di İİVning treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra ana fiil '-s' takısı almaz, yalın ('buy') kullanılır."
+      },
+      {
+        "en": "Jack doesn't usually sell expensive tickets for the evening train.",
+        "pron": "cek DAZınt YUUjuıli sel ikSPENsiv Tİkıts for di İİVning treyn",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sell' satar anlamındadır; Türkçe cümledeki 'satın almaz' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz alışkanlık cümlesi 'doesn't + usually + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form present negative habits with singular subjects using 'doesn't + usually + base verb'.",
+    "expUA": "Заперечні речення про теперішні звички в однині будуються за формулою 'doesn't + usually + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Evet/Hayır Sorusu - Komşuluk ve Bahçe (Do ... usually + V1?)",
+    "tr": "Komşuların ön bahçelerindeki renkli çiçekleri genellikle sularlar mı?",
+    "ua": "Чи твої́ сусі́ди зазвича́й полива́ють різнокольоро́ві кві́ти у своє́му пере́дньому саду́?",
+    "uaPron": "çı tvoYİ suSİdı zazvıÇAY polıVAyut riznokolyoROvi KVİtı u svoYEmu peREDnyomu saDU",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do your neighbors usually water the colorful flowers in their front garden?",
+        "pron": "duu yor NEYbırz YUUjuıli VOtır dı KAlırfıl FLAUırz in deır frant GAARdın",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your neighbors usually water the colorful flowers in their front garden?",
+        "pron": "daz yor NEYbırz YUUjuıli VOtır dı KAlırfıl FLAUırz in deır frant GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('your neighbors') ile geniş zaman sorusu sorulurken 'Does' değil 'Do' kullanılır."
+      },
+      {
+        "en": "Did your neighbors use to water the colorful flowers in their front garden?",
+        "pron": "did yor NEYbırz yuus tuu VOtır dı KAlırfıl FLAUırz in deır frant GAARdın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin için 'Do ... usually' gerekir."
+      },
+      {
+        "en": "Do your neighbors usually waters the colorful flowers in their front garden?",
+        "pron": "duu yor NEYbırz YUUjuıli VOtırz dı KAlırfıl FLAUırz in deır frant GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soruda 'Do' kullanıldığı için ana fiil '-s' almaz, yalın halde ('water') kalır."
+      },
+      {
+        "en": "Do your neighbors usually pick the colorful flowers in their front garden?",
+        "pron": "duu yor NEYbırz YUUjuıli pik dı KAlırfıl FLAUırz in deır frant GAARdın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'pick' toplarlar anlamındadır; Türkçe cümledeki 'sularlar' ('water') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman alışkanlık soruları 'Do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present habit questions with plural subjects using 'Do + subject + usually + base verb?'.",
+    "expUA": "Питання про теперішні звички у множині утворюються за формулою 'Do + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz Soru - Okul ve Arkadaşlık (Doesn't ... usually?)",
+    "tr": "Clara okulda öğle yemeğini yeni sınıf arkadaşıyla genellikle paylaşmaz mı?",
+    "ua": "Хіба́ Кла́ра зазвича́й не ді́литься свої́м обі́дом зі сво́єю ново́ю однокла́сницею в шко́лі?",
+    "uaPron": "hiBA KLAra zazvıÇAY ne Dİlıtsya svoYİM oBİdom zi svoYEyu noVOyu odnoKLASnıtseyu v ŞKOli",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Don't Clara usually share her lunch with her new classmate at school?",
+        "pron": "dount KLAra YUUjuıli şeır hör lanç vit hör nyuu KLESmeyt et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('Clara') ile olumsuz soru sorulurken 'Don't' değil 'Doesn't' kullanılır."
+      },
+      {
+        "en": "Didn't Clara use to share her lunch with her new classmate at school?",
+        "pron": "Dİdınt KLAra yuus tuu şeır hör lanç vit hör nyuu KLESmeyt et skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Didn't ... use to' geçmiş zamanı sorar; şimdiki durum ('paylaşmaz mı') için 'Doesn't ... usually' gerekir."
+      },
+      {
+        "en": "Doesn't Clara usually shares her lunch with her new classmate at school?",
+        "pron": "DAZınt KLAra YUUjuıli şeırz hör lanç vit hör nyuu KLESmeyt et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiili geldiğinde ana fiil '-s' takısı almaz, yalın ('share') kullanılır."
+      },
+      {
+        "en": "Doesn't Clara usually share her lunch with her new classmate at school?",
+        "pron": "DAZınt KLAra YUUjuıli şeır hör lanç vit hör nyuu KLESmeyt et skuul",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Clara usually eat her lunch with her new classmate at school?",
+        "pron": "DAZınt KLAra YUUjuıli iit hör lanç vit hör nyuu KLESmeyt et skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yer anlamındadır; Türkçe cümledeki 'paylaşmaz mı' ('share') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz sorular 'Doesn't + özne + usually + yalın fiil?' kalıbıyla kurulur.",
+    "expEN": "Form negative present questions with singular subjects using 'Doesn't + subject + usually + base verb?'.",
+    "expUA": "Заперечні питання про теперішні звички в однині будуються за формулою 'Doesn't + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Wh- Sorusu - Tatil ve Ulaşım (How do ... usually?)",
+    "tr": "Peter ve Leo yazın plaja genellikle nasıl seyahat ederler?",
+    "ua": "Як Пі́тер і Ле́о зазвича́й подорожу́ють на пляж улі́тку?",
+    "uaPron": "yak Pİter i LEo zazvıÇAY podoroJUyut na plyaj uLİTku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How does Peter and Leo usually travel to the beach in summer?",
+        "pron": "hau daz Pİİtır end Lİİou YUUjuıli TREvıl tuu dı biiç in SAmır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Peter and Leo') soru sorulurken 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "How do Peter and Leo usually travel to the beach in summer?",
+        "pron": "hau duu Pİİtır end Lİİou YUUjuıli TREvıl tuu dı biiç in SAmır",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How did Peter and Leo use to travel to the beach in summer?",
+        "pron": "hau did Pİİtır end Lİİou yuus tuu TREvıl tuu dı biiç in SAmır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin ('seyahat ederler') için 'do ... usually' gerekir."
+      },
+      {
+        "en": "How Peter and Leo do usually travel to the beach in summer?",
+        "pron": "hau Pİİtır end Lİİou duu YUUjuıli TREvıl tuu dı biiç in SAmır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'do' yardımcı fiili özneden ('Peter and Leo') önce gelmelidir."
+      },
+      {
+        "en": "How do Peter and Leo usually swim at the beach in summer?",
+        "pron": "hau duu Pİİtır end Lİİou YUUjuıli svim et dı biiç in SAmır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'swim' yüzerler anlamındadır; Türkçe cümledeki 'seyahat ederler' ('travel') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman yöntem soruları 'How + do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present manner questions with plural subjects using 'How + do + subject + usually + base verb?'.",
+    "expUA": "Питання про спосіб дії в теперішньому часі для множини утворюються за формулою 'How + do + підмет + usually + початкове дієслово?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumlu - İçecek ve Arkadaşlık (usually + V1)",
+    "tr": "Mason ve Mia akşam yürüyüşlerinden sonra birlikte genellikle ılık limonlu çay içerler.",
+    "ua": "Ме́йсон і Мі́я зазвича́й п'ють те́плий лимо́нний чай ра́зом пі́сля вечі́рніх прогу́лянок.",
+    "uaPron": "MEYson i Mİya zazvıÇAY pyut TEplıy lıMONnıy çay RAzom PİSlya veÇİRnih proHUlyanok",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Mason and Mia usually drinks warm lemon tea together after evening walks.",
+        "pron": "MEYsın end Mİİı YUUjuıli drinks voorm LEmın tii tıGEdır AFtır İİVning vooks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Mason and Mia') geniş zamanda fiil '-s' takısı almaz, yalın ('drink') kullanılır."
+      },
+      {
+        "en": "Mason and Mia used to drink warm lemon tea together after evening walks.",
+        "pron": "MEYsın end Mİİı yuust tuu drink voorm LEmın tii tıGEdır AFtır İİVning vooks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' geçmişte kalmış alışkanlıkları anlatır; şimdiki rutin için 'usually + V1' gerekir."
+      },
+      {
+        "en": "Mason and Mia usually drink warm lemon tea together after evening walks.",
+        "pron": "MEYsın end Mİİı YUUjuıli drink voorm LEmın tii tıGEdır AFtır İİVning vooks",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Mason and Mia are usually drink warm lemon tea together after evening walks.",
+        "pron": "MEYsın end Mİİı aar YUUjuıli drink voorm LEmın tii tıGEdır AFtır İİVning vooks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Mason and Mia usually make warm lemon tea together after evening walks.",
+        "pron": "MEYsın end Mİİı YUUjuıli meyk voorm LEmın tii tıGEdır AFtır İİVning vooks",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yaparlar anlamındadır; Türkçe cümledeki 'içerler' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Günümüzde düzenli yapılan alışkanlıklar için 'usually + geniş zaman fiili' kullanılır; çoğul öznelerde fiil yalın halde kalır.",
+    "expEN": "Use 'usually + present simple verb' for current habits; keep the verb in base form with plural subjects.",
+    "expUA": "Для теперішніх звичок вживається 'usually + дієслово в теперішньому часі'; у множині дієслово вживається в початковій формі."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz - Toplu Taşıma (doesn't usually + V1)",
+    "tr": "Nora yağmurlu pazartesi sabahları kalabalık şehir otobüsüne genellikle binmez.",
+    "ua": "Но́ра зазвича́й не сіда́є на перепо́внений міськи́й авто́бус дощови́ми понеділко́вими ра́нками.",
+    "uaPron": "NOra zazvıÇAY ne siDAye na perePOVnenıy misKIY avTObus doşçoVImı ponedilKOvımı RANkamı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Nora don't usually take the crowded city bus on rainy Monday mornings.",
+        "pron": "NOOrı dount YUUjuıli teyk dı KRAUdıd Sİti bas an REYni MANdey MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('Nora') olumsuz yaparken 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Nora didn't use to take the crowded city bus on rainy Monday mornings.",
+        "pron": "NOOrı Dİdınt yuus tuu teyk dı KRAUdıd Sİti bas an REYni MANdey MOORningz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't use to' geçmişteki alışkanlığı anlatır; şimdiki durum ('binmez') için 'doesn't usually' gerekir."
+      },
+      {
+        "en": "Nora doesn't usually takes the crowded city bus on rainy Monday mornings.",
+        "pron": "NOOrı DAZınt YUUjuıli teyks dı KRAUdıd Sİti bas an REYni MANdey MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra ana fiil '-s' takısı almaz, yalın ('take') kullanılır."
+      },
+      {
+        "en": "Nora doesn't usually miss the crowded city bus on rainy Monday mornings.",
+        "pron": "NOOrı DAZınt YUUjuıli mis dı KRAUdıd Sİti bas an REYni MANdey MOORningz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırır anlamındadır; Türkçe cümledeki 'binmez' ('take') anlamını karşılamaz."
+      },
+      {
+        "en": "Nora doesn't usually take the crowded city bus on rainy Monday mornings.",
+        "pron": "NOOrı DAZınt YUUjuıli teyk dı KRAUdıd Sİti bas an REYni MANdey MOORningz",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz alışkanlık cümlesi 'doesn't + usually + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form present negative habits with singular subjects using 'doesn't + usually + base verb'.",
+    "expUA": "Заперечні речення про теперішні звички в однині будуються за формулою 'doesn't + usually + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Evet/Hayır Sorusu - Eğitim ve Okul (Do ... usually + V1?)",
+    "tr": "Sınıf arkadaşların öğle yemeğinden sonra sessiz okul kütüphanesinde genellikle ders çalışırlar mı?",
+    "ua": "Чи твої́ однокла́сники зазвича́й вча́ться в ти́хій шкільні́й бібліоте́ці пі́сля обі́ду?",
+    "uaPron": "çı tvoYİ odnoKLASnıkı zazvıÇAY VÇATsya v TIhiy şkilNİY biblioTEtsi PİSlya oBİdu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Does your classmates usually study in the quiet school library after lunch?",
+        "pron": "daz yor KLESmeyts YUUjuıli STAdi in dı KVAYıt skuul LAYbreri AFtır lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('your classmates') ile geniş zaman sorusu sorulurken 'Does' değil 'Do' kullanılır."
+      },
+      {
+        "en": "Do your classmates usually study in the quiet school library after lunch?",
+        "pron": "duu yor KLESmeyts YUUjuıli STAdi in dı KVAYıt skuul LAYbreri AFtır lanç",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did your classmates use to study in the quiet school library after lunch?",
+        "pron": "did yor KLESmeyts yuus tuu STAdi in dı KVAYıt skuul LAYbreri AFtır lanç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin için 'Do ... usually' gerekir."
+      },
+      {
+        "en": "Do your classmates usually studies in the quiet school library after lunch?",
+        "pron": "duu yor KLESmeyts YUUjuıli STAdiz in dı KVAYıt skuul LAYbreri AFtır lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soruda 'Do' kullanıldığı için ana fiil '-s' almaz, yalın halde ('study') kalır."
+      },
+      {
+        "en": "Do your classmates usually sleep in the quiet school library after lunch?",
+        "pron": "duu yor KLESmeyts YUUjuıli sliip in dı KVAYıt skuul LAYbreri AFtır lanç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sleep' uyurlar anlamındadır; Türkçe cümledeki 'ders çalışırlar' ('study') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman alışkanlık soruları 'Do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present habit questions with plural subjects using 'Do + subject + usually + base verb?'.",
+    "expUA": "Питання про теперішні звички у множині утворюються за формулою 'Do + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz Soru - Aile ve İletişim (Doesn't ... usually?)",
+    "tr": "Adam pazar günleri evden büyükanne ve büyükbabasını genellikle aramaz mı?",
+    "ua": "Хіба́ А́дам зазвича́й не телефо́нує свої́м дідусе́ві та бабу́сі з до́му щонеді́лі?",
+    "uaPron": "hiBA Adam zazvıÇAY ne telefoNUye svoYİM diduSEvi ta baBUsi z DOmu şçoneDİli",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Doesn't Adam usually call his grandparents from home on Sundays?",
+        "pron": "DAZınt Edım YUUjuıli kool hiz GRENDperınts fram houm an SANdeyz",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't Adam usually call his grandparents from home on Sundays?",
+        "pron": "dount Edım YUUjuıli kool hiz GRENDperınts fram houm an SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('Adam') ile olumsuz soru sorulurken 'Don't' değil 'Doesn't' kullanılır."
+      },
+      {
+        "en": "Didn't Adam use to call his grandparents from home on Sundays?",
+        "pron": "Dİdınt Edım yuus tuu kool hiz GRENDperınts fram houm an SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Didn't ... use to' geçmiş zamanı sorar; şimdiki durum ('aramaz mı') için 'Doesn't ... usually' gerekir."
+      },
+      {
+        "en": "Doesn't Adam usually calls his grandparents from home on Sundays?",
+        "pron": "DAZınt Edım YUUjuıli koolz hiz GRENDperınts fram houm an SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiili geldiğinde ana fiil '-s' takısı almaz, yalın ('call') kullanılır."
+      },
+      {
+        "en": "Doesn't Adam usually visit his grandparents from home on Sundays?",
+        "pron": "DAZınt Edım YUUjuıli Vİzit hiz GRENDperınts fram houm an SANdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'visit' ziyaret eder anlamındadır; Türkçe cümledeki 'aramaz mı' ('call') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz sorular 'Doesn't + özne + usually + yalın fiil?' kalıbıyla kurulur.",
+    "expEN": "Form negative present questions with singular subjects using 'Doesn't + subject + usually + base verb?'.",
+    "expUA": "Заперечні питання про теперішні звички в однині будуються за формулою 'Doesn't + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Wh- Sorusu - Ev Hayatı ve Zaman (When do ... usually?)",
+    "tr": "Chloe ve Lily küçük mutfaklarını birlikte genellikle ne zaman temizlerler?",
+    "ua": "Коли́ Хло́я та Лі́лі зазвича́й прибира́ють свою́ мале́ньку ку́хню ра́зом?",
+    "uaPron": "koLI HLOya ta Lİli zazvıÇAY prıbıRAyut svoYU maLENku KUHnyu RAzom",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "When does Chloe and Lily usually clean their small kitchen together?",
+        "pron": "ven daz KLOUi end Lİli YUUjuıli kliin deır smool Kİçın tıGEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Chloe and Lily') soru sorulurken 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "When did Chloe and Lily use to clean their small kitchen together?",
+        "pron": "ven did KLOUi end Lİli yuus tuu kliin deır smool Kİçın tıGEdır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin ('temizlerler') için 'do ... usually' gerekir."
+      },
+      {
+        "en": "When Chloe and Lily do usually clean their small kitchen together?",
+        "pron": "ven KLOUi end Lİli duu YUUjuıli kliin deır smool Kİçın tıGEdır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'do' yardımcı fiili özneden ('Chloe and Lily') önce gelmelidir."
+      },
+      {
+        "en": "When do Chloe and Lily usually clean their small kitchen together?",
+        "pron": "ven duu KLOUi end Lİli YUUjuıli kliin deır smool Kİçın tıGEdır",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When do Chloe and Lily usually paint their small kitchen together?",
+        "pron": "ven duu KLOUi end Lİli YUUjuıli peynt deır smool Kİçın tıGEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'paint' boyarlar anlamındadır; Türkçe cümledeki 'temizlerler' ('clean') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman zaman soruları 'When + do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present time questions with plural subjects using 'When + do + subject + usually + base verb?'.",
+    "expUA": "Питання про час у теперішньому часі для множини утворюються за формулою 'When + do + підмет + usually + початкове дієслово?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumlu - Spor ve Arkadaşlık (usually + V1)",
+    "tr": "Luke ve Sam sessiz park yolları boyunca genellikle bisikletlerine binerler.",
+    "ua": "Люк і Сем зазвича́й ката́ються на свої́х велосипе́дах ти́хими па́рковими дорі́жками.",
+    "uaPron": "lyuk i sem zazvıÇAY kaTAyutsya na svoYİH velosıPEdah TIhımı PARkovımı doRİjkamı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Luke and Sam usually rides their bicycles along quiet park paths.",
+        "pron": "luuk end sem YUUjuıli raydz deır BAYsıkılz ıLOONG KVAYıt paark peθs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Luke and Sam') geniş zamanda fiil '-s' takısı almaz, yalın ('ride') kullanılır."
+      },
+      {
+        "en": "Luke and Sam used to ride their bicycles along quiet park paths.",
+        "pron": "luuk end sem yuust tuu rayd deır BAYsıkılz ıLOONG KVAYıt paark peθs",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' geçmişte kalmış alışkanlıkları anlatır; şimdiki rutin için 'usually + V1' gerekir."
+      },
+      {
+        "en": "Luke and Sam are usually ride their bicycles along quiet park paths.",
+        "pron": "luuk end sem aar YUUjuıli rayd deır BAYsıkılz ıLOONG KVAYıt paark peθs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Luke and Sam usually clean their bicycles along quiet park paths.",
+        "pron": "luuk end sem YUUjuıli kliin deır BAYsıkılz ıLOONG KVAYıt paark peθs",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlerler anlamındadır; Türkçe cümledeki 'bisikletlerine binerler' ('ride') anlamını karşılamaz."
+      },
+      {
+        "en": "Luke and Sam usually ride their bicycles along quiet park paths.",
+        "pron": "luuk end sem YUUjuıli rayd deır BAYsıkılz ıLOONG KVAYıt paark peθs",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Günümüzde düzenli yapılan alışkanlıklar için 'usually + geniş zaman fiili' kullanılır; çoğul öznelerde fiil yalın halde kalır.",
+    "expEN": "Use 'usually + present simple verb' for current habits; keep the verb in base form with plural subjects.",
+    "expUA": "Для теперішніх звичок вживається 'usually + дієслово в теперішньому часі'; у множині дієслово вживається в початковій формі."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz - Spor ve İçecek (doesn't usually + V1)",
+    "tr": "Maya öğleden sonraki spor antrenmanı sırasında genellikle tatlı soğuk gazoz içmez.",
+    "ua": "Ма́я зазвича́й не п'є соло́дку холо́дну газова́ну во́ду під час свого́ пообі́днього спорти́вного тренува́ння.",
+    "uaPron": "MAya zazvıÇAY ne pye soLODku hoLODnu haZOvanu VOdu pid ças svoHO pooBİDnyoho sporTIVnoho trenuVANnya",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Maya don't usually drink sweet cold soda during her afternoon sports practice.",
+        "pron": "MAYı dount YUUjuıli drink sviit kould SOUdı DURing hör AFtırnuun spoorts PREKtis",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('Maya') olumsuz yaparken 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Maya doesn't usually drink sweet cold soda during her afternoon sports practice.",
+        "pron": "MAYı DAZınt YUUjuıli drink sviit kould SOUdı DURing hör AFtırnuun spoorts PREKtis",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Maya didn't use to drink sweet cold soda during her afternoon sports practice.",
+        "pron": "MAYı Dİdınt yuus tuu drink sviit kould SOUdı DURing hör AFtırnuun spoorts PREKtis",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't use to' geçmişteki alışkanlığı anlatır; şimdiki durum ('içmez') için 'doesn't usually' gerekir."
+      },
+      {
+        "en": "Maya doesn't usually drinks sweet cold soda during her afternoon sports practice.",
+        "pron": "MAYı DAZınt YUUjuıli drinks sviit kould SOUdı DURing hör AFtırnuun spoorts PREKtis",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra ana fiil '-s' takısı almaz, yalın ('drink') kullanılır."
+      },
+      {
+        "en": "Maya doesn't usually buy sweet cold soda during her afternoon sports practice.",
+        "pron": "MAYı DAZınt YUUjuıli bay sviit kould SOUdı DURing hör AFtırnuun spoorts PREKtis",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın alır anlamındadır; Türkçe cümledeki 'içmez' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz alışkanlık cümlesi 'doesn't + usually + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form present negative habits with singular subjects using 'doesn't + usually + base verb'.",
+    "expUA": "Заперечні речення про теперішні звички в однині будуються за формулою 'doesn't + usually + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Evet/Hayır Sorusu - Alışveriş ve Arkadaşlık (Do ... usually + V1?)",
+    "tr": "Arkadaşların kalabalık sokak pazarından genellikle taze meyve satın alırlar mı?",
+    "ua": "Чи твої́ дру́зі зазвича́й купу́ють сві́жі фру́кти на жва́вому ву́личному ри́нку?",
+    "uaPron": "çı tvoYİ DRUzi zazvıÇAY kuPUyut SVİji FRUKtı na JVAvomu VUlıçnomu RİNku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Does your friends usually buy fresh fruit at the busy street market?",
+        "pron": "daz yor frendz YUUjuıli bay freş fruut et dı Bİzi striit MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('your friends') ile geniş zaman sorusu sorulurken 'Does' değil 'Do' kullanılır."
+      },
+      {
+        "en": "Did your friends use to buy fresh fruit at the busy street market?",
+        "pron": "did yor frendz yuus tuu bay freş fruut et dı Bİzi striit MAARkıt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin için 'Do ... usually' gerekir."
+      },
+      {
+        "en": "Do your friends usually buys fresh fruit at the busy street market?",
+        "pron": "duu yor frendz YUUjuıli bayz freş fruut et dı Bİzi striit MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soruda 'Do' kullanıldığı için ana fiil '-s' almaz, yalın halde ('buy') kalır."
+      },
+      {
+        "en": "Do your friends usually buy fresh fruit at the busy street market?",
+        "pron": "duu yor frendz YUUjuıli bay freş fruut et dı Bİzi striit MAARkıt",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do your friends usually sell fresh fruit at the busy street market?",
+        "pron": "duu yor frendz YUUjuıli sel freş fruut et dı Bİzi striit MAARkıt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sell' satarlar anlamındadır; Türkçe cümledeki 'satın alırlar' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman alışkanlık soruları 'Do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present habit questions with plural subjects using 'Do + subject + usually + base verb?'.",
+    "expUA": "Питання про теперішні звички у множині утворюються за формулою 'Do + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz Soru - Spor ve Giyim (Doesn't ... usually?)",
+    "tr": "Henry sabah erken koşusundan önce genellikle sıcak eldivenler giymez mi?",
+    "ua": "Хіба́ Ге́нрі зазвича́й не одяга́є те́плі рукави́чки пе́ред сво́єю ра́нньою пробі́жкою?",
+    "uaPron": "hiBA HENri zazvıÇAY ne odyaHAye TEpli rukaVIÇkı PEred svoYEyu RANnyoyu proBİJkoyu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Don't Henry usually wear warm gloves before his early morning run?",
+        "pron": "dount HENri YUUjuıli veır voorm glavz biFOOR hiz ÖRli MOORning ran",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('Henry') ile olumsuz soru sorulurken 'Don't' değil 'Doesn't' kullanılır."
+      },
+      {
+        "en": "Didn't Henry use to wear warm gloves before his early morning run?",
+        "pron": "Dİdınt HENri yuus tuu veır voorm glavz biFOOR hiz ÖRli MOORning ran",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Didn't ... use to' geçmiş zamanı sorar; şimdiki durum ('giymez mi') için 'Doesn't ... usually' gerekir."
+      },
+      {
+        "en": "Doesn't Henry usually wear warm gloves before his early morning run?",
+        "pron": "DAZınt HENri YUUjuıli veır voorm glavz biFOOR hiz ÖRli MOORning ran",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Henry usually wears warm gloves before his early morning run?",
+        "pron": "DAZınt HENri YUUjuıli veırz voorm glavz biFOOR hiz ÖRli MOORning ran",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiili geldiğinde ana fiil '-s' takısı almaz, yalın ('wear') kullanılır."
+      },
+      {
+        "en": "Doesn't Henry usually wash warm gloves before his early morning run?",
+        "pron": "DAZınt HENri YUUjuıli vaş voorm glavz biFOOR hiz ÖRli MOORning ran",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkar anlamındadır; Türkçe cümledeki 'giymez mi' ('wear') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz sorular 'Doesn't + özne + usually + yalın fiil?' kalıbıyla kurulur.",
+    "expEN": "Form negative present questions with singular subjects using 'Doesn't + subject + usually + base verb?'.",
+    "expUA": "Заперечні питання про теперішні звички в однині будуються за формулою 'Doesn't + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Wh- Sorusu - Aile ve Yemek (What do ... usually?)",
+    "tr": "Emily ve Zoe aç küçük erkek kardeşleri için genellikle ne pişirirler?",
+    "ua": "Що Е́мілі та Зо́ї зазвича́й готу́ють для свої́х голо́дних моло́дших браті́в?",
+    "uaPron": "şço Emili ta ZOyi zazvıÇAY hoTUyut dlya svoYİH hoLODnıh moLODşıh braTİV",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "What do Emily and Zoe usually cook for their hungry younger brothers?",
+        "pron": "vat duu Emıli end ZOUi YUUjuıli kuk for deır HANGri YANGır BRAdırz",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What does Emily and Zoe usually cook for their hungry younger brothers?",
+        "pron": "vat daz Emıli end ZOUi YUUjuıli kuk for deır HANGri YANGır BRAdırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Emily and Zoe') soru sorulurken 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What did Emily and Zoe use to cook for their hungry younger brothers?",
+        "pron": "vat did Emıli end ZOUi yuus tuu kuk for deır HANGri YANGır BRAdırz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin ('pişirirler') için 'do ... usually' gerekir."
+      },
+      {
+        "en": "What Emily and Zoe do usually cook for their hungry younger brothers?",
+        "pron": "vat Emıli end ZOUi duu YUUjuıli kuk for deır HANGri YANGır BRAdırz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'do' yardımcı fiili özneden ('Emily and Zoe') önce gelmelidir."
+      },
+      {
+        "en": "What do Emily and Zoe usually buy for their hungry younger brothers?",
+        "pron": "vat duu Emıli end ZOUi YUUjuıli bay for deır HANGri YANGır BRAdırz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın alırlar anlamındadır; Türkçe cümledeki 'pişirirler' ('cook') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman nesne soruları 'What + do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present object questions with plural subjects using 'What + do + subject + usually + base verb?'.",
+    "expUA": "Питання про об'єкт у теперішньому часі для множини утворюються за формулою 'What + do + підмет + usually + початкове дієслово?'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumlu - Alışveriş ve Hafta Sonu (usually + V1)",
+    "tr": "Hannah ve Rachel pazar pazarından genellikle taze çiçekler satın alırlar.",
+    "ua": "Ха́нна та Ре́йчел зазвича́й купу́ють сві́жі кві́ти на неді́льному ри́нку.",
+    "uaPron": "HANna ta REYçel zazvıÇAY kuPUyut SVİji KVİtı na neDİLnomu RİNku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Hannah and Rachel usually buys fresh flowers at the Sunday market.",
+        "pron": "HEnı end REYçıl YUUjuıli bayz freş FLAUırz et dı SANdey MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Hannah and Rachel') geniş zamanda fiil '-s' takısı almaz, yalın ('buy') kullanılır."
+      },
+      {
+        "en": "Hannah and Rachel used to buy fresh flowers at the Sunday market.",
+        "pron": "HEnı end REYçıl yuust tuu bay freş FLAUırz et dı SANdey MAARkıt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' geçmişte kalmış alışkanlıkları anlatır; şimdiki rutin için 'usually + V1' gerekir."
+      },
+      {
+        "en": "Hannah and Rachel are usually buy fresh flowers at the Sunday market.",
+        "pron": "HEnı end REYçıl aar YUUjuıli bay freş FLAUırz et dı SANdey MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil cümlelerinde özne ile ana fiil arasına 'are' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "Hannah and Rachel usually buy fresh flowers at the Sunday market.",
+        "pron": "HEnı end REYçıl YUUjuıli bay freş FLAUırz et dı SANdey MAARkıt",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hannah and Rachel usually sell fresh flowers at the Sunday market.",
+        "pron": "HEnı end REYçıl YUUjuıli sel freş FLAUırz et dı SANdey MAARkıt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sell' satarlar anlamındadır; Türkçe cümledeki 'satın alırlar' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Günümüzde düzenli yapılan alışkanlıklar için 'usually + geniş zaman fiili' kullanılır; çoğul öznelerde fiil yalın halde kalır.",
+    "expEN": "Use 'usually + present simple verb' for current habits; keep the verb in base form with plural subjects.",
+    "expUA": "Для теперішніх звичок вживається 'usually + дієслово в теперішньому часі'; у множині дієслово вживається в початковій формі."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz - Eğlence ve Okul Rutini (doesn't usually + V1)",
+    "tr": "Kevin okul geceleri geç saatte genellikle gürültülü aksiyon filmleri izlemez.",
+    "ua": "Ке́він зазвича́й не ди́виться гучні́ бойовики́ пі́зно вве́чері пе́ред шкільни́ми дня́ми.",
+    "uaPron": "KEvin zazvıÇAY ne DIvıtsya huçNİ boyovıKI PİZno VVEçeri PEred şkilNImı DNYAmı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Kevin don't usually watch loud action movies late on school nights.",
+        "pron": "KEvın dount YUUjuıli vaç laud EKşın MUUviz leyt an skuul nayts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('Kevin') olumsuz yaparken 'don't' değil 'doesn't' kullanılır."
+      },
+      {
+        "en": "Kevin doesn't usually watch loud action movies late on school nights.",
+        "pron": "KEvın DAZınt YUUjuıli vaç laud EKşın MUUviz leyt an skuul nayts",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Kevin didn't use to watch loud action movies late on school nights.",
+        "pron": "KEvın Dİdınt yuus tuu vaç laud EKşın MUUviz leyt an skuul nayts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't use to' geçmişteki alışkanlığı anlatır; şimdiki durum ('izlemez') için 'doesn't usually' gerekir."
+      },
+      {
+        "en": "Kevin doesn't usually watches loud action movies late on school nights.",
+        "pron": "KEvın DAZınt YUUjuıli VAçız laud EKşın MUUviz leyt an skuul nayts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't' yardımcı fiilinden sonra ana fiil '-es' takısı almaz, yalın ('watch') kullanılır."
+      },
+      {
+        "en": "Kevin doesn't usually make loud action movies late on school nights.",
+        "pron": "KEvın DAZınt YUUjuıli meyk laud EKşın MUUviz leyt an skuul nayts",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapar anlamındadır; Türkçe cümledeki 'izlemez' ('watch') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz alışkanlık cümlesi 'doesn't + usually + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form present negative habits with singular subjects using 'doesn't + usually + base verb'.",
+    "expUA": "Заперечні речення про теперішні звички в однині будуються за формулою 'doesn't + usually + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Evet/Hayır Sorusu - Komşuluk ve Evcil Hayvan (Do ... usually + V1?)",
+    "tr": "Komşuların sabahları cana yakın köpeklerini genellikle gezdirirler mi?",
+    "ua": "Чи твої́ сусі́ди зазвича́й вигу́люють свої́х дружелю́бних соба́к вра́нці?",
+    "uaPron": "çı tvoYİ suSİdı zazvıÇAY vıHUlyuyut svoYİH drujeLYUBnıh soBAK VRANtsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does your neighbors usually walk their friendly dogs in the morning?",
+        "pron": "daz yor NEYbırz YUUjuıli vook deır FRENDli doogz in dı MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul özne ('your neighbors') ile geniş zaman sorusu sorulurken 'Does' değil 'Do' kullanılır."
+      },
+      {
+        "en": "Did your neighbors use to walk their friendly dogs in the morning?",
+        "pron": "did yor NEYbırz yuus tuu vook deır FRENDli doogz in dı MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin için 'Do ... usually' gerekir."
+      },
+      {
+        "en": "Do your neighbors usually walks their friendly dogs in the morning?",
+        "pron": "duu yor NEYbırz YUUjuıli vooks deır FRENDli doogz in dı MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soruda 'Do' kullanıldığı için ana fiil '-s' almaz, yalın halde ('walk') kalır."
+      },
+      {
+        "en": "Do your neighbors usually wash their friendly dogs in the morning?",
+        "pron": "duu yor NEYbırz YUUjuıli vaş deır FRENDli doogz in dı MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkarlar anlamındadır; Türkçe cümledeki 'gezdirirler' ('walk') anlamını karşılamaz."
+      },
+      {
+        "en": "Do your neighbors usually walk their friendly dogs in the morning?",
+        "pron": "duu yor NEYbırz YUUjuıli vook deır FRENDli doogz in dı MOORning",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman alışkanlık soruları 'Do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present habit questions with plural subjects using 'Do + subject + usually + base verb?'.",
+    "expUA": "Питання про теперішні звички у множині утворюються за формулою 'Do + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Olumsuz Soru - Günlük Hayat ve Eşyalar (Doesn't ... usually?)",
+    "tr": "Daniel ağır sırt çantasında genellikle küçük bir şemsiye taşımaz mı?",
+    "ua": "Хіба́ Даніе́ль зазвича́й не но́сить мале́ньку парасо́льку у своє́му важко́му рюкзаку́?",
+    "uaPron": "hiBA daniYEL zazvıÇAY ne NOsıt maLENku paraSOLku u svoYEmu vajKOmu ryukzaKU",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Doesn't Daniel usually carry a small umbrella in his heavy backpack?",
+        "pron": "DAZınt DENyıl YUUjuıli KEri ı smool amBRElı in hiz HEvi BEKpek",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't Daniel usually carry a small umbrella in his heavy backpack?",
+        "pron": "dount DENyıl YUUjuıli KEri ı smool amBRElı in hiz HEvi BEKpek",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil özne ('Daniel') ile olumsuz soru sorulurken 'Don't' değil 'Doesn't' kullanılır."
+      },
+      {
+        "en": "Didn't Daniel use to carry a small umbrella in his heavy backpack?",
+        "pron": "Dİdınt DENyıl yuus tuu KEri ı smool amBRElı in hiz HEvi BEKpek",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Didn't ... use to' geçmiş zamanı sorar; şimdiki durum ('taşımaz mı') için 'Doesn't ... usually' gerekir."
+      },
+      {
+        "en": "Doesn't Daniel usually carries a small umbrella in his heavy backpack?",
+        "pron": "DAZınt DENyıl YUUjuıli KEriz ı smool amBRElı in hiz HEvi BEKpek",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't' yardımcı fiili geldiğinde ana fiil '-ies' takısı almaz, yalın ('carry') kullanılır."
+      },
+      {
+        "en": "Doesn't Daniel usually open a small umbrella in his heavy backpack?",
+        "pron": "DAZınt DENyıl YUUjuıli OUpın ı smool amBRElı in hiz HEvi BEKpek",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'open' açar anlamındadır; Türkçe cümledeki 'taşımaz mı' ('carry') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman olumsuz sorular 'Doesn't + özne + usually + yalın fiil?' kalıbıyla kurulur.",
+    "expEN": "Form negative present questions with singular subjects using 'Doesn't + subject + usually + base verb?'.",
+    "expUA": "Заперечні питання про теперішні звички в однині будуються за формулою 'Doesn't + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Wh- Sorusu - Arkadaşlık ve Yer (Where do ... usually?)",
+    "tr": "Sarah ve Chloe eski okul arkadaşlarıyla genellikle nerede buluşurlar?",
+    "ua": "Де Са́ра та Хло́я зазвича́й зустріча́ються зі свої́ми стари́ми шкільни́ми дру́зями?",
+    "uaPron": "de SAra ta HLOya zazvıÇAY zustriÇAyutsya zi svoYİmı staRImı şkilNImı DRUzyamı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where does Sarah and Chloe usually meet their old school friends?",
+        "pron": "veır daz SErı end KLOUi YUUjuıli miit deır ould skuul frendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çoğul öznelerde ('Sarah and Chloe') soru sorulurken 'does' değil 'do' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Where did Sarah and Chloe use to meet their old school friends?",
+        "pron": "veır did SErı end KLOUi yuus tuu miit deır ould skuul frendz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin ('buluşurlar') için 'do ... usually' gerekir."
+      },
+      {
+        "en": "Where do Sarah and Chloe usually meet their old school friends?",
+        "pron": "veır duu SErı end KLOUi YUUjuıli miit deır ould skuul frendz",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Sarah and Chloe do usually meet their old school friends?",
+        "pron": "veır SErı end KLOUi duu YUUjuıli miit deır ould skuul frendz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'do' yardımcı fiili özneden ('Sarah and Chloe') önce gelmelidir."
+      },
+      {
+        "en": "Where do Sarah and Chloe usually call their old school friends?",
+        "pron": "veır duu SErı end KLOUi YUUjuıli kool deır ould skuul frendz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' ararlar anlamındadır; Türkçe cümledeki 'buluşurlar' ('meet') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zaman yer soruları 'Where + do + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present place questions with plural subjects using 'Where + do + subject + usually + base verb?'.",
+    "expUA": "Питання про місце в теперішньому часі для множини утворюються за формулою 'Where + do + підмет + usually + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USUALLY",
+    "category": "Şimdiki Zaman Alışkanlık Wh- Sorusu - Ulaşım ve Saat (What time does ... usually?)",
+    "tr": "Ryan işe gitmek için sabah trenine genellikle saat kaçta biner?",
+    "ua": "О ко́трій годи́ні Ра́ян зазвича́й сіда́є на ра́нковий по́їзд на робо́ту?",
+    "uaPron": "o KOTriy hoDİni RAyan zazvıÇAY siDAye na RANkovıy POyizd na roBOtu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What time do Ryan usually catch the morning train to work?",
+        "pron": "vat taym duu RAYın YUUjuıli keç dı MOORning treyn tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tekil öznelerde ('Ryan') soru sorulurken 'do' değil 'does' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "What time does Ryan usually catch the morning train to work?",
+        "pron": "vat taym daz RAYın YUUjuıli keç dı MOORning treyn tuu vörk",
+        "tag": "Usually (Geniş Zaman)",
+        "tagClass": "kt-usually",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What time did Ryan use to catch the morning train to work?",
+        "pron": "vat taym did RAYın yuus tuu keç dı MOORning treyn tuu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'did ... use to' geçmişteki alışkanlığı sorar; şimdiki rutin ('biner') için 'does ... usually' gerekir."
+      },
+      {
+        "en": "What time Ryan does usually catch the morning train to work?",
+        "pron": "vat taym RAYın daz YUUjuıli keç dı MOORning treyn tuu vörk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'does' yardımcı fiili özneden ('Ryan') önce gelmelidir."
+      },
+      {
+        "en": "What time does Ryan usually miss the morning train to work?",
+        "pron": "vat taym daz RAYın YUUjuıli mis dı MOORning treyn tuu vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırır anlamındadır; Türkçe cümledeki 'trene biner/yetişir' ('catch') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Tekil öznelerle şimdiki zaman saat soruları 'What time + does + özne + usually + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form present time questions with singular subjects using 'What time + does + subject + usually + base verb?'.",
+    "expUA": "Питання про точний час у теперішньому часі для однини утворюються за формулою 'What time + does + підмет + usually + початкове дієслово?'."
+  }
 
 ];
