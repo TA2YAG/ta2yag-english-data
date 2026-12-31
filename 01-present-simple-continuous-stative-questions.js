@@ -1,4 +1,4 @@
-const PSCS_QUESTION_BANK = [
+﻿const PSCS_QUESTION_BANK = [
   {
     "level": "A1",
     "sentenceType": "SIMPLE",
@@ -4321,36 +4321,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 3,
     "options": [
       {
-        "en": "Students are not skipping breakfast on exam days because they need plenty of energy.",
-        "pron": "STYUUdınts aar nat SKİping BREKfıst on igZEM deyz biKOZ dey niid PLENti ov ENırci",
+        "en": "Students are not skipping breakfast on exam days because they need plenty of energy in the mornings.",
+        "pron": "STYUUdınts aar nat SKİping BREKfıst on igZEM deyz biKOZ dey niid PLENti ov ENırci in dı MOORningz",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'on exam days' (sınav günlerinde) genel bir rutini anlattığı için Şimdiki Zaman yerine Geniş Zaman ('do not skip') kullanılmalıdır."
       },
       {
-        "en": "Students does not skip breakfast on exam days because they need plenty of energy.",
-        "pron": "STYUUdınts daz nat skip BREKfıst on igZEM deyz biKOZ dey niid PLENti ov ENırci",
+        "en": "Students does not skip breakfast on exam days because they need plenty of energy in the mornings.",
+        "pron": "STYUUdınts daz nat skip BREKfıst on igZEM deyz biKOZ dey niid PLENti ov ENırci in dı MOORningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'Students' çoğul özne ('they') olduğu için olumsuz cümlede 'does not' yerine 'do not' kullanılmalıdır."
       },
       {
-        "en": "Students do not skips breakfast on exam days because they needs plenty of energy.",
-        "pron": "STYUUdınts duu nat skips BREKfıst on igZEM deyz biKOZ dey niidz PLENti ov ENırci",
+        "en": "Students do not skips breakfast on exam days because they needs plenty of energy in the mornings.",
+        "pron": "STYUUdınts duu nat skips BREKfıst on igZEM deyz biKOZ dey niidz PLENti ov ENırci in dı MOORningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Çoğul öznelerle ('Students / they') Geniş Zamanda fiillere '-s' takısı eklenmez."
       },
       {
-        "en": "Students do not skip breakfast on exam days because they need plenty of energy.",
-        "pron": "STYUUdınts duu nat skip BREKfıst on igZEM deyz biKOZ dey niid PLENti ov ENırci",
+        "en": "Students do not skip breakfast on exam days because they need plenty of energy in the mornings.",
+        "pron": "STYUUdınts duu nat skip BREKfıst on igZEM deyz biKOZ dey niid PLENti ov ENırci in dı MOORningz",
         "tag": "Present Simple",
         "tagClass": "kt-simple",
         "whyNotTR": ""
       },
       {
-        "en": "Students not skip breakfast on exam days because they are needing plenty of energy.",
-        "pron": "STYUUdınts nat skip BREKfıst on igZEM deyz biKOZ dey aar Nİİding PLENti ov ENırci",
+        "en": "Students not skip breakfast on exam days because they are needing plenty of energy in the mornings.",
+        "pron": "STYUUdınts nat skip BREKfıst on igZEM deyz biKOZ dey aar Nİİding PLENti ov ENırci in dı MOORningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Olumsuz cümlede 'do not' zorunludur ve 'need' durum fiili olduğu için '-ing' almaz."
@@ -51263,36 +51263,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 0,
     "options": [
       {
-        "en": "We can sit outside as long as it doesn't rain.",
-        "pron": "vii ken sit autSAYD ez long ez it DAzınt reyn",
+        "en": "We can sit in the garden as long as it doesn't rain.",
+        "pron": "vii ken sit in dı GAARdın ez long ez it DAzınt reyn",
         "tag": "Present Simple",
         "tagClass": "kt-simple",
         "whyNotTR": ""
       },
       {
-        "en": "We can sit outside as long as it won't rain.",
-        "pron": "vii ken sit autSAYD ez long ez it vount reyn",
+        "en": "We can sit in the garden as long as it won't rain.",
+        "pron": "vii ken sit in dı GAARdın ez long ez it vount reyn",
         "tag": "Bağlaç Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'as long as' (-dığı sürece) koşul bağlacından sonra gelecekten bahsederken 'won't' kullanılmaz; Geniş Zaman ('doesn't rain') kullanılır."
       },
       {
-        "en": "We can sit outside as long as it don't rain.",
-        "pron": "vii ken sit autSAYD ez long ez it dount reyn",
+        "en": "We can sit in the garden as long as it don't rain.",
+        "pron": "vii ken sit in dı GAARdın ez long ez it dount reyn",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'it' tekil özne olduğu için Geniş Zaman olumsuz yapıda 'don't' yerine 'doesn't' kullanılır."
       },
       {
-        "en": "We can sit outside as long as it isn't raining.",
-        "pron": "vii ken sit autSAYD ez long ez it İzınt REYning",
+        "en": "We can sit in the garden as long as it isn't raining.",
+        "pron": "vii ken sit in dı GAARdın ez long ez it İzınt REYning",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'as long as' koşul yan cümlesinde genel şart bildirilirken Şimdiki Zaman yerine Geniş Zaman ('doesn't rain') tercih edilir."
       },
       {
-        "en": "We can sit outside as long as doesn't it rain?",
-        "pron": "vii ken sit autSAYD ez long ez DAzınt it reyn",
+        "en": "We can sit in the garden as long as doesn't it rain?",
+        "pron": "vii ken sit in dı GAARdın ez long ez DAzınt it reyn",
         "tag": "Soru Hali",
         "tagClass": "kt-trap",
         "whyNotTR": "Yan cümle soru formatında kurulmaz; özne yardımcı fiilden önce gelmelidir ('it doesn't rain')."
@@ -56647,9 +56647,9 @@ const PSCS_QUESTION_BANK = [
     "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Ev Rutini (Present Simple)",
-    "tr": "Babam evde her gün kitap okur.",
-    "ua": "Мій та́то щодня́ чита́є кни́гу вдо́ма.",
-    "uaPron": "miy TAto şçoDNYA çıTAye KNIhu VDOma",
+    "tr": "Babam evde kitap okur.",
+    "ua": "Мій та́то чита́є кни́гу вдо́ма.",
+    "uaPron": "miy TAto çıTAye KNIhu VDOma",
     "correctIndex": 1,
     "options": [
       {
@@ -63023,36 +63023,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 0,
     "options": [
       {
-        "en": "My cousin is drinking fresh orange juice.",
-        "pron": "may KAzın iz DRİNking freş OOrınc cuus",
+        "en": "My cousin is drinking fresh orange juice now.",
+        "pron": "may KAzın iz DRİNking freş OOrınc cuus nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "My cousin drinks fresh orange juice.",
-        "pron": "may KAzın drinks freş OOrınc cuus",
+        "en": "My cousin drinks fresh orange juice now.",
+        "pron": "may KAzın drinks freş OOrınc cuus nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda süren bir eylem anlatıldığı için Geniş Zaman yerine Şimdiki Zaman ('is drinking') kullanılmalıdır."
       },
       {
-        "en": "My cousin drinking fresh orange juice.",
-        "pron": "may KAzın DRİNking freş OOrınc cuus",
+        "en": "My cousin drinking fresh orange juice now.",
+        "pron": "may KAzın DRİNking freş OOrınc cuus nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zamanda 'is' yardımcı fiili eksik bırakılamaz."
       },
       {
-        "en": "My cousin are drinking fresh orange juice.",
-        "pron": "may KAzın aar DRİNking freş OOrınc cuus",
+        "en": "My cousin are drinking fresh orange juice now.",
+        "pron": "may KAzın aar DRİNking freş OOrınc cuus nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'My cousin' tekil özne ('he/she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "My cousin is drink fresh orange juice.",
-        "pron": "may KAzın iz drink freş OOrınc cuus",
+        "en": "My cousin is drink fresh orange juice now.",
+        "pron": "may KAzın iz drink freş OOrınc cuus nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'is' yardımcı fiilinden sonra ana fiile '-ing' eklenmelidir (drinking)."
@@ -64340,9 +64340,9 @@ const PSCS_QUESTION_BANK = [
     "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiili - Görsel Algı (Stative Verb 'see')",
-    "tr": "Şu anda limanda büyük feribotu görüyorum.",
-    "ua": "Я за́раз ба́чу вели́кий поро́м у га́вані.",
-    "uaPron": "ya ZAraz BAçu veLIkıy poROM u HAvani",
+    "tr": "Limanda büyük feribotu görüyorum.",
+    "ua": "Я ба́чу вели́кий поро́м у га́вані.",
+    "uaPron": "ya BAçu veLIkıy poROM u HAvani",
     "correctIndex": 0,
     "options": [
       {
@@ -74881,36 +74881,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 2,
     "options": [
       {
-        "en": "How do the kids make paper boats in the garden?",
-        "pron": "hau duu dı kidz meyk PEYpır bouts in dı GAARdın",
+        "en": "How do the kids make paper boats in the garden now?",
+        "pron": "hau duu dı kidz meyk PEYpır bouts in dı GAARdın nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda devam eden bir eylemin yapılış biçimi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... making') kullanılır."
       },
       {
-        "en": "How do the kids making paper boats in the garden?",
-        "pron": "hau duu dı kidz MEYking PEYpır bouts in dı GAARdın",
+        "en": "How do the kids making paper boats in the garden now?",
+        "pron": "hau duu dı kidz MEYking PEYpır bouts in dı GAARdın nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zaman sorularında '-ing' takılı fiillerle 'do' değil 'are' yardımcı fiili kullanılır."
       },
       {
-        "en": "How are the kids making paper boats in the garden?",
-        "pron": "hau aar dı kidz MEYking PEYpır bouts in dı GAARdın",
+        "en": "How are the kids making paper boats in the garden now?",
+        "pron": "hau aar dı kidz MEYking PEYpır bouts in dı GAARdın nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "How are the kids knowing paper boats in the garden?",
-        "pron": "hau aar dı kidz NOUing PEYpır bouts in dı GAARdın",
+        "en": "How are the kids knowing paper boats in the garden now?",
+        "pron": "hau aar dı kidz NOUing PEYpır bouts in dı GAARdın nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam bozulmuştur ('yapıyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
       },
       {
-        "en": "Where are the kids making paper boats in the garden?",
-        "pron": "veer aar dı kidz MEYking PEYpır bouts in dı GAARdın",
+        "en": "Where are the kids making paper boats in the garden now?",
+        "pron": "veer aar dı kidz MEYking PEYpır bouts in dı GAARdın nau",
         "tag": "Soru Kelimesi Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Cümlede yer ('Where') değil, eylemin nasıl yapıldığı ('How') sorulmaktadır."
@@ -75028,36 +75028,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 3,
     "options": [
       {
-        "en": "We do not ride our old bikes in the rain.",
-        "pron": "vii duu nat rayd aur ould bayks in dı reyn",
+        "en": "We do not ride our old bikes in the rain now.",
+        "pron": "vii duu nat rayd aur ould bayks in dı reyn nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Konuşma anındaki geçici bir durum anlatıldığı için genel kural bildiren Geniş Zaman yerine Şimdiki Zaman ('are not riding') kullanılır."
       },
       {
-        "en": "We not riding our old bikes in the rain.",
-        "pron": "vii nat RAYding aur ould bayks in dı reyn",
+        "en": "We not riding our old bikes in the rain now.",
+        "pron": "vii nat RAYding aur ould bayks in dı reyn nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken 'We' öznesinden sonra 'are' yardımcı fiili eksik bırakılamaz."
       },
       {
-        "en": "We are not wanting our old bikes in the rain.",
-        "pron": "vii aar nat VONting aur ould bayks in dı reyn",
+        "en": "We are not wanting our old bikes in the rain now.",
+        "pron": "vii aar nat VONting aur ould bayks in dı reyn nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('sürmüyoruz' yerine 'istemiyoruz') hem de 'want' durum fiili olduğu için '-ing' almaz."
       },
       {
-        "en": "We are not riding our old bikes in the rain.",
-        "pron": "vii aar nat RAYding aur ould bayks in dı reyn",
+        "en": "We are not riding our old bikes in the rain now.",
+        "pron": "vii aar nat RAYding aur ould bayks in dı reyn nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "We is not riding our old bikes in the rain.",
-        "pron": "vii iz nat RAYding aur ould bayks in dı reyn",
+        "en": "We is not riding our old bikes in the rain now.",
+        "pron": "vii iz nat RAYding aur ould bayks in dı reyn nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'We' çoğul özne olduğu için 'is not' yerine 'are not' yardımcı fiili kullanılmalıdır."
@@ -76008,36 +76008,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 0,
     "options": [
       {
-        "en": "How does our young neighbor know how to play this guitar?",
-        "pron": "hau daz aur yang NEYbır nou hau tu pley dis giTAAR",
+        "en": "How does our young neighbor know how to play this old guitar?",
+        "pron": "hau daz aur yang NEYbır nou hau tu pley dis ould giTAAR",
         "tag": "Stative Verb",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "How is our young neighbor knowing how to play this guitar?",
-        "pron": "hau iz aur yang NEYbır NOUing hau tu pley dis giTAAR",
+        "en": "How is our young neighbor knowing how to play this old guitar?",
+        "pron": "hau iz aur yang NEYbır NOUing hau tu pley dis ould giTAAR",
         "tag": "Durum Fiili Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'know' (bilmek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
       },
       {
-        "en": "How do our young neighbor know how to play this guitar?",
-        "pron": "hau duu aur yang NEYbır nou hau tu pley dis giTAAR",
+        "en": "How do our young neighbor know how to play this old guitar?",
+        "pron": "hau duu aur yang NEYbır nou hau tu pley dis ould giTAAR",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'our young neighbor' tekil özne ('he/she') olduğu için Geniş Zaman sorularında 'do' yerine 'does' yardımcı fiili kullanılır."
       },
       {
-        "en": "How does our young neighbor need how to play this guitar?",
-        "pron": "hau daz aur yang NEYbır niid hau tu pley dis giTAAR",
+        "en": "How does our young neighbor need how to play this old guitar?",
+        "pron": "hau daz aur yang NEYbır niid hau tu pley dis ould giTAAR",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını bozar; bir beceriyi 'bilmek' için 'know' kullanılmalıdır."
       },
       {
-        "en": "How does our young neighbor believe how to play this guitar?",
-        "pron": "hau daz aur yang NEYbır biLİİV hau tu pley dis giTAAR",
+        "en": "How does our young neighbor believe how to play this old guitar?",
+        "pron": "hau daz aur yang NEYbır biLİİV hau tu pley dis ould giTAAR",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'believe' (inanmak) fiili Türkçe cümledeki 'biliyor' ('know') anlamını karşılamaz."
@@ -76101,41 +76101,41 @@ const PSCS_QUESTION_BANK = [
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Olumsuz İnanç Bildirme (Stative Verbs - Negative)",
     "tr": "Küçük kız kardeşim karanlık eski ev hakkındaki o garip hikayeye inanmıyor.",
-    "ua": "Моя́ моло́дша сестра́ не ві́рить у ту ди́вну істо́рію про те́мний буди́нок.",
-    "uaPron": "moYA moLODşa sesTRA ne Vİrıt u tu DIVnu isTOriyu pro TEMnıy buDInok",
+    "ua": "Моя́ моло́дша сестра́ не ві́рить у ту ди́вну істо́рію про те́мний стари́й буди́нок.",
+    "uaPron": "moYA moLODşa sesTRA ne Vİrıt u tu DIVnu isTOriyu pro TEMnıy staRIY buDInok",
     "correctIndex": 2,
     "options": [
       {
-        "en": "My little sister is not believing that strange story about the house.",
-        "pron": "may Lİtıl SİStır iz nat biLİİving det streync STOOri ıBAUT dı haus",
+        "en": "My little sister is not believing that strange story about the dark old house.",
+        "pron": "may Lİtıl SİStır iz nat biLİİving det streync STOOri ıBAUT dı daark ould haus",
         "tag": "Durum Fiili Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'believe' (inanmak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
       },
       {
-        "en": "My little sister do not believe that strange story about the house.",
-        "pron": "may Lİtıl SİStır duu nat biLİİV det streync STOOri ıBAUT dı haus",
+        "en": "My little sister do not believe that strange story about the dark old house.",
+        "pron": "may Lİtıl SİStır duu nat biLİİV det streync STOOri ıBAUT dı daark ould haus",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'My little sister' tekil özne ('she') olduğu için olumsuz cümlede 'do not' yerine 'does not' kullanılır."
       },
       {
-        "en": "My little sister does not believe that strange story about the house.",
-        "pron": "may Lİtıl SİStır daz nat biLİİV det streync STOOri ıBAUT dı haus",
+        "en": "My little sister does not believe that strange story about the dark old house.",
+        "pron": "may Lİtıl SİStır daz nat biLİİV det streync STOOri ıBAUT dı daark ould haus",
         "tag": "Stative Verb",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "My little sister does not need that strange story about the house.",
-        "pron": "may Lİtıl SİStır daz nat niid det streync STOOri ıBAUT dı haus",
+        "en": "My little sister does not need that strange story about the dark old house.",
+        "pron": "may Lİtıl SİStır daz nat niid det streync STOOri ıBAUT dı daark ould haus",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'need' (ihtiyaç duymak) fiili cümlenin anlamını değiştirir; burada 'inanmıyor' ('does not believe') anlamı vardır."
       },
       {
-        "en": "My little sister does not want that strange story about the house.",
-        "pron": "may Lİtıl SİStır daz nat vant det streync STOOri ıBAUT dı haus",
+        "en": "My little sister does not want that strange story about the dark old house.",
+        "pron": "may Lİtıl SİStır daz nat vant det streync STOOri ıBAUT dı daark ould haus",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'want' (istemek) fiili Türkçe cümledeki 'inanmıyor' ('does not believe') anlamını karşılamaz."
@@ -77821,36 +77821,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 1,
     "options": [
       {
-        "en": "Isn't your sister wanting a warm jacket for the evening?",
-        "pron": "İZınt yor SİStır VONting ı voorm CEkıt for di İİVning",
+        "en": "Isn't your sister wanting a warm jacket for the cold evening walk?",
+        "pron": "İZınt yor SİStır VONting ı voorm CEkıt for dı kould İİVning vook",
         "tag": "Durum Fiili Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz ve 'Isn't' ile kullanılmaz."
       },
       {
-        "en": "Doesn't your sister want a warm jacket for the evening?",
-        "pron": "DAzınt yor SİStır vant ı voorm CEkıt for di İİVning",
+        "en": "Doesn't your sister want a warm jacket for the cold evening walk?",
+        "pron": "DAzınt yor SİStır vant ı voorm CEkıt for dı kould İİVning vook",
         "tag": "Stative Verb",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "Don't your sister want a warm jacket for the evening?",
-        "pron": "dount yor SİStır vant ı voorm CEkıt for di İİVning",
+        "en": "Don't your sister want a warm jacket for the cold evening walk?",
+        "pron": "dount yor SİStır vant ı voorm CEkıt for dı kould İİVning vook",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'your sister' tekil özne ('she') olduğu için olumsuz soruda 'Don't' yerine 'Doesn't' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Doesn't your sister believe a warm jacket for the evening?",
-        "pron": "DAzınt yor SİStır biLİİV ı voorm CEkıt for di İİVning",
+        "en": "Doesn't your sister believe a warm jacket for the cold evening walk?",
+        "pron": "DAzınt yor SİStır biLİİV ı voorm CEkıt for dı kould İİVning vook",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'believe' (inanmak) fiili cümlenin anlamını bozar; burada bir giysi isteme ('want') sorulmaktadır."
       },
       {
-        "en": "Does your sister want a warm jacket for the evening?",
-        "pron": "daz yor SİStır vant ı voorm CEkıt for di İİVning",
+        "en": "Does your sister want a warm jacket for the cold evening walk?",
+        "pron": "daz yor SİStır vant ı voorm CEkıt for dı kould İİVning vook",
         "tag": "Olumlu Soru Hali",
         "tagClass": "kt-trap",
         "whyNotTR": "Verilen cümle olumlu bir soru değil, '-miyor mu?' anlamında şaşkınlık bildiren olumsuz bir sorudur."
@@ -79348,8 +79348,8 @@ const PSCS_QUESTION_BANK = [
         "whyNotTR": "'now' (şu anda) konuşma anında devam eden bir eylemi gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('are planting') kullanılır."
       },
       {
-        "en": "The young students is planting small green trees in the park.",
-        "pron": "dı yang STYUUdınts iz PLENting smool griin triiz in dı paark",
+        "en": "The young students is planting small green trees in the park now.",
+        "pron": "dı yang STYUUdınts iz PLENting smool griin triiz in dı paark nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'The young students' çoğul özne ('they') olduğu için 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
@@ -79362,15 +79362,15 @@ const PSCS_QUESTION_BANK = [
         "whyNotTR": "Şimdiki Zamanda özne ile '-ing' alan fiil arasında 'are' yardımcı fiili eksik bırakılamaz."
       },
       {
-        "en": "The young students are planting small green trees in the park.",
-        "pron": "dı yang STYUUdınts aar PLENting smool griin triiz in dı paark",
+        "en": "The young students are planting small green trees in the park now.",
+        "pron": "dı yang STYUUdınts aar PLENting smool griin triiz in dı paark nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "The young students are needing small green trees in the park.",
-        "pron": "dı yang STYUUdınts aar Nİİding smool griin triiz in dı paark",
+        "en": "The young students are needing small green trees in the park now.",
+        "pron": "dı yang STYUUdınts aar Nİİding smool griin triiz in dı paark nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('dikiyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
@@ -79831,29 +79831,29 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 1,
     "options": [
       {
-        "en": "My father fixes the old wooden chair in the yard.",
-        "pron": "may FAAdır FİKsız di ould VUdın çeır in dı yaard",
+        "en": "My father fixes the old wooden chair in the yard now.",
+        "pron": "may FAAdır FİKsız di ould VUdın çeır in dı yaard nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda bahçede devam eden bir tamir eylemi anlatıldığı için Geniş Zaman yerine Şimdiki Zaman ('is fixing') kullanılır."
       },
       {
-        "en": "My father is fixing the old wooden chair in the yard.",
-        "pron": "may FAAdır iz FİKsıng di ould VUdın çeır in dı yaard",
+        "en": "My father is fixing the old wooden chair in the yard now.",
+        "pron": "may FAAdır iz FİKsıng di ould VUdın çeır in dı yaard nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "My father are fixing the old wooden chair in the yard.",
-        "pron": "may FAAdır aar FİKsıng di ould VUdın çeır in dı yaard",
+        "en": "My father are fixing the old wooden chair in the yard now.",
+        "pron": "may FAAdır aar FİKsıng di ould VUdın çeır in dı yaard nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'My father' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "My father is needing the old wooden chair in the yard.",
-        "pron": "may FAAdır iz Nİİding di ould VUdın çeır in dı yaard",
+        "en": "My father is needing the old wooden chair in the yard now.",
+        "pron": "may FAAdır iz Nİİding di ould VUdın çeır in dı yaard nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('tamir ediyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
@@ -79880,15 +79880,15 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 3,
     "options": [
       {
-        "en": "The young girls do not watch television in the living room.",
-        "pron": "dı yang görlz duu nat vaç TElıvijın in dı Lİving ruum",
+        "en": "The young girls do not watch television in the living room now.",
+        "pron": "dı yang görlz duu nat vaç TElıvijın in dı Lİving ruum nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda odada devam eden durumu anlatmak için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('are not watching') kullanılır."
       },
       {
-        "en": "The young girls is not watching television in the living room.",
-        "pron": "dı yang görlz iz nat VAçing TElıvijın in dı Lİving ruum",
+        "en": "The young girls is not watching television in the living room now.",
+        "pron": "dı yang görlz iz nat VAçing TElıvijın in dı Lİving ruum nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'The young girls' çoğul özne ('they') olduğu için olumsuz yapıda 'is not' yerine 'are not' kullanılır."
@@ -79901,15 +79901,15 @@ const PSCS_QUESTION_BANK = [
         "whyNotTR": "Şimdiki Zamanda olumsuz cümle kurarken çoğul özneden sonra 'are' yardımcı fiili mutlaka kullanılmalıdır."
       },
       {
-        "en": "The young girls are not watching television in the living room.",
-        "pron": "dı yang görlz aar nat VAçing TElıvijın in dı Lİving ruum",
+        "en": "The young girls are not watching television in the living room now.",
+        "pron": "dı yang görlz aar nat VAçing TElıvijın in dı Lİving ruum nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "The young girls are not wanting television in the living room.",
-        "pron": "dı yang görlz aar nat VONting TElıvijın in dı Lİving ruum",
+        "en": "The young girls are not wanting television in the living room now.",
+        "pron": "dı yang görlz aar nat VONting TElıvijın in dı Lİving ruum nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('izlemiyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
@@ -80027,36 +80027,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 2,
     "options": [
       {
-        "en": "Where does your older brother play football with his friends?",
-        "pron": "veer daz yor OULdır BRAdır pley FUTbool vid hiz frendz",
+        "en": "Where does your older brother play football with his friends now?",
+        "pron": "veer daz yor OULdır BRAdır pley FUTbool vid hiz frendz nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda devam eden futbol oyununun yeri sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... playing') kullanılır."
       },
       {
-        "en": "Where are your older brother playing football with his friends?",
-        "pron": "veer aar yor OULdır BRAdır PLEYing FUTbool vid hiz frendz",
+        "en": "Where are your older brother playing football with his friends now?",
+        "pron": "veer aar yor OULdır BRAdır PLEYing FUTbool vid hiz frendz nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'your older brother' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Where is your older brother playing football with his friends?",
-        "pron": "veer iz yor OULdır BRAdır PLEYing FUTbool vid hiz frendz",
+        "en": "Where is your older brother playing football with his friends now?",
+        "pron": "veer iz yor OULdır BRAdır PLEYing FUTbool vid hiz frendz nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "Where is your older brother wanting football with his friends?",
-        "pron": "veer iz yor OULdır BRAdır VONting FUTbool vid hiz frendz",
+        "en": "Where is your older brother wanting football with his friends now?",
+        "pron": "veer iz yor OULdır BRAdır VONting FUTbool vid hiz frendz nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('oynuyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
       },
       {
-        "en": "Where your older brother is playing football with his friends?",
-        "pron": "veer yor OULdır BRAdır iz PLEYing FUTbool vid hiz frendz",
+        "en": "Where your older brother is playing football with his friends now?",
+        "pron": "veer yor OULdır BRAdır iz PLEYing FUTbool vid hiz frendz nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your older brother') önce yer almalıdır."
@@ -80076,36 +80076,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 3,
     "options": [
       {
-        "en": "What movie does your little sister watch in the room?",
-        "pron": "vat MUUvi daz yor Lİtıl SİStır vaç in dı ruum",
+        "en": "What movie does your little sister watch in the living room now?",
+        "pron": "vat MUUvi daz yor Lİtıl SİStır vaç in dı Lİving ruum nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda izlenmekte olan film sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... watching') kullanılır."
       },
       {
-        "en": "What movie are your little sister watching in the room?",
-        "pron": "vat MUUvi aar yor Lİtıl SİStır VAçing in dı ruum",
+        "en": "What movie are your little sister watching in the living room now?",
+        "pron": "vat MUUvi aar yor Lİtıl SİStır VAçing in dı Lİving ruum nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'your little sister' tekil özne ('she') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "What movie your little sister is watching in the room?",
-        "pron": "vat MUUvi yor Lİtıl SİStır iz VAçing in dı ruum",
+        "en": "What movie your little sister is watching in the living room now?",
+        "pron": "vat MUUvi yor Lİtıl SİStır iz VAçing in dı Lİving ruum nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your little sister') önce yer almalıdır."
       },
       {
-        "en": "What movie is your little sister watching in the room?",
-        "pron": "vat MUUvi iz yor Lİtıl SİStır VAçing in dı ruum",
+        "en": "What movie is your little sister watching in the living room now?",
+        "pron": "vat MUUvi iz yor Lİtıl SİStır VAçing in dı Lİving ruum nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "What movie is your little sister knowing in the room?",
-        "pron": "vat MUUvi iz yor Lİtıl SİStır NOUing in dı ruum",
+        "en": "What movie is your little sister knowing in the living room now?",
+        "pron": "vat MUUvi iz yor Lİtıl SİStır NOUing in dı Lİving ruum nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('izliyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
@@ -80174,8 +80174,8 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 0,
     "options": [
       {
-        "en": "Who is washing the old red car in the yard?",
-        "pron": "huu iz VAşing di ould red kaar in dı yaard",
+        "en": "Who is washing the old red car in the yard now?",
+        "pron": "huu iz VAşing di ould red kaar in dı yaard nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
@@ -80188,15 +80188,15 @@ const PSCS_QUESTION_BANK = [
         "whyNotTR": "'now' (şu anda) devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is washing') kullanılır."
       },
       {
-        "en": "Who are washing the old red car in the yard?",
-        "pron": "huu aar VAşing di ould red kaar in dı yaard",
+        "en": "Who are washing the old red car in the yard now?",
+        "pron": "huu aar VAşing di ould red kaar in dı yaard nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Özne sorularında 'Who' tekil kabul edildiği için yardımcı fiil 'are' değil 'is' olmalıdır."
       },
       {
-        "en": "Who is needing the old red car in the yard?",
-        "pron": "huu iz Nİİding di ould red kaar in dı yaard",
+        "en": "Who is needing the old red car in the yard now?",
+        "pron": "huu iz Nİİding di ould red kaar in dı yaard nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('yıkıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
@@ -80468,36 +80468,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 4,
     "options": [
       {
-        "en": "How does your older brother go to the train station?",
-        "pron": "hau daz yor OULdır BRAdır gou tu dı treyn STEYşın",
+        "en": "How does your older brother go to the train station now?",
+        "pron": "hau daz yor OULdır BRAdır gou tu dı treyn STEYşın nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda gerçekleşen ulaşım şekli sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... going') kullanılır."
       },
       {
-        "en": "How are your older brother going to the train station?",
-        "pron": "hau aar yor OULdır BRAdır GOUing tu dı treyn STEYşın",
+        "en": "How are your older brother going to the train station now?",
+        "pron": "hau aar yor OULdır BRAdır GOUing tu dı treyn STEYşın nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'your older brother' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "How your older brother is going to the train station?",
-        "pron": "hau yor OULdır BRAdır iz GOUing tu dı treyn STEYşın",
+        "en": "How your older brother is going to the train station now?",
+        "pron": "hau yor OULdır BRAdır iz GOUing tu dı treyn STEYşın nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your older brother') önce yer almalıdır."
       },
       {
-        "en": "How is your older brother knowing to the train station?",
-        "pron": "hau iz yor OULdır BRAdır NOUing tu dı treyn STEYşın",
+        "en": "How is your older brother knowing to the train station now?",
+        "pron": "hau iz yor OULdır BRAdır NOUing tu dı treyn STEYşın nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('gidiyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
       },
       {
-        "en": "How is your older brother going to the train station?",
-        "pron": "hau iz yor OULdır BRAdır GOUing tu dı treyn STEYşın",
+        "en": "How is your older brother going to the train station now?",
+        "pron": "hau iz yor OULdır BRAdır GOUing tu dı treyn STEYşın nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
@@ -80524,22 +80524,22 @@ const PSCS_QUESTION_BANK = [
         "whyNotTR": "'now' (şu anda) konuşma anında devam eden bir eylemi gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('is writing') kullanılır."
       },
       {
-        "en": "My grandmother are writing a long letter to her friend.",
-        "pron": "may GRENDmadır aar RAYting ı loong LEtır tu hör frend",
+        "en": "My grandmother are writing a long letter to her friend now.",
+        "pron": "may GRENDmadır aar RAYting ı loong LEtır tu hör frend nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'My grandmother' tekil özne ('she') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "My grandmother is writing a long letter to her friend.",
-        "pron": "may GRENDmadır iz RAYting ı loong LEtır tu hör frend",
+        "en": "My grandmother is writing a long letter to her friend now.",
+        "pron": "may GRENDmadır iz RAYting ı loong LEtır tu hör frend nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "My grandmother is needing a long letter to her friend.",
-        "pron": "may GRENDmadır iz Nİİding ı loong LEtır tu hör frend",
+        "en": "My grandmother is needing a long letter to her friend now.",
+        "pron": "may GRENDmadır iz Nİİding ı loong LEtır tu hör frend nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam bozulmuştur ('yazıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
@@ -80566,29 +80566,29 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 2,
     "options": [
       {
-        "en": "The young students do not play noisy games in class.",
-        "pron": "dı yang STYUUdınts duu nat pley NOYzi geymz in kles",
+        "en": "The young students do not play noisy games in class today.",
+        "pron": "dı yang STYUUdınts duu nat pley NOYzi geymz in kles tıDEY",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda sınıfta devam eden durumu anlatmak için genel alışkanlık bildiren Geniş Zaman yerine Şimdiki Zaman ('are not playing') kullanılır."
       },
       {
-        "en": "The young students is not playing noisy games in class.",
-        "pron": "dı yang STYUUdınts iz nat PLEYing NOYzi geymz in kles",
+        "en": "The young students is not playing noisy games in class today.",
+        "pron": "dı yang STYUUdınts iz nat PLEYing NOYzi geymz in kles tıDEY",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'The young students' çoğul özne ('they') olduğu için olumsuz yapıda 'is not' yerine 'are not' kullanılır."
       },
       {
-        "en": "The young students are not playing noisy games in class.",
-        "pron": "dı yang STYUUdınts aar nat PLEYing NOYzi geymz in kles",
+        "en": "The young students are not playing noisy games in class today.",
+        "pron": "dı yang STYUUdınts aar nat PLEYing NOYzi geymz in kles tıDEY",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "The young students are not wanting noisy games in class.",
-        "pron": "dı yang STYUUdınts aar nat VONting NOYzi geymz in kles",
+        "en": "The young students are not wanting noisy games in class today.",
+        "pron": "dı yang STYUUdınts aar nat VONting NOYzi geymz in kles tıDEY",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('oynamıyor' yerine 'istemiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
@@ -80615,36 +80615,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 0,
     "options": [
       {
-        "en": "Are your cousins cleaning their new bikes in the yard?",
-        "pron": "aar yor KAzınz KLİİning deır nyuu bayks in dı yaard",
+        "en": "Are your cousins cleaning their new bikes in the yard now?",
+        "pron": "aar yor KAzınz KLİİning deır nyuu bayks in dı yaard nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "Do your cousins clean their new bikes in the yard?",
-        "pron": "duu yor KAzınz kliin deır nyuu bayks in dı yaard",
+        "en": "Do your cousins clean their new bikes in the yard now?",
+        "pron": "duu yor KAzınz kliin deır nyuu bayks in dı yaard nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda bahçede devam eden bir eylem sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Are ... cleaning') kullanılır."
       },
       {
-        "en": "Is your cousins cleaning their new bikes in the yard?",
-        "pron": "iz yor KAzınz KLİİning deır nyuu bayks in dı yaard",
+        "en": "Is your cousins cleaning their new bikes in the yard now?",
+        "pron": "iz yor KAzınz KLİİning deır nyuu bayks in dı yaard nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'your cousins' çoğul özne ('they') olduğu için soruda 'Is' yerine 'Are' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Do your cousins cleaning their new bikes in the yard?",
-        "pron": "duu yor KAzınz KLİİning deır nyuu bayks in dı yaard",
+        "en": "Do your cousins cleaning their new bikes in the yard now?",
+        "pron": "duu yor KAzınz KLİİning deır nyuu bayks in dı yaard nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Do' değil 'Are' yardımcı fiili kullanılır."
       },
       {
-        "en": "Are your cousins knowing their new bikes in the yard?",
-        "pron": "aar yor KAzınz NOUing deır nyuu bayks in dı yaard",
+        "en": "Are your cousins knowing their new bikes in the yard now?",
+        "pron": "aar yor KAzınz NOUing deır nyuu bayks in dı yaard nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('temizliyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
@@ -80664,36 +80664,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 4,
     "options": [
       {
-        "en": "What warm drink does your father make in the kitchen?",
-        "pron": "vat voorm drink daz yor FAAdır meyk in dı Kİçın",
+        "en": "What warm drink does your father make in the kitchen now?",
+        "pron": "vat voorm drink daz yor FAAdır meyk in dı Kİçın nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda mutfakta hazırlanmakta olan içecek sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... making') kullanılır."
       },
       {
-        "en": "What warm drink are your father making in the kitchen?",
-        "pron": "vat voorm drink aar yor FAAdır MEYking in dı Kİçın",
+        "en": "What warm drink are your father making in the kitchen now?",
+        "pron": "vat voorm drink aar yor FAAdır MEYking in dı Kİçın nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'your father' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "What warm drink your father is making in the kitchen?",
-        "pron": "vat voorm drink yor FAAdır iz MEYking in dı Kİçın",
+        "en": "What warm drink your father is making in the kitchen now?",
+        "pron": "vat voorm drink yor FAAdır iz MEYking in dı Kİçın nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Doğrudan Wh- sorularında 'is' yardımcı fiili özneden ('your father') önce yer almalıdır."
       },
       {
-        "en": "What warm drink is your father needing in the kitchen?",
-        "pron": "vat voorm drink iz yor FAAdır Nİİding in dı Kİçın",
+        "en": "What warm drink is your father needing in the kitchen now?",
+        "pron": "vat voorm drink iz yor FAAdır Nİİding in dı Kİçın nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('hazırlıyor' yerine 'ihtiyaç duyuyor') hem de 'need' durum fiili olduğu için '-ing' almaz."
       },
       {
-        "en": "What warm drink is your father making in the kitchen?",
-        "pron": "vat voorm drink iz yor FAAdır MEYking in dı Kİçın",
+        "en": "What warm drink is your father making in the kitchen now?",
+        "pron": "vat voorm drink iz yor FAAdır MEYking in dı Kİçın nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
@@ -81693,36 +81693,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 1,
     "options": [
       {
-        "en": "I write cards to my friends at the table.",
-        "pron": "ay rayt kaardz tu may frendz et dı TEYbıl",
+        "en": "I write cards to my friends at the table now.",
+        "pron": "ay rayt kaardz tu may frendz et dı TEYbıl nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda masada devam eden yazma eylemi anlatıldığı için Geniş Zaman yerine Şimdiki Zaman ('am writing') kullanılır."
       },
       {
-        "en": "I am writing cards to my friends at the table.",
-        "pron": "ay em RAYting kaardz tu may frendz et dı TEYbıl",
+        "en": "I am writing cards to my friends at the table now.",
+        "pron": "ay em RAYting kaardz tu may frendz et dı TEYbıl nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "I are writing cards to my friends at the table.",
-        "pron": "ay aar RAYting kaardz tu may frendz et dı TEYbıl",
+        "en": "I are writing cards to my friends at the table now.",
+        "pron": "ay aar RAYting kaardz tu may frendz et dı TEYbıl nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'I' öznesi ile yardımcı fiil olarak 'are' değil 'am' kullanılmalıdır."
       },
       {
-        "en": "I am believing cards to my friends at the table.",
-        "pron": "ay em biLİİving kaardz tu may frendz et dı TEYbıl",
+        "en": "I am believing cards to my friends at the table now.",
+        "pron": "ay em biLİİving kaardz tu may frendz et dı TEYbıl nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam bozulmuştur ('yazıyorum' yerine 'inanıyorum') hem de 'believe' durum fiili olduğu için '-ing' almaz."
       },
       {
-        "en": "I am drinking cards to my friends at the table.",
-        "pron": "ay em DRİNking kaardz tu may frendz et dı TEYbıl",
+        "en": "I am drinking cards to my friends at the table now.",
+        "pron": "ay em DRİNking kaardz tu may frendz et dı TEYbıl nau",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'drinking' (içiyorum) fiili kart nesnesiyle anlamsızdır; Türkçe cümlede 'yazıyorum' ('writing') anlamı vardır."
@@ -81791,36 +81791,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 1,
     "options": [
       {
-        "en": "Do you drink cold milk from the big white glass?",
-        "pron": "duu yuu drink kould milk fram dı big vayt gles",
+        "en": "Do you drink cold milk from the big white glass now?",
+        "pron": "duu yuu drink kould milk fram dı big vayt gles nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda devam eden bir içme eylemi sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('Are you drinking') kullanılır."
       },
       {
-        "en": "Are you drinking cold milk from the big white glass?",
-        "pron": "aar yuu DRİNking kould milk fram dı big vayt gles",
+        "en": "Are you drinking cold milk from the big white glass now?",
+        "pron": "aar yuu DRİNking kould milk fram dı big vayt gles nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "Do you drinking cold milk from the big white glass?",
-        "pron": "duu yuu DRİNking kould milk fram dı big vayt gles",
+        "en": "Do you drinking cold milk from the big white glass now?",
+        "pron": "duu yuu DRİNking kould milk fram dı big vayt gles nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'-ing' takısı alan fiillerle soru sorulurken 'Do' değil 'Are' yardımcı fiili kullanılır."
       },
       {
-        "en": "Are you wanting cold milk from the big white glass?",
-        "pron": "aar yuu VONting kould milk fram dı big vayt gles",
+        "en": "Are you wanting cold milk from the big white glass now?",
+        "pron": "aar yuu VONting kould milk fram dı big vayt gles nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('içiyorsun' yerine 'istiyorsun') hem de 'want' durum fiili olduğu için '-ing' almaz."
       },
       {
-        "en": "Are you eating cold milk from the big white glass?",
-        "pron": "aar yuu İİting kould milk fram dı big vayt gles",
+        "en": "Are you eating cold milk from the big white glass now?",
+        "pron": "aar yuu İİting kould milk fram dı big vayt gles nau",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Süt 'yenmez' ('eating'), 'içilir' ('drinking'); fiil seçimi bağlama uygun değildir."
@@ -81889,36 +81889,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 0,
     "options": [
       {
-        "en": "What is your mother reading at the blue table?",
-        "pron": "vat iz yor MAdır Rİİding et dı bluu TEYbıl",
+        "en": "What is your mother reading at the blue table now?",
+        "pron": "vat iz yor MAdır Rİİding et dı bluu TEYbıl nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "What does your mother read at the blue table?",
-        "pron": "vat daz yor MAdır riid et dı bluu TEYbıl",
+        "en": "What does your mother read at the blue table now?",
+        "pron": "vat daz yor MAdır riid et dı bluu TEYbıl nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda masada okunmakta olan şey sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('is ... reading') kullanılır."
       },
       {
-        "en": "What are your mother reading at the blue table?",
-        "pron": "vat aar yor MAdır Rİİding et dı bluu TEYbıl",
+        "en": "What are your mother reading at the blue table now?",
+        "pron": "vat aar yor MAdır Rİİding et dı bluu TEYbıl nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'your mother' tekil özne ('she') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "What is your mother knowing at the blue table?",
-        "pron": "vat iz yor MAdır NOUing et dı bluu TEYbıl",
+        "en": "What is your mother knowing at the blue table now?",
+        "pron": "vat iz yor MAdır NOUing et dı bluu TEYbıl nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam değişmiştir ('okuyor' yerine 'biliyor') hem de 'know' durum fiili olduğu için '-ing' almaz."
       },
       {
-        "en": "What is your mother drinking at the blue table?",
-        "pron": "vat iz yor MAdır DRİNking et dı bluu TEYbıl",
+        "en": "What is your mother drinking at the blue table now?",
+        "pron": "vat iz yor MAdır DRİNking et dı bluu TEYbıl nau",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'drinking' (içiyor) fiili Türkçe cümledeki 'okuyor' ('reading') anlamını karşılamaz."
@@ -81938,36 +81938,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 4,
     "options": [
       {
-        "en": "Where do your young children play in the sun?",
-        "pron": "veer duu yor yang ÇİLdrın pley in dı san",
+        "en": "Where do your young children play in the sun now?",
+        "pron": "veer duu yor yang ÇİLdrın pley in dı san nau",
         "tag": "Zaman Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Şu anda dışarıda devam eden oyun eyleminin yeri sorulduğu için Geniş Zaman yerine Şimdiki Zaman ('are ... playing') kullanılır."
       },
       {
-        "en": "Where is your young children playing in the sun?",
-        "pron": "veer iz yor yang ÇİLdrın PLEYing in dı san",
+        "en": "Where is your young children playing in the sun now?",
+        "pron": "veer iz yor yang ÇİLdrın PLEYing in dı san nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'your young children' çoğul özne ('they') olduğu için soruda 'is' yerine 'are' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Where are your young children believing in the sun?",
-        "pron": "veer aar yor yang ÇİLdrın biLİİving in dı san",
+        "en": "Where are your young children believing in the sun now?",
+        "pron": "veer aar yor yang ÇİLdrın biLİİving in dı san nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam bozulmuştur ('oynuyor' yerine 'inanıyor') hem de 'believe' durum fiili olduğu için '-ing' almaz."
       },
       {
-        "en": "Where are your young children cooking in the sun?",
-        "pron": "veer aar yor yang ÇİLdrın KUking in dı san",
+        "en": "Where are your young children cooking in the sun now?",
+        "pron": "veer aar yor yang ÇİLdrın KUking in dı san nau",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'cooking' (pişiriyor) fiili Türkçe cümledeki 'oynuyor' ('playing') anlamını karşılamaz."
       },
       {
-        "en": "Where are your young children playing in the sun?",
-        "pron": "veer aar yor yang ÇİLdrın PLEYing in dı san",
+        "en": "Where are your young children playing in the sun now?",
+        "pron": "veer aar yor yang ÇİLdrın PLEYing in dı san nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
@@ -81994,29 +81994,29 @@ const PSCS_QUESTION_BANK = [
         "whyNotTR": "'now' (şu anda) konuşma anında devam eden bir eylemi gösterdiği için Geniş Zaman yerine Şimdiki Zaman ('is washing') kullanılır."
       },
       {
-        "en": "My brother are washing his hands in the bathroom.",
-        "pron": "may BRAdır aar VAşing hiz hendz in dı BETHruum",
+        "en": "My brother are washing his hands in the bathroom now.",
+        "pron": "may BRAdır aar VAşing hiz hendz in dı BETHruum nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'My brother' tekil özne ('he') olduğu için 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "My brother is washing his hands in the bathroom.",
-        "pron": "may BRAdır iz VAşing hiz hendz in dı BETHruum",
+        "en": "My brother is washing his hands in the bathroom now.",
+        "pron": "may BRAdır iz VAşing hiz hendz in dı BETHruum nau",
         "tag": "Present Continuous",
         "tagClass": "kt-continuous",
         "whyNotTR": ""
       },
       {
-        "en": "My brother is wanting his hands in the bathroom.",
-        "pron": "may BRAdır iz VONting hiz hendz in dı BETHruum",
+        "en": "My brother is wanting his hands in the bathroom now.",
+        "pron": "may BRAdır iz VONting hiz hendz in dı BETHruum nau",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam bozulmuştur ('yıkıyor' yerine 'istiyor') hem de 'want' durum fiili olduğu için '-ing' almaz."
       },
       {
-        "en": "My brother is reading his hands in the bathroom.",
-        "pron": "may BRAdır iz Rİİding hiz hendz in dı BETHruum",
+        "en": "My brother is reading his hands in the bathroom now.",
+        "pron": "may BRAdır iz Rİİding hiz hendz in dı BETHruum nau",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'reading' (okuyor) fiili el nesnesiyle anlamsızdır; Türkçe cümlede 'yıkıyor' ('is washing') anlamı vardır."
@@ -83157,9 +83157,9 @@ const PSCS_QUESTION_BANK = [
     "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Neden Sorgulama (Stative Verbs - Why Wh-)",
-    "tr": "Büyükannen neden şimdi büyük bir fincan istiyor?",
-    "ua": "Чому́ твоя́ бабу́ся хо́че вели́ку ча́шку за́раз?",
-    "uaPron": "çoMU tvoYA baBUsya HOçe veLIku ÇAşku ZAraz",
+    "tr": "Büyükannen neden büyük bir fincan istiyor?",
+    "ua": "Чому́ твоя́ бабу́ся хо́че вели́ку ча́шку?",
+    "uaPron": "çoMU tvoYA baBUsya HOçe veLIku ÇAşku",
     "correctIndex": 4,
     "options": [
       {
@@ -83206,9 +83206,9 @@ const PSCS_QUESTION_BANK = [
     "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
-    "tr": "Şimdi mutfakta temiz bir kaşığa kimin ihtiyacı var?",
-    "ua": "Кому́ потрі́бна чи́ста ло́жка на ку́хні за́раз?",
-    "uaPron": "koMU potRİBna ÇISta LOJka na KUHni ZAraz",
+    "tr": "Mutfakta temiz bir kaşığa kimin ihtiyacı var?",
+    "ua": "Кому́ потрі́бна чи́ста ло́жка на ку́хні?",
+    "uaPron": "koMU potRİBna ÇISta LOJka na KUHni",
     "correctIndex": 2,
     "options": [
       {
@@ -83647,9 +83647,9 @@ const PSCS_QUESTION_BANK = [
     "level": "A1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
-    "tr": "Şu anda temiz bir bardak suya kimin ihtiyacı var?",
-    "ua": "Кому́ за́раз потрі́бна чи́ста скля́нка води́?",
-    "uaPron": "koMU ZAraz potRİBna ÇISta SKLYANka voDI",
+    "tr": "Temiz bir bardak suya kimin ihtiyacı var?",
+    "ua": "Кому́ потрі́бна чи́ста скля́нка води́?",
+    "uaPron": "koMU potRİBna ÇISta SKLYANka voDI",
     "correctIndex": 1,
     "options": [
       {
@@ -84085,7 +84085,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'need' є дієсловом стану, воно не вживається із '-ing' і утворює питання про причину у множині за схемою 'Why + do + підмет + need?'."
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Özne Sorgulama (Stative Verbs - Who Wh-)",
     "tr": "Şu anda bahçede soğuk su kim istiyor?",
@@ -84094,36 +84094,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 4,
     "options": [
       {
-        "en": "Who is wanting cold water in the yard?",
-        "pron": "huu iz VONting kould VOOtır in dı yaard",
+        "en": "Who is wanting cold water in the yard right now?",
+        "pron": "huu iz VONting kould VOOtır in dı yaard rayt nau",
         "tag": "Durum Fiili Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'want' (istemek) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
       },
       {
-        "en": "Who want cold water in the yard?",
-        "pron": "huu vant kould VOOtır in dı yaard",
+        "en": "Who want cold water in the yard right now?",
+        "pron": "huu vant kould VOOtır in dı yaard rayt nau",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "Özne sorularında 'Who' 3. tekil şahıs gibi çekimlenir ve fiil '-s' takısı almalıdır (wants)."
       },
       {
-        "en": "Who knows cold water in the yard?",
-        "pron": "huu nouz kould VOOtır in dı yaard",
+        "en": "Who knows cold water in the yard right now?",
+        "pron": "huu nouz kould VOOtır in dı yaard rayt nau",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'knows' (biliyor) fiili cümlenin anlamını bozar; bağlama göre 'istiyor' ('wants') kullanılmalıdır."
       },
       {
-        "en": "Who believes cold water in the yard?",
-        "pron": "huu biLİİVZ kould VOOtır in dı yaard",
+        "en": "Who believes cold water in the yard right now?",
+        "pron": "huu biLİİVZ kould VOOtır in dı yaard rayt nau",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'believes' (inanıyor) fiili Türkçe cümledeki 'istiyor' ('wants') anlamını karşılamaz."
       },
       {
-        "en": "Who wants cold water in the yard?",
-        "pron": "huu vants kould VOOtır in dı yaard",
+        "en": "Who wants cold water in the yard right now?",
+        "pron": "huu vants kould VOOtır in dı yaard rayt nau",
         "tag": "Stative Verb",
         "tagClass": "kt-stative",
         "whyNotTR": ""
@@ -84134,7 +84134,7 @@ const PSCS_QUESTION_BANK = [
     "expUA": "Оскільки 'want' є дієсловом стану, воно не вживається із '-ing' і в питаннях до підмета має форму 'Who wants...?'"
   },
   {
-    "level": "A2",
+    "level": "B1",
     "sentenceType": "STATIVE",
     "category": "Durum Fiilleri - Olumsuz İhtiyaç Bildirme (Stative Verbs - Negative)",
     "tr": "Genç çiftçilerin bugün daha fazla tohuma ihtiyacı yok.",
@@ -84143,36 +84143,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 1,
     "options": [
       {
-        "en": "The young farmers are not needing more seeds.",
-        "pron": "dı yang FAARmırz aar nat Nİİding moor siidz",
+        "en": "The young farmers are not needing more seeds today.",
+        "pron": "dı yang FAARmırz aar nat Nİİding moor siidz tıDEY",
         "tag": "Durum Fiili Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'need' (ihtiyaç duymak) bir durum fiili (Stative Verb) olduğu için şimdiki zaman eki ('-ing') almaz."
       },
       {
-        "en": "The young farmers do not need more seeds.",
-        "pron": "dı yang FAARmırz duu nat niid moor siidz",
+        "en": "The young farmers do not need more seeds today.",
+        "pron": "dı yang FAARmırz duu nat niid moor siidz tıDEY",
         "tag": "Stative Verb",
         "tagClass": "kt-stative",
         "whyNotTR": ""
       },
       {
-        "en": "The young farmers does not need more seeds.",
-        "pron": "dı yang FAARmırz daz nat niid moor siidz",
+        "en": "The young farmers does not need more seeds today.",
+        "pron": "dı yang FAARmırz daz nat niid moor siidz tıDEY",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'The young farmers' çoğul özne ('they') olduğu için olumsuz cümlede 'does not' yerine 'do not' kullanılır."
       },
       {
-        "en": "The young farmers do not know more seeds.",
-        "pron": "dı yang FAARmırz duu nat nou moor siidz",
+        "en": "The young farmers do not know more seeds today.",
+        "pron": "dı yang FAARmırz duu nat nou moor siidz tıDEY",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'know' (bilmek) fiili cümlenin anlamını bozar; Türkçe cümlede 'ihtiyacı yok' ('do not need') anlamı vardır."
       },
       {
-        "en": "The young farmers do not believe more seeds.",
-        "pron": "dı yang FAARmırz duu nat biLİİV moor siidz",
+        "en": "The young farmers do not believe more seeds today.",
+        "pron": "dı yang FAARmırz duu nat biLİİV moor siidz tıDEY",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'believe' (inanmak) fiili bağlama uygun değildir; tohuma ihtiyaç duymamak için 'do not need' kullanılır."
@@ -84725,9 +84725,9 @@ const PSCS_QUESTION_BANK = [
     "level": "A1",
     "sentenceType": "CONTINUOUS",
     "category": "Şimdiki Zaman - Nesne Sorgulama (Present Continuous - What Wh-)",
-    "tr": "Kuzenlerin piknikte şu anda ne yiyor?",
-    "ua": "Що твої́ двою́рідні брати́ їдя́ть на пікніку́ за́раз?",
-    "uaPron": "şço tvoYİ dvoYUrıdni braTI yiDYAT na pikniKU ZAraz",
+    "tr": "Kuzenlerin piknikte ne yiyor?",
+    "ua": "Що твої́ двою́рідні брати́ їдя́ть на пікніку́?",
+    "uaPron": "şço tvoYİ dvoYUrıdni braTI yiDYAT na pikniKU",
     "correctIndex": 2,
     "options": [
       {
@@ -85460,9 +85460,9 @@ const PSCS_QUESTION_BANK = [
     "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Günlük Rutin Bildirme (Present Simple - Affirmative)",
-    "tr": "Küçük çocuklarımız her sabah bahçede oyun oynar.",
-    "ua": "На́ші мале́нькі ді́ти гра́ються в саду́ щора́нку.",
-    "uaPron": "NAşi maLENki Dİtı HRAyutsya v saDU şçoRANku",
+    "tr": "Küçük çocuklarımız her gün bahçede oyun oynar.",
+    "ua": "На́ші мале́нькі ді́ти гра́ються в саду́ щодня́.",
+    "uaPron": "NAşi maLENki Dİtı HRAyutsya v saDU şçoDNYA",
     "correctIndex": 2,
     "options": [
       {
@@ -85501,8 +85501,8 @@ const PSCS_QUESTION_BANK = [
         "whyNotTR": "'cook' (yemek pişirir) fiili Türkçe cümledeki 'oyun oynar' ('play') anlamını karşılamaz."
       }
     ],
-    "expTR": "Her gün veya her sabah tekrarlanan alışkanlıklar çoğul öznelerle Geniş Zamanda yalın fiil ('play') kullanılarak anlatılır.",
-    "expEN": "Daily habits repeated every morning with plural subjects use the Present Simple base verb ('play').",
+    "expTR": "Her gün tekrarlanan alışkanlıklar çoğul öznelerle Geniş Zamanda yalın fiil ('play') kullanılarak anlatılır.",
+    "expEN": "Daily habits repeated every day with plural subjects use the Present Simple base verb ('play').",
     "expUA": "Щоденні звички у множині виражаються у Present Simple початковою формою дієслова ('play')."
   },
   {
@@ -85705,9 +85705,9 @@ const PSCS_QUESTION_BANK = [
     "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Ulaşım ve Yöntem Sorgulama (Present Simple - How Wh-)",
-    "tr": "Küçük kız kardeşlerin her sabah okula nasıl gider?",
-    "ua": "Як твої́ моло́дші се́стри дістаю́ться до шко́ли щора́нку?",
-    "uaPron": "yak tvoYİ moLODşi SEstrı distaYUTsya do ŞKOlı şçoRANku",
+    "tr": "Küçük kız kardeşlerin okula nasıl gider?",
+    "ua": "Як твої́ моло́дші се́стри дістаю́ться до шко́ли?",
+    "uaPron": "yak tvoYİ moLODşi SEstrı distaYUTsya do ŞKOlı",
     "correctIndex": 2,
     "options": [
       {
@@ -85754,9 +85754,9 @@ const PSCS_QUESTION_BANK = [
     "level": "A1",
     "sentenceType": "SIMPLE",
     "category": "Geniş Zaman - Özne Sorgulama (Present Simple - Who Wh-)",
-    "tr": "Cumartesi sabahları büyük beyaz kediyi kim yıkar?",
-    "ua": "Хто ми́є вели́кого бі́лого кота́ субо́тніми ра́нками?",
-    "uaPron": "hto MIye veLIkoho Bİloho koTA suBOTnimı RANkamı",
+    "tr": "Cumartesileri büyük beyaz kediyi kim yıkar?",
+    "ua": "Хто ми́є вели́кого бі́лого кота́ по субо́тах?",
+    "uaPron": "hto MIye veLIkoho Bİloho koTA po suBOtah",
     "correctIndex": 0,
     "options": [
       {
@@ -85809,36 +85809,36 @@ const PSCS_QUESTION_BANK = [
     "correctIndex": 4,
     "options": [
       {
-        "en": "Why does your baby brother always sleepy at night?",
-        "pron": "vay daz yor BEYbi BRAdır OOLveyz SLİİpi et nayt",
+        "en": "Why does your baby brother always sleepy in the evenings?",
+        "pron": "vay daz yor BEYbi BRAdır OOLveyz SLİİpi in di İİVningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'sleepy' bir sıfattır; cümlede 'be' fiili ('is') gerektiğinde yardımcı fiil olarak 'does' kullanılmaz."
       },
       {
-        "en": "Why are your baby brother always sleepy at night?",
-        "pron": "vay aar yor BEYbi BRAdır OOLveyz SLİİpi et nayt",
+        "en": "Why are your baby brother always sleepy in the evenings?",
+        "pron": "vay aar yor BEYbi BRAdır OOLveyz SLİİpi in di İİVningz",
         "tag": "Hatalı Kalıp",
         "tagClass": "kt-trap",
         "whyNotTR": "'your baby brother' tekil özne ('he') olduğu için soruda 'are' yerine 'is' yardımcı fiili kullanılmalıdır."
       },
       {
-        "en": "Why is your baby brother wanting sleepy at night?",
-        "pron": "vay iz yor BEYbi BRAdır VONting SLİİpi et nayt",
+        "en": "Why is your baby brother wanting sleepy in the evenings?",
+        "pron": "vay iz yor BEYbi BRAdır VONting SLİİpi in di İİVningz",
         "tag": "Durum Fiili / Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "Hem anlam bozulmuştur hem de 'want' durum fiili olduğu için '-ing' almaz."
       },
       {
-        "en": "Why is your baby brother always noisy at night?",
-        "pron": "vay iz yor BEYbi BRAdır OOLveyz NOYzi et nayt",
+        "en": "Why is your baby brother always noisy in the evenings?",
+        "pron": "vay iz yor BEYbi BRAdır OOLveyz NOYzi in di İİVningz",
         "tag": "Anlam Hatası",
         "tagClass": "kt-trap",
         "whyNotTR": "'noisy' (gürültülü) sıfatı cümlenin anlamını değiştirir; Türkçe cümlede 'uykulu' ('sleepy') anlamı vardır."
       },
       {
-        "en": "Why is your baby brother always sleepy at night?",
-        "pron": "vay iz yor BEYbi BRAdır OOLveyz SLİİpi et nayt",
+        "en": "Why is your baby brother always sleepy in the evenings?",
+        "pron": "vay iz yor BEYbi BRAdır OOLveyz SLİİpi in di İİVningz",
         "tag": "Present Simple",
         "tagClass": "kt-simple",
         "whyNotTR": ""
