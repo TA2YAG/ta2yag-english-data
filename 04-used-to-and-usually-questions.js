@@ -1,4 +1,14412 @@
 const UTU_QUESTION_BANK = [
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Okul ve Günlük Yaşam (Used to + V1)",
+    "tr": "Sarah her gün okula yürürdü.",
+    "ua": "Са́ра рані́ше ходи́ла до шко́ли щодня́.",
+    "uaPron": "SAra raNİşe hoDIla do ŞKOlı şçoDNYA",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Sarah use to walk to school every day.",
+        "pron": "SErı yuus tuu vook tuu skuul EVri dey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Sarah usually walks to school every day.",
+        "pron": "SErı YUUjuıli vooks tuu skuul EVri dey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually walks' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to walk' gerekir."
+      },
+      {
+        "en": "Sarah used to walk to school every day.",
+        "pron": "SErı yuust tuu vook tuu skuul EVri dey",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah used to walking to school every day.",
+        "pron": "SErı yuust tuu VOking tuu skuul EVri dey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('walk') kullanılır."
+      },
+      {
+        "en": "Sarah used to drive to school every day.",
+        "pron": "SErı yuust tuu drayv tuu skuul EVri dey",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürmek anlamındadır; Türkçe cümledeki 'yürürdü' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (walk)' kullanılır.",
+    "expEN": "Use 'used to + base verb (walk)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (walk)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Arkadaşlık ve Yemek (didn't use to)",
+    "tr": "Arkadaşlarım eskiden balık yemezdi.",
+    "ua": "Мої́ дру́зі рані́ше не ї́ли ри́бу.",
+    "uaPron": "moYİ DRUzi raNİşe ne Yİlı RIbu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My friends didn't use to eat fish.",
+        "pron": "may frendz Dİdınt yuus tuu iit fiş",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friends didn't used to eat fish.",
+        "pron": "may frendz Dİdınt yuust tuu iit fiş",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "My friends don't usually eat fish.",
+        "pron": "may frendz dount YUUjuıli iit fiş",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "My friends weren't use to eat fish.",
+        "pron": "may frendz vörnt yuus tuu iit fiş",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "My friends didn't use to cook fish.",
+        "pron": "may frendz Dİdınt yuus tuu kuk fiş",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' pişirmek anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Spor ve Okul (Did ... use to?)",
+    "tr": "David eskiden okulda futbol oynar mıydı?",
+    "ua": "Чи Де́від рані́ше грав у футбо́л у шко́лі?",
+    "uaPron": "çı DEvid raNİşe hrav u futBOL u ŞKOli",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did David used to play soccer at school?",
+        "pron": "did DEYvıd yuust tuu pley SAkır et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did David use to' yazılmalıdır."
+      },
+      {
+        "en": "Does David usually play soccer at school?",
+        "pron": "daz DEYvıd YUUjuıli pley SAkır et skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did David use to' gerekir."
+      },
+      {
+        "en": "Was David use to play soccer at school?",
+        "pron": "vaz DEYvıd yuus tuu pley SAkır et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did David use to watch soccer at school?",
+        "pron": "did DEYvıd yuus tuu vaç SAkır et skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynar mıydı' ('play') anlamını karşılamaz."
+      },
+      {
+        "en": "Did David use to play soccer at school?",
+        "pron": "did DEYvıd yuus tuu pley SAkır et skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Aile ve Ev (Didn't ... use to?)",
+    "tr": "Anne baban eskiden burada yaşamaz mıydı?",
+    "ua": "Хіба́ твої́ батьки́ рані́ше не жи́ли тут?",
+    "uaPron": "hiBA tvoYİ batKI raNİşe ne JIlı tut",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't your parents used to live here?",
+        "pron": "Dİdınt yor PERınts yuust tuu liv hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't your parents use to live here?",
+        "pron": "Dİdınt yor PERınts yuus tuu liv hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Don't your parents usually live here?",
+        "pron": "dount yor PERınts YUUjuıli liv hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Don't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Weren't your parents use to live here?",
+        "pron": "vörnt yor PERınts yuus tuu liv hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Weren't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't your parents use to work here?",
+        "pron": "Dİdınt yor PERınts yuus tuu vörk hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Günlük Yaşam (Where did ... use to?)",
+    "tr": "Emily eskiden taze ekmeği nereden satın alırdı?",
+    "ua": "Де Е́мілі рані́ше купува́ла сві́жий хліб?",
+    "uaPron": "de Emili raNİşe kupuVAla SVİjıy hlib",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where did Emily used to buy fresh bread?",
+        "pron": "veır did Emıli yuust tuu bay freş bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where does Emily usually buy fresh bread?",
+        "pron": "veır daz Emıli YUUjuıli bay freş bred",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where Emily did use to buy fresh bread?",
+        "pron": "veır Emıli did yuus tuu bay freş bred",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Emily') önce gelmelidir."
+      },
+      {
+        "en": "Where did Emily use to buy fresh bread?",
+        "pron": "veır did Emıli yuus tuu bay freş bred",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where did Emily use to eat fresh bread?",
+        "pron": "veır did Emıli yuus tuu iit freş bred",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yemek anlamındadır; Türkçe cümledeki 'satın alırdı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - İçecek ve Sabah Rutini (What did ... use to?)",
+    "tr": "Kevin her sabah eskiden ne içerdi?",
+    "ua": "Що Ке́він рані́ше пив щора́нку?",
+    "uaPron": "şço KEvin raNİşe pıv şçoRANku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What did Kevin used to drink every morning?",
+        "pron": "vat did KEvın yuust tuu drink EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What did Kevin use to drink every morning?",
+        "pron": "vat did KEvın yuus tuu drink EVri MOORning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What does Kevin usually drink every morning?",
+        "pron": "vat daz KEvın YUUjuıli drink EVri MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi her sabah ne içer' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "What Kevin did use to drink every morning?",
+        "pron": "vat KEvın did yuus tuu drink EVri MOORning",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Kevin') önce gelmelidir."
+      },
+      {
+        "en": "What did Kevin use to eat every morning?",
+        "pron": "vat did KEvın yuus tuu iit EVri MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yemek anlamındadır; Türkçe cümledeki 'içerdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Ziyaret (When did ... use to?)",
+    "tr": "Elena halasını eskiden ne zaman ziyaret ederdi?",
+    "ua": "Коли́ Еле́на рані́ше відві́дувала свою́ ті́тку?",
+    "uaPron": "koLI eLEna raNİşe vidVİduvala svoYU TİTku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "When did Elena used to visit her aunt?",
+        "pron": "ven did eLEnı yuust tuu Vİzit hör ent",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "When does Elena usually visit her aunt?",
+        "pron": "ven daz eLEnı YUUjuıli Vİzit hör ent",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne zaman ziyaret eder' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "When does Elena use to visit her aunt?",
+        "pron": "ven daz eLEnı yuus tuu Vİzit hör ent",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık soruları 'does' ile değil 'did' yardımcı fiili ile sorulur."
+      },
+      {
+        "en": "When did Elena use to visit her aunt?",
+        "pron": "ven did eLEnı yuus tuu Vİzit hör ent",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When did Elena use to call her aunt?",
+        "pron": "ven did eLEnı yuus tuu kool hör ent",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' aramak anlamındadır; Türkçe cümledeki 'ziyaret ederdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile zaman soruları 'When + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form time questions with 'used to' using 'When + did + subject + use to + base verb'.",
+    "expUA": "Питання про час з 'used to' утворюються за формулою 'When + did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Toplu Taşıma ve Günlük Yaşam (Used to + V1)",
+    "tr": "Biz her sabah eskiden otobüse binerdik.",
+    "ua": "Ми рані́ше ї́здили авто́бусом щора́нку.",
+    "uaPron": "mı raNİşe YİZdıli avTObusom şçoRANku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We used to take the bus every morning.",
+        "pron": "vii yuust tuu teyk dı bas EVri MOORning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We use to take the bus every morning.",
+        "pron": "vii yuus tuu teyk dı bas EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "We usually take the bus every morning.",
+        "pron": "vii YUUjuıli teyk dı bas EVri MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually take' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to take' gerekir."
+      },
+      {
+        "en": "We were used to take the bus every morning.",
+        "pron": "vii vör yuust tuu teyk dı bas EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Eskiden yapılan eylemleri anlatırken 'used to' önüne 'were' yardımcı fiili getirilmez."
+      },
+      {
+        "en": "We used to take the train every morning.",
+        "pron": "vii yuust tuu teyk dı treyn EVri MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'train' tren anlamındadır; Türkçe cümledeki 'otobüse' ('bus') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (take)' kullanılır.",
+    "expEN": "Use 'used to + base verb (take)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (take)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Spor ve Arkadaşlık (Who did ... use to?)",
+    "tr": "Ryan eskiden kiminle tenis oynardı?",
+    "ua": "З ким Ра́ян рані́ше грав у те́ніс?",
+    "uaPron": "z kım RAyan raNİşe hrav u TEnis",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Who did Ryan used to play tennis with?",
+        "pron": "huu did RAYın yuust tuu pley TEnis vit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Who does Ryan usually play tennis with?",
+        "pron": "huu daz RAYın YUUjuıli pley TEnis vit",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi kiminle tenis oynar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Who Ryan did use to play tennis with?",
+        "pron": "huu RAYın did yuus tuu pley TEnis vit",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Ryan') önce gelmelidir."
+      },
+      {
+        "en": "Who did Ryan use to watch tennis with?",
+        "pron": "huu did RAYın yuus tuu vaç TEnis vit",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynardı' ('play') anlamını karşılamaz."
+      },
+      {
+        "en": "Who did Ryan use to play tennis with?",
+        "pron": "huu did RAYın yuus tuu pley TEnis vit",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile 'Who' soruları 'Who + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form 'Who' questions with 'used to' using 'Who + did + subject + use to + base verb'.",
+    "expUA": "Питання з 'Who' та 'used to' утворюються за формулою 'Who + did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Yiyecek ve İçecek (didn't use to)",
+    "tr": "Rachel eskiden soğuk sütü sevmezdi.",
+    "ua": "Ре́йчел рані́ше не люби́ла холо́дне молоко́.",
+    "uaPron": "REYçel raNİşe ne lyuBIla hoLODne moloKO",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Rachel didn't used to like cold milk.",
+        "pron": "REYçıl Dİdınt yuust tuu layk kould milk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Rachel doesn't usually like cold milk.",
+        "pron": "REYçıl DAZınt YUUjuıli layk kould milk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually like' şimdiki zamanı anlatır; geçmişteki durum ('eskiden') için 'didn't use to like' gerekir."
+      },
+      {
+        "en": "Rachel didn't use to like cold milk.",
+        "pron": "REYçıl Dİdınt yuus tuu layk kould milk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Rachel didn't use to liked cold milk.",
+        "pron": "REYçıl Dİdınt yuus tuu laykt kould milk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'didn't use to' kalıbından sonra fiilin 2. hâli ('liked') değil, yalın hâli ('like') kullanılır."
+      },
+      {
+        "en": "Rachel didn't use to buy cold milk.",
+        "pron": "REYçıl Dİdınt yuus tuu bay kould milk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'sevmezdi' ('like') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Günlük Yaşam ve Yürüyüş (Why did ... use to?)",
+    "tr": "Daniel eskiden neden eve yürürdü?",
+    "ua": "Чому́ Даніе́ль рані́ше ходи́в додо́му?",
+    "uaPron": "çoMU daniYEL raNİşe hoDIV doDOmu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why did Daniel used to walk home?",
+        "pron": "vay did DENyıl yuust tuu vook houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Why did Daniel use to walk home?",
+        "pron": "vay did DENyıl yuus tuu vook houm",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why does Daniel usually walk home?",
+        "pron": "vay daz DENyıl YUUjuıli vook houm",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi neden eve yürür' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Why Daniel did use to walk home?",
+        "pron": "vay DENyıl did yuus tuu vook houm",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Daniel') önce gelmelidir."
+      },
+      {
+        "en": "Why did Daniel use to run home?",
+        "pron": "vay did DENyıl yuus tuu ran houm",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'run' koşmak anlamındadır; Türkçe cümledeki 'yürürdü' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sebep soruları 'Why + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form reason questions with 'used to' using 'Why + did + subject + use to + base verb'.",
+    "expUA": "Питання про причину з 'used to' утворюються за формулою 'Why + did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Toplu Taşıma (Which ... did ... use to?)",
+    "tr": "Chloe eskiden hangi otobüse binerdi?",
+    "ua": "На яки́й авто́бус Хло́я рані́ше сіда́ла?",
+    "uaPron": "na yaKIY avTObus HLOya raNİşe siDAla",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Which bus did Chloe used to take?",
+        "pron": "viç bas did KLOUi yuust tuu teyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Which bus does Chloe usually take?",
+        "pron": "viç bas daz KLOUi YUUjuıli teyk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi hangi otobüse biner' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Which bus Chloe did use to take?",
+        "pron": "viç bas KLOUi did yuus tuu teyk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Chloe') önce gelmelidir."
+      },
+      {
+        "en": "Which bus did Chloe use to take?",
+        "pron": "viç bas did KLOUi yuus tuu teyk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Which train did Chloe use to take?",
+        "pron": "viç treyn did KLOUi yuus tuu teyk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'train' tren anlamındadır; Türkçe cümledeki 'otobüse' ('bus') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile seçim soruları 'Which + isim + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form choice questions with 'used to' using 'Which + noun + did + subject + use to + base verb'.",
+    "expUA": "Питання вибору з 'used to' утворюються за формулою 'Which + іменник + did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Ulaşım (How did ... use to?)",
+    "tr": "Çocukların eskiden oraya nasıl giderdi?",
+    "ua": "Як твої́ ді́ти рані́ше туди́ ї́здили?",
+    "uaPron": "yak tvoYİ Dİtı raNİşe tuDI YİZdıli",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "How did your kids use to go there?",
+        "pron": "hau did yor kidz yuus tuu gou deır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How did your kids used to go there?",
+        "pron": "hau did yor kidz yuust tuu gou deır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "How do your kids usually go there?",
+        "pron": "hau duu yor kidz YUUjuıli gou deır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi oraya nasıl gider' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "How your kids did use to go there?",
+        "pron": "hau yor kidz did yuus tuu gou deır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('your kids') önce gelmelidir."
+      },
+      {
+        "en": "How did your kids use to come there?",
+        "pron": "hau did yor kidz yuus tuu kam deır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'come' gelmek anlamındadır; Türkçe cümledeki 'giderdi' ('go') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yöntem soruları 'How + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form manner questions with 'used to' using 'How + did + subject + use to + base verb'.",
+    "expUA": "Питання про спосіб дії з 'used to' утворюються за формулою 'How + did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Park ve Okuma (Used to + V1)",
+    "tr": "Sophia eskiden parkta kitap okurdu.",
+    "ua": "Софі́я рані́ше чита́ла книжки́ в па́рку.",
+    "uaPron": "soFİya raNİşe çıTAla knıjKI v PARku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Sophia use to read books in the park.",
+        "pron": "souFİİa yuus tuu riid buks in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Sophia usually reads books in the park.",
+        "pron": "souFİİa YUUjuıli riidz buks in dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually reads' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to read' gerekir."
+      },
+      {
+        "en": "Sophia used to reading books in the park.",
+        "pron": "souFİİa yuust tuu Rİİding buks in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('read') kullanılır."
+      },
+      {
+        "en": "Sophia used to write books in the park.",
+        "pron": "souFİİa yuust tuu rayt buks in dı paark",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'write' yazmak anlamındadır; Türkçe cümledeki 'okurdu' ('read') anlamını karşılamaz."
+      },
+      {
+        "en": "Sophia used to read books in the park.",
+        "pron": "souFİİa yuust tuu riid buks in dı paark",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (read)' kullanılır.",
+    "expEN": "Use 'used to + base verb (read)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (read)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - İçecek ve Günlük Yaşam (Didn't ... use to?)",
+    "tr": "Jack eskiden sıcak çay içmez miydi?",
+    "ua": "Хіба́ Джек рані́ше не пив гаря́чий чай?",
+    "uaPron": "hiBA djek raNİşe ne pıv haRYAçıy çay",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Didn't Jack used to drink hot tea?",
+        "pron": "Dİdınt cek yuust tuu drink hat tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Jack usually drink hot tea?",
+        "pron": "DAZınt cek YUUjuıli drink hat tii",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Didn't Jack use to drink hot tea?",
+        "pron": "Dİdınt cek yuus tuu drink hat tii",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Wasn't Jack use to drink hot tea?",
+        "pron": "VOzınt cek yuus tuu drink hat tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Jack use to buy hot tea?",
+        "pron": "Dİdınt cek yuus tuu bay hat tii",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmez miydi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Tatil ve Yüzme (Used to + V1)",
+    "tr": "Kız kardeşlerim eskiden denizde yüzerdi.",
+    "ua": "Мої́ се́стри рані́ше пла́вали в мо́рі.",
+    "uaPron": "moYİ SEStrı raNİşe PLAvalı v MOri",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My sisters use to swim in the sea.",
+        "pron": "may SİStırz yuus tuu svim in dı sii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "My sisters used to swim in the sea.",
+        "pron": "may SİStırz yuust tuu svim in dı sii",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My sisters usually swim in the sea.",
+        "pron": "may SİStırz YUUjuıli svim in dı sii",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually swim' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to swim' gerekir."
+      },
+      {
+        "en": "My sisters used to swimming in the sea.",
+        "pron": "may SİStırz yuust tuu SVİming in dı sii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('swim') kullanılır."
+      },
+      {
+        "en": "My sisters used to play in the sea.",
+        "pron": "may SİStırz yuust tuu pley in dı sii",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'play' oynamak anlamındadır; Türkçe cümledeki 'yüzerdi' ('swim') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (swim)' kullanılır.",
+    "expEN": "Use 'used to + base verb (swim)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (swim)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Meyve ve Beslenme (didn't use to)",
+    "tr": "Liam eskiden yeşil elma yemezdi.",
+    "ua": "Лі́ам рані́ше не їв зеле́ні я́блука.",
+    "uaPron": "Lİam raNİşe ne yiv zeLEni YAbluka",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Liam didn't used to eat green apples.",
+        "pron": "Lİİım Dİdınt yuust tuu iit griin Epılz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Liam doesn't usually eat green apples.",
+        "pron": "Lİİım DAZınt YUUjuıli iit griin Epılz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "Liam wasn't use to eat green apples.",
+        "pron": "Lİİım VOzınt yuus tuu iit griin Epılz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Liam didn't use to buy green apples.",
+        "pron": "Lİİım Dİdınt yuus tuu bay griin Epılz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      },
+      {
+        "en": "Liam didn't use to eat green apples.",
+        "pron": "Lİİım Dİdınt yuus tuu iit griin Epılz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Arkadaşlık ve Bisiklet (Did ... use to?)",
+    "tr": "Arkadaşların eskiden burada bisiklete biner miydi?",
+    "ua": "Чи твої́ дру́зі рані́ше ката́лися тут на велосипе́дах?",
+    "uaPron": "çı tvoYİ DRUzi raNİşe kaTAlısya tut na velosıPEdah",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did your friends use to ride bikes here?",
+        "pron": "did yor frendz yuus tuu rayd bayks hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did your friends used to ride bikes here?",
+        "pron": "did yor frendz yuust tuu rayd bayks hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did your friends use to' yazılmalıdır."
+      },
+      {
+        "en": "Do your friends usually ride bikes here?",
+        "pron": "duu yor frendz YUUjuıli rayd bayks hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did your friends use to' gerekir."
+      },
+      {
+        "en": "Were your friends use to ride bikes here?",
+        "pron": "vör yor frendz yuus tuu rayd bayks hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did your friends use to wash bikes here?",
+        "pron": "did yor frendz yuus tuu vaş bayks hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'bisiklete biner miydi' ('ride') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Mahalle ve Yaşam (Didn't ... use to?)",
+    "tr": "Zoe eskiden parkın yakınında yaşamaz mıydı?",
+    "ua": "Хіба́ Зо́ї рані́ше не жила́ бі́ля па́рку?",
+    "uaPron": "hiBA ZOyi raNİşe ne jıLA Bİlya PARku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Zoe used to live near the park?",
+        "pron": "Dİdınt ZOUi yuust tuu liv niır dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Zoe usually live near the park?",
+        "pron": "DAZınt ZOUi YUUjuıli liv niır dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Zoe use to live near the park?",
+        "pron": "VOzınt ZOUi yuus tuu liv niır dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Zoe use to live near the park?",
+        "pron": "Dİdınt ZOUi yuus tuu liv niır dı paark",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Zoe use to work near the park?",
+        "pron": "Dİdınt ZOUi yuus tuu vörk niır dı paark",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Oyun ve Çocukluk (What ... did ... use to?)",
+    "tr": "Erkek çocuklar eskiden hangi oyunları oynardı?",
+    "ua": "У які́ і́гри хло́пці рані́ше гра́ли?",
+    "uaPron": "u yaKİ İhrı HLOPtsi raNİşe HRAlı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What games did the boys used to play?",
+        "pron": "vat geymz did dı boyz yuust tuu pley",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What games do the boys usually play?",
+        "pron": "vat geymz duu dı boyz YUUjuıli pley",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi hangi oyunları oynar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "What games did the boys use to play?",
+        "pron": "vat geymz did dı boyz yuus tuu pley",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What games the boys did use to play?",
+        "pron": "vat geymz dı boyz did yuus tuu pley",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('the boys') önce gelmelidir."
+      },
+      {
+        "en": "What games did the boys use to watch?",
+        "pron": "vat geymz did dı boyz yuus tuu vaç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'What + isim + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'What + noun + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'What + іменник + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Evcil Hayvan ve Ev (Used to + V1)",
+    "tr": "Küçük köpeğimiz eskiden buranın yakınında uyurdu.",
+    "ua": "Наш мале́нький соба́ка рані́ше спав тут по́ряд.",
+    "uaPron": "naş maLENkıy soBAka raNİşe spav tut POryad",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Our little dog use to sleep near here.",
+        "pron": "aur Lİtıl doog yuus tuu sliip niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Our little dog usually sleeps near here.",
+        "pron": "aur Lİtıl doog YUUjuıli sliips niır hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually sleeps' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to sleep' gerekir."
+      },
+      {
+        "en": "Our little dog used to sleeping near here.",
+        "pron": "aur Lİtıl doog yuust tuu SLİİping niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('sleep') kullanılır."
+      },
+      {
+        "en": "Our little dog used to sleep near here.",
+        "pron": "aur Lİtıl doog yuust tuu sliip niır hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our little dog used to eat near here.",
+        "pron": "aur Lİtıl doog yuust tuu iit niır hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yemek yemek anlamındadır; Türkçe cümledeki 'uyurdu' ('sleep') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (sleep)' kullanılır.",
+    "expEN": "Use 'used to + base verb (sleep)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (sleep)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Müzik ve Okul (didn't use to)",
+    "tr": "Hannah eskiden sınıfta şarkı söylemezdi.",
+    "ua": "Ха́нна рані́ше не співа́ла в кла́сі.",
+    "uaPron": "HANna raNİşe ne spiVAla v KLAsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Hannah didn't used to sing in class.",
+        "pron": "HEnı Dİdınt yuust tuu sing in kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Hannah didn't use to sing in class.",
+        "pron": "HEnı Dİdınt yuus tuu sing in kles",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hannah doesn't usually sing in class.",
+        "pron": "HEnı DAZınt YUUjuıli sing in kles",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually sing' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to sing' gerekir."
+      },
+      {
+        "en": "Hannah wasn't use to sing in class.",
+        "pron": "HEnı VOzınt yuus tuu sing in kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Hannah didn't use to talk in class.",
+        "pron": "HEnı Dİdınt yuus tuu took in kles",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'talk' konuşmak anlamındadır; Türkçe cümledeki 'şarkı söylemezdi' ('sing') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Ev ve İçecek (Did ... use to?)",
+    "tr": "Lucas eskiden evde kahve içer miydi?",
+    "ua": "Чи Лу́кас рані́ше пив ка́ву вдо́ма?",
+    "uaPron": "çı LUkas raNİşe pıv KAvu VDOma",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Lucas used to drink coffee at home?",
+        "pron": "did LUUkıs yuust tuu drink KOfi et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Lucas use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Lucas usually drink coffee at home?",
+        "pron": "daz LUUkıs YUUjuıli drink KOfi et houm",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Lucas use to' gerekir."
+      },
+      {
+        "en": "Was Lucas use to drink coffee at home?",
+        "pron": "vaz LUUkıs yuus tuu drink KOfi et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Lucas use to make coffee at home?",
+        "pron": "did LUUkıs yuus tuu meyk KOfi et houm",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/hazırlamak anlamındadır; Türkçe cümledeki 'içer miydi' ('drink') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Lucas use to drink coffee at home?",
+        "pron": "did LUUkıs yuus tuu drink KOfi et houm",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Aile ve Yardımlaşma (Didn't ... use to?)",
+    "tr": "Erkek kardeşin eskiden annene yardım etmez miydi?",
+    "ua": "Хіба́ твій брат рані́ше не допомага́в твої́й ма́мі?",
+    "uaPron": "hiBA tviy brat raNİşe ne dopomaHAV tvoYİY MAmi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't your brother use to help your mom?",
+        "pron": "Dİdınt yor BRAdır yuus tuu help yor maam",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't your brother used to help your mom?",
+        "pron": "Dİdınt yor BRAdır yuust tuu help yor maam",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't your brother usually help your mom?",
+        "pron": "DAZınt yor BRAdır YUUjuıli help yor maam",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't your brother use to help your mom?",
+        "pron": "VOzınt yor BRAdır yuus tuu help yor maam",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't your brother use to call your mom?",
+        "pron": "Dİdınt yor BRAdır yuus tuu kool yor maam",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' aramak anlamındadır; Türkçe cümledeki 'yardım etmez miydi' ('help') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Ulaşım ve Günlük Yaşam (Where did ... use to?)",
+    "tr": "Mia eskiden arabasını nereye park ederdi?",
+    "ua": "Де Мі́я рані́ше паркува́ла свою́ маши́ну?",
+    "uaPron": "de Mİya raNİşe parkuVAla svoYU maŞInu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did Mia used to park her car?",
+        "pron": "veır did Mİİı yuust tuu paark hör kaar",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where does Mia usually park her car?",
+        "pron": "veır daz Mİİı YUUjuıli paark hör kaar",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereye park eder' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where did Mia use to park her car?",
+        "pron": "veır did Mİİı yuus tuu paark hör kaar",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Mia did use to park her car?",
+        "pron": "veır Mİİı did yuus tuu paark hör kaar",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Mia') önce gelmelidir."
+      },
+      {
+        "en": "Where did Mia use to wash her car?",
+        "pron": "veır did Mİİı yuus tuu vaş hör kaar",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'park ederdi' ('park') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve İçecek (Used to + V1)",
+    "tr": "Anne babam her gece eskiden çay içerdi.",
+    "ua": "Мої́ батьки́ рані́ше пи́ли чай щоно́чі.",
+    "uaPron": "moYİ batKI raNİşe PIlı çay şçoNOçi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My parents use to drink tea every night.",
+        "pron": "may PERınts yuus tuu drink tii EVri nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "My parents usually drink tea every night.",
+        "pron": "may PERınts YUUjuıli drink tii EVri nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually drink' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to drink' gerekir."
+      },
+      {
+        "en": "My parents used to drinking tea every night.",
+        "pron": "may PERınts yuust tuu DRİNking tii EVri nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('drink') kullanılır."
+      },
+      {
+        "en": "My parents used to make tea every night.",
+        "pron": "may PERınts yuust tuu meyk tii EVri nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/demlemek anlamındadır; Türkçe cümledeki 'içerdi' ('drink') anlamını karşılamaz."
+      },
+      {
+        "en": "My parents used to drink tea every night.",
+        "pron": "may PERınts yuust tuu drink tii EVri nayt",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (drink)' kullanılır.",
+    "expEN": "Use 'used to + base verb (drink)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (drink)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Yiyecek ve Beslenme (didn't use to)",
+    "tr": "Noah eskiden kırmızı et yemezdi.",
+    "ua": "Но́й рані́ше не їв черво́не м'я́со.",
+    "uaPron": "noy raNİşe ne yiv çerVOne MYAso",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Noah didn't used to eat red meat.",
+        "pron": "NOUı Dİdınt yuust tuu iit red miit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Noah didn't use to eat red meat.",
+        "pron": "NOUı Dİdınt yuus tuu iit red miit",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Noah doesn't usually eat red meat.",
+        "pron": "NOUı DAZınt YUUjuıli iit red miit",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "Noah wasn't use to eat red meat.",
+        "pron": "NOUı VOzınt yuus tuu iit red miit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Noah didn't use to cook red meat.",
+        "pron": "NOUı Dİdınt yuus tuu kuk red miit",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' pişirmek anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - İş ve Günlük Yaşam (Did ... use to?)",
+    "tr": "Ava eskiden şu dükkanda çalışır mıydı?",
+    "ua": "Чи А́ва рані́ше працюва́ла в тій крамни́ці?",
+    "uaPron": "çı Ava raNİşe pratsyuVAla v tiy kramNItsi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Ava used to work at that shop?",
+        "pron": "did EYva yuust tuu vörk et det şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Ava use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Ava usually work at that shop?",
+        "pron": "daz EYva YUUjuıli vörk et det şap",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Ava use to' gerekir."
+      },
+      {
+        "en": "Did Ava use to work at that shop?",
+        "pron": "did EYva yuus tuu vörk et det şap",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Was Ava use to work at that shop?",
+        "pron": "vaz EYva yuus tuu vörk et det şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Ava use to shop at that shop?",
+        "pron": "did EYva yuus tuu şap et det şap",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'shop' alışveriş yapmak anlamındadır; Türkçe cümledeki 'çalışır mıydı' ('work') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Evcil Hayvan ve Sahiplik (Didn't ... use to?)",
+    "tr": "Senin eskiden beyaz bir kedin yok muydu?",
+    "ua": "Хіба́ в те́бе рані́ше не було́ бі́лого кота́?",
+    "uaPron": "hiBA v TEbe raNİşe ne buLO Bİloho koTA",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't you use to have a white cat?",
+        "pron": "Dİdınt yuu yuus tuu hev ı vayt ket",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't you used to have a white cat?",
+        "pron": "Dİdınt yuu yuust tuu hev ı vayt ket",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Don't you usually have a white cat?",
+        "pron": "dount yuu YUUjuıli hev ı vayt ket",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Don't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Weren't you use to have a white cat?",
+        "pron": "vörnt yuu yuus tuu hev ı vayt ket",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Weren't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't you use to like a white cat?",
+        "pron": "Dİdınt yuu yuus tuu layk ı vayt ket",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'like' sevmek anlamındadır; Türkçe cümledeki sahiplik ('yok muydu' / 'have') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Yiyecek (Where did ... use to?)",
+    "tr": "Sam eskiden taze meyveyi nereden satın alırdı?",
+    "ua": "Де Сем рані́ше купува́в сві́жі фру́кти?",
+    "uaPron": "de sem raNİşe kupuVAV SVİji FRUKtı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where did Sam used to buy fresh fruit?",
+        "pron": "veır did sem yuust tuu bay freş fruut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where does Sam usually buy fresh fruit?",
+        "pron": "veır daz sem YUUjuıli bay freş fruut",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where Sam did use to buy fresh fruit?",
+        "pron": "veır sem did yuus tuu bay freş fruut",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Sam') önce gelmelidir."
+      },
+      {
+        "en": "Where did Sam use to buy fresh fruit?",
+        "pron": "veır did sem yuus tuu bay freş fruut",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where did Sam use to sell fresh fruit?",
+        "pron": "veır did sem yuus tuu sel freş fruut",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sell' satmak anlamındadır; Türkçe cümledeki 'satın alırdı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - İçecek ve Akşam Rutini (Used to + V1)",
+    "tr": "Grace geceleri eskiden ılık süt içerdi.",
+    "ua": "Грейс рані́ше пила́ те́пле молоко́ вночі́.",
+    "uaPron": "hreys raNİşe pıLA TEple moloKO vnoÇİ",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Grace use to drink warm milk at night.",
+        "pron": "greys yuus tuu drink voorm milk et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Grace usually drinks warm milk at night.",
+        "pron": "greys YUUjuıli drinks voorm milk et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually drinks' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to drink' gerekir."
+      },
+      {
+        "en": "Grace used to drink warm milk at night.",
+        "pron": "greys yuust tuu drink voorm milk et nayt",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Grace used to drinking warm milk at night.",
+        "pron": "greys yuust tuu DRİNking voorm milk et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('drink') kullanılır."
+      },
+      {
+        "en": "Grace used to buy warm milk at night.",
+        "pron": "greys yuust tuu bay voorm milk et nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içerdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (drink)' kullanılır.",
+    "expEN": "Use 'used to + base verb (drink)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (drink)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Aile ve Hayvanlar (didn't use to)",
+    "tr": "Kuzenlerim eskiden büyük köpekleri sevmezdi.",
+    "ua": "Мої́ двою́рідні брати́ рані́ше не люби́ли вели́ких соба́к.",
+    "uaPron": "moYİ dvoYURidni braTI raNİşe ne lyuBIlı veLIkıh soBAK",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My cousins didn't used to like big dogs.",
+        "pron": "may KAzınz Dİdınt yuust tuu layk big doogz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "My cousins don't usually like big dogs.",
+        "pron": "may KAzınz dount YUUjuıli layk big doogz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually like' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to like' gerekir."
+      },
+      {
+        "en": "My cousins weren't use to like big dogs.",
+        "pron": "may KAzınz vörnt yuus tuu layk big doogz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "My cousins didn't use to walk big dogs.",
+        "pron": "may KAzınz Dİdınt yuus tuu vook big doogz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' gezdirmek anlamındadır; Türkçe cümledeki 'sevmezdi' ('like') anlamını karşılamaz."
+      },
+      {
+        "en": "My cousins didn't use to like big dogs.",
+        "pron": "may KAzınz Dİdınt yuus tuu layk big doogz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Bisiklet ve Ulaşım (Did ... use to?)",
+    "tr": "Nathan eskiden kırmızı bir bisiklete biner miydi?",
+    "ua": "Чи Не́йтан рані́ше ката́вся на черво́ному велосипе́ді?",
+    "uaPron": "çı NEYtan raNİşe kaTAvsya na çerVOnomu velosıPEdi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Nathan use to ride a red bike?",
+        "pron": "did NEYθın yuus tuu rayd ı red bayk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Nathan used to ride a red bike?",
+        "pron": "did NEYθın yuust tuu rayd ı red bayk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Nathan use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Nathan usually ride a red bike?",
+        "pron": "daz NEYθın YUUjuıli rayd ı red bayk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Nathan use to' gerekir."
+      },
+      {
+        "en": "Was Nathan use to ride a red bike?",
+        "pron": "vaz NEYθın yuus tuu rayd ı red bayk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Nathan use to clean a red bike?",
+        "pron": "did NEYθın yuus tuu kliin ı red bayk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'bisiklete biner miydi' ('ride') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Öğle Yemeği ve Beslenme (What did ... use to?)",
+    "tr": "Julia öğle yemeğinde eskiden ne yerdi?",
+    "ua": "Що Джу́лія рані́ше ї́ла на обі́д?",
+    "uaPron": "şço DJUliya raNİşe Yİla na oBİD",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What did Julia used to eat for lunch?",
+        "pron": "vat did CUUliı yuust tuu iit for lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What did Julia use to eat for lunch?",
+        "pron": "vat did CUUliı yuus tuu iit for lanç",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What does Julia usually eat for lunch?",
+        "pron": "vat daz CUUliı YUUjuıli iit for lanç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne yer' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "What Julia did use to eat for lunch?",
+        "pron": "vat CUUliı did yuus tuu iit for lanç",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Julia') önce gelmelidir."
+      },
+      {
+        "en": "What did Julia use to cook for lunch?",
+        "pron": "vat did CUUliı yuus tuu kuk for lanç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' pişirmek anlamındadır; Türkçe cümledeki 'yerdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Kasaba ve Yaşam (Didn't ... use to?)",
+    "tr": "Owen eskiden bu kasabada yaşamaz mıydı?",
+    "ua": "Хіба́ О́уен рані́ше не жив у цьо́му місте́чку?",
+    "uaPron": "hiBA Ouen raNİşe ne jıv u TSYOmu misTEçku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Owen used to live in this town?",
+        "pron": "Dİdınt OUın yuust tuu liv in dis taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Owen usually live in this town?",
+        "pron": "DAZınt OUın YUUjuıli liv in dis taun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Owen use to live in this town?",
+        "pron": "VOzınt OUın yuus tuu liv in dis taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Owen use to live in this town?",
+        "pron": "Dİdınt OUın yuus tuu liv in dis taun",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Owen use to work in this town?",
+        "pron": "Dİdınt OUın yuus tuu vörk in dis taun",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Evcil Hayvan ve Akşam Rutini (Used to + V1)",
+    "tr": "Claire her akşam eskiden köpeğini gezdirirdi.",
+    "ua": "Клер рані́ше вигу́лювала свого́ соба́ку щове́чора.",
+    "uaPron": "kler raNİşe vıHUlyuvala svoHO soBAku şçoVEçora",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Claire use to walk her dog every evening.",
+        "pron": "kleır yuus tuu vook hör doog EVri İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Claire usually walks her dog every evening.",
+        "pron": "kleır YUUjuıli vooks hör doog EVri İİVning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually walks' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to walk' gerekir."
+      },
+      {
+        "en": "Claire used to walking her dog every evening.",
+        "pron": "kleır yuust tuu VOking hör doog EVri İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('walk') kullanılır."
+      },
+      {
+        "en": "Claire used to walk her dog every evening.",
+        "pron": "kleır yuust tuu vook hör doog EVri İİVning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Claire used to wash her dog every evening.",
+        "pron": "kleır yuust tuu vaş hör doog EVri İİVning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'gezdirirdi' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (walk)' kullanılır.",
+    "expEN": "Use 'used to + base verb (walk)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (walk)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Aile ve Yiyecek (didn't use to)",
+    "tr": "Çocuklarım eskiden tatlı kek yemezdi.",
+    "ua": "Мої́ ді́ти рані́ше не ї́ли соло́дкий торт.",
+    "uaPron": "moYİ Dİtı raNİşe ne Yİlı soLODkıy tort",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My kids didn't used to eat sweet cake.",
+        "pron": "may kidz Dİdınt yuust tuu iit sviit keyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "My kids didn't use to eat sweet cake.",
+        "pron": "may kidz Dİdınt yuus tuu iit sviit keyk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My kids don't usually eat sweet cake.",
+        "pron": "may kidz dount YUUjuıli iit sviit keyk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "My kids weren't use to eat sweet cake.",
+        "pron": "may kidz vörnt yuus tuu iit sviit keyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "My kids didn't use to buy sweet cake.",
+        "pron": "may kidz Dİdınt yuus tuu bay sviit keyk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Mahalle ve Yaşam (Did ... use to?)",
+    "tr": "Anna eskiden bu sokakta yaşar mıydı?",
+    "ua": "Чи А́нна рані́ше жила́ на цій ву́лиці?",
+    "uaPron": "çı ANna raNİşe jıLA na tsiy VUlitsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Anna used to live in this street?",
+        "pron": "did Enı yuust tuu liv in dis striit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Anna use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Anna usually live in this street?",
+        "pron": "daz Enı YUUjuıli liv in dis striit",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki durumu sorar; geçmişteki alışkanlık için 'Did Anna use to' gerekir."
+      },
+      {
+        "en": "Was Anna use to live in this street?",
+        "pron": "vaz Enı yuus tuu liv in dis striit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Anna use to walk in this street?",
+        "pron": "did Enı yuus tuu vook in dis striit",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürümek anlamındadır; Türkçe cümledeki 'yaşar mıydı' ('live') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Anna use to live in this street?",
+        "pron": "did Enı yuus tuu liv in dis striit",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Ulaşım ve İş (Didn't ... use to?)",
+    "tr": "Baban eskiden işe arabayla gitmez miydi?",
+    "ua": "Хіба́ твій та́то рані́ше не ї́здив на робо́ту маши́ною?",
+    "uaPron": "hiBA tviy TAto raNİşe ne YİZdıv na roBOtu maŞInoyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't your dad use to drive to work?",
+        "pron": "Dİdınt yor ded yuus tuu drayv tuu vörk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't your dad used to drive to work?",
+        "pron": "Dİdınt yor ded yuust tuu drayv tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't your dad usually drive to work?",
+        "pron": "DAZınt yor ded YUUjuıli drayv tuu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't your dad use to drive to work?",
+        "pron": "VOzınt yor ded yuus tuu drayv tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't your dad use to walk to work?",
+        "pron": "Dİdınt yor ded yuus tuu vook tuu vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürümek anlamındadır; Türkçe cümledeki 'arabayla gitmez miydi' ('drive') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Giyim (Where did ... use to?)",
+    "tr": "Peter ayakkabılarını eskiden nereden satın alırdı?",
+    "ua": "Де Пі́тер рані́ше купува́в своє́ взуття́?",
+    "uaPron": "de Pİter raNİşe kupuVAV svoYE vzutTYA",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did Peter used to buy his shoes?",
+        "pron": "veır did Pİİtır yuust tuu bay hiz şuuz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where does Peter usually buy his shoes?",
+        "pron": "veır daz Pİİtır YUUjuıli bay hiz şuuz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where did Peter use to buy his shoes?",
+        "pron": "veır did Pİİtır yuus tuu bay hiz şuuz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Peter did use to buy his shoes?",
+        "pron": "veır Pİİtır did yuus tuu bay hiz şuuz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Peter') önce gelmelidir."
+      },
+      {
+        "en": "Where did Peter use to clean his shoes?",
+        "pron": "veır did Pİİtır yuus tuu kliin hiz şuuz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'satın alırdı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Toplu Taşıma ve Okul (Used to + V1)",
+    "tr": "Ella eskiden okula otobüse binerdi.",
+    "ua": "Е́лла рані́ше ї́здила до шко́ли авто́бусом.",
+    "uaPron": "ELla raNİşe YİZdıla do ŞKOlı avTObusom",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Ella use to take the bus to school.",
+        "pron": "ELı yuus tuu teyk dı bas tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Ella usually takes the bus to school.",
+        "pron": "ELı YUUjuıli teyks dı bas tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually takes' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to take' gerekir."
+      },
+      {
+        "en": "Ella used to take the bus to school.",
+        "pron": "ELı yuust tuu teyk dı bas tuu skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ella used to taking the bus to school.",
+        "pron": "ELı yuust tuu TEYking dı bas tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('take') kullanılır."
+      },
+      {
+        "en": "Ella used to take the train to school.",
+        "pron": "ELı yuust tuu teyk dı treyn tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'train' tren anlamındadır; Türkçe cümledeki 'otobüse' ('bus') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (take)' kullanılır.",
+    "expEN": "Use 'used to + base verb (take)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (take)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Aile ve İçecek (didn't use to)",
+    "tr": "Erkek kardeşlerim eskiden soğuk su içmezdi.",
+    "ua": "Мої́ брати́ рані́ше не пи́ли холо́дну во́ду.",
+    "uaPron": "moYİ braTI raNİşe ne PIlı hoLODnu VOdu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My brothers didn't used to drink cold water.",
+        "pron": "may BRAdırz Dİdınt yuust tuu drink kould VOtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "My brothers don't usually drink cold water.",
+        "pron": "may BRAdırz dount YUUjuıli drink kould VOtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "My brothers weren't use to drink cold water.",
+        "pron": "may BRAdırz vörnt yuus tuu drink kould VOtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "My brothers didn't use to buy cold water.",
+        "pron": "may BRAdırz Dİdınt yuus tuu bay kould VOtır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      },
+      {
+        "en": "My brothers didn't use to drink cold water.",
+        "pron": "may BRAdırz Dİdınt yuus tuu drink kould VOtır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Oyun ve Ev (Did ... use to?)",
+    "tr": "Kevin eskiden evde oyun oynar mıydı?",
+    "ua": "Чи Ке́він рані́ше грав в і́гри вдо́ма?",
+    "uaPron": "çı KEvin raNİşe hrav v İhrı VDOma",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Kevin use to play games at home?",
+        "pron": "did KEvın yuus tuu pley geymz et houm",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Kevin used to play games at home?",
+        "pron": "did KEvın yuust tuu pley geymz et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Kevin use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Kevin usually play games at home?",
+        "pron": "daz KEvın YUUjuıli pley geymz et houm",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Kevin use to' gerekir."
+      },
+      {
+        "en": "Was Kevin use to play games at home?",
+        "pron": "vaz KEvın yuus tuu pley geymz et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Kevin use to make games at home?",
+        "pron": "did KEvın yuus tuu meyk geymz et houm",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/üretmek anlamındadır; Türkçe cümledeki 'oynar mıydı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Deniz ve Yaşam (Didn't ... use to?)",
+    "tr": "Amy eskiden denizin yakınında yaşamaz mıydı?",
+    "ua": "Хіба́ Е́мі рані́ше не жила́ бі́ля мо́ря?",
+    "uaPron": "hiBA Emi raNİşe ne jıLA Bİlya MOrya",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Amy used to live near the sea?",
+        "pron": "Dİdınt EYmi yuust tuu liv niır dı sii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Amy use to live near the sea?",
+        "pron": "Dİdınt EYmi yuus tuu liv niır dı sii",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Amy usually live near the sea?",
+        "pron": "DAZınt EYmi YUUjuıli liv niır dı sii",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Amy use to live near the sea?",
+        "pron": "VOzınt EYmi yuus tuu liv niır dı sii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Amy use to swim near the sea?",
+        "pron": "Dİdınt EYmi yuus tuu svim niır dı sii",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'swim' yüzmek anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Okuma (When did ... use to?)",
+    "tr": "Annen eskiden ne zaman kitap okurdu?",
+    "ua": "Коли́ твоя́ ма́ма рані́ше чита́ла книжки́?",
+    "uaPron": "koLI tvoYA MAma raNİşe çıTAla knıjKI",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "When did your mom used to read books?",
+        "pron": "ven did yor maam yuust tuu riid buks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "When does your mom usually read books?",
+        "pron": "ven daz yor maam YUUjuıli riid buks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne zaman kitap okur' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "When your mom did use to read books?",
+        "pron": "ven yor maam did yuus tuu riid buks",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('your mom') önce gelmelidir."
+      },
+      {
+        "en": "When did your mom use to read books?",
+        "pron": "ven did yor maam yuus tuu riid buks",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When did your mom use to buy books?",
+        "pron": "ven did yor maam yuus tuu bay buks",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'okurdu' ('read') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Spor ve Okul (Used to + V1)",
+    "tr": "Rachel okuldan sonra eskiden tenis oynardı.",
+    "ua": "Ре́йчел рані́ше гра́ла в те́ніс пі́сля шко́ли.",
+    "uaPron": "REYçel raNİşe HRAla v TEnis PİSlya ŞKOlı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Rachel use to play tennis after school.",
+        "pron": "REYçıl yuus tuu pley TEnis AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Rachel usually plays tennis after school.",
+        "pron": "REYçıl YUUjuıli pleyz TEnis AFtır skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually plays' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "Rachel used to play tennis after school.",
+        "pron": "REYçıl yuust tuu pley TEnis AFtır skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Rachel used to playing tennis after school.",
+        "pron": "REYçıl yuust tuu PLEYing TEnis AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Rachel used to watch tennis after school.",
+        "pron": "REYçıl yuust tuu vaç TEnis AFtır skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Tercih (didn't use to)",
+    "tr": "David eskiden sıcak çorbayı sevmezdi.",
+    "ua": "Де́від рані́ше не люби́в гаря́чий суп.",
+    "uaPron": "DEvid raNİşe ne lyuBIV haRYAçıy sup",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "David didn't use to like hot soup.",
+        "pron": "DEYvıd Dİdınt yuus tuu layk hat suup",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "David didn't used to like hot soup.",
+        "pron": "DEYvıd Dİdınt yuust tuu layk hat suup",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "David doesn't usually like hot soup.",
+        "pron": "DEYvıd DAZınt YUUjuıli layk hat suup",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually like' şimdiki zaman tercihini anlatır; geçmişteki durum ('eskiden') için 'didn't use to like' gerekir."
+      },
+      {
+        "en": "David wasn't use to like hot soup.",
+        "pron": "DEYvıd VOzınt yuus tuu layk hat suup",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "David didn't use to cook hot soup.",
+        "pron": "DEYvıd Dİdınt yuus tuu kuk hat suup",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' pişirmek anlamındadır; Türkçe cümledeki 'sevmezdi' ('like') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Bisiklet ve Ulaşım (Did ... use to?)",
+    "tr": "Emily eskiden mavi bir bisiklete biner miydi?",
+    "ua": "Чи Е́мілі рані́ше ката́лася на си́ньому велосипе́ді?",
+    "uaPron": "çı Emili raNİşe kaTAlasya na Sİnyomu velosıPEdi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Emily used to ride a blue bike?",
+        "pron": "did Emıli yuust tuu rayd ı bluu bayk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Emily use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Emily usually ride a blue bike?",
+        "pron": "daz Emıli YUUjuıli rayd ı bluu bayk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Emily use to' gerekir."
+      },
+      {
+        "en": "Was Emily use to ride a blue bike?",
+        "pron": "vaz Emıli yuus tuu rayd ı bluu bayk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Emily use to wash a blue bike?",
+        "pron": "did Emıli yuus tuu vaş ı bluu bayk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'bisiklete biner miydi' ('ride') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Emily use to ride a blue bike?",
+        "pron": "did Emıli yuus tuu rayd ı bluu bayk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Mahalle ve Yaşam (Didn't ... use to?)",
+    "tr": "Sarah eskiden buranın yakınında yaşamaz mıydı?",
+    "ua": "Хіба́ Са́ра рані́ше не жила́ тут по́ряд?",
+    "uaPron": "hiBA SAra raNİşe ne jıLA tut POryad",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Sarah used to live near here?",
+        "pron": "Dİdınt SErı yuust tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Sarah use to live near here?",
+        "pron": "Dİdınt SErı yuus tuu liv niır hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Sarah usually live near here?",
+        "pron": "DAZınt SErı YUUjuıli liv niır hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Sarah use to live near here?",
+        "pron": "VOzınt SErı yuus tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Sarah use to work near here?",
+        "pron": "Dİdınt SErı yuus tuu vörk niır hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Ulaşım ve İş (How did ... use to?)",
+    "tr": "Daniel eskiden işe nasıl giderdi?",
+    "ua": "Як Даніе́ль рані́ше ї́здив на робо́ту?",
+    "uaPron": "yak daniYEL raNİşe YİZdıv na roBOtu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "How did Daniel used to go to work?",
+        "pron": "hau did DENyıl yuust tuu gou tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "How does Daniel usually go to work?",
+        "pron": "hau daz DENyıl YUUjuıli gou tuu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi işe nasıl gider' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "How Daniel did use to go to work?",
+        "pron": "hau DENyıl did yuus tuu gou tuu vörk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Daniel') önce gelmelidir."
+      },
+      {
+        "en": "How did Daniel use to go to work?",
+        "pron": "hau did DENyıl yuus tuu gou tuu vörk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How did Daniel use to walk to work?",
+        "pron": "hau did DENyıl yuus tuu vook tuu vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürümek anlamındadır; Türkçe cümledeki genel 'giderdi' ('go') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yöntem soruları 'How + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form manner questions with 'used to' using 'How + did + subject + use to + base verb'.",
+    "expUA": "Питання про спосіб дії з 'used to' утворюються за формулою 'How + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Doğa ve Yüzme (Used to + V1)",
+    "tr": "Elena eskiden gölde yüzerdi.",
+    "ua": "Еле́на рані́ше пла́вала в о́зері.",
+    "uaPron": "eLEna raNİşe PLAvala v Ozeri",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Elena use to swim in the lake.",
+        "pron": "eLEnı yuus tuu svim in dı leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Elena used to swim in the lake.",
+        "pron": "eLEnı yuust tuu svim in dı leyk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Elena usually swims in the lake.",
+        "pron": "eLEnı YUUjuıli svimz in dı leyk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually swims' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to swim' gerekir."
+      },
+      {
+        "en": "Elena used to swimming in the lake.",
+        "pron": "eLEnı yuust tuu SVİming in dı leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('swim') kullanılır."
+      },
+      {
+        "en": "Elena used to fish in the lake.",
+        "pron": "eLEnı yuust tuu fiş in dı leyk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'fish' balık tutmak anlamındadır; Türkçe cümledeki 'yüzerdi' ('swim') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (swim)' kullanılır.",
+    "expEN": "Use 'used to + base verb (swim)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (swim)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Sabah Rutini (didn't use to)",
+    "tr": "Ryan eskiden siyah kahve içmezdi.",
+    "ua": "Ра́ян рані́ше не пив чо́рну ка́ву.",
+    "uaPron": "RAyan raNİşe ne pıv ÇORnu KAvu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Ryan didn't used to drink black coffee.",
+        "pron": "RAYın Dİdınt yuust tuu drink blek KOfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Ryan doesn't usually drink black coffee.",
+        "pron": "RAYın DAZınt YUUjuıli drink blek KOfi",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Ryan wasn't use to drink black coffee.",
+        "pron": "RAYın VOzınt yuus tuu drink blek KOfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Ryan didn't use to drink black coffee.",
+        "pron": "RAYın Dİdınt yuus tuu drink blek KOfi",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ryan didn't use to make black coffee.",
+        "pron": "RAYın Dİdınt yuus tuu meyk blek KOfi",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/hazırlamak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Arkadaşlık ve Ders (Did ... use to?)",
+    "tr": "Arkadaşların eskiden evde ders çalışır mıydı?",
+    "ua": "Чи твої́ дру́зі рані́ше вчи́лися вдо́ма?",
+    "uaPron": "çı tvoYİ DRUzi raNİşe VÇIlısya VDOma",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did your friends use to study at home?",
+        "pron": "did yor frendz yuus tuu STAdi et houm",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did your friends used to study at home?",
+        "pron": "did yor frendz yuust tuu STAdi et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did your friends use to' yazılmalıdır."
+      },
+      {
+        "en": "Do your friends usually study at home?",
+        "pron": "duu yor frendz YUUjuıli STAdi et houm",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did your friends use to' gerekir."
+      },
+      {
+        "en": "Were your friends use to study at home?",
+        "pron": "vör yor frendz yuus tuu STAdi et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did your friends use to stay at home?",
+        "pron": "did yor frendz yuus tuu stey et houm",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'stay' kalmak anlamındadır; Türkçe cümledeki 'ders çalışır mıydı' ('study') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Okul ve Yaşam (Didn't ... use to?)",
+    "tr": "Kevin eskiden okulun yakınında yaşamaz mıydı?",
+    "ua": "Хіба́ Ке́він рані́ше не жив бі́ля шко́ли?",
+    "uaPron": "hiBA KEvin raNİşe ne jıv Bİlya ŞKOlı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't Kevin used to live near school?",
+        "pron": "Dİdınt KEvın yuust tuu liv niır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Kevin usually live near school?",
+        "pron": "DAZınt KEvın YUUjuıli liv niır skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Kevin use to live near school?",
+        "pron": "VOzınt KEvın yuus tuu liv niır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Kevin use to walk near school?",
+        "pron": "Dİdınt KEvın yuus tuu vook niır skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürümek anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't Kevin use to live near school?",
+        "pron": "Dİdınt KEvın yuus tuu liv niır skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Yemek ve Günlük Yaşam (Where did ... use to?)",
+    "tr": "Ava eskiden öğle yemeğini nerede yerdi?",
+    "ua": "Де А́ва рані́ше обі́дала?",
+    "uaPron": "de Ava raNİşe oBİdala",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did Ava used to eat lunch?",
+        "pron": "veır did EYva yuust tuu iit lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where does Ava usually eat lunch?",
+        "pron": "veır daz EYva YUUjuıli iit lanç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nerede yer' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where did Ava use to eat lunch?",
+        "pron": "veır did EYva yuus tuu iit lanç",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Ava did use to eat lunch?",
+        "pron": "veır EYva did yuus tuu iit lanç",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Ava') önce gelmelidir."
+      },
+      {
+        "en": "Where did Ava use to buy lunch?",
+        "pron": "veır did EYva yuus tuu bay lanç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'yerdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Spor ve Arkadaşlık (Used to + V1)",
+    "tr": "Mason eskiden arkadaşlarıyla futbol oynardı.",
+    "ua": "Ме́йсон рані́ше грав у футбо́л зі свої́ми дру́зями.",
+    "uaPron": "MEYson raNİşe hrav u futBOL zi svoYİmı DRUzyamı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Mason used to play football with his friends.",
+        "pron": "MEYsın yuust tuu pley FUTbool vit hiz frendz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Mason use to play football with his friends.",
+        "pron": "MEYsın yuus tuu pley FUTbool vit hiz frendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Mason usually plays football with his friends.",
+        "pron": "MEYsın YUUjuıli pleyz FUTbool vit hiz frendz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually plays' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "Mason used to playing football with his friends.",
+        "pron": "MEYsın yuust tuu PLEYing FUTbool vit hiz frendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Mason used to watch football with his friends.",
+        "pron": "MEYsın yuust tuu vaç FUTbool vit hiz frendz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Günlük Yaşam (didn't use to)",
+    "tr": "Biz eskiden tatlı çay içmezdik.",
+    "ua": "Ми рані́ше не пи́ли соло́дкий чай.",
+    "uaPron": "mı raNİşe ne PIlı soLODkıy çay",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "We didn't used to drink sweet tea.",
+        "pron": "vii Dİdınt yuust tuu drink sviit tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "We don't usually drink sweet tea.",
+        "pron": "vii dount YUUjuıli drink sviit tii",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "We weren't use to drink sweet tea.",
+        "pron": "vii vörnt yuus tuu drink sviit tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "We didn't use to drink sweet tea.",
+        "pron": "vii Dİdınt yuus tuu drink sviit tii",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We didn't use to make sweet tea.",
+        "pron": "vii Dİdınt yuus tuu meyk sviit tii",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/hazırlamak anlamındadır; Türkçe cümledeki 'içmezdik' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Park ve Yürüyüş (Did ... use to?)",
+    "tr": "Lily eskiden parka yürür müydü?",
+    "ua": "Чи Лі́лі рані́ше ходи́ла пі́шки до па́рку?",
+    "uaPron": "çı Lİli raNİşe hoDIla PİŞkı do PARku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Did Lily used to walk to the park?",
+        "pron": "did Lİli yuust tuu vook tuu dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Lily use to' yazılmalıdır."
+      },
+      {
+        "en": "Did Lily use to walk to the park?",
+        "pron": "did Lİli yuus tuu vook tuu dı paark",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Lily usually walk to the park?",
+        "pron": "daz Lİli YUUjuıli vook tuu dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Lily use to' gerekir."
+      },
+      {
+        "en": "Was Lily use to walk to the park?",
+        "pron": "vaz Lİli yuus tuu vook tuu dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Lily use to run to the park?",
+        "pron": "did Lİli yuus tuu ran tuu dı paark",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'run' koşmak anlamındadır; Türkçe cümledeki 'yürür müydü' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Mahalle ve Yaşam (Didn't ... use to?)",
+    "tr": "Onlar eskiden buranın yakınında yaşamaz mıydı?",
+    "ua": "Хіба́ вони́ рані́ше не жи́ли тут по́ряд?",
+    "uaPron": "hiBA voNI raNİşe ne JIlı tut POryad",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't they used to live near here?",
+        "pron": "Dİdınt dey yuust tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Don't they usually live near here?",
+        "pron": "dount dey YUUjuıli liv niır hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Don't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Weren't they use to live near here?",
+        "pron": "vörnt dey yuus tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Weren't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't they use to work near here?",
+        "pron": "Dİdınt dey yuus tuu vörk niır hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't they use to live near here?",
+        "pron": "Dİdınt dey yuus tuu liv niır hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve İş (Where did ... use to?)",
+    "tr": "Baban eskiden nerede çalışırdı?",
+    "ua": "Де твій та́то рані́ше працюва́в?",
+    "uaPron": "de tviy TAto raNİşe pratsyuVAV",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did your dad used to work?",
+        "pron": "veır did yor ded yuust tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where does your dad usually work?",
+        "pron": "veır daz yor ded YUUjuıli vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nerede çalışır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where did your dad use to work?",
+        "pron": "veır did yor ded yuus tuu vörk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where your dad did use to work?",
+        "pron": "veır yor ded did yuus tuu vörk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('your dad') önce gelmelidir."
+      },
+      {
+        "en": "Where did your dad use to live?",
+        "pron": "veır did yor ded yuus tuu liv",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'live' yaşamak anlamındadır; Türkçe cümledeki 'çalışırdı' ('work') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Kitap ve Okul (Used to + V1)",
+    "tr": "Leo her akşam eskiden yeni kitaplar okurdu.",
+    "ua": "Ле́о рані́ше чита́в нові́ книжки́ щове́чора.",
+    "uaPron": "LEo raNİşe çıTAV noVİ knıjKI şçoVEçora",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Leo use to read new books every evening.",
+        "pron": "Lİİou yuus tuu riid nyuu buks EVri İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Leo usually reads new books every evening.",
+        "pron": "Lİİou YUUjuıli riidz nyuu buks EVri İİVning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually reads' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to read' gerekir."
+      },
+      {
+        "en": "Leo used to reading new books every evening.",
+        "pron": "Lİİou yuust tuu Rİİding nyuu buks EVri İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('read') kullanılır."
+      },
+      {
+        "en": "Leo used to read new books every evening.",
+        "pron": "Lİİou yuust tuu riid nyuu buks EVri İİVning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Leo used to buy new books every evening.",
+        "pron": "Lİİou yuust tuu bay nyuu buks EVri İİVning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'okurdu' ('read') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (read)' kullanılır.",
+    "expEN": "Use 'used to + base verb (read)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (read)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Aile ve Yemek (didn't use to)",
+    "tr": "Nora eskiden taze meyve yemezdi.",
+    "ua": "Но́ра рані́ше не ї́ла сві́жі фру́кти.",
+    "uaPron": "NOra raNİşe ne Yİla SVİji FRUKtı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Nora didn't use to eat fresh fruit.",
+        "pron": "NOOrı Dİdınt yuus tuu iit freş fruut",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Nora didn't used to eat fresh fruit.",
+        "pron": "NOOrı Dİdınt yuust tuu iit freş fruut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Nora doesn't usually eat fresh fruit.",
+        "pron": "NOOrı DAZınt YUUjuıli iit freş fruut",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "Nora wasn't use to eat fresh fruit.",
+        "pron": "NOOrı VOzınt yuus tuu iit freş fruut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Nora didn't use to wash fresh fruit.",
+        "pron": "NOOrı Dİdınt yuus tuu vaş freş fruut",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Müzik ve Ev (Did ... use to?)",
+    "tr": "Adam eskiden evde müzik dinler miydi?",
+    "ua": "Чи А́дам рані́ше слу́хав му́зику вдо́ма?",
+    "uaPron": "çı Adam raNİşe SLUhav MUzıku VDOma",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Adam used to listen to music at home?",
+        "pron": "did Edım yuust tuu Lİsın tuu MYUUzik et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Adam use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Adam usually listen to music at home?",
+        "pron": "daz Edım YUUjuıli Lİsın tuu MYUUzik et houm",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Adam use to' gerekir."
+      },
+      {
+        "en": "Was Adam use to listen to music at home?",
+        "pron": "vaz Edım yuus tuu Lİsın tuu MYUUzik et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Adam use to play music at home?",
+        "pron": "did Edım yuus tuu pley MYUUzik et houm",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'play' çalmak anlamındadır; Türkçe cümledeki 'dinler miydi' ('listen to') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Adam use to listen to music at home?",
+        "pron": "did Edım yuus tuu Lİsın tuu MYUUzik et houm",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Kafe ve Günlük Yaşam (Didn't ... use to?)",
+    "tr": "Maya eskiden bu kafede çalışmaz mıydı?",
+    "ua": "Хіба́ Ма́я рані́ше не працюва́ла в цьо́му кафе́?",
+    "uaPron": "hiBA MAya raNİşe ne pratsyuVAla v TSYOmu kaFE",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Maya used to work at this cafe?",
+        "pron": "Dİdınt MAYı yuust tuu vörk et dis keFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Maya use to work at this cafe?",
+        "pron": "Dİdınt MAYı yuus tuu vörk et dis keFEY",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Maya usually work at this cafe?",
+        "pron": "DAZınt MAYı YUUjuıli vörk et dis keFEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Maya use to work at this cafe?",
+        "pron": "VOzınt MAYı yuus tuu vörk et dis keFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Maya use to eat at this cafe?",
+        "pron": "Dİdınt MAYı yuus tuu iit et dis keFEY",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yemek yemek anlamındadır; Türkçe cümledeki 'çalışmaz mıydı' ('work') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Giyim ve Alışveriş (Where did ... use to?)",
+    "tr": "Tom yeni gömleklerini eskiden nereden satın alırdı?",
+    "ua": "Де Том рані́ше купува́в свої́ нові́ соро́чки?",
+    "uaPron": "de tom raNİşe kupuVAV svoYİ noVİ soROÇkı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did Tom used to buy his new shirts?",
+        "pron": "veır did taam yuust tuu bay hiz nyuu şörts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where does Tom usually buy his new shirts?",
+        "pron": "veır daz taam YUUjuıli bay hiz nyuu şörts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where did Tom use to buy his new shirts?",
+        "pron": "veır did taam yuus tuu bay hiz nyuu şörts",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Tom did use to buy his new shirts?",
+        "pron": "veır taam did yuus tuu bay hiz nyuu şörts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Tom') önce gelmelidir."
+      },
+      {
+        "en": "Where did Tom use to wash his new shirts?",
+        "pron": "veır did taam yuus tuu vaş hiz nyuu şörts",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'satın alırdı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve Mutfak (Used to + V1)",
+    "tr": "Halam eskiden sıcak ekmek yapardı.",
+    "ua": "Моя́ ті́тка рані́ше пекла́ те́плий хліб.",
+    "uaPron": "moYA TİTka raNİşe pekLA TEplıy hlib",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My aunt use to make warm bread.",
+        "pron": "may ent yuus tuu meyk voorm bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "My aunt usually makes warm bread.",
+        "pron": "may ent YUUjuıli meyks voorm bred",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually makes' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to make' gerekir."
+      },
+      {
+        "en": "My aunt used to making warm bread.",
+        "pron": "may ent yuust tuu MEYking voorm bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('make') kullanılır."
+      },
+      {
+        "en": "My aunt used to buy warm bread.",
+        "pron": "may ent yuust tuu bay voorm bred",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'yapardı' ('make') anlamını karşılamaz."
+      },
+      {
+        "en": "My aunt used to make warm bread.",
+        "pron": "may ent yuust tuu meyk voorm bred",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (make)' kullanılır.",
+    "expEN": "Use 'used to + base verb (make)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (make)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Toplu Taşıma (didn't use to)",
+    "tr": "Onlar eskiden trene binmezdi.",
+    "ua": "Вони́ рані́ше не ї́здили по́їздом.",
+    "uaPron": "voNI raNİşe ne YİZdıli POyizdom",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "They didn't used to take the train.",
+        "pron": "dey Dİdınt yuust tuu teyk dı treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "They don't usually take the train.",
+        "pron": "dey dount YUUjuıli teyk dı treyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually take' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to take' gerekir."
+      },
+      {
+        "en": "They didn't use to take the train.",
+        "pron": "dey Dİdınt yuus tuu teyk dı treyn",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "They weren't use to take the train.",
+        "pron": "dey vörnt yuus tuu teyk dı treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "They didn't use to miss the train.",
+        "pron": "dey Dİdınt yuus tuu mis dı treyn",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binmezdi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Müzik ve Aile (Did ... use to?)",
+    "tr": "Kız kardeşin eskiden müzik çalar mıydı?",
+    "ua": "Чи твоя́ сестра́ рані́ше гра́ла му́зику?",
+    "uaPron": "çı tvoYA sesTRA raNİşe HRAla MUzıku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Did your sister used to play music?",
+        "pron": "did yor SİStır yuust tuu pley MYUUzik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did your sister use to' yazılmalıdır."
+      },
+      {
+        "en": "Did your sister use to play music?",
+        "pron": "did yor SİStır yuus tuu pley MYUUzik",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does your sister usually play music?",
+        "pron": "daz yor SİStır YUUjuıli pley MYUUzik",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did your sister use to' gerekir."
+      },
+      {
+        "en": "Was your sister use to play music?",
+        "pron": "vaz yor SİStır yuus tuu pley MYUUzik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did your sister use to like music?",
+        "pron": "did yor SİStır yuus tuu layk MYUUzik",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'like' sevmek anlamındadır; Türkçe cümledeki 'çalar mıydı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Spor ve Günlük Yaşam (Didn't ... use to?)",
+    "tr": "Luke her gün eskiden yüzmez miydi?",
+    "ua": "Хіба́ Люк рані́ше не пла́вав щодня́?",
+    "uaPron": "hiBA lyuk raNİşe ne PLAvav şçoDNYA",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Luke used to swim every day?",
+        "pron": "Dİdınt luuk yuust tuu svim EVri dey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Luke usually swim every day?",
+        "pron": "DAZınt luuk YUUjuıli svim EVri dey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Luke use to swim every day?",
+        "pron": "VOzınt luuk yuus tuu svim EVri dey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Luke use to swim every day?",
+        "pron": "Dİdınt luuk yuus tuu svim EVri dey",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Luke use to run every day?",
+        "pron": "Dİdınt luuk yuus tuu ran EVri dey",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'run' koşmak anlamındadır; Türkçe cümledeki 'yüzmez miydi' ('swim') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Arkadaşlık ve Ziyaret (When did ... use to?)",
+    "tr": "Anna seni eskiden ne zaman ziyaret ederdi?",
+    "ua": "Коли́ А́нна рані́ше відві́дувала те́бе?",
+    "uaPron": "koLI ANna raNİşe vidVİduvala TEbe",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "When did Anna use to visit you?",
+        "pron": "ven did Enı yuus tuu Vİzit yuu",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When did Anna used to visit you?",
+        "pron": "ven did Enı yuust tuu Vİzit yuu",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "When does Anna usually visit you?",
+        "pron": "ven daz Enı YUUjuıli Vİzit yuu",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne zaman ziyaret eder' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "When Anna did use to visit you?",
+        "pron": "ven Enı did yuus tuu Vİzit yuu",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Anna') önce gelmelidir."
+      },
+      {
+        "en": "When did Anna use to call you?",
+        "pron": "ven did Enı yuus tuu kool yuu",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' aramak anlamındadır; Türkçe cümledeki 'ziyaret ederdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Duygular ve Gece (Why did ... use to?)",
+    "tr": "Olivia geceleri eskiden neden ağlardı?",
+    "ua": "Чому́ Олі́вія рані́ше пла́кала вночі́?",
+    "uaPron": "çoMU oLİviya raNİşe PLAka-la vnoÇİ",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why did Olivia used to cry at night?",
+        "pron": "vay did ıLİviı yuust tuu kray et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Why does Olivia usually cry at night?",
+        "pron": "vay daz ıLİviı YUUjuıli kray et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi geceleri neden ağlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Why did Olivia use to cry at night?",
+        "pron": "vay did ıLİviı yuus tuu kray et nayt",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why Olivia did use to cry at night?",
+        "pron": "vay ıLİviı did yuus tuu kray et nayt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Olivia') önce gelmelidir."
+      },
+      {
+        "en": "Why did Olivia use to sing at night?",
+        "pron": "vay did ıLİviı yuus tuu sing et nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sing' şarkı söylemek anlamındadır; Türkçe cümledeki 'ağlardı' ('cry') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sebep soruları 'Why + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form reason questions with 'used to' using 'Why + did + subject + use to + base verb'.",
+    "expUA": "Питання про причину з 'used to' утворюються за формулою 'Why + did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Tercihler ve Renkler (Which ... did ... use to?)",
+    "tr": "Ethan eskiden en çok hangi rengi severdi?",
+    "ua": "Яки́й ко́лір І́тан рані́ше люби́в найбі́льше?",
+    "uaPron": "yaKIY KOlir İtan raNİşe lyuBIV nayBİLşe",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Which color did Ethan used to like best?",
+        "pron": "viç KAlır did İİθın yuust tuu layk best",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Which color does Ethan usually like best?",
+        "pron": "viç KAlır daz İİθın YUUjuıli layk best",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi en çok hangi rengi sever' anlamına gelir; cümle ise geçmişteki tercihi ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Which color Ethan did use to like best?",
+        "pron": "viç KAlır İİθın did yuus tuu layk best",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Ethan') önce gelmelidir."
+      },
+      {
+        "en": "Which color did Ethan use to wear best?",
+        "pron": "viç KAlır did İİθın yuus tuu veır best",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wear' giymek anlamındadır; Türkçe cümledeki 'severdi' ('like') anlamını karşılamaz."
+      },
+      {
+        "en": "Which color did Ethan use to like best?",
+        "pron": "viç KAlır did İİθın yuus tuu layk best",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile seçim soruları 'Which + isim + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form choice questions with 'used to' using 'Which + noun + did + subject + use to + base verb'.",
+    "expUA": "Питання вибору з 'used to' утворюються за формулою 'Which + іменник + did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Arkadaşlık ve Ulaşım (How did ... use to?)",
+    "tr": "Arkadaşların eskiden oraya nasıl seyahat ederdi?",
+    "ua": "Як твої́ дру́зі рані́ше подорожува́ли туди́?",
+    "uaPron": "yak tvoYİ DRUzi raNİşe podorojuVAlı tuDI",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How did your friends used to travel there?",
+        "pron": "hau did yor frendz yuust tuu TREvıl deır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "How did your friends use to travel there?",
+        "pron": "hau did yor frendz yuus tuu TREvıl deır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How do your friends usually travel there?",
+        "pron": "hau duu yor frendz YUUjuıli TREvıl deır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi oraya nasıl seyahat eder' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "How your friends did use to travel there?",
+        "pron": "hau yor frendz did yuus tuu TREvıl deır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('your friends') önce gelmelidir."
+      },
+      {
+        "en": "How did your friends use to walk there?",
+        "pron": "hau did yor frendz yuus tuu vook deır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürümek anlamındadır; Türkçe cümledeki 'seyahat ederdi' ('travel') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yöntem soruları 'How + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form manner questions with 'used to' using 'How + did + subject + use to + base verb'.",
+    "expUA": "Питання про спосіб дії з 'used to' утворюються за формулою 'How + did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve İletişim (Used to + V1)",
+    "tr": "Clara büyükanneye eskiden uzun mektuplar yazardı.",
+    "ua": "Кла́ра рані́ше писа́ла до́вгі листи́ бабу́сі.",
+    "uaPron": "KLAra raNİşe pıSAla DOVhi lısTI baBUsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Clara use to write long letters to grandma.",
+        "pron": "KLAra yuus tuu rayt long LEtırz tuu GRENDma",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Clara usually writes long letters to grandma.",
+        "pron": "KLAra YUUjuıli rayts long LEtırz tuu GRENDma",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually writes' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to write' gerekir."
+      },
+      {
+        "en": "Clara used to writing long letters to grandma.",
+        "pron": "KLAra yuust tuu RAYting long LEtırz tuu GRENDma",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('write') kullanılır."
+      },
+      {
+        "en": "Clara used to write long letters to grandma.",
+        "pron": "KLAra yuust tuu rayt long LEtırz tuu GRENDma",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Clara used to read long letters to grandma.",
+        "pron": "KLAra yuust tuu riid long LEtırz tuu GRENDma",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'read' okumak anlamındadır; Türkçe cümledeki 'yazardı' ('write') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (write)' kullanılır.",
+    "expEN": "Use 'used to + base verb (write)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (write)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Beslenme (didn't use to)",
+    "tr": "Henry eskiden soğuk süt içmezdi.",
+    "ua": "Ге́нрі рані́ше не пив холо́дне молоко́.",
+    "uaPron": "HENri raNİşe ne pıv hoLODne moloKO",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Henry didn't use to drink cold milk.",
+        "pron": "HENri Dİdınt yuus tuu drink kould milk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Henry didn't used to drink cold milk.",
+        "pron": "HENri Dİdınt yuust tuu drink kould milk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Henry doesn't usually drink cold milk.",
+        "pron": "HENri DAZınt YUUjuıli drink kould milk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Henry wasn't use to drink cold milk.",
+        "pron": "HENri VOzınt yuus tuu drink kould milk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Henry didn't use to buy cold milk.",
+        "pron": "HENri Dİdınt yuus tuu bay kould milk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Okul ve Oyun (Used to + V1)",
+    "tr": "Hannah okuldan sonra eskiden oyunlar oynardı.",
+    "ua": "Ха́нна рані́ше гра́ла в і́гри пі́сля шко́ли.",
+    "uaPron": "HANna raNİşe HRAla v İhrı PİSlya ŞKOlı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Hannah use to play games after school.",
+        "pron": "HEnı yuus tuu pley geymz AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Hannah used to play games after school.",
+        "pron": "HEnı yuust tuu pley geymz AFtır skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hannah usually plays games after school.",
+        "pron": "HEnı YUUjuıli pleyz geymz AFtır skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually plays' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "Hannah used to playing games after school.",
+        "pron": "HEnı yuust tuu PLEYing geymz AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Hannah used to watch games after school.",
+        "pron": "HEnı yuust tuu vaç geymz AFtır skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Günlük Yaşam (didn't use to)",
+    "tr": "David eskiden soğuk meyve suyu içmezdi.",
+    "ua": "Де́від рані́ше не пив холо́дний сік.",
+    "uaPron": "DEvid raNİşe ne pıv hoLODnıy sik",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "David didn't used to drink cold juice.",
+        "pron": "DEYvıd Dİdınt yuust tuu drink kould cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "David doesn't usually drink cold juice.",
+        "pron": "DEYvıd DAZınt YUUjuıli drink kould cuus",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "David wasn't use to drink cold juice.",
+        "pron": "DEYvıd VOzınt yuus tuu drink kould cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "David didn't use to buy cold juice.",
+        "pron": "DEYvıd Dİdınt yuus tuu bay kould cuus",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      },
+      {
+        "en": "David didn't use to drink cold juice.",
+        "pron": "DEYvıd Dİdınt yuus tuu drink kould cuus",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Okuma ve Gece Rutini (Did ... use to?)",
+    "tr": "Chloe geceleri eskiden kitaplar okur muydu?",
+    "ua": "Чи Хло́я рані́ше чита́ла книжки́ вночі́?",
+    "uaPron": "çı HLOya raNİşe çıTAla knıjKI vnoÇİ",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Chloe use to read books at night?",
+        "pron": "did KLOUi yuus tuu riid buks et nayt",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Chloe used to read books at night?",
+        "pron": "did KLOUi yuust tuu riid buks et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Chloe use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Chloe usually read books at night?",
+        "pron": "daz KLOUi YUUjuıli riid buks et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Chloe use to' gerekir."
+      },
+      {
+        "en": "Was Chloe use to read books at night?",
+        "pron": "vaz KLOUi yuus tuu riid buks et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Chloe use to write books at night?",
+        "pron": "did KLOUi yuus tuu rayt buks et nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'write' yazmak anlamındadır; Türkçe cümledeki 'okur muydu' ('read') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Alışveriş (Where did ... use to?)",
+    "tr": "Kız kardeşin eskiden ayakkabıları nereden satın alırdı?",
+    "ua": "Де твоя́ сестра́ рані́ше купува́ла взуття́?",
+    "uaPron": "de tvoYA sesTRA raNİşe kupuVAla vzutTYA",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did your sister used to buy shoes?",
+        "pron": "veır did yor SİStır yuust tuu bay şuuz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where does your sister usually buy shoes?",
+        "pron": "veır daz yor SİStır YUUjuıli bay şuuz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where did your sister use to buy shoes?",
+        "pron": "veır did yor SİStır yuus tuu bay şuuz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where your sister did use to buy shoes?",
+        "pron": "veır yor SİStır did yuus tuu bay şuuz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('your sister') önce gelmelidir."
+      },
+      {
+        "en": "Where did your sister use to clean shoes?",
+        "pron": "veır did yor SİStır yuus tuu kliin şuuz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'satın alırdı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - İçecek ve Akşam Rutini (Used to + V1)",
+    "tr": "Emma akşam yemeğinden sonra eskiden ılık çay içerdi.",
+    "ua": "Е́мма рані́ше пила́ те́плий чай пі́сля вече́рі.",
+    "uaPron": "EMma raNİşe pıLA TEplıy çay PİSlya veÇEri",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Emma use to drink warm tea after dinner.",
+        "pron": "EMı yuus tuu drink voorm tii AFtır Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Emma usually drinks warm tea after dinner.",
+        "pron": "EMı YUUjuıli drinks voorm tii AFtır Dİnır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually drinks' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to drink' gerekir."
+      },
+      {
+        "en": "Emma used to drinking warm tea after dinner.",
+        "pron": "EMı yuust tuu DRİNking voorm tii AFtır Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('drink') kullanılır."
+      },
+      {
+        "en": "Emma used to make warm tea after dinner.",
+        "pron": "EMı yuust tuu meyk voorm tii AFtır Dİnır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/demlemek anlamındadır; Türkçe cümledeki 'içerdi' ('drink') anlamını karşılamaz."
+      },
+      {
+        "en": "Emma used to drink warm tea after dinner.",
+        "pron": "EMı yuust tuu drink voorm tii AFtır Dİnır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (drink)' kullanılır.",
+    "expEN": "Use 'used to + base verb (drink)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (drink)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Aile ve İçecek (didn't use to)",
+    "tr": "Erkek kardeşlerim eskiden soğuk sütü sevmezdi.",
+    "ua": "Мої́ брати́ рані́ше не люби́ли холо́дне молоко́.",
+    "uaPron": "moYİ braTI raNİşe ne lyuBIlı hoLODne moloKO",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My brothers didn't used to like cold milk.",
+        "pron": "may BRAdırz Dİdınt yuust tuu layk kould milk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "My brothers don't usually like cold milk.",
+        "pron": "may BRAdırz dount YUUjuıli layk kould milk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually like' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to like' gerekir."
+      },
+      {
+        "en": "My brothers didn't use to like cold milk.",
+        "pron": "may BRAdırz Dİdınt yuus tuu layk kould milk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brothers weren't use to like cold milk.",
+        "pron": "may BRAdırz vörnt yuus tuu layk kould milk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "My brothers didn't use to buy cold milk.",
+        "pron": "may BRAdırz Dİdınt yuus tuu bay kould milk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'sevmezdi' ('like') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Spor ve Okul (Did ... use to?)",
+    "tr": "Oliver eskiden okulda tenis oynar mıydı?",
+    "ua": "Чи О́лівер рані́ше грав у те́ніс у шко́лі?",
+    "uaPron": "çı Oliver raNİşe hrav u TEnis u ŞKOli",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Did Oliver used to play tennis at school?",
+        "pron": "did Alıvır yuust tuu pley TEnis et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Oliver use to' yazılmalıdır."
+      },
+      {
+        "en": "Did Oliver use to play tennis at school?",
+        "pron": "did Alıvır yuus tuu pley TEnis et skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Oliver usually play tennis at school?",
+        "pron": "daz Alıvır YUUjuıli pley TEnis et skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Oliver use to' gerekir."
+      },
+      {
+        "en": "Was Oliver use to play tennis at school?",
+        "pron": "vaz Alıvır yuus tuu pley TEnis et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Oliver use to watch tennis at school?",
+        "pron": "did Alıvır yuus tuu vaç TEnis et skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynar mıydı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Aile ve Mahalle (Didn't ... use to?)",
+    "tr": "Anne baban eskiden buranın yakınında yaşamaz mıydı?",
+    "ua": "Хіба́ твої́ батьки́ рані́ше не жи́ли тут по́ряд?",
+    "uaPron": "hiBA tvoYİ batKI raNİşe ne JIlı tut POryad",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't your parents use to live near here?",
+        "pron": "Dİdınt yor PERınts yuus tuu liv niır hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't your parents used to live near here?",
+        "pron": "Dİdınt yor PERınts yuust tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Don't your parents usually live near here?",
+        "pron": "dount yor PERınts YUUjuıli liv niır hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Don't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Weren't your parents use to live near here?",
+        "pron": "vörnt yor PERınts yuus tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Weren't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't your parents use to work near here?",
+        "pron": "Dİdınt yor PERınts yuus tuu vörk niır hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Ziyaret (When did ... use to?)",
+    "tr": "Rachel büyükannesini eskiden ne zaman ziyaret ederdi?",
+    "ua": "Коли́ Ре́йчел рані́ше відві́дувала свою́ бабу́сю?",
+    "uaPron": "koLI REYçel raNİşe vidVİduvala svoYU baBUsyu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "When did Rachel used to visit her grandma?",
+        "pron": "ven did REYçıl yuust tuu Vİzit hör GRENDma",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "When does Rachel usually visit her grandma?",
+        "pron": "ven daz REYçıl YUUjuıli Vİzit hör GRENDma",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne zaman ziyaret eder' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "When Rachel did use to visit her grandma?",
+        "pron": "ven REYçıl did yuus tuu Vİzit hör GRENDma",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Rachel') önce gelmelidir."
+      },
+      {
+        "en": "When did Rachel use to visit her grandma?",
+        "pron": "ven did REYçıl yuus tuu Vİzit hör GRENDma",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When did Rachel use to call her grandma?",
+        "pron": "ven did REYçıl yuus tuu kool hör GRENDma",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' aramak anlamındadır; Türkçe cümledeki 'ziyaret ederdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve Mutfak (Used to + V1)",
+    "tr": "Babam pazar günleri eskiden çorba yapardı.",
+    "ua": "Мій та́то рані́ше вари́в суп по неді́лях.",
+    "uaPron": "miy TAto raNİşe vaRIV sup po neDİlyah",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My dad use to make soup on Sundays.",
+        "pron": "may ded yuus tuu meyk suup on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "My dad used to make soup on Sundays.",
+        "pron": "may ded yuust tuu meyk suup on SANdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My dad usually makes soup on Sundays.",
+        "pron": "may ded YUUjuıli meyks suup on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually makes' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to make' gerekir."
+      },
+      {
+        "en": "My dad used to making soup on Sundays.",
+        "pron": "may ded yuust tuu MEYking suup on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('make') kullanılır."
+      },
+      {
+        "en": "My dad used to eat soup on Sundays.",
+        "pron": "may ded yuust tuu iit suup on SANdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yemek yemek anlamındadır; Türkçe cümledeki 'yapardı' ('make') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (make)' kullanılır.",
+    "expEN": "Use 'used to + base verb (make)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (make)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Giyim ve Alışveriş (didn't use to)",
+    "tr": "Biz eskiden yeni kıyafetler satın almazdık.",
+    "ua": "Ми рані́ше не купува́ли нови́й о́дяг.",
+    "uaPron": "mı raNİşe ne kupuVAlı noVIY Odyah",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "We didn't used to buy new clothes.",
+        "pron": "vii Dİdınt yuust tuu bay nyuu kloudz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "We don't usually buy new clothes.",
+        "pron": "vii dount YUUjuıli bay nyuu kloudz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually buy' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to buy' gerekir."
+      },
+      {
+        "en": "We weren't use to buy new clothes.",
+        "pron": "vii vörnt yuus tuu bay nyuu kloudz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "We didn't use to wash new clothes.",
+        "pron": "vii Dİdınt yuus tuu vaş nyuu kloudz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'satın almazdık' ('buy') anlamını karşılamaz."
+      },
+      {
+        "en": "We didn't use to buy new clothes.",
+        "pron": "vii Dİdınt yuus tuu bay nyuu kloudz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Arkadaşlık ve Spor (Did ... use to?)",
+    "tr": "Arkadaşların dersten sonra eskiden yüzer miydi?",
+    "ua": "Чи твої́ дру́зі рані́ше пла́вали пі́сля уро́ку?",
+    "uaPron": "çı tvoYİ DRUzi raNİşe PLAvalı PİSlya uROku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did your friends used to swim after class?",
+        "pron": "did yor frendz yuust tuu svim AFtır kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did your friends use to' yazılmalıdır."
+      },
+      {
+        "en": "Do your friends usually swim after class?",
+        "pron": "duu yor frendz YUUjuıli svim AFtır kles",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did your friends use to' gerekir."
+      },
+      {
+        "en": "Did your friends use to swim after class?",
+        "pron": "did yor frendz yuus tuu svim AFtır kles",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Were your friends use to swim after class?",
+        "pron": "vör yor frendz yuus tuu svim AFtır kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did your friends use to run after class?",
+        "pron": "did yor frendz yuus tuu ran AFtır kles",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'run' koşmak anlamındadır; Türkçe cümledeki 'yüzer miydi' ('swim') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Kasaba ve Yaşam (Didn't ... use to?)",
+    "tr": "Emily eskiden bu kasabada yaşamaz mıydı?",
+    "ua": "Хіба́ Е́мілі рані́ше не жила́ в цьо́му місте́чку?",
+    "uaPron": "hiBA Emili raNİşe ne jıLA v TSYOmu misTEçku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't Emily use to live in this town?",
+        "pron": "Dİdınt Emıli yuus tuu liv in dis taun",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Emily used to live in this town?",
+        "pron": "Dİdınt Emıli yuust tuu liv in dis taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Emily usually live in this town?",
+        "pron": "DAZınt Emıli YUUjuıli liv in dis taun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Emily use to live in this town?",
+        "pron": "VOzınt Emıli yuus tuu liv in dis taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Emily use to work in this town?",
+        "pron": "Dİdınt Emıli yuus tuu vörk in dis taun",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Toplu Taşıma (Why did ... use to?)",
+    "tr": "Sarah eskiden neden trene binerdi?",
+    "ua": "Чому́ Са́ра рані́ше ї́здила по́їздом?",
+    "uaPron": "çoMU SAra raNİşe YİZdıla POyizdom",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why did Sarah used to take the train?",
+        "pron": "vay did SErı yuust tuu teyk dı treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Why does Sarah usually take the train?",
+        "pron": "vay daz SErı YUUjuıli teyk dı treyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi neden trene biner' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Why Sarah did use to take the train?",
+        "pron": "vay SErı did yuus tuu teyk dı treyn",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Sarah') önce gelmelidir."
+      },
+      {
+        "en": "Why did Sarah use to take the train?",
+        "pron": "vay did SErı yuus tuu teyk dı treyn",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why did Sarah use to miss the train?",
+        "pron": "vay did SErı yuus tuu mis dı treyn",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerdi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sebep soruları 'Why + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form reason questions with 'used to' using 'Why + did + subject + use to + base verb'.",
+    "expUA": "Питання про причину з 'used to' утворюються за формулою 'Why + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Arkadaşlık ve Okul (Used to + V1)",
+    "tr": "Rachel eskiden okulda arkadaşlarıyla buluşurdu.",
+    "ua": "Ре́йчел рані́ше зустріча́лася зі свої́ми дру́зями в шко́лі.",
+    "uaPron": "REYçel raNİşe zustriÇAlasya zi svoYİmı DRUzyamı v ŞKOli",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Rachel use to meet her friends at school.",
+        "pron": "REYçıl yuus tuu miit hör frendz et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Rachel usually meets her friends at school.",
+        "pron": "REYçıl YUUjuıli miits hör frendz et skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually meets' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to meet' gerekir."
+      },
+      {
+        "en": "Rachel used to meet her friends at school.",
+        "pron": "REYçıl yuust tuu miit hör frendz et skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Rachel used to meeting her friends at school.",
+        "pron": "REYçıl yuust tuu Mİİting hör frendz et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('meet') kullanılır."
+      },
+      {
+        "en": "Rachel used to help her friends at school.",
+        "pron": "REYçıl yuust tuu help hör frendz et skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'help' yardım etmek anlamındadır; Türkçe cümledeki 'buluşurdu' ('meet') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (meet)' kullanılır.",
+    "expEN": "Use 'used to + base verb (meet)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (meet)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Aile ve Kahvaltı (didn't use to)",
+    "tr": "Kız kardeşlerim eskiden sıcak yumurta yemezdi.",
+    "ua": "Мої́ се́стри рані́ше не ї́ли гаря́чі я́йця.",
+    "uaPron": "moYİ SEStrı raNİşe ne Yİlı haRYAçi YAYtsya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My sisters didn't used to eat hot eggs.",
+        "pron": "may SİStırz Dİdınt yuust tuu iit hat egz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "My sisters don't usually eat hot eggs.",
+        "pron": "may SİStırz dount YUUjuıli iit hat egz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "My sisters weren't use to eat hot eggs.",
+        "pron": "may SİStırz vörnt yuus tuu iit hat egz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "My sisters didn't use to cook hot eggs.",
+        "pron": "may SİStırz Dİdınt yuus tuu kuk hat egz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' pişirmek anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      },
+      {
+        "en": "My sisters didn't use to eat hot eggs.",
+        "pron": "may SİStırz Dİdınt yuus tuu iit hat egz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma (Did ... use to?)",
+    "tr": "Daniel eskiden sabah otobüsüne biner miydi?",
+    "ua": "Чи Даніе́ль рані́ше сіда́в на ра́нковий авто́бус?",
+    "uaPron": "çı daniYEL raNİşe siDAV na RANkovıy avTObus",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Daniel use to take the morning bus?",
+        "pron": "did DENyıl yuus tuu teyk dı MOORning bas",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Daniel used to take the morning bus?",
+        "pron": "did DENyıl yuust tuu teyk dı MOORning bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Daniel use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Daniel usually take the morning bus?",
+        "pron": "daz DENyıl YUUjuıli teyk dı MOORning bas",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Daniel use to' gerekir."
+      },
+      {
+        "en": "Was Daniel use to take the morning bus?",
+        "pron": "vaz DENyıl yuus tuu teyk dı MOORning bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Daniel use to miss the morning bus?",
+        "pron": "did DENyıl yuus tuu mis dı MOORning bas",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'biner miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Okuma ve Gece Rutini (Didn't ... use to?)",
+    "tr": "Sarah geceleri eskiden kitaplar okumaz mıydı?",
+    "ua": "Хіба́ Са́ра рані́ше не чита́ла книжки́ вночі́?",
+    "uaPron": "hiBA SAra raNİşe ne çıTAla knıjKI vnoÇİ",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Sarah used to read books at night?",
+        "pron": "Dİdınt SErı yuust tuu riid buks et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Sarah usually read books at night?",
+        "pron": "DAZınt SErı YUUjuıli riid buks et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Sarah use to read books at night?",
+        "pron": "VOzınt SErı yuus tuu riid buks et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Sarah use to read books at night?",
+        "pron": "Dİdınt SErı yuus tuu riid buks et nayt",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Sarah use to write books at night?",
+        "pron": "Dİdınt SErı yuus tuu rayt buks et nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'write' yazmak anlamındadır; Türkçe cümledeki 'okumaz mıydı' ('read') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Yüzme (Where did ... use to?)",
+    "tr": "Çocukların eskiden nerede yüzerdi?",
+    "ua": "Де твої́ ді́ти рані́ше пла́вали?",
+    "uaPron": "de tvoYİ Dİtı raNİşe PLAvalı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where did your kids used to swim?",
+        "pron": "veır did yor kidz yuust tuu svim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where did your kids use to swim?",
+        "pron": "veır did yor kidz yuus tuu svim",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do your kids usually swim?",
+        "pron": "veır duu yor kidz YUUjuıli svim",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nerede yüzer' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where your kids did use to swim?",
+        "pron": "veır yor kidz did yuus tuu svim",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('your kids') önce gelmelidir."
+      },
+      {
+        "en": "Where did your kids use to play?",
+        "pron": "veır did yor kidz yuus tuu pley",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'play' oynamak anlamındadır; Türkçe cümledeki 'yüzerdi' ('swim') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve Resim (Used to + V1)",
+    "tr": "Küçük kız kardeşim eskiden mutlu yüzler çizerdi.",
+    "ua": "Моя́ мале́нька сестра́ рані́ше малюва́ла щасли́ві обличчя.",
+    "uaPron": "moYA maLENka sesTRA raNİşe malyuVAla şçasLIvi obLIÇçya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My little sister use to draw happy faces.",
+        "pron": "may Lİtıl SİStır yuus tuu droo HEpi FEYsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "My little sister usually draws happy faces.",
+        "pron": "may Lİtıl SİStır YUUjuıli drooz HEpi FEYsız",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually draws' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to draw' gerekir."
+      },
+      {
+        "en": "My little sister used to drawing happy faces.",
+        "pron": "may Lİtıl SİStır yuust tuu DROOing HEpi FEYsız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('draw') kullanılır."
+      },
+      {
+        "en": "My little sister used to draw happy faces.",
+        "pron": "may Lİtıl SİStır yuust tuu droo HEpi FEYsız",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My little sister used to paint happy faces.",
+        "pron": "may Lİtıl SİStır yuust tuu peynt HEpi FEYsız",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'paint' boyamak anlamındadır; Türkçe cümledeki 'çizerdi' ('draw') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (draw)' kullanılır.",
+    "expEN": "Use 'used to + base verb (draw)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (draw)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Tercih (didn't use to)",
+    "tr": "Kevin eskiden sıcak yemek yemezdi.",
+    "ua": "Ке́він рані́ше не їв гаря́чу ї́жу.",
+    "uaPron": "KEvin raNİşe ne yiv haRYAçu Yİju",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Kevin didn't used to eat hot food.",
+        "pron": "KEvın Dİdınt yuust tuu iit hat fuud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Kevin didn't use to eat hot food.",
+        "pron": "KEvın Dİdınt yuus tuu iit hat fuud",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Kevin doesn't usually eat hot food.",
+        "pron": "KEvın DAZınt YUUjuıli iit hat fuud",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "Kevin wasn't use to eat hot food.",
+        "pron": "KEvın VOzınt yuus tuu iit hat fuud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Kevin didn't use to cook hot food.",
+        "pron": "KEvın Dİdınt yuus tuu kuk hat fuud",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' pişirmek anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Arkadaşlık ve Spor (Did ... use to?)",
+    "tr": "Arkadaşların eskiden burada tenis oynar mıydı?",
+    "ua": "Чи твої́ дру́зі рані́ше гра́ли тут у те́ніс?",
+    "uaPron": "çı tvoYİ DRUzi raNİşe HRAlı tut u TEnis",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did your friends used to play tennis here?",
+        "pron": "did yor frendz yuust tuu pley TEnis hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did your friends use to' yazılmalıdır."
+      },
+      {
+        "en": "Do your friends usually play tennis here?",
+        "pron": "duu yor frendz YUUjuıli pley TEnis hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did your friends use to' gerekir."
+      },
+      {
+        "en": "Were your friends use to play tennis here?",
+        "pron": "vör yor frendz yuus tuu pley TEnis hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did your friends use to watch tennis here?",
+        "pron": "did yor frendz yuus tuu vaç TEnis hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynar mıydı' ('play') anlamını karşılamaz."
+      },
+      {
+        "en": "Did your friends use to play tennis here?",
+        "pron": "did yor frendz yuus tuu pley TEnis hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Toplu Taşıma (Didn't ... use to?)",
+    "tr": "Elena eskiden erken otobüse binmez miydi?",
+    "ua": "Хіба́ Еле́на рані́ше не сіда́ла на ра́нній авто́бус?",
+    "uaPron": "hiBA eLEna raNİşe ne siDAla na RANniy avTObus",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't Elena use to take the early bus?",
+        "pron": "Dİdınt eLEnı yuus tuu teyk di ÖRli bas",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Elena used to take the early bus?",
+        "pron": "Dİdınt eLEnı yuust tuu teyk di ÖRli bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Elena usually take the early bus?",
+        "pron": "DAZınt eLEnı YUUjuıli teyk di ÖRli bas",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Elena use to take the early bus?",
+        "pron": "VOzınt eLEnı yuus tuu teyk di ÖRli bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Elena use to miss the early bus?",
+        "pron": "Dİdınt eLEnı yuus tuu mis di ÖRli bas",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binmez miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Okul ve Ulaşım (How did ... use to?)",
+    "tr": "Ryan eskiden okula nasıl giderdi?",
+    "ua": "Як Ра́ян рані́ше доби́рався до шко́ли?",
+    "uaPron": "yak RAyan raNİşe dobıRAvsya do ŞKOlı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How did Ryan used to go to school?",
+        "pron": "hau did RAYın yuust tuu gou tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "How does Ryan usually go to school?",
+        "pron": "hau daz RAYın YUUjuıli gou tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi okula nasıl gider' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "How did Ryan use to go to school?",
+        "pron": "hau did RAYın yuus tuu gou tuu skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How Ryan did use to go to school?",
+        "pron": "hau RAYın did yuus tuu gou tuu skuul",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Ryan') önce gelmelidir."
+      },
+      {
+        "en": "How did Ryan use to walk to school?",
+        "pron": "hau did RAYın yuus tuu vook tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürümek anlamındadır; Türkçe cümledeki genel 'giderdi' ('go') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yöntem soruları 'How + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form manner questions with 'used to' using 'How + did + subject + use to + base verb'.",
+    "expUA": "Питання про спосіб дії з 'used to' утворюються за формулою 'How + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Okul ve Bisiklet (Used to + V1)",
+    "tr": "Jack eskiden okula bisikletine binerdi.",
+    "ua": "Джек рані́ше ї́здив на своє́му велосипе́ді до шко́ли.",
+    "uaPron": "djek raNİşe YİZdıv na svoYEmu velosıPEdi do ŞKOlı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Jack use to ride his bike to school.",
+        "pron": "cek yuus tuu rayd hiz bayk tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Jack usually rides his bike to school.",
+        "pron": "cek YUUjuıli raydz hiz bayk tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually rides' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to ride' gerekir."
+      },
+      {
+        "en": "Jack used to riding his bike to school.",
+        "pron": "cek yuust tuu RAYding hiz bayk tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('ride') kullanılır."
+      },
+      {
+        "en": "Jack used to wash his bike at school.",
+        "pron": "cek yuust tuu vaş hiz bayk et skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'bisikletine binerdi' ('ride') anlamını karşılamaz."
+      },
+      {
+        "en": "Jack used to ride his bike to school.",
+        "pron": "cek yuust tuu rayd hiz bayk tuu skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (ride)' kullanılır.",
+    "expEN": "Use 'used to + base verb (ride)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (ride)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Beslenme (didn't use to)",
+    "tr": "Elena eskiden ılık süt içmezdi.",
+    "ua": "Еле́на рані́ше не пила́ те́пле молоко́.",
+    "uaPron": "eLEna raNİşe ne pıLA TEple moloKO",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Elena didn't used to drink warm milk.",
+        "pron": "eLEnı Dİdınt yuust tuu drink voorm milk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Elena didn't use to drink warm milk.",
+        "pron": "eLEnı Dİdınt yuus tuu drink voorm milk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Elena doesn't usually drink warm milk.",
+        "pron": "eLEnı DAZınt YUUjuıli drink voorm milk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Elena wasn't use to drink warm milk.",
+        "pron": "eLEnı VOzınt yuus tuu drink voorm milk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Elena didn't use to buy warm milk.",
+        "pron": "eLEnı Dİdınt yuus tuu bay voorm milk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Aile ve Mutfak (Did ... use to?)",
+    "tr": "Annen eskiden taze ekmek yapar mıydı?",
+    "ua": "Чи твоя́ ма́ма рані́ше пекла́ сві́жий хліб?",
+    "uaPron": "çı tvoYA MAma raNİşe pekLA SVİjıy hlib",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Did your mom used to make fresh bread?",
+        "pron": "did yor maam yuust tuu meyk freş bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did your mom use to' yazılmalıdır."
+      },
+      {
+        "en": "Does your mom usually make fresh bread?",
+        "pron": "daz yor maam YUUjuıli meyk freş bred",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did your mom use to' gerekir."
+      },
+      {
+        "en": "Was your mom use to make fresh bread?",
+        "pron": "vaz yor maam yuus tuu meyk freş bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did your mom use to make fresh bread?",
+        "pron": "did yor maam yuus tuu meyk freş bred",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did your mom use to buy fresh bread?",
+        "pron": "did yor maam yuus tuu bay freş bred",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'yapar mıydı' ('make') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Spor ve Oyun (Didn't ... use to?)",
+    "tr": "David eskiden burada futbol oynamaz mıydı?",
+    "ua": "Хіба́ Де́від рані́ше не грав тут у футбо́л?",
+    "uaPron": "hiBA DEvid raNİşe ne hrav tut u futBOL",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't David use to play soccer here?",
+        "pron": "Dİdınt DEYvıd yuus tuu pley SAkır hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't David used to play soccer here?",
+        "pron": "Dİdınt DEYvıd yuust tuu pley SAkır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't David usually play soccer here?",
+        "pron": "DAZınt DEYvıd YUUjuıli pley SAkır hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't David use to play soccer here?",
+        "pron": "VOzınt DEYvıd yuus tuu pley SAkır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't David use to watch soccer here?",
+        "pron": "Dİdınt DEYvıd yuus tuu vaç SAkır hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynamaz mıydı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Akşam Yemeği ve Beslenme (What did ... use to?)",
+    "tr": "Emily akşam yemeğinde eskiden ne yerdi?",
+    "ua": "Що Е́мілі рані́ше ї́ла на вече́рю?",
+    "uaPron": "şço Emili raNİşe Yİla na veÇEryu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What did Emily used to eat for dinner?",
+        "pron": "vat did Emıli yuust tuu iit for Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What does Emily usually eat for dinner?",
+        "pron": "vat daz Emıli YUUjuıli iit for Dİnır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne yer' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "What did Emily use to eat for dinner?",
+        "pron": "vat did Emıli yuus tuu iit for Dİnır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What Emily did use to eat for dinner?",
+        "pron": "vat Emıli did yuus tuu iit for Dİnır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Emily') önce gelmelidir."
+      },
+      {
+        "en": "What did Emily use to cook for dinner?",
+        "pron": "vat did Emıli yuus tuu kuk for Dİnır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' pişirmek anlamındadır; Türkçe cümledeki 'yerdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Müzik ve Akşam Rutini (Used to + V1)",
+    "tr": "Daniel her akşam eskiden müzik çalardı.",
+    "ua": "Даніе́ль рані́ше грав му́зику щове́чора.",
+    "uaPron": "daniYEL raNİşe hrav MUzıku şçoVEçora",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Daniel use to play music every evening.",
+        "pron": "DENyıl yuus tuu pley MYUUzik EVri İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Daniel used to play music every evening.",
+        "pron": "DENyıl yuust tuu pley MYUUzik EVri İİVning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Daniel usually plays music every evening.",
+        "pron": "DENyıl YUUjuıli pleyz MYUUzik EVri İİVning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually plays' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "Daniel used to playing music every evening.",
+        "pron": "DENyıl yuust tuu PLEYing MYUUzik EVri İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Daniel used to hear music every evening.",
+        "pron": "DENyıl yuust tuu hiır MYUUzik EVri İİVning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hear' duymak anlamındadır; Türkçe cümledeki 'çalardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Günlük Yaşam (didn't use to)",
+    "tr": "Sarah eskiden soğuk su içmezdi.",
+    "ua": "Са́ра рані́ше не пила́ холо́дну во́ду.",
+    "uaPron": "SAra raNİşe ne pıLA hoLODnu VOdu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Sarah didn't used to drink cold water.",
+        "pron": "SErı Dİdınt yuust tuu drink kould VOtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Sarah doesn't usually drink cold water.",
+        "pron": "SErı DAZınt YUUjuıli drink kould VOtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Sarah wasn't use to drink cold water.",
+        "pron": "SErı VOzınt yuus tuu drink kould VOtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Sarah didn't use to drink cold water.",
+        "pron": "SErı Dİdınt yuus tuu drink kould VOtır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah didn't use to buy cold water.",
+        "pron": "SErı Dİdınt yuus tuu bay kould VOtır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Okul ve Yürüyüş (Did ... use to?)",
+    "tr": "Kız kardeşin eskiden okula yürür müydü?",
+    "ua": "Чи твоя́ сестра́ рані́ше ходи́ла пі́шки до шко́ли?",
+    "uaPron": "çı tvoYA sesTRA raNİşe hoDIla PİŞkı do ŞKOlı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did your sister use to walk to school?",
+        "pron": "did yor SİStır yuus tuu vook tuu skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did your sister used to walk to school?",
+        "pron": "did yor SİStır yuust tuu vook tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did your sister use to' yazılmalıdır."
+      },
+      {
+        "en": "Does your sister usually walk to school?",
+        "pron": "daz yor SİStır YUUjuıli vook tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did your sister use to' gerekir."
+      },
+      {
+        "en": "Was your sister use to walk to school?",
+        "pron": "vaz yor SİStır yuus tuu vook tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did your sister use to drive to school?",
+        "pron": "did yor SİStır yuus tuu drayv tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürmek anlamındadır; Türkçe cümledeki 'yürür müydü' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Ev ve Çalışma (Didn't ... use to?)",
+    "tr": "Ryan eskiden evde çalışmaz mıydı?",
+    "ua": "Хіба́ Ра́ян рані́ше не працюва́в вдо́ма?",
+    "uaPron": "hiBA RAyan raNİşe ne pratsyuVAV VDOma",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't Ryan used to work at home?",
+        "pron": "Dİdınt RAYın yuust tuu vörk et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Ryan usually work at home?",
+        "pron": "DAZınt RAYın YUUjuıli vörk et houm",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Ryan use to work at home?",
+        "pron": "VOzınt RAYın yuus tuu vörk et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Ryan use to stay at home?",
+        "pron": "Dİdınt RAYın yuus tuu stey et houm",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'stay' kalmak anlamındadır; Türkçe cümledeki 'çalışmaz mıydı' ('work') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't Ryan use to work at home?",
+        "pron": "Dİdınt RAYın yuus tuu vörk et houm",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Yiyecek (Where did ... use to?)",
+    "tr": "Rachel eskiden taze meyveyi nereden satın alırdı?",
+    "ua": "Де Ре́йчел рані́ше купува́ла сві́жі фру́кти?",
+    "uaPron": "de REYçel raNİşe kupuVAla SVİji FRUKtı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did Rachel used to buy fresh fruit?",
+        "pron": "veır did REYçıl yuust tuu bay freş fruut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where does Rachel usually buy fresh fruit?",
+        "pron": "veır daz REYçıl YUUjuıli bay freş fruut",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where did Rachel use to buy fresh fruit?",
+        "pron": "veır did REYçıl yuus tuu bay freş fruut",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Rachel did use to buy fresh fruit?",
+        "pron": "veır REYçıl did yuus tuu bay freş fruut",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Rachel') önce gelmelidir."
+      },
+      {
+        "en": "Where did Rachel use to eat fresh fruit?",
+        "pron": "veır did REYçıl yuus tuu iit freş fruut",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yemek anlamındadır; Türkçe cümledeki 'satın alırdı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Spor ve Günlük Yaşam (Used to + V1)",
+    "tr": "Liam her gün eskiden bisikletine binerdi.",
+    "ua": "Лі́ам рані́ше ї́здив на своє́му велосипе́ді щодня́.",
+    "uaPron": "Lİam raNİşe YİZdıv na svoYEmu velosıPEdi şçoDNYA",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Liam use to ride his bike every day.",
+        "pron": "Lİİım yuus tuu rayd hiz bayk EVri dey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Liam usually rides his bike every day.",
+        "pron": "Lİİım YUUjuıli raydz hiz bayk EVri dey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually rides' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to ride' gerekir."
+      },
+      {
+        "en": "Liam used to ride his bike every day.",
+        "pron": "Lİİım yuust tuu rayd hiz bayk EVri dey",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Liam used to riding his bike every day.",
+        "pron": "Lİİım yuust tuu RAYding hiz bayk EVri dey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('ride') kullanılır."
+      },
+      {
+        "en": "Liam used to clean his bike every day.",
+        "pron": "Lİİım yuust tuu kliin hiz bayk EVri dey",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'bisikletine binerdi' ('ride') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (ride)' kullanılır.",
+    "expEN": "Use 'used to + base verb (ride)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (ride)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Günlük Yaşam (didn't use to)",
+    "tr": "Biz eskiden siyah çay içmezdik.",
+    "ua": "Ми рані́ше не пи́ли чо́рний чай.",
+    "uaPron": "mı raNİşe ne PIlı ÇORnıy çay",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "We didn't use to drink black tea.",
+        "pron": "vii Dİdınt yuus tuu drink blek tii",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "We didn't used to drink black tea.",
+        "pron": "vii Dİdınt yuust tuu drink blek tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "We don't usually drink black tea.",
+        "pron": "vii dount YUUjuıli drink blek tii",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "We weren't use to drink black tea.",
+        "pron": "vii vörnt yuus tuu drink blek tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "We didn't use to make black tea.",
+        "pron": "vii Dİdınt yuus tuu meyk blek tii",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/demlemek anlamındadır; Türkçe cümledeki 'içmezdik' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Deniz ve Yüzme (Did ... use to?)",
+    "tr": "Ava eskiden denizde yüzer miydi?",
+    "ua": "Чи А́ва рані́ше пла́вала в мо́рі?",
+    "uaPron": "çı Ava raNİşe PLAvala v MOri",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Ava used to swim in the sea?",
+        "pron": "did EYva yuust tuu svim in dı sii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Ava use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Ava usually swim in the sea?",
+        "pron": "daz EYva YUUjuıli svim in dı sii",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Ava use to' gerekir."
+      },
+      {
+        "en": "Was Ava use to swim in the sea?",
+        "pron": "vaz EYva yuus tuu svim in dı sii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Ava use to play in the sea?",
+        "pron": "did EYva yuus tuu pley in dı sii",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'play' oynamak anlamındadır; Türkçe cümledeki 'yüzer miydi' ('swim') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Ava use to swim in the sea?",
+        "pron": "did EYva yuus tuu svim in dı sii",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Mahalle ve Yaşam (Didn't ... use to?)",
+    "tr": "Lucas eskiden buranın yakınında yaşamaz mıydı?",
+    "ua": "Хіба́ Лу́кас рані́ше не жив тут по́ряд?",
+    "uaPron": "hiBA LUkas raNİşe ne jıv tut POryad",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Lucas used to live near here?",
+        "pron": "Dİdınt LUUkıs yuust tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Lucas use to live near here?",
+        "pron": "Dİdınt LUUkıs yuus tuu liv niır hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Lucas usually live near here?",
+        "pron": "DAZınt LUUkıs YUUjuıli liv niır hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Lucas use to live near here?",
+        "pron": "VOzınt LUUkıs yuus tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Lucas use to work near here?",
+        "pron": "Dİdınt LUUkıs yuus tuu vörk niır hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - İş ve Yürüyüş (Why did ... use to?)",
+    "tr": "Clara eskiden neden işe yürürdü?",
+    "ua": "Чому́ Кла́ра рані́ше ходи́ла пі́шки на робо́ту?",
+    "uaPron": "çoMU KLAra raNİşe hoDIla PİŞkı na roBOtu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why did Clara used to walk to work?",
+        "pron": "vay did KLAra yuust tuu vook tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Why does Clara usually walk to work?",
+        "pron": "vay daz KLAra YUUjuıli vook tuu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi neden işe yürür' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Why Clara did use to walk to work?",
+        "pron": "vay KLAra did yuus tuu vook tuu vörk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Clara') önce gelmelidir."
+      },
+      {
+        "en": "Why did Clara use to walk to work?",
+        "pron": "vay did KLAra yuus tuu vook tuu vörk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why did Clara use to drive to work?",
+        "pron": "vay did KLAra yuus tuu drayv tuu vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürmek anlamındadır; Türkçe cümledeki 'yürürdü' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sebep soruları 'Why + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form reason questions with 'used to' using 'Why + did + subject + use to + base verb'.",
+    "expUA": "Питання про причину з 'used to' утворюються за формулою 'Why + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Ev ve Günlük Yaşam (Used to + V1)",
+    "tr": "Julia her cumartesi eskiden odasını temizlerdi.",
+    "ua": "Джу́лія рані́ше прибира́ла свою́ кімна́ту щосубо́ти.",
+    "uaPron": "DJUliya raNİşe prıbıRAla svoYU kimNAtu şçosuBOtı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Julia use to clean her room every Saturday.",
+        "pron": "CUUliı yuus tuu kliin hör ruum EVri SEtırdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Julia used to clean her room every Saturday.",
+        "pron": "CUUliı yuust tuu kliin hör ruum EVri SEtırdey",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Julia usually cleans her room every Saturday.",
+        "pron": "CUUliı YUUjuıli kliinz hör ruum EVri SEtırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually cleans' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to clean' gerekir."
+      },
+      {
+        "en": "Julia used to cleaning her room every Saturday.",
+        "pron": "CUUliı yuust tuu KLİİning hör ruum EVri SEtırdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('clean') kullanılır."
+      },
+      {
+        "en": "Julia used to paint her room every Saturday.",
+        "pron": "CUUliı yuust tuu peynt hör ruum EVri SEtırdey",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'paint' boyamak anlamındadır; Türkçe cümledeki 'temizlerdi' ('clean') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (clean)' kullanılır.",
+    "expEN": "Use 'used to + base verb (clean)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (clean)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Aile ve İçecek (didn't use to)",
+    "tr": "Anne babam eskiden kahve içmezdi.",
+    "ua": "Мої́ батьки́ рані́ше не пи́ли ка́ву.",
+    "uaPron": "moYİ batKI raNİşe ne PIlı KAvu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My parents didn't used to drink coffee.",
+        "pron": "may PERınts Dİdınt yuust tuu drink KOfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "My parents don't usually drink coffee.",
+        "pron": "may PERınts dount YUUjuıli drink KOfi",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "My parents weren't use to drink coffee.",
+        "pron": "may PERınts vörnt yuus tuu drink KOfi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "My parents didn't use to drink coffee.",
+        "pron": "may PERınts Dİdınt yuus tuu drink KOfi",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My parents didn't use to buy coffee.",
+        "pron": "may PERınts Dİdınt yuus tuu bay KOfi",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Okul ve Yürüyüş (Did ... use to?)",
+    "tr": "Kevin eskiden okula yalnız yürür müydü?",
+    "ua": "Чи Ке́він рані́ше ходи́в до шко́ли сам?",
+    "uaPron": "çı KEvin raNİşe hoDIV do ŞKOlı sam",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Kevin use to walk to school alone?",
+        "pron": "did KEvın yuus tuu vook tuu skuul ıLOUN",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Kevin used to walk to school alone?",
+        "pron": "did KEvın yuust tuu vook tuu skuul ıLOUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Kevin use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Kevin usually walk to school alone?",
+        "pron": "daz KEvın YUUjuıli vook tuu skuul ıLOUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Kevin use to' gerekir."
+      },
+      {
+        "en": "Was Kevin use to walk to school alone?",
+        "pron": "vaz KEvın yuus tuu vook tuu skuul ıLOUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Kevin use to run to school alone?",
+        "pron": "did KEvın yuus tuu ran tuu skuul ıLOUN",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'run' koşmak anlamındadır; Türkçe cümledeki 'yürür müydü' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Mahalle ve Yaşam (Didn't ... use to?)",
+    "tr": "Nathan eskiden buranın yakınında yaşamaz mıydı?",
+    "ua": "Хіба́ Не́йтан рані́ше не жив тут по́ряд?",
+    "uaPron": "hiBA NEYtan raNİşe ne jıv tut POryad",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't Nathan used to live near here?",
+        "pron": "Dİdınt NEYθın yuust tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Nathan usually live near here?",
+        "pron": "DAZınt NEYθın YUUjuıli liv niır hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Nathan use to live near here?",
+        "pron": "VOzınt NEYθın yuus tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Nathan use to work near here?",
+        "pron": "Dİdınt NEYθın yuus tuu vörk niır hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't Nathan use to live near here?",
+        "pron": "Dİdınt NEYθın yuus tuu liv niır hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Yiyecek (Where did ... use to?)",
+    "tr": "Sophia eskiden taze ekmeği nereden satın alırdı?",
+    "ua": "Де Софі́я рані́ше купува́ла сві́жий хліб?",
+    "uaPron": "de soFİya raNİşe kupuVAla SVİjıy hlib",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did Sophia used to buy fresh bread?",
+        "pron": "veır did souFİİa yuust tuu bay freş bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where does Sophia usually buy fresh bread?",
+        "pron": "veır daz souFİİa YUUjuıli bay freş bred",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where did Sophia use to buy fresh bread?",
+        "pron": "veır did souFİİa yuus tuu bay freş bred",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Sophia did use to buy fresh bread?",
+        "pron": "veır souFİİa did yuus tuu bay freş bred",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Sophia') önce gelmelidir."
+      },
+      {
+        "en": "Where did Sophia use to eat fresh bread?",
+        "pron": "veır did souFİİa yuus tuu iit freş bred",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yemek anlamındadır; Türkçe cümledeki 'satın alırdı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - İş ve Yürüyüş (Used to + V1)",
+    "tr": "Grace eskiden işe yalnız yürürdü.",
+    "ua": "Грейс рані́ше ходи́ла на робо́ту сама́.",
+    "uaPron": "hreys raNİşe hoDIla na roBOtu saMA",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Grace use to walk to work alone.",
+        "pron": "greys yuus tuu vook tuu vörk ıLOUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Grace usually walks to work alone.",
+        "pron": "greys YUUjuıli vooks tuu vörk ıLOUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually walks' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to walk' gerekir."
+      },
+      {
+        "en": "Grace used to walking to work alone.",
+        "pron": "greys yuust tuu VOking tuu vörk ıLOUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('walk') kullanılır."
+      },
+      {
+        "en": "Grace used to walk to work alone.",
+        "pron": "greys yuust tuu vook tuu vörk ıLOUN",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Grace used to drive to work alone.",
+        "pron": "greys yuust tuu drayv tuu vörk ıLOUN",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürmek anlamındadır; Türkçe cümledeki 'yürürdü' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (walk)' kullanılır.",
+    "expEN": "Use 'used to + base verb (walk)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (walk)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Aile ve Yiyecek (didn't use to)",
+    "tr": "Kuzenlerim eskiden balığı sevmezdi.",
+    "ua": "Мої́ двою́рідні брати́ рані́ше не люби́ли ри́бу.",
+    "uaPron": "moYİ dvoYURidni braTI raNİşe ne lyuBIlı RIbu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My cousins didn't use to like fish.",
+        "pron": "may KAzınz Dİdınt yuus tuu layk fiş",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousins didn't used to like fish.",
+        "pron": "may KAzınz Dİdınt yuust tuu layk fiş",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "My cousins don't usually like fish.",
+        "pron": "may KAzınz dount YUUjuıli layk fiş",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually like' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to like' gerekir."
+      },
+      {
+        "en": "My cousins weren't use to like fish.",
+        "pron": "may KAzınz vörnt yuus tuu layk fiş",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "My cousins didn't use to cook fish.",
+        "pron": "may KAzınz Dİdınt yuus tuu kuk fiş",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' pişirmek anlamındadır; Türkçe cümledeki 'sevmezdi' ('like') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma (Did ... use to?)",
+    "tr": "Peter eskiden sabah trenine biner miydi?",
+    "ua": "Чи Пі́тер рані́ше сіда́в на ра́нковий по́їзд?",
+    "uaPron": "çı Pİter raNİşe siDAV na RANkovıy POyizd",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Peter used to take the morning train?",
+        "pron": "did Pİİtır yuust tuu teyk dı MOORning treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Peter use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Peter usually take the morning train?",
+        "pron": "daz Pİİtır YUUjuıli teyk dı MOORning treyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Peter use to' gerekir."
+      },
+      {
+        "en": "Was Peter use to take the morning train?",
+        "pron": "vaz Pİİtır yuus tuu teyk dı MOORning treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Peter use to miss the morning train?",
+        "pron": "did Pİİtır yuus tuu mis dı MOORning treyn",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'biner miydi' ('take') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Peter use to take the morning train?",
+        "pron": "did Pİİtır yuus tuu teyk dı MOORning treyn",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Mahalle ve Yaşam (Didn't ... use to?)",
+    "tr": "Ella eskiden buranın yakınında yaşamaz mıydı?",
+    "ua": "Хіба́ Е́лла рані́ше не жила́ тут по́ряд?",
+    "uaPron": "hiBA ELla raNİşe ne jıLA tut POryad",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Ella used to live near here?",
+        "pron": "Dİdınt ELı yuust tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Ella use to live near here?",
+        "pron": "Dİdınt ELı yuus tuu liv niır hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Ella usually live near here?",
+        "pron": "DAZınt ELı YUUjuıli liv niır hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Ella use to live near here?",
+        "pron": "VOzınt ELı yuus tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Ella use to work near here?",
+        "pron": "Dİdınt ELı yuus tuu vörk niır hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - İçecek ve Gece Rutini (What did ... use to?)",
+    "tr": "Luke geceleri eskiden ne içerdi?",
+    "ua": "Що Люк рані́ше пив вночі́?",
+    "uaPron": "şço lyuk raNİşe pıv vnoÇİ",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What did Luke used to drink at night?",
+        "pron": "vat did luuk yuust tuu drink et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What does Luke usually drink at night?",
+        "pron": "vat daz luuk YUUjuıli drink et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi geceleri ne içer' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "What did Luke use to drink at night?",
+        "pron": "vat did luuk yuus tuu drink et nayt",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What Luke did use to drink at night?",
+        "pron": "vat luuk did yuus tuu drink et nayt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Luke') önce gelmelidir."
+      },
+      {
+        "en": "What did Luke use to buy at night?",
+        "pron": "vat did luuk yuus tuu bay et nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içerdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Okul ve Sabah Rutini (Used to + V1)",
+    "tr": "Daniel her sabah eskiden okula yürürdü.",
+    "ua": "Даніе́ль рані́ше ходи́в до шко́ли щора́нку.",
+    "uaPron": "daniYEL raNİşe hoDIV do ŞKOlı şçoRANku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Daniel use to walk to school every morning.",
+        "pron": "DENyıl yuus tuu vook tuu skuul EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Daniel used to walk to school every morning.",
+        "pron": "DENyıl yuust tuu vook tuu skuul EVri MOORning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Daniel usually walks to school every morning.",
+        "pron": "DENyıl YUUjuıli vooks tuu skuul EVri MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually walks' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to walk' gerekir."
+      },
+      {
+        "en": "Daniel used to walking to school every morning.",
+        "pron": "DENyıl yuust tuu VOking tuu skuul EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('walk') kullanılır."
+      },
+      {
+        "en": "Daniel used to drive to school every morning.",
+        "pron": "DENyıl yuust tuu drayv tuu skuul EVri MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürmek anlamındadır; Türkçe cümledeki 'yürürdü' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (walk)' kullanılır.",
+    "expEN": "Use 'used to + base verb (walk)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (walk)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Arkadaşlık ve İçecek (didn't use to)",
+    "tr": "Arkadaşlarım eskiden soğuk meyve suyu içmezdi.",
+    "ua": "Мої́ дру́зі рані́ше не пи́ли холо́дний сік.",
+    "uaPron": "moYİ DRUzi raNİşe ne PIlı hoLODnıy sik",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My friends didn't used to drink cold juice.",
+        "pron": "may frendz Dİdınt yuust tuu drink kould cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "My friends don't usually drink cold juice.",
+        "pron": "may frendz dount YUUjuıli drink kould cuus",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "My friends weren't use to drink cold juice.",
+        "pron": "may frendz vörnt yuus tuu drink kould cuus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "My friends didn't use to buy cold juice.",
+        "pron": "may frendz Dİdınt yuus tuu bay kould cuus",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      },
+      {
+        "en": "My friends didn't use to drink cold juice.",
+        "pron": "may frendz Dİdınt yuus tuu drink kould cuus",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Bisiklet ve Spor (Did ... use to?)",
+    "tr": "Rachel eskiden burada bisikletine biner miydi?",
+    "ua": "Чи Ре́йчел рані́ше ката́лася тут на своє́му велосипе́ді?",
+    "uaPron": "çı REYçel raNİşe kaTAlasya tut na svoYEmu velosıPEdi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Rachel used to ride her bike here?",
+        "pron": "did REYçıl yuust tuu rayd hör bayk hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Rachel use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Rachel usually ride her bike here?",
+        "pron": "daz REYçıl YUUjuıli rayd hör bayk hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Rachel use to' gerekir."
+      },
+      {
+        "en": "Did Rachel use to ride her bike here?",
+        "pron": "did REYçıl yuus tuu rayd hör bayk hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Was Rachel use to ride her bike here?",
+        "pron": "vaz REYçıl yuus tuu rayd hör bayk hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Rachel use to wash her bike here?",
+        "pron": "did REYçıl yuus tuu vaş hör bayk hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'bisikletine biner miydi' ('ride') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Aile ve Yardımlaşma (Didn't ... use to?)",
+    "tr": "Kız kardeşin eskiden annene yardım etmez miydi?",
+    "ua": "Хіба́ твоя́ сестра́ рані́ше не допомага́ла твої́й ма́мі?",
+    "uaPron": "hiBA tvoYA sesTRA raNİşe ne dopomaHAla tvoYİY MAmi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't your sister use to help your mom?",
+        "pron": "Dİdınt yor SİStır yuus tuu help yor maam",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't your sister used to help your mom?",
+        "pron": "Dİdınt yor SİStır yuust tuu help yor maam",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't your sister usually help your mom?",
+        "pron": "DAZınt yor SİStır YUUjuıli help yor maam",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't your sister use to help your mom?",
+        "pron": "VOzınt yor SİStır yuus tuu help yor maam",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't your sister use to call your mom?",
+        "pron": "Dİdınt yor SİStır yuus tuu kool yor maam",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' aramak anlamındadır; Türkçe cümledeki 'yardım etmez miydi' ('help') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Yiyecek (Where did ... use to?)",
+    "tr": "Kevin eskiden taze meyveyi nereden satın alırdı?",
+    "ua": "Де Ке́він рані́ше купува́в сві́жі фру́кти?",
+    "uaPron": "de KEvin raNİşe kupuVAV SVİji FRUKtı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where did Kevin used to buy fresh fruit?",
+        "pron": "veır did KEvın yuust tuu bay freş fruut",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where does Kevin usually buy fresh fruit?",
+        "pron": "veır daz KEvın YUUjuıli bay freş fruut",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where Kevin did use to buy fresh fruit?",
+        "pron": "veır KEvın did yuus tuu bay freş fruut",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Kevin') önce gelmelidir."
+      },
+      {
+        "en": "Where did Kevin use to buy fresh fruit?",
+        "pron": "veır did KEvın yuus tuu bay freş fruut",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where did Kevin use to sell fresh fruit?",
+        "pron": "veır did KEvın yuus tuu sel freş fruut",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sell' satmak anlamındadır; Türkçe cümledeki 'satın alırdı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Spor ve Hafta Sonu (Used to + V1)",
+    "tr": "Emily cumartesi sabahları eskiden tenis oynardı.",
+    "ua": "Е́мілі рані́ше гра́ла в те́ніс субо́тніми ра́нками.",
+    "uaPron": "Emili raNİşe HRAla v TEnis suBOTnimı RANkamı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Emily use to play tennis on Saturday mornings.",
+        "pron": "Emıli yuus tuu pley TEnis on SEtırdey MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Emily usually plays tennis on Saturday mornings.",
+        "pron": "Emıli YUUjuıli pleyz TEnis on SEtırdey MOORningz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually plays' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "Emily used to play tennis on Saturday mornings.",
+        "pron": "Emıli yuust tuu pley TEnis on SEtırdey MOORningz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Emily used to playing tennis on Saturday mornings.",
+        "pron": "Emıli yuust tuu PLEYing TEnis on SEtırdey MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Emily used to watch tennis on Saturday mornings.",
+        "pron": "Emıli yuust tuu vaç TEnis on SEtırdey MOORningz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Aile ve Yiyecek (didn't use to)",
+    "tr": "Erkek kardeşlerim eskiden tatlı kek yemezdi.",
+    "ua": "Мої́ брати́ рані́ше не ї́ли соло́дкий торт.",
+    "uaPron": "moYİ braTI raNİşe ne Yİlı soLODkıy tort",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "My brothers didn't used to eat sweet cake.",
+        "pron": "may BRAdırz Dİdınt yuust tuu iit sviit keyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "My brothers don't usually eat sweet cake.",
+        "pron": "may BRAdırz dount YUUjuıli iit sviit keyk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "My brothers weren't use to eat sweet cake.",
+        "pron": "may BRAdırz vörnt yuus tuu iit sviit keyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "My brothers didn't use to make sweet cake.",
+        "pron": "may BRAdırz Dİdınt yuus tuu meyk sviit keyk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      },
+      {
+        "en": "My brothers didn't use to eat sweet cake.",
+        "pron": "may BRAdırz Dİdınt yuus tuu iit sviit keyk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma (Did ... use to?)",
+    "tr": "Sam eskiden erken trene biner miydi?",
+    "ua": "Чи Сем рані́ше сіда́в на ра́нній по́їзд?",
+    "uaPron": "çı sem raNİşe siDAV na RANniy POyizd",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Did Sam used to take the early train?",
+        "pron": "did sem yuust tuu teyk di ÖRli treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Sam use to' yazılmalıdır."
+      },
+      {
+        "en": "Did Sam use to take the early train?",
+        "pron": "did sem yuus tuu teyk di ÖRli treyn",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Sam usually take the early train?",
+        "pron": "daz sem YUUjuıli teyk di ÖRli treyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Sam use to' gerekir."
+      },
+      {
+        "en": "Was Sam use to take the early train?",
+        "pron": "vaz sem yuus tuu teyk di ÖRli treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Sam use to miss the early train?",
+        "pron": "did sem yuus tuu mis di ÖRli treyn",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'biner miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - İş ve Yürüyüş (Didn't ... use to?)",
+    "tr": "Sophia eskiden işe yalnız yürümez miydi?",
+    "ua": "Хіба́ Софі́я рані́ше не ходи́ла на робо́ту сама́?",
+    "uaPron": "hiBA soFİya raNİşe ne hoDIla na roBOtu saMA",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Sophia used to walk to work alone?",
+        "pron": "Dİdınt souFİİa yuust tuu vook tuu vörk ıLOUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Sophia usually walk to work alone?",
+        "pron": "DAZınt souFİİa YUUjuıli vook tuu vörk ıLOUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Sophia use to walk to work alone?",
+        "pron": "VOzınt souFİİa yuus tuu vook tuu vörk ıLOUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Sophia use to walk to work alone?",
+        "pron": "Dİdınt souFİİa yuus tuu vook tuu vörk ıLOUN",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Sophia use to drive to work alone?",
+        "pron": "Dİdınt souFİİa yuus tuu drayv tuu vörk ıLOUN",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürmek anlamındadır; Türkçe cümledeki 'yürümez miydi' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - İçecek ve Günlük Yaşam (Why did ... use to?)",
+    "tr": "Noah eskiden neden ılık süt içerdi?",
+    "ua": "Чому́ Ной рані́ше пив те́пле молоко́?",
+    "uaPron": "çoMU noy raNİşe pıv TEple moloKO",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Why did Noah use to drink warm milk?",
+        "pron": "vay did NOUı yuus tuu drink voorm milk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why did Noah used to drink warm milk?",
+        "pron": "vay did NOUı yuust tuu drink voorm milk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Why does Noah usually drink warm milk?",
+        "pron": "vay daz NOUı YUUjuıli drink voorm milk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi neden ılık süt içer' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Why Noah did use to drink warm milk?",
+        "pron": "vay NOUı did yuus tuu drink voorm milk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Noah') önce gelmelidir."
+      },
+      {
+        "en": "Why did Noah use to buy warm milk?",
+        "pron": "vay did NOUı yuus tuu bay voorm milk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içerdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sebep soruları 'Why + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form reason questions with 'used to' using 'Why + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Arkadaşlık ve Oyun (Used to + V1)",
+    "tr": "Arkadaşlarım dersten sonra eskiden oyunlar oynardı.",
+    "ua": "Мої́ дру́зі рані́ше гра́ли в і́гри пі́сля уро́ку.",
+    "uaPron": "moYİ DRUzi raNİşe HRAlı v İhrı PİSlya uROku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My friends use to play games after class.",
+        "pron": "may frendz yuus tuu pley geymz AFtır kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "My friends usually play games after class.",
+        "pron": "may frendz YUUjuıli pley geymz AFtır kles",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually play' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "My friends used to playing games after class.",
+        "pron": "may frendz yuust tuu PLEYing geymz AFtır kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "My friends used to play games after class.",
+        "pron": "may frendz yuust tuu pley geymz AFtır kles",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My friends used to watch games after class.",
+        "pron": "may frendz yuust tuu vaç geymz AFtır kles",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Günlük Yaşam (didn't use to)",
+    "tr": "Olivia eskiden soğuk çay içmezdi.",
+    "ua": "Олі́вія рані́ше не пила́ холо́дний чай.",
+    "uaPron": "oLİviya raNİşe ne pıLA hoLODnıy çay",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Olivia didn't use to drink cold tea.",
+        "pron": "ıLİviı Dİdınt yuus tuu drink kould tii",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Olivia didn't used to drink cold tea.",
+        "pron": "ıLİviı Dİdınt yuust tuu drink kould tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Olivia doesn't usually drink cold tea.",
+        "pron": "ıLİviı DAZınt YUUjuıli drink kould tii",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Olivia wasn't use to drink cold tea.",
+        "pron": "ıLİviı VOzınt yuus tuu drink kould tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Olivia didn't use to buy cold tea.",
+        "pron": "ıLİviı Dİdınt yuus tuu bay kould tii",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Aile ve Yüzme (Did ... use to?)",
+    "tr": "Kuzenlerin eskiden okulda yüzer miydi?",
+    "ua": "Чи твої́ двою́рідні брати́ рані́ше пла́вали в шко́лі?",
+    "uaPron": "çı tvoYİ dvoYURidni braTI raNİşe PLAvalı v ŞKOli",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did your cousins used to swim at school?",
+        "pron": "did yor KAzınz yuust tuu svim et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did your cousins use to' yazılmalıdır."
+      },
+      {
+        "en": "Do your cousins usually swim at school?",
+        "pron": "duu yor KAzınz YUUjuıli svim et skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did your cousins use to' gerekir."
+      },
+      {
+        "en": "Were your cousins use to swim at school?",
+        "pron": "vör yor KAzınz yuus tuu svim et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did your cousins use to run at school?",
+        "pron": "did yor KAzınz yuus tuu ran et skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'run' koşmak anlamındadır; Türkçe cümledeki 'yüzer miydi' ('swim') anlamını karşılamaz."
+      },
+      {
+        "en": "Did your cousins use to swim at school?",
+        "pron": "did yor KAzınz yuus tuu svim et skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - İş ve Günlük Yaşam (Didn't ... use to?)",
+    "tr": "Ryan eskiden şu dükkanda çalışmaz mıydı?",
+    "ua": "Хіба́ Ра́ян рані́ше не працюва́в у тій крамни́ці?",
+    "uaPron": "hiBA RAyan raNİşe ne pratsyuVAV u tiy kramNItsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Ryan used to work at that shop?",
+        "pron": "Dİdınt RAYın yuust tuu vörk et det şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Ryan use to work at that shop?",
+        "pron": "Dİdınt RAYın yuus tuu vörk et det şap",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Ryan usually work at that shop?",
+        "pron": "DAZınt RAYın YUUjuıli vörk et det şap",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Ryan use to work at that shop?",
+        "pron": "VOzınt RAYın yuus tuu vörk et det şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Ryan use to shop at that shop?",
+        "pron": "Dİdınt RAYın yuus tuu şap et det şap",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'shop' alışveriş yapmak anlamındadır; Türkçe cümledeki 'çalışmaz mıydı' ('work') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Yiyecek (Where did ... use to?)",
+    "tr": "Daniel eskiden taze balığı nereden satın alırdı?",
+    "ua": "Де Даніе́ль рані́ше купува́в сві́жу ри́бу?",
+    "uaPron": "de daniYEL raNİşe kupuVAV SVİju RIbu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did Daniel used to buy fresh fish?",
+        "pron": "veır did DENyıl yuust tuu bay freş fiş",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where does Daniel usually buy fresh fish?",
+        "pron": "veır daz DENyıl YUUjuıli bay freş fiş",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where did Daniel use to buy fresh fish?",
+        "pron": "veır did DENyıl yuus tuu bay freş fiş",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Daniel did use to buy fresh fish?",
+        "pron": "veır DENyıl did yuus tuu bay freş fiş",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Daniel') önce gelmelidir."
+      },
+      {
+        "en": "Where did Daniel use to eat fresh fish?",
+        "pron": "veır did DENyıl yuus tuu iit freş fiş",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yemek anlamındadır; Türkçe cümledeki 'satın alırdı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve Mutfak (Used to + V1)",
+    "tr": "Büyükannem eskiden tatlı çorba yapardı.",
+    "ua": "Моя́ бабу́ся рані́ше вари́ла соло́дкий суп.",
+    "uaPron": "moYA baBUsya raNİşe vaRIla soLODkıy sup",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My grandma use to make sweet soup.",
+        "pron": "may GRENDma yuus tuu meyk sviit suup",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "My grandma usually makes sweet soup.",
+        "pron": "may GRENDma YUUjuıli meyks sviit suup",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually makes' günümüzde devam eden bir alışkanlığı anlatır; geçmişteki alışkanlık için 'used to make' gerekir."
+      },
+      {
+        "en": "My grandma used to making sweet soup.",
+        "pron": "may GRENDma yuust tuu MEYking sviit suup",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('make') kullanılır."
+      },
+      {
+        "en": "My grandma used to make sweet soup.",
+        "pron": "may GRENDma yuust tuu meyk sviit suup",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My grandma used to buy sweet soup.",
+        "pron": "may GRENDma yuust tuu bay sviit suup",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'yapardı' ('make') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (make)' kullanılır.",
+    "expEN": "Use 'used to + base verb (make)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (make)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Meyve ve Beslenme (didn't use to)",
+    "tr": "Emma eskiden yeşil elma yemezdi.",
+    "ua": "Е́мма рані́ше не ї́ла зеле́ні я́блука.",
+    "uaPron": "EMma raNİşe ne Yİla zeLEni YAbluka",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Emma didn't use to eat green apples.",
+        "pron": "EMı Dİdınt yuus tuu iit griin Epılz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Emma didn't used to eat green apples.",
+        "pron": "EMı Dİdınt yuust tuu iit griin Epılz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Emma doesn't usually eat green apples.",
+        "pron": "EMı DAZınt YUUjuıli iit griin Epılz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "Emma wasn't use to eat green apples.",
+        "pron": "EMı VOzınt yuus tuu iit griin Epılz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Emma didn't use to wash green apples.",
+        "pron": "EMı Dİdınt yuus tuu vaş griin Epılz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - İş ve Yürüyüş (Did ... use to?)",
+    "tr": "Kevin eskiden işe yürür müydü?",
+    "ua": "Чи Ке́він рані́ше ходи́в пі́шки на робо́ту?",
+    "uaPron": "çı KEvin raNİşe hoDIV PİŞkı na roBOtu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Kevin used to walk to work?",
+        "pron": "did KEvın yuust tuu vook tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Kevin use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Kevin usually walk to work?",
+        "pron": "daz KEvın YUUjuıli vook tuu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did Kevin use to' gerekir."
+      },
+      {
+        "en": "Did Kevin use to walk to work?",
+        "pron": "did KEvın yuus tuu vook tuu vörk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Was Kevin use to walk to work?",
+        "pron": "vaz KEvın yuus tuu vook tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Kevin use to drive to work?",
+        "pron": "did KEvın yuus tuu drayv tuu vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürmek anlamındadır; Türkçe cümledeki 'yürür müydü' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Mahalle ve Yaşam (Didn't ... use to?)",
+    "tr": "David eskiden buranın yakınında yaşamaz mıydı?",
+    "ua": "Хіба́ Де́від рані́ше не жив тут по́ряд?",
+    "uaPron": "hiBA DEvid raNİşe ne jıv tut POryad",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't David used to live near here?",
+        "pron": "Dİdınt DEYvıd yuust tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't David usually live near here?",
+        "pron": "DAZınt DEYvıd YUUjuıli liv niır hiır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't David use to live near here?",
+        "pron": "VOzınt DEYvıd yuus tuu liv niır hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't David use to work near here?",
+        "pron": "Dİdınt DEYvıd yuus tuu vörk niır hiır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak anlamındadır; Türkçe cümledeki 'yaşamaz mıydı' ('live') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't David use to live near here?",
+        "pron": "Dİdınt DEYvıd yuus tuu liv niır hiır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Arkadaşlık ve Ziyaret (When did ... use to?)",
+    "tr": "Sarah seni eskiden ne zaman ziyaret ederdi?",
+    "ua": "Коли́ Са́ра рані́ше відві́дувала те́бе?",
+    "uaPron": "koLI SAra raNİşe vidVİduvala TEbe",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "When did Sarah used to visit you?",
+        "pron": "ven did SErı yuust tuu Vİzit yuu",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "When did Sarah use to visit you?",
+        "pron": "ven did SErı yuus tuu Vİzit yuu",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When does Sarah usually visit you?",
+        "pron": "ven daz SErı YUUjuıli Vİzit yuu",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne zaman ziyaret eder' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "When Sarah did use to visit you?",
+        "pron": "ven SErı did yuus tuu Vİzit yuu",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Sarah') önce gelmelidir."
+      },
+      {
+        "en": "When did Sarah use to call you?",
+        "pron": "ven did SErı yuus tuu kool yuu",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' aramak anlamındadır; Türkçe cümledeki 'ziyaret ederdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Okuma ve Gece Rutini (Used to + V1)",
+    "tr": "Hannah geceleri eskiden kısa hikayeler okurdu.",
+    "ua": "Ха́нна рані́ше чита́ла коро́ткі істо́рії вночі́.",
+    "uaPron": "HANna raNİşe çıTAla koROTki isTOriyi vnoÇİ",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Hannah used to read short stories at night.",
+        "pron": "HEnı yuust tuu riid şoort STOOriz et nayt",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hannah use to read short stories at night.",
+        "pron": "HEnı yuus tuu riid şoort STOOriz et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Hannah usually reads short stories at night.",
+        "pron": "HEnı YUUjuıli riidz şoort STOOriz et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually reads' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to read' gerekir."
+      },
+      {
+        "en": "Hannah used to reading short stories at night.",
+        "pron": "HEnı yuust tuu Rİİding şoort STOOriz et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('read') kullanılır."
+      },
+      {
+        "en": "Hannah used to write short stories at night.",
+        "pron": "HEnı yuust tuu rayt şoort STOOriz et nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'write' yazmak anlamındadır; Türkçe cümledeki 'okurdu' ('read') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (read)' kullanılır.",
+    "expEN": "Use 'used to + base verb (read)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (read)'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Yiyecek ve Tercih (didn't use to)",
+    "tr": "Liam eskiden tatlı kek yemezdi.",
+    "ua": "Лі́ам рані́ше не їв соло́дкий торт.",
+    "uaPron": "Lİam raNİşe ne yiv soLODkıy tort",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Liam didn't used to eat sweet cake.",
+        "pron": "Lİİım Dİdınt yuust tuu iit sviit keyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Liam doesn't usually eat sweet cake.",
+        "pron": "Lİİım DAZınt YUUjuıli iit sviit keyk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('eskiden') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "Liam wasn't use to eat sweet cake.",
+        "pron": "Lİİım VOzınt yuus tuu iit sviit keyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Liam didn't use to eat sweet cake.",
+        "pron": "Lİİım Dİdınt yuus tuu iit sviit keyk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Liam didn't use to bake sweet cake.",
+        "pron": "Lİİım Dİdınt yuus tuu beyk sviit keyk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'bake' fırında pişirmek anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Arkadaşlık ve Yüzme (Did ... use to?)",
+    "tr": "Arkadaşların okuldan sonra eskiden yüzer miydi?",
+    "ua": "Чи твої́ дру́зі рані́ше пла́вали пі́сля шко́ли?",
+    "uaPron": "çı tvoYİ DRUzi raNİşe PLAvalı PİSlya ŞKOlı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did your friends used to swim after school?",
+        "pron": "did yor frendz yuust tuu svim AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did your friends use to' yazılmalıdır."
+      },
+      {
+        "en": "Do your friends usually swim after school?",
+        "pron": "duu yor frendz YUUjuıli svim AFtır skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık için 'Did your friends use to' gerekir."
+      },
+      {
+        "en": "Did your friends use to swim after school?",
+        "pron": "did yor frendz yuus tuu svim AFtır skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Were your friends use to swim after school?",
+        "pron": "vör yor frendz yuus tuu svim AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did your friends use to play after school?",
+        "pron": "did yor frendz yuus tuu pley AFtır skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'play' oyun oynamak anlamındadır; Türkçe cümledeki 'yüzer miydi' ('swim') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - İş ve Dükkan (Didn't ... use to?)",
+    "tr": "Clara eskiden bu dükkanda çalışmaz mıydı?",
+    "ua": "Хіба́ Кла́ра рані́ше не працюва́ла в цій крамни́ці?",
+    "uaPron": "hiBA KLAra raNİşe ne pratsyuVAla v tsiy kramNItsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't Clara used to work at this shop?",
+        "pron": "Dİdınt KLAra yuust tuu vörk et dis şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Clara usually work at this shop?",
+        "pron": "DAZınt KLAra YUUjuıli vörk et dis şap",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('eskiden') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Clara use to work at this shop?",
+        "pron": "VOzınt KLAra yuus tuu vörk et dis şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Clara use to shop at this shop?",
+        "pron": "Dİdınt KLAra yuus tuu şap et dis şap",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'shop' alışveriş yapmak anlamındadır; Türkçe cümledeki 'çalışmaz mıydı' ('work') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't Clara use to work at this shop?",
+        "pron": "Dİdınt KLAra yuus tuu vörk et dis şap",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Yiyecek (Where did ... use to?)",
+    "tr": "Daniel eskiden sıcak ekmeği nereden satın alırdı?",
+    "ua": "Де Даніе́ль рані́ше купува́в те́плий хліб?",
+    "uaPron": "de daniYEL raNİşe kupuVAV TEplıy hlib",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where did Daniel used to buy warm bread?",
+        "pron": "veır did DENyıl yuust tuu bay voorm bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where did Daniel use to buy warm bread?",
+        "pron": "veır did DENyıl yuus tuu bay voorm bred",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where does Daniel usually buy warm bread?",
+        "pron": "veır daz DENyıl YUUjuıli bay voorm bred",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('eskiden') sormaktadır."
+      },
+      {
+        "en": "Where Daniel did use to buy warm bread?",
+        "pron": "veır DENyıl did yuus tuu bay voorm bred",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Daniel') önce gelmelidir."
+      },
+      {
+        "en": "Where did Daniel use to eat warm bread?",
+        "pron": "veır did DENyıl yuus tuu iit voorm bred",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yemek anlamındadır; Türkçe cümledeki 'satın alırdı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Okul ve Ulaşım (Used to + V1)",
+    "tr": "Sarah ve Emily her sabah okula bisikletlerine binerlerdi.",
+    "ua": "Са́ра та Е́мілі рані́ше ї́здили на свої́х велосипе́дах до шко́ли щора́нку.",
+    "uaPron": "SAra ta Emili raNİşe YİZdıli na svoYİH velosıPEdah do ŞKOlı şçoRANku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Sarah and Emily use to ride their bicycles to school every morning.",
+        "pron": "SErı end Emıli yuus tuu rayd deır BAYsıkılz tuu skuul EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Sarah and Emily usually ride their bicycles to school every morning.",
+        "pron": "SErı end Emıli YUUjuıli rayd deır BAYsıkılz tuu skuul EVri MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually ride' günümüzde devam eden bir rutini anlatır; geçmişte kalmış alışkanlık için 'used to ride' gerekir."
+      },
+      {
+        "en": "Sarah and Emily used to ride their bicycles to school every morning.",
+        "pron": "SErı end Emıli yuust tuu rayd deır BAYsıkılz tuu skuul EVri MOORning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah and Emily used to riding their bicycles to school every morning.",
+        "pron": "SErı end Emıli yuust tuu RAYding deır BAYsıkılz tuu skuul EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('ride') kullanılır."
+      },
+      {
+        "en": "Sarah and Emily used to carry their bicycles to school every morning.",
+        "pron": "SErı end Emıli yuust tuu KEri deır BAYsıkılz tuu skuul EVri MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'carry' taşımak anlamındadır; Türkçe cümledeki 'binerlerdi' ('ride') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (ride)' kullanılır.",
+    "expEN": "Use 'used to + base verb (ride)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (ride)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Beslenme ve Çocukluk (didn't use to)",
+    "tr": "David çocukken taze sebzeler yemezdi.",
+    "ua": "Де́від рані́ше не їв сві́жі о́вочі, коли́ був дити́ною.",
+    "uaPron": "DEvid raNİşe ne yiv SVİji Ovoçi, koLI buv dıTInoyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "David didn't use to eat fresh vegetables when he was a child.",
+        "pron": "DEYvıd Dİdınt yuus tuu iit freş VECtıbılz ven hii vaz ı çayld",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "David didn't used to eat fresh vegetables when he was a child.",
+        "pron": "DEYvıd Dİdınt yuust tuu iit freş VECtıbılz ven hii vaz ı çayld",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "David doesn't usually eat fresh vegetables when he was a child.",
+        "pron": "DEYvıd DAZınt YUUjuıli iit freş VECtıbılz ven hii vaz ı çayld",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually eat' şimdiki zaman yapısıdır ve geçmiş zaman bildiren 'when he was a child' ifadesiyle kullanılamaz."
+      },
+      {
+        "en": "David wasn't use to eat fresh vegetables when he was a child.",
+        "pron": "DEYvıd VOzınt yuus tuu iit freş VECtıbılz ven hii vaz ı çayld",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "David didn't use to cook fresh vegetables when he was a child.",
+        "pron": "DEYvıd Dİdınt yuus tuu kuk freş VECtıbılz ven hii vaz ı çayld",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cook' pişirmek anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Aile ve Tatil (Did ... use to?)",
+    "tr": "Kevin her yaz köyde büyükanne ve büyükbabasını ziyaret eder miydi?",
+    "ua": "Чи Ке́він рані́ше відві́дував дідуся́ й бабу́сю в селі́ щолі́та?",
+    "uaPron": "çı KEvin raNİşe vidVİduvav diduSYA y baBUsyu v seLİ şçoLİta",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Kevin used to visit his grandparents in the village every summer?",
+        "pron": "did KEvın yuust tuu Vİzit hiz GRENDperınts in dı Vİlıc EVri SAmır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Kevin use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Kevin usually visit his grandparents in the village every summer?",
+        "pron": "daz KEvın YUUjuıli Vİzit hiz GRENDperınts in dı Vİlıc EVri SAmır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki alışkanlığı sorar; geçmişteki alışkanlık ('ziyaret eder miydi') için 'Did Kevin use to' gerekir."
+      },
+      {
+        "en": "Was Kevin use to visit his grandparents in the village every summer?",
+        "pron": "vaz KEvın yuus tuu Vİzit hiz GRENDperınts in dı Vİlıc EVri SAmır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Kevin use to call his grandparents in the village every summer?",
+        "pron": "did KEvın yuus tuu kool hiz GRENDperınts in dı Vİlıc EVri SAmır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' aramak anlamındadır; Türkçe cümledeki 'ziyaret eder miydi' ('visit') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Kevin use to visit his grandparents in the village every summer?",
+        "pron": "did KEvın yuus tuu Vİzit hiz GRENDperınts in dı Vİlıc EVri SAmır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Spor ve Arkadaşlık (Didn't ... use to?)",
+    "tr": "Rachel okuldan sonra sınıf arkadaşlarıyla basketbol oynamaz mıydı?",
+    "ua": "Хіба́ Ре́йчел рані́ше не гра́ла в баскетбо́л зі свої́ми однокла́сниками пі́сля шко́ли?",
+    "uaPron": "hiBA REYçel raNİşe ne HRAla v basketBOL zi svoYİmı odnoKLASnıkamı PİSlya ŞKOlı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Rachel used to play basketball with her classmates after school?",
+        "pron": "Dİdınt REYçıl yuust tuu pley BESkıtbool vit hör KLESmeyts AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Rachel use to play basketball with her classmates after school?",
+        "pron": "Dİdınt REYçıl yuus tuu pley BESkıtbool vit hör KLESmeyts AFtır skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Rachel usually play basketball with her classmates after school?",
+        "pron": "DAZınt REYçıl YUUjuıli pley BESkıtbool vit hör KLESmeyts AFtır skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('oynamaz mıydı') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Rachel use to play basketball with her classmates after school?",
+        "pron": "VOzınt REYçıl yuus tuu pley BESkıtbool vit hör KLESmeyts AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Rachel use to watch basketball with her classmates after school?",
+        "pron": "Dİdınt REYçıl yuus tuu vaç BESkıtbool vit hör KLESmeyts AFtır skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynamaz mıydı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Boş Zaman ve Yüzme (Where did ... use to?)",
+    "tr": "Daniel ve Ryan ılık hafta sonlarında nereye yüzmeye giderlerdi?",
+    "ua": "Куди́ Даніе́ль і Ра́ян рані́ше ходи́ли пла́вати те́плими вихідни́ми?",
+    "uaPron": "kuDI daniYEL i RAyan raNİşe hoDIlı PLAvatı TEplımı vıhidNImı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where did Daniel and Ryan used to go swimming on warm weekends?",
+        "pron": "veır did DENyıl end RAYın yuust tuu gou SVİming on voorm Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where do Daniel and Ryan usually go swimming on warm weekends?",
+        "pron": "veır duu DENyıl end RAYın YUUjuıli gou SVİming on voorm Vİİkendz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereye yüzmeye giderler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('giderlerdi') sormaktadır."
+      },
+      {
+        "en": "Where Daniel and Ryan did use to go swimming on warm weekends?",
+        "pron": "veır DENyıl end RAYın did yuus tuu gou SVİming on voorm Vİİkendz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Daniel and Ryan') önce gelmelidir."
+      },
+      {
+        "en": "Where did Daniel and Ryan use to go swimming on warm weekends?",
+        "pron": "veır did DENyıl end RAYın yuus tuu gou SVİming on voorm Vİİkendz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where did Daniel and Ryan use to go shopping on warm weekends?",
+        "pron": "veır did DENyıl end RAYın yuus tuu ŞAping on voorm Vİİkendz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'go shopping' alışverişe gitmek anlamındadır; Türkçe cümledeki 'yüzmeye giderlerdi' ('go swimming') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Arkadaşlık ve İletişim (Used to + V1)",
+    "tr": "Elena her ay en yakın arkadaşına uzun mektuplar yazardı.",
+    "ua": "Еле́на рані́ше писа́ла до́вгі листи́ свої́й найкра́щій по́друзі щомі́сяця.",
+    "uaPron": "eLEna raNİşe pıSAla DOVhi lısTI svoYİY nayKRAşçiy POdruzi şçoMİsyatsya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Elena use to write long letters to her best friend every month.",
+        "pron": "eLEnı yuus tuu rayt long LEtırz tuu hör best frend EVri manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Elena usually writes long letters to her best friend every month.",
+        "pron": "eLEnı YUUjuıli rayts long LEtırz tuu hör best frend EVri manθ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually writes' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to write' gerekir."
+      },
+      {
+        "en": "Elena used to writing long letters to her best friend every month.",
+        "pron": "eLEnı yuust tuu RAYting long LEtırz tuu hör best frend EVri manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('write') kullanılır."
+      },
+      {
+        "en": "Elena used to write long letters to her best friend every month.",
+        "pron": "eLEnı yuust tuu rayt long LEtırz tuu hör best frend EVri manθ",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Elena used to read long letters to her best friend every month.",
+        "pron": "eLEnı yuust tuu riid long LEtırz tuu hör best frend EVri manθ",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'read' okumak anlamındadır; Türkçe cümledeki 'yazardı' ('write') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (write)' kullanılır.",
+    "expEN": "Use 'used to + base verb (write)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (write)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Toplu Taşıma (didn't use to)",
+    "tr": "Lucas ve Nathan işe kalabalık otobüse binmezlerdi.",
+    "ua": "Лу́кас і Не́йтан рані́ше не сіда́ли на перепо́внений авто́бус на робо́ту.",
+    "uaPron": "LUkas i NEYtan raNİşe ne siDAlı na perePOVnenıy avTObus na roBOtu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Lucas and Nathan didn't used to take the crowded bus to work.",
+        "pron": "LUUkıs end NEYθın Dİdınt yuust tuu teyk dı KRAUdıd bas tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Lucas and Nathan didn't use to take the crowded bus to work.",
+        "pron": "LUUkıs end NEYθın Dİdınt yuus tuu teyk dı KRAUdıd bas tuu vörk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Lucas and Nathan don't usually take the crowded bus to work.",
+        "pron": "LUUkıs end NEYθın dount YUUjuıli teyk dı KRAUdıd bas tuu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually take' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('binmezlerdi') için 'didn't use to take' gerekir."
+      },
+      {
+        "en": "Lucas and Nathan weren't use to take the crowded bus to work.",
+        "pron": "LUUkıs end NEYθın vörnt yuus tuu teyk dı KRAUdıd bas tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Lucas and Nathan didn't use to miss the crowded bus to work.",
+        "pron": "LUUkıs end NEYθın Dİdınt yuus tuu mis dı KRAUdıd bas tuu vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binmezlerdi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Komşuluk ve Mutfak (Did ... use to?)",
+    "tr": "Chloe hafta sonları komşuları için lezzetli kurabiyeler pişirir miydi?",
+    "ua": "Чи Хло́я рані́ше пекла́ смачне́ пе́чиво для свої́х сусі́дів на вихідни́х?",
+    "uaPron": "çı HLOya raNİşe pekLA smaçNE PEçıvo dlya svoYİH suSİdiv na vıhidNIH",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Chloe use to bake delicious cookies for her neighbors on weekends?",
+        "pron": "did KLOUi yuus tuu beyk dıLİşıs KUkiz for hör NEYbırz on Vİİkendz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Chloe used to bake delicious cookies for her neighbors on weekends?",
+        "pron": "did KLOUi yuust tuu beyk dıLİşıs KUkiz for hör NEYbırz on Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Chloe use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Chloe usually bake delicious cookies for her neighbors on weekends?",
+        "pron": "daz KLOUi YUUjuıli beyk dıLİşıs KUkiz for hör NEYbırz on Vİİkendz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('pişirir miydi') için 'Did Chloe use to' gerekir."
+      },
+      {
+        "en": "Was Chloe use to bake delicious cookies for her neighbors on weekends?",
+        "pron": "vaz KLOUi yuus tuu beyk dıLİşıs KUkiz for hör NEYbırz on Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Chloe use to buy delicious cookies for her neighbors on weekends?",
+        "pron": "did KLOUi yuus tuu bay dıLİşıs KUkiz for hör NEYbırz on Vİİkendz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'pişirir miydi' ('bake') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Okul (Didn't ... use to?)",
+    "tr": "Olivia büyük okul sınavlarından önce çok gergin hissetmez miydi?",
+    "ua": "Хіба́ Олі́вія рані́ше не почува́лася ду́же нерво́вою пе́ред вели́кими шкільни́ми і́спитами?",
+    "uaPron": "hiBA oLİviya raNİşe ne poçuVAlasya DUje nerVOvoyu PEred veLIkımı şkilNImı İSpıtamı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't Olivia used to feel very nervous before big school exams?",
+        "pron": "Dİdınt ıLİviı yuust tuu fiil VEri NÖRvıs biFOOR big skuul igZEMZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Olivia usually feel very nervous before big school exams?",
+        "pron": "DAZınt ıLİviı YUUjuıli fiil VEri NÖRvıs biFOOR big skuul igZEMZ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Olivia use to feel very nervous before big school exams?",
+        "pron": "VOzınt ıLİviı yuus tuu fiil VEri NÖRvıs biFOOR big skuul igZEMZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Olivia use to look very happy before big school exams?",
+        "pron": "Dİdınt ıLİviı yuus tuu luk VEri HEpi biFOOR big skuul igZEMZ",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'look very happy' çok mutlu görünmek anlamındadır; 'çok gergin hissetmek' ('feel very nervous') anlamını vermez."
+      },
+      {
+        "en": "Didn't Olivia use to feel very nervous before big school exams?",
+        "pron": "Dİdınt ıLİviı yuus tuu fiil VEri NÖRvıs biFOOR big skuul igZEMZ",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Hava Durumu ve Günlük Yaşam (Why did ... use to?)",
+    "tr": "Ryan güneşli havada neden ağır bir şemsiye taşırdı?",
+    "ua": "Чому́ Ра́ян рані́ше носи́в важку́ парасо́льку в со́нячну пого́ду?",
+    "uaPron": "çoMU RAyan raNİşe noSIV vajKU paraSOLku v SOnyaçnu poHOdu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why did Ryan used to carry a heavy umbrella in sunny weather?",
+        "pron": "vay did RAYın yuust tuu KEri ı HEvi amBRElı in SAni VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Why does Ryan usually carry a heavy umbrella in sunny weather?",
+        "pron": "vay daz RAYın YUUjuıli KEri ı HEvi amBRElı in SAni VEdır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi neden taşır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('taşırdı') sormaktadır."
+      },
+      {
+        "en": "Why did Ryan use to carry a heavy umbrella in sunny weather?",
+        "pron": "vay did RAYın yuus tuu KEri ı HEvi amBRElı in SAni VEdır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why Ryan did use to carry a heavy umbrella in sunny weather?",
+        "pron": "vay RAYın did yuus tuu KEri ı HEvi amBRElı in SAni VEdır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Ryan') önce gelmelidir."
+      },
+      {
+        "en": "Why did Ryan use to buy a heavy umbrella in sunny weather?",
+        "pron": "vay did RAYın yuus tuu bay ı HEvi amBRElı in SAni VEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'taşırdı' ('carry') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sebep soruları 'Why + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form reason questions with 'used to' using 'Why + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Spor ve Günlük Yaşam (Used to + V1)",
+    "tr": "Noah her öğleden sonra parkta kırmızı bisikletine binerdi.",
+    "ua": "Ной рані́ше ката́вся на своє́му черво́ному велосипе́ді в па́рку щодня́ пі́сля обі́ду.",
+    "uaPron": "noy raNİşe kaTAVsya na svoYEmu çerVOnomu velosıPEdi v PARku şçoDNYA PİSlya oBİdu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Noah use to ride his red bicycle in the park every afternoon.",
+        "pron": "NOUı yuus tuu rayd hiz red BAYsıkıl in dı paark EVri eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Noah used to ride his red bicycle in the park every afternoon.",
+        "pron": "NOUı yuust tuu rayd hiz red BAYsıkıl in dı paark EVri eftırNUUN",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Noah usually rides his red bicycle in the park every afternoon.",
+        "pron": "NOUı YUUjuıli raydz hiz red BAYsıkıl in dı paark EVri eftırNUUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually rides' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to ride' gerekir."
+      },
+      {
+        "en": "Noah used to riding his red bicycle in the park every afternoon.",
+        "pron": "NOUı yuust tuu RAYding hiz red BAYsıkıl in dı paark EVri eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('ride') kullanılır."
+      },
+      {
+        "en": "Noah used to wash his red bicycle in the park every afternoon.",
+        "pron": "NOUı yuust tuu vaş hiz red BAYsıkıl in dı paark EVri eftırNUUN",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'binerdi' ('ride') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (ride)' kullanılır.",
+    "expEN": "Use 'used to + base verb (ride)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (ride)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Mevsimler (didn't use to)",
+    "tr": "Anna ve Lily soğuk kışlar boyunca tatlı çay içmezlerdi.",
+    "ua": "А́нна та Лі́лі рані́ше не пи́ли соло́дкий чай під час холо́дних зим.",
+    "uaPron": "ANna ta Lİli raNİşe ne PIlı soLODkıy çay pid ças hoLODnıh zım",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Anna and Lily didn't used to drink sweet tea during cold winters.",
+        "pron": "Enı end Lİli Dİdınt yuust tuu drink sviit tii DUUring kould VİNtırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Anna and Lily don't usually drink sweet tea during cold winters.",
+        "pron": "Enı end Lİli dount YUUjuıli drink sviit tii DUUring kould VİNtırz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezlerdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Anna and Lily weren't use to drink sweet tea during cold winters.",
+        "pron": "Enı end Lİli vörnt yuus tuu drink sviit tii DUUring kould VİNtırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Anna and Lily didn't use to make sweet tea during cold winters.",
+        "pron": "Enı end Lİli Dİdınt yuus tuu meyk sviit tii DUUring kould VİNtırz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/demlemek anlamındadır; Türkçe cümledeki 'içmezlerdi' ('drink') anlamını karşılamaz."
+      },
+      {
+        "en": "Anna and Lily didn't use to drink sweet tea during cold winters.",
+        "pron": "Enı end Lİli Dİdınt yuus tuu drink sviit tii DUUring kould VİNtırz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Doğa ve Evcil Hayvan (Did ... use to?)",
+    "tr": "Liam sessiz ormanda küçük köpeğini gezdirir miydi?",
+    "ua": "Чи Лі́ам рані́ше вигу́лював свого́ мале́нького соба́ку в ти́хому лі́сі?",
+    "uaPron": "çı Lİam raNİşe vıHUlyuvav svoHO maLENkoho soBAku v TIhomu Lİsi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Liam used to walk his little dog in the quiet forest?",
+        "pron": "did Lİİım yuust tuu vook hiz Lİtıl daag in dı KVAYıt FOOrıst",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Liam use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Liam usually walk his little dog in the quiet forest?",
+        "pron": "daz Lİİım YUUjuıli vook hiz Lİtıl daag in dı KVAYıt FOOrıst",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('gezdirir miydi') için 'Did Liam use to' gerekir."
+      },
+      {
+        "en": "Did Liam use to walk his little dog in the quiet forest?",
+        "pron": "did Lİİım yuus tuu vook hiz Lİtıl daag in dı KVAYıt FOOrıst",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Was Liam use to walk his little dog in the quiet forest?",
+        "pron": "vaz Lİİım yuus tuu vook hiz Lİtıl daag in dı KVAYıt FOOrıst",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Liam use to feed his little dog in the quiet forest?",
+        "pron": "did Lİİım yuus tuu fiid hiz Lİtıl daag in dı KVAYıt FOOrıst",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'feed' beslemek anlamındadır; Türkçe cümledeki 'gezdirir miydi' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Aile ve Bahçe (Didn't ... use to?)",
+    "tr": "Anne baban küçük bahçelerinde taze domates yetiştirmez miydi?",
+    "ua": "Хіба́ твої́ батьки́ рані́ше не виро́щували сві́жі помідо́ри у своє́му мале́нькому саду́?",
+    "uaPron": "hiBA tvoYİ batKI raNİşe ne vıROşçuvalı SVİji pomiDOrı u svoYEmu maLENkomu saDU",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't your parents use to grow fresh tomatoes in their small garden?",
+        "pron": "Dİdınt yor PERınts yuus tuu grou freş tıMEYtouz in deır smool GAARdın",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't your parents used to grow fresh tomatoes in their small garden?",
+        "pron": "Dİdınt yor PERınts yuust tuu grou freş tıMEYtouz in deır smool GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Don't your parents usually grow fresh tomatoes in their small garden?",
+        "pron": "dount yor PERınts YUUjuıli grou freş tıMEYtouz in deır smool GAARdın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Don't ... usually' şimdiki zamanı sorar; geçmişteki durum ('yetiştirmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Weren't your parents use to grow fresh tomatoes in their small garden?",
+        "pron": "vörnt yor PERınts yuus tuu grou freş tıMEYtouz in deır smool GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Weren't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't your parents use to sell fresh tomatoes in their small garden?",
+        "pron": "Dİdınt yor PERınts yuus tuu sel freş tıMEYtouz in deır smool GAARdın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sell' satmak anlamındadır; Türkçe cümledeki 'yetiştirmez miydi' ('grow') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Spor ve Yüzme (When did ... use to?)",
+    "tr": "Sophia ve Grace havuzda ne zaman yüzme antrenmanı yaparlardı?",
+    "ua": "Коли́ Софі́я та Грейс рані́ше тренува́лися пла́вати в басе́йні?",
+    "uaPron": "koLI soFİya ta hreys raNİşe trenuVAlısya PLAvatı v baSEYni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "When did Sophia and Grace used to practice swimming at the pool?",
+        "pron": "ven did souFİİa end greys yuust tuu PREktıs SVİming et dı puul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "When do Sophia and Grace usually practice swimming at the pool?",
+        "pron": "ven duu souFİİa end greys YUUjuıli PREktıs SVİming et dı puul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne zaman yüzme antrenmanı yaparlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('yaparlardı') sormaktadır."
+      },
+      {
+        "en": "When Sophia and Grace did use to practice swimming at the pool?",
+        "pron": "ven souFİİa end greys did yuus tuu PREktıs SVİming et dı puul",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Sophia and Grace') önce gelmelidir."
+      },
+      {
+        "en": "When did Sophia and Grace use to practice swimming at the pool?",
+        "pron": "ven did souFİİa end greys yuus tuu PREktıs SVİming et dı puul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When did Sophia and Grace use to watch swimming at the pool?",
+        "pron": "ven did souFİİa end greys yuus tuu vaç SVİming et dı puul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'antrenmanı yaparlardı' ('practice') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve Mutfak (Used to + V1)",
+    "tr": "Hannah her pazar ailesi için sıcak elmalı turtalar pişirirdi.",
+    "ua": "Ха́нна рані́ше пекла́ те́плі я́блучні пироги́ для своє́ї роди́ни щонеді́лі.",
+    "uaPron": "HANna raNİşe pekLA TEpli YAbluçni pıroHI dlya svoYEyi roDInı şçoneDİli",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Hannah use to bake warm apple pies for her family every Sunday.",
+        "pron": "HEnı yuus tuu beyk voorm Epıl payz for hör FEmıli EVri SANdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Hannah usually bakes warm apple pies for her family every Sunday.",
+        "pron": "HEnı YUUjuıli beyks voorm Epıl payz for hör FEmıli EVri SANdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually bakes' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to bake' gerekir."
+      },
+      {
+        "en": "Hannah used to baking warm apple pies for her family every Sunday.",
+        "pron": "HEnı yuust tuu BEYking voorm Epıl payz for hör FEmıli EVri SANdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('bake') kullanılır."
+      },
+      {
+        "en": "Hannah used to buy warm apple pies for her family every Sunday.",
+        "pron": "HEnı yuust tuu bay voorm Epıl payz for hör FEmıli EVri SANdey",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'pişirirdi' ('bake') anlamını karşılamaz."
+      },
+      {
+        "en": "Hannah used to bake warm apple pies for her family every Sunday.",
+        "pron": "HEnı yuust tuu beyk voorm Epıl payz for hör FEmıli EVri SANdey",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (bake)' kullanılır.",
+    "expEN": "Use 'used to + base verb (bake)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (bake)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Toplu Taşıma (didn't use to)",
+    "tr": "Jack ve erkek kardeşi kalabalık akşam trenine binmezlerdi.",
+    "ua": "Джек і його́ брат рані́ше не сіда́ли на перепо́внений вечі́рній по́їзд.",
+    "uaPron": "djek i yoHO brat raNİşe ne siDAlı na perePOVnenıy veÇİRniy POyizd",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Jack and his brother didn't used to take the crowded evening train.",
+        "pron": "cek end hiz BRAdır Dİdınt yuust tuu teyk dı KRAUdıd İİVning treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Jack and his brother don't usually take the crowded evening train.",
+        "pron": "cek end hiz BRAdır dount YUUjuıli teyk dı KRAUdıd İİVning treyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually take' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('binmezlerdi') için 'didn't use to take' gerekir."
+      },
+      {
+        "en": "Jack and his brother didn't use to take the crowded evening train.",
+        "pron": "cek end hiz BRAdır Dİdınt yuus tuu teyk dı KRAUdıd İİVning treyn",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Jack and his brother weren't use to take the crowded evening train.",
+        "pron": "cek end hiz BRAdır vörnt yuus tuu teyk dı KRAUdıd İİVning treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Jack and his brother didn't use to miss the crowded evening train.",
+        "pron": "cek end hiz BRAdır Dİdınt yuus tuu mis dı KRAUdıd İİVning treyn",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binmezlerdi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Müzik ve Sanat (Did ... use to?)",
+    "tr": "Clara kasabadaki küçük konserlerde piyano çalar mıydı?",
+    "ua": "Чи Кла́ра рані́ше гра́ла на піані́но на мале́ньких конце́ртах у місте́чку?",
+    "uaPron": "çı KLAra raNİşe HRAla na piaNİno na maLENkıh konTSERtah u misTEçku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Did Clara used to play the piano at small concerts in town?",
+        "pron": "did KLAra yuust tuu pley dı piEnou et smool KANsırts in taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Clara use to' yazılmalıdır."
+      },
+      {
+        "en": "Did Clara use to play the piano at small concerts in town?",
+        "pron": "did KLAra yuus tuu pley dı piEnou et smool KANsırts in taun",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Clara usually play the piano at small concerts in town?",
+        "pron": "daz KLAra YUUjuıli pley dı piEnou et smool KANsırts in taun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('çalar mıydı') için 'Did Clara use to' gerekir."
+      },
+      {
+        "en": "Was Clara use to play the piano at small concerts in town?",
+        "pron": "vaz KLAra yuus tuu pley dı piEnou et smool KANsırts in taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Clara use to carry the piano at small concerts in town?",
+        "pron": "did KLAra yuus tuu KEri dı piEnou et smool KANsırts in taun",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'carry' taşımak anlamındadır; Türkçe cümledeki 'çalar mıydı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Arkadaşlık ve Okul (Didn't ... use to?)",
+    "tr": "Ethan en yakın arkadaşıyla kütüphaneye yürümez miydi?",
+    "ua": "Хіба́ І́тан рані́ше не ходи́в пі́шки до бібліоте́ки зі свої́м найкра́щим дру́гом?",
+    "uaPron": "hiBA İtan raNİşe ne hoDIV PİŞkı do biblioTEkı zi svoYİM nayKRAşçım DRUhom",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Ethan used to walk to the library with his best friend?",
+        "pron": "Dİdınt İİθın yuust tuu vook tuu dı LAYbreri vit hiz best frend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Ethan usually walk to the library with his best friend?",
+        "pron": "DAZınt İİθın YUUjuıli vook tuu dı LAYbreri vit hiz best frend",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('yürümez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Ethan use to walk to the library with his best friend?",
+        "pron": "VOzınt İİθın yuus tuu vook tuu dı LAYbreri vit hiz best frend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Ethan use to walk to the library with his best friend?",
+        "pron": "Dİdınt İİθın yuus tuu vook tuu dı LAYbreri vit hiz best frend",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Ethan use to drive to the library with his best friend?",
+        "pron": "Dİdınt İİθın yuus tuu drayv tuu dı LAYbreri vit hiz best frend",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürmek anlamındadır; Türkçe cümledeki 'yürümez miydi' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Seyahat (How did ... use to?)",
+    "tr": "Emily ve Julia büyükannelerinin evine nasıl seyahat ederlerdi?",
+    "ua": "Як Е́мілі та Джу́лія рані́ше подорожува́ли до буди́нку своє́ї бабу́сі?",
+    "uaPron": "yak Emili ta DJUliya raNİşe podorojuVAlı do buDInku svoYEyi baBUsi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "How did Emily and Julia use to travel to their grandmother's house?",
+        "pron": "hau did Emıli end CUUliı yuus tuu TREvıl tuu deır GRENDmadırz haus",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How did Emily and Julia used to travel to their grandmother's house?",
+        "pron": "hau did Emıli end CUUliı yuust tuu TREvıl tuu deır GRENDmadırz haus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "How do Emily and Julia usually travel to their grandmother's house?",
+        "pron": "hau duu Emıli end CUUliı YUUjuıli TREvıl tuu deır GRENDmadırz haus",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nasıl seyahat ederler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('ederlerdi') sormaktadır."
+      },
+      {
+        "en": "How Emily and Julia did use to travel to their grandmother's house?",
+        "pron": "hau Emıli end CUUliı did yuus tuu TREvıl tuu deır GRENDmadırz haus",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Emily and Julia') önce gelmelidir."
+      },
+      {
+        "en": "How did Emily and Julia use to walk to their grandmother's house?",
+        "pron": "hau did Emıli end CUUliı yuus tuu vook tuu deır GRENDmadırz haus",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürümek anlamındadır; Türkçe cümledeki genel 'seyahat ederlerdi' ('travel') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yöntem soruları 'How + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form manner questions with 'used to' using 'How + did + subject + use to + base verb'.",
+    "expUA": "Питання про спосіб дії з 'used to' утворюються за формулою 'How + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Spor ve Okul (Used to + V1)",
+    "tr": "David ve Kevin okuldan sonra parkta masa tenisi oynarlardı.",
+    "ua": "Де́від і Ке́він рані́ше гра́ли в насті́льний те́ніс у па́рку пі́сля шко́ли.",
+    "uaPron": "DEvid i KEvin raNİşe HRAlı v nasTİLniy TEnis u PARku PİSlya ŞKOlı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "David and Kevin used to play table tennis in the park after school.",
+        "pron": "DEYvıd end KEvın yuust tuu pley TEYbıl TEnis in dı paark AFtır skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "David and Kevin use to play table tennis in the park after school.",
+        "pron": "DEYvıd end KEvın yuus tuu pley TEYbıl TEnis in dı paark AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "David and Kevin usually play table tennis in the park after school.",
+        "pron": "DEYvıd end KEvın YUUjuıli pley TEYbıl TEnis in dı paark AFtır skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually play' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "David and Kevin used to playing table tennis in the park after school.",
+        "pron": "DEYvıd end KEvın yuust tuu PLEYing TEYbıl TEnis in dı paark AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "David and Kevin used to watch table tennis in the park after school.",
+        "pron": "DEYvıd end KEvın yuust tuu vaç TEYbıl TEnis in dı paark AFtır skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynarlardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Kahvaltı ve İçecek (didn't use to)",
+    "tr": "Sarah kahvaltısıyla tatlı meyve suyu içmezdi.",
+    "ua": "Са́ра рані́ше не пила́ соло́дкий фрукто́вий сік зі свої́м сніда́нком.",
+    "uaPron": "SAra raNİşe ne pıLA soLODkıy frukTOvıy sik zi svoYİM sniDANkom",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Sarah didn't used to drink sweet fruit juice with her breakfast.",
+        "pron": "SErı Dİdınt yuust tuu drink sviit fruut cuus vit hör BREKfıst",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Sarah doesn't usually drink sweet fruit juice with her breakfast.",
+        "pron": "SErı DAZınt YUUjuıli drink sviit fruut cuus vit hör BREKfıst",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Sarah wasn't use to drink sweet fruit juice with her breakfast.",
+        "pron": "SErı VOzınt yuus tuu drink sviit fruut cuus vit hör BREKfıst",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Sarah didn't use to drink sweet fruit juice with her breakfast.",
+        "pron": "SErı Dİdınt yuus tuu drink sviit fruut cuus vit hör BREKfıst",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah didn't use to buy sweet fruit juice with her breakfast.",
+        "pron": "SErı Dİdınt yuus tuu bay sviit fruut cuus vit hör BREKfıst",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma (Did ... use to?)",
+    "tr": "Rachel şehir merkezine erken otobüse biner miydi?",
+    "ua": "Чи Ре́йчел рані́ше сіда́ла на ра́нній авто́бус до це́нтру мі́ста?",
+    "uaPron": "çı REYçel raNİşe siDAla na RANniy avTObus do TSENtru MİSta",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Rachel used to take the early bus to the city center?",
+        "pron": "did REYçıl yuust tuu teyk di ÖRli bas tuu dı Sİti SENtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Rachel use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Rachel usually take the early bus to the city center?",
+        "pron": "daz REYçıl YUUjuıli teyk di ÖRli bas tuu dı Sİti SENtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('biner miydi') için 'Did Rachel use to' gerekir."
+      },
+      {
+        "en": "Did Rachel use to take the early bus to the city center?",
+        "pron": "did REYçıl yuus tuu teyk di ÖRli bas tuu dı Sİti SENtır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Was Rachel use to take the early bus to the city center?",
+        "pron": "vaz REYçıl yuus tuu teyk di ÖRli bas tuu dı Sİti SENtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Rachel use to miss the early bus to the city center?",
+        "pron": "did REYçıl yuus tuu mis di ÖRli bas tuu dı Sİti SENtır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'biner miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Aile ve Okuma (Didn't ... use to?)",
+    "tr": "Daniel küçük kız kardeşine komik hikayeler okumaz mıydı?",
+    "ua": "Хіба́ Даніе́ль рані́ше не чита́в смішні́ істо́рії свої́й мале́нькій сестрі́?",
+    "uaPron": "hiBA daniYEL raNİşe ne çıTAV smişNİ isTOriyi svoYİY maLENkiy sesTRİ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't Daniel used to read funny stories to his little sister?",
+        "pron": "Dİdınt DENyıl yuust tuu riid FAni STOOriz tuu hiz Lİtıl SİStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Daniel usually read funny stories to his little sister?",
+        "pron": "DAZınt DENyıl YUUjuıli riid FAni STOOriz tuu hiz Lİtıl SİStır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('okumaz mıydı') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Daniel use to read funny stories to his little sister?",
+        "pron": "VOzınt DENyıl yuus tuu riid FAni STOOriz tuu hiz Lİtıl SİStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Daniel use to write funny stories to his little sister?",
+        "pron": "Dİdınt DENyıl yuus tuu rayt FAni STOOriz tuu hiz Lİtıl SİStır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'write' yazmak anlamındadır; Türkçe cümledeki 'okumaz mıydı' ('read') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't Daniel use to read funny stories to his little sister?",
+        "pron": "Dİdınt DENyıl yuus tuu riid FAni STOOriz tuu hiz Lİtıl SİStır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Müzik ve Okul (What ... did ... use to?)",
+    "tr": "Lucas okulda arkadaşlarıyla hangi şarkıları söylerdi?",
+    "ua": "Які́ пісні́ Лу́кас рані́ше співа́в зі свої́ми дру́зями в шко́лі?",
+    "uaPron": "yaKİ pisNİ LUkas raNİşe spiVAV zi svoYİmı DRUzyamı v ŞKOli",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What songs did Lucas used to sing with his friends at school?",
+        "pron": "vat songz did LUUkıs yuust tuu sing vit hiz frendz et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What songs did Lucas use to sing with his friends at school?",
+        "pron": "vat songz did LUUkıs yuus tuu sing vit hiz frendz et skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What songs does Lucas usually sing with his friends at school?",
+        "pron": "vat songz daz LUUkıs YUUjuıli sing vit hiz frendz et skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi hangi şarkıları söyler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('söylerdi') sormaktadır."
+      },
+      {
+        "en": "What songs Lucas did use to sing with his friends at school?",
+        "pron": "vat songz LUUkıs did yuus tuu sing vit hiz frendz et skuul",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Lucas') önce gelmelidir."
+      },
+      {
+        "en": "What songs did Lucas use to write with his friends at school?",
+        "pron": "vat songz did LUUkıs yuus tuu rayt vit hiz frendz et skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'write' yazmak anlamındadır; Türkçe cümledeki 'söylerdi' ('sing') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Spor ve Doğa (Used to + V1)",
+    "tr": "Kevin ve David her sabah sakin nehrin yakınında bisikletlerine binerlerdi.",
+    "ua": "Ке́він і Де́від рані́ше ката́лися на свої́х велосипе́дах бі́ля ти́хої рі́чки щора́нку.",
+    "uaPron": "KEvin i DEvid raNİşe kaTAlısya na svoYİH velosıPEdah Bİlya TIhoyi RİÇkı şçoRANku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Kevin and David use to ride their bicycles near the quiet river every morning.",
+        "pron": "KEvın end DEYvıd yuus tuu rayd deır BAYsıkılz niır dı KVAYıt Rİvır EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Kevin and David usually ride their bicycles near the quiet river every morning.",
+        "pron": "KEvın end DEYvıd YUUjuıli rayd deır BAYsıkılz niır dı KVAYıt Rİvır EVri MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually ride' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to ride' gerekir."
+      },
+      {
+        "en": "Kevin and David used to ride their bicycles near the quiet river every morning.",
+        "pron": "KEvın end DEYvıd yuust tuu rayd deır BAYsıkılz niır dı KVAYıt Rİvır EVri MOORning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Kevin and David used to riding their bicycles near the quiet river every morning.",
+        "pron": "KEvın end DEYvıd yuust tuu RAYding deır BAYsıkılz niır dı KVAYıt Rİvır EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('ride') kullanılır."
+      },
+      {
+        "en": "Kevin and David used to clean their bicycles near the quiet river every morning.",
+        "pron": "KEvın end DEYvıd yuust tuu kliin deır BAYsıkılz niır dı KVAYıt Rİvır EVri MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'binerlerdi' ('ride') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (ride)' kullanılır.",
+    "expEN": "Use 'used to + base verb (ride)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (ride)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Aile ve Yiyecek (didn't use to)",
+    "tr": "Emily ailesiyle akşam yemeğinden sonra tatlı kekler yemezdi.",
+    "ua": "Е́мілі рані́ше не ї́ла соло́дкі то́рти пі́сля вече́рі зі своєю роди́ною.",
+    "uaPron": "Emili raNİşe ne Yİla soLODki TORtı PİSlya veÇEri zi svoYEyu roDInoyu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Emily didn't used to eat sweet cakes after dinner with her family.",
+        "pron": "Emıli Dİdınt yuust tuu iit sviit keyks AFtır Dİnır vit hör FEmıli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Emily doesn't usually eat sweet cakes after dinner with her family.",
+        "pron": "Emıli DAZınt YUUjuıli iit sviit keyks AFtır Dİnır vit hör FEmıli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('yemezdi') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "Emily wasn't use to eat sweet cakes after dinner with her family.",
+        "pron": "Emıli VOzınt yuus tuu iit sviit keyks AFtır Dİnır vit hör FEmıli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Emily didn't use to bake sweet cakes after dinner with her family.",
+        "pron": "Emıli Dİdınt yuus tuu beyk sviit keyks AFtır Dİnır vit hör FEmıli",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'bake' pişirmek anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      },
+      {
+        "en": "Emily didn't use to eat sweet cakes after dinner with her family.",
+        "pron": "Emıli Dİdınt yuus tuu iit sviit keyks AFtır Dİnır vit hör FEmıli",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Kültür (Did ... use to?)",
+    "tr": "Rachel cumartesileri müzeye erken otobüse biner miydi?",
+    "ua": "Чи Ре́йчел рані́ше сіда́ла на ра́нній авто́бус до музе́ю по субо́тах?",
+    "uaPron": "çı REYçel raNİşe siDAla na RANniy avTObus do muZEyu po suBOtah",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Rachel use to take the early bus to the museum on Saturdays?",
+        "pron": "did REYçıl yuus tuu teyk di ÖRli bas tuu dı myuuZİİım on SEtırdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Rachel used to take the early bus to the museum on Saturdays?",
+        "pron": "did REYçıl yuust tuu teyk di ÖRli bas tuu dı myuuZİİım on SEtırdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Rachel use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Rachel usually take the early bus to the museum on Saturdays?",
+        "pron": "daz REYçıl YUUjuıli teyk di ÖRli bas tuu dı myuuZİİım on SEtırdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('biner miydi') için 'Did Rachel use to' gerekir."
+      },
+      {
+        "en": "Was Rachel use to take the early bus to the museum on Saturdays?",
+        "pron": "vaz REYçıl yuus tuu teyk di ÖRli bas tuu dı myuuZİİım on SEtırdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Rachel use to miss the early bus to the museum on Saturdays?",
+        "pron": "did REYçıl yuus tuu mis di ÖRli bas tuu dı myuuZİİım on SEtırdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'biner miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Spor (Didn't ... use to?)",
+    "tr": "Ryan uzun tenis derslerinden sonra çok yorgun hissetmez miydi?",
+    "ua": "Хіба́ Ра́ян рані́ше не почува́вся ду́же вто́мленим пі́сля свої́х до́вгих уро́ків те́нісу?",
+    "uaPron": "hiBA RAyan raNİşe ne poçuVAVsya DUje VTOMlenım PİSlya svoYİH DOVhıh uROkiv TEnisu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Ryan used to feel very tired after his long tennis lessons?",
+        "pron": "Dİdınt RAYın yuust tuu fiil VEri TAYırd AFtır hiz long TEnis LEsınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Ryan usually feel very tired after his long tennis lessons?",
+        "pron": "DAZınt RAYın YUUjuıli fiil VEri TAYırd AFtır hiz long TEnis LEsınz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Ryan use to feel very tired after his long tennis lessons?",
+        "pron": "VOzınt RAYın yuus tuu fiil VEri TAYırd AFtır hiz long TEnis LEsınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Ryan use to feel very tired after his long tennis lessons?",
+        "pron": "Dİdınt RAYın yuus tuu fiil VEri TAYırd AFtır hiz long TEnis LEsınz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Ryan use to feel very excited after his long tennis lessons?",
+        "pron": "Dİdınt RAYın yuus tuu fiil VEri ikSAYtıd AFtır hiz long TEnis LEsınz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'excited' heyecanlı anlamındadır; Türkçe cümledeki 'yorgun' ('tired') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Alışveriş (Where did ... use to?)",
+    "tr": "Elena ve Chloe büyükanneleri için taze çiçekleri nereden satın alırlardı?",
+    "ua": "Де Еле́на та Хло́я рані́ше купува́ли сві́жі кві́ти для своє́ї бабу́сі?",
+    "uaPron": "de eLEna ta HLOya raNİşe kupuVAlı SVİji KVİtı dlya svoYEyi baBUsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where did Elena and Chloe used to buy fresh flowers for their grandmother?",
+        "pron": "veır did eLEnı end KLOUi yuust tuu bay freş FLAUırz for deır GRENDmadır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where did Elena and Chloe use to buy fresh flowers for their grandmother?",
+        "pron": "veır did eLEnı end KLOUi yuus tuu bay freş FLAUırz for deır GRENDmadır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do Elena and Chloe usually buy fresh flowers for their grandmother?",
+        "pron": "veır duu eLEnı end KLOUi YUUjuıli bay freş FLAUırz for deır GRENDmadır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alırlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('alırlardı') sormaktadır."
+      },
+      {
+        "en": "Where Elena and Chloe did use to buy fresh flowers for their grandmother?",
+        "pron": "veır eLEnı end KLOUi did yuus tuu bay freş FLAUırz for deır GRENDmadır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Elena and Chloe') önce gelmelidir."
+      },
+      {
+        "en": "Where did Elena and Chloe use to grow fresh flowers for their grandmother?",
+        "pron": "veır did eLEnı end KLOUi yuus tuu grou freş FLAUırz for deır GRENDmadır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'grow' yetiştirmek anlamındadır; Türkçe cümledeki 'satın alırlardı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Doğa ve Evcil Hayvan (Used to + V1)",
+    "tr": "Daniel ve Sarah her akşam plajın yakınında cana yakın köpeklerini gezdirirlerdi.",
+    "ua": "Даніе́ль і Са́ра рані́ше вигу́лювали свого́ добрози́чливого соба́ку бі́ля пля́жу щове́чора.",
+    "uaPron": "daniYEL i SAra raNİşe vıHUlyuvalı svoHO dobroZIçlıvoho soBAku Bİlya PLYAju şçoVEçora",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Daniel and Sarah use to walk their friendly dog near the beach every evening.",
+        "pron": "DENyıl end SErı yuus tuu vook deır FRENDli daag niır dı biiç EVri İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Daniel and Sarah usually walk their friendly dog near the beach every evening.",
+        "pron": "DENyıl end SErı YUUjuıli vook deır FRENDli daag niır dı biiç EVri İİVning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually walk' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to walk' gerekir."
+      },
+      {
+        "en": "Daniel and Sarah used to walking their friendly dog near the beach every evening.",
+        "pron": "DENyıl end SErı yuust tuu VOking deır FRENDli daag niır dı biiç EVri İİVning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('walk') kullanılır."
+      },
+      {
+        "en": "Daniel and Sarah used to wash their friendly dog near the beach every evening.",
+        "pron": "DENyıl end SErı yuust tuu vaş deır FRENDli daag niır dı biiç EVri İİVning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'gezdirirlerdi' ('walk') anlamını karşılamaz."
+      },
+      {
+        "en": "Daniel and Sarah used to walk their friendly dog near the beach every evening.",
+        "pron": "DENyıl end SErı yuust tuu vook deır FRENDli daag niır dı biiç EVri İİVning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (walk)' kullanılır.",
+    "expEN": "Use 'used to + base verb (walk)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (walk)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Okul ve İçecek (didn't use to)",
+    "tr": "Kevin üniversitedeki sabah derslerinden önce sıcak kahve içmezdi.",
+    "ua": "Ке́він рані́ше не пив гаря́чу ка́ву пе́ред свої́ми ра́нковими заня́ттями в ко́леджі.",
+    "uaPron": "KEvin raNİşe ne pıv haRYAçu KAvu PEred svoYİmı RANkovımı zaNYATtyamı v KOledji",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Kevin didn't used to drink hot coffee before his morning classes at college.",
+        "pron": "KEvın Dİdınt yuust tuu drink hat KOfi biFOOR hiz MOORning KLESız et KAlıc",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Kevin didn't use to drink hot coffee before his morning classes at college.",
+        "pron": "KEvın Dİdınt yuus tuu drink hat KOfi biFOOR hiz MOORning KLESız et KAlıc",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Kevin doesn't usually drink hot coffee before his morning classes at college.",
+        "pron": "KEvın DAZınt YUUjuıli drink hat KOfi biFOOR hiz MOORning KLESız et KAlıc",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Kevin wasn't use to drink hot coffee before his morning classes at college.",
+        "pron": "KEvın VOzınt yuus tuu drink hat KOfi biFOOR hiz MOORning KLESız et KAlıc",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Kevin didn't use to buy hot coffee before his morning classes at college.",
+        "pron": "KEvın Dİdınt yuus tuu bay hat KOfi biFOOR hiz MOORning KLESız et KAlıc",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Aile ve Seyahat (Did ... use to?)",
+    "tr": "Julia ve kız kardeşi her kış Londra'da halalarını ziyaret ederler miydi?",
+    "ua": "Чи Джу́лія та її́ сестра́ рані́ше відві́дували свою́ ті́тку в Ло́ндоні щозими́?",
+    "uaPron": "çı DJUliya ta yiYİ sesTRA raNİşe vidVİduvalı svoYU TİTku v LONdoni şçozıMI",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Did Julia and her sister used to visit their aunt in London every winter?",
+        "pron": "did CUUliı end hör SİStır yuust tuu Vİzit deır ent in LANdın EVri VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Julia and her sister usually visit their aunt in London every winter?",
+        "pron": "duu CUUliı end hör SİStır YUUjuıli Vİzit deır ent in LANdın EVri VİNtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('ziyaret ederler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Julia and her sister use to visit their aunt in London every winter?",
+        "pron": "vör CUUliı end hör SİStır yuus tuu Vİzit deır ent in LANdın EVri VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Julia and her sister use to visit their aunt in London every winter?",
+        "pron": "did CUUliı end hör SİStır yuus tuu Vİzit deır ent in LANdın EVri VİNtır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Julia and her sister use to call their aunt in London every winter?",
+        "pron": "did CUUliı end hör SİStır yuus tuu kool deır ent in LANdın EVri VİNtır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' aramak anlamındadır; Türkçe cümledeki 'ziyaret ederler miydi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Tatil (Didn't ... use to?)",
+    "tr": "Nathan kuzenleriyle yaz tatilleri boyunca çok mutlu hissetmez miydi?",
+    "ua": "Хіба́ Не́йтан рані́ше не почува́вся ду́же щасли́вим під час лі́тніх кані́кул зі свої́ми двою́рідними брата́ми?",
+    "uaPron": "hiBA NEYtan raNİşe ne poçuVAVsya DUje şçasLIvım pid ças LİTnih kaNİkul zi svoYİmı dvoYURidnımı braTAmı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't Nathan use to feel very happy during his summer holidays with his cousins?",
+        "pron": "Dİdınt NEYθın yuus tuu fiil VEri HEpi DUUring hiz SAmır HAlıdeyz vit hiz KAzınz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Nathan used to feel very happy during his summer holidays with his cousins?",
+        "pron": "Dİdınt NEYθın yuust tuu fiil VEri HEpi DUUring hiz SAmır HAlıdeyz vit hiz KAzınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Nathan usually feel very happy during his summer holidays with his cousins?",
+        "pron": "DAZınt NEYθın YUUjuıli fiil VEri HEpi DUUring hiz SAmır HAlıdeyz vit hiz KAzınz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Nathan use to feel very happy during his summer holidays with his cousins?",
+        "pron": "VOzınt NEYθın yuus tuu fiil VEri HEpi DUUring hiz SAmır HAlıdeyz vit hiz KAzınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Nathan use to feel very sad during his summer holidays with his cousins?",
+        "pron": "Dİdınt NEYθın yuus tuu fiil VEri sed DUUring hiz SAmır HAlıdeyz vit hiz KAzınz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sad' üzgün anlamındadır; Türkçe cümledeki 'mutlu' ('happy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Okuma ve Kütüphane (What ... did ... use to?)",
+    "tr": "Noah ve Emily sessiz şehir kütüphanesinde hangi kitapları okurlardı?",
+    "ua": "Які́ книжки́ Ной та Е́мілі рані́ше чита́ли в ти́хій міські́й бібліоте́ці?",
+    "uaPron": "yaKİ knıjKI noy ta Emili raNİşe çıTAlı v TIhiy misKİY biblioTEtsi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What books did Noah and Emily used to read at the quiet city library?",
+        "pron": "vat buks did NOUı end Emıli yuust tuu riid et dı KVAYıt Sİti LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What books do Noah and Emily usually read at the quiet city library?",
+        "pron": "vat buks duu NOUı end Emıli YUUjuıli riid et dı KVAYıt Sİti LAYbreri",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi hangi kitapları okurlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('okurlardı') sormaktadır."
+      },
+      {
+        "en": "What books did Noah and Emily use to read at the quiet city library?",
+        "pron": "vat buks did NOUı end Emıli yuus tuu riid et dı KVAYıt Sİti LAYbreri",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What books Noah and Emily did use to read at the quiet city library?",
+        "pron": "vat buks NOUı end Emıli did yuus tuu riid et dı KVAYıt Sİti LAYbreri",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Noah and Emily') önce gelmelidir."
+      },
+      {
+        "en": "What books did Noah and Emily use to write at the quiet city library?",
+        "pron": "vat buks did NOUı end Emıli yuus tuu rayt et dı KVAYıt Sİti LAYbreri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'write' yazmak anlamındadır; Türkçe cümledeki 'okurlardı' ('read') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Arkadaşlık ve Okul (Used to + V1)",
+    "tr": "Hannah ve Rachel her öğleden sonra okuldan eve birlikte yürürlerdi.",
+    "ua": "Ха́нна та Ре́йчел рані́ше ходи́ли додо́му зі шко́ли ра́зом щодня́ пі́сля обі́ду.",
+    "uaPron": "HANna ta REYçel raNİşe hoDIlı doDOmu zi ŞKOlı RAzom şçoDNYA PİSlya oBİdu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Hannah and Rachel use to walk home from school together every afternoon.",
+        "pron": "HEnı end REYçıl yuus tuu vook houm from skuul tıGEdır EVri eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Hannah and Rachel usually walk home from school together every afternoon.",
+        "pron": "HEnı end REYçıl YUUjuıli vook houm from skuul tıGEdır EVri eftırNUUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually walk' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to walk' gerekir."
+      },
+      {
+        "en": "Hannah and Rachel used to walking home from school together every afternoon.",
+        "pron": "HEnı end REYçıl yuust tuu VOking houm from skuul tıGEdır EVri eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('walk') kullanılır."
+      },
+      {
+        "en": "Hannah and Rachel used to walk home from school together every afternoon.",
+        "pron": "HEnı end REYçıl yuust tuu vook houm from skuul tıGEdır EVri eftırNUUN",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hannah and Rachel used to drive home from school together every afternoon.",
+        "pron": "HEnı end REYçıl yuust tuu drayv houm from skuul tıGEdır EVri eftırNUUN",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürmek anlamındadır; Türkçe cümledeki 'yürürlerdi' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (walk)' kullanılır.",
+    "expEN": "Use 'used to + base verb (walk)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (walk)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Spor ve Beslenme (didn't use to)",
+    "tr": "Lucas akşam futbol antrenmanından önce tatlı atıştırmalıklar yemezdi.",
+    "ua": "Лу́кас рані́ше не їв соло́дкі переку́си пе́ред свої́м вечі́рнім тренува́нням із футбо́лу.",
+    "uaPron": "LUkas raNİşe ne yiv soLODki pereKUsı PEred svoYİM veÇİRnim trenuVANnyam iz futBOlu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Lucas didn't use to eat sweet snacks before his evening soccer practice.",
+        "pron": "LUUkıs Dİdınt yuus tuu iit sviit sneks biFOOR hiz İİVning SAkır PREktıs",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Lucas didn't used to eat sweet snacks before his evening soccer practice.",
+        "pron": "LUUkıs Dİdınt yuust tuu iit sviit sneks biFOOR hiz İİVning SAkır PREktıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Lucas doesn't usually eat sweet snacks before his evening soccer practice.",
+        "pron": "LUUkıs DAZınt YUUjuıli iit sviit sneks biFOOR hiz İİVning SAkır PREktıs",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('yemezdi') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "Lucas wasn't use to eat sweet snacks before his evening soccer practice.",
+        "pron": "LUUkıs VOzınt yuus tuu iit sviit sneks biFOOR hiz İİVning SAkır PREktıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Lucas didn't use to buy sweet snacks before his evening soccer practice.",
+        "pron": "LUUkıs Dİdınt yuus tuu bay sviit sneks biFOOR hiz İİVning SAkır PREktıs",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma (Did ... use to?)",
+    "tr": "Ethan şehre sabah erken trenine biner miydi?",
+    "ua": "Чи І́тан рані́ше сіда́в на ра́нній по́їзд до мі́ста?",
+    "uaPron": "çı İtan raNİşe siDAV na RANniy POyizd do MİSta",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Ethan used to take the early morning train to the city?",
+        "pron": "did İİθın yuust tuu teyk di ÖRli MOORning treyn tuu dı Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Ethan use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Ethan usually take the early morning train to the city?",
+        "pron": "daz İİθın YUUjuıli teyk di ÖRli MOORning treyn tuu dı Sİti",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('biner miydi') için 'Did Ethan use to' gerekir."
+      },
+      {
+        "en": "Was Ethan use to take the early morning train to the city?",
+        "pron": "vaz İİθın yuus tuu teyk di ÖRli MOORning treyn tuu dı Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Ethan use to miss the early morning train to the city?",
+        "pron": "did İİθın yuus tuu mis di ÖRli MOORning treyn tuu dı Sİti",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'biner miydi' ('take') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Ethan use to take the early morning train to the city?",
+        "pron": "did İİθın yuus tuu teyk di ÖRli MOORning treyn tuu dı Sİti",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Arkadaşlık ve Ders (Didn't ... use to?)",
+    "tr": "Olivia ve Anna sessiz kütüphanede birlikte ders çalışmazlar mıydı?",
+    "ua": "Хіба́ Олі́вія та А́нна рані́ше не вчи́лися ра́зом у ти́хій бібліоте́ці?",
+    "uaPron": "hiBA oLİviya ta ANna raNİşe ne VÇIlısya RAzom u TIhiy biblioTEtsi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Didn't Olivia and Anna used to study together at the quiet library?",
+        "pron": "Dİdınt ıLİviı end Enı yuust tuu STAdi tıGEdır et dı KVAYıt LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Don't Olivia and Anna usually study together at the quiet library?",
+        "pron": "dount ıLİviı end Enı YUUjuıli STAdi tıGEdır et dı KVAYıt LAYbreri",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Don't ... usually' şimdiki zamanı sorar; geçmişteki durum ('ders çalışmazlar mıydı') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Didn't Olivia and Anna use to study together at the quiet library?",
+        "pron": "Dİdınt ıLİviı end Enı yuus tuu STAdi tıGEdır et dı KVAYıt LAYbreri",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Weren't Olivia and Anna use to study together at the quiet library?",
+        "pron": "vörnt ıLİviı end Enı yuus tuu STAdi tıGEdır et dı KVAYıt LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Weren't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Olivia and Anna use to work together at the quiet library?",
+        "pron": "Dİdınt ıLİviı end Enı yuus tuu vörk tıGEdır et dı KVAYıt LAYbreri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak/iş yapmak anlamındadır; Türkçe cümledeki 'ders çalışmazlar mıydı' ('study') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Günlük Yaşam (Why did ... use to?)",
+    "tr": "David şu küçük fırından neden taze ekmek satın alırdı?",
+    "ua": "Чому́ Де́від рані́ше купува́в сві́жий хліб у тій мале́нькій пека́рні?",
+    "uaPron": "çoMU DEvid raNİşe kupuVAV SVİjıy hlib u tiy maLENkiy peKARni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why did David used to buy fresh bread from that small bakery?",
+        "pron": "vay did DEYvıd yuust tuu bay freş bred from det smool BEYkıri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Why did David use to buy fresh bread from that small bakery?",
+        "pron": "vay did DEYvıd yuus tuu bay freş bred from det smool BEYkıri",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why does David usually buy fresh bread from that small bakery?",
+        "pron": "vay daz DEYvıd YUUjuıli bay freş bred from det smool BEYkıri",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi neden taze ekmek satın alır' anlamına gelir; cümle ise geçmişteki alışkanlığı ('satın alırdı') sormaktadır."
+      },
+      {
+        "en": "Why David did use to buy fresh bread from that small bakery?",
+        "pron": "vay DEYvıd did yuus tuu bay freş bred from det smool BEYkıri",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('David') önce gelmelidir."
+      },
+      {
+        "en": "Why did David use to eat fresh bread from that small bakery?",
+        "pron": "vay did DEYvıd yuus tuu iit freş bred from det smool BEYkıri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yemek anlamındadır; Türkçe cümledeki 'satın alırdı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sebep soruları 'Why + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form reason questions with 'used to' using 'Why + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve İletişim (Used to + V1)",
+    "tr": "Elena yaz tatilleri boyunca kuzenlerine uzun mektuplar yazardı.",
+    "ua": "Еле́на рані́ше писа́ла до́вгі листи́ свої́м двою́рідним брата́м під час лі́тніх кані́кул.",
+    "uaPron": "eLEna raNİşe pıSAla DOVhi lısTI svoYİM dvoYURidnım braTAM pid ças LİTnih kaNİkul",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Elena use to write long letters to her cousins during summer holidays.",
+        "pron": "eLEnı yuus tuu rayt long LEtırz tuu hör KAzınz DUUring SAmır HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Elena used to write long letters to her cousins during summer holidays.",
+        "pron": "eLEnı yuust tuu rayt long LEtırz tuu hör KAzınz DUUring SAmır HAlıdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Elena usually writes long letters to her cousins during summer holidays.",
+        "pron": "eLEnı YUUjuıli rayts long LEtırz tuu hör KAzınz DUUring SAmır HAlıdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually writes' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to write' gerekir."
+      },
+      {
+        "en": "Elena used to writing long letters to her cousins during summer holidays.",
+        "pron": "eLEnı yuust tuu RAYting long LEtırz tuu hör KAzınz DUUring SAmır HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('write') kullanılır."
+      },
+      {
+        "en": "Elena used to read long letters to her cousins during summer holidays.",
+        "pron": "eLEnı yuust tuu riid long LEtırz tuu hör KAzınz DUUring SAmır HAlıdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'read' okumak anlamındadır; Türkçe cümledeki 'yazardı' ('write') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (write)' kullanılır.",
+    "expEN": "Use 'used to + base verb (write)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (write)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Beslenme (didn't use to)",
+    "tr": "Ryan ve Kevin akşam yemeğinden önce tatlı atıştırmalıklar yemezlerdi.",
+    "ua": "Ра́ян і Ке́він рані́ше не ї́ли соло́дкі переку́си пе́ред вече́рею.",
+    "uaPron": "RAyan i KEvin raNİşe ne Yİlı soLODki pereKUsı PEred veÇEreyu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Ryan and Kevin didn't used to eat sweet snacks before dinner.",
+        "pron": "RAYın end KEvın Dİdınt yuust tuu iit sviit sneks biFOOR Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Ryan and Kevin don't usually eat sweet snacks before dinner.",
+        "pron": "RAYın end KEvın dount YUUjuıli iit sviit sneks biFOOR Dİnır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'don't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('yemezlerdi') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "Ryan and Kevin weren't use to eat sweet snacks before dinner.",
+        "pron": "RAYın end KEvın vörnt yuus tuu iit sviit sneks biFOOR Dİnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'weren't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Ryan and Kevin didn't use to eat sweet snacks before dinner.",
+        "pron": "RAYın end KEvın Dİdınt yuus tuu iit sviit sneks biFOOR Dİnır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ryan and Kevin didn't use to buy sweet snacks before dinner.",
+        "pron": "RAYın end KEvın Dİdınt yuus tuu bay sviit sneks biFOOR Dİnır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'yemezlerdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma (Did ... use to?)",
+    "tr": "Sophia ofisine erken trene biner miydi?",
+    "ua": "Чи Софі́я рані́ше сіда́ла на ра́нній по́їзд до свого́ о́фісу?",
+    "uaPron": "çı soFİya raNİşe siDAla na RANniy POyizd do svoHO Ofisu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Sophia used to take the early train to her office?",
+        "pron": "did souFİİa yuust tuu teyk di ÖRli treyn tuu hör Ofıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'Did Sophia use to' yazılmalıdır."
+      },
+      {
+        "en": "Does Sophia usually take the early train to her office?",
+        "pron": "daz souFİİa YUUjuıli teyk di ÖRli treyn tuu hör Ofıs",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('biner miydi') için 'Did Sophia use to' gerekir."
+      },
+      {
+        "en": "Did Sophia use to take the early train to her office?",
+        "pron": "did souFİİa yuus tuu teyk di ÖRli treyn tuu hör Ofıs",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Was Sophia use to take the early train to her office?",
+        "pron": "vaz souFİİa yuus tuu teyk di ÖRli treyn tuu hör Ofıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Was' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Sophia use to miss the early train to her office?",
+        "pron": "did souFİİa yuus tuu mis di ÖRli treyn tuu hör Ofıs",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'biner miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Okul (Didn't ... use to?)",
+    "tr": "Daniel eski okulunda çok mutlu hissetmez miydi?",
+    "ua": "Хіба́ Даніе́ль рані́ше не почува́вся ду́же щасли́вим у свої́й старі́й шко́лі?",
+    "uaPron": "hiBA daniYEL raNİşe ne poçuVAVsya DUje şçasLIvım u svoYİY staRİY ŞKOli",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't Daniel use to feel very happy at his old school?",
+        "pron": "Dİdınt DENyıl yuus tuu fiil VEri HEpi et hiz ould skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Daniel used to feel very happy at his old school?",
+        "pron": "Dİdınt DENyıl yuust tuu fiil VEri HEpi et hiz ould skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Daniel usually feel very happy at his old school?",
+        "pron": "DAZınt DENyıl YUUjuıli fiil VEri HEpi et hiz ould skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Daniel use to feel very happy at his old school?",
+        "pron": "VOzınt DENyıl yuus tuu fiil VEri HEpi et hiz ould skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Daniel use to feel very sad at his old school?",
+        "pron": "Dİdınt DENyıl yuus tuu fiil VEri sed et hiz ould skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sad' üzgün anlamındadır; Türkçe cümledeki 'mutlu' ('happy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Seyahat ve Tatil (How did ... use to?)",
+    "tr": "Grace ve Lily plaja nasıl seyahat ederlerdi?",
+    "ua": "Як Грейс і Лі́лі рані́ше подорожува́ли на пляж?",
+    "uaPron": "yak hreys i Lİli raNİşe podorojuVAlı na plyaj",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "How did Grace and Lily used to travel to the beach?",
+        "pron": "hau did greys end Lİli yuust tuu TREvıl tuu dı biiç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "How do Grace and Lily usually travel to the beach?",
+        "pron": "hau duu greys end Lİli YUUjuıli TREvıl tuu dı biiç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi plaja nasıl seyahat ederler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('ederlerdi') sormaktadır."
+      },
+      {
+        "en": "How Grace and Lily did use to travel to the beach?",
+        "pron": "hau greys end Lİli did yuus tuu TREvıl tuu dı biiç",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Grace and Lily') önce gelmelidir."
+      },
+      {
+        "en": "How did Grace and Lily use to walk to the beach?",
+        "pron": "hau did greys end Lİli yuus tuu vook tuu dı biiç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürümek anlamındadır; Türkçe cümledeki genel 'seyahat ederlerdi' ('travel') anlamını karşılamaz."
+      },
+      {
+        "en": "How did Grace and Lily use to travel to the beach?",
+        "pron": "hau did greys end Lİli yuus tuu TREvıl tuu dı biiç",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile yöntem soruları 'How + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form manner questions with 'used to' using 'How + did + subject + use to + base verb'.",
+    "expUA": "Питання про спосіб дії з 'used to' утворюються за формулою 'How + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Doğa ve Bisiklet (Used to + V1)",
+    "tr": "Sarah ve Rachel sakin nehir boyunca bisikletlerine binerlerdi.",
+    "ua": "Са́ра та Ре́йчел рані́ше ката́лися на свої́х велосипе́дах вздовж ти́хої рі́чки.",
+    "uaPron": "SAra ta REYçel raNİşe kaTAlısya na svoYİH velosıPEdah vzdovj TIhoyi RİÇkı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Sarah and Rachel use to ride their bikes along the quiet river.",
+        "pron": "SErı end REYçıl yuus tuu rayd deır bayks ıLONG dı KVAYıt Rİvır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Sarah and Rachel usually ride their bikes along the quiet river.",
+        "pron": "SErı end REYçıl YUUjuıli rayd deır bayks ıLONG dı KVAYıt Rİvır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually ride' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to ride' gerekir."
+      },
+      {
+        "en": "Sarah and Rachel used to riding their bikes along the quiet river.",
+        "pron": "SErı end REYçıl yuust tuu RAYding deır bayks ıLONG dı KVAYıt Rİvır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('ride') kullanılır."
+      },
+      {
+        "en": "Sarah and Rachel used to ride their bikes along the quiet river.",
+        "pron": "SErı end REYçıl yuust tuu rayd deır bayks ıLONG dı KVAYıt Rİvır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah and Rachel used to wash their bikes along the quiet river.",
+        "pron": "SErı end REYçıl yuust tuu vaş deır bayks ıLONG dı KVAYıt Rİvır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'binerlerdi' ('ride') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (ride)' kullanılır.",
+    "expEN": "Use 'used to + base verb (ride)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (ride)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Mevsimler (didn't use to)",
+    "tr": "Kevin soğuk kış sabahları boyunca tatlı çay içmezdi.",
+    "ua": "Ке́він рані́ше не пив соло́дкий чай під час холо́дних зимо́вих ра́нків.",
+    "uaPron": "KEvin raNİşe ne pıv soLODkıy çay pid ças hoLODnıh zıMOvıh RANkiv",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Kevin didn't used to drink sweet tea during cold winter mornings.",
+        "pron": "KEvın Dİdınt yuust tuu drink sviit tii DUUring kould VİNtır MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Kevin didn't use to drink sweet tea during cold winter mornings.",
+        "pron": "KEvın Dİdınt yuus tuu drink sviit tii DUUring kould VİNtır MOORningz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Kevin doesn't usually drink sweet tea during cold winter mornings.",
+        "pron": "KEvın DAZınt YUUjuıli drink sviit tii DUUring kould VİNtır MOORningz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Kevin wasn't use to drink sweet tea during cold winter mornings.",
+        "pron": "KEvın VOzınt yuus tuu drink sviit tii DUUring kould VİNtır MOORningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Kevin didn't use to make sweet tea during cold winter mornings.",
+        "pron": "KEvın Dİdınt yuus tuu meyk sviit tii DUUring kould VİNtır MOORningz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/demlemek anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Spor ve Mahalle (Did ... use to?)",
+    "tr": "Emily ve Chloe yerel spor salonunda voleybol oynarlar mıydı?",
+    "ua": "Чи Е́мілі та Хло́я рані́ше гра́ли у волейбо́л у місце́вому спортза́лі?",
+    "uaPron": "çı Emili ta HLOya raNİşe HRAlı u voleyBOL u misTSEvomu sportZAli",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Emily and Chloe used to play volleyball at the local gym?",
+        "pron": "did Emıli end KLOUi yuust tuu pley VAliibool et dı LOUkıl cim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Emily and Chloe usually play volleyball at the local gym?",
+        "pron": "duu Emıli end KLOUi YUUjuıli pley VAliibool et dı LOUkıl cim",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('oynarlar mıydı') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Emily and Chloe use to play volleyball at the local gym?",
+        "pron": "vör Emıli end KLOUi yuus tuu pley VAliibool et dı LOUkıl cim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Emily and Chloe use to watch volleyball at the local gym?",
+        "pron": "did Emıli end KLOUi yuus tuu vaç VAliibool et dı LOUkıl cim",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynarlar mıydı' ('play') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Emily and Chloe use to play volleyball at the local gym?",
+        "pron": "did Emıli end KLOUi yuus tuu pley VAliibool et dı LOUkıl cim",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Aile ve Hafta Sonu (Didn't ... use to?)",
+    "tr": "Lucas her hafta sonu kırsalda büyükanne ve büyükbabasını ziyaret etmez miydi?",
+    "ua": "Хіба́ Лу́кас рані́ше не відві́дував дідуся́ й бабу́сю за мі́стом щовихідни́х?",
+    "uaPron": "hiBA LUkas raNİşe ne vidVİduvav diduSYA y baBUsyu za MİStom şçovıhidNIH",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't Lucas use to visit his grandparents in the countryside every weekend?",
+        "pron": "Dİdınt LUUkıs yuus tuu Vİzit hiz GRENDperınts in dı KANtrisayd EVri Vİİkend",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Lucas used to visit his grandparents in the countryside every weekend?",
+        "pron": "Dİdınt LUUkıs yuust tuu Vİzit hiz GRENDperınts in dı KANtrisayd EVri Vİİkend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Lucas usually visit his grandparents in the countryside every weekend?",
+        "pron": "DAZınt LUUkıs YUUjuıli Vİzit hiz GRENDperınts in dı KANtrisayd EVri Vİİkend",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('ziyaret etmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Lucas use to visit his grandparents in the countryside every weekend?",
+        "pron": "VOzınt LUUkıs yuus tuu Vİzit hiz GRENDperınts in dı KANtrisayd EVri Vİİkend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Lucas use to call his grandparents in the countryside every weekend?",
+        "pron": "Dİdınt LUUkıs yuus tuu kool hiz GRENDperınts in dı KANtrisayd EVri Vİİkend",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' aramak anlamındadır; Türkçe cümledeki 'ziyaret etmez miydi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Yiyecek (Where did ... use to?)",
+    "tr": "Hannah ve Olivia pazar günleri taze meyveyi nereden satın alırlardı?",
+    "ua": "Де Ха́нна та Олі́вія рані́ше купува́ли сві́жі фру́кти по неді́лях?",
+    "uaPron": "de HANna ta oLİviya raNİşe kupuVAlı SVİji FRUKtı po neDİlyah",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did Hannah and Olivia used to buy fresh fruit on Sundays?",
+        "pron": "veır did HEnı end ıLİviı yuust tuu bay freş fruut on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where do Hannah and Olivia usually buy fresh fruit on Sundays?",
+        "pron": "veır duu HEnı end ıLİviı YUUjuıli bay freş fruut on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alırlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('alırlardı') sormaktadır."
+      },
+      {
+        "en": "Where did Hannah and Olivia use to buy fresh fruit on Sundays?",
+        "pron": "veır did HEnı end ıLİviı yuus tuu bay freş fruut on SANdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Hannah and Olivia did use to buy fresh fruit on Sundays?",
+        "pron": "veır HEnı end ıLİviı did yuus tuu bay freş fruut on SANdeyz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Hannah and Olivia') önce gelmelidir."
+      },
+      {
+        "en": "Where did Hannah and Olivia use to sell fresh fruit on Sundays?",
+        "pron": "veır did HEnı end ıLİviı yuus tuu sel freş fruut on SANdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sell' satmak anlamındadır; Türkçe cümledeki 'satın alırlardı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Oyun ve Hafta Sonu (Used to + V1)",
+    "tr": "Daniel ve Jack pazar günleri parkta satranç oynarlardı.",
+    "ua": "Даніе́ль і Джек рані́ше гра́ли в ша́хи в па́рку по неді́лях.",
+    "uaPron": "daniYEL i djek raNİşe HRAlı v ŞAhı v PARku po neDİlyah",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Daniel and Jack use to play chess in the park on Sundays.",
+        "pron": "DENyıl end cek yuus tuu pley çes in dı paark on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Daniel and Jack usually play chess in the park on Sundays.",
+        "pron": "DENyıl end cek YUUjuıli pley çes in dı paark on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually play' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "Daniel and Jack used to playing chess in the park on Sundays.",
+        "pron": "DENyıl end cek yuust tuu PLEYing çes in dı paark on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Daniel and Jack used to watch chess in the park on Sundays.",
+        "pron": "DENyıl end cek yuust tuu vaç çes in dı paark on SANdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynarlardı' ('play') anlamını karşılamaz."
+      },
+      {
+        "en": "Daniel and Jack used to play chess in the park on Sundays.",
+        "pron": "DENyıl end cek yuust tuu pley çes in dı paark on SANdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Uyku Rutini (didn't use to)",
+    "tr": "Rachel yatmadan önce soğuk süt içmezdi.",
+    "ua": "Ре́йчел рані́ше не пила́ холо́дне молоко́ пе́ред сном.",
+    "uaPron": "REYçel raNİşe ne pıLA hoLODne moloKO PEred snom",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Rachel didn't use to drink cold milk before going to bed.",
+        "pron": "REYçıl Dİdınt yuus tuu drink kould milk biFOOR GOUing tuu bed",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Rachel didn't used to drink cold milk before going to bed.",
+        "pron": "REYçıl Dİdınt yuust tuu drink kould milk biFOOR GOUing tuu bed",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Rachel doesn't usually drink cold milk before going to bed.",
+        "pron": "REYçıl DAZınt YUUjuıli drink kould milk biFOOR GOUing tuu bed",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Rachel wasn't use to drink cold milk before going to bed.",
+        "pron": "REYçıl VOzınt yuus tuu drink kould milk biFOOR GOUing tuu bed",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Rachel didn't use to warm cold milk before going to bed.",
+        "pron": "REYçıl Dİdınt yuus tuu voorm kould milk biFOOR GOUing tuu bed",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'warm' ısıtmak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Hava Durumu ve Okul (Did ... use to?)",
+    "tr": "Ethan ve Ryan yağmurda okula yürürler miydi?",
+    "ua": "Чи І́тан і Ра́ян рані́ше ходи́ли пі́шки до шко́ли під доще́м?",
+    "uaPron": "çı İtan i RAyan raNİşe hoDIlı PİŞkı do ŞKOlı pid doşÇEM",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Ethan and Ryan used to walk to school in the rain?",
+        "pron": "did İİθın end RAYın yuust tuu vook tuu skuul in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Ethan and Ryan usually walk to school in the rain?",
+        "pron": "duu İİθın end RAYın YUUjuıli vook tuu skuul in dı reyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('yürürler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Did Ethan and Ryan use to walk to school in the rain?",
+        "pron": "did İİθın end RAYın yuus tuu vook tuu skuul in dı reyn",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Were Ethan and Ryan use to walk to school in the rain?",
+        "pron": "vör İİθın end RAYın yuus tuu vook tuu skuul in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Ethan and Ryan use to run to school in the rain?",
+        "pron": "did İİθın end RAYın yuus tuu ran tuu skuul in dı reyn",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'run' koşmak anlamındadır; Türkçe cümledeki 'yürürler miydi' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Komşuluk ve Mutfak (Didn't ... use to?)",
+    "tr": "Elena her cumartesi komşuları için taze ekmek pişirmez miydi?",
+    "ua": "Хіба́ Еле́на рані́ше не пекла́ сві́жий хліб для свої́х сусі́дів щосубо́ти?",
+    "uaPron": "hiBA eLEna raNİşe ne pekLA SVİjıy hlib dlya svoYİH suSİdiv şçosuBOtı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Elena used to bake fresh bread for her neighbors every Saturday?",
+        "pron": "Dİdınt eLEnı yuust tuu beyk freş bred for hör NEYbırz EVri SEtırdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Elena use to bake fresh bread for her neighbors every Saturday?",
+        "pron": "Dİdınt eLEnı yuus tuu beyk freş bred for hör NEYbırz EVri SEtırdey",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Elena usually bake fresh bread for her neighbors every Saturday?",
+        "pron": "DAZınt eLEnı YUUjuıli beyk freş bred for hör NEYbırz EVri SEtırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('pişirmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Elena use to bake fresh bread for her neighbors every Saturday?",
+        "pron": "VOzınt eLEnı yuus tuu beyk freş bred for hör NEYbırz EVri SEtırdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Elena use to buy fresh bread for her neighbors every Saturday?",
+        "pron": "Dİdınt eLEnı yuus tuu bay freş bred for hör NEYbırz EVri SEtırdey",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'pişirmez miydi' ('bake') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Kültür ve Gezi (When did ... use to?)",
+    "tr": "Sarah ve Emily eski şehir müzesini ne zaman ziyaret ederlerdi?",
+    "ua": "Коли́ Са́ра та Е́мілі рані́ше відві́дували стари́й міськи́й музе́й?",
+    "uaPron": "koLI SAra ta Emili raNİşe vidVİduvalı staRIY misKIY muZEY",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "When did Sarah and Emily used to visit the old city museum?",
+        "pron": "ven did SErı end Emıli yuust tuu Vİzit di ould Sİti myuuZİİım",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "When do Sarah and Emily usually visit the old city museum?",
+        "pron": "ven duu SErı end Emıli YUUjuıli Vİzit di ould Sİti myuuZİİım",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne zaman ziyaret ederler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('ederlerdi') sormaktadır."
+      },
+      {
+        "en": "When Sarah and Emily did use to visit the old city museum?",
+        "pron": "ven SErı end Emıli did yuus tuu Vİzit di ould Sİti myuuZİİım",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Sarah and Emily') önce gelmelidir."
+      },
+      {
+        "en": "When did Sarah and Emily use to visit the old city museum?",
+        "pron": "ven did SErı end Emıli yuus tuu Vİzit di ould Sİti myuuZİİım",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When did Sarah and Emily use to clean the old city museum?",
+        "pron": "ven did SErı end Emıli yuus tuu kliin di ould Sİti myuuZİİım",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'ziyaret ederlerdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile zaman soruları 'When + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form time questions with 'used to' using 'When + did + subject + use to + base verb'.",
+    "expUA": "Питання про час із 'used to' утворюються за формулою 'When + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Okul ve Mutfak (Used to + V1)",
+    "tr": "Olivia ve Chloe cuma günleri sınıf arkadaşları için tatlı kurabiyeler pişirirlerdi.",
+    "ua": "Олі́вія та Хло́я рані́ше пекли́ соло́дке пе́чиво для свої́х однокла́сників по п'я́тницях.",
+    "uaPron": "oLİviya ta HLOya raNİşe pekLI soLODke PEçıvo dlya svoYİH odnoKLASnıkiv po PYATnıtsyah",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Olivia and Chloe use to bake sweet cookies for their classmates on Fridays.",
+        "pron": "ıLİviı end KLOUi yuus tuu beyk sviit KUkiz for deır KLESmeyts on FRAYdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Olivia and Chloe usually bake sweet cookies for their classmates on Fridays.",
+        "pron": "ıLİviı end KLOUi YUUjuıli beyk sviit KUkiz for deır KLESmeyts on FRAYdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually bake' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to bake' gerekir."
+      },
+      {
+        "en": "Olivia and Chloe used to bake sweet cookies for their classmates on Fridays.",
+        "pron": "ıLİviı end KLOUi yuust tuu beyk sviit KUkiz for deır KLESmeyts on FRAYdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Olivia and Chloe used to baking sweet cookies for their classmates on Fridays.",
+        "pron": "ıLİviı end KLOUi yuust tuu BEYking sviit KUkiz for deır KLESmeyts on FRAYdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('bake') kullanılır."
+      },
+      {
+        "en": "Olivia and Chloe used to buy sweet cookies for their classmates on Fridays.",
+        "pron": "ıLİviı end KLOUi yuust tuu bay sviit KUkiz for deır KLESmeyts on FRAYdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'pişirirlerdi' ('bake') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (bake)' kullanılır.",
+    "expEN": "Use 'used to + base verb (bake)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (bake)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Toplu Taşıma (didn't use to)",
+    "tr": "David işe kalabalık sabah otobüsüne binmezdi.",
+    "ua": "Де́від рані́ше не сіда́в на перепо́внений ра́нковий авто́бус на робо́ту.",
+    "uaPron": "DEvid raNİşe ne siDAV na perePOVnenıy RANkovıy avTObus na roBOtu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "David didn't used to take the crowded morning bus to work.",
+        "pron": "DEYvıd Dİdınt yuust tuu teyk dı KRAUdıd MOORning bas tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "David doesn't usually take the crowded morning bus to work.",
+        "pron": "DEYvıd DAZınt YUUjuıli teyk dı KRAUdıd MOORning bas tuu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually take' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('binmezdi') için 'didn't use to take' gerekir."
+      },
+      {
+        "en": "David wasn't use to take the crowded morning bus to work.",
+        "pron": "DEYvıd VOzınt yuus tuu teyk dı KRAUdıd MOORning bas tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "David didn't use to miss the crowded morning bus to work.",
+        "pron": "DEYvıd Dİdınt yuus tuu mis dı KRAUdıd MOORning bas tuu vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binmezdi' ('take') anlamını karşılamaz."
+      },
+      {
+        "en": "David didn't use to take the crowded morning bus to work.",
+        "pron": "DEYvıd Dİdınt yuus tuu teyk dı KRAUdıd MOORning bas tuu vörk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Spor ve Mahalle (Did ... use to?)",
+    "tr": "Noah ve Nathan yerel parkta basketbol antrenmanı yaparlar mıydı?",
+    "ua": "Чи Ной і Не́йтан рані́ше тренува́лися гра́ти в баскетбо́л у місце́вому па́рку?",
+    "uaPron": "çı noy i NEYtan raNİşe trenuVAlısya HRAtı v basketBOL u misTSEvomu PARku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Did Noah and Nathan used to practice basketball at the local park?",
+        "pron": "did NOUı end NEYθın yuust tuu PREktıs BESkıtbool et dı LOUkıl paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Did Noah and Nathan use to practice basketball at the local park?",
+        "pron": "did NOUı end NEYθın yuus tuu PREktıs BESkıtbool et dı LOUkıl paark",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do Noah and Nathan usually practice basketball at the local park?",
+        "pron": "duu NOUı end NEYθın YUUjuıli PREktıs BESkıtbool et dı LOUkıl paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('yaparlar mıydı') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Noah and Nathan use to practice basketball at the local park?",
+        "pron": "vör NOUı end NEYθın yuus tuu PREktıs BESkıtbool et dı LOUkıl paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Noah and Nathan use to watch basketball at the local park?",
+        "pron": "did NOUı end NEYθın yuus tuu vaç BESkıtbool et dı LOUkıl paark",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'antrenmanı yaparlar mıydı' ('practice') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Tatil (Didn't ... use to?)",
+    "tr": "Anna yaz tatillerinden önce çok heyecanlı hissetmez miydi?",
+    "ua": "Хіба́ А́нна рані́ше не почува́лася ду́же схвильо́ваною пе́ред свої́ми лі́тніми кані́кулами?",
+    "uaPron": "hiBA ANna raNİşe ne poçuVAlasya DUje shvıLYOvanoyu PEred svoYİmı LİTnimı kaNİkulamı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Anna used to feel very excited before her summer holidays?",
+        "pron": "Dİdınt Enı yuust tuu fiil VEri ikSAYtıd biFOOR hör SAmır HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Anna usually feel very excited before her summer holidays?",
+        "pron": "DAZınt Enı YUUjuıli fiil VEri ikSAYtıd biFOOR hör SAmır HAlıdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Anna use to feel very excited before her summer holidays?",
+        "pron": "VOzınt Enı yuus tuu fiil VEri ikSAYtıd biFOOR hör SAmır HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Anna use to feel very excited before her summer holidays?",
+        "pron": "Dİdınt Enı yuus tuu fiil VEri ikSAYtıd biFOOR hör SAmır HAlıdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Anna use to feel very tired before her summer holidays?",
+        "pron": "Dİdınt Enı yuus tuu fiil VEri TAYırd biFOOR hör SAmır HAlıdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tired' yorgun anlamındadır; Türkçe cümledeki 'heyecanlı' ('excited') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Hava Durumu ve Yürüyüş (Why did ... use to?)",
+    "tr": "Kevin ve Ryan soğuk havada neden eve yürürlerdi?",
+    "ua": "Чому́ Ке́він і Ра́ян рані́ше ходи́ли додо́му пі́шки в холо́дну пого́ду?",
+    "uaPron": "çoMU KEvin i RAyan raNİşe hoDIlı doDOmu PİŞkı v hoLODnu poHOdu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Why did Kevin and Ryan use to walk home in cold weather?",
+        "pron": "vay did KEvın end RAYın yuus tuu vook houm in kould VEdır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why did Kevin and Ryan used to walk home in cold weather?",
+        "pron": "vay did KEvın end RAYın yuust tuu vook houm in kould VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Why do Kevin and Ryan usually walk home in cold weather?",
+        "pron": "vay duu KEvın end RAYın YUUjuıli vook houm in kould VEdır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi neden eve yürürler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('yürürlerdi') sormaktadır."
+      },
+      {
+        "en": "Why Kevin and Ryan did use to walk home in cold weather?",
+        "pron": "vay KEvın end RAYın did yuus tuu vook houm in kould VEdır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Kevin and Ryan') önce gelmelidir."
+      },
+      {
+        "en": "Why did Kevin and Ryan use to run home in cold weather?",
+        "pron": "vay did KEvın end RAYın yuus tuu ran houm in kould VEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'run' koşmak anlamındadır; Türkçe cümledeki 'yürürlerdi' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sebep soruları 'Why + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form reason questions with 'used to' using 'Why + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Müzik ve Okul (Used to + V1)",
+    "tr": "Julia ve Lucas okuldan sonra gitar çalma alıştırması yaparlardı.",
+    "ua": "Джу́лія та Лу́кас рані́ше тренува́лися гра́ти на гіта́рі пі́сля шко́ли.",
+    "uaPron": "DJUliya ta LUkas raNİşe trenuVAlısya HRAtı na hiTAri PİSlya ŞKOlı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Julia and Lucas use to practice playing the guitar after school.",
+        "pron": "CUUliı end LUUkıs yuus tuu PREktıs PLEYing dı giTAAR AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Julia and Lucas used to practice playing the guitar after school.",
+        "pron": "CUUliı end LUUkıs yuust tuu PREktıs PLEYing dı giTAAR AFtır skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Julia and Lucas usually practice playing the guitar after school.",
+        "pron": "CUUliı end LUUkıs YUUjuıli PREktıs PLEYing dı giTAAR AFtır skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually practice' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to practice' gerekir."
+      },
+      {
+        "en": "Julia and Lucas used to practicing playing the guitar after school.",
+        "pron": "CUUliı end LUUkıs yuust tuu PREktısing PLEYing dı giTAAR AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('practice') kullanılır."
+      },
+      {
+        "en": "Julia and Lucas used to clean the guitar after school.",
+        "pron": "CUUliı end LUUkıs yuust tuu kliin dı giTAAR AFtır skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'çalma alıştırması yaparlardı' ('practice playing') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (practice)' kullanılır.",
+    "expEN": "Use 'used to + base verb (practice)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (practice)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Sabah Rutini (didn't use to)",
+    "tr": "Emily sabahları soğuk meyve suyu içmezdi.",
+    "ua": "Е́мілі рані́ше не пила́ холо́дний фрукто́вий сік вра́нці.",
+    "uaPron": "Emili raNİşe ne pıLA hoLODnıy frukTOvıy sik VRANtsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Emily didn't used to drink cold fruit juice in the morning.",
+        "pron": "Emıli Dİdınt yuust tuu drink kould fruut cuus in dı MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Emily doesn't usually drink cold fruit juice in the morning.",
+        "pron": "Emıli DAZınt YUUjuıli drink kould fruut cuus in dı MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Emily wasn't use to drink cold fruit juice in the morning.",
+        "pron": "Emıli VOzınt yuus tuu drink kould fruut cuus in dı MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Emily didn't use to drink cold fruit juice in the morning.",
+        "pron": "Emıli Dİdınt yuus tuu drink kould fruut cuus in dı MOORning",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Emily didn't use to buy cold fruit juice in the morning.",
+        "pron": "Emıli Dİdınt yuus tuu bay kould fruut cuus in dı MOORning",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Arkadaşlık (Did ... use to?)",
+    "tr": "Rachel ve Daniel sabah feribotuna birlikte binerler miydi?",
+    "ua": "Чи Ре́йчел і Даніе́ль рані́ше сіда́ли на ра́нковий поро́м ра́зом?",
+    "uaPron": "çı REYçel i daniYEL raNİşe siDAlı na RANkovıy poROM RAzom",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Rachel and Daniel use to take the morning ferry together?",
+        "pron": "did REYçıl end DENyıl yuus tuu teyk dı MOORning FEri tıGEdır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Rachel and Daniel used to take the morning ferry together?",
+        "pron": "did REYçıl end DENyıl yuust tuu teyk dı MOORning FEri tıGEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Rachel and Daniel usually take the morning ferry together?",
+        "pron": "duu REYçıl end DENyıl YUUjuıli teyk dı MOORning FEri tıGEdır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Rachel and Daniel use to take the morning ferry together?",
+        "pron": "vör REYçıl end DENyıl yuus tuu teyk dı MOORning FEri tıGEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Rachel and Daniel use to miss the morning ferry together?",
+        "pron": "did REYçıl end DENyıl yuus tuu mis dı MOORning FEri tıGEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Müzik (Didn't ... use to?)",
+    "tr": "Nathan müzik konserlerinden sonra çok gururlu hissetmez miydi?",
+    "ua": "Хіба́ Не́йтан рані́ше не почува́вся ду́же го́рдим пі́сля свої́х музи́чних конце́ртів?",
+    "uaPron": "hiBA NEYtan raNİşe ne poçuVAVsya DUje HORdım PİSlya svoYİH muZIÇnıh konTSERtiv",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't Nathan used to feel very proud after his music concerts?",
+        "pron": "Dİdınt NEYθın yuust tuu fiil VEri praud AFtır hiz MYUUzik KANsırts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Nathan usually feel very proud after his music concerts?",
+        "pron": "DAZınt NEYθın YUUjuıli fiil VEri praud AFtır hiz MYUUzik KANsırts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Nathan use to feel very proud after his music concerts?",
+        "pron": "VOzınt NEYθın yuus tuu fiil VEri praud AFtır hiz MYUUzik KANsırts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Nathan use to feel very angry after his music concerts?",
+        "pron": "Dİdınt NEYθın yuus tuu fiil VEri Engri AFtır hiz MYUUzik KANsırts",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'angry' kızgın anlamındadır; Türkçe cümledeki 'gururlu' ('proud') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't Nathan use to feel very proud after his music concerts?",
+        "pron": "Dİdınt NEYθın yuus tuu fiil VEri praud AFtır hiz MYUUzik KANsırts",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Ziyaret (Who did ... use to?)",
+    "tr": "Sarah ve Chloe kırsalda kimi ziyaret ederlerdi?",
+    "ua": "Кого́ Са́ра та Хло́я рані́ше відві́дували за мі́стом?",
+    "uaPron": "koHO SAra ta HLOya raNİşe vidVİduvalı za MİStom",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Who did Sarah and Chloe used to visit in the countryside?",
+        "pron": "huu did SErı end KLOUi yuust tuu Vİzit in dı KANtrisayd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Who do Sarah and Chloe usually visit in the countryside?",
+        "pron": "huu duu SErı end KLOUi YUUjuıli Vİzit in dı KANtrisayd",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi kimi ziyaret ederler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('ederlerdi') sormaktadır."
+      },
+      {
+        "en": "Who did Sarah and Chloe use to visit in the countryside?",
+        "pron": "huu did SErı end KLOUi yuus tuu Vİzit in dı KANtrisayd",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who Sarah and Chloe did use to visit in the countryside?",
+        "pron": "huu SErı end KLOUi did yuus tuu Vİzit in dı KANtrisayd",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan nesne sorularında 'did' yardımcı fiili özneden ('Sarah and Chloe') önce gelmelidir."
+      },
+      {
+        "en": "Who did Sarah and Chloe use to help in the countryside?",
+        "pron": "huu did SErı end KLOUi yuus tuu help in dı KANtrisayd",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'help' yardım etmek anlamındadır; Türkçe cümledeki 'ziyaret ederlerdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile kişi soruları 'Who + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form person questions with 'used to' using 'Who + did + subject + use to + base verb'.",
+    "expUA": "Питання про особу з 'used to' утворюються за формулою 'Who + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Sanat ve Okul (Used to + V1)",
+    "tr": "Rachel ve Emily resim dersinde renkli çiçekler boyarlardı.",
+    "ua": "Ре́йчел та Е́мілі рані́ше малюва́ли кольоро́ві кві́ти на уро́ці малювання́.",
+    "uaPron": "REYçel ta Emili raNİşe malyuVAlı kolyoROvi KVİtı na uROtsi malyuVANnya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Rachel and Emily use to paint colorful flowers in art class.",
+        "pron": "REYçıl end Emıli yuus tuu peynt KAlırfıl FLAUırz in aart kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Rachel and Emily usually paint colorful flowers in art class.",
+        "pron": "REYçıl end Emıli YUUjuıli peynt KAlırfıl FLAUırz in aart kles",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually paint' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to paint' gerekir."
+      },
+      {
+        "en": "Rachel and Emily used to painting colorful flowers in art class.",
+        "pron": "REYçıl end Emıli yuust tuu PEYNting KAlırfıl FLAUırz in aart kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('paint') kullanılır."
+      },
+      {
+        "en": "Rachel and Emily used to paint colorful flowers in art class.",
+        "pron": "REYçıl end Emıli yuust tuu peynt KAlırfıl FLAUırz in aart kles",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Rachel and Emily used to grow colorful flowers in art class.",
+        "pron": "REYçıl end Emıli yuust tuu grou KAlırfıl FLAUırz in aart kles",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'grow' yetiştirmek anlamındadır; Türkçe cümledeki 'boyarlardı' ('paint') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (paint)' kullanılır.",
+    "expEN": "Use 'used to + base verb (paint)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (paint)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Giyim ve Hava Durumu (didn't use to)",
+    "tr": "Ryan soğuk havalarda ağır bir kışlık palto giymezdi.",
+    "ua": "Ра́ян рані́ше не носи́в важке́ зимо́ве пальто́ в холо́дну пого́ду.",
+    "uaPron": "RAyan raNİşe ne noSIV vajKE zıMOve palTO v hoLODnu poHOdu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Ryan didn't use to wear a heavy winter coat in cold weather.",
+        "pron": "RAYın Dİdınt yuus tuu veer ı HEvi VİNtır kout in kould VEdır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ryan didn't used to wear a heavy winter coat in cold weather.",
+        "pron": "RAYın Dİdınt yuust tuu veer ı HEvi VİNtır kout in kould VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Ryan doesn't usually wear a heavy winter coat in cold weather.",
+        "pron": "RAYın DAZınt YUUjuıli veer ı HEvi VİNtır kout in kould VEdır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually wear' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('giymezdi') için 'didn't use to wear' gerekir."
+      },
+      {
+        "en": "Ryan wasn't use to wear a heavy winter coat in cold weather.",
+        "pron": "RAYın VOzınt yuus tuu veer ı HEvi VİNtır kout in kould VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Ryan didn't use to buy a heavy winter coat in cold weather.",
+        "pron": "RAYın Dİdınt yuus tuu bay ı HEvi VİNtır kout in kould VEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'giymezdi' ('wear') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Doğa ve Hayvanlar (Did ... use to?)",
+    "tr": "Kevin ve Jack parkta aç kuşları beslerler miydi?",
+    "ua": "Чи Ке́він і Джек рані́ше годува́ли голо́дних птахі́в у па́рку?",
+    "uaPron": "çı KEvin i djek raNİşe hoduVAlı hoLODnıh ptaHİV u PARku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Kevin and Jack used to feed the hungry birds in the park?",
+        "pron": "did KEvın end cek yuust tuu fiid dı HANGri bördz in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Kevin and Jack usually feed the hungry birds in the park?",
+        "pron": "duu KEvın end cek YUUjuıli fiid dı HANGri bördz in dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('beslerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Kevin and Jack use to feed the hungry birds in the park?",
+        "pron": "vör KEvın end cek yuus tuu fiid dı HANGri bördz in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Kevin and Jack use to watch the hungry birds in the park?",
+        "pron": "did KEvın end cek yuus tuu vaç dı HANGri bördz in dı paark",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'beslerler miydi' ('feed') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Kevin and Jack use to feed the hungry birds in the park?",
+        "pron": "did KEvın end cek yuus tuu fiid dı HANGri bördz in dı paark",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Aile (Didn't ... use to?)",
+    "tr": "Sophia büyük aile partilerinde çok utangaç hissetmez miydi?",
+    "ua": "Хіба́ Софі́я рані́ше не почува́лася ду́же сором'язли́вою на вели́ких сіме́йних вечі́рках?",
+    "uaPron": "hiBA soFİya raNİşe ne poçuVAlasya DUje soromyazLIvoyu na veLIkıh siMEYnıh veÇİRkah",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Didn't Sophia used to feel very shy at large family parties?",
+        "pron": "Dİdınt souFİİa yuust tuu fiil VEri şay et laarc FEmıli PAARtiz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Sophia usually feel very shy at large family parties?",
+        "pron": "DAZınt souFİİa YUUjuıli fiil VEri şay et laarc FEmıli PAARtiz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Didn't Sophia use to feel very shy at large family parties?",
+        "pron": "Dİdınt souFİİa yuus tuu fiil VEri şay et laarc FEmıli PAARtiz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Wasn't Sophia use to feel very shy at large family parties?",
+        "pron": "VOzınt souFİİa yuus tuu fiil VEri şay et laarc FEmıli PAARtiz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Sophia use to feel very brave at large family parties?",
+        "pron": "Dİdınt souFİİa yuus tuu fiil VEri breyv et laarc FEmıli PAARtiz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'brave' cesur anlamındadır; Türkçe cümledeki 'utangaç' ('shy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Gezi ve Sıklık (How often did ... use to?)",
+    "tr": "Daniel ve Elena şehir hayvanat bahçesini ne sıklıkla ziyaret ederlerdi?",
+    "ua": "Як ча́сто Даніе́ль та Еле́на рані́ше відві́дували міськи́й зоопа́рк?",
+    "uaPron": "yak ÇASto daniYEL ta eLEna raNİşe vidVİduvalı misKIY zooPARK",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How often did Daniel and Elena used to visit the city zoo?",
+        "pron": "hau Ofın did DENyıl end eLEnı yuust tuu Vİzit dı Sİti zuu",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "How often did Daniel and Elena use to visit the city zoo?",
+        "pron": "hau Ofın did DENyıl end eLEnı yuus tuu Vİzit dı Sİti zuu",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How often do Daniel and Elena usually visit the city zoo?",
+        "pron": "hau Ofın duu DENyıl end eLEnı YUUjuıli Vİzit dı Sİti zuu",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne sıklıkla ziyaret ederler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('ederlerdi') sormaktadır."
+      },
+      {
+        "en": "How often Daniel and Elena did use to visit the city zoo?",
+        "pron": "hau Ofın DENyıl end eLEnı did yuus tuu Vİzit dı Sİti zuu",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Daniel and Elena') önce gelmelidir."
+      },
+      {
+        "en": "How often did Daniel and Elena use to clean the city zoo?",
+        "pron": "hau Ofın did DENyıl end eLEnı yuus tuu kliin dı Sİti zuu",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'ziyaret ederlerdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sıklık soruları 'How often + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form frequency questions with 'used to' using 'How often + did + subject + use to + base verb'.",
+    "expUA": "Питання про частоту з 'used to' утворюються за формулою 'How often + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Komşuluk ve Mutfak (Used to + V1)",
+    "tr": "Hannah ve Lily komşuları için tatlı elmalı turtalar pişirirlerdi.",
+    "ua": "Ха́нна та Лі́лі рані́ше пекли́ соло́дкі я́блучні пироги́ для свої́х сусі́дів.",
+    "uaPron": "HANna ta Lİli raNİşe pekLI soLODki YAbluçni pıroHI dlya svoYİH suSİdiv",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Hannah and Lily use to bake sweet apple pies for their neighbors.",
+        "pron": "HEnı end Lİli yuus tuu beyk sviit Epıl payz for deır NEYbırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Hannah and Lily usually bake sweet apple pies for their neighbors.",
+        "pron": "HEnı end Lİli YUUjuıli beyk sviit Epıl payz for deır NEYbırz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually bake' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to bake' gerekir."
+      },
+      {
+        "en": "Hannah and Lily used to baking sweet apple pies for their neighbors.",
+        "pron": "HEnı end Lİli yuust tuu BEYking sviit Epıl payz for deır NEYbırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('bake') kullanılır."
+      },
+      {
+        "en": "Hannah and Lily used to buy sweet apple pies for their neighbors.",
+        "pron": "HEnı end Lİli yuust tuu bay sviit Epıl payz for deır NEYbırz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'pişirirlerdi' ('bake') anlamını karşılamaz."
+      },
+      {
+        "en": "Hannah and Lily used to bake sweet apple pies for their neighbors.",
+        "pron": "HEnı end Lİli yuust tuu beyk sviit Epıl payz for deır NEYbırz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (bake)' kullanılır.",
+    "expEN": "Use 'used to + base verb (bake)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (bake)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Spor ve İçecek (didn't use to)",
+    "tr": "Lucas sabah futbol maçlarından önce soğuk süt içmezdi.",
+    "ua": "Лу́кас рані́ше не пив холо́дне молоко́ пе́ред свої́ми ра́нковими футбо́льними і́грами.",
+    "uaPron": "LUkas raNİşe ne pıv hoLODne moloKO PEred svoYİmı RANkovımı futBOLnımı İhramı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Lucas didn't used to drink cold milk before his morning soccer games.",
+        "pron": "LUUkıs Dİdınt yuust tuu drink kould milk biFOOR hiz MOORning SAkır geymz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Lucas doesn't usually drink cold milk before his morning soccer games.",
+        "pron": "LUUkıs DAZınt YUUjuıli drink kould milk biFOOR hiz MOORning SAkır geymz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Lucas didn't use to drink cold milk before his morning soccer games.",
+        "pron": "LUUkıs Dİdınt yuus tuu drink kould milk biFOOR hiz MOORning SAkır geymz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Lucas wasn't use to drink cold milk before his morning soccer games.",
+        "pron": "LUUkıs VOzınt yuus tuu drink kould milk biFOOR hiz MOORning SAkır geymz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Lucas didn't use to warm cold milk before his morning soccer games.",
+        "pron": "LUUkıs Dİdınt yuus tuu voorm kould milk biFOOR hiz MOORning SAkır geymz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'warm' ısıtmak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Okul (Did ... use to?)",
+    "tr": "Ethan ve Rachel okula sabah feribotuna binerler miydi?",
+    "ua": "Чи І́тан і Ре́йчел рані́ше сіда́ли на ра́нковий поро́м до шко́ли?",
+    "uaPron": "çı İtan i REYçel raNİşe siDAlı na RANkovıy poROM do ŞKOlı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Did Ethan and Rachel used to take the morning ferry to school?",
+        "pron": "did İİθın end REYçıl yuust tuu teyk dı MOORning FEri tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Did Ethan and Rachel use to take the morning ferry to school?",
+        "pron": "did İİθın end REYçıl yuus tuu teyk dı MOORning FEri tuu skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do Ethan and Rachel usually take the morning ferry to school?",
+        "pron": "duu İİθın end REYçıl YUUjuıli teyk dı MOORning FEri tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Ethan and Rachel use to take the morning ferry to school?",
+        "pron": "vör İİθın end REYçıl yuus tuu teyk dı MOORning FEri tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Ethan and Rachel use to miss the morning ferry to school?",
+        "pron": "did İİθın end REYçıl yuus tuu mis dı MOORning FEri tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Müzik (Didn't ... use to?)",
+    "tr": "Julia piyano derslerinden sonra çok gururlu hissetmez miydi?",
+    "ua": "Хіба́ Джу́лія рані́ше не почува́лася ду́же го́рдою пі́сля свої́х уро́ків гри на піані́но?",
+    "uaPron": "hiBA DJUliya raNİşe ne poçuVAlasya DUje HORdoyu PİSlya svoYİH uROkiv hrı na piaNİno",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Julia used to feel very proud after her piano lessons?",
+        "pron": "Dİdınt CUUliı yuust tuu fiil VEri praud AFtır hör piEnou LEsınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Julia usually feel very proud after her piano lessons?",
+        "pron": "DAZınt CUUliı YUUjuıli fiil VEri praud AFtır hör piEnou LEsınz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Julia use to feel very proud after her piano lessons?",
+        "pron": "VOzınt CUUliı yuus tuu fiil VEri praud AFtır hör piEnou LEsınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Julia use to feel very proud after her piano lessons?",
+        "pron": "Dİdınt CUUliı yuus tuu fiil VEri praud AFtır hör piEnou LEsınz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Julia use to feel very shy after her piano lessons?",
+        "pron": "Dİdınt CUUliı yuus tuu fiil VEri şay AFtır hör piEnou LEsınz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'shy' utangaç anlamındadır; Türkçe cümledeki 'gururlu' ('proud') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Oyun ve Plaj (What ... did ... use to?)",
+    "tr": "David ve Noah plajda hangi oyunları oynarlardı?",
+    "ua": "У які́ і́гри Де́від і Ной рані́ше гра́ли на пля́жі?",
+    "uaPron": "u yaKİ İhrı DEvid i noy raNİşe HRAlı na PLYAji",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "What games did David and Noah use to play at the beach?",
+        "pron": "vat geymz did DEYvıd end NOUı yuus tuu pley et dı biiç",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What games did David and Noah used to play at the beach?",
+        "pron": "vat geymz did DEYvıd end NOUı yuust tuu pley et dı biiç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What games do David and Noah usually play at the beach?",
+        "pron": "vat geymz duu DEYvıd end NOUı YUUjuıli pley et dı biiç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi hangi oyunları oynarlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('oynarlardı') sormaktadır."
+      },
+      {
+        "en": "What games David and Noah did use to play at the beach?",
+        "pron": "vat geymz DEYvıd end NOUı did yuus tuu pley et dı biiç",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('David and Noah') önce gelmelidir."
+      },
+      {
+        "en": "What games did David and Noah use to watch at the beach?",
+        "pron": "vat geymz did DEYvıd end NOUı yuus tuu vaç et dı biiç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynarlardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Doğa ve Bisiklet (Used to + V1)",
+    "tr": "Emily ve Sophia sakin plaj boyunca bisikletlerine binerlerdi.",
+    "ua": "Е́мілі та Софі́я рані́ше ката́лися на свої́х велосипе́дах вздовж ти́хого пля́жу.",
+    "uaPron": "Emili ta soFİya raNİşe kaTAlısya na svoYİH velosıPEdah vzdovj TIhoho PLYAju",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Emily and Sophia use to ride their bikes along the quiet beach.",
+        "pron": "Emıli end souFİİa yuus tuu rayd deır bayks ıLONG dı KVAYıt biiç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Emily and Sophia used to ride their bikes along the quiet beach.",
+        "pron": "Emıli end souFİİa yuust tuu rayd deır bayks ıLONG dı KVAYıt biiç",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Emily and Sophia usually ride their bikes along the quiet beach.",
+        "pron": "Emıli end souFİİa YUUjuıli rayd deır bayks ıLONG dı KVAYıt biiç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually ride' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to ride' gerekir."
+      },
+      {
+        "en": "Emily and Sophia used to riding their bikes along the quiet beach.",
+        "pron": "Emıli end souFİİa yuust tuu RAYding deır bayks ıLONG dı KVAYıt biiç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('ride') kullanılır."
+      },
+      {
+        "en": "Emily and Sophia used to clean their bikes along the quiet beach.",
+        "pron": "Emıli end souFİİa yuust tuu kliin deır bayks ıLONG dı KVAYıt biiç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'binerlerdi' ('ride') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (ride)' kullanılır.",
+    "expEN": "Use 'used to + base verb (ride)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (ride)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Okul ve Yiyecek (didn't use to)",
+    "tr": "Liam okul öğle yemeğinden sonra tatlı kekler yemezdi.",
+    "ua": "Лі́ам рані́ше не їв соло́дкі то́рти пі́сля свого́ шкільно́го обі́ду.",
+    "uaPron": "Lİam raNİşe ne yiv soLODki TORtı PİSlya svoHO şkilNOho oBİdu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Liam didn't used to eat sweet cakes after his school lunch.",
+        "pron": "Lİİım Dİdınt yuust tuu iit sviit keyks AFtır hiz skuul lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Liam doesn't usually eat sweet cakes after his school lunch.",
+        "pron": "Lİİım DAZınt YUUjuıli iit sviit keyks AFtır hiz skuul lanç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('yemezdi') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "Liam wasn't use to eat sweet cakes after his school lunch.",
+        "pron": "Lİİım VOzınt yuus tuu iit sviit keyks AFtır hiz skuul lanç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Liam didn't use to bake sweet cakes after his school lunch.",
+        "pron": "Lİİım Dİdınt yuus tuu beyk sviit keyks AFtır hiz skuul lanç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'bake' pişirmek anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      },
+      {
+        "en": "Liam didn't use to eat sweet cakes after his school lunch.",
+        "pron": "Lİİım Dİdınt yuus tuu iit sviit keyks AFtır hiz skuul lanç",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma (Did ... use to?)",
+    "tr": "Kevin ve Ryan kasabaya erken trene binerler miydi?",
+    "ua": "Чи Ке́він і Ра́ян рані́ше сіда́ли на ра́нній по́їзд до місте́чка?",
+    "uaPron": "çı KEvin i RAyan raNİşe siDAlı na RANniy POyizd do misTEçka",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Kevin and Ryan use to take the early train to town?",
+        "pron": "did KEvın end RAYın yuus tuu teyk di ÖRli treyn tuu taun",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Kevin and Ryan used to take the early train to town?",
+        "pron": "did KEvın end RAYın yuust tuu teyk di ÖRli treyn tuu taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Kevin and Ryan usually take the early train to town?",
+        "pron": "duu KEvın end RAYın YUUjuıli teyk di ÖRli treyn tuu taun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Kevin and Ryan use to take the early train to town?",
+        "pron": "vör KEvın end RAYın yuus tuu teyk di ÖRli treyn tuu taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Kevin and Ryan use to miss the early train to town?",
+        "pron": "did KEvın end RAYın yuus tuu mis di ÖRli treyn tuu taun",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Tatil (Didn't ... use to?)",
+    "tr": "Hannah yaz ziyaretleri boyunca çok mutlu hissetmez miydi?",
+    "ua": "Хіба́ Ха́нна рані́ше не почува́лася ду́же щасли́вою під час свої́х лі́тніх візи́тів?",
+    "uaPron": "hiBA HANna raNİşe ne poçuVAlasya DUje şçasLIvoyu pid ças svoYİH LİTnih viZItiv",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Hannah used to feel very happy during her summer visits?",
+        "pron": "Dİdınt HEnı yuust tuu fiil VEri HEpi DUUring hör SAmır Vİzıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Hannah usually feel very happy during her summer visits?",
+        "pron": "DAZınt HEnı YUUjuıli fiil VEri HEpi DUUring hör SAmır Vİzıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Hannah use to feel very happy during her summer visits?",
+        "pron": "VOzınt HEnı yuus tuu fiil VEri HEpi DUUring hör SAmır Vİzıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Hannah use to feel very happy during her summer visits?",
+        "pron": "Dİdınt HEnı yuus tuu fiil VEri HEpi DUUring hör SAmır Vİzıts",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Hannah use to feel very tired during her summer visits?",
+        "pron": "Dİdınt HEnı yuus tuu fiil VEri TAYırd DUUring hör SAmır Vİzıts",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tired' yorgun anlamındadır; Türkçe cümledeki 'mutlu' ('happy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Yiyecek (Where did ... use to?)",
+    "tr": "Rachel ve Anna cumartesi günleri taze sebzeleri nereden satın alırlardı?",
+    "ua": "Де Ре́йчел та А́нна рані́ше купува́ли сві́жі о́вочі по субо́тах?",
+    "uaPron": "de REYçel ta ANna raNİşe kupuVAlı SVİji Ovoçi po suBOtah",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did Rachel and Anna used to buy fresh vegetables on Saturdays?",
+        "pron": "veır did REYçıl end Enı yuust tuu bay freş VECtıbılz on SEtırdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where do Rachel and Anna usually buy fresh vegetables on Saturdays?",
+        "pron": "veır duu REYçıl end Enı YUUjuıli bay freş VECtıbılz on SEtırdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nereden satın alırlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('alırlardı') sormaktadır."
+      },
+      {
+        "en": "Where did Rachel and Anna use to buy fresh vegetables on Saturdays?",
+        "pron": "veır did REYçıl end Enı yuus tuu bay freş VECtıbılz on SEtırdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Rachel and Anna did use to buy fresh vegetables on Saturdays?",
+        "pron": "veır REYçıl end Enı did yuus tuu bay freş VECtıbılz on SEtırdeyz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Rachel and Anna') önce gelmelidir."
+      },
+      {
+        "en": "Where did Rachel and Anna use to sell fresh vegetables on Saturdays?",
+        "pron": "veır did REYçıl end Enı yuus tuu sel freş VECtıbılz on SEtırdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sell' satmak anlamındadır; Türkçe cümledeki 'satın alırlardı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve Oyun (Used to + V1)",
+    "tr": "David ve erkek kardeşi her yağmurlu öğleden sonra birlikte satranç oynarlardı.",
+    "ua": "Де́від і його́ брат рані́ше гра́ли в ша́хи ра́зом ко́жного дощово́го дня пі́сля обі́ду.",
+    "uaPron": "DEvid i yoHO brat raNİşe HRAlı v ŞAhı RAzom KOjnoho doşçoVOho dnya PİSlya oBİdu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "David and his brother use to play chess together every rainy afternoon.",
+        "pron": "DEYvıd end hiz BRAdır yuus tuu pley çes tıGEdır EVri REYni eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "David and his brother usually play chess together every rainy afternoon.",
+        "pron": "DEYvıd end hiz BRAdır YUUjuıli pley çes tıGEdır EVri REYni eftırNUUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually play' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "David and his brother used to playing chess together every rainy afternoon.",
+        "pron": "DEYvıd end hiz BRAdır yuust tuu PLEYing çes tıGEdır EVri REYni eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "David and his brother used to play chess together every rainy afternoon.",
+        "pron": "DEYvıd end hiz BRAdır yuust tuu pley çes tıGEdır EVri REYni eftırNUUN",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "David and his brother used to watch chess together every rainy afternoon.",
+        "pron": "DEYvıd end hiz BRAdır yuust tuu vaç çes tıGEdır EVri REYni eftırNUUN",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynarlardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Spor ve İçecek (didn't use to)",
+    "tr": "Elena sabah yüzmesinden sonra soğuk meyve suyu içmezdi.",
+    "ua": "Еле́на рані́ше не пила́ холо́дний сік пі́сля свого́ ра́нкового пла́вання.",
+    "uaPron": "eLEna raNİşe ne pıLA hoLODnıy sik PİSlya svoHO RANkovoho PLAvannya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Elena didn't use to drink cold juice after her morning swim.",
+        "pron": "eLEnı Dİdınt yuus tuu drink kould cuus AFtır hör MOORning svim",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Elena didn't used to drink cold juice after her morning swim.",
+        "pron": "eLEnı Dİdınt yuust tuu drink kould cuus AFtır hör MOORning svim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Elena doesn't usually drink cold juice after her morning swim.",
+        "pron": "eLEnı DAZınt YUUjuıli drink kould cuus AFtır hör MOORning svim",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Elena wasn't use to drink cold juice after her morning swim.",
+        "pron": "eLEnı VOzınt yuus tuu drink kould cuus AFtır hör MOORning svim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Elena didn't use to buy cold juice after her morning swim.",
+        "pron": "eLEnı Dİdınt yuus tuu bay kould cuus AFtır hör MOORning svim",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma (Did ... use to?)",
+    "tr": "Sarah ve Lucas hafta sonları erken feribota binerler miydi?",
+    "ua": "Чи Са́ра та Лу́кас рані́ше сіда́ли на ра́нній поро́м на вихідни́х?",
+    "uaPron": "çı SAra ta LUkas raNİşe siDAlı na RANniy poROM na vıhidNIH",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Sarah and Lucas used to take the early ferry on weekends?",
+        "pron": "did SErı end LUUkıs yuust tuu teyk di ÖRli FEri on Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Sarah and Lucas usually take the early ferry on weekends?",
+        "pron": "duu SErı end LUUkıs YUUjuıli teyk di ÖRli FEri on Vİİkendz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Sarah and Lucas use to take the early ferry on weekends?",
+        "pron": "vör SErı end LUUkıs yuus tuu teyk di ÖRli FEri on Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Sarah and Lucas use to miss the early ferry on weekends?",
+        "pron": "did SErı end LUUkıs yuus tuu mis di ÖRli FEri on Vİİkendz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Sarah and Lucas use to take the early ferry on weekends?",
+        "pron": "did SErı end LUUkıs yuus tuu teyk di ÖRli FEri on Vİİkendz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Müzik (Didn't ... use to?)",
+    "tr": "Kevin müzik konserlerinden sonra çok gururlu hissetmez miydi?",
+    "ua": "Хіба́ Ке́він рані́ше не почува́вся ду́же го́рдим пі́сля свої́х музи́чних конце́ртів?",
+    "uaPron": "hiBA KEvin raNİşe ne poçuVAVsya DUje HORdım PİSlya svoYİH muZIÇnıh konTSERtiv",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Didn't Kevin used to feel very proud after his music concerts?",
+        "pron": "Dİdınt KEvın yuust tuu fiil VEri praud AFtır hiz MYUUzik KANsırts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Kevin usually feel very proud after his music concerts?",
+        "pron": "DAZınt KEvın YUUjuıli fiil VEri praud AFtır hiz MYUUzik KANsırts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Didn't Kevin use to feel very proud after his music concerts?",
+        "pron": "Dİdınt KEvın yuus tuu fiil VEri praud AFtır hiz MYUUzik KANsırts",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Wasn't Kevin use to feel very proud after his music concerts?",
+        "pron": "VOzınt KEvın yuus tuu fiil VEri praud AFtır hiz MYUUzik KANsırts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Kevin use to feel very tired after his music concerts?",
+        "pron": "Dİdınt KEvın yuus tuu fiil VEri TAYırd AFtır hiz MYUUzik KANsırts",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tired' yorgun anlamındadır; Türkçe cümledeki 'gururlu' ('proud') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Okuma ve Tercihler (What kind of ... did ... use to?)",
+    "tr": "Grace ve Daniel ne tür kitaplar okurlardı?",
+    "ua": "Яко́го ро́ду книжки́ Грейс і Даніе́ль рані́ше чита́ли?",
+    "uaPron": "yaKOho ROdu knıjKI hreys i daniYEL raNİşe çıTAlı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What kind of books did Grace and Daniel used to read?",
+        "pron": "vat kaynd ov buks did greys end DENyıl yuust tuu riid",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What kind of books did Grace and Daniel use to read?",
+        "pron": "vat kaynd ov buks did greys end DENyıl yuus tuu riid",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What kind of books do Grace and Daniel usually read?",
+        "pron": "vat kaynd ov buks duu greys end DENyıl YUUjuıli riid",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne tür kitaplar okurlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('okurlardı') sormaktadır."
+      },
+      {
+        "en": "What kind of books Grace and Daniel did use to read?",
+        "pron": "vat kaynd ov buks greys end DENyıl did yuus tuu riid",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Grace and Daniel') önce gelmelidir."
+      },
+      {
+        "en": "What kind of books did Grace and Daniel use to buy?",
+        "pron": "vat kaynd ov buks did greys end DENyıl yuus tuu bay",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'okurlardı' ('read') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve Mutfak (Used to + V1)",
+    "tr": "Olivia ve Sarah pazar günleri aileleri için taze ekmek pişirirlerdi.",
+    "ua": "Олі́вія та Са́ра рані́ше пекли́ сві́жий хліб для своє́ї роди́ни по неді́лях.",
+    "uaPron": "oLİviya ta SAra raNİşe pekLI SVİjıy hlib dlya svoYEyi roDInı po neDİlyah",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Olivia and Sarah use to bake fresh bread for their family on Sundays.",
+        "pron": "ıLİviı end SErı yuus tuu beyk freş bred for deır FEmıli on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Olivia and Sarah usually bake fresh bread for their family on Sundays.",
+        "pron": "ıLİviı end SErı YUUjuıli beyk freş bred for deır FEmıli on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually bake' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to bake' gerekir."
+      },
+      {
+        "en": "Olivia and Sarah used to bake fresh bread for their family on Sundays.",
+        "pron": "ıLİviı end SErı yuust tuu beyk freş bred for deır FEmıli on SANdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Olivia and Sarah used to baking fresh bread for their family on Sundays.",
+        "pron": "ıLİviı end SErı yuust tuu BEYking freş bred for deır FEmıli on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('bake') kullanılır."
+      },
+      {
+        "en": "Olivia and Sarah used to buy fresh bread for their family on Sundays.",
+        "pron": "ıLİviı end SErı yuust tuu bay freş bred for deır FEmıli on SANdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'pişirirlerdi' ('bake') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (bake)' kullanılır.",
+    "expEN": "Use 'used to + base verb (bake)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (bake)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Spor ve İçecek (didn't use to)",
+    "tr": "David sabah futbol maçlarından önce soğuk süt içmezdi.",
+    "ua": "Де́від рані́ше не пив холо́дне молоко́ пе́ред свої́ми ра́нковими футбо́льними і́грами.",
+    "uaPron": "DEvid raNİşe ne pıv hoLODne moloKO PEred svoYİmı RANkovımı futBOLnımı İhramı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "David didn't used to drink cold milk before his morning soccer games.",
+        "pron": "DEYvıd Dİdınt yuust tuu drink kould milk biFOOR hiz MOORning SAkır geymz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "David doesn't usually drink cold milk before his morning soccer games.",
+        "pron": "DEYvıd DAZınt YUUjuıli drink kould milk biFOOR hiz MOORning SAkır geymz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "David wasn't use to drink cold milk before his morning soccer games.",
+        "pron": "DEYvıd VOzınt yuus tuu drink kould milk biFOOR hiz MOORning SAkır geymz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "David didn't use to warm cold milk before his morning soccer games.",
+        "pron": "DEYvıd Dİdınt yuus tuu voorm kould milk biFOOR hiz MOORning SAkır geymz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'warm' ısıtmak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      },
+      {
+        "en": "David didn't use to drink cold milk before his morning soccer games.",
+        "pron": "DEYvıd Dİdınt yuus tuu drink kould milk biFOOR hiz MOORning SAkır geymz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma (Did ... use to?)",
+    "tr": "Emily ve Ryan kasabaya sabah otobüsüne binerler miydi?",
+    "ua": "Чи Е́мілі та Ра́ян рані́ше сіда́ли на ра́нковий авто́бус до місте́чка?",
+    "uaPron": "çı Emili ta RAyan raNİşe siDAlı na RANkovıy avTObus do misTEçka",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Did Emily and Ryan used to take the morning bus to town?",
+        "pron": "did Emıli end RAYın yuust tuu teyk dı MOORning bas tuu taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Did Emily and Ryan use to take the morning bus to town?",
+        "pron": "did Emıli end RAYın yuus tuu teyk dı MOORning bas tuu taun",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do Emily and Ryan usually take the morning bus to town?",
+        "pron": "duu Emıli end RAYın YUUjuıli teyk dı MOORning bas tuu taun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Emily and Ryan use to take the morning bus to town?",
+        "pron": "vör Emıli end RAYın yuus tuu teyk dı MOORning bas tuu taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Emily and Ryan use to miss the morning bus to town?",
+        "pron": "did Emıli end RAYın yuus tuu mis dı MOORning bas tuu taun",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Tatil (Didn't ... use to?)",
+    "tr": "Chloe yaz ziyaretleri boyunca çok mutlu hissetmez miydi?",
+    "ua": "Хіба́ Хло́я рані́ше не почува́лася ду́же щасли́вою під час свої́х лі́тніх візи́тів?",
+    "uaPron": "hiBA HLOya raNİşe ne poçuVAlasya DUje şçasLIvoyu pid ças svoYİH LİTnih viZItiv",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Chloe used to feel very happy during her summer visits?",
+        "pron": "Dİdınt KLOUi yuust tuu fiil VEri HEpi DUUring hör SAmır Vİzıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Chloe usually feel very happy during her summer visits?",
+        "pron": "DAZınt KLOUi YUUjuıli fiil VEri HEpi DUUring hör SAmır Vİzıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Chloe use to feel very happy during her summer visits?",
+        "pron": "VOzınt KLOUi yuus tuu fiil VEri HEpi DUUring hör SAmır Vİzıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Chloe use to feel very happy during her summer visits?",
+        "pron": "Dİdınt KLOUi yuus tuu fiil VEri HEpi DUUring hör SAmır Vİzıts",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Chloe use to feel very tired during her summer visits?",
+        "pron": "Dİdınt KLOUi yuus tuu fiil VEri TAYırd DUUring hör SAmır Vİzıts",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tired' yorgun anlamındadır; Türkçe cümledeki 'mutlu' ('happy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Spor ve Hafta Sonu (Where did ... use to?)",
+    "tr": "Lucas ve Hannah hafta sonları bisikletlerine nerede binerlerdi?",
+    "ua": "Де Лу́кас і Ха́нна рані́ше ката́лися на свої́х велосипе́дах на вихідни́х?",
+    "uaPron": "de LUkas i HANna raNİşe kaTAlısya na svoYİH velosıPEdah na vıhidNIH",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Where did Lucas and Hannah use to ride their bikes on weekends?",
+        "pron": "veır did LUUkıs end HEnı yuus tuu rayd deır bayks on Vİİkendz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where did Lucas and Hannah used to ride their bikes on weekends?",
+        "pron": "veır did LUUkıs end HEnı yuust tuu rayd deır bayks on Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where do Lucas and Hannah usually ride their bikes on weekends?",
+        "pron": "veır duu LUUkıs end HEnı YUUjuıli rayd deır bayks on Vİİkendz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi bisikletlerine nerede binerler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('binerlerdi') sormaktadır."
+      },
+      {
+        "en": "Where Lucas and Hannah did use to ride their bikes on weekends?",
+        "pron": "veır LUUkıs end HEnı did yuus tuu rayd deır bayks on Vİİkendz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Lucas and Hannah') önce gelmelidir."
+      },
+      {
+        "en": "Where did Lucas and Hannah use to clean their bikes on weekends?",
+        "pron": "veır did LUUkıs end HEnı yuus tuu kliin deır bayks on Vİİkendz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'binerlerdi' ('ride') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yer soruları 'Where + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form place questions with 'used to' using 'Where + did + subject + use to + base verb'.",
+    "expUA": "Питання про місце з 'used to' утворюються за формулою 'Where + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Okuma ve Doğa (Used to + V1)",
+    "tr": "Daniel ve Rachel sessiz bahçede ilginç kitaplar okurlardı.",
+    "ua": "Даніе́ль і Ре́йчел рані́ше чита́ли ціка́ві книжки́ в ти́хому саду́.",
+    "uaPron": "daniYEL i REYçel raNİşe çıTAlı tsiKAvi knıjKI v TIhomu saDU",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Daniel and Rachel use to read interesting books in the quiet garden.",
+        "pron": "DENyıl end REYçıl yuus tuu riid İNtrısting buks in dı KVAYıt GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Daniel and Rachel usually read interesting books in the quiet garden.",
+        "pron": "DENyıl end REYçıl YUUjuıli riid İNtrısting buks in dı KVAYıt GAARdın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually read' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to read' gerekir."
+      },
+      {
+        "en": "Daniel and Rachel used to reading interesting books in the quiet garden.",
+        "pron": "DENyıl end REYçıl yuust tuu Rİİding İNtrısting buks in dı KVAYıt GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('read') kullanılır."
+      },
+      {
+        "en": "Daniel and Rachel used to write interesting books in the quiet garden.",
+        "pron": "DENyıl end REYçıl yuust tuu rayt İNtrısting buks in dı KVAYıt GAARdın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'write' yazmak anlamındadır; Türkçe cümledeki 'okurlardı' ('read') anlamını karşılamaz."
+      },
+      {
+        "en": "Daniel and Rachel used to read interesting books in the quiet garden.",
+        "pron": "DENyıl end REYçıl yuust tuu riid İNtrısting buks in dı KVAYıt GAARdın",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (read)' kullanılır.",
+    "expEN": "Use 'used to + base verb (read)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (read)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Sabah Rutini (didn't use to)",
+    "tr": "Liam sabah yürüyüşünden önce sıcak çay içmezdi.",
+    "ua": "Лі́ам рані́ше не пив гаря́чий чай пе́ред своє́ю ра́нковою прогу́лянкою.",
+    "uaPron": "Lİam raNİşe ne pıv haRYAçıy çay PEred svoYEyu RANkovoyu proHULyankoyu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Liam didn't used to drink hot tea before his morning walk.",
+        "pron": "Lİİım Dİdınt yuust tuu drink hat tii biFOOR hiz MOORning vook",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Liam didn't use to drink hot tea before his morning walk.",
+        "pron": "Lİİım Dİdınt yuus tuu drink hat tii biFOOR hiz MOORning vook",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Liam doesn't usually drink hot tea before his morning walk.",
+        "pron": "Lİİım DAZınt YUUjuıli drink hat tii biFOOR hiz MOORning vook",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Liam wasn't use to drink hot tea before his morning walk.",
+        "pron": "Lİİım VOzınt yuus tuu drink hat tii biFOOR hiz MOORning vook",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Liam didn't use to make hot tea before his morning walk.",
+        "pron": "Lİİım Dİdınt yuus tuu meyk hat tii biFOOR hiz MOORning vook",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/demlemek anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma (Did ... use to?)",
+    "tr": "Anna ve Sophia işe erken trene binerler miydi?",
+    "ua": "Чи А́нна та Софі́я рані́ше сіда́ли на ра́нній по́їзд на робо́ту?",
+    "uaPron": "çı ANna ta soFİya raNİşe siDAlı na RANniy POyizd na roBOtu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Did Anna and Sophia used to take the early train to work?",
+        "pron": "did Enı end souFİİa yuust tuu teyk di ÖRli treyn tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Anna and Sophia usually take the early train to work?",
+        "pron": "duu Enı end souFİİa YUUjuıli teyk di ÖRli treyn tuu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Anna and Sophia use to take the early train to work?",
+        "pron": "vör Enı end souFİİa yuus tuu teyk di ÖRli treyn tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Anna and Sophia use to take the early train to work?",
+        "pron": "did Enı end souFİİa yuus tuu teyk di ÖRli treyn tuu vörk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Anna and Sophia use to miss the early train to work?",
+        "pron": "did Enı end souFİİa yuus tuu mis di ÖRli treyn tuu vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Müzik (Didn't ... use to?)",
+    "tr": "Ethan piyano derslerinden önce çok gergin hissetmez miydi?",
+    "ua": "Хіба́ І́тан рані́ше не почува́вся ду́же нерво́вим пе́ред свої́ми уро́ками гри на піані́но?",
+    "uaPron": "hiBA İtan raNİşe ne poçuVAVsya DUje nerVOvım PEred svoYİmı uROkamı hrı na piaNİno",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't Ethan use to feel very nervous before his piano lessons?",
+        "pron": "Dİdınt İİθın yuus tuu fiil VEri NÖRvıs biFOOR hiz piEnou LEsınz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Ethan used to feel very nervous before his piano lessons?",
+        "pron": "Dİdınt İİθın yuust tuu fiil VEri NÖRvıs biFOOR hiz piEnou LEsınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Ethan usually feel very nervous before his piano lessons?",
+        "pron": "DAZınt İİθın YUUjuıli fiil VEri NÖRvıs biFOOR hiz piEnou LEsınz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Ethan use to feel very nervous before his piano lessons?",
+        "pron": "VOzınt İİθın yuus tuu fiil VEri NÖRvıs biFOOR hiz piEnou LEsınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Ethan use to feel very happy before his piano lessons?",
+        "pron": "Dİdınt İİθın yuus tuu fiil VEri HEpi biFOOR hiz piEnou LEsınz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'happy' mutlu anlamındadır; Türkçe cümledeki 'gergin' ('nervous') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Spor ve Boş Zaman (Where did ... use to?)",
+    "tr": "Kevin ve Emily güneşli öğleden sonraları nerede tenis oynarlardı?",
+    "ua": "Де Ке́він та Е́мілі рані́ше гра́ли в те́ніс со́нячними дня́ми пі́сля обі́ду?",
+    "uaPron": "de KEvin ta Emili raNİşe HRAlı v TEnis SOnyaçnımı DNYAmi PİSlya oBİdu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did Kevin and Emily used to play tennis on sunny afternoons?",
+        "pron": "veır did KEvın end Emıli yuust tuu pley TEnis on SAni eftırNUUNZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where do Kevin and Emily usually play tennis on sunny afternoons?",
+        "pron": "veır duu KEvın end Emıli YUUjuıli pley TEnis on SAni eftırNUUNZ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nerede tenis oynarlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('oynarlardı') sormaktadır."
+      },
+      {
+        "en": "Where did Kevin and Emily use to play tennis on sunny afternoons?",
+        "pron": "veır did KEvın end Emıli yuus tuu pley TEnis on SAni eftırNUUNZ",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Kevin and Emily did use to play tennis on sunny afternoons?",
+        "pron": "veır KEvın end Emıli did yuus tuu pley TEnis on SAni eftırNUUNZ",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Kevin and Emily') önce gelmelidir."
+      },
+      {
+        "en": "Where did Kevin and Emily use to watch tennis on sunny afternoons?",
+        "pron": "veır did KEvın end Emıli yuus tuu vaç TEnis on SAni eftırNUUNZ",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynarlardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yer soruları 'Where + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form place questions with 'used to' using 'Where + did + subject + use to + base verb'.",
+    "expUA": "Питання про місце з 'used to' утворюються за формулою 'Where + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve Mutfak (Used to + V1)",
+    "tr": "Sarah ve Julia büyükannelerinin sıcak mutfağında tatlı kurabiyeler pişirirlerdi.",
+    "ua": "Са́ра та Джу́лія рані́ше пекли́ соло́дке пе́чиво на те́плій ку́хні своє́ї бабу́сі.",
+    "uaPron": "SAra ta DJUliya raNİşe pekLI soLODke PEçıvo na TEpliy KUHni svoYEyi baBUsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Sarah and Julia use to bake sweet cookies in their grandmother's warm kitchen.",
+        "pron": "SErı end CUUliı yuus tuu beyk sviit KUkiz in deır GRENDmadırz voorm Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Sarah and Julia usually bake sweet cookies in their grandmother's warm kitchen.",
+        "pron": "SErı end CUUliı YUUjuıli beyk sviit KUkiz in deır GRENDmadırz voorm Kİçın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually bake' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to bake' gerekir."
+      },
+      {
+        "en": "Sarah and Julia used to baking sweet cookies in their grandmother's warm kitchen.",
+        "pron": "SErı end CUUliı yuust tuu BEYking sviit KUkiz in deır GRENDmadırz voorm Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('bake') kullanılır."
+      },
+      {
+        "en": "Sarah and Julia used to bake sweet cookies in their grandmother's warm kitchen.",
+        "pron": "SErı end CUUliı yuust tuu beyk sviit KUkiz in deır GRENDmadırz voorm Kİçın",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah and Julia used to eat sweet cookies in their grandmother's warm kitchen.",
+        "pron": "SErı end CUUliı yuust tuu iit sviit KUkiz in deır GRENDmadırz voorm Kİçın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yemek anlamındadır; Türkçe cümledeki 'pişirirlerdi' ('bake') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (bake)' kullanılır.",
+    "expEN": "Use 'used to + base verb (bake)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (bake)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Spor ve İçecek (didn't use to)",
+    "tr": "Liam akşam futbol antrenmanından sonra soğuk meyve suyu içmezdi.",
+    "ua": "Лі́ам рані́ше не пив холо́дний сік пі́сля свого́ вечі́рнього тренува́ння з футбо́лу.",
+    "uaPron": "Lİam raNİşe ne pıv hoLODnıy sik PİSlya svoHO veÇİRnyoho trenuVANnya z futBOlu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Liam didn't use to drink cold juice after his evening soccer practice.",
+        "pron": "Lİİım Dİdınt yuus tuu drink kould cuus AFtır hiz İİVning SAkır PREktıs",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Liam didn't used to drink cold juice after his evening soccer practice.",
+        "pron": "Lİİım Dİdınt yuust tuu drink kould cuus AFtır hiz İİVning SAkır PREktıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Liam doesn't usually drink cold juice after his evening soccer practice.",
+        "pron": "Lİİım DAZınt YUUjuıli drink kould cuus AFtır hiz İİVning SAkır PREktıs",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Liam wasn't use to drink cold juice after his evening soccer practice.",
+        "pron": "Lİİım VOzınt yuus tuu drink kould cuus AFtır hiz İİVning SAkır PREktıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Liam didn't use to buy cold juice after his evening soccer practice.",
+        "pron": "Lİİım Dİdınt yuus tuu bay kould cuus AFtır hiz İİVning SAkır PREktıs",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma (Did ... use to?)",
+    "tr": "Noah ve Rachel şehre erken trene binerler miydi?",
+    "ua": "Чи Ной і Ре́йчел рані́ше сіда́ли на ра́нній по́їзд до мі́ста?",
+    "uaPron": "çı noy i REYçel raNİşe siDAlı na RANniy POyizd do MİSta",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Noah and Rachel used to take the early train to the city?",
+        "pron": "did NOUı end REYçıl yuust tuu teyk di ÖRli treyn tuu dı Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Noah and Rachel usually take the early train to the city?",
+        "pron": "duu NOUı end REYçıl YUUjuıli teyk di ÖRli treyn tuu dı Sİti",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Noah and Rachel use to take the early train to the city?",
+        "pron": "vör NOUı end REYçıl yuus tuu teyk di ÖRli treyn tuu dı Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Noah and Rachel use to miss the early train to the city?",
+        "pron": "did NOUı end REYçıl yuus tuu mis di ÖRli treyn tuu dı Sİti",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Noah and Rachel use to take the early train to the city?",
+        "pron": "did NOUı end REYçıl yuus tuu teyk di ÖRli treyn tuu dı Sİti",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Müzik (Didn't ... use to?)",
+    "tr": "Hannah okul piyano konserlerinden sonra çok gururlu hissetmez miydi?",
+    "ua": "Хіба́ Ха́нна рані́ше не почува́лася ду́же го́рдою пі́сля свої́х шкільни́х фортепіа́нних конце́ртів?",
+    "uaPron": "hiBA HANna raNİşe ne poçuVAlasya DUje HORdoyu PİSlya svoYİH şkilNIH fortepiANnıh konTSERtiv",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Didn't Hannah used to feel very proud after her school piano concerts?",
+        "pron": "Dİdınt HEnı yuust tuu fiil VEri praud AFtır hör skuul piEnou KANsırts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Hannah usually feel very proud after her school piano concerts?",
+        "pron": "DAZınt HEnı YUUjuıli fiil VEri praud AFtır hör skuul piEnou KANsırts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Didn't Hannah use to feel very proud after her school piano concerts?",
+        "pron": "Dİdınt HEnı yuus tuu fiil VEri praud AFtır hör skuul piEnou KANsırts",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Wasn't Hannah use to feel very proud after her school piano concerts?",
+        "pron": "VOzınt HEnı yuus tuu fiil VEri praud AFtır hör skuul piEnou KANsırts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Hannah use to feel very nervous after her school piano concerts?",
+        "pron": "Dİdınt HEnı yuus tuu fiil VEri NÖRvıs AFtır hör skuul piEnou KANsırts",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'nervous' gergin anlamındadır; Türkçe cümledeki 'gururlu' ('proud') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Hava Durumu ve Yürüyüş (Why did ... use to?)",
+    "tr": "David ve Chloe soğuk kış havasında neden eve yürürlerdi?",
+    "ua": "Чому́ Де́від і Хло́я рані́ше ходи́ли додо́му пі́шки в холо́дну зимо́ву пого́ду?",
+    "uaPron": "çoMU DEvid i HLOya raNİşe hoDIlı doDOmu PİŞkı v hoLODnu zıMOvu poHOdu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why did David and Chloe used to walk home in cold winter weather?",
+        "pron": "vay did DEYvıd end KLOUi yuust tuu vook houm in kould VİNtır VEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Why did David and Chloe use to walk home in cold winter weather?",
+        "pron": "vay did DEYvıd end KLOUi yuus tuu vook houm in kould VİNtır VEdır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why do David and Chloe usually walk home in cold winter weather?",
+        "pron": "vay duu DEYvıd end KLOUi YUUjuıli vook houm in kould VİNtır VEdır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi neden eve yürürler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('yürürlerdi') sormaktadır."
+      },
+      {
+        "en": "Why David and Chloe did use to walk home in cold winter weather?",
+        "pron": "vay DEYvıd end KLOUi did yuus tuu vook houm in kould VİNtır VEdır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('David and Chloe') önce gelmelidir."
+      },
+      {
+        "en": "Why did David and Chloe use to run home in cold winter weather?",
+        "pron": "vay did DEYvıd end KLOUi yuus tuu ran houm in kould VİNtır VEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'run' koşmak anlamındadır; Türkçe cümledeki 'yürürlerdi' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sebep soruları 'Why + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form reason questions with 'used to' using 'Why + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Ev ve Mutfak (Used to + V1)",
+    "tr": "Clara ve Sophia sıcak mutfakta taze ekmek pişirirlerdi.",
+    "ua": "Кла́ра та Софі́я рані́ше пекли́ сві́жий хліб на те́плій ку́хні.",
+    "uaPron": "KLAra ta soFİya raNİşe pekLI SVİjıy hlib na TEpliy KUHni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Clara and Sophia used to bake fresh bread in the warm kitchen.",
+        "pron": "KLAra end souFİİa yuust tuu beyk freş bred in dı voorm Kİçın",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Clara and Sophia use to bake fresh bread in the warm kitchen.",
+        "pron": "KLAra end souFİİa yuus tuu beyk freş bred in dı voorm Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Clara and Sophia usually bake fresh bread in the warm kitchen.",
+        "pron": "KLAra end souFİİa YUUjuıli beyk freş bred in dı voorm Kİçın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually bake' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to bake' gerekir."
+      },
+      {
+        "en": "Clara and Sophia used to baking fresh bread in the warm kitchen.",
+        "pron": "KLAra end souFİİa yuust tuu BEYking freş bred in dı voorm Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('bake') kullanılır."
+      },
+      {
+        "en": "Clara and Sophia used to eat fresh bread in the warm kitchen.",
+        "pron": "KLAra end souFİİa yuust tuu iit freş bred in dı voorm Kİçın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'eat' yemek anlamındadır; Türkçe cümledeki 'pişirirlerdi' ('bake') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (bake)' kullanılır.",
+    "expEN": "Use 'used to + base verb (bake)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (bake)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Spor ve İçecek (didn't use to)",
+    "tr": "Noah akşam futbol antrenmanından sonra tatlı çay içmezdi.",
+    "ua": "Ной рані́ше не пив соло́дкий чай пі́сля свого́ вечі́рнього тренува́ння з футбо́лу.",
+    "uaPron": "noy raNİşe ne pıv soLODkıy çay PİSlya svoHO veÇİRnyoho trenuVANnya z futBOlu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Noah didn't used to drink sweet tea after his evening soccer practice.",
+        "pron": "NOUı Dİdınt yuust tuu drink sviit tii AFtır hiz İİVning SAkır PREktıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Noah doesn't usually drink sweet tea after his evening soccer practice.",
+        "pron": "NOUı DAZınt YUUjuıli drink sviit tii AFtır hiz İİVning SAkır PREktıs",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Noah wasn't use to drink sweet tea after his evening soccer practice.",
+        "pron": "NOUı VOzınt yuus tuu drink sviit tii AFtır hiz İİVning SAkır PREktıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Noah didn't use to make sweet tea after his evening soccer practice.",
+        "pron": "NOUı Dİdınt yuus tuu meyk sviit tii AFtır hiz İİVning SAkır PREktıs",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/demlemek anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      },
+      {
+        "en": "Noah didn't use to drink sweet tea after his evening soccer practice.",
+        "pron": "NOUı Dİdınt yuus tuu drink sviit tii AFtır hiz İİVning SAkır PREktıs",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Okul (Did ... use to?)",
+    "tr": "Lily ve Jack okula erken trene binerler miydi?",
+    "ua": "Чи Лі́лі та Джек рані́ше сіда́ли на ра́нній по́їзд до шко́ли?",
+    "uaPron": "çı Lİli ta djek raNİşe siDAlı na RANniy POyizd do ŞKOlı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Lily and Jack used to take the early train to school?",
+        "pron": "did Lİli end cek yuust tuu teyk di ÖRli treyn tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Lily and Jack usually take the early train to school?",
+        "pron": "duu Lİli end cek YUUjuıli teyk di ÖRli treyn tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Did Lily and Jack use to take the early train to school?",
+        "pron": "did Lİli end cek yuus tuu teyk di ÖRli treyn tuu skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Were Lily and Jack use to take the early train to school?",
+        "pron": "vör Lİli end cek yuus tuu teyk di ÖRli treyn tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Lily and Jack use to miss the early train to school?",
+        "pron": "did Lİli end cek yuus tuu mis di ÖRli treyn tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Okul Gezileri (Didn't ... use to?)",
+    "tr": "Nathan okul gezilerinden önce çok heyecanlı hissetmez miydi?",
+    "ua": "Хіба́ Не́йтан рані́ше не почува́вся ду́же схвильо́ваним пе́ред свої́ми шкільни́ми пої́здками?",
+    "uaPron": "hiBA NEYtan raNİşe ne poçuVAVsya DUje shvıLYOvanım PEred svoYİmı şkilNImı poYİZdkamı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Nathan used to feel very excited before his school trips?",
+        "pron": "Dİdınt NEYθın yuust tuu fiil VEri ikSAYtıd biFOOR hiz skuul trips",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Nathan use to feel very excited before his school trips?",
+        "pron": "Dİdınt NEYθın yuus tuu fiil VEri ikSAYtıd biFOOR hiz skuul trips",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Nathan usually feel very excited before his school trips?",
+        "pron": "DAZınt NEYθın YUUjuıli fiil VEri ikSAYtıd biFOOR hiz skuul trips",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Nathan use to feel very excited before his school trips?",
+        "pron": "VOzınt NEYθın yuus tuu fiil VEri ikSAYtıd biFOOR hiz skuul trips",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Nathan use to feel very nervous before his school trips?",
+        "pron": "Dİdınt NEYθın yuus tuu fiil VEri NÖRvıs biFOOR hiz skuul trips",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'nervous' gergin anlamındadır; Türkçe cümledeki 'heyecanlı' ('excited') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Okuma ve Kütüphane (How often did ... use to?)",
+    "tr": "Anna ve Olivia şehir kütüphanesini ne sıklıkla ziyaret ederlerdi?",
+    "ua": "Як ча́сто А́нна та Олі́вія рані́ше відві́дували міську́ бібліоте́ку?",
+    "uaPron": "yak ÇASto ANna ta oLİviya raNİşe vidVİduvalı misKU biblioTEku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "How often did Anna and Olivia used to visit the city library?",
+        "pron": "hau Ofın did Enı end ıLİviı yuust tuu Vİzit dı Sİti LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "How often do Anna and Olivia usually visit the city library?",
+        "pron": "hau Ofın duu Enı end ıLİviı YUUjuıli Vİzit dı Sİti LAYbreri",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne sıklıkla ziyaret ederler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('ederlerdi') sormaktadır."
+      },
+      {
+        "en": "How often Anna and Olivia did use to visit the city library?",
+        "pron": "hau Ofın Enı end ıLİviı did yuus tuu Vİzit dı Sİti LAYbreri",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Anna and Olivia') önce gelmelidir."
+      },
+      {
+        "en": "How often did Anna and Olivia use to visit the city library?",
+        "pron": "hau Ofın did Enı end ıLİviı yuus tuu Vİzit dı Sİti LAYbreri",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How often did Anna and Olivia use to clean the city library?",
+        "pron": "hau Ofın did Enı end ıLİviı yuus tuu kliin dı Sİti LAYbreri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'ziyaret ederlerdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sıklık soruları 'How often + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form frequency questions with 'used to' using 'How often + did + subject + use to + base verb'.",
+    "expUA": "Питання про частоту з 'used to' утворюються за формулою 'How often + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Spor ve Arkadaşlık (Used to + V1)",
+    "tr": "Ryan ve Daniel yerel parkta birlikte basketbol oynarlardı.",
+    "ua": "Ра́ян і Даніе́ль рані́ше гра́ли в баскетбо́л ра́зом у місце́вому па́рку.",
+    "uaPron": "RAyan i daniYEL raNİşe HRAlı v basketBOL RAzom u misTSEvomu PARku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Ryan and Daniel use to play basketball together in the local park.",
+        "pron": "RAYın end DENyıl yuus tuu pley BESkıtbool tıGEdır in dı LOUkıl paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Ryan and Daniel usually play basketball together in the local park.",
+        "pron": "RAYın end DENyıl YUUjuıli pley BESkıtbool tıGEdır in dı LOUkıl paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually play' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "Ryan and Daniel used to play basketball together in the local park.",
+        "pron": "RAYın end DENyıl yuust tuu pley BESkıtbool tıGEdır in dı LOUkıl paark",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ryan and Daniel used to playing basketball together in the local park.",
+        "pron": "RAYın end DENyıl yuust tuu PLEYing BESkıtbool tıGEdır in dı LOUkıl paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Ryan and Daniel used to watch basketball together in the local park.",
+        "pron": "RAYın end DENyıl yuust tuu vaç BESkıtbool tıGEdır in dı LOUkıl paark",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynarlardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Yiyecek ve Sabah Rutini (didn't use to)",
+    "tr": "Grace sabah derslerinden önce tatlı krepler yemezdi.",
+    "ua": "Грейс рані́ше не ї́ла соло́дкі млинці́ пе́ред свої́ми ра́нковими заня́ттями.",
+    "uaPron": "hreys raNİşe ne Yİla soLODki mlınTSİ PEred svoYİmı RANkovımı zaNYATtyamı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Grace didn't used to eat sweet pancakes before her morning classes.",
+        "pron": "greys Dİdınt yuust tuu iit sviit PENkeyks biFOOR hör MOORning KLESız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Grace doesn't usually eat sweet pancakes before her morning classes.",
+        "pron": "greys DAZınt YUUjuıli iit sviit PENkeyks biFOOR hör MOORning KLESız",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('yemezdi') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "Grace wasn't use to eat sweet pancakes before her morning classes.",
+        "pron": "greys VOzınt yuus tuu iit sviit PENkeyks biFOOR hör MOORning KLESız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Grace didn't use to make sweet pancakes before her morning classes.",
+        "pron": "greys Dİdınt yuus tuu meyk sviit PENkeyks biFOOR hör MOORning KLESız",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/hazırlamak anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      },
+      {
+        "en": "Grace didn't use to eat sweet pancakes before her morning classes.",
+        "pron": "greys Dİdınt yuus tuu iit sviit PENkeyks biFOOR hör MOORning KLESız",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Gezi (Did ... use to?)",
+    "tr": "Chloe ve Elena adaya sabah feribotuna binerler miydi?",
+    "ua": "Чи Хло́я та Еле́на рані́ше сіда́ли на ра́нковий поро́м на о́стрів?",
+    "uaPron": "çı HLOya ta eLEna raNİşe siDAlı na RANkovıy poROM na OStriv",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Chloe and Elena use to take the morning ferry to the island?",
+        "pron": "did KLOUi end eLEnı yuus tuu teyk dı MOORning FEri tuu di AYlınd",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Chloe and Elena used to take the morning ferry to the island?",
+        "pron": "did KLOUi end eLEnı yuust tuu teyk dı MOORning FEri tuu di AYlınd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Chloe and Elena usually take the morning ferry to the island?",
+        "pron": "duu KLOUi end eLEnı YUUjuıli teyk dı MOORning FEri tuu di AYlınd",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Chloe and Elena use to take the morning ferry to the island?",
+        "pron": "vör KLOUi end eLEnı yuus tuu teyk dı MOORning FEri tuu di AYlınd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Chloe and Elena use to miss the morning ferry to the island?",
+        "pron": "did KLOUi end eLEnı yuus tuu mis dı MOORning FEri tuu di AYlınd",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Müzik (Didn't ... use to?)",
+    "tr": "Emily ilk müzik dersleri boyunca çok utangaç hissetmez miydi?",
+    "ua": "Хіба́ Е́мілі рані́ше не почува́лася ду́же сором'язли́вою під час свої́х пе́рших уро́ків му́зики?",
+    "uaPron": "hiBA Emili raNİşe ne poçuVAlasya DUje soromyazLIvoyu pid ças svoYİH PERşıh uROkiv MUzıkı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Emily used to feel very shy during her first music lessons?",
+        "pron": "Dİdınt Emıli yuust tuu fiil VEri şay DUUring hör först MYUUzik LEsınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Emily usually feel very shy during her first music lessons?",
+        "pron": "DAZınt Emıli YUUjuıli fiil VEri şay DUUring hör först MYUUzik LEsınz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Emily use to feel very shy during her first music lessons?",
+        "pron": "VOzınt Emıli yuus tuu fiil VEri şay DUUring hör först MYUUzik LEsınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Emily use to feel very shy during her first music lessons?",
+        "pron": "Dİdınt Emıli yuus tuu fiil VEri şay DUUring hör först MYUUzik LEsınz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Emily use to feel very proud during her first music lessons?",
+        "pron": "Dİdınt Emıli yuus tuu fiil VEri praud DUUring hör först MYUUzik LEsınz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'proud' gururlu anlamındadır; Türkçe cümledeki 'utangaç' ('shy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Alışveriş (What ... did ... use to?)",
+    "tr": "Kevin ve Sarah büyükanne ve büyükbabaları için hangi hediyeleri satın alırlardı?",
+    "ua": "Які́ подару́нки Ке́він і Са́ра рані́ше купува́ли для свої́х дідуся́ й бабу́сі?",
+    "uaPron": "yaKİ podaRUNkı KEvin i SAra raNİşe kupuVAlı dlya svoYİH diduSYA y baBUsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What gifts did Kevin and Sarah used to buy for their grandparents?",
+        "pron": "vat gifts did KEvın end SErı yuust tuu bay for deır GRENDperınts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What gifts did Kevin and Sarah use to buy for their grandparents?",
+        "pron": "vat gifts did KEvın end SErı yuus tuu bay for deır GRENDperınts",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What gifts do Kevin and Sarah usually buy for their grandparents?",
+        "pron": "vat gifts duu KEvın end SErı YUUjuıli bay for deır GRENDperınts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi hangi hediyeleri satın alırlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('satın alırlardı') sormaktadır."
+      },
+      {
+        "en": "What gifts Kevin and Sarah did use to buy for their grandparents?",
+        "pron": "vat gifts KEvın end SErı did yuus tuu bay for deır GRENDperınts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Kevin and Sarah') önce gelmelidir."
+      },
+      {
+        "en": "What gifts did Kevin and Sarah use to make for their grandparents?",
+        "pron": "vat gifts did KEvın end SErı yuus tuu meyk for deır GRENDperınts",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/hazırlamak anlamındadır; Türkçe cümledeki 'satın alırlardı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Sanat ve Doğa (Used to + V1)",
+    "tr": "Emily ve Julia güneşli bahçede renkli resimler boyarlardı.",
+    "ua": "Е́мілі та Джу́лія рані́ше малюва́ли кольоро́ві карти́ни в со́нячному саду́.",
+    "uaPron": "Emili ta DJUliya raNİşe malyuVAlı kolyoROvi karTInı v SOnyaçnomu saDU",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Emily and Julia use to paint colorful pictures in the sunny garden.",
+        "pron": "Emıli end CUUliı yuus tuu peynt KAlırfıl PİKçırz in dı SAni GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Emily and Julia usually paint colorful pictures in the sunny garden.",
+        "pron": "Emıli end CUUliı YUUjuıli peynt KAlırfıl PİKçırz in dı SAni GAARdın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually paint' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to paint' gerekir."
+      },
+      {
+        "en": "Emily and Julia used to painting colorful pictures in the sunny garden.",
+        "pron": "Emıli end CUUliı yuust tuu PEYNting KAlırfıl PİKçırz in dı SAni GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('paint') kullanılır."
+      },
+      {
+        "en": "Emily and Julia used to buy colorful pictures in the sunny garden.",
+        "pron": "Emıli end CUUliı yuust tuu bay KAlırfıl PİKçırz in dı SAni GAARdın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'boyardı/boyarlardı' ('paint') anlamını karşılamaz."
+      },
+      {
+        "en": "Emily and Julia used to paint colorful pictures in the sunny garden.",
+        "pron": "Emıli end CUUliı yuust tuu peynt KAlırfıl PİKçırz in dı SAni GAARdın",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (paint)' kullanılır.",
+    "expEN": "Use 'used to + base verb (paint)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (paint)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Akşam Rutini (didn't use to)",
+    "tr": "Daniel akşam yürüyüşünden sonra tatlı çay içmezdi.",
+    "ua": "Даніе́ль рані́ше не пив соло́дкий чай пі́сля своє́ї вечі́рньої прогу́лянки.",
+    "uaPron": "daniYEL raNİşe ne pıv soLODkıy çay PİSlya svoYEyi veÇİRnyoyi proHULyankı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Daniel didn't used to drink sweet tea after his evening walk.",
+        "pron": "DENyıl Dİdınt yuust tuu drink sviit tii AFtır hiz İİVning vook",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Daniel didn't use to drink sweet tea after his evening walk.",
+        "pron": "DENyıl Dİdınt yuus tuu drink sviit tii AFtır hiz İİVning vook",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Daniel doesn't usually drink sweet tea after his evening walk.",
+        "pron": "DENyıl DAZınt YUUjuıli drink sviit tii AFtır hiz İİVning vook",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Daniel wasn't use to drink sweet tea after his evening walk.",
+        "pron": "DENyıl VOzınt yuus tuu drink sviit tii AFtır hiz İİVning vook",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Daniel didn't use to make sweet tea after his evening walk.",
+        "pron": "DENyıl Dİdınt yuus tuu meyk sviit tii AFtır hiz İİVning vook",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/demlemek anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma (Did ... use to?)",
+    "tr": "Rachel ve Anna işe erken feribota binerler miydi?",
+    "ua": "Чи Ре́йчел та А́нна рані́ше сіда́ли на ра́нній поро́м на робо́ту?",
+    "uaPron": "çı REYçel ta ANna raNİşe siDAlı na RANniy poROM na roBOtu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Did Rachel and Anna used to take the early ferry to work?",
+        "pron": "did REYçıl end Enı yuust tuu teyk di ÖRli FEri tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Rachel and Anna usually take the early ferry to work?",
+        "pron": "duu REYçıl end Enı YUUjuıli teyk di ÖRli FEri tuu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Rachel and Anna use to take the early ferry to work?",
+        "pron": "vör REYçıl end Enı yuus tuu teyk di ÖRli FEri tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Rachel and Anna use to take the early ferry to work?",
+        "pron": "did REYçıl end Enı yuus tuu teyk di ÖRli FEri tuu vörk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Rachel and Anna use to miss the early ferry to work?",
+        "pron": "did REYçıl end Enı yuus tuu mis di ÖRli FEri tuu vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Okul (Didn't ... use to?)",
+    "tr": "Liam okul konserlerinden önce çok utangaç hissetmez miydi?",
+    "ua": "Хіба́ Лі́ам рані́ше не почува́вся ду́же сором'язли́вим пе́ред свої́ми шкільни́ми конце́ртами?",
+    "uaPron": "hiBA Lİam raNİşe ne poçuVAVsya DUje soromyazLIvım PEred svoYİmı şkilNImı konTSERtamı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't Liam use to feel very shy before his school concerts?",
+        "pron": "Dİdınt Lİİım yuus tuu fiil VEri şay biFOOR hiz skuul KANsırts",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Liam used to feel very shy before his school concerts?",
+        "pron": "Dİdınt Lİİım yuust tuu fiil VEri şay biFOOR hiz skuul KANsırts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Liam usually feel very shy before his school concerts?",
+        "pron": "DAZınt Lİİım YUUjuıli fiil VEri şay biFOOR hiz skuul KANsırts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Liam use to feel very shy before his school concerts?",
+        "pron": "VOzınt Lİİım yuus tuu fiil VEri şay biFOOR hiz skuul KANsırts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Liam use to feel very proud before his school concerts?",
+        "pron": "Dİdınt Lİİım yuus tuu fiil VEri praud biFOOR hiz skuul KANsırts",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'proud' gururlu anlamındadır; Türkçe cümledeki 'utangaç' ('shy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Kültür ve Gezi (When did ... use to?)",
+    "tr": "Olivia ve Noah sessiz şehir müzesini ne zaman ziyaret ederlerdi?",
+    "ua": "Коли́ Олі́вія та Ной рані́ше відві́дували ти́хий міськи́й музе́й?",
+    "uaPron": "koLI oLİviya ta noy raNİşe vidVİduvalı TIhıy misKIY muZEY",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "When did Olivia and Noah used to visit the quiet city museum?",
+        "pron": "ven did ıLİviı end NOUı yuust tuu Vİzit dı KVAYıt Sİti myuuZİİım",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "When do Olivia and Noah usually visit the quiet city museum?",
+        "pron": "ven duu ıLİviı end NOUı YUUjuıli Vİzit dı KVAYıt Sİti myuuZİİım",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne zaman ziyaret ederler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('ederlerdi') sormaktadır."
+      },
+      {
+        "en": "When did Olivia and Noah use to visit the quiet city museum?",
+        "pron": "ven did ıLİviı end NOUı yuus tuu Vİzit dı KVAYıt Sİti myuuZİİım",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When Olivia and Noah did use to visit the quiet city museum?",
+        "pron": "ven ıLİviı end NOUı did yuus tuu Vİzit dı KVAYıt Sİti myuuZİİım",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Olivia and Noah') önce gelmelidir."
+      },
+      {
+        "en": "When did Olivia and Noah use to clean the quiet city museum?",
+        "pron": "ven did ıLİviı end NOUı yuus tuu kliin dı KVAYıt Sİti myuuZİİım",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'ziyaret ederlerdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile zaman soruları 'When + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form time questions with 'used to' using 'When + did + subject + use to + base verb'.",
+    "expUA": "Питання про час із 'used to' утворюються за формулою 'When + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Spor ve Mahalle (Used to + V1)",
+    "tr": "Ryan ve Kevin yerel spor salonunda masa tenisi oynarlardı.",
+    "ua": "Ра́ян і Ке́він рані́ше гра́ли в насті́льний те́ніс у місце́вому спортза́лі.",
+    "uaPron": "RAyan i KEvin raNİşe HRAlı v nasTİLniy TEnis u misTSEvomu sportZAli",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Ryan and Kevin use to play table tennis in the local gym.",
+        "pron": "RAYın end KEvın yuus tuu pley TEYbıl TEnis in dı LOUkıl cim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Ryan and Kevin used to play table tennis in the local gym.",
+        "pron": "RAYın end KEvın yuust tuu pley TEYbıl TEnis in dı LOUkıl cim",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ryan and Kevin usually play table tennis in the local gym.",
+        "pron": "RAYın end KEvın YUUjuıli pley TEYbıl TEnis in dı LOUkıl cim",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually play' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "Ryan and Kevin used to playing table tennis in the local gym.",
+        "pron": "RAYın end KEvın yuust tuu PLEYing TEYbıl TEnis in dı LOUkıl cim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Ryan and Kevin used to watch table tennis in the local gym.",
+        "pron": "RAYın end KEvın yuust tuu vaç TEYbıl TEnis in dı LOUkıl cim",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynarlardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Sabah Rutini (didn't use to)",
+    "tr": "Sarah sabah işinden önce soğuk kahve içmezdi.",
+    "ua": "Са́ра рані́ше не пила́ холо́дну ка́ву пе́ред своєю ра́нковою робо́тою.",
+    "uaPron": "SAra raNİşe ne pıLA hoLODnu KAvu PEred svoYEyu RANkovoyu roBOtoyu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Sarah didn't used to drink cold coffee before her morning work.",
+        "pron": "SErı Dİdınt yuust tuu drink kould KOfi biFOOR hör MOORning vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Sarah doesn't usually drink cold coffee before her morning work.",
+        "pron": "SErı DAZınt YUUjuıli drink kould KOfi biFOOR hör MOORning vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Sarah wasn't use to drink cold coffee before her morning work.",
+        "pron": "SErı VOzınt yuus tuu drink kould KOfi biFOOR hör MOORning vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Sarah didn't use to drink cold coffee before her morning work.",
+        "pron": "SErı Dİdınt yuus tuu drink kould KOfi biFOOR hör MOORning vörk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah didn't use to buy cold coffee before her morning work.",
+        "pron": "SErı Dİdınt yuus tuu bay kould KOfi biFOOR hör MOORning vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Okul (Did ... use to?)",
+    "tr": "Julia ve Elena okula erken feribota binerler miydi?",
+    "ua": "Чи Джу́лія та Еле́на рані́ше сіда́ли на ра́нковий поро́м до шко́ли?",
+    "uaPron": "çı DJUliya ta eLEna raNİşe siDAlı na RANkovıy poROM do ŞKOlı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Julia and Elena use to take the early ferry to school?",
+        "pron": "did CUUliı end eLEnı yuus tuu teyk di ÖRli FEri tuu skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Julia and Elena used to take the early ferry to school?",
+        "pron": "did CUUliı end eLEnı yuust tuu teyk di ÖRli FEri tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Julia and Elena usually take the early ferry to school?",
+        "pron": "duu CUUliı end eLEnı YUUjuıli teyk di ÖRli FEri tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Julia and Elena use to take the early ferry to school?",
+        "pron": "vör CUUliı end eLEnı yuus tuu teyk di ÖRli FEri tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Julia and Elena use to miss the early ferry to school?",
+        "pron": "did CUUliı end eLEnı yuus tuu mis di ÖRli FEri tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Spor (Didn't ... use to?)",
+    "tr": "Daniel uzun bisiklet sürüşlerinden sonra çok yorgun hissetmez miydi?",
+    "ua": "Хіба́ Даніе́ль рані́ше не почува́вся ду́же вто́мленим пі́сля свої́х до́вгих пої́здок на велосипе́ді?",
+    "uaPron": "hiBA daniYEL raNİşe ne poçuVAVsya DUje VTOMlenım PİSlya svoYİH DOVhıh poYİZdok na velosıPEdi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't Daniel used to feel very tired after his long bicycle rides?",
+        "pron": "Dİdınt DENyıl yuust tuu fiil VEri TAYırd AFtır hiz long BAYsıkıl raydz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Daniel usually feel very tired after his long bicycle rides?",
+        "pron": "DAZınt DENyıl YUUjuıli fiil VEri TAYırd AFtır hiz long BAYsıkıl raydz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Daniel use to feel very tired after his long bicycle rides?",
+        "pron": "VOzınt DENyıl yuus tuu fiil VEri TAYırd AFtır hiz long BAYsıkıl raydz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Daniel use to feel very happy after his long bicycle rides?",
+        "pron": "Dİdınt DENyıl yuus tuu fiil VEri HEpi AFtır hiz long BAYsıkıl raydz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'happy' mutlu anlamındadır; Türkçe cümledeki 'yorgun' ('tired') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't Daniel use to feel very tired after his long bicycle rides?",
+        "pron": "Dİdınt DENyıl yuus tuu fiil VEri TAYırd AFtır hiz long BAYsıkıl raydz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Hafta Sonu (Where did ... use to?)",
+    "tr": "Rachel ve Chloe hafta sonları taze çiçekleri nereden satın alırlardı?",
+    "ua": "Де Ре́йчел та Хло́я рані́ше купува́ли сві́жі кві́ти на вихідни́х?",
+    "uaPron": "de REYçel ta HLOya raNİşe kupuVAlı SVİji KVİtı na vıhidNIH",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did Rachel and Chloe used to buy fresh flowers on weekends?",
+        "pron": "veır did REYçıl end KLOUi yuust tuu bay freş FLAUırz on Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where do Rachel and Chloe usually buy fresh flowers on weekends?",
+        "pron": "veır duu REYçıl end KLOUi YUUjuıli bay freş FLAUırz on Vİİkendz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi taze çiçekleri nereden satın alırlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('satın alırlardı') sormaktadır."
+      },
+      {
+        "en": "Where did Rachel and Chloe use to buy fresh flowers on weekends?",
+        "pron": "veır did REYçıl end KLOUi yuus tuu bay freş FLAUırz on Vİİkendz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Rachel and Chloe did use to buy fresh flowers on weekends?",
+        "pron": "veır REYçıl end KLOUi did yuus tuu bay freş FLAUırz on Vİİkendz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Rachel and Chloe') önce gelmelidir."
+      },
+      {
+        "en": "Where did Rachel and Chloe use to grow fresh flowers on weekends?",
+        "pron": "veır did REYçıl end KLOUi yuus tuu grou freş FLAUırz on Vİİkendz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'grow' yetiştirmek anlamındadır; Türkçe cümledeki 'satın alırlardı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yer soruları 'Where + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form place questions with 'used to' using 'Where + did + subject + use to + base verb'.",
+    "expUA": "Питання про місце з 'used to' утворюються за формулою 'Where + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Oyun ve Hafta Sonu (Used to + V1)",
+    "tr": "Clara ve Kevin pazar günleri sessiz parkta satranç oynarlardı.",
+    "ua": "Кла́ра та Ке́він рані́ше гра́ли в ша́хи в ти́хому па́рку по неді́лях.",
+    "uaPron": "KLAra ta KEvin raNİşe HRAlı v ŞAhı v TIhomu PARku po neDİlyah",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Clara and Kevin use to play chess in the quiet park on Sundays.",
+        "pron": "KLAra end KEvın yuus tuu pley çes in dı KVAYıt paark on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Clara and Kevin usually play chess in the quiet park on Sundays.",
+        "pron": "KLAra end KEvın YUUjuıli pley çes in dı KVAYıt paark on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually play' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "Clara and Kevin used to playing chess in the quiet park on Sundays.",
+        "pron": "KLAra end KEvın yuust tuu PLEYing çes in dı KVAYıt paark on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Clara and Kevin used to watch chess in the quiet park on Sundays.",
+        "pron": "KLAra end KEvın yuust tuu vaç çes in dı KVAYıt paark on SANdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynarlardı' ('play') anlamını karşılamaz."
+      },
+      {
+        "en": "Clara and Kevin used to play chess in the quiet park on Sundays.",
+        "pron": "KLAra end KEvın yuust tuu pley çes in dı KVAYıt paark on SANdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Okul ve İçecek (didn't use to)",
+    "tr": "Grace sabah derslerinden önce soğuk kahve içmezdi.",
+    "ua": "Грейс рані́ше не пила́ холо́дну ка́ву пе́ред свої́ми ра́нковими заня́ттями.",
+    "uaPron": "hreys raNİşe ne pıLA hoLODnu KAvu PEred svoYİmı RANkovımı zaNYATtyamı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Grace didn't used to drink cold coffee before her morning classes.",
+        "pron": "greys Dİdınt yuust tuu drink kould KOfi biFOOR hör MOORning KLESız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Grace doesn't usually drink cold coffee before her morning classes.",
+        "pron": "greys DAZınt YUUjuıli drink kould KOfi biFOOR hör MOORning KLESız",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Grace didn't use to drink cold coffee before her morning classes.",
+        "pron": "greys Dİdınt yuus tuu drink kould KOfi biFOOR hör MOORning KLESız",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Grace wasn't use to drink cold coffee before her morning classes.",
+        "pron": "greys VOzınt yuus tuu drink kould KOfi biFOOR hör MOORning KLESız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Grace didn't use to buy cold coffee before her morning classes.",
+        "pron": "greys Dİdınt yuus tuu bay kould KOfi biFOOR hör MOORning KLESız",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Okul (Did ... use to?)",
+    "tr": "Nathan ve Julia okula erken otobüse binerler miydi?",
+    "ua": "Чи Не́йтан і Джу́лія рані́ше сіда́ли на ра́нній авто́бус до шко́ли?",
+    "uaPron": "çı NEYtan i DJUliya raNİşe siDAlı na RANniy avTObus do ŞKOlı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Did Nathan and Julia used to take the early bus to school?",
+        "pron": "did NEYθın end CUUliı yuust tuu teyk di ÖRli bas tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Did Nathan and Julia use to take the early bus to school?",
+        "pron": "did NEYθın end CUUliı yuus tuu teyk di ÖRli bas tuu skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do Nathan and Julia usually take the early bus to school?",
+        "pron": "duu NEYθın end CUUliı YUUjuıli teyk di ÖRli bas tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Nathan and Julia use to take the early bus to school?",
+        "pron": "vör NEYθın end CUUliı yuus tuu teyk di ÖRli bas tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Nathan and Julia use to miss the early bus to school?",
+        "pron": "did NEYθın end CUUliı yuus tuu mis di ÖRli bas tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Spor (Didn't ... use to?)",
+    "tr": "Jack okul spor maçlarından sonra çok gururlu hissetmez miydi?",
+    "ua": "Хіба́ Джек рані́ше не почува́вся ду́же го́рдим пі́сля свої́х шкільни́х спорти́вних і́гор?",
+    "uaPron": "hiBA djek raNİşe ne poçuVAVsya DUje HORdım PİSlya svoYİH şkilNIH sporTIVnıh İhor",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Jack used to feel very proud after his school sports games?",
+        "pron": "Dİdınt cek yuust tuu fiil VEri praud AFtır hiz skuul spoorts geymz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Jack usually feel very proud after his school sports games?",
+        "pron": "DAZınt cek YUUjuıli fiil VEri praud AFtır hiz skuul spoorts geymz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Jack use to feel very proud after his school sports games?",
+        "pron": "VOzınt cek yuus tuu fiil VEri praud AFtır hiz skuul spoorts geymz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Jack use to feel very proud after his school sports games?",
+        "pron": "Dİdınt cek yuus tuu fiil VEri praud AFtır hiz skuul spoorts geymz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Jack use to feel very tired after his school sports games?",
+        "pron": "Dİdınt cek yuus tuu fiil VEri TAYırd AFtır hiz skuul spoorts geymz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tired' yorgun anlamındadır; Türkçe cümledeki 'gururlu' ('proud') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Ziyaret (When did ... use to?)",
+    "tr": "Rachel ve Daniel kasabadaki büyükanne ve büyükbabalarını ne zaman ziyaret ederlerdi?",
+    "ua": "Коли́ Ре́йчел і Даніе́ль рані́ше відві́дували своїх дідуся́ й бабу́сю в місте́чку?",
+    "uaPron": "koLI REYçel i daniYEL raNİşe vidVİduvalı svoyih diduSYA y baBUsyu v misTEçku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "When did Rachel and Daniel use to visit their grandparents in town?",
+        "pron": "ven did REYçıl end DENyıl yuus tuu Vİzit deır GRENDperınts in taun",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When did Rachel and Daniel used to visit their grandparents in town?",
+        "pron": "ven did REYçıl end DENyıl yuust tuu Vİzit deır GRENDperınts in taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "When do Rachel and Daniel usually visit their grandparents in town?",
+        "pron": "ven duu REYçıl end DENyıl YUUjuıli Vİzit deır GRENDperınts in taun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne zaman ziyaret ederler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('ederlerdi') sormaktadır."
+      },
+      {
+        "en": "When Rachel and Daniel did use to visit their grandparents in town?",
+        "pron": "ven REYçıl end DENyıl did yuus tuu Vİzit deır GRENDperınts in taun",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Rachel and Daniel') önce gelmelidir."
+      },
+      {
+        "en": "When did Rachel and Daniel use to call their grandparents in town?",
+        "pron": "ven did REYçıl end DENyıl yuus tuu kool deır GRENDperınts in taun",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' aramak anlamındadır; Türkçe cümledeki 'ziyaret ederlerdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile zaman soruları 'When + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form time questions with 'used to' using 'When + did + subject + use to + base verb'.",
+    "expUA": "Питання про час із 'used to' утворюються за формулою 'When + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Oyun ve Hava Durumu (Used to + V1)",
+    "tr": "Elena ve Nathan yağmurlu akşamlarda birlikte kart oyunları oynarlardı.",
+    "ua": "Еле́на та Не́йтан рані́ше гра́ли в ка́рткові і́гри ра́зом дощови́ми вечора́ми.",
+    "uaPron": "eLEna ta NEYtan raNİşe HRAlı v KARTkovi İhrı RAzom doşçoVImı veçoRAmı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Elena and Nathan use to play card games together on rainy evenings.",
+        "pron": "eLEnı end NEYθın yuus tuu pley kaard geymz tıGEdır on REYni İİVningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Elena and Nathan usually play card games together on rainy evenings.",
+        "pron": "eLEnı end NEYθın YUUjuıli pley kaard geymz tıGEdır on REYni İİVningz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually play' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "Elena and Nathan used to play card games together on rainy evenings.",
+        "pron": "eLEnı end NEYθın yuust tuu pley kaard geymz tıGEdır on REYni İİVningz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Elena and Nathan used to playing card games together on rainy evenings.",
+        "pron": "eLEnı end NEYθın yuust tuu PLEYing kaard geymz tıGEdır on REYni İİVningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Elena and Nathan used to watch card games together on rainy evenings.",
+        "pron": "eLEnı end NEYθın yuust tuu vaç kaard geymz tıGEdır on REYni İİVningz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynarlardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Spor ve İçecek (didn't use to)",
+    "tr": "Olivia sabah yoga dersinden önce tatlı çay içmezdi.",
+    "ua": "Олі́вія рані́ше не пила́ соло́дкий чай пе́ред свої́м ра́нковим уро́ком йо́ги.",
+    "uaPron": "oLİviya raNİşe ne pıLA soLODkıy çay PEred svoYİM RANkovım uROkom YOhı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Olivia didn't use to drink sweet tea before her morning yoga class.",
+        "pron": "ıLİviı Dİdınt yuus tuu drink sviit tii biFOOR hör MOORning YOUgı kles",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Olivia didn't used to drink sweet tea before her morning yoga class.",
+        "pron": "ıLİviı Dİdınt yuust tuu drink sviit tii biFOOR hör MOORning YOUgı kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Olivia doesn't usually drink sweet tea before her morning yoga class.",
+        "pron": "ıLİviı DAZınt YUUjuıli drink sviit tii biFOOR hör MOORning YOUgı kles",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Olivia wasn't use to drink sweet tea before her morning yoga class.",
+        "pron": "ıLİviı VOzınt yuus tuu drink sviit tii biFOOR hör MOORning YOUgı kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Olivia didn't use to make sweet tea before her morning yoga class.",
+        "pron": "ıLİviı Dİdınt yuus tuu meyk sviit tii biFOOR hör MOORning YOUgı kles",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'make' yapmak/demlemek anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Okul (Did ... use to?)",
+    "tr": "Daniel ve Grace okula sabah feribotuna binerler miydi?",
+    "ua": "Чи Даніе́ль і Грейс рані́ше сіда́ли на ра́нковий поро́м до шко́ли?",
+    "uaPron": "çı daniYEL i hreys raNİşe siDAlı na RANkovıy poROM do ŞKOlı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Daniel and Grace used to take the morning ferry to school?",
+        "pron": "did DENyıl end greys yuust tuu teyk dı MOORning FEri tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Daniel and Grace usually take the morning ferry to school?",
+        "pron": "duu DENyıl end greys YUUjuıli teyk dı MOORning FEri tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Daniel and Grace use to take the morning ferry to school?",
+        "pron": "vör DENyıl end greys yuus tuu teyk dı MOORning FEri tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Daniel and Grace use to miss the morning ferry to school?",
+        "pron": "did DENyıl end greys yuus tuu mis dı MOORning FEri tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Daniel and Grace use to take the morning ferry to school?",
+        "pron": "did DENyıl end greys yuus tuu teyk dı MOORning FEri tuu skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Müzik (Didn't ... use to?)",
+    "tr": "Lucas okul müzik konserlerinden sonra çok gururlu hissetmez miydi?",
+    "ua": "Хіба́ Лу́кас рані́ше не почува́вся ду́же го́рдим пі́сля свої́х шкільни́х музи́чних конце́ртів?",
+    "uaPron": "hiBA LUkas raNİşe ne poçuVAVsya DUje HORdım PİSlya svoYİH şkilNIH muZIÇnıh konTSERtiv",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Lucas used to feel very proud after his school music concerts?",
+        "pron": "Dİdınt LUUkıs yuust tuu fiil VEri praud AFtır hiz skuul MYUUzik KANsırts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Lucas use to feel very proud after his school music concerts?",
+        "pron": "Dİdınt LUUkıs yuus tuu fiil VEri praud AFtır hiz skuul MYUUzik KANsırts",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Lucas usually feel very proud after his school music concerts?",
+        "pron": "DAZınt LUUkıs YUUjuıli fiil VEri praud AFtır hiz skuul MYUUzik KANsırts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Lucas use to feel very proud after his school music concerts?",
+        "pron": "VOzınt LUUkıs yuus tuu fiil VEri praud AFtır hiz skuul MYUUzik KANsırts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Lucas use to feel very nervous after his school music concerts?",
+        "pron": "Dİdınt LUUkıs yuus tuu fiil VEri NÖRvıs AFtır hiz skuul MYUUzik KANsırts",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'nervous' gergin anlamındadır; Türkçe cümledeki 'gururlu' ('proud') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Hafta Sonu (Where did ... use to?)",
+    "tr": "Chloe ve David pazar günleri taze ekmeği nereden satın alırlardı?",
+    "ua": "Де Хло́я та Де́від рані́ше купува́ли сві́жий хліб по неді́лях?",
+    "uaPron": "de HLOya ta DEvid raNİşe kupuVAlı SVİjıy hlib po neDİlyah",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where did Chloe and David used to buy fresh bread on Sundays?",
+        "pron": "veır did KLOUi end DEYvıd yuust tuu bay freş bred on SANdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where do Chloe and David usually buy fresh bread on Sundays?",
+        "pron": "veır duu KLOUi end DEYvıd YUUjuıli bay freş bred on SANdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi taze ekmeği nereden satın alırlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('satın alırlardı') sormaktadır."
+      },
+      {
+        "en": "Where Chloe and David did use to buy fresh bread on Sundays?",
+        "pron": "veır KLOUi end DEYvıd did yuus tuu bay freş bred on SANdeyz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Chloe and David') önce gelmelidir."
+      },
+      {
+        "en": "Where did Chloe and David use to buy fresh bread on Sundays?",
+        "pron": "veır did KLOUi end DEYvıd yuus tuu bay freş bred on SANdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where did Chloe and David use to bake fresh bread on Sundays?",
+        "pron": "veır did KLOUi end DEYvıd yuus tuu beyk freş bred on SANdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'bake' pişirmek anlamındadır; Türkçe cümledeki 'satın alırlardı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yer soruları 'Where + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form place questions with 'used to' using 'Where + did + subject + use to + base verb'.",
+    "expUA": "Питання про місце з 'used to' утворюються за формулою 'Where + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Doğa ve Evcil Hayvan (Used to + V1)",
+    "tr": "Sarah ve Elena parkta cana yakın köpeklerini gezdirirlerdi.",
+    "ua": "Са́ра та Еле́на рані́ше вигу́лювали свого́ добрози́чливого соба́ку в па́рку.",
+    "uaPron": "SAra ta eLEna raNİşe vıHUlyuvalı svoHO dobroZIçlıvoho soBAku v PARku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Sarah and Elena used to walk their friendly dog in the park.",
+        "pron": "SErı end eLEnı yuust tuu vook deır FRENDli daag in dı paark",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah and Elena use to walk their friendly dog in the park.",
+        "pron": "SErı end eLEnı yuus tuu vook deır FRENDli daag in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Sarah and Elena usually walk their friendly dog in the park.",
+        "pron": "SErı end eLEnı YUUjuıli vook deır FRENDli daag in dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually walk' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to walk' gerekir."
+      },
+      {
+        "en": "Sarah and Elena used to walking their friendly dog in the park.",
+        "pron": "SErı end eLEnı yuust tuu VOking deır FRENDli daag in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('walk') kullanılır."
+      },
+      {
+        "en": "Sarah and Elena used to wash their friendly dog in the park.",
+        "pron": "SErı end eLEnı yuust tuu vaş deır FRENDli daag in dı paark",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'wash' yıkamak anlamındadır; Türkçe cümledeki 'gezdirirlerdi' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (walk)' kullanılır.",
+    "expEN": "Use 'used to + base verb (walk)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (walk)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Spor ve Beslenme (didn't use to)",
+    "tr": "Kevin akşam futbol maçından önce tatlı kekler yemezdi.",
+    "ua": "Ке́він рані́ше не їв соло́дкі то́рти пе́ред своєю вечі́рньою футбо́льною гро́ю.",
+    "uaPron": "KEvin raNİşe ne yiv soLODki TORtı PEred svoYEyu veÇİRnyoyu futBOLnoyu HROyu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Kevin didn't used to eat sweet cakes before his evening soccer game.",
+        "pron": "KEvın Dİdınt yuust tuu iit sviit keyks biFOOR hiz İİVning SAkır geym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Kevin doesn't usually eat sweet cakes before his evening soccer game.",
+        "pron": "KEvın DAZınt YUUjuıli iit sviit keyks biFOOR hiz İİVning SAkır geym",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually eat' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('yemezdi') için 'didn't use to eat' gerekir."
+      },
+      {
+        "en": "Kevin wasn't use to eat sweet cakes before his evening soccer game.",
+        "pron": "KEvın VOzınt yuus tuu iit sviit keyks biFOOR hiz İİVning SAkır geym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Kevin didn't use to eat sweet cakes before his evening soccer game.",
+        "pron": "KEvın Dİdınt yuus tuu iit sviit keyks biFOOR hiz İİVning SAkır geym",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Kevin didn't use to buy sweet cakes before his evening soccer game.",
+        "pron": "KEvın Dİdınt yuus tuu bay sviit keyks biFOOR hiz İİVning SAkır geym",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'yemezdi' ('eat') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Okul (Did ... use to?)",
+    "tr": "Ryan ve Jack okula erken otobüse binerler miydi?",
+    "ua": "Чи Ра́ян і Джек рані́ше сіда́ли на ра́нній авто́бус до шко́ли?",
+    "uaPron": "çı RAyan i djek raNİşe siDAlı na RANniy avTObus do ŞKOlı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Ryan and Jack used to take the early bus to school?",
+        "pron": "did RAYın end cek yuust tuu teyk di ÖRli bas tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Ryan and Jack usually take the early bus to school?",
+        "pron": "duu RAYın end cek YUUjuıli teyk di ÖRli bas tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Did Ryan and Jack use to take the early bus to school?",
+        "pron": "did RAYın end cek yuus tuu teyk di ÖRli bas tuu skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Were Ryan and Jack use to take the early bus to school?",
+        "pron": "vör RAYın end cek yuus tuu teyk di ÖRli bas tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Ryan and Jack use to miss the early bus to school?",
+        "pron": "did RAYın end cek yuus tuu mis di ÖRli bas tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Tatil (Didn't ... use to?)",
+    "tr": "Emily yaz tatilleri boyunca çok mutlu hissetmez miydi?",
+    "ua": "Хіба́ Е́мілі рані́ше не почува́лася ду́же щасли́вою під час свої́х лі́тніх кані́кул?",
+    "uaPron": "hiBA Emili raNİşe ne poçuVAlasya DUje şçasLIvoyu pid ças svoYİH LİTnih kaNİkul",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't Emily used to feel very happy during her summer holidays?",
+        "pron": "Dİdınt Emıli yuust tuu fiil VEri HEpi DUUring hör SAmır HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Emily usually feel very happy during her summer holidays?",
+        "pron": "DAZınt Emıli YUUjuıli fiil VEri HEpi DUUring hör SAmır HAlıdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Emily use to feel very happy during her summer holidays?",
+        "pron": "VOzınt Emıli yuus tuu fiil VEri HEpi DUUring hör SAmır HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Emily use to feel very sad during her summer holidays?",
+        "pron": "Dİdınt Emıli yuus tuu fiil VEri sed DUUring hör SAmır HAlıdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sad' üzgün anlamındadır; Türkçe cümledeki 'mutlu' ('happy') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't Emily use to feel very happy during her summer holidays?",
+        "pron": "Dİdınt Emıli yuus tuu fiil VEri HEpi DUUring hör SAmır HAlıdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Müzik ve Okul (What ... did ... use to?)",
+    "tr": "Anna ve Liam okulda hangi şarkıları söylerlerdi?",
+    "ua": "Які́ пісні́ А́нна та Лі́ам рані́ше співа́ли в шко́лі?",
+    "uaPron": "yaKİ pisNİ ANna ta Lİam raNİşe spiVAlı v ŞKOli",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What songs did Anna and Liam used to sing at school?",
+        "pron": "vat songz did Enı end Lİİım yuust tuu sing et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What songs did Anna and Liam use to sing at school?",
+        "pron": "vat songz did Enı end Lİİım yuus tuu sing et skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What songs do Anna and Liam usually sing at school?",
+        "pron": "vat songz duu Enı end Lİİım YUUjuıli sing et skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi hangi şarkıları söylerler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('söylerlerdi') sormaktadır."
+      },
+      {
+        "en": "What songs Anna and Liam did use to sing at school?",
+        "pron": "vat songz Enı end Lİİım did yuus tuu sing et skuul",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Anna and Liam') önce gelmelidir."
+      },
+      {
+        "en": "What songs did Anna and Liam use to write at school?",
+        "pron": "vat songz did Enı end Lİİım yuus tuu rayt et skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'write' yazmak anlamındadır; Türkçe cümledeki 'söylerlerdi' ('sing') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Wh- soruları 'Soru Kelimesi + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form Wh- questions with 'used to' using 'Question Word + did + subject + use to + base verb'.",
+    "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Arkadaşlık ve Okul (Used to + V1)",
+    "tr": "Hannah ve Emily okul teneffüsleri boyunca sıcak sandviçlerini paylaşırlardı.",
+    "ua": "Ха́нна та Е́мілі рані́ше діли́лися те́плими са́ндвічами під час свої́х шкільни́х пере́рв.",
+    "uaPron": "HANna ta Emili raNİşe diLIlısya TEplımı SANdviçamı pid ças svoYİH şkilNIH peRERV",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Hannah and Emily use to share warm sandwiches during their school breaks.",
+        "pron": "HEnı end Emıli yuus tuu şeer voorm SENDviçız DUUring deır skuul breyks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Hannah and Emily usually share warm sandwiches during their school breaks.",
+        "pron": "HEnı end Emıli YUUjuıli şeer voorm SENDviçız DUUring deır skuul breyks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually share' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to share' gerekir."
+      },
+      {
+        "en": "Hannah and Emily used to sharing warm sandwiches during their school breaks.",
+        "pron": "HEnı end Emıli yuust tuu ŞEEring voorm SENDviçız DUUring deır skuul breyks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('share') kullanılır."
+      },
+      {
+        "en": "Hannah and Emily used to share warm sandwiches during their school breaks.",
+        "pron": "HEnı end Emıli yuust tuu şeer voorm SENDviçız DUUring deır skuul breyks",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hannah and Emily used to buy warm sandwiches during their school breaks.",
+        "pron": "HEnı end Emıli yuust tuu bay voorm SENDviçız DUUring deır skuul breyks",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'paylaşırlardı' ('share') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (share)' kullanılır.",
+    "expEN": "Use 'used to + base verb (share)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (share)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Toplu Taşıma (didn't use to)",
+    "tr": "Jack işten sonra gece geç otobüsüne binmezdi.",
+    "ua": "Джек рані́ше не сіда́в на пі́зній нічни́й авто́бус пі́сля робо́ти.",
+    "uaPron": "djek raNİşe ne siDAV na PİZniy niçNIY avTObus PİSlya roBOtı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Jack didn't used to take the late night bus after work.",
+        "pron": "cek Dİdınt yuust tuu teyk dı leyt nayt bas AFtır vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Jack didn't use to take the late night bus after work.",
+        "pron": "cek Dİdınt yuus tuu teyk dı leyt nayt bas AFtır vörk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Jack doesn't usually take the late night bus after work.",
+        "pron": "cek DAZınt YUUjuıli teyk dı leyt nayt bas AFtır vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually take' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('binmezdi') için 'didn't use to take' gerekir."
+      },
+      {
+        "en": "Jack wasn't use to take the late night bus after work.",
+        "pron": "cek VOzınt yuus tuu teyk dı leyt nayt bas AFtır vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Jack didn't use to miss the late night bus after work.",
+        "pron": "cek Dİdınt yuus tuu mis dı leyt nayt bas AFtır vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binmezdi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Spor ve Doğa (Did ... use to?)",
+    "tr": "Kevin ve Noah soğuk gölde birlikte yüzerler miydi?",
+    "ua": "Чи Ке́він і Ной рані́ше пла́вали в холо́дному о́зері ра́зом?",
+    "uaPron": "çı KEvin i noy raNİşe PLAvalı v hoLODnomu Ozeri RAzom",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Kevin and Noah use to swim in the cold lake together?",
+        "pron": "did KEvın end NOUı yuus tuu svim in dı kould leyk tıGEdır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Kevin and Noah used to swim in the cold lake together?",
+        "pron": "did KEvın end NOUı yuust tuu svim in dı kould leyk tıGEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Kevin and Noah usually swim in the cold lake together?",
+        "pron": "duu KEvın end NOUı YUUjuıli svim in dı kould leyk tıGEdır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('yüzerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Kevin and Noah use to swim in the cold lake together?",
+        "pron": "vör KEvın end NOUı yuus tuu svim in dı kould leyk tıGEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Kevin and Noah use to walk in the cold lake together?",
+        "pron": "did KEvın end NOUı yuus tuu vook in dı kould leyk tıGEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürümek anlamındadır; Türkçe cümledeki 'yüzerler miydi' ('swim') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Hava Durumu (Didn't ... use to?)",
+    "tr": "Sophia yağmurlu kış günlerinde çok üzgün hissetmez miydi?",
+    "ua": "Хіба́ Софі́я рані́ше не почува́лася ду́же сумно́ю в дощові́ зимо́ві дні?",
+    "uaPron": "hiBA soFİya raNİşe ne poçuVAlasya DUje sumNOyu v doşçoVİ zıMOvi dni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't Sophia used to feel very sad on rainy winter days?",
+        "pron": "Dİdınt souFİİa yuust tuu fiil VEri sed on REYni VİNtır deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Sophia usually feel very sad on rainy winter days?",
+        "pron": "DAZınt souFİİa YUUjuıli fiil VEri sed on REYni VİNtır deyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Sophia use to feel very sad on rainy winter days?",
+        "pron": "VOzınt souFİİa yuus tuu fiil VEri sed on REYni VİNtır deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Sophia use to feel very happy on rainy winter days?",
+        "pron": "Dİdınt souFİİa yuus tuu fiil VEri HEpi on REYni VİNtır deyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'happy' mutlu anlamındadır; Türkçe cümledeki 'üzgün' ('sad') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't Sophia use to feel very sad on rainy winter days?",
+        "pron": "Dİdınt souFİİa yuus tuu fiil VEri sed on REYni VİNtır deyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Seyahat ve Ulaşım (How did ... use to?)",
+    "tr": "Daniel ve Sarah küçük köye nasıl seyahat ederlerdi?",
+    "ua": "Як Даніе́ль і Са́ра рані́ше подорожува́ли до мале́нького села́?",
+    "uaPron": "yak daniYEL i SAra raNİşe podorojuVAlı do maLENkoho seLA",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How did Daniel and Sarah used to travel to the small village?",
+        "pron": "hau did DENyıl end SErı yuust tuu TREvıl tuu dı smool Vİlıc",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "How do Daniel and Sarah usually travel to the small village?",
+        "pron": "hau duu DENyıl end SErı YUUjuıli TREvıl tuu dı smool Vİlıc",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi nasıl seyahat ederler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('ederlerdi') sormaktadır."
+      },
+      {
+        "en": "How did Daniel and Sarah use to travel to the small village?",
+        "pron": "hau did DENyıl end SErı yuus tuu TREvıl tuu dı smool Vİlıc",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How Daniel and Sarah did use to travel to the small village?",
+        "pron": "hau DENyıl end SErı did yuus tuu TREvıl tuu dı smool Vİlıc",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Daniel and Sarah') önce gelmelidir."
+      },
+      {
+        "en": "How did Daniel and Sarah use to walk to the small village?",
+        "pron": "hau did DENyıl end SErı yuus tuu vook tuu dı smool Vİlıc",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'walk' yürümek anlamındadır; Türkçe cümledeki genel 'seyahat ederlerdi' ('travel') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yöntem soruları 'How + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form manner questions with 'used to' using 'How + did + subject + use to + base verb'.",
+    "expUA": "Питання про спосіб дії з 'used to' утворюються за формулою 'How + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Oyun ve Hava Durumu (Used to + V1)",
+    "tr": "Clara ve Nathan yağmurlu akşamlarda birlikte masa oyunları oynarlardı.",
+    "ua": "Кла́ра та Не́йтан рані́ше гра́ли в насті́льні і́гри ра́зом дощови́ми вечора́ми.",
+    "uaPron": "KLAra ta NEYtan raNİşe HRAlı v nasTİLni İhrı RAzom doşçoVImı veçoRAmı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Clara and Nathan use to play board games together on rainy evenings.",
+        "pron": "KLAra end NEYθın yuus tuu pley boord geymz tıGEdır on REYni İİVningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Clara and Nathan used to play board games together on rainy evenings.",
+        "pron": "KLAra end NEYθın yuust tuu pley boord geymz tıGEdır on REYni İİVningz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Clara and Nathan usually play board games together on rainy evenings.",
+        "pron": "KLAra end NEYθın YUUjuıli pley boord geymz tıGEdır on REYni İİVningz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually play' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "Clara and Nathan used to playing board games together on rainy evenings.",
+        "pron": "KLAra end NEYθın yuust tuu PLEYing boord geymz tıGEdır on REYni İİVningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Clara and Nathan used to watch board games together on rainy evenings.",
+        "pron": "KLAra end NEYθın yuust tuu vaç boord geymz tıGEdır on REYni İİVningz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'oynarlardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (play)' kullanılır.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Spor ve İçecek (didn't use to)",
+    "tr": "Grace sabah tenis antrenmanından önce soğuk süt içmezdi.",
+    "ua": "Грейс рані́ше не пила́ холо́дне молоко́ пе́ред свої́м ра́нковим тренува́нням з те́нісу.",
+    "uaPron": "hreys raNİşe ne pıLA hoLODne moloKO PEred svoYİM RANkovım trenuVANnyam z TEnisu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Grace didn't used to drink cold milk before her morning tennis practice.",
+        "pron": "greys Dİdınt yuust tuu drink kould milk biFOOR hör MOORning TEnis PREktıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Grace doesn't usually drink cold milk before her morning tennis practice.",
+        "pron": "greys DAZınt YUUjuıli drink kould milk biFOOR hör MOORning TEnis PREktıs",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Grace wasn't use to drink cold milk before her morning tennis practice.",
+        "pron": "greys VOzınt yuus tuu drink kould milk biFOOR hör MOORning TEnis PREktıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Grace didn't use to warm cold milk before her morning tennis practice.",
+        "pron": "greys Dİdınt yuus tuu voorm kould milk biFOOR hör MOORning TEnis PREktıs",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'warm' ısıtmak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      },
+      {
+        "en": "Grace didn't use to drink cold milk before her morning tennis practice.",
+        "pron": "greys Dİdınt yuus tuu drink kould milk biFOOR hör MOORning TEnis PREktıs",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Okul (Did ... use to?)",
+    "tr": "Liam ve Sophia okula erken otobüse binerler miydi?",
+    "ua": "Чи Лі́ам і Софі́я рані́ше сіда́ли на ра́нковий авто́бус до шко́ли?",
+    "uaPron": "çı Lİam i soFİya raNİşe siDAlı na RANkovıy avTObus do ŞKOlı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Liam and Sophia used to take the early bus to school?",
+        "pron": "did Lİİım end souFİİa yuust tuu teyk di ÖRli bas tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Liam and Sophia usually take the early bus to school?",
+        "pron": "duu Lİİım end souFİİa YUUjuıli teyk di ÖRli bas tuu skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Did Liam and Sophia use to take the early bus to school?",
+        "pron": "did Lİİım end souFİİa yuus tuu teyk di ÖRli bas tuu skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Were Liam and Sophia use to take the early bus to school?",
+        "pron": "vör Lİİım end souFİİa yuus tuu teyk di ÖRli bas tuu skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Liam and Sophia use to miss the early bus to school?",
+        "pron": "did Lİİım end souFİİa yuus tuu mis di ÖRli bas tuu skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Tatil (Didn't ... use to?)",
+    "tr": "Anna yaz tatilleri boyunca çok mutlu hissetmez miydi?",
+    "ua": "Хіба́ А́нна рані́ше не почува́лася ду́же щасли́вою під час свої́х лі́тніх кані́кул?",
+    "uaPron": "hiBA ANna raNİşe ne poçuVAlasya DUje şçasLIvoyu pid ças svoYİH LİTnih kaNİkul",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't Anna use to feel very happy during her summer holidays?",
+        "pron": "Dİdınt Enı yuus tuu fiil VEri HEpi DUUring hör SAmır HAlıdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Anna used to feel very happy during her summer holidays?",
+        "pron": "Dİdınt Enı yuust tuu fiil VEri HEpi DUUring hör SAmır HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Anna usually feel very happy during her summer holidays?",
+        "pron": "DAZınt Enı YUUjuıli fiil VEri HEpi DUUring hör SAmır HAlıdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Anna use to feel very happy during her summer holidays?",
+        "pron": "VOzınt Enı yuus tuu fiil VEri HEpi DUUring hör SAmır HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Anna use to feel very tired during her summer holidays?",
+        "pron": "Dİdınt Enı yuus tuu fiil VEri TAYırd DUUring hör SAmır HAlıdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'tired' yorgun anlamındadır; Türkçe cümledeki 'mutlu' ('happy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Doğa ve Ziyaret (When did ... use to?)",
+    "tr": "Jack ve Elena sessiz şehir parkını ne zaman ziyaret ederlerdi?",
+    "ua": "Коли́ Джек та Еле́на рані́ше відві́дували ти́хий міськи́й парк?",
+    "uaPron": "koLI djek ta eLEna raNİşe vidVİduvalı TIhıy misKIY park",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "When did Jack and Elena used to visit the quiet city park?",
+        "pron": "ven did cek end eLEnı yuust tuu Vİzit dı KVAYıt Sİti paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "When do Jack and Elena usually visit the quiet city park?",
+        "pron": "ven duu cek end eLEnı YUUjuıli Vİzit dı KVAYıt Sİti paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi ne zaman ziyaret ederler' anlamına gelir; cümle ise geçmişteki alışkanlığı ('ederlerdi') sormaktadır."
+      },
+      {
+        "en": "When Jack and Elena did use to visit the quiet city park?",
+        "pron": "ven cek end eLEnı did yuus tuu Vİzit dı KVAYıt Sİti paark",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Jack and Elena') önce gelmelidir."
+      },
+      {
+        "en": "When did Jack and Elena use to visit the quiet city park?",
+        "pron": "ven did cek end eLEnı yuus tuu Vİzit dı KVAYıt Sİti paark",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When did Jack and Elena use to clean the quiet city park?",
+        "pron": "ven did cek end eLEnı yuus tuu kliin dı KVAYıt Sİti paark",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'ziyaret ederlerdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile zaman soruları 'When + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form time questions with 'used to' using 'When + did + subject + use to + base verb'.",
+    "expUA": "Питання про час із 'used to' утворюються за формулою 'When + did + підмет + use to + початкове дієслово'."
+  },
+
   {
     "level": "A2",
     "sentenceType": "USED_TO",
@@ -490,7 +14898,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички в однині вживається схема 'How + does + підмет в однині + usually + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Ulaşım (Used to + V1)",
     "tr": "Denize yakın yaşarken işe feribotla giderdik.",
@@ -588,7 +14996,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Spor (didn't use to)",
     "tr": "Eskiden koşmaktan keyif almazdım ama şimdi arkadaşlarımla antrenman yapıyorum.",
@@ -637,7 +15045,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Kafe ve Sosyal Yaşam (Usually)",
     "tr": "Biz işten sonra genellikle köşedeki küçük kafede sıcak kahve içeriz.",
@@ -882,7 +15290,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (Our team = it) для теперішніх звичок після 'usually' до дієслова додається '-s' (warms up)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Özlem ve Eski Günler (Used to + V1)",
     "tr": "Üniversitedeyken hafta sonları eski dostlarımızla uzun yürüyüşler yapardık.",
@@ -931,7 +15339,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для повторюваних звичок у певний період минулого вживається 'used to + початкове дієслово (go)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Market (don't usually)",
     "tr": "Kalabalık olduğu için cumartesi öğleden sonraları süpermarkette genellikle alışveriş yapmam.",
@@ -1078,7 +15486,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички вживається конструкція 'How + do/does + підмет + usually + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Dış Görünüş / Kişisel Özellik (Used to have)",
     "tr": "Kız kardeşim yüzme takımına katılmadan önce çok uzun saçlara sahipti.",
@@ -1127,7 +15535,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для минулих станів або зовнішності, які змінилися, вживається 'used to + початкове дієслово (have)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Restoran ve Yemek (Usually)",
     "tr": "Şefimiz yerel pazardan taze sebzeler seçtikten sonra genellikle özel bir çorba hazırlar.",
@@ -1225,7 +15633,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про минулі вподобання та звички вживається конструкція 'Which + іменник + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Ulaşım ve Taksi (Usually)",
     "tr": "Yağmurlu günlerde yolcular tren garından otele gitmek için genellikle taksiye binerler.",
@@ -4998,7 +19406,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній розклад з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Köy ve İbadethane (There used to be)",
     "tr": "Bu yeşil tepenin üzerinde eskiden taş bir yel değirmeni vardı.",
@@ -5096,7 +19504,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні звички в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Kamp ve Doğa (Did ... use to?)",
     "tr": "Ailen yazları orman kampında eskiden ateş yakar mıydı?",
@@ -9996,7 +24404,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні обов'язки в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Park ve Oyun (Did ... use to?)",
     "tr": "Oliver pazar öğleden sonraları eskiden parkta uçurtma uçurur muydu?",
@@ -15484,7 +29892,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (Young tennis players) для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('check')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Deniz ve Balıkçılık (Used to + V1)",
     "tr": "Büyükbabam sabahları iskeleden eskiden gümüş balıklar tutardı.",
@@ -15533,7 +29941,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (catch)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Kütüphane ve Düzen (Usually + Present Simple)",
     "tr": "Kütüphane görevlileri her akşam masaların üzerindeki okuma lambalarını genellikle kapatırlar.",
@@ -15778,7 +30186,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній час відправлення з підметом у множині вживається схема 'What time + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Köy ve Meydan (There used to be)",
     "tr": "Bu küçük meydanın ortasında eskiden taş bir kuyu vardı.",
@@ -18032,7 +32440,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Seyahat ve Öğrencilik (didn't use to)",
     "tr": "Marcus öğrenciyken uzun tren yolculuklarından eskiden keyif almazdı.",
@@ -18179,7 +32587,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Şehir İçi Ulaşım (How do ... usually?)",
     "tr": "Ofis çalışanları yağmurlu günlerde şehir merkezine genellikle nasıl ulaşırlar?",
@@ -18228,7 +32636,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішній спосіб доїзду з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Şehir ve Pazar (There used to be)",
     "tr": "Eski limanın yakınında her cuma eskiden hareketli bir sokak pazarı kurulurdu.",
@@ -18326,7 +32734,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про регулярні щоденні справи в однині вживається конструкція 'Does + підмет в однині + usually + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Okuma ve Kütüphane (Did ... use to?)",
     "tr": "Her hafta kasaba kütüphanesinden eskiden macera romanları ödünç alır mıydın?",
@@ -18522,7 +32930,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Yemek ve Çocukluk (didn't use to)",
     "tr": "Elena küçük bir çocukken haşlanmış sebzeleri eskiden sevmezdi.",
@@ -19012,7 +33420,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve İletişim (didn't use to)",
     "tr": "Daniel yeni şehre taşınmadan önce eskiden görüntülü arama yapmazdı.",
@@ -19110,7 +33518,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Seyahat ve Konaklama (Where did ... use to?)",
     "tr": "Anne baban araba satın almadan önce yaz tatillerinde eskiden nerede kalırlardı?",
@@ -19159,7 +33567,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Seyahat ve Rezervasyon (How do ... usually?)",
     "tr": "Gezginler uzun bir yolculuk planlarken otel odalarını genellikle nasıl ayırtırlar?",
@@ -19747,7 +34155,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до змін, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Eğitim ve Değerlendirme (Does ... usually?)",
     "tr": "Biyoloji öğretmeni yeni bir konuya başlamadan önce genellikle kısa bir sınav yapar mı?",
@@ -20580,7 +34988,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Kuzenlerin şehir merkezine taşınmadan önce taze sebzeleri eskiden nereden satın alırlardı?",
@@ -21217,7 +35625,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати споруди, які існували в минулому до реконструкції, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Havacılık ve Uçuş Hazırlığı (Does ... usually?)",
     "tr": "Havayolu pilotu biniş başlamadan önce yardımcı pilotla uçuş rotasını genellikle gözden geçirir mi?",
@@ -21462,7 +35870,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Spor ve Dayanıklılık (didn't use to)",
     "tr": "Oliver koşu kulübüne katılmadan önce uzun mesafeleri eskiden kolayca koşmazdı.",
@@ -23520,7 +37928,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Ailen yeni fırın açılmadan önce taze tam buğday ekmeğini eskiden nereden satın alırdı?",
@@ -24059,7 +38467,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Teknoloji ve Eğitim (How do ... usually?)",
     "tr": "Araştırmacılar saha gezisinden döndükten sonra topladıkları verileri genellikle nasıl kaydederler?",
@@ -24402,7 +38810,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних робочих звичок у теперішньому часі використовується прислівник 'usually' у Present Simple."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Olumsuz - Teknoloji ve Seyahat (didn't use to)",
     "tr": "Leo akıllı telefon kullanmaya başlamadan önce tatillerde eskiden dijital biletler saklamazdı.",
@@ -25088,7 +39496,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні дії з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Günlük Yaşam (There used to be)",
     "tr": "Park açılmadan önce meydanın yanında eskiden küçük bir meyve pazarı vardı.",
@@ -26509,7 +40917,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Müşteri Hizmetleri ve İletişim (How do ... usually?)",
     "tr": "Otel misafirleri konaklamaları bittikten sonra hizmet kalitesi hakkında geri bildirimlerini genellikle nasıl bırakırlar?",
@@ -26950,7 +41358,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Taşınma (Where did ... use to?)",
     "tr": "Büyükannen ve büyükbaban yeni köy pazarı açılmadan önce taze balı eskiden nereden satın alırlardı?",
@@ -27293,7 +41701,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When my grandfather kept...') вживається 'used to + початкове дієслово (check)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Arkadaşlık ve Doğa Yürüyüşü (Usually + Present Simple)",
     "tr": "Yürüyüş yapan arkadaşlarımız yürüyüşe başlamadan önce genellikle fazladan su ve atıştırmalık alırlar.",
@@ -29645,7 +44053,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Ulaşım ve Demiryolu Güvenliği (Usually + Present Simple)",
     "tr": "Metro makinistleri sabah seferine başlamadan önce genellikle fren sistemini ve kapı sensörlerini kontrol ederler.",
@@ -31360,7 +45768,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині (it) для заперечення теперішнього розкладу вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Alışveriş ve Şehir Değişimi (Where did ... use to?)",
     "tr": "Büyükannen ve büyükbaban yeni çiftlik dükkanı açılmadan önce taze tereyağını eskiden nereden satın alırlardı?",
@@ -33859,7 +48267,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Спеціальні питання з 'used to' утворюються за формулою 'Питальне слово + did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Wh- Sorusu - Sanat ve Eğitim (How do ... usually?)",
     "tr": "Sanat öğrencileri hafta sonu atölyesini bitirdikten sonra çizimlerini genellikle nasıl düzenlerler?",
@@ -43071,7 +57479,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Olumsuz - Hava ve Günlük Yaşam (doesn't usually)",
     "tr": "Erkek kardeşim karlı kış günlerinde genellikle iş yerine bisikletle gitmez.",
@@ -43218,7 +57626,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні процеси з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Anılar (There used to be)",
     "tr": "Üniversiteden mezun olmadan önce yurtların yanında eskiden hep açık olan bir fotokopici vardı.",
@@ -43414,7 +57822,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом у множині (High-altitude balloon technicians) для теперішніх звичок після 'usually' дієслова вживаються в початковій формі ('test', 'check')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık - Aile ve Çocukluk (Used to + V1)",
     "tr": "Dedem her pazar sabahı bize sıcak ekmek alıp masada eski hikâyeler anlatırdı.",
@@ -44345,7 +58753,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Seyahat ve Tatil (Usually + Present Simple)",
     "tr": "Turistler trene binmeden önce genellikle haritaya bakar ve birer kahve alırlar.",
@@ -45913,7 +60321,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для регулярних звичок у певний період минулого ('When a former conservation architect of ours worked...') вживається 'used to + початкове дієслово (inspect)'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Eğitim ve Sınav Hazırlığı (Usually + Present Simple)",
     "tr": "Üniversite öğrencileri sınavlardan önce genellikle sessiz bir köşe bulup özetlerini tekrar ederler.",
@@ -46158,7 +60566,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні процеси з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Mahalle ve Anılar (There used to be)",
     "tr": "Kasabada yeni bir sinema açılmadan önce ana caddede eskiden küçük bir kitapçı vardı.",
@@ -47285,7 +61693,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık - Ev ve Mutfak (Usually + Present Simple)",
     "tr": "Genç çiftler pazar misafirleri gelmeden önce genellikle fırını ısıtır ve taze salata hazırlarlar.",
@@ -48020,7 +62428,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині ('she') для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Müzik ve Hobiler (Where did ... use to?)",
     "tr": "Ethan yerel bir akustik gruba katılmadan önce gitarını eskiden nerede pratik yapardı?",
@@ -49147,7 +63555,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати місця, які існували в минулому, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Günlük Yaşam ve Aile (Does ... usually?)",
     "tr": "Ella Pazar sabahları güneş doğar doğmaz çiçeklerini genellikle sular mı?",
@@ -51107,7 +65515,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Щоб описати місця, які існували в минулому, вживається конструкція 'There used to be...'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USUALLY",
     "category": "Şimdiki Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Aile (Does ... usually?)",
     "tr": "Gavin akşam otobüsü şehir merkezine ulaşır ulaşmaz küçük kız kardeşine genellikle mesaj atar mı?",
@@ -51450,7 +65858,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині ('she') для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Günlük Yaşam (Where did ... use to?)",
     "tr": "Martin ailesinin Pazar öğle yemeğinden sonra paylaştığı taze meyveleri eskiden nereden satın alırdı?",
@@ -51548,7 +65956,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "Для запитань про теперішні звички з підметом у множині вживається схема 'How + do + підмет + usually + початкове дієслово?'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Durum - Eğitim ve Arkadaşlık (There used to be)",
     "tr": "Kütüphanenin içinde öğrencilerin birlikte ders çalıştığı sessiz bir okuma köşesi eskiden vardı.",
@@ -51940,7 +66348,7 @@ const UTU_QUESTION_BANK = [
     "expUA": "З підметом в однині ('she') для заперечення теперішніх звичок вживається 'doesn't usually + початкове дієслово'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "USED_TO",
     "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Günlük Yaşam (Where did ... use to?)",
     "tr": "Justin ailesinin her hafta sonu sabahı keyifle yediği sıcak ekmeği eskiden nereden satın alırdı?",
@@ -52232,5 +66640,2946 @@ const UTU_QUESTION_BANK = [
     "expTR": "Çoğul öznelerle ('Students') şimdiki alışkanlıklarda 'usually' sonrası fiil yalın halde ('walk') kullanılır.",
     "expEN": "With plural subjects ('Students'), use the base verb ('walk') after 'usually' for present habits.",
     "expUA": "З підметом у множині ('Students') для теперішніх звичок після 'usually' дієслово вживається в початковій формі ('walk')."
-  }
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Doğa ve Oyun (Used to + V1)",
+    "tr": "Ryan ve Lucas güneşli plajda küçük kumdan kaleler yaparlardı.",
+    "ua": "Ра́ян і Лу́кас рані́ше будува́ли мале́нькі піща́ні за́мки на со́нячному пля́жі.",
+    "uaPron": "RAyan i LUkas raNİşe buduVAlı maLENki pişÇAni ZAMkı na SOnyaçnomu PLYAji",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Ryan and Lucas use to build small sand castles at the sunny beach.",
+        "pron": "RAYın end LUUkıs yuus tuu bild smool send KEsılz et dı SAni biiç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Ryan and Lucas usually build small sand castles at the sunny beach.",
+        "pron": "RAYın end LUUkıs YUUjuıli bild smool send KEsılz et dı SAni biiç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually build' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to build' gerekir."
+      },
+      {
+        "en": "Ryan and Lucas used to building small sand castles at the sunny beach.",
+        "pron": "RAYın end LUUkıs yuust tuu BİLding smool send KEsılz et dı SAni biiç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('build') kullanılır."
+      },
+      {
+        "en": "Ryan and Lucas used to build small sand castles at the sunny beach.",
+        "pron": "RAYın end LUUkıs yuust tuu bild smool send KEsılz et dı SAni biiç",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ryan and Lucas used to draw small sand castles at the sunny beach.",
+        "pron": "RAYın end LUUkıs yuust tuu droo smool send KEsılz et dı SAni biiç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'draw' çizmek anlamındadır; Türkçe cümledeki 'yaparlardı/inşa ederlerdi' ('build') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık bırakılmış alışkanlıklar için 'used to + yalın fiil (build)' kullanılır.",
+    "expEN": "Use 'used to + base verb (build)' for regular past habits that no longer happen.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (build)'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İçecek ve Mevsimler (didn't use to)",
+    "tr": "Emily soğuk kış günleri boyunca tatlı limonata içmezdi.",
+    "ua": "Е́мілі рані́ше не пила́ соло́дкий лимона́д під час холо́дних зимо́вих днів.",
+    "uaPron": "Emili raNİşe ne pıLA soLODkıy lımoNAD pid ças hoLODnıh zıMOvıh dniv",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Emily didn't use to drink sweet lemonade during cold winter days.",
+        "pron": "Emıli Dİdınt yuus tuu drink sviit lemıNEYd DUUring kould VİNtır deyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Emily didn't used to drink sweet lemonade during cold winter days.",
+        "pron": "Emıli Dİdınt yuust tuu drink sviit lemıNEYd DUUring kould VİNtır deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Emily doesn't usually drink sweet lemonade during cold winter days.",
+        "pron": "Emıli DAZınt YUUjuıli drink sviit lemıNEYd DUUring kould VİNtır deyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually drink' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('içmezdi') için 'didn't use to drink' gerekir."
+      },
+      {
+        "en": "Emily wasn't use to drink sweet lemonade during cold winter days.",
+        "pron": "Emıli VOzınt yuus tuu drink sviit lemıNEYd DUUring kould VİNtır deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Emily didn't use to buy sweet lemonade during cold winter days.",
+        "pron": "Emıli Dİdınt yuus tuu bay sviit lemıNEYd DUUring kould VİNtır deyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'içmezdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'didn't' geldiğinde '-d' takısı düşer.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; drop the '-d' after 'didn't'.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; після 'didn't' літера '-d' зникає."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Ulaşım ve Seyahat (Did ... use to?)",
+    "tr": "David ve Sarah kasabaya sabah teknesine binerler miydi?",
+    "ua": "Чи Де́від і Са́ра рані́ше сіда́ли на ра́нковий чо́вен до місте́чка?",
+    "uaPron": "çı DEvid i SAra raNİşe siDAlı na RANkovıy ÇOven do misTEçka",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did David and Sarah used to take the morning boat to town?",
+        "pron": "did DEYvıd end SErı yuust tuu teyk dı MOORning bout tuu taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do David and Sarah usually take the morning boat to town?",
+        "pron": "duu DEYvıd end SErı YUUjuıli teyk dı MOORning bout tuu taun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu soru günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were David and Sarah use to take the morning boat to town?",
+        "pron": "vör DEYvıd end SErı yuus tuu teyk dı MOORning bout tuu taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did David and Sarah use to miss the morning boat to town?",
+        "pron": "did DEYvıd end SErı yuus tuu mis dı MOORning bout tuu taun",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      },
+      {
+        "en": "Did David and Sarah use to take the morning boat to town?",
+        "pron": "did DEYvıd end SErı yuus tuu teyk dı MOORning bout tuu taun",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Doğa (Didn't ... use to?)",
+    "tr": "Kevin sessiz orman yürüyüşleri boyunca çok sakin hissetmez miydi?",
+    "ua": "Хіба́ Ке́він рані́ше не почува́вся ду́же спокі́йним під час ти́хих лісови́х прогу́лянок?",
+    "uaPron": "hiBA KEvin raNİşe ne poçuVAVsya DUje spoKİYnım pid ças TIhıh lisoVIH proHUlyanok",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Didn't Kevin used to feel very calm during quiet forest walks?",
+        "pron": "Dİdınt KEvın yuust tuu fiil VEri kaam DUUring KVAYıt FOOrıst vooks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Kevin usually feel very calm during quiet forest walks?",
+        "pron": "DAZınt KEvın YUUjuıli fiil VEri kaam DUUring KVAYıt FOOrıst vooks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Didn't Kevin use to feel very calm during quiet forest walks?",
+        "pron": "Dİdınt KEvın yuus tuu fiil VEri kaam DUUring KVAYıt FOOrıst vooks",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Wasn't Kevin use to feel very calm during quiet forest walks?",
+        "pron": "VOzınt KEvın yuus tuu fiil VEri kaam DUUring KVAYıt FOOrıst vooks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Kevin use to feel very scared during quiet forest walks?",
+        "pron": "Dİdınt KEvın yuus tuu fiil VEri skeerd DUUring KVAYıt FOOrıst vooks",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'scared' korkmuş anlamındadır; Türkçe cümledeki 'sakin' ('calm') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla sorulur.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Eğitim ve Kütüphane (Why did ... use to?)",
+    "tr": "Elena ve Rachel neden şehir kütüphanesinde ders çalışırlardı?",
+    "ua": "Чому́ Еле́на та Ре́йчел рані́ше вчи́лися в міські́й бібліоте́ці?",
+    "uaPron": "çoMU eLEna ta REYçel raNİşe VÇIlısya v misKİY biblioTEtsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why did Elena and Rachel used to study at the city library?",
+        "pron": "vay did eLEnı end REYçıl yuust tuu STAdi et dı Sİti LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Why did Elena and Rachel use to study at the city library?",
+        "pron": "vay did eLEnı end REYçıl yuus tuu STAdi et dı Sİti LAYbreri",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why do Elena and Rachel usually study at the city library?",
+        "pron": "vay duu eLEnı end REYçıl YUUjuıli STAdi et dı Sİti LAYbreri",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Bu seçenek 'şimdi neden ders çalışırlar' anlamına gelir; cümle ise geçmişteki alışkanlığı ('ders çalışırlardı') sormaktadır."
+      },
+      {
+        "en": "Why Elena and Rachel did use to study at the city library?",
+        "pron": "vay eLEnı end REYçıl did yuus tuu STAdi et dı Sİti LAYbreri",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Elena and Rachel') önce gelmelidir."
+      },
+      {
+        "en": "Why did Elena and Rachel use to work at the city library?",
+        "pron": "vay did eLEnı end REYçıl yuus tuu vörk et dı Sİti LAYbreri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak/iş yapmak anlamındadır; Türkçe cümledeki 'ders çalışırlardı' ('study') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sebep soruları 'Why + did + özne + use to + yalın fiil' kalıbıyla sorulur.",
+    "expEN": "Form reason questions with 'used to' using 'Why + did + subject + use to + base verb'.",
+    "expUA": "Питання про причину з 'used to' утворюються за формулою 'Why + did + підмет + use to + початкове дієслово'."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Toplu Taşıma ve İş (Used to + V1)",
+    "tr": "Sarah ve David aynı ofiste çalıştıkları için sabah erken trene birlikte binerlerdi.",
+    "ua": "Са́ра та Де́від рані́ше сіда́ли на ра́нній ра́нковий по́їзд ра́зом, тому́ що вони́ працюва́ли в тому́ само́му о́фісі.",
+    "uaPron": "SAra ta DEvid raNİşe siDAlı na RANniy RANkovıy POyizd RAzom, toMU şço voNI pratsyuVAlı v toMU saMOmu Ofisi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Sarah and David use to take the early morning train together because they worked in the same office.",
+        "pron": "SErı end DEYvıd yuus tuu teyk di ÖRli MOORning treyn tıGEdır biKOZ dey vörkt in dı seym Ofis",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Sarah and David usually take the early morning train together because they worked in the same office.",
+        "pron": "SErı end DEYvıd YUUjuıli teyk di ÖRli MOORning treyn tıGEdır biKOZ dey vörkt in dı seym Ofis",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually take' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to take' gerekir."
+      },
+      {
+        "en": "Sarah and David used to take the early morning train together because they worked in the same office.",
+        "pron": "SErı end DEYvıd yuust tuu teyk di ÖRli MOORning treyn tıGEdır biKOZ dey vörkt in dı seym Ofis",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah and David used to taking the early morning train together because they worked in the same office.",
+        "pron": "SErı end DEYvıd yuust tuu TEYking di ÖRli MOORning treyn tıGEdır biKOZ dey vörkt in dı seym Ofis",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('take') kullanılır."
+      },
+      {
+        "en": "Sarah and David used to miss the early morning train together because they worked in the same office.",
+        "pron": "SErı end DEYvıd yuust tuu mis di ÖRli MOORning treyn tıGEdır biKOZ dey vörkt in dı seym Ofis",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerlerdi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık sona ermiş alışkanlıklar için 'used to + yalın fiil (take)' kullanılır; sebep bildirirken 'because' bağlacı cümleyi doğal biçimde bağlar.",
+    "expEN": "Use 'used to + base verb (take)' for regular past habits that no longer happen; 'because' connects the reason naturally.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (take)'; сполучник 'because' вводить причину."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Günlük Hayat ve Sosyalleşme (didn't use to)",
+    "tr": "Elena cana yakın yerel bir kitap kulübüne katılana kadar uzun kış akşamlarından keyif almazdı.",
+    "ua": "Еле́на рані́ше не насоло́джувалася до́вгими зимо́вими вечора́ми, по́ки не приєдна́лася до добрози́чливого місце́вого книжко́вого клу́бу.",
+    "uaPron": "eLEna raNİşe ne nasoLODjuvalasya DOVhımı zıMOvımı veçoRAmı, POkı ne prıyedNAlasya do dobroZIçlıvoho misTSEvoho knıjKOvoho KLUbu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Elena didn't used to enjoy long winter evenings until she joined a friendly local book club.",
+        "pron": "eLEnı Dİdınt yuust tuu inCOY long VİNtır İİVningz anTİL şii coynd ı FRENDli LOUkıl buk klab",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Elena doesn't usually enjoy long winter evenings until she joined a friendly local book club.",
+        "pron": "eLEnı DAZınt YUUjuıli inCOY long VİNtır İİVningz anTİL şii coynd ı FRENDli LOUkıl buk klab",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually enjoy' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('keyif almazdı') için 'didn't use to enjoy' gerekir."
+      },
+      {
+        "en": "Elena wasn't use to enjoy long winter evenings until she joined a friendly local book club.",
+        "pron": "eLEnı VOzınt yuus tuu inCOY long VİNtır İİVningz anTİL şii coynd ı FRENDli LOUkıl buk klab",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Elena didn't use to spend long winter evenings until she joined a friendly local book club.",
+        "pron": "eLEnı Dİdınt yuus tuu spend long VİNtır İİVningz anTİL şii coynd ı FRENDli LOUkıl buk klab",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'spend' vakit geçirmek anlamındadır; Türkçe cümledeki 'keyif almazdı' ('enjoy') anlamını karşılamaz."
+      },
+      {
+        "en": "Elena didn't use to enjoy long winter evenings until she joined a friendly local book club.",
+        "pron": "eLEnı Dİdınt yuus tuu inCOY long VİNtır İİVningz anTİL şii coynd ı FRENDli LOUkıl buk klab",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'until' bağlacı geçmişteki bir dönüm noktasına kadar süren durumu belirtir.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; 'until' shows when that past habit changed.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; сполучник 'until' вказує на момент зміни звички."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Spor ve Hava Durumu (Did ... use to?)",
+    "tr": "Kevin ve Ryan hava çok soğuk olduğunda bile okuldan sonra basketbol antrenmanı yaparlar mıydı?",
+    "ua": "Чи Ке́він і Ра́ян рані́ше тренува́лися гра́ти в баскетбо́л пі́сля шко́ли, на́віть коли́ пого́да була́ ду́же холо́дною?",
+    "uaPron": "çı KEvin i RAyan raNİşe trenuVAlısya HRAtı v basketBOL PİSlya ŞKOlı, NAvit koLI poHOda buLA DUje hoLODnoyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Kevin and Ryan use to practice basketball after school even when the weather was very cold?",
+        "pron": "did KEvın end RAYın yuus tuu PREktıs BESkıtbool AFtır skuul İİvın ven dı VEdır voz VEri kould",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Kevin and Ryan used to practice basketball after school even when the weather was very cold?",
+        "pron": "did KEvın end RAYın yuust tuu PREktıs BESkıtbool AFtır skuul İİvın ven dı VEdır voz VEri kould",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Kevin and Ryan usually practice basketball after school even when the weather was very cold?",
+        "pron": "duu KEvın end RAYın YUUjuıli PREktıs BESkıtbool AFtır skuul İİvın ven dı VEdır voz VEri kould",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do ... usually practice' günümüzdeki rutini sorar; geçmişteki alışkanlık ('yaparlar mıydı') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Kevin and Ryan use to practice basketball after school even when the weather was very cold?",
+        "pron": "vör KEvın end RAYın yuus tuu PREktıs BESkıtbool AFtır skuul İİvın ven dı VEdır voz VEri kould",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Kevin and Ryan use to watch basketball after school even when the weather was very cold?",
+        "pron": "did KEvın end RAYın yuus tuu vaç BESkıtbool AFtır skuul İİvın ven dı VEdır voz VEri kould",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'antrenmanı yaparlar mıydı' ('practice') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur; 'even when' zaman ve koşul vurgusu katar.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'; 'even when' adds emphasis.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'; 'even when' підсилює умову."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Eğitim (Didn't ... use to?)",
+    "tr": "Emily her zaman çok sıkı çalışmasına rağmen önemli sınavlardan önce oldukça gergin hissetmez miydi?",
+    "ua": "Хіба́ Е́мілі рані́ше не почува́лася до́сить нерво́вою пе́ред важли́вими і́спитами, хоча́ вона́ завжди́ вчи́лася ду́же ста́ранно?",
+    "uaPron": "hiBA Emili raNİşe ne poçuVAlasya DOsıt nerVOvoyu PEred vajLIvımı İSpıtamı, hoÇA voNA zavjDI VÇIlasya DUje staRANno",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Emily used to feel quite nervous before important exams although she always studied very hard?",
+        "pron": "Dİdınt Emıli yuust tuu fiil kvayt NÖRvıs biFOOR imPOORtınt igZEMZ oolDOU şii OOLveyz STAdid VEri haard",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Emily usually feel quite nervous before important exams although she always studied very hard?",
+        "pron": "DAZınt Emıli YUUjuıli fiil kvayt NÖRvıs biFOOR imPOORtınt igZEMZ oolDOU şii OOLveyz STAdid VEri haard",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Emily use to feel quite nervous before important exams although she always studied very hard?",
+        "pron": "VOzınt Emıli yuus tuu fiil kvayt NÖRvıs biFOOR imPOORtınt igZEMZ oolDOU şii OOLveyz STAdid VEri haard",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Emily use to feel quite nervous before important exams although she always studied very hard?",
+        "pron": "Dİdınt Emıli yuus tuu fiil kvayt NÖRvıs biFOOR imPOORtınt igZEMZ oolDOU şii OOLveyz STAdid VEri haard",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Emily use to feel quite confident before important exams although she always studied very hard?",
+        "pron": "Dİdınt Emıli yuus tuu fiil kvayt KANfıdınt biFOOR imPOORtınt igZEMZ oolDOU şii OOLveyz STAdid VEri haard",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'confident' kendinden emin anlamındadır; Türkçe cümledeki 'gergin' ('nervous') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla kurulur; 'although' zıtlık bildirir.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'; 'although' expresses contrast.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'; 'although' виражає протиставлення."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Arkadaşlık ve Şehir Hayatı (Where did ... use to?)",
+    "tr": "Rachel ve Daniel şehir merkezinin yakınında yaşarken sınıf arkadaşlarıyla nerede buluşurlardı?",
+    "ua": "Де Ре́йчел і Даніе́ль рані́ше зустріча́лися зі свої́ми однокла́сниками, коли́ вони́ жи́ли побли́зу це́нтру мі́ста?",
+    "uaPron": "de REYçel i daniYEL raNİşe zustriÇAlısya zi svoYİmı odnoKLASnıkamı, koLI voNI Jılı pobLIzu TSENtru MİSta",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where did Rachel and Daniel used to meet their classmates when they lived near the city center?",
+        "pron": "veır did REYçıl end DENyıl yuust tuu miit deır KLESmeyts ven dey livd niır dı Sİti SENtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where did Rachel and Daniel use to meet their classmates when they lived near the city center?",
+        "pron": "veır did REYçıl end DENyıl yuus tuu miit deır KLESmeyts ven dey livd niır dı Sİti SENtır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where do Rachel and Daniel usually meet their classmates when they lived near the city center?",
+        "pron": "veır duu REYçıl end DENyıl YUUjuıli miit deır KLESmeyts ven dey livd niır dı Sİti SENtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do ... usually meet' günümüzdeki rutini sorar; geçmişteki alışkanlık ('buluşurlardı') için 'did ... use to meet' gerekir."
+      },
+      {
+        "en": "Where Rachel and Daniel did use to meet their classmates when they lived near the city center?",
+        "pron": "veır REYçıl end DENyıl did yuus tuu miit deır KLESmeyts ven dey livd niır dı Sİti SENtır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Rachel and Daniel') önce gelmelidir."
+      },
+      {
+        "en": "Where did Rachel and Daniel use to help their classmates when they lived near the city center?",
+        "pron": "veır did REYçıl end DENyıl yuus tuu help deır KLESmeyts ven dey livd niır dı Sİti SENtır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'help' yardım etmek anlamındadır; Türkçe cümledeki 'buluşurlardı' ('meet') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yer soruları 'Where + did + özne + use to + yalın fiil' kalıbıyla sorulur; 'when' geçmişteki zaman dilimini tanımlar.",
+    "expEN": "Form place questions with 'used to' using 'Where + did + subject + use to + base verb'; 'when' defines the past timeframe.",
+    "expUA": "Питання про місце з 'used to' утворюються за формулою 'Where + did + підмет + use to + початкове дієслово'; 'when' уточнює період у минулому."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Arkadaşlık ve Günlük Hayat (Used to + V1)",
+    "tr": "Lucas ve Hannah aynı mahallede yaşadıkları için akşam derslerinden sonra birlikte eve yürürlerdi.",
+    "ua": "Лу́кас і Ха́нна рані́ше ходи́ли додо́му пі́шки ра́зом пі́сля вечі́рніх заня́ть, тому́ що вони́ жи́ли в тому́ само́му райо́ні.",
+    "uaPron": "LUkas i HANna raNİşe hoDIlı doDOmu PİŞkı RAzom PİSlya veÇİRnih zaNYAT, toMU şço voNI Jılı v toMU saMOmu raYOni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Lucas and Hannah use to walk home together after evening classes because they lived in the same neighborhood.",
+        "pron": "LUUkıs end HEnı yuus tuu vook houm tıGEdır AFtır İİVning KLESız biKOZ dey livd in dı seym NEYbırhud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Lucas and Hannah usually walk home together after evening classes because they lived in the same neighborhood.",
+        "pron": "LUUkıs end HEnı YUUjuıli vook houm tıGEdır AFtır İİVning KLESız biKOZ dey livd in dı seym NEYbırhud",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually walk' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to walk' gerekir."
+      },
+      {
+        "en": "Lucas and Hannah used to walking home together after evening classes because they lived in the same neighborhood.",
+        "pron": "LUUkıs end HEnı yuust tuu VOking houm tıGEdır AFtır İİVning KLESız biKOZ dey livd in dı seym NEYbırhud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('walk') kullanılır."
+      },
+      {
+        "en": "Lucas and Hannah used to drive home together after evening classes because they lived in the same neighborhood.",
+        "pron": "LUUkıs end HEnı yuust tuu drayv houm tıGEdır AFtır İİVning KLESız biKOZ dey livd in dı seym NEYbırhud",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürmek anlamındadır; Türkçe cümledeki 'yürürlerdi' ('walk') anlamını karşılamaz."
+      },
+      {
+        "en": "Lucas and Hannah used to walk home together after evening classes because they lived in the same neighborhood.",
+        "pron": "LUUkıs end HEnı yuust tuu vook houm tıGEdır AFtır İİVning KLESız biKOZ dey livd in dı seym NEYbırhud",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık sona ermiş alışkanlıklar için 'used to + yalın fiil (walk)' kullanılır; sebep bildirirken 'because' bağlacı cümleyi doğal biçimde bağlar.",
+    "expEN": "Use 'used to + base verb (walk)' for regular past habits that no longer happen; 'because' connects the reason naturally.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (walk)'; сполучник 'because' вводить причину."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Ulaşım ve Hava Durumu (didn't use to)",
+    "tr": "Daniel işe bisikletine binmeye başlamadan önce çevrimiçi hava durumu raporlarına güvenmezdi.",
+    "ua": "Даніе́ль рані́ше не довіря́в онла́йн-прогно́зам пого́ди, пе́рш ніж поча́в ї́здити на своє́му велосипе́ді на робо́ту.",
+    "uaPron": "daniYEL raNİşe ne doviRYAV onLAYN-prohNOzam poHOdı, perş nij poÇAV YİZdıtı na svoYEmu velosıPEdi na roBOtu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Daniel didn't used to trust online weather reports before he started riding his bicycle to work.",
+        "pron": "DENyıl Dİdınt yuust tuu trast ONlayn VEdır riPOORTS biFOOR hii STAARtıd RAYding hiz BAYsıkıl tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Daniel didn't use to trust online weather reports before he started riding his bicycle to work.",
+        "pron": "DENyıl Dİdınt yuus tuu trast ONlayn VEdır riPOORTS biFOOR hii STAARtıd RAYding hiz BAYsıkıl tuu vörk",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Daniel doesn't usually trust online weather reports before he started riding his bicycle to work.",
+        "pron": "DENyıl DAZınt YUUjuıli trast ONlayn VEdır riPOORTS biFOOR hii STAARtıd RAYding hiz BAYsıkıl tuu vörk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually trust' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('güvenmezdi') için 'didn't use to trust' gerekir."
+      },
+      {
+        "en": "Daniel wasn't use to trust online weather reports before he started riding his bicycle to work.",
+        "pron": "DENyıl VOzınt yuus tuu trast ONlayn VEdır riPOORTS biFOOR hii STAARtıd RAYding hiz BAYsıkıl tuu vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Daniel didn't use to check online weather reports before he started riding his bicycle to work.",
+        "pron": "DENyıl Dİdınt yuus tuu çek ONlayn VEdır riPOORTS biFOOR hii STAARtıd RAYding hiz BAYsıkıl tuu vörk",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'check' kontrol etmek anlamındadır; Türkçe cümledeki 'güvenmezdi' ('trust') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'before' zaman bağlacı iki geçmiş durumu sıraya koyar.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; the time conjunction 'before' sequences the past events.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; сполучник часу 'before' впорядковує події в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Eğitim ve Arkadaşlık (Did ... use to?)",
+    "tr": "Sophia ve Chloe içlerinden biri önemli bir dersi her kaçırdığında ders notlarını paylaşırlar mıydı?",
+    "ua": "Чи Софі́я та Хло́я рані́ше діли́лися свої́ми конспе́ктами заня́ть щора́зу, коли́ одна́ з них пропуска́ла важли́ву ле́кцію?",
+    "uaPron": "çı soFİya ta HLOya raNİşe diLIlısya svoYİmı konSPEktamı zaNYAT şçoRAzu, koLI odNA z nıh propusKAla vajLIvu LEktsiyu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Did Sophia and Chloe used to share their class notes whenever one of them missed an important lecture?",
+        "pron": "did souFİİa end KLOUi yuust tuu şeer deır kles nouts venEvır van ov dem mist en imPOORtınt LEKçır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Sophia and Chloe usually share their class notes whenever one of them missed an important lecture?",
+        "pron": "duu souFİİa end KLOUi YUUjuıli şeer deır kles nouts venEvır van ov dem mist en imPOORtınt LEKçır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do ... usually share' günümüzdeki rutini sorar; geçmişteki alışkanlık ('paylaşırlar mıydı') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Sophia and Chloe use to share their class notes whenever one of them missed an important lecture?",
+        "pron": "vör souFİİa end KLOUi yuus tuu şeer deır kles nouts venEvır van ov dem mist en imPOORtınt LEKçır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Sophia and Chloe use to share their class notes whenever one of them missed an important lecture?",
+        "pron": "did souFİİa end KLOUi yuus tuu şeer deır kles nouts venEvır van ov dem mist en imPOORtınt LEKçır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Sophia and Chloe use to copy their class notes whenever one of them missed an important lecture?",
+        "pron": "did souFİİa end KLOUi yuus tuu KApi deır kles nouts venEvır van ov dem mist en imPOORtınt LEKçır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'copy' kopyalamak anlamındadır; Türkçe cümledeki 'paylaşırlar mıydı' ('share') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur; 'whenever' geçmişte tekrarlanan durumu vurgular.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'; 'whenever' emphasizes repeated occasions.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'; 'whenever' підкреслює повторюваність."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Spor (Didn't ... use to?)",
+    "tr": "Liam yerel futbol takımı önemli bir hafta sonu maçını her kaybettiğinde oldukça hayal kırıklığına uğramış hissetmez miydi?",
+    "ua": "Хіба́ Лі́ам рані́ше не почува́вся до́сить розчаро́ваним щора́зу, коли́ його́ місце́ва футбо́льна кома́нда програва́ла важли́вий матч вихідно́го дня?",
+    "uaPron": "hiBA Lİam raNİşe ne poçuVAVsya DOsıt rozçaROvanım şçoRAzu, koLI yoHO misTSEva futBOLna koMANda prohraVAla vajLIvıy matç vıhidNOho dnya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't Liam use to feel quite disappointed whenever his local soccer team lost an important weekend match?",
+        "pron": "Dİdınt Lİİım yuus tuu fiil kvayt disıPOYNtıd venEvır hiz LOUkıl SAkır tiim loost en imPOORtınt Vİİkend meç",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Liam used to feel quite disappointed whenever his local soccer team lost an important weekend match?",
+        "pron": "Dİdınt Lİİım yuust tuu fiil kvayt disıPOYNtıd venEvır hiz LOUkıl SAkır tiim loost en imPOORtınt Vİİkend meç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Liam usually feel quite disappointed whenever his local soccer team lost an important weekend match?",
+        "pron": "DAZınt Lİİım YUUjuıli fiil kvayt disıPOYNtıd venEvır hiz LOUkıl SAkır tiim loost en imPOORtınt Vİİkend meç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Liam use to feel quite disappointed whenever his local soccer team lost an important weekend match?",
+        "pron": "VOzınt Lİİım yuus tuu fiil kvayt disıPOYNtıd venEvır hiz LOUkıl SAkır tiim loost en imPOORtınt Vİİkend meç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Liam use to feel quite excited whenever his local soccer team lost an important weekend match?",
+        "pron": "Dİdınt Lİİım yuus tuu fiil kvayt ikSAYtıd venEvır hiz LOUkıl SAkır tiim loost en imPOORtınt Vİİkend meç",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'excited' heyecanlı anlamındadır; Türkçe cümledeki 'hayal kırıklığına uğramış' ('disappointed') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla kurulur; 'whenever' geçmişteki tekrarlanan tepkiyi açıklar.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'; 'whenever' introduces the repeated past trigger.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'; 'whenever' вказує на повторювану подію."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Aile ve Eğitim (How often did ... use to?)",
+    "tr": "Grace ve Noah üniversitede okurken büyükanne ve büyükbabalarını ne sıklıkla ziyaret ederlerdi?",
+    "ua": "Як ча́сто Грейс і Ной рані́ше відві́дували свої́х дідуся́ й бабу́сю, по́ки вони́ навча́лися в університе́ті?",
+    "uaPron": "yak ÇASto hreys i noy raNİşe vidVİduvalı svoYİH diduSYA y baBUsyu, POkı voNI navÇAlysya v universıTEti",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How often did Grace and Noah used to visit their grandparents while they were studying at university?",
+        "pron": "hau Ofın did greys end NOUı yuust tuu Vİzit deır GRENDperınts vayl dey vör STAdiing et yuunıVÖRsıti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "How often do Grace and Noah usually visit their grandparents while they were studying at university?",
+        "pron": "hau Ofın duu greys end NOUı YUUjuıli Vİzit deır GRENDperınts vayl dey vör STAdiing et yuunıVÖRsıti",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do ... usually visit' günümüzdeki rutini sorar; geçmişteki alışkanlık ('ziyaret ederlerdi') için 'did ... use to visit' gerekir."
+      },
+      {
+        "en": "How often did Grace and Noah use to visit their grandparents while they were studying at university?",
+        "pron": "hau Ofın did greys end NOUı yuus tuu Vİzit deır GRENDperınts vayl dey vör STAdiing et yuunıVÖRsıti",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How often Grace and Noah did use to visit their grandparents while they were studying at university?",
+        "pron": "hau Ofın greys end NOUı did yuus tuu Vİzit deır GRENDperınts vayl dey vör STAdiing et yuunıVÖRsıti",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Grace and Noah') önce gelmelidir."
+      },
+      {
+        "en": "How often did Grace and Noah use to call their grandparents while they were studying at university?",
+        "pron": "hau Ofın did greys end NOUı yuus tuu kool deır GRENDperınts vayl dey vör STAdiing et yuunıVÖRsıti",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'call' telefonla aramak anlamındadır; Türkçe cümledeki 'ziyaret ederlerdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sıklık soruları 'How often + did + özne + use to + yalın fiil' kalıbıyla sorulur; 'while' geçmişteki süreci belirtir.",
+    "expEN": "Form frequency questions with 'used to' using 'How often + did + subject + use to + base verb'; 'while' sets the ongoing past period.",
+    "expUA": "Питання про частоту з 'used to' утворюються за формулою 'How often + did + підмет + use to + початкове дієслово'; 'while' позначає тривалий період у минулому."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Arkadaşlık ve Spor (Used to + V1)",
+    "tr": "Emily ve Olivia ikisi de sessiz akşamları sevdiği için yüzme antrenmanından sonra sıcak çay paylaşırlardı.",
+    "ua": "Е́мілі та Олі́вія рані́ше діли́ли те́плий чай пі́сля тренува́ння з пла́вання, тому́ що вони́ оби́дві люби́ли ти́хі вечори́.",
+    "uaPron": "Emili ta oLİviya raNİşe diLIlı TEplıy çay PİSlya trenuVANnya z PLAvannya, toMU şço voNI oBIdvi lyuBIlı TIhi veçoRI",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Emily and Olivia use to share warm tea after swimming practice because they both loved quiet evenings.",
+        "pron": "Emıli end ıLİviı yuus tuu şeer voorm tii AFtır SVİming PREktıs biKOZ dey bouθ lavd KVAYıt İİVningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Emily and Olivia usually share warm tea after swimming practice because they both loved quiet evenings.",
+        "pron": "Emıli end ıLİviı YUUjuıli şeer voorm tii AFtır SVİming PREktıs biKOZ dey bouθ lavd KVAYıt İİVningz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually share' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to share' gerekir."
+      },
+      {
+        "en": "Emily and Olivia used to sharing warm tea after swimming practice because they both loved quiet evenings.",
+        "pron": "Emıli end ıLİviı yuust tuu ŞEEring voorm tii AFtır SVİming PREktıs biKOZ dey bouθ lavd KVAYıt İİVningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('share') kullanılır."
+      },
+      {
+        "en": "Emily and Olivia used to share warm tea after swimming practice because they both loved quiet evenings.",
+        "pron": "Emıli end ıLİviı yuust tuu şeer voorm tii AFtır SVİming PREktıs biKOZ dey bouθ lavd KVAYıt İİVningz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Emily and Olivia used to prepare warm tea after swimming practice because they both loved quiet evenings.",
+        "pron": "Emıli end ıLİviı yuust tuu priPEER voorm tii AFtır SVİming PREktıs biKOZ dey bouθ lavd KVAYıt İİVningz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'prepare' hazırlamak anlamındadır; Türkçe cümledeki 'paylaşırlardı' ('share') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık sona ermiş alışkanlıklar için 'used to + yalın fiil (share)' kullanılır; sebep bildirirken 'because' bağlacı cümleyi doğal biçimde bağlar.",
+    "expEN": "Use 'used to + base verb (share)' for regular past habits that no longer happen; 'because' connects the reason naturally.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (share)'; сполучник 'because' вводить причину."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Toplu Taşıma ve Günlük Hayat (didn't use to)",
+    "tr": "David eski arabasını satana kadar işe gitmek için kalabalık metroya binmezdi.",
+    "ua": "Де́від рані́ше не сіда́в на перепо́внене метро́ на робо́ту, по́ки не прода́в свою́ стару́ маши́ну.",
+    "uaPron": "DEvid raNİşe ne siDAV na perePOVne-ne metRO na roBOtu, POkı ne proDAV svoYU staRU maŞInu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "David didn't use to take the crowded subway to work until he sold his old car.",
+        "pron": "DEYvıd Dİdınt yuus tuu teyk dı KRAUdıd SABvey tuu vörk anTİL hii sould hiz ould kaar",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "David didn't used to take the crowded subway to work until he sold his old car.",
+        "pron": "DEYvıd Dİdınt yuust tuu teyk dı KRAUdıd SABvey tuu vörk anTİL hii sould hiz ould kaar",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "David doesn't usually take the crowded subway to work until he sold his old car.",
+        "pron": "DEYvıd DAZınt YUUjuıli teyk dı KRAUdıd SABvey tuu vörk anTİL hii sould hiz ould kaar",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually take' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('binmezdi') için 'didn't use to take' gerekir."
+      },
+      {
+        "en": "David wasn't use to take the crowded subway to work until he sold his old car.",
+        "pron": "DEYvıd VOzınt yuus tuu teyk dı KRAUdıd SABvey tuu vörk anTİL hii sould hiz ould kaar",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "David didn't use to miss the crowded subway to work until he sold his old car.",
+        "pron": "DEYvıd Dİdınt yuus tuu mis dı KRAUdıd SABvey tuu vörk anTİL hii sould hiz ould kaar",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binmezdi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'until' bağlacı geçmişteki bir dönüm noktasına kadar süren durumu belirtir.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; 'until' shows when that past habit changed.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; сполучник 'until' вказує на момент зміни звички."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Müzik ve Arkadaşlık (Did ... use to?)",
+    "tr": "Kevin ve Daniel yağmurlu hafta sonlarında boş vakitleri her olduğunda birlikte gitar çalışırlar mıydı?",
+    "ua": "Чи Ке́він і Даніе́ль рані́ше тренува́лися гра́ти на гіта́рі ра́зом щора́зу, коли́ ма́ли ві́льний час у дощові́ вихідні́?",
+    "uaPron": "çı KEvin i daniYEL raNİşe trenuVAlısya HRAtı na hiTAri RAzom şçoRAzu, koLI MAlı VİLniy ças u doşçoVİ vıhidNİ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Kevin and Daniel used to practice guitar together whenever they had free time on rainy weekends?",
+        "pron": "did KEvın end DENyıl yuust tuu PREktıs giTAAR tıGEdır venEvır dey hed frii taym on REYni Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Kevin and Daniel usually practice guitar together whenever they had free time on rainy weekends?",
+        "pron": "duu KEvın end DENyıl YUUjuıli PREktıs giTAAR tıGEdır venEvır dey hed frii taym on REYni Vİİkendz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do ... usually practice' günümüzdeki rutini sorar; geçmişteki alışkanlık ('çalışırlar mıydı') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Kevin and Daniel use to practice guitar together whenever they had free time on rainy weekends?",
+        "pron": "vör KEvın end DENyıl yuus tuu PREktıs giTAAR tıGEdır venEvır dey hed frii taym on REYni Vİİkendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Kevin and Daniel use to repair guitar together whenever they had free time on rainy weekends?",
+        "pron": "did KEvın end DENyıl yuus tuu riPEER giTAAR tıGEdır venEvır dey hed frii taym on REYni Vİİkendz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'repair' tamir etmek anlamındadır; Türkçe cümledeki 'çalışırlar mıydı/pratik yaparlar mıydı' ('practice') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Kevin and Daniel use to practice guitar together whenever they had free time on rainy weekends?",
+        "pron": "did KEvın end DENyıl yuus tuu PREktıs giTAAR tıGEdır venEvır dey hed frii taym on REYni Vİİkendz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur; 'whenever' geçmişte tekrarlanan durumu vurgular.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'; 'whenever' emphasizes repeated occasions.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'; 'whenever' підкреслює повторюваність."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Şehir Hayatı (Didn't ... use to?)",
+    "tr": "Rachel büyük yeni bir şehre ilk taşındığında oldukça yalnız hissetmez miydi?",
+    "ua": "Хіба́ Ре́йчел рані́ше не почува́лася до́сить само́тньою, коли́ вперше переї́хала до вели́кого ново́го мі́ста?",
+    "uaPron": "hiBA REYçel raNİşe ne poçuVAlasya DOsıt saMOTnyoyu, koLI VPERşe pereYİhala do veLIkoho noVOho MİSta",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Rachel used to feel quite lonely when she first moved to a large new city?",
+        "pron": "Dİdınt REYçıl yuust tuu fiil kvayt LOUNli ven şii först muuvd tuu ı laarc nyuu Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Rachel use to feel quite lonely when she first moved to a large new city?",
+        "pron": "Dİdınt REYçıl yuus tuu fiil kvayt LOUNli ven şii först muuvd tuu ı laarc nyuu Sİti",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Rachel usually feel quite lonely when she first moved to a large new city?",
+        "pron": "DAZınt REYçıl YUUjuıli fiil kvayt LOUNli ven şii först muuvd tuu ı laarc nyuu Sİti",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Rachel use to feel quite lonely when she first moved to a large new city?",
+        "pron": "VOzınt REYçıl yuus tuu fiil kvayt LOUNli ven şii först muuvd tuu ı laarc nyuu Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Rachel use to feel quite relaxed when she first moved to a large new city?",
+        "pron": "Dİdınt REYçıl yuus tuu fiil kvayt riLEKST ven şii först muuvd tuu ı laarc nyuu Sİti",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'relaxed' rahatlamış anlamındadır; Türkçe cümledeki 'yalnız' ('lonely') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla kurulur; 'when' zaman bağlacı geçmişteki bağlamı belirler.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'; 'when' sets the past context.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'; 'when' визначає час у минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Günlük Hayat ve Alışveriş (Why did ... use to?)",
+    "tr": "Sarah ve Liam diğer alışveriş yapanlar oraya gelmeden önce yerel pazarı neden erken ziyaret ederlerdi?",
+    "ua": "Чому́ Са́ра та Лі́ам рані́ше відві́дували місце́вий ри́нок ра́но, пе́рш ніж туди́ прихо́дили і́нші покупці́?",
+    "uaPron": "çoMU SAra ta Lİam raNİşe vidVİduvalı misTSEvıy RInok RAno, perş nij tuDI prıHOdılı İNşi pokupTSİ",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why did Sarah and Liam used to visit the local market early before other shoppers arrived there?",
+        "pron": "vay did SErı end Lİİım yuust tuu Vİzıt dı LOUkıl MAARkıt ÖRli biFOOR Adır ŞApırz ıRAYVD deır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Why do Sarah and Liam usually visit the local market early before other shoppers arrived there?",
+        "pron": "vay duu SErı end Lİİım YUUjuıli Vİzıt dı LOUkıl MAARkıt ÖRli biFOOR Adır ŞApırz ıRAYVD deır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do ... usually visit' günümüzdeki rutini sorar; geçmişteki alışkanlık ('ziyaret ederlerdi') için 'did ... use to visit' gerekir."
+      },
+      {
+        "en": "Why did Sarah and Liam use to visit the local market early before other shoppers arrived there?",
+        "pron": "vay did SErı end Lİİım yuus tuu Vİzıt dı LOUkıl MAARkıt ÖRli biFOOR Adır ŞApırz ıRAYVD deır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why Sarah and Liam did use to visit the local market early before other shoppers arrived there?",
+        "pron": "vay SErı end Lİİım did yuus tuu Vİzıt dı LOUkıl MAARkıt ÖRli biFOOR Adır ŞApırz ıRAYVD deır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Sarah and Liam') önce gelmelidir."
+      },
+      {
+        "en": "Why did Sarah and Liam use to clean the local market early before other shoppers arrived there?",
+        "pron": "vay did SErı end Lİİım yuus tuu kliin dı LOUkıl MAARkıt ÖRli biFOOR Adır ŞApırz ıRAYVD deır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'clean' temizlemek anlamındadır; Türkçe cümledeki 'ziyaret ederlerdi' ('visit') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile sebep soruları 'Why + did + özne + use to + yalın fiil' kalıbıyla sorulur; 'before' zaman bağlacı iki geçmiş eylemi sıraya koyar.",
+    "expEN": "Form reason questions with 'used to' using 'Why + did + subject + use to + base verb'; 'before' sequences the two past actions.",
+    "expUA": "Питання про причину з 'used to' утворюються за формулою 'Why + did + підмет + use to + початкове дієслово'; 'before' впорядковує дії в минулому."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Günlük Hayat ve Yemek (Used to + V1)",
+    "tr": "Rachel ve Lucas akşam derslerini her erken bitirdiklerinde birlikte sağlıklı akşam yemekleri pişirirlerdi.",
+    "ua": "Ре́йчел і Лу́кас рані́ше готува́ли здоро́ві вече́рі ра́зом щора́зу, коли́ ра́но закі́нчували свої́ вечі́рні заня́ття.",
+    "uaPron": "REYçel i LUkas raNİşe hotuVAlı zdoROvi veÇEri RAzom şçoRAzu, koLI RAno zaKİNçuvalı svoYİ veÇİRni zaNYATtya",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Rachel and Lucas use to cook healthy dinners together whenever they finished their evening classes early.",
+        "pron": "REYçıl end LUUkıs yuus tuu kuk HELθi Dİnırz tıGEdır venEvır dey FİNışt deır İİVning KLESız ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Rachel and Lucas used to cook healthy dinners together whenever they finished their evening classes early.",
+        "pron": "REYçıl end LUUkıs yuust tuu kuk HELθi Dİnırz tıGEdır venEvır dey FİNışt deır İİVning KLESız ÖRli",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Rachel and Lucas usually cook healthy dinners together whenever they finished their evening classes early.",
+        "pron": "REYçıl end LUUkıs YUUjuıli kuk HELθi Dİnırz tıGEdır venEvır dey FİNışt deır İİVning KLESız ÖRli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually cook' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to cook' gerekir."
+      },
+      {
+        "en": "Rachel and Lucas used to cooking healthy dinners together whenever they finished their evening classes early.",
+        "pron": "REYçıl end LUUkıs yuust tuu KUking HELθi Dİnırz tıGEdır venEvır dey FİNışt deır İİVning KLESız ÖRli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('cook') kullanılır."
+      },
+      {
+        "en": "Rachel and Lucas used to order healthy dinners together whenever they finished their evening classes early.",
+        "pron": "REYçıl end LUUkıs yuust tuu OORdır HELθi Dİnırz tıGEdır venEvır dey FİNışt deır İİVning KLESız ÖRli",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'order' sipariş etmek anlamındadır; Türkçe cümledeki 'pişirirlerdi' ('cook') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık sona ermiş alışkanlıklar için 'used to + yalın fiil (cook)' kullanılır; 'whenever' geçmişte tekrarlanan durumu belirtir.",
+    "expEN": "Use 'used to + base verb (cook)' for regular past habits that no longer happen; 'whenever' introduces repeated past occasions.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (cook)'; 'whenever' позначає повторювані події в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Hava Durumu ve Taşınma (didn't use to)",
+    "tr": "Kevin yağmurlu bir kıyı şehrine taşınana kadar ağır bir şemsiye taşımazdı.",
+    "ua": "Ке́він рані́ше не носи́в важку́ парасо́льку, по́ки не переї́хав до дощово́го прибере́жного мі́ста.",
+    "uaPron": "KEvin raNİşe ne noSIV vajKU paraSOLku, POkı ne pereYİhav do doşçoVOho prıbeREjnoho MİSta",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Kevin didn't used to carry a heavy umbrella until he moved to a rainy coastal city.",
+        "pron": "KEvın Dİdınt yuust tuu KEri ı HEvi amBRElı anTİL hii muuvd tuu ı REYni KOUstıl Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Kevin doesn't usually carry a heavy umbrella until he moved to a rainy coastal city.",
+        "pron": "KEvın DAZınt YUUjuıli KEri ı HEvi amBRElı anTİL hii muuvd tuu ı REYni KOUstıl Sİti",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually carry' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('taşımazdı') için 'didn't use to carry' gerekir."
+      },
+      {
+        "en": "Kevin wasn't use to carry a heavy umbrella until he moved to a rainy coastal city.",
+        "pron": "KEvın VOzınt yuus tuu KEri ı HEvi amBRElı anTİL hii muuvd tuu ı REYni KOUstıl Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Kevin didn't use to carry a heavy umbrella until he moved to a rainy coastal city.",
+        "pron": "KEvın Dİdınt yuus tuu KEri ı HEvi amBRElı anTİL hii muuvd tuu ı REYni KOUstıl Sİti",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Kevin didn't use to buy a heavy umbrella until he moved to a rainy coastal city.",
+        "pron": "KEvın Dİdınt yuus tuu bay ı HEvi amBRElı anTİL hii muuvd tuu ı REYni KOUstıl Sİti",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'taşımazdı' ('carry') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'until' bağlacı geçmişteki bir dönüm noktasına kadar süren durumu belirtir.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; 'until' shows when that past habit changed.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; сполучник 'until' вказує на момент зміни звички."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Eğitim ve Dil Öğrenimi (Did ... use to?)",
+    "tr": "Elena ve Daniel üniversitede okurken birlikte İspanyolca konuşma pratiği yaparlar mıydı?",
+    "ua": "Чи Еле́на та Даніе́ль рані́ше практикува́ли розмо́вну іспа́нську ра́зом, по́ки навча́лися в університе́ті?",
+    "uaPron": "çı eLEna ta daniYEL raNİşe praktıkuVAlı rozMOVnu isPANsku RAzom, POkı navÇAlysya v universıTEti",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Elena and Daniel used to practice speaking Spanish together while they were studying at university?",
+        "pron": "did eLEnı end DENyıl yuust tuu PREktıs SPİİking SPEniş tıGEdır vayl dey vör STAdiing et yuunıVÖRsıti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Elena and Daniel usually practice speaking Spanish together while they were studying at university?",
+        "pron": "duu eLEnı end DENyıl YUUjuıli PREktıs SPİİking SPEniş tıGEdır vayl dey vör STAdiing et yuunıVÖRsıti",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do ... usually practice' günümüzdeki rutini sorar; geçmişteki alışkanlık ('yaparlar mıydı') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Did Elena and Daniel use to practice speaking Spanish together while they were studying at university?",
+        "pron": "did eLEnı end DENyıl yuus tuu PREktıs SPİİking SPEniş tıGEdır vayl dey vör STAdiing et yuunıVÖRsıti",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Were Elena and Daniel use to practice speaking Spanish together while they were studying at university?",
+        "pron": "vör eLEnı end DENyıl yuus tuu PREktıs SPİİking SPEniş tıGEdır vayl dey vör STAdiing et yuunıVÖRsıti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Elena and Daniel use to avoid speaking Spanish together while they were studying at university?",
+        "pron": "did eLEnı end DENyıl yuus tuu ıVOYD SPİİking SPEniş tıGEdır vayl dey vör STAdiing et yuunıVÖRsıti",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'avoid' kaçınmak anlamındadır; Türkçe cümledeki 'pratiği yaparlar mıydı' ('practice') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur; 'while' geçmişteki devam eden süreci belirtir.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'; 'while' sets the ongoing past timeframe.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'; 'while' вказує на тривалий період у минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve İş/Okul Hayatı (Didn't ... use to?)",
+    "tr": "Olivia çok dikkatli hazırlanmasına rağmen büyük sunumlardan önce oldukça endişeli hissetmez miydi?",
+    "ua": "Хіба́ Олі́вія рані́ше не почува́лася до́сить триво́жною пе́ред вели́кими презента́ціями, хоча́ готува́лася ду́же рете́льно?",
+    "uaPron": "hiBA oLİviya raNİşe ne poçuVAlasya DOsıt trıVOjnoyu PEred veLIkımı prezenTAtsiyamı, hoÇA hotuVAlasya DUje reTELno",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't Olivia used to feel quite anxious before big presentations even though she prepared very carefully?",
+        "pron": "Dİdınt ıLİviı yuust tuu fiil kvayt ENKşıs biFOOR big prezınTEYşınz İİvın dou şii priPEERD VEri KEERfıli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Olivia usually feel quite anxious before big presentations even though she prepared very carefully?",
+        "pron": "DAZınt ıLİviı YUUjuıli fiil kvayt ENKşıs biFOOR big prezınTEYşınz İİvın dou şii priPEERD VEri KEERfıli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Olivia use to feel quite anxious before big presentations even though she prepared very carefully?",
+        "pron": "VOzınt ıLİviı yuus tuu fiil kvayt ENKşıs biFOOR big prezınTEYşınz İİvın dou şii priPEERD VEri KEERfıli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Olivia use to feel quite calm before big presentations even though she prepared very carefully?",
+        "pron": "Dİdınt ıLİviı yuus tuu fiil kvayt kaam biFOOR big prezınTEYşınz İİvın dou şii priPEERD VEri KEERfıli",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'calm' sakin anlamındadır; Türkçe cümledeki 'endişeli' ('anxious') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't Olivia use to feel quite anxious before big presentations even though she prepared very carefully?",
+        "pron": "Dİdınt ıLİviı yuus tuu fiil kvayt ENKşıs biFOOR big prezınTEYşınz İİvın dou şii priPEERD VEri KEERfıli",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla kurulur; 'even though' zıtlık bildirir.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'; 'even though' expresses contrast.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'; 'even though' виражає протиставлення."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Okuma ve Kütüphane (What kind of ... did ... use to?)",
+    "tr": "Ryan ve Chloe kasaba kütüphanesini ziyaret ettiklerinde ne tür kitaplar ödünç alırlardı?",
+    "ua": "Які́ книжки́ Ра́ян і Хло́я рані́ше позича́ли, коли́ відві́дували містечко́ву бібліоте́ку?",
+    "uaPron": "yaKİ knıjKI RAyan i HLOya raNİşe pozıÇAlı, koLI vidVİduvalı misteçKOvu biblioTEku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "What kind of books did Ryan and Chloe use to borrow when they visited the town library?",
+        "pron": "vat kaynd ov buks did RAYın end KLOUi yuus tuu BArou ven dey Vİzıtıd dı taun LAYbreri",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What kind of books did Ryan and Chloe used to borrow when they visited the town library?",
+        "pron": "vat kaynd ov buks did RAYın end KLOUi yuust tuu BArou ven dey Vİzıtıd dı taun LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What kind of books do Ryan and Chloe usually borrow when they visited the town library?",
+        "pron": "vat kaynd ov buks duu RAYın end KLOUi YUUjuıli BArou ven dey Vİzıtıd dı taun LAYbreri",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do ... usually borrow' günümüzdeki rutini sorar; geçmişteki alışkanlık ('ödünç alırlardı') için 'did ... use to borrow' gerekir."
+      },
+      {
+        "en": "What kind of books Ryan and Chloe did use to borrow when they visited the town library?",
+        "pron": "vat kaynd ov buks RAYın end KLOUi did yuus tuu BArou ven dey Vİzıtıd dı taun LAYbreri",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Ryan and Chloe') önce gelmelidir."
+      },
+      {
+        "en": "What kind of books did Ryan and Chloe use to return when they visited the town library?",
+        "pron": "vat kaynd ov buks did RAYın end KLOUi yuus tuu riTÖRN ven dey Vİzıtıd dı taun LAYbreri",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'return' iade etmek anlamındadır; Türkçe cümledeki 'ödünç alırlardı' ('borrow') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile nesne/tür soruları 'What kind of + isim + did + özne + use to + yalın fiil' kalıbıyla sorulur; 'when' geçmişteki zamanı belirtir.",
+    "expEN": "Form object/type questions with 'used to' using 'What kind of + noun + did + subject + use to + base verb'; 'when' defines the past occasion.",
+    "expUA": "Питання про тип предмета з 'used to' утворюються за формулою 'What kind of + іменник + did + підмет + use to + початкове дієслово'; 'when' уточнює час у минулому."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Günlük Hayat ve Arkadaşlık (Used to + V1)",
+    "tr": "Hannah ve Julia akşam buz pateni derslerinden her döndüklerinde birlikte sıcak çikolata içerlerdi.",
+    "ua": "Ха́нна та Джу́лія рані́ше пили́ гаря́чий шокола́д ра́зом щора́зу, коли́ поверта́лися зі свої́х вечі́рніх уро́ків ката́ння на ковзана́х.",
+    "uaPron": "HANna ta DJUliya raNİşe pıLI haRYAçıy şokoLAD RAzom şçoRAzu, koLI poverTAlısya zi svoYİH veÇİRnih uROkiv kaTANnya na kovzaNAH",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Hannah and Julia used to drink hot chocolate together whenever they returned from their evening ice skating lessons.",
+        "pron": "HEnı end CUUliı yuust tuu drink hat ÇAKlıt tıGEdır venEvır dey riTÖRND fram deır İİVning ays SKEYting LEsınz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hannah and Julia use to drink hot chocolate together whenever they returned from their evening ice skating lessons.",
+        "pron": "HEnı end CUUliı yuus tuu drink hat ÇAKlıt tıGEdır venEvır dey riTÖRND fram deır İİVning ays SKEYting LEsınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Hannah and Julia usually drink hot chocolate together whenever they returned from their evening ice skating lessons.",
+        "pron": "HEnı end CUUliı YUUjuıli drink hat ÇAKlıt tıGEdır venEvır dey riTÖRND fram deır İİVning ays SKEYting LEsınz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually drink' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to drink' gerekir."
+      },
+      {
+        "en": "Hannah and Julia used to drinking hot chocolate together whenever they returned from their evening ice skating lessons.",
+        "pron": "HEnı end CUUliı yuust tuu DRİNking hat ÇAKlıt tıGEdır venEvır dey riTÖRND fram deır İİVning ays SKEYting LEsınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('drink') kullanılır."
+      },
+      {
+        "en": "Hannah and Julia used to order hot chocolate together whenever they returned from their evening ice skating lessons.",
+        "pron": "HEnı end CUUliı yuust tuu OORdır hat ÇAKlıt tıGEdır venEvır dey riTÖRND fram deır İİVning ays SKEYting LEsınz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'order' sipariş etmek anlamındadır; Türkçe cümledeki 'içerlerdi' ('drink') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık sona ermiş alışkanlıklar için 'used to + yalın fiil (drink)' kullanılır; 'whenever' geçmişte tekrarlanan durumu belirtir.",
+    "expEN": "Use 'used to + base verb (drink)' for regular past habits that no longer happen; 'whenever' introduces repeated past occasions.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (drink)'; 'whenever' позначає повторювані події в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Toplu Taşıma ve İş Hayatı (didn't use to)",
+    "tr": "Ryan şehir merkezinde çalışmaya başlayana kadar aylık bir otobüs kartı satın almazdı.",
+    "ua": "Ра́ян рані́ше не купува́в мі́сячний проїзни́й на авто́бус, по́ки не поча́в працюва́ти в це́нтрі мі́ста.",
+    "uaPron": "RAyan raNİşe ne kupuVAV Mİsyaçnıy proyızNIY na avTObus, POkı ne poÇAV pratsyuVAtı v TSENtri MİSta",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Ryan didn't used to buy a monthly bus pass until he started working in the city center.",
+        "pron": "RAYın Dİdınt yuust tuu bay ı MANθli bas pes anTİL hii STAARtıd VÖRking in dı Sİti SENtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Ryan doesn't usually buy a monthly bus pass until he started working in the city center.",
+        "pron": "RAYın DAZınt YUUjuıli bay ı MANθli bas pes anTİL hii STAARtıd VÖRking in dı Sİti SENtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually buy' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('satın almazdı') için 'didn't use to buy' gerekir."
+      },
+      {
+        "en": "Ryan didn't use to buy a monthly bus pass until he started working in the city center.",
+        "pron": "RAYın Dİdınt yuus tuu bay ı MANθli bas pes anTİL hii STAARtıd VÖRking in dı Sİti SENtır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ryan wasn't use to buy a monthly bus pass until he started working in the city center.",
+        "pron": "RAYın VOzınt yuus tuu bay ı MANθli bas pes anTİL hii STAARtıd VÖRking in dı Sİti SENtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Ryan didn't use to carry a monthly bus pass until he started working in the city center.",
+        "pron": "RAYın Dİdınt yuus tuu KEri ı MANθli bas pes anTİL hii STAARtıd VÖRking in dı Sİti SENtır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'carry' taşımak anlamındadır; Türkçe cümledeki 'satın almazdı' ('buy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'until' bağlacı geçmişteki bir dönüm noktasına kadar süren durumu belirtir.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; 'until' shows when that past habit changed.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; сполучник 'until' вказує на момент зміни звички."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Spor ve Doğa (Did ... use to?)",
+    "tr": "David ve Nathan orada yaşarken nehir yolu boyunca bisikletlerine binerler miydi?",
+    "ua": "Чи Де́від і Не́йтан рані́ше ката́лися на свої́х велосипе́дах уздо́вж річково́ї сте́жки, по́ки жи́ли там?",
+    "uaPron": "çı DEvid i NEYtan raNİşe kaTAlısya na svoYİH velosıPEdah uzDOVJ riçkoVOyi STEjkı, POkı Jılı tam",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did David and Nathan used to ride their bicycles along the river path while they lived there?",
+        "pron": "did DEYvıd end NEYθın yuust tuu rayd deır BAYsıkılz ıLONG dı Rİvır peθ vayl dey livd deır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do David and Nathan usually ride their bicycles along the river path while they lived there?",
+        "pron": "duu DEYvıd end NEYθın YUUjuıli rayd deır BAYsıkılz ıLONG dı Rİvır peθ vayl dey livd deır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do ... usually ride' günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were David and Nathan use to ride their bicycles along the river path while they lived there?",
+        "pron": "vör DEYvıd end NEYθın yuus tuu rayd deır BAYsıkılz ıLONG dı Rİvır peθ vayl dey livd deır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did David and Nathan use to repair their bicycles along the river path while they lived there?",
+        "pron": "did DEYvıd end NEYθın yuus tuu riPEER deır BAYsıkılz ıLONG dı Rİvır peθ vayl dey livd deır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'repair' tamir etmek anlamındadır; Türkçe cümledeki 'binerler miydi' ('ride') anlamını karşılamaz."
+      },
+      {
+        "en": "Did David and Nathan use to ride their bicycles along the river path while they lived there?",
+        "pron": "did DEYvıd end NEYθın yuus tuu rayd deır BAYsıkılz ıLONG dı Rİvır peθ vayl dey livd deır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur; 'while' geçmişteki süreci belirtir.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'; 'while' sets the past timeframe.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'; 'while' вказує на період у минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Seyahat (Didn't ... use to?)",
+    "tr": "Emily her yaz tatili yurt dışına seyahat etmesine rağmen uzun uçuşlardan önce oldukça gergin hissetmez miydi?",
+    "ua": "Хіба́ Е́мілі рані́ше не почува́лася до́сить нерво́вою пе́ред до́вгими перельо́тами, хоча́ подорожува́ла за кордо́н ко́жних лі́тніх кані́кул?",
+    "uaPron": "hiBA Emili raNİşe ne poçuVAlasya DOsıt nerVOvoyu PEred DOVhımı pereLYOtamı, hoÇA podorojuVAla za korDON KOjnıh LİTnih kaNİkul",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Emily used to feel quite nervous before long flights although she traveled abroad every summer holiday?",
+        "pron": "Dİdınt Emıli yuust tuu fiil kvayt NÖRvıs biFOOR long flayts oolDOU şii TREvıld ıBROOD EVri SAmır HAlıdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Emily use to feel quite nervous before long flights although she traveled abroad every summer holiday?",
+        "pron": "Dİdınt Emıli yuus tuu fiil kvayt NÖRvıs biFOOR long flayts oolDOU şii TREvıld ıBROOD EVri SAmır HAlıdey",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Emily usually feel quite nervous before long flights although she traveled abroad every summer holiday?",
+        "pron": "DAZınt Emıli YUUjuıli fiil kvayt NÖRvıs biFOOR long flayts oolDOU şii TREvıld ıBROOD EVri SAmır HAlıdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Emily use to feel quite nervous before long flights although she traveled abroad every summer holiday?",
+        "pron": "VOzınt Emıli yuus tuu fiil kvayt NÖRvıs biFOOR long flayts oolDOU şii TREvıld ıBROOD EVri SAmır HAlıdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Emily use to feel quite excited before long flights although she traveled abroad every summer holiday?",
+        "pron": "Dİdınt Emıli yuus tuu fiil kvayt ikSAYtıd biFOOR long flayts oolDOU şii TREvıld ıBROOD EVri SAmır HAlıdey",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'excited' heyecanlı anlamındadır; Türkçe cümledeki 'gergin' ('nervous') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla kurulur; 'although' zıtlık bildirir.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'; 'although' expresses contrast.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'; 'although' виражає протиставлення."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Günlük Hayat ve Evcil Hayvan (How did ... use to?)",
+    "tr": "Anna ve Jack oyuncu bir yavru köpek edinmeden önce sessiz pazar sabahlarını nasıl geçirirlerdi?",
+    "ua": "Як А́нна та Джек рані́ше прово́дили ти́хі неді́льні ра́нки, пе́рш ніж заве́ли грайли́ве цуценя́?",
+    "uaPron": "yak ANna ta djek raNİşe proVOdılı TIhi neDİLni RANkı, perş nij zaVEli hrayLIve tsutseNYA",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "How did Anna and Jack used to spend quiet Sunday mornings before they got a playful puppy?",
+        "pron": "hau did Enı end cek yuust tuu spend KVAYıt SANdey MOORningz biFOOR dey gat ı PLEYfıl PApi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "How do Anna and Jack usually spend quiet Sunday mornings before they got a playful puppy?",
+        "pron": "hau duu Enı end cek YUUjuıli spend KVAYıt SANdey MOORningz biFOOR dey gat ı PLEYfıl PApi",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do ... usually spend' günümüzdeki rutini sorar; geçmişteki alışkanlık ('geçirirlerdi') için 'did ... use to spend' gerekir."
+      },
+      {
+        "en": "How Anna and Jack did use to spend quiet Sunday mornings before they got a playful puppy?",
+        "pron": "hau Enı end cek did yuus tuu spend KVAYıt SANdey MOORningz biFOOR dey gat ı PLEYfıl PApi",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Anna and Jack') önce gelmelidir."
+      },
+      {
+        "en": "How did Anna and Jack use to spend quiet Sunday mornings before they got a playful puppy?",
+        "pron": "hau did Enı end cek yuus tuu spend KVAYıt SANdey MOORningz biFOOR dey gat ı PLEYfıl PApi",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How did Anna and Jack use to hate quiet Sunday mornings before they got a playful puppy?",
+        "pron": "hau did Enı end cek yuus tuu heyt KVAYıt SANdey MOORningz biFOOR dey gat ı PLEYfıl PApi",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'hate' nefret etmek anlamındadır; Türkçe cümledeki 'geçirirlerdi' ('spend') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yöntem/biçim soruları 'How + did + özne + use to + yalın fiil' kalıbıyla sorulur; 'before' zaman bağlacı iki geçmiş durumu sıraya koyar.",
+    "expEN": "Form manner questions with 'used to' using 'How + did + subject + use to + base verb'; 'before' sequences the two past situations.",
+    "expUA": "Питання про спосіб дії з 'used to' утворюються за формулою 'How + did + підмет + use to + початкове дієслово'; 'before' впорядковує події в минулому."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve Seyahat (Used to + V1)",
+    "tr": "Daniel ve Elena kıyı kasabalarını birlikte her ziyaret ettiklerinde akrabalarına uzun kartpostallar yazarlardı.",
+    "ua": "Даніе́ль та Еле́на рані́ше писа́ли до́вгі листі́вки свої́м ро́дичам щора́зу, коли́ ра́зом відві́дували прибере́жні місте́чка.",
+    "uaPron": "daniYEL ta eLEna raNİşe pıSAlı DOVhi lısTİVkı svoYİM ROdıçam şçoRAzu, koLI RAzom vidVİduvalı prıbeREjni misTEçka",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Daniel and Elena use to write long postcards to their relatives whenever they visited coastal towns together.",
+        "pron": "DENyıl end eLEnı yuus tuu rayt long POUSTkaardz tuu deır RElıtıvz venEvır dey Vİzıtıd KOUstıl taunz tıGEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Daniel and Elena usually write long postcards to their relatives whenever they visited coastal towns together.",
+        "pron": "DENyıl end eLEnı YUUjuıli rayt long POUSTkaardz tuu deır RElıtıvz venEvır dey Vİzıtıd KOUstıl taunz tıGEdır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually write' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to write' gerekir."
+      },
+      {
+        "en": "Daniel and Elena used to write long postcards to their relatives whenever they visited coastal towns together.",
+        "pron": "DENyıl end eLEnı yuust tuu rayt long POUSTkaardz tuu deır RElıtıvz venEvır dey Vİzıtıd KOUstıl taunz tıGEdır",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Daniel and Elena used to writing long postcards to their relatives whenever they visited coastal towns together.",
+        "pron": "DENyıl end eLEnı yuust tuu RAYting long POUSTkaardz tuu deır RElıtıvz venEvır dey Vİzıtıd KOUstıl taunz tıGEdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('write') kullanılır."
+      },
+      {
+        "en": "Daniel and Elena used to collect long postcards to their relatives whenever they visited coastal towns together.",
+        "pron": "DENyıl end eLEnı yuust tuu kıLEKT long POUSTkaardz tuu deır RElıtıvz venEvır dey Vİzıtıd KOUstıl taunz tıGEdır",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'collect' biriktirmek/toplamak anlamındadır; Türkçe cümledeki 'yazarlardı' ('write') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık sona ermiş alışkanlıklar için 'used to + yalın fiil (write)' kullanılır; 'whenever' geçmişte tekrarlanan durumu belirtir.",
+    "expEN": "Use 'used to + base verb (write)' for regular past habits that no longer happen; 'whenever' introduces repeated past occasions.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (write)'; 'whenever' позначає повторювані події в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Ev Hayatı ve Mutfak (didn't use to)",
+    "tr": "Sophia modern bir elektrikli fırın satın alana kadar evde taze ekmek pişirmezdi.",
+    "ua": "Софі́я рані́ше не пекла́ сві́жий хліб удо́ма, по́ки не купи́ла суча́сну електри́чну духовку́.",
+    "uaPron": "soFİya raNİşe ne pekLA SVİjıy hlib uDOma, POkı ne kuPIla suÇASnu elekTRIÇnu duhovKU",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Sophia didn't used to bake fresh bread at home until she bought a modern electric oven.",
+        "pron": "souFİİa Dİdınt yuust tuu beyk freş bred et houm anTİL şii boot ı MAdırn iLEKtrik Avın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Sophia doesn't usually bake fresh bread at home until she bought a modern electric oven.",
+        "pron": "souFİİa DAZınt YUUjuıli beyk freş bred et houm anTİL şii boot ı MAdırn iLEKtrik Avın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually bake' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('pişirmezdi') için 'didn't use to bake' gerekir."
+      },
+      {
+        "en": "Sophia wasn't use to bake fresh bread at home until she bought a modern electric oven.",
+        "pron": "souFİİa VOzınt yuus tuu beyk freş bred et houm anTİL şii boot ı MAdırn iLEKtrik Avın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Sophia didn't use to slice fresh bread at home until she bought a modern electric oven.",
+        "pron": "souFİİa Dİdınt yuus tuu slays freş bred et houm anTİL şii boot ı MAdırn iLEKtrik Avın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'slice' dilimlemek anlamındadır; Türkçe cümledeki 'pişirmezdi' ('bake') anlamını karşılamaz."
+      },
+      {
+        "en": "Sophia didn't use to bake fresh bread at home until she bought a modern electric oven.",
+        "pron": "souFİİa Dİdınt yuus tuu beyk freş bred et houm anTİL şii boot ı MAdırn iLEKtrik Avın",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'until' bağlacı geçmişteki bir dönüm noktasına kadar süren durumu belirtir.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; 'until' shows when that past habit changed.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; сполучник 'until' вказує на момент зміни звички."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Şehir (Did ... use to?)",
+    "tr": "Kevin ve Chloe yeni şehir köprüsü açılmadan önce sabah erken feribotuna binerler miydi?",
+    "ua": "Чи Ке́він і Хло́я рані́ше сіда́ли на ра́нній ра́нковий поро́м, пе́рш ніж відкри́вся нови́й міськи́й міст?",
+    "uaPron": "çı KEvin i HLOya raNİşe siDAlı na RANniy RANkovıy poROM, perş nij vidKRIVsya noVIY misKIY mist",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Did Kevin and Chloe used to take the early morning ferry before the new city bridge opened?",
+        "pron": "did KEvın end KLOUi yuust tuu teyk di ÖRli MOORning FEri biFOOR dı nyuu Sİti bric OUpınd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Did Kevin and Chloe use to take the early morning ferry before the new city bridge opened?",
+        "pron": "did KEvın end KLOUi yuus tuu teyk di ÖRli MOORning FEri biFOOR dı nyuu Sİti bric OUpınd",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do Kevin and Chloe usually take the early morning ferry before the new city bridge opened?",
+        "pron": "duu KEvın end KLOUi YUUjuıli teyk di ÖRli MOORning FEri biFOOR dı nyuu Sİti bric OUpınd",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do ... usually take' günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Kevin and Chloe use to take the early morning ferry before the new city bridge opened?",
+        "pron": "vör KEvın end KLOUi yuus tuu teyk di ÖRli MOORning FEri biFOOR dı nyuu Sİti bric OUpınd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Kevin and Chloe use to miss the early morning ferry before the new city bridge opened?",
+        "pron": "did KEvın end KLOUi yuus tuu mis di ÖRli MOORning FEri biFOOR dı nyuu Sİti bric OUpınd",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur; 'before' zaman bağlacı iki geçmiş durumu sıraya koyar.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'; 'before' sequences the two past situations.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'; 'before' впорядковує події в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Okul Hayatı (Didn't ... use to?)",
+    "tr": "Lucas okul tiyatro kulübüne katılmadan önce yeni sınıf arkadaşlarının yanında oldukça utangaç hissetmez miydi?",
+    "ua": "Хіба́ Лу́кас рані́ше не почува́вся до́сить сором'язли́вим по́руч із нови́ми однокла́сниками, пе́рш ніж приєдна́вся до шкільно́го театра́льного клу́бу?",
+    "uaPron": "hiBA LUkas raNİşe ne poçuVAVsya DOsıt soromyazLIvım POruç iz noVImı odnoKLASnıkamı, perş nij prıyedNAVsya do şkilNOho teatRALnoho KLUbu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Didn't Lucas used to feel quite shy around new classmates before he joined the school drama club?",
+        "pron": "Dİdınt LUUkıs yuust tuu fiil kvayt şay ıRAUND nyuu KLESmeyts biFOOR hii coynd dı skuul DRAmı klab",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Lucas usually feel quite shy around new classmates before he joined the school drama club?",
+        "pron": "DAZınt LUUkıs YUUjuıli fiil kvayt şay ıRAUND nyuu KLESmeyts biFOOR hii coynd dı skuul DRAmı klab",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Lucas use to feel quite shy around new classmates before he joined the school drama club?",
+        "pron": "VOzınt LUUkıs yuus tuu fiil kvayt şay ıRAUND nyuu KLESmeyts biFOOR hii coynd dı skuul DRAmı klab",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Lucas use to feel quite shy around new classmates before he joined the school drama club?",
+        "pron": "Dİdınt LUUkıs yuus tuu fiil kvayt şay ıRAUND nyuu KLESmeyts biFOOR hii coynd dı skuul DRAmı klab",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Lucas use to feel quite brave around new classmates before he joined the school drama club?",
+        "pron": "Dİdınt LUUkıs yuus tuu fiil kvayt breyv ıRAUND nyuu KLESmeyts biFOOR hii coynd dı skuul DRAmı klab",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'brave' cesur anlamındadır; Türkçe cümledeki 'utangaç' ('shy') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla kurulur; 'before' zaman bağlacı değişim anını gösterir.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'; 'before' marks the turning point.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'; 'before' вказує на момент змін."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Tatil ve Konaklama (Where did ... use to?)",
+    "tr": "Rachel ve David küçük evlerini satın almadan önce yaz tatilleri boyunca nerede kalırlardı?",
+    "ua": "Де Ре́йчел і Де́від рані́ше зупиня́лися під час лі́тніх кані́кул, пе́рш ніж купи́ли свій мале́нький буди́нок?",
+    "uaPron": "de REYçel i DEvid raNİşe zupıNYAlısya pid ças LİTnih kaNİkul, perş nij kuPIlı sviy maLENkıy buDInok",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Where did Rachel and David use to stay during summer holidays before they bought their small house?",
+        "pron": "veır did REYçıl end DEYvıd yuus tuu stey DUUring SAmır HAlıdeyz biFOOR dey boot deır smool haus",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where did Rachel and David used to stay during summer holidays before they bought their small house?",
+        "pron": "veır did REYçıl end DEYvıd yuust tuu stey DUUring SAmır HAlıdeyz biFOOR dey boot deır smool haus",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where do Rachel and David usually stay during summer holidays before they bought their small house?",
+        "pron": "veır duu REYçıl end DEYvıd YUUjuıli stey DUUring SAmır HAlıdeyz biFOOR dey boot deır smool haus",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do ... usually stay' günümüzdeki rutini sorar; geçmişteki alışkanlık ('kalırlardı') için 'did ... use to stay' gerekir."
+      },
+      {
+        "en": "Where Rachel and David did use to stay during summer holidays before they bought their small house?",
+        "pron": "veır REYçıl end DEYvıd did yuus tuu stey DUUring SAmır HAlıdeyz biFOOR dey boot deır smool haus",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Rachel and David') önce gelmelidir."
+      },
+      {
+        "en": "Where did Rachel and David use to work during summer holidays before they bought their small house?",
+        "pron": "veır did REYçıl end DEYvıd yuus tuu vörk DUUring SAmır HAlıdeyz biFOOR dey boot deır smool haus",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'work' çalışmak anlamındadır; Türkçe cümledeki 'kalırlardı' ('stay') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yer soruları 'Where + did + özne + use to + yalın fiil' kalıbıyla sorulur; 'before' zaman bağlacı iki geçmiş durumu sıraya koyar.",
+    "expEN": "Form place questions with 'used to' using 'Where + did + subject + use to + base verb'; 'before' sequences the two past situations.",
+    "expUA": "Питання про місце з 'used to' утворюються за формулою 'Where + did + підмет + use to + початкове дієслово'; 'before' впорядковує події в минулому."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Aile ve Mutfak (Used to + V1)",
+    "tr": "Olivia ve Nathan kuzenleri sonbahar tatilleri boyunca her ziyaret ettiğinde birlikte sıcak elmalı turtalar pişirirlerdi.",
+    "ua": "Олі́вія та Не́йтан рані́ше пекли́ те́плі я́блучні пироги́ ра́зом щора́зу, коли́ їхні двою́рідні брати́ й се́стри приїжджа́ли під час осі́нніх кані́кул.",
+    "uaPron": "oLİviya ta NEYtan raNİşe pekLI TEpli YAbluçni pıroHI RAzom şçoRAzu, koLI YİHni dvoYUridni braTI y SEstrı prıyijDJAlı pid ças oSİNnih kaNİkul",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Olivia and Nathan use to bake warm apple pies together whenever their cousins visited during autumn holidays.",
+        "pron": "ıLİviı end NEYθın yuus tuu beyk voorm Epıl payz tıGEdır venEvır deır KAzınz Vİzıtıd DUUring OOtım HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Olivia and Nathan usually bake warm apple pies together whenever their cousins visited during autumn holidays.",
+        "pron": "ıLİviı end NEYθın YUUjuıli beyk voorm Epıl payz tıGEdır venEvır deır KAzınz Vİzıtıd DUUring OOtım HAlıdeyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually bake' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to bake' gerekir."
+      },
+      {
+        "en": "Olivia and Nathan used to baking warm apple pies together whenever their cousins visited during autumn holidays.",
+        "pron": "ıLİviı end NEYθın yuust tuu BEYking voorm Epıl payz tıGEdır venEvır deır KAzınz Vİzıtıd DUUring OOtım HAlıdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('bake') kullanılır."
+      },
+      {
+        "en": "Olivia and Nathan used to bake warm apple pies together whenever their cousins visited during autumn holidays.",
+        "pron": "ıLİviı end NEYθın yuust tuu beyk voorm Epıl payz tıGEdır venEvır deır KAzınz Vİzıtıd DUUring OOtım HAlıdeyz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Olivia and Nathan used to buy warm apple pies together whenever their cousins visited during autumn holidays.",
+        "pron": "ıLİviı end NEYθın yuust tuu bay voorm Epıl payz tıGEdır venEvır deır KAzınz Vİzıtıd DUUring OOtım HAlıdeyz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'pişirirlerdi' ('bake') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık sona ermiş alışkanlıklar için 'used to + yalın fiil (bake)' kullanılır; 'whenever' geçmişte tekrarlanan durumu belirtir.",
+    "expEN": "Use 'used to + base verb (bake)' for regular past habits that no longer happen; 'whenever' introduces repeated past occasions.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (bake)'; 'whenever' позначає повторювані події в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Toplu Taşıma ve İş (didn't use to)",
+    "tr": "Chloe şehir hastanesinde çalışmaya başlayana kadar sabah erken trene binmezdi.",
+    "ua": "Хло́я рані́ше не сіда́ла на ра́нній ра́нковий по́їзд, по́ки не поча́ла працюва́ти в міські́й ліка́рні.",
+    "uaPron": "HLOya raNİşe ne siDAla na RANniy RANkovıy POyizd, POkı ne poÇaLA pratsyuVAtı v misKİY liKARni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Chloe didn't use to take the early morning train until she started working at the city hospital.",
+        "pron": "KLOUi Dİdınt yuus tuu teyk di ÖRli MOORning treyn anTİL şii STAARtıd VÖRking et dı Sİti HASpıtıl",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Chloe didn't used to take the early morning train until she started working at the city hospital.",
+        "pron": "KLOUi Dİdınt yuust tuu teyk di ÖRli MOORning treyn anTİL şii STAARtıd VÖRking et dı Sİti HASpıtıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Chloe doesn't usually take the early morning train until she started working at the city hospital.",
+        "pron": "KLOUi DAZınt YUUjuıli teyk di ÖRli MOORning treyn anTİL şii STAARtıd VÖRking et dı Sİti HASpıtıl",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually take' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('binmezdi') için 'didn't use to take' gerekir."
+      },
+      {
+        "en": "Chloe wasn't use to take the early morning train until she started working at the city hospital.",
+        "pron": "KLOUi VOzınt yuus tuu teyk di ÖRli MOORning treyn anTİL şii STAARtıd VÖRking et dı Sİti HASpıtıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Chloe didn't use to miss the early morning train until she started working at the city hospital.",
+        "pron": "KLOUi Dİdınt yuus tuu mis di ÖRli MOORning treyn anTİL şii STAARtıd VÖRking et dı Sİti HASpıtıl",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binmezdi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'until' bağlacı geçmişteki bir dönüm noktasına kadar süren durumu belirtir.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; 'until' shows when that past habit changed.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; сполучник 'until' вказує на момент зміни звички."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Duygular ve Doğa (Did ... use to?)",
+    "tr": "Julia ve Jack okuldan sonra her stresli hissettiklerinde sakin plaj boyunca yürürler miydi?",
+    "ua": "Чи Джу́лія та Джек рані́ше ходи́ли вздовж ти́хого пля́жу щора́зу, коли́ відчува́ли стрес пі́сля шко́ли?",
+    "uaPron": "çı DJUliya ta djek raNİşe hoDIlı vzdovj TIhoho PLYAju şçoRAzu, koLI vidçuVAlı stres PİSlya ŞKOlı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Did Julia and Jack used to walk along the quiet beach whenever they felt stressed after school?",
+        "pron": "did CUUliı end cek yuust tuu vook ıLONG dı KVAYıt biiç venEvır dey felt strest AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Julia and Jack usually walk along the quiet beach whenever they felt stressed after school?",
+        "pron": "duu CUUliı end cek YUUjuıli vook ıLONG dı KVAYıt biiç venEvır dey felt strest AFtır skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do ... usually walk' günümüzdeki rutini sorar; geçmişteki alışkanlık ('yürürler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Julia and Jack use to walk along the quiet beach whenever they felt stressed after school?",
+        "pron": "vör CUUliı end cek yuus tuu vook ıLONG dı KVAYıt biiç venEvır dey felt strest AFtır skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Julia and Jack use to avoid the quiet beach whenever they felt stressed after school?",
+        "pron": "did CUUliı end cek yuus tuu ıVOYD dı KVAYıt biiç venEvır dey felt strest AFtır skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'avoid' kaçınmak anlamındadır; Türkçe cümledeki 'boyunca yürürler miydi' ('walk along') anlamını karşılamaz."
+      },
+      {
+        "en": "Did Julia and Jack use to walk along the quiet beach whenever they felt stressed after school?",
+        "pron": "did CUUliı end cek yuus tuu vook ıLONG dı KVAYıt biiç venEvır dey felt strest AFtır skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur; 'whenever' geçmişte tekrarlanan durumu vurgular.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'; 'whenever' emphasizes repeated occasions.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'; 'whenever' підкреслює повторюваність."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Komşuluk (Didn't ... use to?)",
+    "tr": "Daniel yeni apartmandaki cana yakın komşularıyla tanışmadan önce oldukça yalnız hissetmez miydi?",
+    "ua": "Хіба́ Даніе́ль рані́ше не почува́вся до́сить само́тнім, пе́рш ніж познайо́мився зі свої́ми добрози́чливими сусі́дами в ново́му багатокварти́рному буди́нку?",
+    "uaPron": "hiBA daniYEL raNİşe ne poçuVAVsya DOsıt saMOTnim, perş nij poznaYOmıvsya zi svoYİmı dobroZIçlıvımı suSİdamı v noVOmu bahatokvarTIRnomu buDInku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Didn't Daniel used to feel quite lonely before he met his friendly neighbors in the new apartment?",
+        "pron": "Dİdınt DENyıl yuust tuu fiil kvayt LOUNli biFOOR hii met hiz FRENDli NEYbırz in dı nyuu ıPAARTmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Daniel usually feel quite lonely before he met his friendly neighbors in the new apartment?",
+        "pron": "DAZınt DENyıl YUUjuıli fiil kvayt LOUNli biFOOR hii met hiz FRENDli NEYbırz in dı nyuu ıPAARTmınt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Didn't Daniel use to feel quite lonely before he met his friendly neighbors in the new apartment?",
+        "pron": "Dİdınt DENyıl yuus tuu fiil kvayt LOUNli biFOOR hii met hiz FRENDli NEYbırz in dı nyuu ıPAARTmınt",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Wasn't Daniel use to feel quite lonely before he met his friendly neighbors in the new apartment?",
+        "pron": "VOzınt DENyıl yuus tuu fiil kvayt LOUNli biFOOR hii met hiz FRENDli NEYbırz in dı nyuu ıPAARTmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Daniel use to feel quite cheerful before he met his friendly neighbors in the new apartment?",
+        "pron": "Dİdınt DENyıl yuus tuu fiil kvayt ÇIIRfıl biFOOR hii met hiz FRENDli NEYbırz in dı nyuu ıPAARTmınt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'cheerful' neşeli anlamındadır; Türkçe cümledeki 'yalnız' ('lonely') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla kurulur; 'before' zaman bağlacı değişim anını gösterir.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'; 'before' marks the turning point.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'; 'before' вказує на момент змін."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Spor ve Eğitim (When did ... use to?)",
+    "tr": "Sarah ve Kevin üniversitede okurken ne zaman birlikte tenis antrenmanı yaparlardı?",
+    "ua": "Коли́ Са́ра та Ке́він рані́ше тренува́лися гра́ти в те́ніс ра́зом, по́ки навча́лися в університе́ті?",
+    "uaPron": "koLI SAra ta KEvin raNİşe trenuVAlısya HRAtı v TEnis RAzom, POkı navÇAlysya v universıTEti",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "When did Sarah and Kevin used to practice tennis together while they were studying at the university?",
+        "pron": "ven did SErı end KEvın yuust tuu PREktıs TEnis tıGEdır vayl dey vör STAdiing et dı yuunıVÖRsıti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "When did Sarah and Kevin use to practice tennis together while they were studying at the university?",
+        "pron": "ven did SErı end KEvın yuus tuu PREktıs TEnis tıGEdır vayl dey vör STAdiing et dı yuunıVÖRsıti",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When do Sarah and Kevin usually practice tennis together while they were studying at the university?",
+        "pron": "ven duu SErı end KEvın YUUjuıli PREktıs TEnis tıGEdır vayl dey vör STAdiing et dı yuunıVÖRsıti",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do ... usually practice' günümüzdeki rutini sorar; geçmişteki alışkanlık ('antrenmanı yaparlardı') için 'did ... use to practice' gerekir."
+      },
+      {
+        "en": "When Sarah and Kevin did use to practice tennis together while they were studying at the university?",
+        "pron": "ven SErı end KEvın did yuus tuu PREktıs TEnis tıGEdır vayl dey vör STAdiing et dı yuunıVÖRsıti",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Sarah and Kevin') önce gelmelidir."
+      },
+      {
+        "en": "When did Sarah and Kevin use to watch tennis together while they were studying at the university?",
+        "pron": "ven did SErı end KEvın yuus tuu vaç TEnis tıGEdır vayl dey vör STAdiing et dı yuunıVÖRsıti",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'watch' izlemek anlamındadır; Türkçe cümledeki 'antrenmanı yaparlardı' ('practice') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile zaman soruları 'When + did + özne + use to + yalın fiil' kalıbıyla sorulur; 'while' geçmişteki süreci belirtir.",
+    "expEN": "Form time questions with 'used to' using 'When + did + subject + use to + base verb'; 'while' sets the ongoing past timeframe.",
+    "expUA": "Питання про час із 'used to' утворюються за формулою 'When + did + підмет + use to + початкове дієслово'; 'while' позначає тривалий період у минулому."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Günlük Hayat ve Evcil Hayvan (Used to + V1)",
+    "tr": "Emily ve Ryan gün batımından önce işi her bitirdiklerinde cana yakın köpeklerini birlikte gezdirirlerdi.",
+    "ua": "Е́мілі та Ра́ян рані́ше вигу́лювали свого́ добрози́чливого соба́ку ра́зом щора́зу, коли́ закі́нчували робо́ту до захо́ду со́нця.",
+    "uaPron": "Emili ta RAyan raNİşe vıHUlyuvalı svoHO dobroZIçlıvoho soBAku RAzom şçoRAzu, koLI zaKİNçuvalı roBOtu do zaHOdu SONtsya",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Emily and Ryan use to walk their friendly dog together whenever they finished work before sunset.",
+        "pron": "Emıli end RAYın yuus tuu vook deır FRENDli daag tıGEdır venEvır dey FİNışt vörk biFOOR SANset",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Emily and Ryan used to walk their friendly dog together whenever they finished work before sunset.",
+        "pron": "Emıli end RAYın yuust tuu vook deır FRENDli daag tıGEdır venEvır dey FİNışt vörk biFOOR SANset",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Emily and Ryan usually walk their friendly dog together whenever they finished work before sunset.",
+        "pron": "Emıli end RAYın YUUjuıli vook deır FRENDli daag tıGEdır venEvır dey FİNışt vörk biFOOR SANset",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually walk' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to walk' gerekir."
+      },
+      {
+        "en": "Emily and Ryan used to walking their friendly dog together whenever they finished work before sunset.",
+        "pron": "Emıli end RAYın yuust tuu VOking deır FRENDli daag tıGEdır venEvır dey FİNışt vörk biFOOR SANset",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('walk') kullanılır."
+      },
+      {
+        "en": "Emily and Ryan used to feed their friendly dog together whenever they finished work before sunset.",
+        "pron": "Emıli end RAYın yuust tuu fiid deır FRENDli daag tıGEdır venEvır dey FİNışt vörk biFOOR SANset",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'feed' beslemek anlamındadır; Türkçe cümledeki 'gezdirirlerdi' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık sona ermiş alışkanlıklar için 'used to + yalın fiil (walk)' kullanılır; 'whenever' geçmişte tekrarlanan durumu belirtir.",
+    "expEN": "Use 'used to + base verb (walk)' for regular past habits that no longer happen; 'whenever' introduces repeated past occasions.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (walk)'; 'whenever' позначає повторювані події в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Alışveriş ve Yemek (didn't use to)",
+    "tr": "Rachel sağlıklı yemek tarifleri öğrenene kadar yerel pazardan taze sebzeler satın almazdı.",
+    "ua": "Ре́йчел рані́ше не купува́ла сві́жі о́вочі на місце́вому ри́нку, по́ки не ви́вчила здоро́ві реце́пти.",
+    "uaPron": "REYçel raNİşe ne kupuVAla SVİji Ovoçi na misTSEvomu RInku, POkı ne VIVçıla zdoROvi reTSEptı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Rachel didn't used to buy fresh vegetables at the local market until she learned healthy recipes.",
+        "pron": "REYçıl Dİdınt yuust tuu bay freş VECtıbılz et dı LOUkıl MAARkıt anTİL şii lörnd HELθi REsıpiiz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Rachel doesn't usually buy fresh vegetables at the local market until she learned healthy recipes.",
+        "pron": "REYçıl DAZınt YUUjuıli bay freş VECtıbılz et dı LOUkıl MAARkıt anTİL şii lörnd HELθi REsıpiiz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually buy' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('satın almazdı') için 'didn't use to buy' gerekir."
+      },
+      {
+        "en": "Rachel wasn't use to buy fresh vegetables at the local market until she learned healthy recipes.",
+        "pron": "REYçıl VOzınt yuus tuu bay freş VECtıbılz et dı LOUkıl MAARkıt anTİL şii lörnd HELθi REsıpiiz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Rachel didn't use to sell fresh vegetables at the local market until she learned healthy recipes.",
+        "pron": "REYçıl Dİdınt yuus tuu sel freş VECtıbılz et dı LOUkıl MAARkıt anTİL şii lörnd HELθi REsıpiiz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sell' satmak anlamındadır; Türkçe cümledeki 'satın almazdı' ('buy') anlamını karşılamaz."
+      },
+      {
+        "en": "Rachel didn't use to buy fresh vegetables at the local market until she learned healthy recipes.",
+        "pron": "REYçıl Dİdınt yuus tuu bay freş VECtıbılz et dı LOUkıl MAARkıt anTİL şii lörnd HELθi REsıpiiz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'until' bağlacı geçmişteki bir dönüm noktasına kadar süren durumu belirtir.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; 'until' shows when that past habit changed.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; сполучник 'until' вказує на момент зміни звички."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Okul (Did ... use to?)",
+    "tr": "Elena ve Liam ebeveynleri bir araba satın almadan önce okula erken otobüse binerler miydi?",
+    "ua": "Чи Еле́на та Лі́ам рані́ше сіда́ли на ра́нній авто́бус до шко́ли, пе́рш ніж їхні батьки́ купи́ли маши́ну?",
+    "uaPron": "çı eLEna ta Lİam raNİşe siDAlı na RANniy avTObus do ŞKOlı, perş nij YİHni batKI kuPIlı maŞInu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Did Elena and Liam used to take the early bus to school before their parents bought a car?",
+        "pron": "did eLEnı end Lİİım yuust tuu teyk di ÖRli bas tuu skuul biFOOR deır PERınts boot ı kaar",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Elena and Liam usually take the early bus to school before their parents bought a car?",
+        "pron": "duu eLEnı end Lİİım YUUjuıli teyk di ÖRli bas tuu skuul biFOOR deır PERınts boot ı kaar",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do ... usually take' günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Did Elena and Liam use to take the early bus to school before their parents bought a car?",
+        "pron": "did eLEnı end Lİİım yuus tuu teyk di ÖRli bas tuu skuul biFOOR deır PERınts boot ı kaar",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Were Elena and Liam use to take the early bus to school before their parents bought a car?",
+        "pron": "vör eLEnı end Lİİım yuus tuu teyk di ÖRli bas tuu skuul biFOOR deır PERınts boot ı kaar",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Elena and Liam use to miss the early bus to school before their parents bought a car?",
+        "pron": "did eLEnı end Lİİım yuus tuu mis di ÖRli bas tuu skuul biFOOR deır PERınts boot ı kaar",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur; 'before' zaman bağlacı iki geçmiş durumu sıraya koyar.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'; 'before' sequences the two past situations.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'; 'before' впорядковує події в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Spor (Didn't ... use to?)",
+    "tr": "Noah her gece sekiz saat uyumasına rağmen basketbol antrenmanından sonra oldukça yorgun hissetmez miydi?",
+    "ua": "Хіба́ Ной рані́ше не почува́вся до́сить вто́мленим пі́сля тренува́ння з баскетбо́лу, хоча́ спав ві́сім годи́н щоно́чі?",
+    "uaPron": "hiBA noy raNİşe ne poçuVAVsya DOsıt VTOMlenım PİSlya trenuVANnya z basketBOlu, hoÇA spav Vİsim hoDIN şçoNOçi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Didn't Noah use to feel quite tired after basketball practice even though he slept eight hours every night?",
+        "pron": "Dİdınt NOUı yuus tuu fiil kvayt TAYırd AFtır BESkıtbool PREktıs İİvın dou hii slept eyt AUırz EVri nayt",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Didn't Noah used to feel quite tired after basketball practice even though he slept eight hours every night?",
+        "pron": "Dİdınt NOUı yuust tuu fiil kvayt TAYırd AFtır BESkıtbool PREktıs İİvın dou hii slept eyt AUırz EVri nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Noah usually feel quite tired after basketball practice even though he slept eight hours every night?",
+        "pron": "DAZınt NOUı YUUjuıli fiil kvayt TAYırd AFtır BESkıtbool PREktıs İİvın dou hii slept eyt AUırz EVri nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Noah use to feel quite tired after basketball practice even though he slept eight hours every night?",
+        "pron": "VOzınt NOUı yuus tuu fiil kvayt TAYırd AFtır BESkıtbool PREktıs İİvın dou hii slept eyt AUırz EVri nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Noah use to feel quite energetic after basketball practice even though he slept eight hours every night?",
+        "pron": "Dİdınt NOUı yuus tuu fiil kvayt enırCEtik AFtır BESkıtbool PREktıs İİvın dou hii slept eyt AUırz EVri nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'energetic' enerjik anlamındadır; Türkçe cümledeki 'yorgun' ('tired') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla kurulur; 'even though' zıtlık bildirir.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'; 'even though' expresses contrast.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'; 'even though' виражає протиставлення."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Müzik ve Eğitim (What kind of ... did ... use to?)",
+    "tr": "Hannah ve Jack sınavlara ders çalışırken ne tür müzik dinlerlerdi?",
+    "ua": "Яку́ му́зику Ха́нна та Джек рані́ше слу́хали, по́ки готува́лися до і́спитів?",
+    "uaPron": "yaKU MUzıku HANna ta djek raNİşe SLUhalı, POkı hotuVAlısya do İSpıtiv",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What kind of music did Hannah and Jack used to listen to while they studied for exams?",
+        "pron": "vat kaynd ov MYUUzik did HEnı end cek yuust tuu Lİsın tuu vayl dey STAdid for igZEMZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What kind of music do Hannah and Jack usually listen to while they studied for exams?",
+        "pron": "vat kaynd ov MYUUzik duu HEnı end cek YUUjuıli Lİsın tuu vayl dey STAdid for igZEMZ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do ... usually listen' günümüzdeki rutini sorar; geçmişteki alışkanlık ('dinlerlerdi') için 'did ... use to listen' gerekir."
+      },
+      {
+        "en": "What kind of music Hannah and Jack did use to listen to while they studied for exams?",
+        "pron": "vat kaynd ov MYUUzik HEnı end cek did yuus tuu Lİsın tuu vayl dey STAdid for igZEMZ",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Hannah and Jack') önce gelmelidir."
+      },
+      {
+        "en": "What kind of music did Hannah and Jack use to listen to while they studied for exams?",
+        "pron": "vat kaynd ov MYUUzik did HEnı end cek yuus tuu Lİsın tuu vayl dey STAdid for igZEMZ",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What kind of music did Hannah and Jack use to avoid while they studied for exams?",
+        "pron": "vat kaynd ov MYUUzik did HEnı end cek yuus tuu ıVOYD vayl dey STAdid for igZEMZ",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'avoid' kaçınmak anlamındadır; Türkçe cümledeki 'dinlerlerdi' ('listen to') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile tür soruları 'What kind of + isim + did + özne + use to + yalın fiil' kalıbıyla sorulur; 'while' geçmişteki devam eden süreci belirtir.",
+    "expEN": "Form type questions with 'used to' using 'What kind of + noun + did + subject + use to + base verb'; 'while' sets the ongoing past timeframe.",
+    "expUA": "Питання про тип предмета з 'used to' утворюються за формулою 'What kind of + іменник + did + підмет + use to + початкове дієслово'; 'while' позначає тривалий період у минулому."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Spor ve Arkadaşlık (Used to + V1)",
+    "tr": "David ve Ryan her cumartesi sabahı hava güneşli olduğunda birlikte yerel koşu pistinde antrenman yaparlardı.",
+    "ua": "Де́від і Ра́ян рані́ше тренува́лися ра́зом на місце́вій бігові́й дорі́жці щосубо́ти вра́нці, коли́ пого́да була́ со́нячною.",
+    "uaPron": "DEvid i RAyan raNİşe trenuVAlısya RAzom na misTSEviy bihoVİY doRİJtsi şçosuBOtı VRANtsi, koLI poHOda buLA SOnyaçnoyu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "David and Ryan use to train together at the local running track every Saturday morning when the weather was sunny.",
+        "pron": "DEYvıd end RAYın yuus tuu treyn tıGEdır et dı LOUkıl RAning trek EVri SEtırdey MOORning ven dı VEdır voz SAni",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "David and Ryan usually train together at the local running track every Saturday morning when the weather was sunny.",
+        "pron": "DEYvıd end RAYın YUUjuıli treyn tıGEdır et dı LOUkıl RAning trek EVri SEtırdey MOORning ven dı VEdır voz SAni",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually train' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to train' gerekir."
+      },
+      {
+        "en": "David and Ryan used to train together at the local running track every Saturday morning when the weather was sunny.",
+        "pron": "DEYvıd end RAYın yuust tuu treyn tıGEdır et dı LOUkıl RAning trek EVri SEtırdey MOORning ven dı VEdır voz SAni",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "David and Ryan used to training together at the local running track every Saturday morning when the weather was sunny.",
+        "pron": "DEYvıd end RAYın yuust tuu TREYning tıGEdır et dı LOUkıl RAning trek EVri SEtırdey MOORning ven dı VEdır voz SAni",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('train') kullanılır."
+      },
+      {
+        "en": "David and Ryan used to rest together at the local running track every Saturday morning when the weather was sunny.",
+        "pron": "DEYvıd end RAYın yuust tuu rest tıGEdır et dı LOUkıl RAning trek EVri SEtırdey MOORning ven dı VEdır voz SAni",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'rest' dinlenmek anlamındadır; Türkçe cümledeki 'antrenman yaparlardı' ('train') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık sona ermiş alışkanlıklar için 'used to + yalın fiil (train)' kullanılır; 'when' geçmişteki koşulu/zamanı bağlar.",
+    "expEN": "Use 'used to + base verb (train)' for regular past habits that no longer happen; 'when' connects the past condition.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (train)'; сполучник 'when' поєднує умову в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Günlük Hayat ve Kültür (didn't use to)",
+    "tr": "Olivia yeni şirketine katılana kadar işe giderken şehir merkezindeki müzenin yanından geçmezdi.",
+    "ua": "Олі́вія рані́ше не проходи́ла по́вз музе́й у це́нтрі мі́ста дорого́ю на робо́ту, по́ки не приєдна́лася до своє́ї ново́ї компа́нії.",
+    "uaPron": "oLİviya raNİşe ne proHOdıla povz muZEY u TSENtri MİSta doROhoyu na roBOtu, POkı ne prıyedNAlasya do svoYEyi noVOyi komPAniyi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Olivia didn't use to walk past the downtown museum on her way to work until she joined her new company.",
+        "pron": "ıLİviı Dİdınt yuus tuu vook pest dı DAUNtaun myuuZİİım on hör vey tuu vörk anTİL şii coynd hör nyuu KAMpıni",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Olivia didn't used to walk past the downtown museum on her way to work until she joined her new company.",
+        "pron": "ıLİviı Dİdınt yuust tuu vook pest dı DAUNtaun myuuZİİım on hör vey tuu vörk anTİL şii coynd hör nyuu KAMpıni",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Olivia doesn't usually walk past the downtown museum on her way to work until she joined her new company.",
+        "pron": "ıLİviı DAZınt YUUjuıli vook pest dı DAUNtaun myuuZİİım on hör vey tuu vörk anTİL şii coynd hör nyuu KAMpıni",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually walk' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('yanından geçmezdi') için 'didn't use to walk' gerekir."
+      },
+      {
+        "en": "Olivia wasn't use to walk past the downtown museum on her way to work until she joined her new company.",
+        "pron": "ıLİviı VOzınt yuus tuu vook pest dı DAUNtaun myuuZİİım on hör vey tuu vörk anTİL şii coynd hör nyuu KAMpıni",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Olivia didn't use to visit inside the downtown museum on her way to work until she joined her new company.",
+        "pron": "ıLİviı Dİdınt yuus tuu Vİzıt inSAYD dı DAUNtaun myuuZİİım on hör vey tuu vörk anTİL şii coynd hör nyuu KAMpıni",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'visit inside' içini ziyaret etmek anlamındadır; Türkçe cümledeki 'yanından geçmezdi' ('walk past') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'until' bağlacı geçmişteki bir dönüm noktasına kadar süren durumu belirtir.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; 'until' shows when that past habit changed.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; сполучник 'until' вказує на момент зміни звички."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Hava Durumu (Did ... use to?)",
+    "tr": "Rachel ve Sophia soğuk kış aylarında yoğun otoyolda araba kullanmak yerine banliyö trenine binerler miydi?",
+    "ua": "Чи Ре́йчел і Софі́я рані́ше ї́здили приміськи́м по́їздом за́мість того́, щоб керува́ти авто́ на жва́вому шосе́ в холо́дні зимо́ві мі́сяці?",
+    "uaPron": "çı REYçel i soFİya raNİşe YİZdılı prımisKIM POyizdom ZAmişt toHO, şçob keruVAtı avTO na JVAvomu şoSE v hoLODni zıMOvi Mİsyatsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Did Rachel and Sophia used to ride the commuter train instead of driving on the busy highway during cold winter months?",
+        "pron": "did REYçıl end souFİİa yuust tuu rayd dı kıMYUUtır treyn inSTED ov DRAYving on dı Bİzi HAYvey DUUring kould VİNtır manθs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Rachel and Sophia usually ride the commuter train instead of driving on the busy highway during cold winter months?",
+        "pron": "duu REYçıl end souFİİa YUUjuıli rayd dı kıMYUUtır treyn inSTED ov DRAYving on dı Bİzi HAYvey DUUring kould VİNtır manθs",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do ... usually ride' günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Rachel and Sophia use to ride the commuter train instead of driving on the busy highway during cold winter months?",
+        "pron": "vör REYçıl end souFİİa yuus tuu rayd dı kıMYUUtır treyn inSTED ov DRAYving on dı Bİzi HAYvey DUUring kould VİNtır months",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Rachel and Sophia use to ride the commuter train instead of driving on the busy highway during cold winter months?",
+        "pron": "did REYçıl end souFİİa yuus tuu rayd dı kıMYUUtır treyn inSTED ov DRAYving on dı Bİzi HAYvey DUUring kould VİNtır manθs",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Rachel and Sophia use to miss the commuter train instead of driving on the busy highway during cold winter months?",
+        "pron": "did REYçıl end souFİİa yuus tuu mis dı kıMYUUtır treyn inSTED ov DRAYving on dı Bİzi HAYvey DUUring kould VİNtır manθs",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('ride') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur; 'instead of + V-ing' geçmişteki tercih karşılaştırmasını ifade eder.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'; 'instead of + V-ing' contrasts past choices.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'; 'instead of + V-ing' виражає протиставлення вибору в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Günlük Hayat (Didn't ... use to?)",
+    "tr": "Lucas geceleri güçlü bir el feneri taşımasına rağmen akşam yürüyüşleri sırasında karanlık sokaklardan oldukça korkmuş hissetmez miydi?",
+    "ua": "Хіба́ Лу́кас рані́ше не почува́вся до́сить наля́каним на те́мних ву́лицях під час вечі́рніх прогу́лянок, хоча́ носи́в поту́жний ліхта́рик уночі́?",
+    "uaPron": "hiBA LUkas raNİşe ne poçuVAVsya DOsıt naLYAkanım na TEMnıh VUlıtsyah pid ças veÇİRnih proHUlyanok, hoÇA noSIV poTUJnıy lıhTArık uNOçi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Didn't Lucas used to feel quite frightened on dark streets during evening walks although he carried a strong flashlight at night?",
+        "pron": "Dİdınt LUUkıs yuust tuu fiil kvayt FRAYtınd on daark striits DUUring İİVning vooks oolDOU hii KErid ı strong FLEŞlayt et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Didn't Lucas use to feel quite frightened on dark streets during evening walks although he carried a strong flashlight at night?",
+        "pron": "Dİdınt LUUkıs yuus tuu fiil kvayt FRAYtınd on daark striits DUUring İİVning vooks oolDOU hii KErid ı strong FLEŞlayt et nayt",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Lucas usually feel quite frightened on dark streets during evening walks although he carried a strong flashlight at night?",
+        "pron": "DAZınt LUUkıs YUUjuıli fiil kvayt FRAYtınd on daark striits DUUring İİVning vooks oolDOU hii KErid ı strong FLEŞlayt et nayt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Lucas use to feel quite frightened on dark streets during evening walks although he carried a strong flashlight at night?",
+        "pron": "VOzınt LUUkıs yuus tuu fiil kvayt FRAYtınd on daark striits DUUring İİVning vooks oolDOU hii KErid ı strong FLEŞlayt et nayt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Lucas use to feel quite relaxed on dark streets during evening walks although he carried a strong flashlight at night?",
+        "pron": "Dİdınt LUUkıs yuus tuu fiil kvayt riLEKST on daark striits DUUring İİVning vooks oolDOU hii KErid ı strong FLEŞlayt et nayt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'relaxed' rahatlamış anlamındadır; Türkçe cümledeki 'korkmuş' ('frightened') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla kurulur; 'although' zıtlık bildirir.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'; 'although' expresses contrast.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'; 'although' виражає протиставлення."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Arkadaşlık ve Teknoloji (How did ... use to?)",
+    "tr": "Emily ve Sarah hızlı bir internet bağlantısına sahip olmadan önce önemli proje dosyalarını nasıl paylaşırlardı?",
+    "ua": "Як Е́мілі та Са́ра рані́ше діли́лися важли́вими фа́йлами проє́кту, пе́рш ніж ма́ли шви́дке інтерне́т-з'є́днання?",
+    "uaPron": "yak Emili ta SAra raNİşe diLIlısya vajLIvımı FAYlamı proYEKtu, perş nij MAlı ŞVIDke interNET-zYEDnannya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "How did Emily and Sarah used to share important project files before they had a fast internet connection?",
+        "pron": "hau did Emıli end SErı yuust tuu şeer imPOORtınt PRAcekt faylz biFOOR dey hed ı fest İNtırnet kıNEKşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "How do Emily and Sarah usually share important project files before they had a fast internet connection?",
+        "pron": "hau duu Emıli end SErı YUUjuıli şeer imPOORtınt PRAcekt faylz biFOOR dey hed ı fest İNtırnet kıNEKşın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do ... usually share' günümüzdeki rutini sorar; geçmişteki alışkanlık ('paylaşırlardı') için 'did ... use to share' gerekir."
+      },
+      {
+        "en": "How Emily and Sarah did use to share important project files before they had a fast internet connection?",
+        "pron": "hau Emıli end SErı did yuus tuu şeer imPOORtınt PRAcekt faylz biFOOR dey hed ı fest İNtırnet kıNEKşın",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Emily and Sarah') önce gelmelidir."
+      },
+      {
+        "en": "How did Emily and Sarah use to delete important project files before they had a fast internet connection?",
+        "pron": "hau did Emıli end SErı yuus tuu diLİİT imPOORtınt PRAcekt faylz biFOOR dey hed ı fest İNtırnet kıNEKşın",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'delete' silmek anlamındadır; Türkçe cümledeki 'paylaşırlardı' ('share') anlamını karşılamaz."
+      },
+      {
+        "en": "How did Emily and Sarah use to share important project files before they had a fast internet connection?",
+        "pron": "hau did Emıli end SErı yuus tuu şeer imPOORtınt PRAcekt faylz biFOOR dey hed ı fest İNtırnet kıNEKşın",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile yöntem soruları 'How + did + özne + use to + yalın fiil' kalıbıyla sorulur; 'before' zaman bağlacı iki geçmiş durumu sıraya koyar.",
+    "expEN": "Form manner questions with 'used to' using 'How + did + subject + use to + base verb'; 'before' sequences the two past situations.",
+    "expUA": "Питання про спосіб дії з 'used to' утворюються за формулою 'How + did + підмет + use to + початкове дієслово'; 'before' впорядковує події в минулому."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - İş Hayatı ve Beslenme (Used to + V1)",
+    "tr": "Olivia ve Daniel ofiste geç saatlere kadar her çalıştıklarında birlikte sağlıklı öğle yemekleri paylaşırlardı.",
+    "ua": "Олі́вія та Даніе́ль рані́ше діли́лися здоро́вими обі́дами ра́зом щора́зу, коли́ пі́зно працюва́ли в о́фісі.",
+    "uaPron": "oLİviya ta daniYEL raNİşe diLIlısya zdoROvımı oBIdamı RAzom şçoRAzu, koLI PİZno pratsyuVAlı v Ofisi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Olivia and Daniel use to share healthy lunches together whenever they worked late at the office.",
+        "pron": "ıLİviı end DENyıl yuus tuu şeer HELθi LANçız tıGEdır venEvır dey vörkt leyt et di Ofis",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Olivia and Daniel usually share healthy lunches together whenever they worked late at the office.",
+        "pron": "ıLİviı end DENyıl YUUjuıli şeer HELθi LANçız tıGEdır venEvır dey vörkt leyt et di Ofis",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually share' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to share' gerekir."
+      },
+      {
+        "en": "Olivia and Daniel used to sharing healthy lunches together whenever they worked late at the office.",
+        "pron": "ıLİviı end DENyıl yuust tuu ŞEEring HELθi LANçız tıGEdır venEvır dey vörkt leyt et di Ofis",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('share') kullanılır."
+      },
+      {
+        "en": "Olivia and Daniel used to share healthy lunches together whenever they worked late at the office.",
+        "pron": "ıLİviı end DENyıl yuust tuu şeer HELθi LANçız tıGEdır venEvır dey vörkt leyt et di Ofis",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Olivia and Daniel used to skip healthy lunches together whenever they worked late at the office.",
+        "pron": "ıLİviı end DENyıl yuust tuu skip HELθi LANçız tıGEdır venEvır dey vörkt leyt et di Ofis",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'skip' atlamak/yememek anlamındadır; Türkçe cümledeki 'paylaşırlardı' ('share') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık sona ermiş alışkanlıklar için 'used to + yalın fiil (share)' kullanılır; 'whenever' geçmişte tekrarlanan durumu belirtir.",
+    "expEN": "Use 'used to + base verb (share)' for regular past habits that no longer happen; 'whenever' introduces repeated past occasions.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (share)'; 'whenever' позначає повторювані події в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - Kıyafet ve Hava Durumu (didn't use to)",
+    "tr": "Liam karlı bir kuzey kasabasına taşınana kadar sıcak tutan bir kışlık palto giymezdi.",
+    "ua": "Лі́ам рані́ше не носи́в те́пле зимо́ве пальто́, по́ки не переї́хав до сні́жного півні́чного місте́чка.",
+    "uaPron": "Lİam raNİşe ne noSIV TEple zıMOve palTO, POkı ne pereYİhav do SNİJnoho pivNİÇnoho misTEçka",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Liam didn't used to wear a warm winter coat until he moved to a snowy northern town.",
+        "pron": "Lİİım Dİdınt yuust tuu veer ı voorm VİNtır kout anTİL hii muuvd tuu ı SNOUi NOORdırn taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "Liam didn't use to wear a warm winter coat until he moved to a snowy northern town.",
+        "pron": "Lİİım Dİdınt yuus tuu veer ı voorm VİNtır kout anTİL hii muuvd tuu ı SNOUi NOORdırn taun",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Liam doesn't usually wear a warm winter coat until he moved to a snowy northern town.",
+        "pron": "Lİİım DAZınt YUUjuıli veer ı voorm VİNtır kout anTİL hii muuvd tuu ı SNOUi NOORdırn taun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually wear' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('giymezdi') için 'didn't use to wear' gerekir."
+      },
+      {
+        "en": "Liam wasn't use to wear a warm winter coat until he moved to a snowy northern town.",
+        "pron": "Lİİım VOzınt yuus tuu veer ı voorm VİNtır kout anTİL hii muuvd tuu ı SNOUi NOORdırn taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Liam didn't use to buy a warm winter coat until he moved to a snowy northern town.",
+        "pron": "Lİİım Dİdınt yuus tuu bay ı voorm VİNtır kout anTİL hii muuvd tuu ı SNOUi NOORdırn taun",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'buy' satın almak anlamındadır; Türkçe cümledeki 'giymezdi' ('wear') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'until' bağlacı geçmişteki bir dönüm noktasına kadar süren durumu belirtir.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; 'until' shows when that past habit changed.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; сполучник 'until' вказує на момент зміни звички."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Toplu Taşıma ve Şehir (Did ... use to?)",
+    "tr": "Grace ve Nathan yeni köprü inşa edilmeden önce sabah feribotuna birlikte binerler miydi?",
+    "ua": "Чи Грейс і Не́йтан рані́ше сіда́ли на ра́нковий поро́м ра́зом, пе́рш ніж побудува́ли нови́й міст?",
+    "uaPron": "çı hreys i NEYtan raNİşe siDAlı na RANkovıy poROM RAzom, perş nij pobuduVAlı noVIY mist",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Grace and Nathan use to take the morning ferry together before the new bridge was built?",
+        "pron": "did greys end NEYθın yuus tuu teyk dı MOORning FEri tıGEdır biFOOR dı nyuu bric voz bilt",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Grace and Nathan used to take the morning ferry together before the new bridge was built?",
+        "pron": "did greys end NEYθın yuust tuu teyk dı MOORning FEri tıGEdır biFOOR dı nyuu bric voz bilt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Grace and Nathan usually take the morning ferry together before the new bridge was built?",
+        "pron": "duu greys end NEYθın YUUjuıli teyk dı MOORning FEri tıGEdır biFOOR dı nyuu bric voz bilt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do ... usually take' günümüzdeki rutini sorar; geçmişteki alışkanlık ('binerler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Grace and Nathan use to take the morning ferry together before the new bridge was built?",
+        "pron": "vör greys end NEYθın yuus tuu teyk dı MOORning FEri tıGEdır biFOOR dı nyuu bric voz bilt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Grace and Nathan use to miss the morning ferry together before the new bridge was built?",
+        "pron": "did greys end NEYθın yuus tuu mis dı MOORning FEri tıGEdır biFOOR dı nyuu bric voz bilt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'miss' kaçırmak anlamındadır; Türkçe cümledeki 'binerler miydi' ('take') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur; 'before' zaman bağlacı iki geçmiş durumu sıraya koyar.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'; 'before' sequences the two past situations.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'; 'before' впорядковує події в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Okul Kulübü (Didn't ... use to?)",
+    "tr": "Chloe tiyatro kulübüne katılmadan önce grup tartışmaları sırasında oldukça utangaç hissetmez miydi?",
+    "ua": "Хіба́ Хло́я рані́ше не почува́лася до́сить сором'язли́вою під час групови́х обговоре́нь, пе́рш ніж приєдна́лася до театра́льного клу́бу?",
+    "uaPron": "hiBA HLOya raNİşe ne poçuVAlasya DOsıt soromyazLIvoyu pid ças hrupoVIH obhoVOren, perş nij prıyedNAlasya do teatRALnoho KLUbu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Didn't Chloe used to feel quite shy during group discussions before she joined the drama club?",
+        "pron": "Dİdınt KLOUi yuust tuu fiil kvayt şay DUUring gruup dısKAşınz biFOOR şii coynd dı DRAmı klab",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Chloe usually feel quite shy during group discussions before she joined the drama club?",
+        "pron": "DAZınt KLOUi YUUjuıli fiil kvayt şay DUUring gruup dısKAşınz biFOOR şii coynd dı DRAmı klab",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Wasn't Chloe use to feel quite shy during group discussions before she joined the drama club?",
+        "pron": "VOzınt KLOUi yuus tuu fiil kvayt şay DUUring gruup dısKAşınz biFOOR şii coynd dı DRAmı klab",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Chloe use to feel quite proud during group discussions before she joined the drama club?",
+        "pron": "Dİdınt KLOUi yuus tuu fiil kvayt praud DUUring gruup dısKAşınz biFOOR şii coynd dı DRAmı klab",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'proud' gururlu anlamındadır; Türkçe cümledeki 'utangaç' ('shy') anlamını karşılamaz."
+      },
+      {
+        "en": "Didn't Chloe use to feel quite shy during group discussions before she joined the drama club?",
+        "pron": "Dİdınt KLOUi yuus tuu fiil kvayt şay DUUring gruup dısKAşınz biFOOR şii coynd dı DRAmı klab",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla kurulur; 'before' zaman bağlacı değişim anını gösterir.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'; 'before' marks the turning point.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'; 'before' вказує на момент змін."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Arkadaşlık ve Yaşam Yeri (Where did ... use to?)",
+    "tr": "Julia ve David kıyının yakınında yaşarken eski arkadaşlarıyla nerede buluşurlardı?",
+    "ua": "Де Джу́лія та Де́від рані́ше зустріча́лися зі свої́ми стари́ми дру́зями, коли́ жи́ли побли́зу узбере́жжя?",
+    "uaPron": "de DJUliya ta DEvid raNİşe zustriÇAlısya zi svoYİmı staRImı DRUzyamı, koLI Jılı pobLIzu uzbeREjjya",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where did Julia and David used to meet their old friends when they lived near the coast?",
+        "pron": "veır did CUUliı end DEYvıd yuust tuu miit deır ould frendz ven dey livd niır dı koust",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Where do Julia and David usually meet their old friends when they lived near the coast?",
+        "pron": "veır duu CUUliı end DEYvıd YUUjuıli miit deır ould frendz ven dey livd niır dı koust",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do ... usually meet' günümüzdeki rutini sorar; geçmişteki alışkanlık ('buluşurlardı') için 'did ... use to meet' gerekir."
+      },
+      {
+        "en": "Where did Julia and David use to meet their old friends when they lived near the coast?",
+        "pron": "veır did CUUliı end DEYvıd yuus tuu miit deır ould frendz ven dey livd niır dı koust",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Julia and David did use to meet their old friends when they lived near the coast?",
+        "pron": "veır CUUliı end DEYvıd did yuus tuu miit deır ould frendz ven dey livd niır dı koust",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Julia and David') önce gelmelidir."
+      },
+      {
+        "en": "Where did Julia and David use to help their old friends when they lived near the coast?",
+        "pron": "veır did CUUliı end DEYvıd yuus tuu help deır ould frendz ven dey livd niır dı koust",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'help' yardım etmek anlamındadır; Türkçe cümledeki 'buluşurlardı' ('meet') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile yer soruları 'Where + did + özne + use to + yalın fiil' kalıbıyla sorulur; 'when' geçmişteki yaşam dönemini tanımlar.",
+    "expEN": "Form place questions with 'used to' using 'Where + did + subject + use to + base verb'; 'when' defines the past timeframe.",
+    "expUA": "Питання про місце з 'used to' утворюються за формулою 'Where + did + підмет + use to + початкове дієслово'; 'when' уточнює період у минулому."
+  },
+{
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumlu - Oyun ve Hava Durumu (Used to + V1)",
+    "tr": "Sarah ve Nathan şiddetli yağmur dışarı çıkmalarını her engellediğinde birlikte masa oyunları oynarlardı.",
+    "ua": "Са́ра та Не́йтан рані́ше гра́ли в насті́льні і́гри ра́зом щора́зу, коли́ си́льний дощ заважа́в їм ви́йти наву́лицю.",
+    "uaPron": "SAra ta NEYtan raNİşe HRAlı v nasTİLni İhrı RAzom şçoRAzu, koLI SILnıy doşç zavaJAV yim VIYti naVUlıtsyu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Sarah and Nathan use to play board games together whenever heavy rain stopped them from going outside.",
+        "pron": "SErı end NEYθın yuus tuu pley boord geymz tıGEdır venEvır HEvi reyn stapt dem fram GOUing autSAYD",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumlu geçmiş alışkanlık cümlelerinde 'use to' değil, mutlaka '-d' takısıyla 'used to' kullanılır."
+      },
+      {
+        "en": "Sarah and Nathan used to play board games together whenever heavy rain stopped them from going outside.",
+        "pron": "SErı end NEYθın yuust tuu pley boord geymz tıGEdır venEvır HEvi reyn stapt dem fram GOUing autSAYD",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah and Nathan usually play board games together whenever heavy rain stopped them from going outside.",
+        "pron": "SErı end NEYθın YUUjuıli pley boord geymz tıGEdır venEvır HEvi reyn stapt dem fram GOUing autSAYD",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'usually play' günümüzde devam eden bir rutini anlatır; geçmişteki alışkanlık için 'used to play' gerekir."
+      },
+      {
+        "en": "Sarah and Nathan used to playing board games together whenever heavy rain stopped them from going outside.",
+        "pron": "SErı end NEYθın yuust tuu PLEYing boord geymz tıGEdır venEvır HEvi reyn stapt dem fram GOUing autSAYD",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'used to' kalıbından sonra fiil '-ing' almaz, yalın halde ('play') kullanılır."
+      },
+      {
+        "en": "Sarah and Nathan used to avoid board games together whenever heavy rain stopped them from going outside.",
+        "pron": "SErı end NEYθın yuust tuu ıVOYD boord geymz tıGEdır venEvır HEvi reyn stapt dem fram GOUing autSAYD",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'avoid' kaçınmak anlamındadır; Türkçe cümledeki 'oynarlardı' ('play') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "Geçmişte düzenli olarak yapılan ama artık sona ermiş alışkanlıklar için 'used to + yalın fiil (play)' kullanılır; 'whenever' geçmişte tekrarlanan durumu belirtir.",
+    "expEN": "Use 'used to + base verb (play)' for regular past habits that no longer happen; 'whenever' introduces repeated past occasions.",
+    "expUA": "Для регулярних звичок у минулому, які вже припинилися, вживається 'used to + початкове дієслово (play)'; 'whenever' позначає повторювані події в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz - İş Hayatı ve Beslenme (didn't use to)",
+    "tr": "David öğleden sonraki toplantılar sırasında acıkmaya başlayana kadar işe sağlıklı atıştırmalıklar getirmezdi.",
+    "ua": "Де́від рані́ше не прино́сив здоро́ві переку́си на робо́ту, по́ки не поча́в відчува́ти го́лод під час пообі́дніх зу́стрічей.",
+    "uaPron": "DEvid raNİşe ne prıNOsıv zdoROvi pereKUsı na roBOtu, POkı ne poÇAV vidçuVAtı HOlod pid ças pooBİDnih ZUstriçey",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "David didn't used to bring healthy snacks to work until he started feeling hungry during afternoon meetings.",
+        "pron": "DEYvıd Dİdınt yuust tuu bring HELθi sneks tuu vörk anTİL hii STAARtıd Fİİling HANGri DUUring efTırNUUN Mİİtingz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz cümlede 'didn't' yardımcı fiili geldiği için 'used' kelimesindeki '-d' düşer; 'didn't use to' yazılmalıdır."
+      },
+      {
+        "en": "David doesn't usually bring healthy snacks to work until he started feeling hungry during afternoon meetings.",
+        "pron": "DEYvıd DAZınt YUUjuıli bring HELθi sneks tuu vörk anTİL hii STAARtıd Fİİling HANGri DUUring efTırNUUN Mİİtingz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'doesn't usually bring' şimdiki zaman alışkanlığını anlatır; geçmişteki durum ('getirmezdi') için 'didn't use to bring' gerekir."
+      },
+      {
+        "en": "David wasn't use to bring healthy snacks to work until he started feeling hungry during afternoon meetings.",
+        "pron": "DEYvıd VOzınt yuus tuu bring HELθi sneks tuu vörk anTİL hii STAARtıd Fİİling HANGri DUUring efTırNUUN Mİİtingz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuzunda 'wasn't' değil 'didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "David didn't use to bring healthy snacks to work until he started feeling hungry during afternoon meetings.",
+        "pron": "DEYvıd Dİdınt yuus tuu bring HELθi sneks tuu vörk anTİL hii STAARtıd Fİİling HANGri DUUring efTırNUUN Mİİtingz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "David didn't use to sell healthy snacks to work until he started feeling hungry during afternoon meetings.",
+        "pron": "DEYvıd Dİdınt yuus tuu sel HELθi sneks tuu vörk anTİL hii STAARtıd Fİİling HANGri DUUring efTırNUUN Mİİtingz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'sell' satmak anlamındadır; Türkçe cümledeki 'getirmezdi' ('bring') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' yapısının olumsuz hali 'didn't use to + yalın fiil' şeklindedir; 'until' bağlacı geçmişteki bir dönüm noktasına kadar süren durumu belirtir.",
+    "expEN": "The negative form of 'used to' is 'didn't use to + base verb'; 'until' shows when that past habit changed.",
+    "expUA": "Заперечна форма 'used to' утворюється як 'didn't use to + початкове дієслово'; сполучник 'until' вказує на момент зміни звички."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Evet/Hayır Sorusu - Günlük Hayat ve Ulaşım (Did ... use to?)",
+    "tr": "Kevin ve Julia bisikletlerini satın almadan önce akşam derslerinden sonra birlikte eve yürürler miydi?",
+    "ua": "Чи Ке́він і Джу́лія рані́ше ходи́ли додо́му пі́шки ра́зом пі́сля вечі́рніх заня́ть, пе́рш ніж купи́ли свої́ велосипе́ди?",
+    "uaPron": "çı KEvin i DJUliya raNİşe hoDIlı doDOmu PİŞkı RAzom PİSlya veÇİRnih zaNYAT, perş nij kuPIlı svoYİ velosıPEdı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Did Kevin and Julia use to walk home together after evening classes before they bought their bicycles?",
+        "pron": "did KEvın end CUUliı yuus tuu vook houm tıGEdır AFtır İİVning KLESız biFOOR dey boot deır BAYsıkılz",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Did Kevin and Julia used to walk home together after evening classes before they bought their bicycles?",
+        "pron": "did KEvın end CUUliı yuust tuu vook houm tıGEdır AFtır İİVning KLESız biFOOR dey boot deır BAYsıkılz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Did' yardımcı fiili kullanıldığında 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Do Kevin and Julia usually walk home together after evening classes before they bought their bicycles?",
+        "pron": "duu KEvın end CUUliı YUUjuıli vook houm tıGEdır AFtır İİVning KLESız biFOOR dey boot deır BAYsıkılz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Do ... usually walk' günümüzdeki rutini sorar; geçmişteki alışkanlık ('yürürler miydi') için 'Did ... use to' gerekir."
+      },
+      {
+        "en": "Were Kevin and Julia use to walk home together after evening classes before they bought their bicycles?",
+        "pron": "vör KEvın end CUUliı yuus tuu vook houm tıGEdır AFtır İİVning KLESız biFOOR dey boot deır BAYsıkılz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Fiil sorularında 'Were' değil 'Did' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Did Kevin and Julia use to drive home together after evening classes before they bought their bicycles?",
+        "pron": "did KEvın end CUUliı yuus tuu drayv houm tıGEdır AFtır İİVning KLESız biFOOR dey boot deır BAYsıkılz",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'drive' araba sürmek anlamındadır; Türkçe cümledeki 'yürürler miydi' ('walk') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile Evet/Hayır soruları 'Did + özne + use to + yalın fiil' kalıbıyla kurulur; 'before' zaman bağlacı iki geçmiş durumu sıraya koyar.",
+    "expEN": "Form Yes/No questions with 'used to' using 'Did + subject + use to + base verb'; 'before' sequences the two past situations.",
+    "expUA": "Загальні питання з 'used to' будуються за формулою 'Did + підмет + use to + початкове дієслово'; 'before' впорядковує події в минулому."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Olumsuz Soru - Duygular ve Eğitim (Didn't ... use to?)",
+    "tr": "Rachel okulda büyük grupların önünde konuşmadan önce oldukça gergin hissetmez miydi?",
+    "ua": "Хіба́ Ре́йчел рані́ше не почува́лася до́сить нерво́вою пе́ред ви́ступом пе́ред вели́кими гру́пами в шко́лі?",
+    "uaPron": "hiBA REYçel raNİşe ne poçuVAlasya DOsıt nerVOvoyu PEred VIStupom PEred veLIkımı HRUpamı v ŞKOli",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Didn't Rachel used to feel quite nervous before speaking in front of large groups at school?",
+        "pron": "Dİdınt REYçıl yuust tuu fiil kvayt NÖRvıs biFOOR SPİİking in frant ov laarc gruups et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Olumsuz soru cümlesinde 'Didn't' yardımcı fiili bulunduğu için 'used' değil 'use to' yazılmalıdır."
+      },
+      {
+        "en": "Doesn't Rachel usually feel quite nervous before speaking in front of large groups at school?",
+        "pron": "DAZınt REYçıl YUUjuıli fiil kvayt NÖRvıs biFOOR SPİİking in frant ov laarc gruups et skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'Doesn't ... usually' şimdiki zamanı sorar; geçmişteki durum ('hissetmez miydi') için 'Didn't ... use to' gerekir."
+      },
+      {
+        "en": "Didn't Rachel use to feel quite nervous before speaking in front of large groups at school?",
+        "pron": "Dİdınt REYçıl yuus tuu fiil kvayt NÖRvıs biFOOR SPİİking in frant ov laarc gruups et skuul",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Wasn't Rachel use to feel quite nervous before speaking in front of large groups at school?",
+        "pron": "VOzınt REYçıl yuus tuu fiil kvayt NÖRvıs biFOOR SPİİking in frant ov laarc gruups et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Geçmiş alışkanlık olumsuz sorularında 'Wasn't' değil 'Didn't' yardımcı fiili kullanılır."
+      },
+      {
+        "en": "Didn't Rachel use to feel quite confident before speaking in front of large groups at school?",
+        "pron": "Dİdınt REYçıl yuus tuu fiil kvayt KANfıdınt biFOOR SPİİking in frant ov laarc gruups et skuul",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'confident' kendinden emin anlamındadır; Türkçe cümledeki 'gergin' ('nervous') anlamını karşılamaz."
+      }
+    ],
+    "expTR": "'Used to' ile olumsuz sorular 'Didn't + özne + use to + yalın fiil?' kalıbıyla kurulur; 'before + V-ing' geçmişteki eylem öncesini belirtir.",
+    "expEN": "Form negative questions with 'used to' using 'Didn't + subject + use to + base verb?'; 'before + V-ing' sets the sequence.",
+    "expUA": "Заперечні питання з 'used to' утворюються за формулою 'Didn't + підмет + use to + початкове дієслово?'; 'before + V-ing' позначає передування дії."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "USED_TO",
+    "category": "Geçmiş Alışkanlık Wh- Sorusu - Ev Hayatı ve Mutfak (What did ... use to?)",
+    "tr": "Daniel ve Sophia şu küçük dairede yaşarken akşam yemeği için ne pişirirlerdi?",
+    "ua": "Що Даніе́ль і Софі́я рані́ше готува́ли на вече́рю, коли́ жи́ли в тій мале́нькій кварти́рі?",
+    "uaPron": "şço daniYEL i soFİya raNİşe hotuVAlı na veÇEryu, koLI Jılı v tiy maLENkiy kvarTIri",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What did Daniel and Sophia used to cook for dinner when they lived in that small apartment?",
+        "pron": "vat did DENyıl end souFİİa yuust tuu kuk for Dİnır ven dey livd in det smool ıPAARTmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'did' yardımcı fiili bulunduğu için 'used' kelimesindeki '-d' düşer; 'use to' yazılmalıdır."
+      },
+      {
+        "en": "What do Daniel and Sophia usually cook for dinner when they lived in that small apartment?",
+        "pron": "vat duu DENyıl end souFİİa YUUjuıli kuk for Dİnır ven dey livd in det smool ıPAARTmınt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'do ... usually cook' günümüzdeki rutini sorar; geçmişteki alışkanlık ('pişirirlerdi') için 'did ... use to cook' gerekir."
+      },
+      {
+        "en": "What Daniel and Sophia did use to cook for dinner when they lived in that small apartment?",
+        "pron": "vat DENyıl end souFİİa did yuus tuu kuk for Dİnır ven dey livd in det smool ıPAARTmınt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Doğrudan soru cümlelerinde 'did' yardımcı fiili özneden ('Daniel and Sophia') önce gelmelidir."
+      },
+      {
+        "en": "What did Daniel and Sophia use to order for dinner when they lived in that small apartment?",
+        "pron": "vat did DENyıl end souFİİa yuus tuu OORdır for Dİnır ven dey livd in det smool ıPAARTmınt",
+        "tag": "Anlam Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'order' sipariş etmek anlamındadır; Türkçe cümledeki 'pişirirlerdi' ('cook') anlamını karşılamaz."
+      },
+      {
+        "en": "What did Daniel and Sophia use to cook for dinner when they lived in that small apartment?",
+        "pron": "vat did DENyıl end souFİİa yuus tuu kuk for Dİnır ven dey livd in det smool ıPAARTmınt",
+        "tag": "Used to (Geçmiş Alışkanlık)",
+        "tagClass": "kt-usedto",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Used to' ile nesne soruları 'What + did + özne + use to + yalın fiil' kalıbıyla sorulur; 'when' geçmişteki yaşam dönemini tanımlar.",
+    "expEN": "Form object questions with 'used to' using 'What + did + subject + use to + base verb'; 'when' defines the past timeframe.",
+    "expUA": "Питання про об'єкт дії з 'used to' утворюються за формулою 'What + did + підмет + use to + початкове дієслово'; 'when' уточнює період у минулому."
+  },
+
 ];
