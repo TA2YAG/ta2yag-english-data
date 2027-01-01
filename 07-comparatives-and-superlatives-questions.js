@@ -63456,7 +63456,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Şehir merkezi otobüsü daha eski olmasına rağmen, yeni havaalanı treni kadar rahattır.",
     "ua": "Хоча́ авто́бус у це́нтрі мі́ста старі́ший, він та́кий са́мий комфо́ртний, як і нови́й по́тяг до аеропо́рту.",
@@ -63505,7 +63505,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Dağ yolu dün buzlu olduğu için, yerel sürücüler her zamanki kadar hızlı seyahat etmedi.",
     "ua": "Оскі́льки гірська́ доро́га вчо́ра була́ слизько́ю, місце́ві водії́ не ї́хали так шви́дко, як зазвича́й.",
@@ -63554,7 +63554,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Takım doktorumuz güvenlik kurallarını açıkladığında, genç yüzücüler kıdemli sporcular kadar dikkatli şekilde ısınır.",
     "ua": "Коли́ лі́кар на́шої кома́нди поясню́є пра́вила безпе́ки, молоді́ плавці́ розмина́ються так са́мо ува́жно, як і ста́рші спортсме́ни.",
@@ -63603,7 +63603,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu küçük ahşap sandalye sade görünmesine rağmen, deri kanepe kadar pahalı değildir.",
     "ua": "По́при те що цей мале́нький дерев'я́ний стіле́ць вигляда́є про́сто, він не та́кий дороги́й, як шкіряни́й дива́н.",
@@ -63652,7 +63652,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Antrenörümüz yeni pas çalışmaları öğrettiğinden beri, genç oyuncularımız rakip takımımız kadar iyi performans gösteriyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х вправ із переда́ч, на́ші молоді́ гравці́ виступа́ють так са́мо до́бре, як і на́ша кома́нда-супе́рник.",
@@ -63701,7 +63701,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece otobüsü şehir merkezinden daha yavaş geçmesine rağmen, yeni havaalanı treni kadar güvenlidir.",
     "ua": "Хоча́ нічни́й авто́бус ї́де че́рез центр мі́ста пові́льніше, він та́кий са́мий безпе́чний, як і нови́й по́тяг до аеропо́рту.",
@@ -63750,7 +63750,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Komşumuz dün gece erken uyuduğu için, genç müzisyenler oturma odasında her zamanki kadar yüksek sesle çalmadı.",
     "ua": "Оскі́льки наш сусі́д учо́ра вве́чері ра́но ліг спа́ти, молоді́ музика́нти не гра́ли у віта́льні так гу́чно, як зазвича́й.",
@@ -63799,7 +63799,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler zor sorular sorduğunda, mağaza müdürümüz kıdemli satış danışmanı kadar sabırlı şekilde dinler.",
     "ua": "Коли́ нові́ кліє́нти ста́влять складні́ запита́ння, ме́неджер на́шого магази́ну слу́хає так са́мо терпля́че, як і ста́рший консульта́нт.",
@@ -63848,7 +63848,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Şehir merkezindeki yeni kafe hafta içi kalabalık olmasına rağmen, üniversite kantini kadar ucuz değildir.",
     "ua": "По́при те що нове́ кафе́ в це́нтрі мі́ста перепо́внене в бу́дні, воно́ не та́ке деше́ве, як університе́тська їда́льня.",
@@ -63897,7 +63897,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Antrenörümüz havuzda yeni dönüş teknikleri öğrettiğinden beri, genç yüzücülerimiz kıdemli takım arkadaşlarımız kadar hızlı yüzüyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х те́хнік поворо́ту в басе́йні, на́ші молоді́ плавці́ пливу́ть так са́мо шви́дко, як і на́ші ста́рші това́риші по кома́нді.",
@@ -63946,7 +63946,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Şehir merkezindeki metro istasyonu kalabalık olmasına rağmen, yeni elektrikli tren bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ ста́нція метро́ в це́нтрі мі́ста перепо́внена, нови́й електри́чний по́тяг та́кий са́мий ти́хий, як і бібліоте́ка.",
@@ -63995,7 +63995,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Sınıf mikrofonu dün bozuk olduğu için, tarih profesörümüz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки аудито́рний мікрофо́н учо́ра був злама́ний, наш профе́сор істо́рії не говори́в так чі́тко, як зазвича́й.",
@@ -64044,7 +64044,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım mühendisimiz mobil uygulamayı güncellediğinde, yeni müşteriler düzenli alışveriş yapanlar kadar kolayca market siparişi verir.",
     "ua": "Коли́ наш інжене́р-програмі́ст оновлю́є мобі́льний дода́ток, нові́ кліє́нти замовля́ють проду́кти так са́мо ле́гко, як і пості́йні покупці́.",
@@ -64093,7 +64093,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu modern alüminyum dizüstü bilgisayar büyük görünmesine rağmen, eski sırt çantam kadar ağır değildir.",
     "ua": "По́при те що цей суча́сний алюмі́нієвий ноутбу́к вигляда́є вели́ким, він не та́кий важки́й, як мій ста́рий рюкза́к.",
@@ -64142,7 +64142,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz yeni sabah antrenmanları planladığından beri, genç oyuncularımız kıdemli kaptanlarımız kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер спланува́в нові́ ра́нкові тренува́ння, на́ші молоді́ гравці́ працю́ють так са́мо напо́легливо, як і на́ші ста́рші капіта́ни.",
@@ -64191,7 +64191,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski mahalle treni daha yavaş hareket etmesine rağmen, yeni metro hattı kadar temizdir.",
     "ua": "Хоча́ ста́рий райо́нний по́тяг ру́хається пові́льніше, він та́кий са́мий чи́стий, як і нова́ лі́нія метро́.",
@@ -64240,7 +64240,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as slowly as)",
     "tr": "Şehir merkezindeki trafik dün gece açık olduğu için, taksi şoförümüz her zamanki kadar yavaş sürmedi.",
     "ua": "Оскі́льки рух у це́нтрі мі́ста вчо́ра вве́чері був ві́льним, наш воді́й таксі́ не ї́хав так пові́льно, як зазвича́й.",
@@ -64289,7 +64289,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni müşteriler yerel mağazamızı aradığında, genç asistanımız kıdemli müdürümüz kadar nazik şekilde konuşur.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують до на́шого місце́вого магази́ну, наш молоди́й асисте́нт гово́рить так са́мо вві́чливо, як і наш ста́рший ме́неджер.",
@@ -64338,7 +64338,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu ince pamuklu ceket rahat görünmesine rağmen, kalın kışlık paltom kadar sıcak değildir.",
     "ua": "По́при те що ця тонка́ баво́вняна ку́ртка вигляда́є комфо́ртною, вона́ не та́ка те́пла, як моє́ товсте́ зимо́ве пальто́.",
@@ -64387,7 +64387,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz yeni sabah kurallarını açıkladığından beri, genç yüzücülerimiz kıdemli takım kaptanlarımız kadar erken geliyor.",
     "ua": "Відто́ді як наш тре́нер поясни́в нові́ ра́нкові пра́вила, на́ші молоді́ плавці́ прихо́дять так са́мо ра́но, як і на́ші ста́рші капіта́ни кома́нди.",
@@ -64436,7 +64436,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Yerel tren şehir merkezine daha uzun sürede gitmesine rağmen, ekspres havaalanı otobüsü kadar rahattır.",
     "ua": "Хоча́ місце́вий по́тяг ї́де до це́нтру мі́ста до́вше, він та́кий са́мий комфо́ртний, як і експре́с-авто́бус до аеропо́рту.",
@@ -64485,7 +64485,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Ofis interneti bu sabah yavaş olduğu için, ekibimiz raporları her zamanki kadar hızlı bitirmedi.",
     "ua": "Оскі́льки о́фісний інтерне́т сього́дні вра́нці працюва́в пові́льно, на́ша кома́нда не закінчи́ла зві́ти так шви́дко, як зазвича́й.",
@@ -64534,7 +64534,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Fitness antrenörümüz yeni egzersizler gösterdiğinde, genç koşucular kıdemli sporcularımız kadar dikkatli şekilde esner.",
     "ua": "Коли́ наш фі́тнес-тре́нер пока́зує нові́ впра́ви, молоді́ бігуни́ розтя́гуються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -64583,7 +64583,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu taze meyve pazarı modern görünmesine rağmen, şehir merkezindeki mağaza kadar pahalı değildir.",
     "ua": "По́при те що цей ри́нок сві́жих фру́ктів вигляда́є суча́сним, він не та́кий дороги́й, як магази́н у це́нтрі мі́ста.",
@@ -64632,7 +64632,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Müzik öğretmenimiz faydalı çalışma ipuçları paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi piyano çalıyor.",
     "ua": "Відто́ді як наш учи́тель му́зики поділи́вся кори́сними пора́дами для заня́ть, молоді́ у́чні гра́ють на піані́но так са́мо до́бре, як і ста́рші у́чні.",
@@ -64681,7 +64681,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Akşam otobüsü şehir merkezine daha uzun sürede gitmesine rağmen, ekspres havaalanı treni kadar güvenlidir.",
     "ua": "Хоча́ вечі́рній авто́бус ї́де до це́нтру мі́ста до́вше, він та́кий са́мий безпе́чний, як і експре́с-по́тяг до аеропо́рту.",
@@ -64730,7 +64730,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Komşumuz dün gece erken uyuduğu için, genç müzisyenler her zamanki kadar yüksek sesle çalmadı.",
     "ua": "Оскі́льки наш сусі́д учо́ра вве́чері ра́но ліг спа́ти, молоді́ музика́нти не гра́ли так гу́чно, як зазвича́й.",
@@ -64779,7 +64779,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni misafirler otelimize geldiğinde, genç resepsiyonistimiz kıdemli müdürümüz kadar nazik şekilde herkesi karşılar.",
     "ua": "Коли́ нові́ го́сті прибува́ють до на́шого готе́лю, наш молоди́й адміністра́тор віта́є всі́х так са́мо вві́чливо, як і наш ста́рший ме́неджер.",
@@ -64828,7 +64828,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Köşedeki fırın hafta sonları yoğun olmasına rağmen, merkez tren istasyonu kadar gürültülü değildir.",
     "ua": "По́при те що кутова́ пека́рня заванта́жена у вихідні́, вона́ не така́ гучна́, як центра́льний залізни́чний вокза́л.",
@@ -64877,7 +64877,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz sabah programını değiştirdiğinden beri, genç koşucularımız kıdemli takım kaptanlarımız kadar erken piste geliyor.",
     "ua": "Відто́ді як наш тре́нер зміни́в ра́нковий ро́зклад, на́ші молоді́ бігуни́ прихо́дять на дорі́жку так са́мо ра́но, як і на́ші ста́рші капіта́ни кома́нди.",
@@ -64926,7 +64926,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki istasyon kalabalık olmasına rağmen, yeni elektrikli otobüs bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ нічна́ ста́нція в це́нтрі мі́ста перепо́внена, нови́й електри́чний авто́бус та́кий са́мий ти́хий, як і бібліоте́ка.",
@@ -64975,7 +64975,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Toplantı odası hoparlörü dün bozuk olduğu için, proje yöneticimiz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки дина́мік у кімна́ті для перегово́рів учо́ра був злама́ний, наш керівни́к прое́кту не говори́в так чі́тко, як зазвича́й.",
@@ -65024,7 +65024,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım geliştiricimiz ödeme sayfasını güncellediğinde, yeni kullanıcılar düzenli alışveriş yapanlar kadar kolayca kitap siparişi verir.",
     "ua": "Коли́ наш розро́бник програ́много забезпе́чення оновлю́є сторі́нку опла́ти, нові́ користувачі́ замовля́ють кни́ги так са́мо ле́гко, як і пості́йні покупці́.",
@@ -65073,7 +65073,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni kumaş bavul büyük görünmesine rağmen, eski deri çantam kadar ağır değildir.",
     "ua": "По́при те що ця нова́ ткани́нна валі́за вигляда́є вели́кою, вона́ не та́ка важка́, як моя́ стара́ шкіряна́ су́мка.",
@@ -65122,7 +65122,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz havuzda yeni antrenman hedefleri belirlediğinden beri, genç yüzücülerimiz kıdemli takım kaptanlarımız kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер встанови́в нові́ тренува́льні ці́лі в басе́йні, на́ші молоді́ плавці́ трену́ються так са́мо напо́легливо, як і на́ші ста́рші капіта́ни кома́нди.",
@@ -65171,7 +65171,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Bölgesel otobüs kıyı boyunca daha uzun sürede gitmesine rağmen, yeni ekspres tren kadar rahattır.",
     "ua": "Хоча́ регіона́льний авто́бус ї́де вздовж узбере́жжя до́вше, він та́кий са́мий комфо́ртний, як і нови́й експре́с-по́тяг.",
@@ -65220,7 +65220,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Ofis interneti dün sabah yavaş olduğu için, ekibimiz raporları her zamanki kadar hızlı göndermedi.",
     "ua": "Оскі́льки о́фісний інтерне́т учо́ра вра́нці працюва́в пові́льно, на́ша кома́нда не надісла́ла зві́ти так шви́дко, як зазвича́й.",
@@ -65269,7 +65269,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Baş aşçımız akşam yemeği için taze yemekler hazırladığında, genç aşçılarımız kıdemli şeflerimiz kadar dikkatli şekilde sebze doğrar.",
     "ua": "Коли́ наш шеф-ку́хар готу́є сві́жі стра́ви на вече́рю, на́ші молоді́ кухарі́ наріза́ють о́вочі так са́мо ува́жно, як і ста́рші ше́фи.",
@@ -65318,7 +65318,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu el yapımı deri çanta şık görünmesine rağmen, tasarımcı paltosu kadar pahalı değildir.",
     "ua": "По́при те що ця шкіряна́ су́мка ручно́ї робо́ти вигляда́є сти́льно, вона́ не така́ дорога́, як диза́йнерське пальто́.",
@@ -65367,7 +65367,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Müzik öğretmenimiz yeni çalışma ipuçları paylaştığından beri, genç öğrencilerimiz kıdemli öğrenciler kadar iyi gitar çalıyor.",
     "ua": "Відто́ді як наш учи́тель му́зики поділи́вся нови́ми пора́дами для заня́ть, на́ші молоді́ у́чні гра́ють на гіта́рі так са́мо до́бре, як і ста́рші у́чні.",
@@ -65416,7 +65416,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Yerel metro şehir merkezine daha uzun sürede gitmesine rağmen, ekspres havaalanı treni kadar rahattır.",
     "ua": "Хоча́ місце́ве метро́ ї́де до це́нтру мі́ста до́вше, воно́ таке́ са́ме комфо́ртне, як і експре́с-по́тяг до аеропо́рту.",
@@ -65465,7 +65465,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Kütüphane bilgisayarı bu öğleden sonra yavaş olduğu için, araştırma grubumuz görevleri her zamanki kadar hızlı bitirmedi.",
     "ua": "Оскі́льки бібліоте́чний комп'ю́тер сього́дні по́полудні працюва́в пові́льно, на́ша дослі́дницька гру́па не закінчи́ла завда́ння так шви́дко, як зазвича́й.",
@@ -65514,7 +65514,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Antrenörümüz yeni güvenlik alışkanlıklarını açıkladığında, genç yüzücüler kıdemli sporcularımız kadar dikkatli şekilde ısınır.",
     "ua": "Коли́ наш тре́нер поясню́є нові́ зви́чки безпе́ки, молоді́ плавці́ розмина́ються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -65563,7 +65563,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Şehir merkezindeki bu modern kafe şık görünmesine rağmen, otel restoranı kadar pahalı değildir.",
     "ua": "По́при те що це суча́сне кафе́ в це́нтрі мі́ста вигляда́є сти́льно, воно́ не таке́ дороге́, як готе́льний рестора́н.",
@@ -65612,7 +65612,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Öğretmenimiz faydalı çalışma alışkanlıkları paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi kompozisyon yazıyor.",
     "ua": "Відто́ді як наш учи́тель поділи́вся кори́сними зви́чками навча́ння, молоді́ у́чні пи́шуть тво́ри так са́мо до́бре, як і ста́рші у́чні.",
@@ -65661,7 +65661,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki metro daha kalabalık olmasına rağmen, yeni havaalanı otobüsü kadar güvenlidir.",
     "ua": "Хоча́ нічне́ метро́ в це́нтрі мі́ста більш перепо́внене, воно́ таке́ са́ме безпе́чне, як і нови́й авто́бус до аеропо́рту.",
@@ -65710,7 +65710,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Bebek dün gece üst katta erken uyuduğu için, komşularımız oturma odasında her zamanki kadar yüksek sesle konuşmadı.",
     "ua": "Оскі́льки немовля́ вчо́ра вве́чері ра́но засну́ло нагорі́, на́ші сусі́ди не розмовля́ли у віта́льні так гу́чно, як зазвича́й.",
@@ -65759,7 +65759,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler çevrimiçi destek masamızı aradığında, genç çalışanımız kıdemli ekip liderimiz kadar sabırlı şekilde dinler.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують до на́шої онла́йн-служби підтри́мки, наш молоди́й працівни́к слу́хає так са́мо терпля́че, як і наш ста́рший лі́дер кома́нди.",
@@ -65808,7 +65808,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni mahalle fırını her sabah kalabalık olmasına rağmen, büyük süpermarket kadar ucuz değildir.",
     "ua": "По́при те що ця нова́ райо́нна пека́рня перепо́внена щора́нку, вона́ не та́ка деше́ва, як вели́кий суперма́ркет.",
@@ -65857,7 +65857,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Antrenörümüz stadyumda yeni koşu adımları öğrettiğinden beri, genç sporcularımız kıdemli takım arkadaşlarımız kadar hızlı koşuyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х бігови́х кро́ків на стадіо́ні, на́ші молоді́ спортсме́ни бі́гають так са́мо шви́дко, як і на́ші ста́рші това́риші по кома́нді.",
@@ -65906,7 +65906,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki cadde kalabalık olmasına rağmen, yeni elektrikli metro bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ нічна́ ву́лиця в це́нтрі мі́ста перепо́внена, нове́ електри́чне метро́ таке́ са́ме ти́хе, як і бібліоте́ка.",
@@ -65955,7 +65955,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Sınıf hoparlörü dün bozuk olduğu için, bilim profesörümüz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки аудито́рний дина́мік учо́ра був злама́ний, наш профе́сор нау́ки не говори́в так чі́тко, як зазвича́й.",
@@ -66004,7 +66004,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım mühendisimiz arama çubuğunu güncellediğinde, yeni müşteriler düzenli alışveriş yapanlar kadar kolayca taze yiyecek bulur.",
     "ua": "Коли́ наш інжене́р-програмі́ст оновлю́є рядо́к по́шуку, нові́ кліє́нти знахо́дять сві́жу ї́жу так са́мо ле́гко, як і пості́йні покупці́.",
@@ -66053,7 +66053,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni alüminyum masa büyük görünmesine rağmen, eski ahşap kitaplığım kadar ağır değildir.",
     "ua": "По́при те що цей нови́й алюмі́нієвий стіл вигляда́є вели́ким, він не та́кий важки́й, як моя́ стара́ дерев'я́на книжко́ва ша́фа.",
@@ -66102,7 +66102,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz havuzda yeni takım hedefleri belirlediğinden beri, genç yüzücülerimiz kıdemli kaptanlarımız kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер встанови́в нові́ кома́ндні ці́лі в басе́йні, на́ші молоді́ плавці́ працю́ють так са́мо напо́легливо, як і на́ші ста́рші капіта́ни.",
@@ -66151,7 +66151,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski mahalle otobüsü daha yavaş hareket etmesine rağmen, yeni havaalanı treni kadar temizdir.",
     "ua": "Хоча́ ста́рий райо́нний авто́бус ру́хається пові́льніше, він та́кий са́мий чи́стий, як і нови́й по́тяг до аеропо́рту.",
@@ -66200,7 +66200,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as slowly as)",
     "tr": "Nehir köprüsü dün gece açık olduğu için, teslimat şoförümüz her zamanki kadar yavaş sürmedi.",
     "ua": "Оскі́льки річкови́й міст учо́ра вве́чері був ві́льним, наш воді́й доста́вки не ї́хав так пові́льно, як зазвича́й.",
@@ -66249,7 +66249,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni müşteriler çevrimiçi mağazamızı aradığında, genç asistanımız kıdemli ekip liderimiz kadar nazik şekilde konuşur.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують до на́шого онла́йн-магази́ну, наш молоди́й асисте́нт гово́рить так са́мо вві́чливо, як і наш ста́рший лі́дер кома́нди.",
@@ -66298,7 +66298,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu ince pamuklu gömlek rahat görünmesine rağmen, kalın yün kazağım kadar sıcak değildir.",
     "ua": "По́при те що ця тонка́ баво́вняна соро́чка вигляда́є комфо́ртною, вона́ не та́ка те́пла, як мій товсти́й вовняни́й све́тр.",
@@ -66347,7 +66347,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz havuzda yeni sabah kurallarını açıkladığından beri, genç yüzücülerimiz kıdemli takım arkadaşlarımız kadar erken geliyor.",
     "ua": "Відто́ді як наш тре́нер поясни́в нові́ ра́нкові пра́вила в басе́йні, на́ші молоді́ плавці́ прихо́дять так са́мо ра́но, як і на́ші ста́рші това́риші по кома́нді.",
@@ -66396,7 +66396,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Akşam otobüsü şehir merkezine daha uzun sürede gitmesine rağmen, ekspres havaalanı treni kadar rahattır.",
     "ua": "Хоча́ вечі́рній авто́бус ї́де до це́нтру мі́ста до́вше, він та́кий са́мий комфо́ртний, як і експре́с-по́тяг до аеропо́рту.",
@@ -66445,7 +66445,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Ofis yazıcısı bu sabah yavaş olduğu için, ekibimiz görevleri her zamanki kadar hızlı bitirmedi.",
     "ua": "Оскі́льки о́фісний при́нтер сього́дні вра́нці працюва́в пові́льно, на́ша кома́нда не закінчи́ла завда́ння так шви́дко, як зазвича́й.",
@@ -66494,7 +66494,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Fitness antrenörümüz yeni egzersizler gösterdiğinde, genç yüzücüler kıdemli sporcularımız kadar dikkatli şekilde ısınır.",
     "ua": "Коли́ наш фі́тнес-тре́нер пока́зує нові́ впра́ви, молоді́ плавці́ розмина́ються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -66543,7 +66543,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Şehir merkezindeki bu modern kafe şık görünmesine rağmen, havaalanı restoranı kadar pahalı değildir.",
     "ua": "По́при те що це суча́сне кафе́ в це́нтрі мі́ста вигляда́є сти́льно, воно́ не таке́ дороге́, як рестора́н в аеропо́рті.",
@@ -66592,7 +66592,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Müzik öğretmenimiz faydalı çalışma ipuçları paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi gitar çalıyor.",
     "ua": "Відто́ді як наш учи́тель му́зики поділи́вся кори́сними пора́дами для заня́ть, молоді́ у́чні гра́ють на гіта́рі так са́мо до́бре, як і ста́рші у́чні.",
@@ -66641,7 +66641,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki otobüs daha yavaş gitmesine rağmen, yeni havaalanı treni kadar güvenlidir.",
     "ua": "Хоча́ нічни́й авто́бус у це́нтрі мі́ста ї́де пові́льніше, він та́кий са́мий безпе́чний, як і нови́й по́тяг до аеропо́рту.",
@@ -66690,7 +66690,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Büyükannemiz dün gece erken uyuduğu için, çocuklar oturma odasında her zamanki kadar yüksek sesle gülmedi.",
     "ua": "Оскі́льки на́ша бабу́ся вчо́ра вве́чері ра́но лягла́ спа́ти, ді́ти не смія́лися у віта́льні так гу́чно, як зазвича́й.",
@@ -66739,7 +66739,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler yerel mağazamıza geldiğinde, genç çalışanımız kıdemli ekip liderimiz kadar sabırlı şekilde yardım eder.",
     "ua": "Коли́ нові́ кліє́нти прихо́дять до на́шого місце́вого магази́ну, наш молоди́й працівни́к допомага́є так са́мо терпля́че, як і наш ста́рший лі́дер кома́нди.",
@@ -66788,7 +66788,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu küçük kitapçı hafta sonları popüler olmasına rağmen, çevrimiçi kitap mağazası kadar ucuz değildir.",
     "ua": "По́при те що ця мале́нька книга́рня популя́рна у вихідні́, вона́ не та́ка деше́ва, як онла́йн-магази́н книг.",
@@ -66837,7 +66837,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Antrenörümüz havuzda yeni yüzme hareketleri öğrettiğinden beri, genç öğrencilerimiz kıdemli takım arkadaşlarımız kadar hızlı yüzüyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х пла́вальних ру́хів у басе́йні, на́ші молоді́ у́чні пливу́ть так са́мо шви́дко, як і на́ші ста́рші това́риші по кома́нді.",
@@ -66886,7 +66886,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki metro istasyonu kalabalık olmasına rağmen, yeni elektrikli tren bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ ста́нція метро́ в це́нтрі мі́ста перепо́внена вночі́, нови́й електри́чний по́тяг та́кий са́мий ти́хий, як і бібліоте́ка.",
@@ -66935,7 +66935,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Konferans salonu mikrofonu dün bozuk olduğu için, tarih profesörümüz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки мікрофо́н у лекці́йній за́лі вчо́ра був злама́ний, наш профе́сор істо́рії не говори́в так чі́тко, як зазвича́й.",
@@ -66984,7 +66984,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım mühendisimiz ödeme sayfasını güncellediğinde, yeni müşteriler düzenli alışveriş yapanlar kadar kolayca yiyecek satın alır.",
     "ua": "Коли́ наш інжене́р-програмі́ст оновлю́є сторі́нку опла́ти, нові́ кліє́нти купу́ють проду́кти так са́мо ле́гко, як і пості́йні покупці́.",
@@ -67033,7 +67033,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu modern alüminyum bavul büyük görünmesine rağmen, eski deri çantam kadar ağır değildir.",
     "ua": "По́при те що ця суча́сна алюмі́нієва валі́за вигляда́є вели́кою, вона́ не та́ка важка́, як моя́ стара́ шкіряна́ су́мка.",
@@ -67082,7 +67082,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz stadyumda yeni sabah antrenmanları planladığından beri, genç koşucularımız kıdemli kaptanlarımız kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер спланува́в нові́ ра́нкові тренува́ння на стадіо́ні, на́ші молоді́ бігуни́ працю́ють так са́мо напо́легливо, як і на́ші ста́рші капіта́ни.",
@@ -67131,7 +67131,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski sahil treni daha yavaş hareket etmesine rağmen, yeni havaalanı otobüsü kadar temizdir.",
     "ua": "Хоча́ ста́рий берегови́й по́тяг ру́хається пові́льніше, він та́кий са́мий чи́стий, як і нови́й авто́бус до аеропо́рту.",
@@ -67180,7 +67180,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as slowly as)",
     "tr": "Şehir merkezindeki ana yol dün gece açık olduğu için, kuryemiz her zamanki kadar yavaş sürmedi.",
     "ua": "Оскі́льки головна́ доро́га в це́нтрі мі́ста вчо́ра вве́чері була́ ві́льною, наш кур'є́р не ї́хав так пові́льно, як зазвича́й.",
@@ -67229,7 +67229,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni müşteriler yerel eczanemizi aradığında, genç çalışanımız kıdemli eczacımız kadar nazik şekilde cevap verir.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують до на́шої місце́вої апте́ки, наш молоди́й працівни́к відповіда́є так са́мо вві́чливо, як і наш ста́рший фармаце́вт.",
@@ -67278,7 +67278,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu ince pamuklu battaniye yumuşak görünmesine rağmen, kalın yün yorganım kadar sıcak değildir.",
     "ua": "По́при те що ця тонка́ баво́вняна ко́вдра вигляда́є м'яко́ю, вона́ не та́ка те́пла, як моя́ товста́ вовняна́ ко́вдра.",
@@ -67327,7 +67327,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz stadyumda yeni sabah kurallarını açıkladığından beri, genç oyuncularımız kıdemli takım kaptanlarımız kadar erken geliyor.",
     "ua": "Відто́ді як наш тре́нер поясни́в нові́ ра́нкові пра́вила на стадіо́ні, на́ші молоді́ гравці́ прихо́дять так са́мо ра́но, як і на́ші ста́рші капіта́ни кома́нди.",
@@ -67376,7 +67376,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki metro daha kalabalık olmasına rağmen, yeni havaalanı treni kadar rahattır.",
     "ua": "Хоча́ нічне́ метро́ в це́нтрі мі́ста більш перепо́внене, воно́ таке́ са́ме комфо́ртне, як і нови́й по́тяг до аеропо́рту.",
@@ -67425,7 +67425,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Ofis ağı bu öğleden sonra yavaş olduğu için, ekibimiz dosyaları her zamanki kadar hızlı göndermedi.",
     "ua": "Оскі́льки о́фісна мере́жа сього́дні по́полудні працюва́ла пові́льно, на́ша кома́нда не надісла́ла фа́йли так шви́дко, як зазвича́й.",
@@ -67474,7 +67474,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Takım doktorumuz yeni sağlık kurallarını açıkladığında, genç yüzücüler kıdemli sporcularımız kadar dikkatli şekilde ısınır.",
     "ua": "Коли́ лі́кар на́шої кома́нди поясню́є нові́ пра́вила здоро́в'я, молоді́ плавці́ розмина́ються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -67523,7 +67523,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni ahşap masa modern görünmesine rağmen, deri kanepe kadar pahalı değildir.",
     "ua": "По́при те що цей нови́й дерев'я́ний стіл вигляда́є суча́сним, він не та́кий дороги́й, як шкіряни́й дива́н.",
@@ -67572,7 +67572,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Müzik öğretmenimiz faydalı çalışma teknikleri paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi keman çalıyor.",
     "ua": "Відто́ді як наш учи́тель му́зики поділи́вся кори́сними те́хніками заня́ть, молоді́ у́чні гра́ють на скри́пці так са́мо до́бре, як і ста́рші у́чні.",
@@ -67621,7 +67621,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski kıyı otobüsü şehir merkezinden daha yavaş geçmesine rağmen, yeni havaalanı treni kadar güvenlidir.",
     "ua": "Хоча́ ста́рий берегови́й авто́бус ї́де че́рез центр мі́ста пові́льніше, він та́кий са́мий безпе́чний, як і нови́й по́тяг до аеропо́рту.",
@@ -67670,7 +67670,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Küçük kız kardeşimiz dün gece erken uyuduğu için, misafirlerimiz mutfakta her zamanki kadar yüksek sesle konuşmadı.",
     "ua": "Оскі́льки на́ша моло́дша сестра́ вчо́ра вве́чері ра́но засну́ла, на́ші го́сті не розмовля́ли на ку́хні так гу́чно, як зазвича́й.",
@@ -67719,7 +67719,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler otel resepsiyonumuza geldiğinde, genç çalışanımız kıdemli müdürümüz kadar sabırlı şekilde yardım eder.",
     "ua": "Коли́ нові́ кліє́нти прихо́дять на ресе́пшн на́шого готе́лю, наш молоди́й працівни́к допомага́є так са́мо терпля́че, як і наш ста́рший ме́неджер.",
@@ -67768,7 +67768,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni köşe fırını hafta sonları kalabalık olmasına rağmen, mahalle süpermarketi kadar ucuz değildir.",
     "ua": "По́при те що ця нова́ кутова́ пека́рня перепо́внена у вихідні́, вона́ не та́ка деше́ва, як райо́нний суперма́ркет.",
@@ -67817,7 +67817,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Antrenörümüz pistte yeni başlangıç teknikleri öğrettiğinden beri, genç koşucularımız kıdemli takım arkadaşlarımız kadar hızlı koşuyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х те́хнік ста́рту на дорі́жці, на́ші молоді́ бігуни́ бі́гають так са́мо шви́дко, як і на́ші ста́рші това́риші по кома́нді.",
@@ -67866,7 +67866,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Akşam feribotu körfezi daha yavaş geçmesine rağmen, bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ вечі́рній поро́м перетина́є зато́ку пові́льніше, він та́кий са́мий ти́хий, як і бібліоте́ка.",
@@ -67915,7 +67915,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Toplantı odası hoparlörü dün bozuk olduğu için, ekip liderimiz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки дина́мік у кімна́ті для перегово́рів учо́ра був злама́ний, наш лі́дер кома́нди не говори́в так чі́тко, як зазвича́й.",
@@ -67964,7 +67964,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım geliştiricimiz mobil menüyü güncellediğinde, yeni müşteriler düzenli yemek yiyenler kadar kolayca taze yemekler bulur.",
     "ua": "Коли́ наш розро́бник програ́много забезпе́чення оновлю́є мобі́льне меню́, нові́ кліє́нти знахо́дять сві́жі стра́ви так са́мо ле́гко, як і пості́йні відві́дувачі.",
@@ -68013,7 +68013,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu modern metal bavul büyük görünmesine rağmen, eski ahşap kutum kadar ağır değildir.",
     "ua": "По́при те що ця суча́сна метале́ва валі́за вигляда́є вели́кою, вона́ не та́ка важка́, як моя́ стара́ дерев'я́на коро́бка.",
@@ -68062,7 +68062,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz spor salonunda yeni antrenman programları paylaştığından beri, genç sporcularımız kıdemli kaptanlarımız kadar sıkı egzersiz yapıyor.",
     "ua": "Відто́ді як наш тре́нер поділи́вся нови́ми тренува́льними програ́мами в спортза́лі, на́ші молоді́ спортсме́ни трену́ються так са́мо напо́легливо, як і на́ші ста́рші капіта́ни.",
@@ -68111,7 +68111,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Akşam otobüsü hafta sonları kalabalık olmasına rağmen, yeni havaalanı treni bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ вечі́рній авто́бус перепо́внений у вихідні́, нови́й по́тяг до аеропо́рту та́кий са́мий ти́хий, як і бібліоте́ка.",
@@ -68160,7 +68160,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Sınıf hoparlörü dün bozuk olduğu için, tarih öğretmenimiz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки аудито́рний дина́мік учо́ра був злама́ний, наш учи́тель істо́рії не говори́в так чі́тко, як зазвича́й.",
@@ -68209,7 +68209,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Aile doktorumuz basit ev egzersizlerini açıkladığında, yaşlı hastalar programı genç sporcular kadar kolayca takip eder.",
     "ua": "Коли́ наш сіме́йний лі́кар поясню́є прості́ дома́шні впра́ви, лі́тні паціє́нти вико́нують програ́му так са́мо ле́гко, як і молоді́ спортсме́ни.",
@@ -68258,7 +68258,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni kışlık ceket çok kalın görünmesine rağmen, eski yün paltom kadar ağır değildir.",
     "ua": "По́при те що ця нова́ зимо́ва ку́ртка вигляда́є ду́же товсто́ю, вона́ не така́ важка́, як моє́ старе́ вовняне́ пальто́.",
@@ -68307,7 +68307,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz havuzda yeni sabah antrenmanları planladığından beri, genç yüzücüler kıdemli kaptanlar kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер спланува́в нові́ ра́нкові тренува́ння в басе́йні, молоді́ плавці́ трену́ються так са́мо напо́легливо, як і ста́рші капіта́ни.",
@@ -68356,7 +68356,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski kıyı otobüsü şehir merkezinden daha yavaş geçmesine rağmen, yeni havaalanı treni kadar temizdir.",
     "ua": "Хоча́ ста́рий берегови́й авто́бус ї́де че́рез центр мі́ста пові́льніше, він та́кий са́мий чи́стий, як і нови́й по́тяг до аеропо́рту.",
@@ -68405,7 +68405,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as slowly as)",
     "tr": "Gece otoyolu dün boş olduğu için, kurye şoförümüz her zamanki kadar yavaş sürmedi.",
     "ua": "Оскі́льки нічне́ шосе́ вчо́ра було́ поро́жнім, наш кур'є́р-воді́й не ї́хав так пові́льно, як зазвича́й.",
@@ -68454,7 +68454,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni müşteriler yerel bankamızı aradığında, genç çalışanımız kıdemli müdürümüz kadar nazik şekilde cevap verir.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують до на́шого місце́вого ба́нку, наш молоди́й працівни́к відповіда́є так са́мо вві́чливо, як і наш ста́рший ме́неджер.",
@@ -68503,7 +68503,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu ince pamuklu elbise rahat görünmesine rağmen, kalın yün paltom kadar sıcak değildir.",
     "ua": "По́при те що ця тонка́ баво́вняна су́кня вигляда́є комфо́ртною, вона́ не та́ка те́пла, як моє́ товсте́ вовняне́ пальто́.",
@@ -68552,7 +68552,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz stadyumda yeni sabah kurallarını açıkladığından beri, genç sporcularımız kıdemli takım kaptanlarımız kadar erken geliyor.",
     "ua": "Відто́ді як наш тре́нер поясни́в нові́ ра́нкові пра́вила на стадіо́ні, на́ші молоді́ спортсме́ни прихо́дять так са́мо ра́но, як і на́ші ста́рші капіта́ни кома́нди.",
@@ -68601,7 +68601,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Sabah feribotu şehir merkezine daha uzun sürede gitmesine rağmen, yeni ekspres otobüs kadar rahattır.",
     "ua": "Хоча́ ранко́вий поро́м ї́де до це́нтру мі́ста до́вше, він та́кий са́мий комфо́ртний, як і нови́й експре́с-авто́бус.",
@@ -68650,7 +68650,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Ofis yazıcısı bu sabah yavaş olduğu için, ekibimiz belgeleri her zamanki kadar hızlı hazırlamadı.",
     "ua": "Оскі́льки о́фісний при́нтер сього́дні вра́нці працюва́в пові́льно, на́ша кома́нда не підготува́ла докуме́нти так шви́дко, як зазвича́й.",
@@ -68699,7 +68699,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Antrenörümüz yeni ısınma hareketleri gösterdiğinde, genç yüzücüler kıdemli sporcularımız kadar dikkatli şekilde antrenman yapar.",
     "ua": "Коли́ наш тре́нер пока́зує нові́ розмино́чні впра́ви, молоді́ плавці́ трену́ються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -68748,7 +68748,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni köşe restoranı hafta sonları popüler olmasına rağmen, şehir merkezindeki otel kadar pahalı değildir.",
     "ua": "По́при те що цей нови́й кутови́й рестора́н популя́рний у вихідні́, він не та́кий дороги́й, як готе́ль у це́нтрі мі́ста.",
@@ -68797,7 +68797,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Müzik öğretmenimiz faydalı çalışma yöntemleri paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi piyano çalıyor.",
     "ua": "Відто́ді як наш учи́тель му́зики поділи́вся кори́сними ме́тодами заня́ть, молоді́ у́чні гра́ють на піані́но так са́мо до́бре, як і ста́рші у́чні.",
@@ -68846,7 +68846,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki otobüs daha yavaş gitmesine rağmen, yeni havaalanı metrosu kadar güvenlidir.",
     "ua": "Хоча́ нічни́й авто́бус у це́нтрі мі́ста ї́де пові́льніше, він та́кий са́мий безпе́чний, як і нове́ метро́ до аеропо́рту.",
@@ -68895,7 +68895,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Komşumuz dün gece üst katta erken uyuduğu için, genç öğrenciler oturma odasında her zamanki kadar yüksek sesle şarkı söylemedi.",
     "ua": "Оскі́льки наш сусі́д учо́ра вве́чері ра́но засну́в нагорі́, молоді́ студе́нти не співа́ли у віта́льні так гу́чно, як зазвича́й.",
@@ -68944,7 +68944,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler yerel ofisimizi ziyaret ettiğinde, genç danışmanımız kıdemli ekip liderimiz kadar sabırlı şekilde açıklar.",
     "ua": "Коли́ нові́ кліє́нти відві́дують наш місце́вий о́фіс, наш молоди́й консульта́нт поясню́є так са́мо терпля́че, як і наш ста́рший лі́дер кома́нди.",
@@ -68993,7 +68993,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu küçük çiçekçi hafta sonları kalabalık olmasına rağmen, mahalle bahçe pazarı kadar ucuz değildir.",
     "ua": "По́при те що ця мале́нька квітко́ва крамни́ця перепо́внена у вихідні́, вона́ не та́ка деше́ва, як райо́нний садо́вий ри́нок.",
@@ -69042,7 +69042,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Antrenörümüz havuzda yeni nefes teknikleri öğrettiğinden beri, genç yüzücülerimiz kıdemli takım arkadaşlarımız kadar hızlı yüzüyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х те́хнік ди́хання в басе́йні, на́ші молоді́ плавці́ пливу́ть так са́мо шви́дко, як і на́ші ста́рші това́риші по кома́нді.",
@@ -69091,7 +69091,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Akşam feribotu körfezi yavaş geçmesine rağmen, bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ вечі́рній поро́м перетина́є зато́ку пові́льно, він та́кий са́мий ти́хий, як і бібліоте́ка.",
@@ -69140,7 +69140,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Sınıf mikrofonu dün bozuk olduğu için, fen öğretmenimiz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки аудито́рний мікрофо́н учо́ра був злама́ний, наш учи́тель природозна́вства не говори́в так чі́тко, як зазвича́й.",
@@ -69189,7 +69189,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım mühendisimiz mobil menüyü güncellediğinde, yeni müşteriler düzenli alışveriş yapanlar kadar kolayca market siparişi verir.",
     "ua": "Коли́ наш інжене́р-програмі́ст оновлю́є мобі́льне меню́, нові́ кліє́нти замовля́ють проду́кти так са́мо ле́гко, як і пості́йні покупці́.",
@@ -69238,7 +69238,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu modern metal bavul büyük görünmesine rağmen, eski sırt çantam kadar ağır değildir.",
     "ua": "По́при те що ця суча́сна метале́ва валі́за вигляда́є вели́кою, вона́ не та́ка важка́, як мій ста́рий рюкза́к.",
@@ -69287,7 +69287,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz stadyumda yeni sabah antrenmanları planladığından beri, genç yüzücüler kıdemli kaptanlar kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер спланува́в нові́ ра́нкові тренува́ння на стадіо́ні, молоді́ плавці́ трену́ються так са́мо напо́легливо, як і ста́рші капіта́ни.",
@@ -69336,7 +69336,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski liman feribotu daha yavaş hareket etmesine rağmen, yeni havaalanı treni kadar temizdir.",
     "ua": "Хоча́ ста́рий портови́й поро́м ру́хається пові́льніше, він та́кий са́мий чи́стий, як і нови́й по́тяг до аеропо́рту.",
@@ -69385,7 +69385,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as slowly as)",
     "tr": "Sahil otoyolu dün gece boş olduğu için, otobüs şoförümüz her zamanki kadar yavaş sürmedi.",
     "ua": "Оскі́льки берегове́ шосе́ вчо́ра вночі́ було́ поро́жнім, наш воді́й авто́буса не ї́хав так пові́льно, як зазвича́й.",
@@ -69434,7 +69434,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni müşteriler yerel fırınımızı ziyaret ettiğinde, genç çalışanımız kıdemli müdürümüz kadar nazik şekilde cevap verir.",
     "ua": "Коли́ нові́ кліє́нти відві́дують на́шу місце́ву пека́рню, наш молоди́й працівни́к відповіда́є так са́мо вві́чливо, як і наш ста́рший ме́неджер.",
@@ -69483,7 +69483,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu ince pamuklu ceket şık görünmesine rağmen, kalın yün paltom kadar sıcak değildir.",
     "ua": "По́при те що ця тонка́ баво́вняна ку́ртка вигляда́є сти́льно, вона́ не та́ка те́пла, як моє́ товсте́ вовняне́ пальто́.",
@@ -69532,7 +69532,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz havuzda yeni sabah kurallarını paylaştığından beri, genç yüzücüler kıdemli kaptanlar kadar erken geliyor.",
     "ua": "Відто́ді як наш тре́нер поділи́вся нови́ми ра́нковими пра́вилами в басе́йні, молоді́ плавці́ прихо́дять так са́мо ра́но, як і ста́рші капіта́ни.",
@@ -69581,7 +69581,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Bölgesel tren dağ yolunda daha uzun sürede gitmesine rağmen, yeni ekspres otobüs kadar rahattır.",
     "ua": "Хоча́ регіона́льний по́тяг ї́де гірськи́м маршру́том до́вше, він та́кий са́мий комфо́ртний, як і нови́й експре́с-авто́бус.",
@@ -69630,7 +69630,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Şirket sunucusu bu öğleden sonra yavaş olduğu için, tasarımcılarımız sayfaları her zamanki kadar hızlı yüklemedi.",
     "ua": "Оскі́льки компа́нійний се́рвер сього́дні по́полудні працюва́в пові́льно, на́ші диза́йнери не заванта́жили сторі́нки так шви́дко, як зазвича́й.",
@@ -69679,7 +69679,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Antrenörümüz yeni esneme kuralları gösterdiğinde, genç koşucular kıdemli sporcularımız kadar dikkatli şekilde ısınır.",
     "ua": "Коли́ наш тре́нер пока́зує нові́ пра́вила розтя́жки, молоді́ бігуни́ розмина́ються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -69728,7 +69728,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni cam yemek masası modern görünmesine rağmen, meşe kitaplık kadar pahalı değildir.",
     "ua": "По́при те що цей нови́й скляни́й обі́дній стіл вигляда́є суча́сним, він не та́кий дороги́й, як дубо́ва книжко́ва ша́фа.",
@@ -69777,7 +69777,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Sanat öğretmenimiz faydalı çizim ipuçları paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi portre çiziyor.",
     "ua": "Відто́ді як наш учи́тель мисте́цтва поділи́вся кори́сними пора́дами з малюва́ння, молоді́ у́чні малю́ють портре́ти так са́мо до́бре, як і ста́рші у́чні.",
@@ -69826,7 +69826,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Köy yolu dar olmasına rağmen, orada bisiklete binmek yeni park yolunu kullanmak kadar güvenlidir.",
     "ua": "Хоча́ сільська́ доро́га вузька́, ї́здити там велосипе́дом так са́мо безпе́чно, як і користува́тися ново́ю па́рковою дорі́жкою.",
@@ -69875,7 +69875,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Bebek dün gece üst katta erken uyuduğu için, misafirlerimiz salonda her zamanki kadar yüksek sesle konuşmadı.",
     "ua": "Оскі́льки немовля́ вчо́ра вве́чері ра́но засну́ло нагорі́, на́ші го́сті не розмовля́ли у віта́льні так гу́чно, як зазвича́й.",
@@ -69924,7 +69924,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler yerel eczanemizi ziyaret ettiğinde, genç çalışanımız kıdemli eczacımız kadar sabırlı şekilde dinler.",
     "ua": "Коли́ нові́ кліє́нти відві́дують на́шу місце́ву апте́ку, наш молоди́й працівни́к слу́хає так са́мо терпля́че, як і наш ста́рший фармаце́вт.",
@@ -69973,7 +69973,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu küçük şehir merkezi fırını hafta sonları kalabalık olmasına rağmen, mahalle süpermarketi kadar ucuz değildir.",
     "ua": "По́при те що ця мале́нька пека́рня в це́нтрі мі́ста перепо́внена у вихідні́, вона́ не та́ка деше́ва, як райо́нний суперма́ркет.",
@@ -70022,7 +70022,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Bisiklet antrenörümüz yol bisikletlerini ayarladığından beri, genç sürücüler dik tepeye kıdemli bisikletçiler kadar hızlı tırmanıyor.",
     "ua": "Відто́ді як наш тре́нер з велоспо́рту налаштува́в шосе́йні велосипе́ди, молоді́ го́нщики підійма́ються на крути́й па́горб так са́мо шви́дко, як і ста́рші велосипеди́сти.",
@@ -70071,7 +70071,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki cadde kalabalık olmasına rağmen, yeni elektrikli metro bir kütüphane kadar sessizdir.",
     "ua": "Хоча́ нічна́ ву́лиця в це́нтрі мі́ста перепо́внена, нове́ електри́чне метро́ таке́ са́ме ти́хе, як і бібліоте́ка.",
@@ -70120,7 +70120,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as clearly as)",
     "tr": "Sınıf hoparlörü dün bozuk olduğu için, tarih profesörümüz her zamanki kadar net konuşmadı.",
     "ua": "Оскі́льки аудито́рний дина́мік учо́ра був злама́ний, наш профе́сор істо́рії не говори́в так чі́тко, як зазвича́й.",
@@ -70169,7 +70169,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as easily as)",
     "tr": "Yazılım geliştiricimiz arama çubuğunu güncellediğinde, yeni müşteriler düzenli alışveriş yapanlar kadar kolayca taze yiyecek bulur.",
     "ua": "Коли́ наш інжене́р-програмі́ст оновлю́є рядо́к по́шуку, нові́ кліє́нти знахо́дять сві́жу ї́жу так са́мо ле́гко, як і пості́йні покупці́.",
@@ -70218,7 +70218,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni plastik masa büyük görünmesine rağmen, eski meşe kitaplığım kadar ağır değildir.",
     "ua": "По́при те що цей нови́й пла́стиковий стіл вигляда́є вели́ким, він не та́кий важки́й, як моя́ стара́ дубо́ва книжко́ва ша́фа.",
@@ -70267,7 +70267,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as hard as) + Bağlaç (Since ... as hard as)",
     "tr": "Antrenörümüz pistte yeni takım hedefleri belirlediğinden beri, genç koşucular kıdemli kaptanlar kadar sıkı çalışıyor.",
     "ua": "Відто́ді як наш тре́нер встанови́в нові́ кома́ндні ці́лі на дорі́жці, молоді́ бігуни́ працю́ють так са́мо напо́легливо, як і ста́рші капіта́ни.",
@@ -70316,7 +70316,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Eski kıyı feribotu daha yavaş hareket etmesine rağmen, yeni havaalanı metrosu kadar temizdir.",
     "ua": "Хоча́ ста́рий берегови́й поро́м ру́хається пові́льніше, він та́кий са́мий чи́стий, як і нове́ метро́ до аеропо́рту.",
@@ -70365,7 +70365,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as slowly as)",
     "tr": "Şehir merkezindeki köprü dün gece açık olduğu için, teslimat şoförümüz her zamanki kadar yavaş sürmedi.",
     "ua": "Оскі́льки міст у це́нтрі мі́ста вчо́ра вве́чері був ві́льним, наш воді́й доста́вки не ї́хав так пові́льно, як зазвича́й.",
@@ -70414,7 +70414,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as politely as)",
     "tr": "Yeni müşteriler otel resepsiyonumuzu aradığında, genç çalışanımız kıdemli müdürümüz kadar nazik şekilde konuşur.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують на ресе́пшн на́шого готе́лю, наш молоди́й працівни́к гово́рить так са́мо вві́чливо, як і наш ста́рший ме́неджер.",
@@ -70463,7 +70463,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu ince pamuklu şal şık görünmesine rağmen, kalın yün atkım kadar sıcak değildir.",
     "ua": "По́при те що ця тонка́ баво́вняна шаль вигляда́є сти́льно, вона́ не та́ка те́пла, як мій товсти́й вовняни́й шарф.",
@@ -70512,7 +70512,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as early as) + Bağlaç (Since ... as early as)",
     "tr": "Antrenörümüz spor salonunda yeni sabah kurallarını açıkladığından beri, genç sporcular kıdemli kaptanlar kadar erken geliyor.",
     "ua": "Відто́ді як наш тре́нер поясни́в нові́ ра́нкові пра́вила в спортза́лі, молоді́ спортсме́ни прихо́дять так са́мо ра́но, як і ста́рші капіта́ни.",
@@ -70561,7 +70561,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Yerel servis aracı şehir içinde daha uzun sürede gitmesine rağmen, yeni havaalanı treni kadar rahattır.",
     "ua": "Хоча́ місце́вий шатл ї́де че́рез мі́сто до́вше, він та́кий са́мий комфо́ртний, як і нови́й по́тяг до аеропо́рту.",
@@ -70610,7 +70610,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as quickly as)",
     "tr": "Ofis tarayıcısı bu sabah yavaş olduğu için, personelimiz dosyaları her zamanki kadar hızlı kaydetmedi.",
     "ua": "Оскі́льки о́фісний ска́нер сього́дні вра́нці працюва́в пові́льно, наш персона́л не збері́г фа́йли так шви́дко, як зазвича́й.",
@@ -70659,7 +70659,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as carefully as)",
     "tr": "Fitness antrenörümüz yeni esneme adımlarını açıkladığında, genç koşucular kıdemli sporcularımız kadar dikkatli şekilde ısınır.",
     "ua": "Коли́ наш фі́тнес-тре́нер поясню́є нові́ кро́ки розтя́жки, молоді́ бігуни́ розмина́ються так са́мо ува́жно, як і на́ші ста́рші спортсме́ни.",
@@ -70708,7 +70708,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu yeni ahşap çalışma masası modern görünmesine rağmen, deri koltuk kadar pahalı değildir.",
     "ua": "По́при те що цей нови́й дерев'я́ний робо́чий стіл вигляда́є суча́сним, він не та́кий дороги́й, як шкіряне́ крі́сло.",
@@ -70757,7 +70757,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Since ... as well as)",
     "tr": "Sanat öğretmenimiz faydalı boyama ipuçları paylaştığından beri, genç öğrenciler kıdemli öğrenciler kadar iyi manzara resmi yapıyor.",
     "ua": "Відто́ді як наш учи́тель мисте́цтва поділи́вся кори́сними пора́дами з живо́пису, молоді́ у́чні малю́ють пейза́жі так са́мо до́бре, як і ста́рші у́чні.",
@@ -70806,7 +70806,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat Eşitliği (as + adj + as) + Bağlaç (Although ... just as ... as)",
     "tr": "Gece şehir merkezindeki otobüs daha yavaş hareket etmesine rağmen, yeni havaalanı treni kadar güvenlidir.",
     "ua": "Хоча́ нічни́й авто́бус у це́нтрі мі́ста ру́хається пові́льніше, він та́кий са́мий безпе́чний, як і нови́й по́тяг до аеропо́рту.",
@@ -70855,7 +70855,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Zarf Eşitliği (not as + -ly + as) + Bağlaç (Because ... did not ... as loudly as)",
     "tr": "Küçük kardeşimiz dün gece üst katta erken uyuduğu için, çocuklarımız salonda her zamanki kadar yüksek sesle gülmedi.",
     "ua": "Оскі́льки наш моло́дший брат учо́ра вве́чері ра́но засну́в нагорі́, на́ші ді́ти не смія́лися у віта́льні так гу́чно, як зазвича́й.",
@@ -70904,7 +70904,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (as + -ly + as) + Zaman Bağlacı (When ... as patiently as)",
     "tr": "Yeni müşteriler yerel mağazamızı aradığında, genç çalışanımız kıdemli ekip liderimiz kadar sabırlı şekilde yardım eder.",
     "ua": "Коли́ нові́ кліє́нти телефо́нують до на́шого місце́вого магази́ну, наш молоди́й працівни́к допомага́є так са́мо терпля́че, як і наш ста́рший лі́дер кома́нди.",
@@ -70953,7 +70953,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Sıfat Eşitliği (not as + adj + as) + Bağlaç (Even though ... not as ... as)",
     "tr": "Bu küçük şehir merkezi kitapçısı hafta sonları popüler olmasına rağmen, çevrimiçi kitap mağazası kadar ucuz değildir.",
     "ua": "По́при те що ця мале́нька книга́рня в це́нтрі мі́ста популя́рна у вихідні́, вона́ не та́ка деше́ва, як онла́йн-магази́н книг.",
@@ -71002,7 +71002,7 @@ const CS_QUESTION_BANK = [
   },
   {
     "level": "B1",
-    "sentenceType": "EQUALITY",
+    "sentenceType": "EQUAL_ADVERB",
     "category": "Sıfat ve Zarf Olarak Kullanılan Kelime Eşitliği (as fast as) + Bağlaç (Since ... as fast as)",
     "tr": "Antrenörümüz havuzda yeni yüzme teknikleri öğrettiğinden beri, genç yüzücülerimiz kıdemli takım arkadaşlarımız kadar hızlı yüzüyor.",
     "ua": "Відто́ді як наш тре́нер навчи́в нови́х пла́вальних те́хнік у басе́йні, на́ші молоді́ плавці́ пливу́ть так са́мо шви́дко, як і на́ші ста́рші това́риші по кома́нді.",
@@ -71048,5 +71048,10568 @@ const CS_QUESTION_BANK = [
     "expTR": "'Fast' kelimesi '-ly' eki almaz; fiilin ('swim') aynı hızda yapıldığını anlatırken doğrudan 'as fast as' kalıbı kullanılır.",
     "expEN": "'Fast' is both an adjective and an adverb (never 'fastly'); use 'as fast as' to show equal speed in an action ('swim').",
     "expUA": "Слово 'fast' є одночасно прикметником і прислівником (форми 'fastly' не існує); для однакової швидкості дії вживається 'as fast as'."
+  },
+// ============================================================================
+// A1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 1 (SORULAR: 135 - 139 / 150)
+// ============================================================================
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Eşitlik Kıyaslaması (as + sıfat + as)",
+    "tr": "Elena yeni öğretmeni kadar arkadaş canlısıdır.",
+    "ua": "Еле́на така́ ж приві́тна, як її́ нова́ вчи́телька.",
+    "uaPron": "eLEna taKA j prıVİTna, yak yiYİ noVA VÇItelka",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Elena is as friendlier as her new teacher.",
+        "pron": "eLEna iz ez FRENDliır ez hör nyuu Tİİçır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-ier' almış sıfat ('friendlier') konmaz; yalın hal ('friendly') gerekir."
+      },
+      {
+        "en": "Elena is friendlier than her new teacher today.",
+        "pron": "eLEna iz FRENDliır den hör nyuu Tİİçır tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, daha arkadaş canlısı olduğunu bildirir."
+      },
+      {
+        "en": "Elena is as friendly as her new teacher.",
+        "pron": "eLEna iz ez FRENDli ez hör nyuu Tİİçır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Elena is as friendly than her new teacher.",
+        "pron": "eLEna iz ez FRENDli den hör nyuu Tİİçır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Elena is the friendliest student in our class.",
+        "pron": "eLEna iz dı FRENDliıst STYUUdınt in aur kles",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak öğretmenle kıyaslama yapmaz, sınıftaki en arkadaş canlısı öğrenciyi bildirir."
+      }
+    ],
+    "expTR": "İki kişinin aynı derecede bir özelliğe sahip olduğunu anlatırken 'as + yalın sıfat + as' (as friendly as) kalıbı kullanılır.",
+    "expEN": "Use 'as + base adjective + as' (as friendly as) to show two people share a quality equally.",
+    "expUA": "Щоб показати рівну якість двох людей, вживається 'as + початковий прикметник + as' (as friendly as)."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik (not as + sıfat + as)",
+    "tr": "Bu elma seninki kadar tatlı değildir.",
+    "ua": "Це я́блуко не таке́ соло́дке, як твоє́.",
+    "uaPron": "tse YAbluko ne taKE soLODke, yak tvoYE",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "This apple is not as sweet as yours.",
+        "pron": "dis Epıl iz nat ez sviit ez yorz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This apple is not as sweeter as yours.",
+        "pron": "dis Epıl iz nat ez SVİİtır ez yorz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında sıfat '-er' ('sweeter') almaz, yalın halde ('sweet') kalmalıdır."
+      },
+      {
+        "en": "This apple is sweeter than your green apple.",
+        "pron": "dis Epıl iz SVİİtır den yor griin Epıl",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine daha tatlı olduğunu bildirir."
+      },
+      {
+        "en": "This apple is not sweet as yours today.",
+        "pron": "dis Epıl iz nat sviit ez yorz tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' ('not as sweet as') atlanamaz."
+      },
+      {
+        "en": "This apple is the sweetest fruit at home.",
+        "pron": "dis Epıl iz dı SVİİtıst fruut et houm",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak seninkiyle kıyaslama yapmaz, evdeki en tatlı meyveyi bildirir."
+      }
+    ],
+    "expTR": "'Kadar ... değil' anlamı vermek için 'not as + yalın sıfat + as' (not as sweet as) kalıbı kullanılır.",
+    "expEN": "Use 'not as + base adjective + as' (not as sweet as) to say two items are not equally sweet.",
+    "expUA": "Щоб сказати «не такий ..., як», вживається 'not as + початковий прикметник + as' (not as sweet as)."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Eşitlik Sorusu (Is ... as + sıfat + as)",
+    "tr": "David okulda Kevin kadar hızlı mıdır?",
+    "ua": "Де́від у шко́лі таки́й же шви́дкий, як Ке́він?",
+    "uaPron": "DEvid u ŞKOli taKIY je şvıdKIY, yak KEvin",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Is David as faster as Kevin at school?",
+        "pron": "iz DEYvid ez FAStır ez KEvin et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Soru cümlesinde de iki 'as' arasına '-er' almış sıfat ('faster') konmaz; yalın hal ('fast') gerekir."
+      },
+      {
+        "en": "Is David faster than Kevin at school today?",
+        "pron": "iz DEYvid FAStır den KEvin et skuul tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, David'in Kevin'den daha hızlı olup olmadığını sorar."
+      },
+      {
+        "en": "Is David as fast than Kevin at school?",
+        "pron": "iz DEYvid ez fest den KEvin et skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Is David the fastest boy in our school?",
+        "pron": "iz DEYvid dı FAStıst boy in aur skuul",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Kevin ile kıyaslama yapmaz, okuldaki en hızlı çocuğu sorar."
+      },
+      {
+        "en": "Is David as fast as Kevin at school?",
+        "pron": "iz DEYvid ez fest ez KEvin et skuul",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Eşitlik sorusu sorarken yardımcı fiil başa gelir ve 'as + yalın sıfat + as' (Is David as fast as Kevin) kalıbı korunur.",
+    "expEN": "To ask an equality question, place the auxiliary verb first and keep 'as + base adjective + as' (as fast as).",
+    "expUA": "У питанні про рівність допоміжне дієслово ставиться на початок, а конструкція 'as + прикметник + as' (as fast as) зберігається."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Zarf Eşitliği (as + zarf + as)",
+    "tr": "Sarah İngilizce kitapları Ryan kadar iyi okur.",
+    "ua": "Са́ра чита́є англі́йські кни́ги так са́мо до́бре, як Ра́ян.",
+    "uaPron": "SAra çıTAye anhLİYski KNIhı tak SAmo DObre, yak RAyan",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Sarah reads English books as good as Ryan.",
+        "pron": "SEra riidz İNGgliş buks ez gud ez RAYın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'good' sıfattır; 'reads' fiilini nitelemek için zarf olan 'well' ('as well as') kullanılmalıdır."
+      },
+      {
+        "en": "Sarah reads English books as well as Ryan.",
+        "pron": "SEra riidz İNGgliş buks ez vel ez RAYın",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah reads English books better than Ryan now.",
+        "pron": "SEra riidz İNGgliş buks BEtır den RAYın nau",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, Ryan'dan daha iyi okuduğunu bildirir."
+      },
+      {
+        "en": "Sarah reads English books as better as Ryan.",
+        "pron": "SEra riidz İNGgliş buks ez BEtır ez RAYın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına karşılaştırma hali ('better') konmaz; yalın zarf ('well') gerekir."
+      },
+      {
+        "en": "Sarah reads the best English books at home.",
+        "pron": "SEra riidz dı best İNGgliş buks et houm",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak okuma becerisini kıyaslamaz, en iyi kitapları bildirir."
+      }
+    ],
+    "expTR": "Bir fiilin ('reads') aynı kalitede yapıldığını anlatırken sıfat ('good') değil zarf ('well') kullanılır: 'as well as'.",
+    "expEN": "Use the adverb 'well' instead of the adjective 'good' to compare an action equally: 'as well as'.",
+    "expUA": "Для порівняння дії на рівних замість прикметника 'good' вживається прислівник 'well': 'as well as'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Why ... as + zarf + as)",
+    "tr": "Emily neden Daniel kadar yavaş yürür?",
+    "ua": "Чому́ Е́мілі хо́дить так са́мо пові́льно, як Де́ніел?",
+    "uaPron": "çoMU EmiLi HOdıt tak SAmo poVİLno, yak DEniel",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why does Emily walk as slow as Daniel?",
+        "pron": "vay daz Emıli vook ez slou ez DENyıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'walk' fiilini nitelemek için sıfat ('slow') değil zarf ('slowly') kullanılmalıdır."
+      },
+      {
+        "en": "Why does Emily walk more slowly than Daniel?",
+        "pron": "vay daz Emıli vook moor SLOuli den DENyıl",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Emily'nin Daniel'den neden daha yavaş yürüdüğünü sorar."
+      },
+      {
+        "en": "Why Emily walks as slowly as Daniel today?",
+        "pron": "vay Emıli vooks ez SLOuli ez DENyıl tıDEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('Emily') önce gelmelidir."
+      },
+      {
+        "en": "Why does Emily walk as slowly as Daniel?",
+        "pron": "vay daz Emıli vook ez SLOuli ez DENyıl",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who walks the slowest in the park today?",
+        "pron": "huu vooks dı SLOUıst in dı paark tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak iki kişiyi kıyaslamaz, parkta en yavaş yürüyen kişiyi sorar."
+      }
+    ],
+    "expTR": "Bir eylemin ('walk') aynı yavaşlıkta yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as slowly as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as slowly as' with proper Wh- question word order ('Why does Emily walk...') to ask about equal action.",
+    "expUA": "Щоб запитати про однаково повільну дію, у правильному порядку слів спеціального питання вживається 'as slowly as'."
+  },
+// ============================================================================
+// A1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 2 (SORULAR: 140 - 144 / 150)
+// ============================================================================
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Isn't ... as + sıfat + as)",
+    "tr": "Yeşil otobüs trenler kadar hızlı değil midir?",
+    "ua": "Хіба́ зеле́ний авто́бус не таки́й шви́дкий, як по́тяги?",
+    "uaPron": "hiBA zeLEnıy avTObus ne taKIY şvıdKIY, yak POtyahı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Isn't the green bus as faster as trains?",
+        "pron": "İzınt dı griin bas ez FAStır ez treynz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına '-er' almış sıfat ('faster') konmaz; yalın hal ('fast') gerekir."
+      },
+      {
+        "en": "Is the green bus faster than the blue train?",
+        "pron": "iz dı griin bas FAStır den dı bluu treyn",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, otobüsün mavi trenden daha hızlı olup olmadığını sorar."
+      },
+      {
+        "en": "Isn't the green bus as fast than trains?",
+        "pron": "İzınt dı griin bas ez fest den treynz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Isn't the green bus as fast as trains?",
+        "pron": "İzınt dı griin bas ez fest ez treynz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the green bus the fastest bus in town?",
+        "pron": "iz dı griin bas dı FAStıst bas in taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak trenlerle kıyaslama yapmaz, kasabadaki en hızlı otobüsü sorar."
+      }
+    ],
+    "expTR": "Olumsuz eşitlik sorusu sorarken 'Isn't + özne + as + yalın sıfat + as' (Isn't the green bus as fast as trains?) kalıbı kullanılır.",
+    "expEN": "To ask a negative equality question, use 'Isn't + subject + as + base adjective + as' (as fast as).",
+    "expUA": "Для заперечного питання про рівність вживається 'Isn't + підмет + as + початковий прикметник + as' (as fast as)."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Zarf Eşitliği (as + zarf + as)",
+    "tr": "Rachel ve Sophia, Lucas kadar sıkı ders çalışır.",
+    "ua": "Ре́йчел і Софі́я вча́ться так са́мо ста́ранно, як Лу́кас.",
+    "uaPron": "REYçel i soFİya VÇATsya tak SAmo staRANno, yak LUkas",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Rachel and Sophia study as harder as Lucas.",
+        "pron": "REYçıl end souFİya STAdi ez HAARdır ez LUUkıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış kelime ('harder') konmaz; yalın zarf ('hard') gerekir."
+      },
+      {
+        "en": "Rachel and Sophia study as hard as Lucas.",
+        "pron": "REYçıl end souFİya STAdi ez haard ez LUUkıs",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Rachel and Sophia study harder than Lucas today.",
+        "pron": "REYçıl end souFİya STAdi HAARdır den LUUkıs tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, Lucas'tan daha sıkı ders çalıştıklarını bildirir."
+      },
+      {
+        "en": "Rachel and Sophia study as hard than Lucas.",
+        "pron": "REYçıl end souFİya STAdi ez haard den LUUkıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Lucas is the hardest student in our school.",
+        "pron": "LUUkıs iz dı HAARdıst STYUUdınt in aur skuul",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik bildirmez, okuldaki en çalışkan öğrenciyi ifade eder."
+      }
+    ],
+    "expTR": "'Hard' kelimesi 'sıkı/çalışkan biçimde' anlamında kısa bir zarftır ('hardly' farklı anlamdadır); eşitlik bildirirken 'as hard as' kullanılır.",
+    "expEN": "'Hard' is a short adverb meaning with effort; use 'as hard as' to show equal effort.",
+    "expUA": "'Hard' — короткий прислівник зі значенням «старанно»; для вираження рівності вживається 'as hard as'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Eşitlik Sorusu (When ... as + sıfat + as)",
+    "tr": "Bu park ne zaman ev kadar sessizdir?",
+    "ua": "Коли́ цей парк таки́й же ти́хий, як дім?",
+    "uaPron": "koLI tsey park taKIY je TIhıy, yak dim",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "When is this park as quieter as home?",
+        "pron": "ven iz dis paark ez KVAYıtır ez houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('quieter') konmaz; yalın hal ('quiet') gerekir."
+      },
+      {
+        "en": "When is this park quieter than our street?",
+        "pron": "ven iz dis paark KVAYıtır den aur striit",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak evle eşitlik kıyaslaması yapmaz, caddeden ne zaman daha sessiz olduğunu sorar."
+      },
+      {
+        "en": "When this park is as quiet as home?",
+        "pron": "ven dis paark iz ez KVAYıt ez houm",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde 'is' yardımcı fiili özneden ('this park') önce gelmelidir."
+      },
+      {
+        "en": "Where is the quietest park in this city?",
+        "pron": "veer iz dı KVAYıtıst paark in dis Sİti",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak zamanı veya eşitliği değil, şehirdeki en sessiz parkın yerini sorar."
+      },
+      {
+        "en": "When is this park as quiet as home?",
+        "pron": "ven iz dis paark ez KVAYıt ez houm",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir yerin ne zaman başka bir yer kadar sessiz olduğunu sorarken 'When + is + özne + as + yalın sıfat + as' (as quiet as) kalıbı kullanılır.",
+    "expEN": "Use 'When + is + subject + as + base adjective + as' (as quiet as) to ask when two places are equally quiet.",
+    "expUA": "Щоб запитати, коли два місця однаково тихі, вживається 'When + is + підмет + as + прикметник + as' (as quiet as)."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Who ... as + zarf + as)",
+    "tr": "Kim senin erkek kardeşin kadar erken uyanır?",
+    "ua": "Хто прокида́ється так са́мо ра́но, як твій брат?",
+    "uaPron": "hto prokıDAyetsya tak SAmo RAno, yak tviy brat",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Who wakes up as early as your brother?",
+        "pron": "huu veyks ap ez ÖRli ez yor BRAdır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who wakes up as earlier as your brother?",
+        "pron": "huu veyks ap ez ÖRliır ez yor BRAdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-ier' almış zarf ('earlier') konmaz; yalın hal ('early') gerekir."
+      },
+      {
+        "en": "Who wakes up earlier than your brother today?",
+        "pron": "huu veyks ap ÖRliır den yor BRAdır tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, erkek kardeşinden daha erken kimin uyandığını sorar."
+      },
+      {
+        "en": "Who wakes up as early than your brother?",
+        "pron": "huu veyks ap ez ÖRli den yor BRAdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Who wakes up the earliest in your house?",
+        "pron": "huu veyks ap di ÖRliıst in yor haus",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak kardeşinle kıyaslama yapmaz, evde en erken uyanan kişiyi sorar."
+      }
+    ],
+    "expTR": "Bir eylemin ('wakes up') aynı erkenlikte yapıldığını sorarken 'Who + fiil + as + yalın zarf + as' (as early as) kalıbı kullanılır.",
+    "expEN": "Use 'Who + verb + as + base adverb + as' (as early as) to ask who performs an action equally early.",
+    "expUA": "Щоб запитати, хто виконує дію так само рано, вживається 'Who + дієслово + as + початковий прислівник + as' (as early as)."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik (not as + sıfat + as)",
+    "tr": "Burada kış Kanada kadar soğuk değildir.",
+    "ua": "Тут зима́ не така́ холо́дна, як Кана́да.",
+    "uaPron": "tut zıMA ne taKA hoLODna, yak kaNAda",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Winter here is not as colder as Canada.",
+        "pron": "VİNtır hiır iz nat ez KOULdır ez KEnıda",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında sıfat '-er' ('colder') almaz, yalın halde ('cold') kalmalıdır."
+      },
+      {
+        "en": "Winter in Canada is colder than winter here.",
+        "pron": "VİNtır in KEnıda iz KOULdır den VİNtır hiır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine Kanada'nın daha soğuk olduğunu bildirir."
+      },
+      {
+        "en": "Winter here is not as cold as Canada.",
+        "pron": "VİNtır hiır iz nat ez kould ez KEnıda",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Winter here is not cold as Canada today.",
+        "pron": "VİNtır hiır iz nat kould ez KEnıda tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' ('not as cold as') atlanamaz."
+      },
+      {
+        "en": "January is the coldest month in our city.",
+        "pron": "CENyueri iz dı KOULdıst manθ in aur Sİti",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak Kanada ile kıyaslama yapmaz, şehirdeki en soğuk ayı bildirir."
+      }
+    ],
+    "expTR": "'Kadar ... değil' anlamı vermek için 'not as + yalın sıfat + as' (not as cold as) kalıbı kullanılır.",
+    "expEN": "Use 'not as + base adjective + as' (not as cold as) to express unequal temperature.",
+    "expUA": "Щоб сказати «не такий холодний, як», вживається 'not as + початковий прикметник + as' (not as cold as)."
+  },
+// ============================================================================
+// A1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 3 / FİNAL (SORULAR: 145 - 150 / 150)
+// ============================================================================
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Eşitlik Sorusu (Where ... as + sıfat + as)",
+    "tr": "Su nerede burası kadar ılıktır?",
+    "ua": "Де вода́ така́ ж те́пла, як тут?",
+    "uaPron": "de voDA taKA j TEPla, yak tut",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where is the water as warmer as here?",
+        "pron": "veer iz dı VOtır ez VOORmır ez hiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik sorusunda iki 'as' arasına '-er' almış sıfat ('warmer') konmaz; yalın hal ('warm') gerekir."
+      },
+      {
+        "en": "Where is the water warmer than here today?",
+        "pron": "veer iz dı VOtır VOORmır den hiır tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, suyun buradan nerede daha ılık olduğunu sorar."
+      },
+      {
+        "en": "Where is the water as warm as here?",
+        "pron": "veer iz dı VOtır ez voorm ez hiır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where the water is as warm as here?",
+        "pron": "veer dı VOtır iz ez voorm ez hiır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('is') özneden ('the water') önce gelmelidir."
+      },
+      {
+        "en": "Where is the warmest water in this town?",
+        "pron": "veer iz dı VOORmıst VOtır in dis taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak burasıyla kıyaslama yapmaz, kasabadaki en ılık suyu sorar."
+      }
+    ],
+    "expTR": "Eşitlik sorusu sorarken 'Where + is + özne + as + yalın sıfat + as' (as warm as) kalıbı ve doğru soru dizilimi kullanılır.",
+    "expEN": "Use 'Where + is + subject + as + base adjective + as' (as warm as) with proper question word order.",
+    "expUA": "Для питання про рівність вживається 'Where + is + підмет + as + початковий прикметник + as' (as warm as)."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Eşitlik Sorusu (What ... as + sıfat + as)",
+    "tr": "Ne bir otobüs bileti kadar ucuzdur?",
+    "ua": "Що таке́ ж деше́ве, як квито́к на авто́бус?",
+    "uaPron": "şço taKE j deŞEve, yak kvıTOK na avTObus",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What is as cheaper as a bus ticket?",
+        "pron": "vat iz ez Çİİpır ez ı bas Tİkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('cheaper') konmaz; yalın hal ('cheap') gerekir."
+      },
+      {
+        "en": "What is cheaper than a train ticket today?",
+        "pron": "vat iz Çİİpır den ı treyn Tİkıt tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, tren biletinden daha ucuz olan şeyi sorar."
+      },
+      {
+        "en": "What is as cheap than a bus ticket?",
+        "pron": "vat iz ez çiip den ı bas Tİkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "What is the cheapest ticket in this city?",
+        "pron": "vat iz dı Çİİpıst Tİkıt in dis Sİti",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak otobüs biletiyle kıyaslama yapmaz, şehirdeki en ucuz bileti sorar."
+      },
+      {
+        "en": "What is as cheap as a bus ticket?",
+        "pron": "vat iz ez çiip ez ı bas Tİkıt",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir şeyin başka bir şey kadar ucuz olduğunu sorarken 'What is + as + yalın sıfat + as' (as cheap as) kalıbı kullanılır.",
+    "expEN": "Use 'What is + as + base adjective + as' (as cheap as) to ask what shares the same low price.",
+    "expUA": "Щоб запитати про однаково низьку ціну, вживається 'What is + as + початковий прикметник + as' (as cheap as)."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik (not as + sıfat + as)",
+    "tr": "Ayakkabılarım seninkiler kadar büyük değildir.",
+    "ua": "Моє́ взуття́ не таке́ вели́ке, як твоє́.",
+    "uaPron": "moYE vzutTYA ne taKE veLIke, yak tvoYE",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "My shoes are not as bigger as yours.",
+        "pron": "may şuuz aar nat ez Bİgır ez yorz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında sıfat '-er' ('bigger') almaz, yalın halde ('big') kalmalıdır."
+      },
+      {
+        "en": "My shoes are not as big as yours.",
+        "pron": "may şuuz aar nat ez big ez yorz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My shoes are bigger than your black shoes.",
+        "pron": "may şuuz aar Bİgır den yor blek şuuz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine daha büyük olduğunu bildirir."
+      },
+      {
+        "en": "My shoes are not big as yours today.",
+        "pron": "may şuuz aar nat big ez yorz tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' ('not as big as') atlanamaz."
+      },
+      {
+        "en": "These are the biggest shoes in our house.",
+        "pron": "diiz aar dı Bİgıst şuuz in aur haus",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak seninkilerle kıyaslama yapmaz, evdeki en büyük ayakkabıları bildirir."
+      }
+    ],
+    "expTR": "Çoğul öznelerle 'kadar ... değil' anlamı verirken 'are not as + yalın sıfat + as' (are not as big as) kalıbı kullanılır.",
+    "expEN": "With plural subjects, use 'are not as + base adjective + as' (are not as big as) for unequal comparison.",
+    "expUA": "З підметами у множині для заперечення рівності вживається 'are not as + початковий прикметник + as' (are not as big as)."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Zarf Eşitliği (as + zarf + as)",
+    "tr": "Hannah ve Daniel, Ryan kadar iyi yüzer.",
+    "ua": "Ха́нна і Де́ніел пла́вають так са́мо до́бре, як Ра́ян.",
+    "uaPron": "HANna i DEniel PLAvayut tak SAmo DObre, yak RAyan",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Hannah and Daniel swim as good as Ryan.",
+        "pron": "HEnı end DENyıl svim ez gud ez RAYın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'good' sıfattır; 'swim' fiilini nitelemek için zarf olan 'well' ('as well as') kullanılmalıdır."
+      },
+      {
+        "en": "Hannah and Daniel swim better than Ryan now.",
+        "pron": "HEnı end DENyıl svim BEtır den RAYın nau",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, Ryan'dan daha iyi yüzdüklerini bildirir."
+      },
+      {
+        "en": "Hannah and Daniel swim as better as Ryan.",
+        "pron": "HEnı end DENyıl svim ez BEtır ez RAYın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına karşılaştırma hali ('better') konmaz; yalın zarf ('well') gerekir."
+      },
+      {
+        "en": "Hannah and Daniel swim as well as Ryan.",
+        "pron": "HEnı end DENyıl svim ez vel ez RAYın",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ryan is the best swimmer in our class.",
+        "pron": "RAYın iz dı best SVİmır in aur kles",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik bildirmez, sınıftaki en iyi yüzücüyü ifade eder."
+      }
+    ],
+    "expTR": "Bir fiilin ('swim') aynı kalitede yapıldığını anlatırken sıfat ('good') değil zarf ('well') kullanılır: 'as well as'.",
+    "expEN": "Use the adverb 'well' instead of the adjective 'good' to compare an action equally: 'as well as'.",
+    "expUA": "Для порівняння дії на рівних замість прикметника 'good' вживається прислівник 'well': 'as well as'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Do ... as + zarf + as)",
+    "tr": "Bu trenler arabalar kadar hızlı gider mi?",
+    "ua": "Ці по́тяги ї́дуть так са́мо шви́дко, як маши́ни?",
+    "uaPron": "tsi POtyahı Yİdut tak SAmo ŞVIDko, yak maŞInı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Do these trains go as fast as cars?",
+        "pron": "duu diiz treynz gou ez fest ez kaarz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Do these trains go as faster as cars?",
+        "pron": "duu diiz treynz gou ez FAStır ez kaarz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış kelime ('faster') konmaz; yalın zarf ('fast') gerekir."
+      },
+      {
+        "en": "Do these trains go faster than old cars?",
+        "pron": "duu diiz treynz gou FAStır den ould kaarz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, eski arabalardan daha hızlı gidip gitmediklerini sorar."
+      },
+      {
+        "en": "Do these trains go as fast than cars?",
+        "pron": "duu diiz treynz gou ez fest den kaarz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Are these the fastest trains in our city?",
+        "pron": "aar diiz dı FAStıst treynz in aur Sİti",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak arabalarla kıyaslama yapmaz, şehirdeki en hızlı trenleri sorar."
+      }
+    ],
+    "expTR": "'Fast' hem sıfat hem zarf olarak yalın kullanılır ('fastly' yoktur); fiille eşitlik sorarken 'as fast as' kalıbı kurulur.",
+    "expEN": "'Fast' works as both an adjective and an adverb; use 'as fast as' when asking about equal speed.",
+    "expUA": "'Fast' є і прикметником, і прислівником; для питання про однакову швидкість вживається 'as fast as'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Eşitlik Kıyaslaması (as + sıfat + as)",
+    "tr": "Küçük mutfağımız seninki kadar temizdir.",
+    "ua": "На́ша мале́нька ку́хня така́ ж чи́ста, як твоя́.",
+    "uaPron": "NAşa maLENka KUHnya taKA j ÇISta, yak tvoYA",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Our small kitchen is as cleaner as yours.",
+        "pron": "aur smool Kİçın iz ez KLİİnır ez yorz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('cleaner') konmaz; yalın hal ('clean') gerekir."
+      },
+      {
+        "en": "Our small kitchen is cleaner than your room.",
+        "pron": "aur smool Kİçın iz KLİİnır den yor ruum",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, odandan daha temiz olduğunu bildirir."
+      },
+      {
+        "en": "Our small kitchen is as clean as yours.",
+        "pron": "aur smool Kİçın iz ez kliin ez yorz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our small kitchen is as clean than yours.",
+        "pron": "aur smool Kİçın iz ez kliin den yorz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Our small kitchen is the cleanest room here.",
+        "pron": "aur smool Kİçın iz dı KLİİnıst ruum hiır",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak seninkiyle kıyaslama yapmaz, buradaki en temiz odayı bildirir."
+      }
+    ],
+    "expTR": "İki yerin aynı temizlikte olduğunu anlatırken 'as + yalın sıfat + as' (as clean as) kalıbı kullanılır.",
+    "expEN": "Use 'as + base adjective + as' (as clean as) to express equal cleanliness between two places.",
+    "expUA": "Для порівняння однакової чистоти двох місць вживається 'as + початковий прикметник + as' (as clean as)."
+  },
+// ============================================================================
+// A1 EQUALITY & ADVERBS (EQUAL_ADVERB) — EK PAKET (5 YENİ SORU)
+// ============================================================================
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Eşitlik Kıyaslaması (as + sıfat + as)",
+    "tr": "Liam en iyi arkadaşı kadar uzundur.",
+    "ua": "Лі́ам таки́й же висо́кий, як його́ найкра́щий друг.",
+    "uaPron": "Lİam taKIY je vıSOkıy, yak yoHO nayKRAşçıy druh",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Liam is as taller as his best friend.",
+        "pron": "Lİım iz ez TOOlır ez hiz best frend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('taller') konmaz; yalın hal ('tall') gerekir."
+      },
+      {
+        "en": "Liam is as tall as his best friend.",
+        "pron": "Lİım iz ez tool ez hiz best frend",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Liam is taller than his best friend today.",
+        "pron": "Lİım iz TOOlır den hiz best frend tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, arkadaşından daha uzun olduğunu bildirir."
+      },
+      {
+        "en": "Liam is as tall than his best friend.",
+        "pron": "Lİım iz ez tool den hiz best frend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Liam is the tallest boy in our class.",
+        "pron": "Lİım iz dı TOOlıst boy in aur kles",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak arkadaşıyla kıyaslama yapmaz, sınıftaki en uzun çocuğu bildirir."
+      }
+    ],
+    "expTR": "İki kişinin aynı boyda olduğunu anlatırken 'as + yalın sıfat + as' (as tall as) kalıbı kullanılır; araya '-er' girmez.",
+    "expEN": "Use 'as + base adjective + as' (as tall as) to show equal height between two people.",
+    "expUA": "Щоб показати однаковий зріст двох людей, вживається 'as + початковий прикметник + as' (as tall as)."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik (not as + sıfat + as)",
+    "tr": "Bu kutu seninki kadar büyük değildir.",
+    "ua": "Ця коро́бка не така́ вели́ка, як твоя́.",
+    "uaPron": "tsya koROBka ne taKA veLIka, yak tvoYA",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "This box is not as bigger as yours.",
+        "pron": "dis baks iz nat ez Bİgır ez yorz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında sıfat '-er' ('bigger') almaz, yalın halde ('big') kalmalıdır."
+      },
+      {
+        "en": "This box is bigger than your small box.",
+        "pron": "dis baks iz Bİgır den yor smool baks",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine daha büyük olduğunu bildirir."
+      },
+      {
+        "en": "This box is not big as yours today.",
+        "pron": "dis baks iz nat big ez yorz tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' ('not as big as') atlanamaz."
+      },
+      {
+        "en": "This box is the biggest box at home.",
+        "pron": "dis baks iz dı Bİgıst baks et houm",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak seninkiyle kıyaslama yapmaz, evdeki en büyük kutuyu bildirir."
+      },
+      {
+        "en": "This box is not as big as yours.",
+        "pron": "dis baks iz nat ez big ez yorz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Kadar ... değil' anlamı vermek için 'not as + yalın sıfat + as' (not as big as) kalıbı kullanılır.",
+    "expEN": "Use 'not as + base adjective + as' (not as big as) to show two items are not equal in size.",
+    "expUA": "Щоб сказати «не такий великий, як», вживається 'not as + початковий прикметник + as' (not as big as)."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as)",
+    "tr": "Noah bugün Kevin kadar hızlı koşar mı?",
+    "ua": "Но́а сього́дні бі́гає так са́мо шви́дко, як Ке́він?",
+    "uaPron": "NOa syoHODni Bİhaye tak SAmo ŞVIDko, yak KEvin",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does Noah run as fast as Kevin today?",
+        "pron": "daz NOuı ran ez fest ez KEvin tıDEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Noah run as faster as Kevin today?",
+        "pron": "daz NOuı ran ez FAStır ez KEvin tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış kelime ('faster') konmaz; yalın zarf ('fast') gerekir."
+      },
+      {
+        "en": "Does Noah run faster than Kevin at school?",
+        "pron": "daz NOuı ran FAStır den KEvin et skuul",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Kevin'den daha hızlı koşup koşmadığını sorar."
+      },
+      {
+        "en": "Does Noah run as fast than Kevin today?",
+        "pron": "daz NOuı ran ez fest den KEvin tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Is Kevin the fastest runner in our school?",
+        "pron": "iz KEvin dı FAStıst RAnır in aur skuul",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Noah ile kıyaslama yapmaz, okuldaki en hızlı koşucuyu sorar."
+      }
+    ],
+    "expTR": "'Fast' hem sıfat hem zarf olarak yalın kullanılır ('fastly' yoktur); fiille eşitlik sorarken 'as fast as' kalıbı kurulur.",
+    "expEN": "'Fast' acts as both an adjective and an adverb; use 'as fast as' to ask about equal running speed.",
+    "expUA": "'Fast' є і прикметником, і прислівником; для питання про однакову швидкість бігу вживається 'as fast as'."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Isn't ... as + sıfat + as)",
+    "tr": "Emma kız kardeşi kadar mutlu değil midir?",
+    "ua": "Хіба́ Е́мма не така́ щасли́ва, як її́ сестра́?",
+    "uaPron": "hiBA EMma ne taKA şçasLIva, yak yiYİ seSTRA",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Isn't Emma as happier as her sister?",
+        "pron": "İzınt EMı ez HEpiır ez hör SİStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına '-ier' almış sıfat ('happier') konmaz; yalın hal ('happy') gerekir."
+      },
+      {
+        "en": "Is Emma happier than her sister at home?",
+        "pron": "iz EMı HEpiır den hör SİStır et houm",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, kız kardeşinden daha mutlu olup olmadığını sorar."
+      },
+      {
+        "en": "Isn't Emma as happy than her sister?",
+        "pron": "İzınt EMı ez HEpi den hör SİStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Isn't Emma as happy as her sister?",
+        "pron": "İzınt EMı ez HEpi ez hör SİStır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is Emma the happiest girl in her family?",
+        "pron": "iz EMı dı HEpiıst görl in hör FEmıli",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak kız kardeşiyle kıyaslama yapmaz, ailedeki en mutlu kızı sorar."
+      }
+    ],
+    "expTR": "Olumsuz eşitlik sorusu sorarken 'Isn't + özne + as + yalın sıfat + as' (Isn't Emma as happy as her sister?) kalıbı kullanılır.",
+    "expEN": "To ask a negative equality question, use 'Isn't + subject + as + base adjective + as' (as happy as).",
+    "expUA": "Для заперечного питання про рівність вживається 'Isn't + підмет + as + початковий прикметник + as' (as happy as)."
+  },
+  {
+    "level": "A1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (When ... as + zarf + as)",
+    "tr": "David ne zaman Ryan kadar sıkı çalışır?",
+    "ua": "Коли́ Де́від працю́є так са́мо ста́ранно, як Ра́ян?",
+    "uaPron": "koLI DEvid praTSUye tak SAmo staRANno, yak RAyan",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "When does David work as harder as Ryan?",
+        "pron": "ven daz DEYvid vörk ez HAARdır ez RAYın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış kelime ('harder') konmaz; yalın zarf ('hard') gerekir."
+      },
+      {
+        "en": "When does David work harder than Ryan today?",
+        "pron": "ven daz DEYvid vörk HAARdır den RAYın tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Ryan'dan ne zaman daha sıkı çalıştığını sorar."
+      },
+      {
+        "en": "When does David work as hard as Ryan?",
+        "pron": "ven daz DEYvid vörk ez haard ez RAYın",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When David works as hard as Ryan today?",
+        "pron": "ven DEYvid vörks ez haard ez RAYın tıDEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('David') önce gelmelidir."
+      },
+      {
+        "en": "Who works the hardest in our small class?",
+        "pron": "huu vörks dı HAARdıst in aur smool kles",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak iki kişiyi kıyaslamaz, küçük sınıfta en sıkı çalışan kişiyi sorar."
+      }
+    ],
+    "expTR": "'Hard' kelimesi 'sıkı/çalışkan biçimde' anlamında kısa bir zarftır; soru cümlesinde 'When + does + özne + work + as hard as' kalıbıyla kullanılır.",
+    "expEN": "'Hard' is a short adverb meaning with effort; use 'When + does + subject + work + as hard as' in questions.",
+    "expUA": "'Hard' — короткий прислівник зі значенням «старанно»; у питанні вживається 'When + does + підмет + work + as hard as'."
+  },
+// ============================================================================
+// A2 SUPERLATIVES (SUPERLATIVE) — PAKET 1 (SORULAR: 101 - 105 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Kısa Sıfat En Üstünlük (Superlative - the -est)",
+    "tr": "Sarı tren küçük kasabamızdaki en hızlı trendir.",
+    "ua": "Жо́втий по́тяг — найшви́дший по́тяг у на́шому мале́нькому місте́чку.",
+    "uaPron": "JOVtıy POtyah — nayŞVIDşıy POtyah u NAşomu maLENkomu misTEÇku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The yellow train is fastest train in our small town.",
+        "pron": "dı YElou treyn iz FAStıst treyn in aur smool taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative (en üstünlük) sıfatların önünde mutlaka 'the' tanımlığı ('the fastest') bulunmalıdır."
+      },
+      {
+        "en": "The yellow train is the fastest train in our small town.",
+        "pron": "dı YElou treyn iz dı FAStıst treyn in aur smool taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The yellow train is faster than the bus in our town.",
+        "pron": "dı YElou treyn iz FAStır den dı bas in aur taun",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak en hızlı treni değil, otobüsle kıyaslamayı bildirir."
+      },
+      {
+        "en": "The yellow train is the most fastest train in our small town.",
+        "pron": "dı YElou treyn iz dı moust FAStıst treyn in aur smool taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-est' takısı almış kısa sıfatın önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "The yellow train is the faster train in our small town.",
+        "pron": "dı YElou treyn iz dı FAStır treyn in aur smool taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: 'en hızlı' anlamı için '-er' değil '-est' takısı ('the fastest') kullanılmalıdır."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla bir yerdeki en üstün özelliği anlatırken 'the + sıfat-est' (the fastest) kalıbı kullanılır; 'the' tanımlığı atlanmaz.",
+    "expEN": "Use 'the + adjective-est' (the fastest) with short adjectives to show the highest degree in a place; always include 'the'.",
+    "expUA": "З короткими прикметниками для найвищого ступеня в місці вживається 'the + прикметник-est' (the fastest); артикль 'the' не опускається."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Uzun Sıfat Olumsuz En Üstünlük (not the most + sıfat)",
+    "tr": "Bu mavi ceket dükkandaki en pahalı palto değildir.",
+    "ua": "Ця си́ня ку́ртка не найдоро́жче пальто́ в магази́ні.",
+    "uaPron": "tsya Sİnya KURtka ne naydoROJçe palTO v mahaZİni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "This blue jacket is not most expensive coat in the shop.",
+        "pron": "dis bluu CEkıt iz nat moust iksPENsiv kout in dı şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most expensive') bulunmalıdır."
+      },
+      {
+        "en": "This blue jacket is more expensive than the black coat.",
+        "pron": "dis bluu CEkıt iz moor iksPENsiv den dı blek kout",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz en üstünlük değil, siyah paltoyla kıyaslamayı bildirir."
+      },
+      {
+        "en": "This blue jacket is not the expensivest coat in the shop.",
+        "pron": "dis bluu CEkıt iz nat di iksPENsivıst kout in dı şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'expensive' çok heceli uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most expensive' şeklinde kurulur."
+      },
+      {
+        "en": "This blue jacket is not the most expensive coat in the shop.",
+        "pron": "dis bluu CEkıt iz nat dı moust iksPENsiv kout in dı şap",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This blue jacket is not the more expensive coat in the shop.",
+        "pron": "dis bluu CEkıt iz nat dı moor iksPENsiv kout in dı şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: En üstünlük derecesinde 'the more' değil 'the most' kullanılır."
+      }
+    ],
+    "expTR": "Çok heceli sıfatlarda olumsuz en üstünlük cümlesi 'is not + the most + sıfat' (is not the most expensive) kalıbıyla kurulur.",
+    "expEN": "For multi-syllable adjectives, form negative superlative sentences with 'is not + the most + adjective' (is not the most expensive).",
+    "expUA": "Для багатоскладових прикметників заперечний найвищий ступінь утворюється за формулою 'is not + the most + прикметник'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Yes/No En Üstünlük Sorusu (Is ... the -iest)",
+    "tr": "Sarah'nın yeşil çantası sabah otobüsündeki en ağır bavul mudur?",
+    "ua": "Зеле́на су́мка Са́ри — найва́жча валі́за в ра́нковому авто́бусі?",
+    "uaPron": "zeLEna SUMka SAri — nayVAJça vaLİza v RANkovomu avTObusi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Is Sarah's green bag the heaviest suitcase on the morning bus?",
+        "pron": "iz SErız griin beg dı HEviıst SUUTkeys on dı MOORning bas",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is Sarah's green bag heaviest suitcase on the morning bus?",
+        "pron": "iz SErız griin beg HEviıst SUUTkeys on dı MOORning bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the heaviest') bulunmalıdır."
+      },
+      {
+        "en": "Is Sarah's green bag heavier than my black suitcase?",
+        "pron": "iz SErız griin beg HEviır den may blek SUUTkeys",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak otobüsteki en ağır bavulu değil, siyah bavulla kıyaslamayı sorar."
+      },
+      {
+        "en": "Is Sarah's green bag the heavyest suitcase on the morning bus?",
+        "pron": "iz SErız griin beg dı HEviıst SUUTkeys on dı MOORning bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-iest' eklenir ('the heaviest')."
+      },
+      {
+        "en": "Is Sarah's green bag the most heaviest suitcase on the morning bus?",
+        "pron": "iz SErız griin beg dı moust HEviıst SUUTkeys on dı MOORning bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-iest' takısı almış sıfatın önüne tekrar 'most' getirilmez."
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten sıfatlarla en üstünlük sorusu sorarken 'y' düşer ve 'Is + özne + the + sıfat-iest' (the heaviest) kalıbı kullanılır.",
+    "expEN": "When asking superlative questions with consonant + 'y' adjectives, drop 'y' and use 'Is + subject + the + -iest' (the heaviest).",
+    "expUA": "У питаннях найвищого ступеня з прикметниками на приголосну + 'y' літера 'y' замінюється на '-iest': 'the heaviest'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- Düzensiz En Üstünlük Sorusu (Which ... the best)",
+    "tr": "Parkın yakınındaki hangi sessiz kafe en iyi taze ekmeği servis eder?",
+    "ua": "Яке́ ти́хе кафе́ бі́ля па́рку подає́ найкра́щий сві́жий хліб?",
+    "uaPron": "yaKE TIhe kaFE Bİlya PARku podaYE nayKRAşçıy SVİjıy hlib",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Which quiet cafe near the park serves best fresh bread?",
+        "pron": "viç KVAYıt kaFEY niır dı paark sörvz best freş bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'best' kelimesinin önünde mutlaka 'the' ('the best') bulunmalıdır."
+      },
+      {
+        "en": "Which quiet cafe near the park serves the goodest fresh bread?",
+        "pron": "viç KVAYıt kaFEY niır dı paark sörvz dı GUdıst freş bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; en üstünlük hali 'goodest' değil 'the best' olur."
+      },
+      {
+        "en": "Does this small cafe serve better bread than the bakery?",
+        "pron": "daz dis smool kaFEY sörv BEtır bred den dı BEYkıri",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en iyi ekmeği değil, fırınla kıyaslamayı sorar."
+      },
+      {
+        "en": "Which quiet cafe near the park serves the most best bread?",
+        "pron": "viç KVAYıt kaFEY niır dı paark sörvz dı moust best bred",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'best' zaten en üstünlük bildirdiği için önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "Which quiet cafe near the park serves the best fresh bread?",
+        "pron": "viç KVAYıt kaFEY niır dı paark sörvz dı best freş bred",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Good' düzensiz bir sıfattır; en üstünlük derecesi her zaman 'the best' olarak kurulur ve 'the' tanımlığı atlanmaz.",
+    "expEN": "'Good' is an irregular adjective; its superlative form is always 'the best', and 'the' must be included.",
+    "expUA": "'Good' — неправильний прикметник; його найвищий ступінь завжди має форму 'the best', і артикль 'the' не опускається."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- Düzensiz En Üstünlük Sorusu (Why ... the worst)",
+    "tr": "Geçen Pazar aile pikniğimiz için neden en kötü gündü?",
+    "ua": "Чому́ мину́ла неді́ля була́ найгі́ршим днем для на́шого сіме́йного пікніка́?",
+    "uaPron": "çoMU mıNUla neDİlya buLA nayHİRşım dnem dlya NAşoho siMEYnoho pikniKA",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why was last Sunday worst day for our family picnic?",
+        "pron": "vay vaz lest SANdey vörst dey for aur FEmıli PİKnik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'worst' kelimesinin önünde mutlaka 'the' ('the worst') bulunmalıdır."
+      },
+      {
+        "en": "Why was last Sunday the baddest day for our family picnic?",
+        "pron": "vay vaz lest SANdey dı BEdıst dey for aur FEmıli PİKnik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; en üstünlük hali 'baddest' değil 'the worst' olur."
+      },
+      {
+        "en": "Why was last Sunday the worst day for our family picnic?",
+        "pron": "vay vaz lest SANdey dı vörst dey for aur FEmıli PİKnik",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Was last Sunday worse than Saturday for our family picnic?",
+        "pron": "vaz lest SANdey vörs den SEtırdey for aur FEmıli PİKnik",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en kötü günü değil, Cumartesi ile kıyaslamayı sorar."
+      },
+      {
+        "en": "Why last Sunday was the worst day for our family picnic?",
+        "pron": "vay lest SANdey vaz dı vörst dey for aur FEmıli PİKnik",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('was') özneden ('last Sunday') önce gelmelidir."
+      }
+    ],
+    "expTR": "'Bad' düzensiz bir sıfattır; en üstünlük hali 'the worst' şeklinde kurulur ve Wh- sorusunda yardımcı fiil ('was') özneden önce gelir.",
+    "expEN": "'Bad' is irregular; use 'the worst' for the superlative and place 'was' before the subject in Wh- questions.",
+    "expUA": "'Bad' — виняток; у найвищому ступені вживається 'the worst', а в спеціальному питанні 'was' ставиться перед підметом."
+  },
+// ============================================================================
+// A2 SUPERLATIVES (SUPERLATIVE) — PAKET 2 (SORULAR: 106 - 110 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Uzun Sıfat Olumsuz En Üstünlük Sorusu (Isn't ... the most + sıfat)",
+    "tr": "Emily'nin yeni hikayesi okul kütüphanemizdeki en ilginç kitap değil midir?",
+    "ua": "Хіба́ нова́ істо́рія Е́мілі не найціка́віша кни́га в на́шій шкільні́й бібліоте́ці?",
+    "uaPron": "hiBA noVA isTOriya EmiLi ne naytsikaVİşa KNIha v NAşiy şkilNİY biblioTEtsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Isn't Emily's new story most interesting book in our school library?",
+        "pron": "İzınt Emıliz nyuu STOri moust İNtrısting buk in aur skuul LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most interesting') bulunmalıdır."
+      },
+      {
+        "en": "Is Emily's new story more interesting than the old history book?",
+        "pron": "iz Emıliz nyuu STOri moor İNtrısting den di ould HİStıri buk",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en ilginç kitabı değil, eski tarih kitabıyla kıyaslamayı sorar."
+      },
+      {
+        "en": "Isn't Emily's new story the interestingest book in our school library?",
+        "pron": "İzınt Emıliz nyuu STOri di İNtrıstingıst buk in aur skuul LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'interesting' çok heceli uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most interesting' olarak kurulur."
+      },
+      {
+        "en": "Isn't Emily's new story the most interesting book in our school library?",
+        "pron": "İzınt Emıliz nyuu STOri dı moust İNtrısting buk in aur skuul LAYbreri",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't Emily's new story the more interesting book in our school library?",
+        "pron": "İzınt Emıliz nyuu STOri dı moor İNtrısting buk in aur skuul LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: Grup içindeki en üstün özelliği sorarken 'the more' değil 'the most' kullanılır."
+      }
+    ],
+    "expTR": "Çok heceli sıfatlarla olumsuz en üstünlük sorusu sorarken 'Isn't + özne + the most + sıfat' (the most interesting) kalıbı kullanılır.",
+    "expEN": "For multi-syllable adjectives, ask negative superlative questions using 'Isn't + subject + the most + adjective' (the most interesting).",
+    "expUA": "Для заперечних питань найвищого ступеня з багатоскладовими прикметниками вживається 'Isn't + підмет + the most + прикметник'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Kısa Sıfat En Üstünlük (Superlative - the -est)",
+    "tr": "Amcamın beyaz köpeği sessiz caddemizdeki en büyük hayvandır.",
+    "ua": "Бі́лий соба́ка мого́ дя́дька — найбі́льша твари́на на на́шій ти́хій ву́лиці.",
+    "uaPron": "Bİlıy soBAka moHO DYADka — nayBİLşa tvaRIna na NAşiy TIhiy VUlıtsi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "My uncle's white dog is the biggest animal on our quiet street.",
+        "pron": "may ANkılz vayt dog iz dı Bİgıst Enımıl aan aur KVAYıt striit",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My uncle's white dog is biggest animal on our quiet street.",
+        "pron": "may ANkılz vayt dog iz Bİgıst Enımıl aan aur KVAYıt striit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative (en üstünlük) sıfatların önünde mutlaka 'the' tanımlığı ('the biggest') bulunmalıdır."
+      },
+      {
+        "en": "My uncle's white dog is bigger than the brown cat next door.",
+        "pron": "may ANkılz vayt dog iz Bİgır den dı braun ket nekst door",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak caddedeki en büyük hayvanı değil, kediyle kıyaslamayı bildirir."
+      },
+      {
+        "en": "My uncle's white dog is the bigest animal on our quiet street.",
+        "pron": "may ANkılz vayt dog iz dı Bİgıst Enımıl aan aur KVAYıt striit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Tek sesli + tek sessiz harfle biten 'big' sıfatında son ünsüz çift yazılır: 'the biggest'."
+      },
+      {
+        "en": "My uncle's white dog is the most biggest animal on our quiet street.",
+        "pron": "may ANkılz vayt dog iz dı moust Bİgıst Enımıl aan aur KVAYıt striit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-est' takısı almış kısa sıfatın önüne tekrar 'most' getirilmez."
+      }
+    ],
+    "expTR": "Tek heceli 'big' sıfatı en üstünlük derecesinde son ünsüzü çift yazılarak 'the biggest' şeklinde kurulur.",
+    "expEN": "Double the final consonant in 'big' to form the superlative 'the biggest' with 'the' before it.",
+    "expUA": "У короткому прикметнику 'big' у найвищому ступені подвоюється приголосна: 'the biggest'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- En Üstünlük Sorusu (Where ... the -iest)",
+    "tr": "Cuma günleri şehir merkezindeki en kalabalık metro istasyonu nerededir?",
+    "ua": "Де знахо́диться найлю́дніша ста́нція метро́ в це́нтрі мі́ста по п'я́тницях?",
+    "uaPron": "de znaHOdıtsya nayLYUDnişa STANtsiya metRO v TSENtri MİSta po PYATnıtsyah",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where is busiest subway station in the city center on Fridays?",
+        "pron": "veer iz Bİziıst SABvey STEYşın in dı Sİti SENtır aan FRAYdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the busiest') bulunmalıdır."
+      },
+      {
+        "en": "Is the central subway station busier than the bus stop today?",
+        "pron": "iz dı SENtrıl SABvey STEYşın Bİziır den dı bas stap tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en kalabalık istasyonun yerini değil, otobüs durağıyla kıyaslamayı sorar."
+      },
+      {
+        "en": "Where is the busiest subway station in the city center on Fridays?",
+        "pron": "veer iz dı Bİziıst SABvey STEYşın in dı Sİti SENtır aan FRAYdeyz",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where the busiest subway station is in the city center on Fridays?",
+        "pron": "veer dı Bİziıst SABvey STEYşın iz in dı Sİti SENtır aan FRAYdeyz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde 'is' yardımcı fiili özneden önce gelmelidir."
+      },
+      {
+        "en": "Where is the busyest subway station in the city center on Fridays?",
+        "pron": "veer iz dı Bİziıst SABvey STEYşın in dı Sİti SENtır aan FRAYdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-iest' eklenir ('the busiest')."
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten 'busy' sıfatında 'y' düşer ve Wh- sorusunda 'Where is + the busiest' kalıbı kullanılır.",
+    "expEN": "Drop 'y' and add '-iest' in 'busy' ('the busiest'), placing 'is' before the subject in Wh- questions.",
+    "expUA": "У прикметнику 'busy' літера 'y' замінюється на '-iest' ('the busiest'), а в спеціальному питанні 'is' стоїть перед підметом."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Yes/No En Üstünlük Sorusu (Are ... the most + sıfat)",
+    "tr": "Yumuşak yeşil sandalyeler bu sınıftaki en rahat koltuklar mıdır?",
+    "ua": "М'які́ зеле́ні стільці́ — найзручні́ші мі́сця в цьо́му кла́сі?",
+    "uaPron": "myaKİ zeLEni stilTSİ — nayzruçNİşi MİStsya v TSOmu KLAsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Are the soft green chairs most comfortable seats in this classroom?",
+        "pron": "aar dı saft griin çeırz moust KAMfırtıbıl siits in dis KLESruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most comfortable') bulunmalıdır."
+      },
+      {
+        "en": "Are the soft green chairs more comfortable than the old wooden desks?",
+        "pron": "aar dı saft griin çeırz moor KAMfırtıbıl den di ould VUdın desks",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en rahat koltukları değil, eski sıralarla kıyaslamayı sorar."
+      },
+      {
+        "en": "Are the soft green chairs the comfortablest seats in this classroom?",
+        "pron": "aar dı saft griin çeırz dı KAMfırtıbılıst siits in dis KLESruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'comfortable' çok heceli uzun bir sıfattır; sonuna '-est' almaz, 'the most comfortable' şeklinde kurulur."
+      },
+      {
+        "en": "The soft green chairs are the most comfortable seats in this classroom.",
+        "pron": "dı saft griin çeırz aar dı moust KAMfırtıbıl siits in dis KLESruum",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Verilen cümle bir sorudur ('mıdır?'); 'Are' yardımcı fiili cümle başında yer almalıdır."
+      },
+      {
+        "en": "Are the soft green chairs the most comfortable seats in this classroom?",
+        "pron": "aar dı saft griin çeırz dı moust KAMfırtıbıl siits in dis KLESruum",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle ve uzun sıfatlarla en üstünlük sorusu sorarken 'Are + özne + the most + sıfat' (the most comfortable) kalıbı kullanılır.",
+    "expEN": "With plural subjects and long adjectives, ask superlative questions using 'Are + subject + the most + adjective'.",
+    "expUA": "З підметами у множині та довгими прикметниками питання найвищого ступеня будується за схемою 'Are + підмет + the most + прикметник'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- En Üstünlük Sorusu (Who ... the -est)",
+    "tr": "Lucas ve Daniel'in hafta sonu basketbol takımındaki en genç oyuncu kimdir?",
+    "ua": "Хто наймоло́дший граве́ць у баскетбо́льній кома́нді вихідно́го дня Лу́каса і Де́ніела?",
+    "uaPron": "hto naymoLODşıy hraVETS u basketBOLniy koMANdi vıhidNOho dnya LUkasa i DEniela",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Who is youngest player on Lucas and Daniel's weekend basketball team?",
+        "pron": "huu iz YANGgıst PLEYır aan LUUkıs end DENyılz Vİİkend BESkıtbool tiim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the youngest') bulunmalıdır."
+      },
+      {
+        "en": "Who is the youngest player on Lucas and Daniel's weekend basketball team?",
+        "pron": "huu iz dı YANGgıst PLEYır aan LUUkıs end DENyılz Vİİkend BESkıtbool tiim",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is Kevin younger than Ryan on our weekend basketball team?",
+        "pron": "iz KEvin YANGgır den RAYın aan aur Vİİkend BESkıtbool tiim",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en genç oyuncuyu değil, iki oyuncunun yaş kıyaslamasını sorar."
+      },
+      {
+        "en": "Who is the most youngest player on Lucas and Daniel's basketball team?",
+        "pron": "huu iz dı moust YANGgıst PLEYır aan LUUkıs end DENyılz BESkıtbool tiim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-est' takısı almış kısa sıfatın önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "Who is the younger player on Lucas and Daniel's weekend basketball team?",
+        "pron": "huu iz dı YANGgır PLEYır aan LUUkıs end DENyılz Vİİkend BESkıtbool tiim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: Takımdaki en genç kişiyi sorarken '-er' değil '-est' takısı ('the youngest') kullanılmalıdır."
+      }
+    ],
+    "expTR": "Bir grup içindeki en üstün kişiyi sorarken 'Who is + the + sıfat-est' (Who is the youngest player) kalıbı kullanılır.",
+    "expEN": "Use 'Who is + the + adjective-est' (Who is the youngest player) to ask for the superlative person in a group.",
+    "expUA": "Щоб запитати про наймолодшу людину в групі, вживається 'Who is + the + прикметник-est' (Who is the youngest player)."
+  },
+// ============================================================================
+// A2 SUPERLATIVES (SUPERLATIVE) — PAKET 3 (SORULAR: 111 - 115 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Kısa Sıfat Olumsuz En Üstünlük (not the -est)",
+    "tr": "Rachel'ın eski bisikleti bizim küçük kasabadaki en yavaş bisiklet değildir.",
+    "ua": "Стари́й велосипе́д Ре́йчел не найпові́льніший велосипе́д у на́шому мале́нькому місте́чку.",
+    "uaPron": "staRIY velosıPED REYçel ne naypoVİLnişıy velosıPED u NAşomu maLENkomu misTEÇku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Rachel's old bicycle is not slowest bicycle in our small town.",
+        "pron": "REYçılz ould BAYsıkıl iz nat SLOUıst BAYsıkıl in aur smool taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' tanımlığı ('the slowest') bulunmalıdır."
+      },
+      {
+        "en": "Rachel's old bicycle is slower than Kevin's new green scooter.",
+        "pron": "REYçılz ould BAYsıkıl iz SLOUır den KEvinz nyuu griin SKUUtır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz en üstünlük değil, Kevin'in skuterıyla kıyaslamayı bildirir."
+      },
+      {
+        "en": "Rachel's old bicycle is not the most slowest bicycle in our town.",
+        "pron": "REYçılz ould BAYsıkıl iz nat dı moust SLOUıst BAYsıkıl in aur taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-est' takısı almış kısa sıfatın önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "Rachel's old bicycle is not the slower bicycle in our small town.",
+        "pron": "REYçılz ould BAYsıkıl iz nat dı SLOUır BAYsıkıl in aur smool taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: Kasabadaki en yavaş bisikleti belirtirken '-er' değil '-est' takısı ('the slowest') kullanılmalıdır."
+      },
+      {
+        "en": "Rachel's old bicycle is not the slowest bicycle in our small town.",
+        "pron": "REYçılz ould BAYsıkıl iz nat dı SLOUıst BAYsıkıl in aur smool taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarda olumsuz en üstünlük cümlesi 'is not + the + sıfat-est' (is not the slowest) kalıbıyla kurulur.",
+    "expEN": "For short adjectives, form negative superlatives with 'is not + the + adjective-est' (is not the slowest).",
+    "expUA": "Для коротких прикметників заперечний найвищий ступінь утворюється за формулою 'is not + the + прикметник-est' (is not the slowest)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Yes/No Kısa Sıfat En Üstünlük Sorusu (Is ... the -est)",
+    "tr": "Bu geniş oturma odası yeni dairedeki en sıcak oda mıdır?",
+    "ua": "Ця широ́ка віта́льня — найтеплі́ша кімна́та в нові́й кварти́рі?",
+    "uaPron": "tsya şıROka viTALnya — naytepLİşa kimNAta v noVİY kvarTİri",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Is this wide living room warmest room in the new apartment?",
+        "pron": "iz dis vayd Lİving ruum VOORmıst ruum in dı nyuu ıPAARTmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the warmest') bulunmalıdır."
+      },
+      {
+        "en": "Is this wide living room warmer than the small sunny kitchen?",
+        "pron": "iz dis vayd Lİving ruum VOORmır den dı smool SAni Kİçın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en sıcak odayı değil, mutfakla kıyaslamayı sorar."
+      },
+      {
+        "en": "Is this wide living room the warmest room in the new apartment?",
+        "pron": "iz dis vayd Lİving ruum dı VOORmıst ruum in dı nyuu ıPAARTmınt",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is this wide living room the most warmest room in the apartment?",
+        "pron": "iz dis vayd Lİving ruum dı moust VOORmıst ruum in di ıPAARTmınt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-est' takısı almış kısa sıfatın önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "This wide living room is the warmest room in the new apartment.",
+        "pron": "dis vayd Lİving ruum iz dı VOORmıst ruum in dı nyuu ıPAARTmınt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Verilen cümle bir sorudur ('mıdır?'); 'Is' yardımcı fiili cümle başında yer almalıdır."
+      }
+    ],
+    "expTR": "Tekil öznelerle en üstünlük sorusu sorarken 'Is + özne + the + sıfat-est' (Is this wide living room the warmest room) kalıbı kullanılır.",
+    "expEN": "With singular subjects, ask superlative questions using 'Is + subject + the + adjective-est' (the warmest).",
+    "expUA": "З підметами в однині питання найвищого ступеня будується за схемою 'Is + підмет + the + прикметник-est' (the warmest)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- Düzensiz En Üstünlük Sorusu (What ... the best)",
+    "tr": "Yarın arkadaşlarınla deniz kenarına gitmek için en iyi zaman nedir?",
+    "ua": "Яки́й найкра́щий час пої́хати на у́збережжя з дру́зями за́втра?",
+    "uaPron": "yaKIY nayKRAşçıy ças poYİhatı na UZberejjya z DRUzyamı ZAVtra",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "What is the best time to go to the beach with friends tomorrow?",
+        "pron": "vat iz dı best taym tu gou tu dı biiç viθ frendz tıMArou",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What is best time to go to the beach with friends tomorrow?",
+        "pron": "vat iz best taym tu gou tu dı biiç viθ frendz tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'best' kelimesinin önünde mutlaka 'the' ('the best') bulunmalıdır."
+      },
+      {
+        "en": "Is tomorrow morning better than Sunday afternoon for our beach trip?",
+        "pron": "iz tıMArou MOORning BEtır den SANdey eftırNUUN for aur biiç trip",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en iyi zamanı değil, iki zaman diliminin kıyaslamasını sorar."
+      },
+      {
+        "en": "What is the goodest time to go to the beach with friends tomorrow?",
+        "pron": "vat iz dı GUdıst taym tu gou tu dı biiç viθ frendz tıMArou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; en üstünlük hali 'goodest' değil 'the best' olur."
+      },
+      {
+        "en": "What the best time is to go to the beach with friends tomorrow?",
+        "pron": "vat dı best taym iz tu gou tu dı biiç viθ frendz tıMArou",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde 'is' yardımcı fiili özneden ('the best time') önce gelmelidir."
+      }
+    ],
+    "expTR": "'Good' düzensiz bir sıfattır; en iyi zamanı sorarken 'What is + the best time' kalıbı ve doğru soru dizilimi kullanılır.",
+    "expEN": "'Good' is irregular; use 'What is + the best time' with proper question word order to ask for the optimal time.",
+    "expUA": "'Good' — виняток; щоб запитати про найкращий час, вживається 'What is + the best time' з правильним порядком слів."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- Düzensiz En Üstünlük Sorusu (Which ... the farthest)",
+    "tr": "David ve Elena'nın otelinden en uzak müze hangisidir?",
+    "ua": "Яки́й музе́й найда́лі від готе́лю Де́віда та Еле́ни?",
+    "uaPron": "yaKIY muZEY nayDAli vid hoTElyu DEvida ta eLEnı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Which is farthest museum from David and Elena's hotel?",
+        "pron": "viç iz FAARdıst myuuZİyım fram DEYvid end eLEnız houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'farthest' kelimesinin önünde mutlaka 'the' ('the farthest') bulunmalıdır."
+      },
+      {
+        "en": "Which is the farest museum from David and Elena's hotel?",
+        "pron": "viç iz dı FAArıst myuuZİyım fram DEYvid end eLEnız houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'far' düzensiz bir sıfattır; mesafe anlamında en üstünlük hali 'farest' değil 'the farthest' olur."
+      },
+      {
+        "en": "Is the art museum farther from the hotel than the city park?",
+        "pron": "iz di aart myuuZİyım FAArdır fram dı houTEL den dı Sİti paark",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en uzak müzeyi değil, şehir parkıyla kıyaslamayı sorar."
+      },
+      {
+        "en": "Which is the farthest museum from David and Elena's hotel?",
+        "pron": "viç iz dı FAARdıst myuuZİyım fram DEYvid end eLEnız houTEL",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Which is the most farthest museum from David and Elena's hotel?",
+        "pron": "viç iz dı moust FAARdıst myuuZİyım fram DEYvid end eLEnız houTEL",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'farthest' zaten en üstünlük bildirdiği için önüne tekrar 'most' getirilmez."
+      }
+    ],
+    "expTR": "'Far' mesafe anlamında düzensiz bir sıfattır; en uzak olanı sorarken 'Which is + the farthest' kalıbı kullanılır.",
+    "expEN": "'Far' is irregular for distance; use 'Which is + the farthest' to ask for the most distant place.",
+    "expUA": "'Far' для відстані є винятком; щоб запитати про найвіддаленіше місце, вживається 'Which is + the farthest'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Uzun Sıfat En Üstünlük (the most + sıfat)",
+    "tr": "Ryan'ın büyük doğum günü partisi bu yılki en önemli akşam yemeğimizdir.",
+    "ua": "Вели́ка вечі́рка до дня наро́дження Ра́яна — на́ша найважли́віша вече́ря цьо́го ро́ку.",
+    "uaPron": "veLIka veÇİRka do dnya naRODjennya RAyana — NAşa nayvajLIvişa veÇErya TSOho ROku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Ryan's big birthday party is our most important dinner this year.",
+        "pron": "RAYınz big BÖRθdey PAARti iz aur moust imPOORtınt Dİnır dis yiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Eksikliği: İyelik sıfatı ('our') kullanılmadığında Superlative yapıda mutlaka 'the most important' bulunmalıdır; standart kurala göre 'the' tanımlığı ile kurulur."
+      },
+      {
+        "en": "Ryan's big birthday party is the most important dinner this year.",
+        "pron": "RAYınz big BÖRθdey PAARti iz dı moust imPOORtınt Dİnır dis yiır",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ryan's birthday party is more important than our small Friday lunch.",
+        "pron": "RAYınz BÖRθdey PAARti iz moor imPOORtınt den aur smool FRAYdey lanç",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak bu yılki en önemli akşam yemeğini değil, Cuma öğle yemeğiyle kıyaslamayı bildirir."
+      },
+      {
+        "en": "Ryan's big birthday party is the importantest dinner this year.",
+        "pron": "RAYınz big BÖRθdey PAARti iz di imPOORtıntıst Dİnır dis yiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'important' çok heceli uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most important' şeklinde kurulur."
+      },
+      {
+        "en": "Ryan's big birthday party is the more important dinner this year.",
+        "pron": "RAYınz big BÖRθdey PAARti iz dı moor imPOORtınt Dİnır dis yiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: En üstünlük anlamı için 'the more' değil 'the most' kullanılır."
+      }
+    ],
+    "expTR": "Çok heceli uzun sıfatlarla en üstünlük derecesi her zaman 'the most + sıfat' (the most important) kalıbıyla kurulur.",
+    "expEN": "For multi-syllable adjectives, always form the superlative with 'the most + adjective' (the most important).",
+    "expUA": "Для багатоскладових прикметників найвищий ступінь утворюється за допомогою 'the most + прикметник' (the most important)."
+  },
+// ============================================================================
+// A2 SUPERLATIVES (SUPERLATIVE) — PAKET 4 (SORULAR: 116 - 120 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- En Üstünlük Sorusu (When ... the -iest)",
+    "tr": "Sabah treni merkez istasyonda ne zaman en kalabalıktır?",
+    "ua": "Коли́ ра́нковий по́тяг найлю́дніший на центра́льній ста́нції?",
+    "uaPron": "koLI RANkovıy POtyah nayLYUDnişıy na tsentRALniy STANtsiyi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "When is the morning train busiest at the central station?",
+        "pron": "ven iz dı MOORning treyn Bİziıst et dı SENtrıl STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative (en üstünlük) sıfatların önünde mutlaka 'the' tanımlığı ('the busiest') bulunmalıdır."
+      },
+      {
+        "en": "Is the morning train busier than the evening bus today?",
+        "pron": "iz dı MOORning treyn Bİziır den di İİVning bas tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en kalabalık zamanı değil, akşam otobüsüyle kıyaslamayı sorar."
+      },
+      {
+        "en": "When is the morning train the busiest at the central station?",
+        "pron": "ven iz dı MOORning treyn dı Bİziıst et dı SENtrıl STEYşın",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When the morning train is the busiest at the central station?",
+        "pron": "ven dı MOORning treyn iz dı Bİziıst et dı SENtrıl STEYşın",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('is') özneden ('the morning train') önce gelmelidir."
+      },
+      {
+        "en": "When is the morning train the most busiest at the station?",
+        "pron": "ven iz dı MOORning treyn dı moust Bİziıst et dı STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-iest' takısı almış sıfatın önüne tekrar 'most' getirilmez."
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten 'busy' sıfatında 'y' düşer ve Wh- sorusunda 'When is + özne + the busiest' kalıbı kullanılır.",
+    "expEN": "Drop 'y' and add '-iest' in 'busy' ('the busiest'), placing 'is' before the subject in Wh- questions.",
+    "expUA": "У прикметнику 'busy' літера 'y' замінюється на '-iest' ('the busiest'), а в спеціальному питанні 'is' стоїть перед підметом."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Uzun Sıfat Olumsuz En Üstünlük Sorusu (Aren't ... the most + sıfat)",
+    "tr": "Sophia ve Hannah takımımızdaki en yardımsever oyuncular değil midir?",
+    "ua": "Хіба́ Софі́я і Ха́нна не найчуйні́ші гравці́ в на́шій кома́нді?",
+    "uaPron": "hiBA soFİya i HANna ne nayçuyNİşi hravTSİ v NAşiy koMANdi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Aren't Sophia and Hannah most helpful players on our team?",
+        "pron": "AARınt souFİya end HEnı moust HELPfıl PLEYırz aan aur tiim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most helpful') bulunmalıdır."
+      },
+      {
+        "en": "Are Sophia and Hannah more helpful than the new tennis players?",
+        "pron": "aar souFİya end HEnı moor HELPfıl den dı nyuu TEnıs PLEYırz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak takımdaki en yardımsever oyuncuları değil, yeni tenisçilerle kıyaslamayı sorar."
+      },
+      {
+        "en": "Aren't Sophia and Hannah the helpfulest players on our team?",
+        "pron": "AARınt souFİya end HEnı dı HELPfılıst PLEYırz aan aur tiim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'helpful' sıfatı sonuna '-est' takısı almaz; 'the most helpful' şeklinde kurulur."
+      },
+      {
+        "en": "Aren't Sophia and Hannah the more helpful players on our team?",
+        "pron": "AARınt souFİya end HEnı dı moor HELPfıl PLEYırz aan aur tiim",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: Grup içindeki en üstün özelliği sorarken 'the more' değil 'the most' kullanılır."
+      },
+      {
+        "en": "Aren't Sophia and Hannah the most helpful players on our team?",
+        "pron": "AARınt souFİya end HEnı dı moust HELPfıl PLEYırz aan aur tiim",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle olumsuz en üstünlük sorusu sorarken 'Aren't + özne + the most + sıfat' (the most helpful) kalıbı kullanılır.",
+    "expEN": "With plural subjects, ask negative superlative questions using 'Aren't + subject + the most + adjective' (the most helpful).",
+    "expUA": "З підметами у множині для заперечних питань найвищого ступеня вживається 'Aren't + підмет + the most + прикметник'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Düzensiz En Üstünlük (bad → the worst)",
+    "tr": "Salı günkü şiddetli yağmur bu ayki en kötü havaydı.",
+    "ua": "Си́льний дощ у вівто́рок був найгі́ршою пого́дою цьо́го мі́сяця.",
+    "uaPron": "SILnıy doşç u vivTOrok buv nayHİRşoyu poHOdoyu TSOho Mİsyatsya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The heavy rain on Tuesday was the worst weather this month.",
+        "pron": "dı HEvi reyn aan TUUZdey vaz dı vörst VEdır dis manθ",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The heavy rain on Tuesday was worst weather this month.",
+        "pron": "dı HEvi reyn aan TUUZdey vaz vörst VEdır dis manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'worst' kelimesinin önünde mutlaka 'the' ('the worst') bulunmalıdır."
+      },
+      {
+        "en": "The heavy rain on Tuesday was the baddest weather this month.",
+        "pron": "dı HEvi reyn aan TUUZdey vaz dı BEdıst VEdır dis manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; en üstünlük hali 'baddest' değil 'the worst' olur."
+      },
+      {
+        "en": "The weather on Tuesday was worse than the weather on Monday.",
+        "pron": "dı VEdır aan TUUZdey vaz vörs den dı VEdır aan MANdey",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak bu ayın en kötü havasını değil, Pazartesi ile kıyaslamayı bildirir."
+      },
+      {
+        "en": "The heavy rain on Tuesday was the most worst weather this month.",
+        "pron": "dı HEvi reyn aan TUUZdey vaz dı moust vörst VEdır dis manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'worst' zaten en üstünlük bildirdiği için önüne tekrar 'most' getirilmez."
+      }
+    ],
+    "expTR": "'Bad' düzensiz bir sıfattır; en üstünlük hali her zaman 'the worst' şeklinde kurulur ve 'the' tanımlığı atlanmaz.",
+    "expEN": "'Bad' is irregular; its superlative form is always 'the worst', and 'the' must be included.",
+    "expUA": "'Bad' — виняток; його найвищий ступінь завжди має форму 'the worst', і артикль 'the' не опускається."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- En Üstünlük Sorusu (Why ... the -est)",
+    "tr": "Noah'ın küçük yatak odası yazın neden her zaman en sıcak odadır?",
+    "ua": "Чому́ мале́нька спа́льня Но́а влі́тку завжди́ найжаркі́ша кімна́та?",
+    "uaPron": "çoMU maLENka SPALnya NOa VLİTku zavjDI nayjarKİşa kimNAta",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why is Noah's small bedroom always hottest room in summer?",
+        "pron": "vay iz NOuız smool BEDruum OOLveyz HAtıst ruum in SAmır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the hottest') bulunmalıdır."
+      },
+      {
+        "en": "Is Noah's small bedroom hotter than the living room in summer?",
+        "pron": "iz NOuız smool BEDruum HAtır den dı Lİving ruum in SAmır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en sıcak odayı değil, oturma odasıyla kıyaslamayı sorar."
+      },
+      {
+        "en": "Why Noah's small bedroom is always the hottest room in summer?",
+        "pron": "vay NOuız smool BEDruum iz OOLveyz dı HAtıst ruum in SAmır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('is') özneden ('Noah's small bedroom') önce gelmelidir."
+      },
+      {
+        "en": "Why is Noah's small bedroom always the hottest room in summer?",
+        "pron": "vay iz NOuız smool BEDruum OOLveyz dı HAtıst ruum in SAmır",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why is Noah's small bedroom always the hotest room in summer?",
+        "pron": "vay iz NOuız smool BEDruum OOLveyz dı HAtıst ruum in SAmır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Tek sesli + tek sessiz harfle biten 'hot' sıfatında son ünsüz çift yazılır: 'the hottest'."
+      }
+    ],
+    "expTR": "Tek heceli 'hot' sıfatı en üstünlük derecesinde son ünsüzü çift yazılarak 'the hottest' biçimini alır ve Wh- sorusunda 'is' özneden önce gelir.",
+    "expEN": "Double the final consonant in 'hot' ('the hottest') and place 'is' before the subject in Wh- questions.",
+    "expUA": "У прикметнику 'hot' подвоюється приголосна ('the hottest'), а в спеціальному питанні 'is' стоїть перед підметом."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Düzensiz Olumsuz En Üstünlük (not the best)",
+    "tr": "Şu pazardaki ucuz sarı peynir en iyi yiyecek değildir.",
+    "ua": "Деше́вий жо́втий сир на то́му ри́нку — не найкра́ща ї́жа.",
+    "uaPron": "deŞEvıy JOVtıy sır na TOmu RİNku — ne nayKRAşça Yİja",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The cheap yellow cheese at that market is not best food.",
+        "pron": "dı çiip YElou çiiz et det MAARkıt iz nat best fuud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'best' kelimesinin önünde mutlaka 'the' ('the best') bulunmalıdır."
+      },
+      {
+        "en": "The cheap yellow cheese at that market is not the best food.",
+        "pron": "dı çiip YElou çiiz et det MAARkıt iz nat dı best fuud",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The fresh white cheese is better than the cheap yellow cheese.",
+        "pron": "dı freş vayt çiiz iz BEtır den dı çiip YElou çiiz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz en üstünlük değil, iki peynirin kıyaslamasını bildirir."
+      },
+      {
+        "en": "The cheap yellow cheese at that market is not the goodest food.",
+        "pron": "dı çiip YElou çiiz et det MAARkıt iz nat dı GUdıst fuud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; en üstünlük hali 'goodest' değil 'the best' olur."
+      },
+      {
+        "en": "The cheap yellow cheese at that market is not the most best food.",
+        "pron": "dı çiip YElou çiiz et det MAARkıt iz nat dı moust best fuud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'best' zaten en üstünlük bildirdiği için önüne tekrar 'most' getirilmez."
+      }
+    ],
+    "expTR": "'Good' düzensiz sıfatının olumsuz en üstünlük hali 'is not + the best' kalıbıyla kurulur; 'the' tanımlığı atlanmaz.",
+    "expEN": "Form the negative superlative of the irregular adjective 'good' with 'is not + the best', keeping 'the'.",
+    "expUA": "Заперечний найвищий ступінь від неправильного прикметника 'good' утворюється за допомогою 'is not + the best'."
+  },
+// ============================================================================
+// A2 SUPERLATIVES (SUPERLATIVE) — PAKET 5 (SORULAR: 121 - 125 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "'-y' ile Biten Sıfat En Üstünlük (Superlative - the -iest)",
+    "tr": "Emily'nin küçük erkek kardeşi aile partilerimizde her zaman en mutlu çocuktur.",
+    "ua": "Мале́нький брат Е́мілі завжди́ найщасли́віша дити́на на на́ших сіме́йних вечі́рках.",
+    "uaPron": "maLENkıy brat EmiLi zavjDI nayşçasLIvişa dıTIna na NAşıh siMEYnıh veÇİRkah",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Emily's little brother is always happiest child at our family parties.",
+        "pron": "Emıliz Lİtıl BRAdır iz OOLveyz HEpiıst çayld et aur FEmıli PAARtiz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative (en üstünlük) sıfatların önünde mutlaka 'the' tanımlığı ('the happiest') bulunmalıdır."
+      },
+      {
+        "en": "Emily's little brother is happier than his cousins at family parties.",
+        "pron": "Emıliz Lİtıl BRAdır iz HEpiır den hiz KAzınz et FEmıli PAARtiz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak en mutlu çocuğu değil, kuzenleriyle kıyaslamayı bildirir."
+      },
+      {
+        "en": "Emily's little brother is always the happyest child at our family parties.",
+        "pron": "Emıliz Lİtıl BRAdır iz OOLveyz dı HEpiıst çayld et aur FEmıli PAARtiz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-iest' eklenir ('the happiest')."
+      },
+      {
+        "en": "Emily's little brother is always the most happiest child at our parties.",
+        "pron": "Emıliz Lİtıl BRAdır iz OOLveyz dı moust HEpiıst çayld et aur PAARtiz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-iest' takısı almış sıfatın önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "Emily's little brother is always the happiest child at our family parties.",
+        "pron": "Emıliz Lİtıl BRAdır iz OOLveyz dı HEpiıst çayld et aur FEmıli PAARtiz",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten 'happy' sıfatı en üstünlük derecesinde 'y' harfini düşürerek 'the happiest' biçimine dönüşür.",
+    "expEN": "Adjectives ending in a consonant + 'y' like 'happy' drop the 'y' and take '-iest' ('the happiest').",
+    "expUA": "Прикметники на приголосну + 'y', як 'happy', замінюють 'y' на '-iest' ('the happiest')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Kısa Sıfat Olumsuz En Üstünlük (not the -est)",
+    "tr": "Eski yeşil feribot bu nehirdeki en yavaş tekne değildir.",
+    "ua": "Стари́й зеле́ний поро́м — не найпові́льніший чо́вен на цій рі́чці.",
+    "uaPron": "staRIY zeLEnıy poROM — ne naypoVİLnişıy ÇOven na tsiy RİÇtsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The old green ferry is not slowest boat on this river.",
+        "pron": "di ould griin FEri iz nat SLOUıst bout aan dis Rİvır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' tanımlığı ('the slowest') bulunmalıdır."
+      },
+      {
+        "en": "The old green ferry is not the slowest boat on this river.",
+        "pron": "di ould griin FEri iz nat dı SLOUıst bout aan dis Rİvır",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The old green ferry is slower than the white tourist boat.",
+        "pron": "di ould griin FEri iz SLOUır den dı vayt TUUrıst bout",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz en üstünlük değil, beyaz tekneyle kıyaslamayı bildirir."
+      },
+      {
+        "en": "The old green ferry is not the most slowest boat on this river.",
+        "pron": "di ould griin FEri iz nat dı moust SLOUıst bout aan dis Rİvır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-est' takısı almış kısa sıfatın önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "The old green ferry is not the slower boat on this river.",
+        "pron": "di ould griin FEri iz nat dı SLOUır bout aan dis Rİvır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: Nehirdeki en yavaş tekneyi belirtirken '-er' değil '-est' takısı ('the slowest') kullanılmalıdır."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarda olumsuz en üstünlük cümlesi 'is not + the + sıfat-est' (is not the slowest) kalıbıyla kurulur.",
+    "expEN": "For short adjectives, form negative superlatives with 'is not + the + adjective-est' (is not the slowest).",
+    "expUA": "Для коротких прикметників заперечний найвищий ступінь утворюється за формулою 'is not + the + прикметник-est' (is not the slowest)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- Uzun Sıfat En Üstünlük Sorusu (What ... the most + sıfat)",
+    "tr": "Okulundaki genç öğrenciler için en popüler spor nedir?",
+    "ua": "Яки́й найпопуля́рніший вид спо́рту для молоди́х у́чнів у твої́й шко́лі?",
+    "uaPron": "yaKIY naypopuLYARnişıy vıd SPORtu dlya moloDIH UÇniv u tvoYİY ŞKOli",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What is most popular sport for young students at your school?",
+        "pron": "vat iz moust PApyulır spoort for yang STYUUdınts et yor skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most popular') bulunmalıdır."
+      },
+      {
+        "en": "Is basketball more popular than tennis for students at your school?",
+        "pron": "iz BESkıtbool moor PApyulır den TEnıs for STYUUdınts et yor skuul",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en popüler sporu değil, iki sporun kıyaslamasını sorar."
+      },
+      {
+        "en": "What is the popularest sport for young students at your school?",
+        "pron": "vat iz dı PApyulırıst spoort for yang STYUUdınts et yor skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'popular' çok heceli uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most popular' şeklinde kurulur."
+      },
+      {
+        "en": "What is the most popular sport for young students at your school?",
+        "pron": "vat iz dı moust PApyulır spoort for yang STYUUdınts et yor skuul",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What the most popular sport is for young students at your school?",
+        "pron": "vat dı moust PApyulır spoort iz for yang STYUUdınts et yor skuul",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('is') özneden önce gelmelidir."
+      }
+    ],
+    "expTR": "Çok heceli sıfatlarla bir grup içindeki en üstün seçeneği sorarken 'What is + the most + sıfat' (the most popular) kalıbı kullanılır.",
+    "expEN": "Use 'What is + the most + adjective' (the most popular) to ask for the superlative choice with long adjectives.",
+    "expUA": "Щоб запитати про найвищий ступінь з довгим прикметником, вживається 'What is + the most + прикметник' (the most popular)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- Kısa Sıfat En Üstünlük Sorusu (Which ... the -est)",
+    "tr": "Hangi sarı otobüs tren istasyonundan en yakın plaja gider?",
+    "ua": "Яки́й жо́втий авто́бус ї́де до найбли́жчого пля́жу від залізни́чної ста́нції?",
+    "uaPron": "yaKIY JOVtıy avTObus Yİde do nayBLIJçoho PLYAju vid zalizNIÇnoyi STANtsiyi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Which yellow bus goes to the nearest beach from the train station?",
+        "pron": "viç YElou bas gouz tu dı NİIrıst biiç fram dı treyn STEYşın",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Which yellow bus goes to nearest beach from the train station?",
+        "pron": "viç YElou bas gouz tu NİIrıst biiç fram dı treyn STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the nearest') bulunmalıdır."
+      },
+      {
+        "en": "Is the green beach nearer than the big park from the station?",
+        "pron": "iz dı griin biiç NİIrır den dı big paark fram dı STEYşın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en yakın plaja giden otobüsü değil, parkla kıyaslamayı sorar."
+      },
+      {
+        "en": "Which yellow bus goes to the most nearest beach from the station?",
+        "pron": "viç YElou bas gouz tu dı moust NİIrıst biiç fram dı STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-est' takısı almış kısa sıfatın önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "Which yellow bus goes to the nearer beach from the train station?",
+        "pron": "viç YElou bas gouz tu dı NİIrır biiç fram dı treyn STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: 'en yakın' anlamı için '-er' değil '-est' takısı ('the nearest') kullanılmalıdır."
+      }
+    ],
+    "expTR": "Kısa sıfatlarla 'en yakın' yer anlamı kurarken 'the + sıfat-est' (the nearest beach) kalıbı kullanılır; 'the' tanımlığı atlanmaz.",
+    "expEN": "Use 'the + adjective-est' (the nearest beach) with short adjectives for superlative distance; always include 'the'.",
+    "expUA": "З короткими прикметниками для найвищого ступеня відстані вживається 'the + прикметник-est' (the nearest beach)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Uzun Sıfat Olumsuz En Üstünlük Sorusu (Isn't ... the most + sıfat)",
+    "tr": "Rachel'ın yeni müzik dersi bu haftaki en heyecan verici ders değil midir?",
+    "ua": "Хіба́ нови́й уро́к му́зики Ре́йчел не найзахопли́віше заня́ття цьо́го ти́жня?",
+    "uaPron": "hiBA noVIY uROK MUzıkı REYçel ne nayzahopLIvişe zaNYATtya TSOho TIJnya",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Isn't Rachel's new music class most exciting lesson this week?",
+        "pron": "İzınt REYçılz nyuu MYUUzik kles moust ikSAYting LEsın dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most exciting') bulunmalıdır."
+      },
+      {
+        "en": "Is Rachel's music class more exciting than the afternoon art lesson?",
+        "pron": "iz REYçılz MYUUzik kles moor ikSAYting den di eftırNUUN aart LEsın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak haftanın en heyecan verici dersini değil, resim dersiyle kıyaslamayı sorar."
+      },
+      {
+        "en": "Isn't Rachel's new music class the most exciting lesson this week?",
+        "pron": "İzınt REYçılz nyuu MYUUzik kles dı moust ikSAYting LEsın dis viik",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't Rachel's new music class the excitingest lesson this week?",
+        "pron": "İzınt REYçılz nyuu MYUUzik kles di ikSAYtingıst LEsın dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'exciting' çok heceli uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most exciting' şeklinde kurulur."
+      },
+      {
+        "en": "Isn't Rachel's new music class the more exciting lesson this week?",
+        "pron": "İzınt REYçılz nyuu MYUUzik kles dı moor ikSAYting LEsın dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: Grup içindeki en üstün özelliği sorarken 'the more' değil 'the most' kullanılır."
+      }
+    ],
+    "expTR": "Çok heceli sıfatlarla olumsuz en üstünlük sorusu sorarken 'Isn't + özne + the most + sıfat' (the most exciting) kalıbı kullanılır.",
+    "expEN": "For multi-syllable adjectives, ask negative superlative questions using 'Isn't + subject + the most + adjective' (the most exciting).",
+    "expUA": "Для заперечних питань найвищого ступеня з багатоскладовими прикметниками вживається 'Isn't + підмет + the most + прикметник'."
+  },
+// ============================================================================
+// A2 SUPERLATIVES (SUPERLATIVE) — PAKET 6 (SORULAR: 126 - 130 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Uzun Sıfat Olumsuz En Üstünlük (not the most + sıfat)",
+    "tr": "Mavi plastik sandalyeler mutfağımızdaki en rahat koltuklar değildir.",
+    "ua": "Си́ні пла́стикові стільці́ — не найзручні́ші мі́сця на на́шій ку́хні.",
+    "uaPron": "Sİni PLAstıkovi stilTSİ — ne nayzruçNİşi MİStsya na NAşiy KUHni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The blue plastic chairs are not the most comfortable seats in our kitchen.",
+        "pron": "dı bluu PLEStık çeırz aar nat dı moust KAMfırtıbıl siits in aur Kİçın",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The blue plastic chairs are not most comfortable seats in our kitchen.",
+        "pron": "dı bluu PLEStık çeırz aar nat moust KAMfırtıbıl siits in aur Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most comfortable') bulunmalıdır."
+      },
+      {
+        "en": "The soft brown chairs are more comfortable than the blue plastic chairs.",
+        "pron": "dı saft braun çeırz aar moor KAMfırtıbıl den dı bluu PLEStık çeırz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz en üstünlük değil, iki sandalye türünün kıyaslamasını bildirir."
+      },
+      {
+        "en": "The blue plastic chairs are not the comfortablest seats in our kitchen.",
+        "pron": "dı bluu PLEStık çeırz aar nat dı KAMfırtıbılıst siits in aur Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'comfortable' çok heceli uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most comfortable' şeklinde kurulur."
+      },
+      {
+        "en": "The blue plastic chairs are not the more comfortable seats in our kitchen.",
+        "pron": "dı bluu PLEStık çeırz aar nat dı moor KAMfırtıbıl siits in aur Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: Grup içindeki en üstün özelliği belirtirken 'the more' değil 'the most' kullanılır."
+      }
+    ],
+    "expTR": "Çok heceli sıfatlarda olumsuz en üstünlük cümlesi 'are not + the most + sıfat' (are not the most comfortable) kalıbıyla kurulur.",
+    "expEN": "For multi-syllable adjectives, form negative superlatives with 'are not + the most + adjective' (are not the most comfortable).",
+    "expUA": "Для багатоскладових прикметників заперечний найвищий ступінь утворюється за формулою 'are not + the most + прикметник'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Yes/No Kısa Sıfat En Üstünlük Sorusu (Are ... the -est)",
+    "tr": "Masadaki beyaz tabaklar restorandaki en temiz bulaşıklar mıdır?",
+    "ua": "Бі́лі тарі́лки на столі́ — найчисті́ший по́суд у рестора́ні?",
+    "uaPron": "Bİli taRİLkı na stoLİ — nayçısTİşıy POsud u restoRAni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Are the white plates on the table cleanest dishes in the restaurant?",
+        "pron": "aar dı vayt pleyts aan dı TEYbıl KLİİnıst Dİşız in dı REStırant",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the cleanest') bulunmalıdır."
+      },
+      {
+        "en": "Are the white plates cleaner than the small bowls in the kitchen?",
+        "pron": "aar dı vayt pleyts KLİİnır den dı smool boulz in dı Kİçın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en temiz bulaşıkları değil, küçük kaselerle kıyaslamayı sorar."
+      },
+      {
+        "en": "Are the white plates on the table the cleanest dishes in the restaurant?",
+        "pron": "aar dı vayt pleyts aan dı TEYbıl dı KLİİnıst Dİşız in dı REStırant",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are the white plates on the table the most cleanest dishes in the restaurant?",
+        "pron": "aar dı vayt pleyts aan dı TEYbıl dı moust KLİİnıst Dİşız in dı REStırant",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-est' takısı almış kısa sıfatın önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "The white plates on the table are the cleanest dishes in the restaurant.",
+        "pron": "dı vayt pleyts aan dı TEYbıl aar dı KLİİnıst Dİşız in dı REStırant",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Verilen cümle bir sorudur ('mıdır?'); 'Are' yardımcı fiili cümle başında yer almalıdır."
+      }
+    ],
+    "expTR": "Çoğul öznelerle en üstünlük sorusu sorarken 'Are + özne + the + sıfat-est' (Are the white plates ... the cleanest) kalıbı kullanılır.",
+    "expEN": "With plural subjects, ask superlative questions using 'Are + subject + the + adjective-est' (the cleanest).",
+    "expUA": "З підметами у множині питання найвищого ступеня будується за схемою 'Are + підмет + the + прикметник-est' (the cleanest)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Düzensiz Olumsuz En Üstünlük Sorusu (Isn't ... the best)",
+    "tr": "Daniel'in taze meyve salatası Pazar pikniğimizdeki en iyi tatlı değil midir?",
+    "ua": "Хіба́ сві́жий фрукто́вий сала́т Де́ніела не найкра́щий десе́рт на на́шому неді́льному пікніку́?",
+    "uaPron": "hiBA SVİjıy frukTOvıy saLAT DEniela ne nayKRAşçıy deSERT na NAşomu neDİLnomu pikniKU",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Isn't Daniel's fresh fruit salad best dessert at our Sunday picnic?",
+        "pron": "İzınt DENyılz freş fruut SElıd best diZÖRT et aur SANdey PİKnik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'best' kelimesinin önünde mutlaka 'the' ('the best') bulunmalıdır."
+      },
+      {
+        "en": "Is Daniel's fresh fruit salad better than the sweet chocolate cake today?",
+        "pron": "iz DENyılz freş fruut SElıd BEtır den dı sviit ÇAklıd keyk tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en iyi tatlıyı değil, çikolatalı kekle kıyaslamayı sorar."
+      },
+      {
+        "en": "Isn't Daniel's fresh fruit salad the goodest dessert at our Sunday picnic?",
+        "pron": "İzınt DENyılz freş fruut SElıd dı GUdıst diZÖRT et aur SANdey PİKnik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; en üstünlük hali 'goodest' değil 'the best' olur."
+      },
+      {
+        "en": "Isn't Daniel's fresh fruit salad the most best dessert at our picnic?",
+        "pron": "İzınt DENyılz freş fruut SElıd dı moust best diZÖRT et aur PİKnik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'best' zaten en üstünlük bildirdiği için önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "Isn't Daniel's fresh fruit salad the best dessert at our Sunday picnic?",
+        "pron": "İzınt DENyılz freş fruut SElıd dı best diZÖRT et aur SANdey PİKnik",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Good' düzensiz sıfatıyla olumsuz en üstünlük sorusu sorarken 'Isn't + özne + the best' kalıbı kullanılır; 'the' tanımlığı atlanmaz.",
+    "expEN": "With the irregular adjective 'good', ask negative superlative questions using 'Isn't + subject + the best'.",
+    "expUA": "З неправильним прикметником 'good' заперечне питання найвищого ступеня будується за схемою 'Isn't + підмет + the best'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- Kısa Sıfat En Üstünlük Sorusu (Where ... the -est)",
+    "tr": "Bu yaz güneşli şehrimizdeki en soğuk yüzme havuzu nerededir?",
+    "ua": "Де знахо́диться найхолодні́ший басе́йн у на́шому со́нячному мі́сті цьо́го лі́та?",
+    "uaPron": "de znaHOdıtsya nayholodNİşıy baSEYN u NAşomu SOnyaçnomu MİSti TSOho Lİta",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where is coldest swimming pool in our sunny city this summer?",
+        "pron": "veer iz KOULdıst SVİming puul in aur SAni Sİti dis SAmır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the coldest') bulunmalıdır."
+      },
+      {
+        "en": "Where is the coldest swimming pool in our sunny city this summer?",
+        "pron": "veer iz dı KOULdıst SVİming puul in aur SAni Sİti dis SAmır",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the outdoor pool colder than the small hotel pool this summer?",
+        "pron": "iz di AUTdoor puul KOULdır den dı smool houTEL puul dis SAmır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en soğuk havuzun yerini değil, iki havuzun kıyaslamasını sorar."
+      },
+      {
+        "en": "Where the coldest swimming pool is in our sunny city this summer?",
+        "pron": "veer dı KOULdıst SVİming puul iz in aur SAni Sİti dis SAmır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('is') özneden ('the coldest swimming pool') önce gelmelidir."
+      },
+      {
+        "en": "Where is the colder swimming pool in our sunny city this summer?",
+        "pron": "veer iz dı KOULdır SVİming puul in aur SAni Sİti dis SAmır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: Şehirdeki en soğuk havuzu sorarken '-er' değil '-est' takısı ('the coldest') kullanılmalıdır."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla bir yerdeki en üstün nesnenin yerini sorarken 'Where is + the + sıfat-est' (Where is the coldest swimming pool) kalıbı kullanılır.",
+    "expEN": "Use 'Where is + the + adjective-est' (Where is the coldest swimming pool) to ask for the location of a superlative noun.",
+    "expUA": "Щоб запитати про місцезнаходження об'єкта найвищого ступеня, вживається 'Where is + the + прикметник-est' (the coldest)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "'-y' ile Biten Sıfat Wh- En Üstünlük Sorusu (Who ... the -iest)",
+    "tr": "Elena ve Sarah'nın İngilizce sınıfındaki en arkadaş canlısı yeni öğrenci kimdir?",
+    "ua": "Хто найприві́тніший нови́й у́чень в англі́йському кла́сі Еле́ни та Са́ри?",
+    "uaPron": "hto nayprıVİTnişıy noVIY Uçen v anhLİYskomu KLAsi eLEnı ta SAri",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Who is friendliest new student in Elena and Sarah's English class?",
+        "pron": "huu iz FRENDliıst nyuu STYUUdınt in eLEnı end SErız İNGgliş kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the friendliest') bulunmalıdır."
+      },
+      {
+        "en": "Is Lucas friendlier than David in Elena and Sarah's English class?",
+        "pron": "iz LUUkıs FRENDliır den DEYvid in eLEnı end SErız İNGgliş kles",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak sınıftaki en arkadaş canlısı öğrenciyi değil, iki kişinin kıyaslamasını sorar."
+      },
+      {
+        "en": "Who is the friendlyest new student in Elena and Sarah's English class?",
+        "pron": "huu iz dı FRENDliıst nyuu STYUUdınt in eLEnı end SErız İNGgliş kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-iest' eklenir ('the friendliest')."
+      },
+      {
+        "en": "Who is the friendliest new student in Elena and Sarah's English class?",
+        "pron": "huu iz dı FRENDliıst nyuu STYUUdınt in eLEnı end SErız İNGgliş kles",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who is the most friendliest new student in Elena's English class?",
+        "pron": "huu iz dı moust FRENDliıst nyuu STYUUdınt in eLEnız İNGgliş kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-iest' takısı almış sıfatın önüne tekrar 'most' getirilmez."
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten 'friendly' sıfatı en üstünlük derecesinde 'y' düşürülerek 'the friendliest' şeklinde kullanılır.",
+    "expEN": "Adjectives ending in consonant + 'y' like 'friendly' drop 'y' and take '-iest' ('the friendliest') in the superlative.",
+    "expUA": "Прикметники на приголосну + 'y', як 'friendly', замінюють 'y' на '-iest' ('the friendliest') у найвищому ступені."
+  },
+// ============================================================================
+// A2 SUPERLATIVES (SUPERLATIVE) — PAKET 7 (SORULAR: 131 - 135 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Kısa Sıfat En Üstünlük (Superlative - the -est)",
+    "tr": "Liam'ın küçük gri sırt çantası okul gezimizdeki en hafif çantadır.",
+    "ua": "Мале́нький сі́рий рюкза́к Лі́ама — найле́гша су́мка в на́шій шкільні́й по́дорожі.",
+    "uaPron": "maLENkıy Sİrıy ryukZAK Lİama — nayLEHşa SUMka v NAşiy şkilNİY POdoroji",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Liam's small gray backpack is lightest bag on our school trip.",
+        "pron": "Lİımz smool grey BEKpek iz LAYtıst beg aan aur skuul trip",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative (en üstünlük) sıfatların önünde mutlaka 'the' tanımlığı ('the lightest') bulunmalıdır."
+      },
+      {
+        "en": "Liam's small gray backpack is lighter than David's big blue suitcase.",
+        "pron": "Lİımz smool grey BEKpek iz LAYtır den DEYvidz big bluu SUUTkeys",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak en hafif çantayı değil, David'in bavuluyla kıyaslamayı bildirir."
+      },
+      {
+        "en": "Liam's small gray backpack is the most lightest bag on our trip.",
+        "pron": "Lİımz smool grey BEKpek iz dı moust LAYtıst beg aan aur trip",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-est' takısı almış kısa sıfatın önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "Liam's small gray backpack is the lightest bag on our school trip.",
+        "pron": "Lİımz smool grey BEKpek iz dı LAYtıst beg aan aur skuul trip",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This black plastic suitcase is the heaviest bag on the school bus.",
+        "pron": "dis blek PLEStık SUUTkeys iz dı HEviıst beg aan dı skuul bas",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak siyah bavulun en ağır çanta olduğunu söyler; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla bir gruptaki en üstün özelliği anlatırken 'the + sıfat-est' (the lightest) kalıbı kullanılır; 'the' tanımlığı atlanmaz.",
+    "expEN": "Use 'the + adjective-est' (the lightest) with short adjectives to show the highest degree in a group; always include 'the'.",
+    "expUA": "З короткими прикметниками для найвищого ступеня в групі вживається 'the + прикметник-est' (the lightest); артикль 'the' не опускається."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Düzensiz Olumsuz En Üstünlük (not the worst)",
+    "tr": "Dün sabahki soğuk yağmur bu kışki en kötü hava değildi.",
+    "ua": "Холо́дний дощ учо́ра вра́нці не був найгі́ршою пого́дою цієї́ зими́.",
+    "uaPron": "hoLODnıy doşç uÇOra VRANtsi ne buv nayHİRşoyu poHOdoyu tsiYEyi zıMI",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The cold rain yesterday morning was not the worst weather this winter.",
+        "pron": "dı kould reyn YEStırdey MOORning vaz nat dı vörst VEdır dis VİNtır",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The cold rain yesterday morning was not worst weather this winter.",
+        "pron": "dı kould reyn YEStırdey MOORning vaz nat vörst VEdır dis VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'worst' kelimesinin önünde mutlaka 'the' ('the worst') bulunmalıdır."
+      },
+      {
+        "en": "The cold rain yesterday morning was not the baddest weather this winter.",
+        "pron": "dı kould reyn YEStırdey MOORning vaz nat dı BEdıst VEdır dis VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; en üstünlük hali 'baddest' değil 'the worst' olur."
+      },
+      {
+        "en": "The snow last week was worse than the cold rain yesterday morning.",
+        "pron": "dı snou lest viik vaz vörs den dı kould reyn YEStırdey MOORning",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz en üstünlük değil, iki hava olayının kıyaslamasını bildirir."
+      },
+      {
+        "en": "Last Friday afternoon had the sunniest and warmest weather this winter.",
+        "pron": "lest FRAYdey eftırNUUN hed dı SAniıst end VOORmıst VEdır dis VİNtır",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak kışın en güneşli ve ılık havasını anlatır; verilen cümleyle ilgisizdir."
+      }
+    ],
+    "expTR": "'Bad' düzensiz bir sıfattır; olumsuz en üstünlük cümlesi 'was not + the worst' kalıbıyla kurulur ve 'the' tanımlığı atlanmaz.",
+    "expEN": "'Bad' is irregular; form negative superlatives with 'was not + the worst', keeping 'the' before 'worst'.",
+    "expUA": "'Bad' — виняток; заперечний найвищий ступінь утворюється за допомогою 'was not + the worst' з артиклем 'the'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- Uzun Sıfat En Üstünlük Sorusu (Which ... the most + sıfat)",
+    "tr": "Şehrindeki en güzel yer hangi eski taş köprüdür?",
+    "ua": "Яки́й стари́й кам'яни́й міст є найкраси́вішим мі́сцем у твоє́му мі́сті?",
+    "uaPron": "yaKIY staRIY kamyaNIY mist ye naykraSIvişım MİStsem u tvoYEmu MİSti",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Which old stone bridge is most beautiful place in your city?",
+        "pron": "viç ould stoun bric iz moust BYUUtiſıl pleys in yor Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most beautiful') bulunmalıdır."
+      },
+      {
+        "en": "Which old stone bridge is the beautifulest place in your city?",
+        "pron": "viç ould stoun bric iz dı BYUUtiſılıst pleys in yor Sİti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'beautiful' çok heceli uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most beautiful' olarak kurulur."
+      },
+      {
+        "en": "Is the new white bridge more beautiful than the old stone bridge?",
+        "pron": "iz dı nyuu vayt bric moor BYUUtiſıl den di ould stoun bric",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en güzel yeri değil, iki köprünün kıyaslamasını sorar."
+      },
+      {
+        "en": "Where is the busiest bus station in the center of your city?",
+        "pron": "veer iz dı Bİziıst bas STEYşın in dı SENtır ov yor Sİti",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak en kalabalık otobüs durağının yerini sorar; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Which old stone bridge is the most beautiful place in your city?",
+        "pron": "viç ould stoun bric iz dı moust BYUUtiſıl pleys in yor Sİti",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çok heceli uzun sıfatlarla bir şehirdeki en üstün yeri sorarken 'Which + isim + is + the most + sıfat' (the most beautiful) kalıbı kullanılır.",
+    "expEN": "Use 'Which + noun + is + the most + adjective' (the most beautiful) to ask for the superlative place with long adjectives.",
+    "expUA": "Щоб запитати про найкрасивіше місце з довгим прикметником, вживається 'Which + іменник + is + the most + прикметник'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "'-y' ile Biten Sıfat Olumsuz En Üstünlük Sorusu (Isn't ... the -iest)",
+    "tr": "Kevin'ın kısa İngilizce ödevi bugün sınıfımızdaki en kolay ders değil midir?",
+    "ua": "Хіба́ коро́тке дома́шнє завда́ння з англі́йської Ке́віна не найле́гший уро́к у на́шому кла́сі сього́дні?",
+    "uaPron": "hiBA koROTke doMAŞnye zavDANnya z anhLİYStoyi KEvina ne nayLEHşıy uROK u NAşomu KLAsi syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Isn't Kevin's short English homework easiest lesson in our class today?",
+        "pron": "İzınt KEvinz şoort İNGgliş HOUMvörk İİziıst LEsın in aur kles tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the easiest') bulunmalıdır."
+      },
+      {
+        "en": "Isn't Kevin's short English homework the easiest lesson in our class today?",
+        "pron": "İzınt KEvinz şoort İNGgliş HOUMvörk di İİziıst LEsın in aur kles tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't Kevin's short English homework the easyest lesson in our class today?",
+        "pron": "İzınt KEvinz şoort İNGgliş HOUMvörk di İİziıst LEsın in aur kles tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-iest' eklenir ('the easiest')."
+      },
+      {
+        "en": "Is Kevin's short English homework easier than the long math test today?",
+        "pron": "iz KEvinz şoort İNGgliş HOUMvörk İİziır den dı long meθ test tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en kolay dersi değil, matematik testiyle kıyaslamayı sorar."
+      },
+      {
+        "en": "Is Sarah's long history test the hardest lesson in our class today?",
+        "pron": "iz SErız long HİStıri test dı HAARdıst LEsın in aur kles tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sarah'nın tarih testinin en zor ders olup olmadığını sorar."
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten 'easy' sıfatı en üstünlük derecesinde 'y' düşürülerek 'the easiest' biçimine dönüşür ve olumsuz soruda 'Isn't' başta yer alır.",
+    "expEN": "Drop 'y' and add '-iest' in 'easy' ('the easiest'), placing 'Isn't' at the start of negative superlative questions.",
+    "expUA": "У прикметнику 'easy' літера 'y' замінюється на '-iest' ('the easiest'), а в заперечному питанні 'Isn't' стоїть на початку."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- Uzun Sıfat En Üstünlük Sorusu (Why ... the most + sıfat)",
+    "tr": "Küçük havaalanı Cumartesileri neden her zaman en kalabalık yerdir?",
+    "ua": "Чому́ мале́нький аеропо́рт по субо́тах завжди́ найлю́дніше мі́сце?",
+    "uaPron": "çoMU maLENkıy aeroPORT po suBOtah zavjDI nayLYUDnişe MİStse",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why is the small airport always most crowded place on Saturdays?",
+        "pron": "vay iz dı smool EERport OOLveyz moust KRAUdıd pleys aan SEtırdeyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most crowded') bulunmalıdır."
+      },
+      {
+        "en": "Why the small airport is always the most crowded place on Saturdays?",
+        "pron": "vay dı smool EERport iz OOLveyz dı moust KRAUdıd pleys aan SEtırdeyz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('is') özneden ('the small airport') önce gelmelidir."
+      },
+      {
+        "en": "Why is the small airport always the most crowded place on Saturdays?",
+        "pron": "vay iz dı smool EERport OOLveyz dı moust KRAUdıd pleys aan SEtırdeyz",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the small airport more crowded than the train station on Saturdays?",
+        "pron": "iz dı smool EERport moor KRAUdıd den dı treyn STEYşın aan SEtırdeyz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en kalabalık yeri değil, tren istasyonuyla kıyaslamayı sorar."
+      },
+      {
+        "en": "When is the quiet city library the emptiest place on sunny Sundays?",
+        "pron": "ven iz dı KVAYıt Sİti LAYbreri di EMPtiıst pleys aan SAni SANdeyz",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak şehir kütüphanesinin ne zaman en boş yer olduğunu sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Crowded' gibi çok heceli sıfatlarla en üstünlük sorusu kurarken 'Why + is + özne + the most + sıfat' (the most crowded) kalıbı kullanılır.",
+    "expEN": "Use 'Why + is + subject + the most + adjective' (the most crowded) to ask why a place has the highest degree.",
+    "expUA": "Для питання з довгим прикметником у найвищому ступені вживається 'Why + is + підмет + the most + прикметник' (the most crowded)."
+  },
+// ============================================================================
+// A2 SUPERLATIVES (SUPERLATIVE) — PAKET 8 (SORULAR: 136 - 140 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Kısa Sıfat En Üstünlük (Superlative - the -est)",
+    "tr": "Geçen Kasım küçük köyümüzdeki en yağışlı aydı.",
+    "ua": "Мину́лий листопа́д був найволо́гішим мі́сяцем у на́шому мале́нькому селі́.",
+    "uaPron": "mıNUlıy lıstoPAD buv nayvoLOhışım Mİsyatsem u NAşomu maLENkomu seLİ",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Last November was wettest month in our small village.",
+        "pron": "lest nouVEMbır vaz VEtıst manθ in aur smool Vİlıc",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative (en üstünlük) sıfatların önünde mutlaka 'the' tanımlığı ('the wettest') bulunmalıdır."
+      },
+      {
+        "en": "Last November was the wettest month in our small village.",
+        "pron": "lest nouVEMbır vaz dı VEtıst manθ in aur smool Vİlıc",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Last November was wetter than October in our small village.",
+        "pron": "lest nouVEMbır vaz VEtır den akTOUbır in aur smool Vİlıc",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak en yağışlı ayı değil, Ekim ayıyla kıyaslamayı bildirir."
+      },
+      {
+        "en": "Last November was the wetest month in our small village.",
+        "pron": "lest nouVEMbır vaz dı VEtıst manθ in aur smool Vİlıc",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Tek sesli + tek sessiz harfle biten 'wet' sıfatında son ünsüz çift yazılır: 'the wettest'."
+      },
+      {
+        "en": "Last July was the sunniest and driest month in our village.",
+        "pron": "lest cuLAY vaz dı SAniıst end DRAYıst manθ in aur Vİlıc",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak geçen Temmuz ayının en güneşli ve kurak ay olduğunu söyler."
+      }
+    ],
+    "expTR": "Tek heceli 'wet' sıfatı en üstünlük derecesinde son ünsüzü çift yazılarak 'the wettest' biçiminde kurulur; 'the' tanımlığı atlanmaz.",
+    "expEN": "Double the final consonant in 'wet' to form the superlative 'the wettest', always keeping 'the' before it.",
+    "expUA": "У короткому прикметнику 'wet' у найвищому ступені подвоюється приголосна: 'the wettest'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Uzun Sıfat Olumsuz En Üstünlük (not the most + sıfat)",
+    "tr": "Bu kısa tarih testi bugünkü en zor sınav değildir.",
+    "ua": "Цей коро́ткий тест з істо́рії — не найскладні́ший і́спит сього́дні.",
+    "uaPron": "tsey koROTkiy test z isTOriyi — ne nayskladNİşıy İSpıt syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "This short history test is not most difficult exam today.",
+        "pron": "dis şoort HİStıri test iz nat moust Dİfıkılt igZEM tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most difficult') bulunmalıdır."
+      },
+      {
+        "en": "This short history test is more difficult than our English homework.",
+        "pron": "dis şoort HİStıri test iz moor Dİfıkılt den aur İNGgliş HOUMvörk",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz en üstünlük değil, İngilizce ödeviyle kıyaslamayı bildirir."
+      },
+      {
+        "en": "This short history test is not the difficultest exam today.",
+        "pron": "dis şoort HİStıri test iz nat dı Dİfıkıltıst igZEM tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'difficult' çok heceli uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most difficult' şeklinde kurulur."
+      },
+      {
+        "en": "Our long math test is the easiest exam in school today.",
+        "pron": "aur long meθ test iz di İİziıst igZEM in skuul tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak matematik testinin en kolay sınav olduğunu söyler; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "This short history test is not the most difficult exam today.",
+        "pron": "dis şoort HİStıri test iz nat dı moust Dİfıkılt igZEM tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çok heceli sıfatlarda olumsuz en üstünlük cümlesi 'is not + the most + sıfat' (is not the most difficult) kalıbıyla kurulur.",
+    "expEN": "For multi-syllable adjectives, form negative superlative sentences with 'is not + the most + adjective' (is not the most difficult).",
+    "expUA": "Для багатоскладових прикметників заперечний найвищий ступінь утворюється за формулою 'is not + the most + прикметник'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Yes/No Düzensiz En Üstünlük Sorusu (Is ... the best)",
+    "tr": "Elena'nın sıcak domates çorbası menüdeki en iyi yemek midir?",
+    "ua": "Те́плий тома́тний суп Еле́ни — найкра́ща стра́ва в меню́?",
+    "uaPron": "TEPlıy toMATnıy sup eLEnı — nayKRAşça STRAva v meNYU",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Is Elena's warm tomato soup best dish on the menu?",
+        "pron": "iz eLEnız voorm tıMEYtou suup best diş aan dı MENyuu",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'best' kelimesinin önünde mutlaka 'the' ('the best') bulunmalıdır."
+      },
+      {
+        "en": "Is Elena's warm tomato soup better than the cold green salad?",
+        "pron": "iz eLEnız voorm tıMEYtou suup BEtır den dı kould griin SElıd",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak menüdeki en iyi yemeği değil, salatayla kıyaslamayı sorar."
+      },
+      {
+        "en": "Is Elena's warm tomato soup the best dish on the menu?",
+        "pron": "iz eLEnız voorm tıMEYtou suup dı best diş aan dı MENyuu",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is Elena's warm tomato soup the goodest dish on the menu?",
+        "pron": "iz eLEnız voorm tıMEYtou suup dı GUdıst diş aan dı MENyuu",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; en üstünlük hali 'goodest' değil 'the best' olur."
+      },
+      {
+        "en": "Is this sweet apple cake the cheapest dessert on our menu?",
+        "pron": "iz dis sviit Epıl keyk dı Çİİpıst diZÖRT aan aur MENyuu",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak elmalı kekin en ucuz tatlı olup olmadığını sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Good' düzensiz bir sıfattır; en üstünlük sorusu sorarken 'Is + özne + the best' kalıbı kullanılır ve 'the' tanımlığı atlanmaz.",
+    "expEN": "'Good' is irregular; ask superlative questions using 'Is + subject + the best', keeping 'the' before 'best'.",
+    "expUA": "'Good' — виняток; у питанні найвищого ступеня вживається 'Is + підмет + the best' з артиклем 'the'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "'-y' ile Biten Sıfat Olumsuz En Üstünlük Sorusu (Aren't ... the -iest)",
+    "tr": "Şu eski sarı otobüsler kasabamızdaki en gürültülü otobüsler değil midir?",
+    "ua": "Хіба́ ті старі́ жо́вті авто́буси не найгучні́ші авто́буси в на́шому місте́чку?",
+    "uaPron": "hiBA ti staRİ JOVti avTObusı ne nayhuçNİşi avTObusı v NAşomu misTEÇku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Aren't those old yellow buses the noisiest buses in our town?",
+        "pron": "AARınt douz ould YElou BAsız dı NOYziıst BAsız in aur taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't those old yellow buses noisiest buses in our town?",
+        "pron": "AARınt douz ould YElou BAsız NOYziıst BAsız in aur taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the noisiest') bulunmalıdır."
+      },
+      {
+        "en": "Are those old yellow buses noisier than the new white trains?",
+        "pron": "aar douz ould YElou BAsız NOYziır den dı nyuu vayt treynz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak kasabadaki en gürültülü otobüsleri değil, trenlerle kıyaslamayı sorar."
+      },
+      {
+        "en": "Aren't those old yellow buses the noisyest buses in our town?",
+        "pron": "AARınt douz ould YElou BAsız dı NOYziıst BAsız in aur taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-iest' eklenir ('the noisiest')."
+      },
+      {
+        "en": "Are the new green city buses the cleanest buses in town?",
+        "pron": "aar dı nyuu griin Sİti BAsız dı KLİİnıst BAsız in taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak yeni yeşil otobüslerin en temiz otobüsler olup olmadığını sorar."
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten 'noisy' sıfatı en üstünlük derecesinde 'y' düşürülerek 'the noisiest' biçimini alır ve çoğul olumsuz soruda 'Aren't' başta yer alır.",
+    "expEN": "Drop 'y' and add '-iest' in 'noisy' ('the noisiest'), placing 'Aren't' at the start of plural negative questions.",
+    "expUA": "У прикметнику 'noisy' літера 'y' замінюється на '-iest' ('the noisiest'), а в заперечному питанні у множині 'Aren't' стоїть на початку."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- Kısa Sıfat En Üstünlük Sorusu (What ... the -est)",
+    "tr": "Güzel yeşil ülkendeki en uzun nehir nedir?",
+    "ua": "Яка́ найдо́вша рі́чка у твої́й краси́вій зеле́ній краї́ні?",
+    "uaPron": "yaKA nayDOVşa RİÇka u tvoYİY kraSIviy zeLEniy kraYİni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "What is longest river in your beautiful green country?",
+        "pron": "vat iz LONGgıst Rİvır in yor BYUUtiſıl griin KANtri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the longest') bulunmalıdır."
+      },
+      {
+        "en": "Is this blue river longer than the small lake near home?",
+        "pron": "iz dis bluu Rİvır LONGgır den dı smool leyk niır houm",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak ülkedeki en uzun nehri değil, gölle kıyaslamayı sorar."
+      },
+      {
+        "en": "What the longest river is in your beautiful green country?",
+        "pron": "vat dı LONGgıst Rİvır iz in yor BYUUtiſıl griin KANtri",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('is') özneden ('the longest river') önce gelmelidir."
+      },
+      {
+        "en": "What is the longest river in your beautiful green country?",
+        "pron": "vat iz dı LONGgıst Rİvır in yor BYUUtiſıl griin KANtri",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where is the highest mountain in your beautiful green country?",
+        "pron": "veer iz dı HAYıst MAUNtın in yor BYUUtiſıl griin KANtri",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak en yüksek dağın yerini sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla bir yerdeki en üstün nesneyi sorarken 'What is + the + sıfat-est' (What is the longest river) kalıbı kullanılır.",
+    "expEN": "Use 'What is + the + adjective-est' (What is the longest river) to ask for the superlative noun with short adjectives.",
+    "expUA": "Щоб запитати про об'єкт найвищого ступеня з коротким прикметником, вживається 'What is + the + прикметник-est' (the longest)."
+  },
+// ============================================================================
+// A2 SUPERLATIVES (SUPERLATIVE) — PAKET 9 (SORULAR: 141 - 145 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Uzun Sıfat En Üstünlük (Superlative - the most + sıfat)",
+    "tr": "Sarah'nın yeni beyaz paltosu yatak odasındaki en rahat cekettir.",
+    "ua": "Нове́ бі́ле пальто́ Са́ри — найзручні́ша ку́ртка в її́ спа́льні.",
+    "uaPron": "noVE Bİle palTO SAri — nayzruçNİşa KURtka v yiYİ SPALni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Sarah's new white coat is most comfortable jacket in her bedroom.",
+        "pron": "SErız nyuu vayt kout iz moust KAMfırtıbıl CEkıt in hör BEDruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most comfortable') bulunmalıdır."
+      },
+      {
+        "en": "Sarah's new white coat is more comfortable than her old blue jacket.",
+        "pron": "SErız nyuu vayt kout iz moor KAMfırtıbıl den hör ould bluu CEkıt",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yatak odasındaki en rahat ceketi değil, eski mavi ceketle kıyaslamayı bildirir."
+      },
+      {
+        "en": "Sarah's new white coat is the most comfortable jacket in her bedroom.",
+        "pron": "SErız nyuu vayt kout iz dı moust KAMfırtıbıl CEkıt in hör BEDruum",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah's new white coat is the comfortablest jacket in her bedroom.",
+        "pron": "SErız nyuu vayt kout iz dı KAMfırtıbılıst CEkıt in hör BEDruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'comfortable' çok heceli uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most comfortable' şeklinde kurulur."
+      },
+      {
+        "en": "Emily's short black dress is the most expensive item in her bedroom.",
+        "pron": "Emıliz şoort blek dres iz dı moust ikSPENsiv AYtım in hör BEDruum",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Emily'nin siyah elbisesinin en pahalı eşya olduğunu söyler; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çok heceli uzun sıfatlarla bir yerdeki en üstün özelliği anlatırken 'the most + sıfat' (the most comfortable) kalıbı kullanılır; 'the' tanımlığı atlanmaz.",
+    "expEN": "Use 'the most + adjective' (the most comfortable) with multi-syllable adjectives to show the highest degree in a place.",
+    "expUA": "З багатоскладовими прикметниками для позначення найвищого ступеня в місці вживається 'the most + прикметник' (the most comfortable)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Kısa Sıfat Olumsuz En Üstünlük (not the -est)",
+    "tr": "David'in kahverengi köpeği şehir parkındaki en hızlı koşucu değildir.",
+    "ua": "Кори́чневий соба́ка Де́віда — не найшви́дший бігу́н у місько́му па́рку.",
+    "uaPron": "koRIÇnevıy soBAka DEvida — ne nayŞVIDşıy biHUN u misKOmu PARku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "David's brown dog is not fastest runner in the city park.",
+        "pron": "DEYvidz braun dog iz nat FAStıst RAnır in dı Sİti paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' tanımlığı ('the fastest') bulunmalıdır."
+      },
+      {
+        "en": "David's brown dog is faster than the small white cat in the park.",
+        "pron": "DEYvidz braun dog iz FAStır den dı smool vayt ket in dı paark",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz en üstünlük değil, küçük beyaz kediyle kıyaslamayı bildirir."
+      },
+      {
+        "en": "David's brown dog is not the most fastest runner in the city park.",
+        "pron": "DEYvidz braun dog iz nat dı moust FAStıst RAnır in dı Sİti paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-est' takısı almış kısa sıfatın önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "Lucas's young black dog is the friendliest animal in our city park.",
+        "pron": "LUUkısız yang blek dog iz dı FRENDliıst Enımıl in aur Sİti paark",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Lucas'ın köpeğinin en arkadaş canlısı hayvan olduğunu söyler."
+      },
+      {
+        "en": "David's brown dog is not the fastest runner in the city park.",
+        "pron": "DEYvidz braun dog iz nat dı FAStıst RAnır in dı Sİti paark",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarda olumsuz en üstünlük cümlesi 'is not + the + sıfat-est' (is not the fastest) kalıbıyla kurulur.",
+    "expEN": "For short adjectives, form negative superlative sentences with 'is not + the + adjective-est' (is not the fastest).",
+    "expUA": "Для коротких прикметників заперечний найвищий ступінь утворюється за формулою 'is not + the + прикметник-est' (is not the fastest)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "'-y' ile Biten Sıfat Yes/No En Üstünlük Sorusu (Is ... the -iest)",
+    "tr": "Bu büyük gri çanta sabah trenindeki en ağır bavul mudur?",
+    "ua": "Ця вели́ка сі́ра су́мка — найва́жча валі́за в ра́нковому по́тязі?",
+    "uaPron": "tsya veLIka Sİra SUMka — nayVAJça vaLİza v RANkovomu POtyazi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Is this large gray bag the heaviest suitcase on the morning train?",
+        "pron": "iz dis laarc grey beg dı HEviıst SUUTkeys aan dı MOORning treyn",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is this large gray bag heaviest suitcase on the morning train?",
+        "pron": "iz dis laarc grey beg HEviıst SUUTkeys aan dı MOORning treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the heaviest') bulunmalıdır."
+      },
+      {
+        "en": "Is this large gray bag heavier than Ryan's small blue backpack?",
+        "pron": "iz dis laarc grey beg HEviır den RAYınz smool bluu BEKpek",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak trendeki en ağır bavulu değil, sırt çantasıyla kıyaslamayı sorar."
+      },
+      {
+        "en": "Is this large gray bag the heavyest suitcase on the morning train?",
+        "pron": "iz dis laarc grey beg dı HEviıst SUUTkeys aan dı MOORning treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-iest' eklenir ('the heaviest')."
+      },
+      {
+        "en": "Is Hannah's small green bag the lightest suitcase on the evening bus?",
+        "pron": "iz HEnız smool griin beg dı LAYtıst SUUTkeys aan di İİVning bas",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak akşam otobüsündeki en hafif bavulu sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten 'heavy' sıfatında 'y' düşer ve en üstünlük sorusunda 'Is + özne + the + sıfat-iest' (the heaviest) kalıbı kullanılır.",
+    "expEN": "Drop 'y' and add '-iest' in 'heavy' ('the heaviest'), using 'Is + subject + the + -iest' for superlative questions.",
+    "expUA": "У прикметнику 'heavy' літера 'y' замінюється на '-iest' ('the heaviest'), а в питанні вживається 'Is + підмет + the + -iest'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Düzensiz Olumsuz En Üstünlük Sorusu (Wasn't ... the worst)",
+    "tr": "Pazartesi günkü soğuk rüzgar gezimizin en kötü havası değil miydi?",
+    "ua": "Хіба́ холо́дний ві́тер у понеді́лок не був найгі́ршою пого́дою на́шої по́дорожі?",
+    "uaPron": "hiBA hoLODnıy Vİter u poneDİlok ne buv nayHİRşoyu poHOdoyu NAşoyi POdoroji",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Wasn't the cold wind on Monday worst weather of our trip?",
+        "pron": "VAzınt dı kould vind aan MANdey vörst VEdır ov aur trip",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'worst' kelimesinin önünde mutlaka 'the' ('the worst') bulunmalıdır."
+      },
+      {
+        "en": "Was the cold wind on Monday worse than the rain on Tuesday?",
+        "pron": "vaz dı kould vind aan MANdey vörs den dı reyn aan TUUZdey",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak gezinin en kötü havasını değil, Salı günkü yağmurla kıyaslamayı sorar."
+      },
+      {
+        "en": "Wasn't the cold wind on Monday the baddest weather of our trip?",
+        "pron": "VAzınt dı kould vind aan MANdey dı BEdıst VEdır ov aur trip",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; en üstünlük hali 'baddest' değil 'the worst' olur."
+      },
+      {
+        "en": "Wasn't the cold wind on Monday the worst weather of our trip?",
+        "pron": "VAzınt dı kould vind aan MANdey dı vörst VEdır ov aur trip",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Wasn't the sunny afternoon on Friday the best weather of our trip?",
+        "pron": "VAzınt dı SAni eftırNUUN aan FRAYdey dı best VEdır ov aur trip",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Cuma öğleden sonranın en iyi hava olup olmadığını sorar."
+      }
+    ],
+    "expTR": "'Bad' düzensiz bir sıfattır; geçmiş zaman olumsuz en üstünlük sorusunda 'Wasn't + özne + the worst' kalıbı kullanılır.",
+    "expEN": "'Bad' is irregular; use 'Wasn't + subject + the worst' for past negative superlative questions.",
+    "expUA": "'Bad' — виняток; у заперечному питанні в минулому часі вживається 'Wasn't + підмет + the worst'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- Kısa Sıfat En Üstünlük Sorusu (Which ... the -est)",
+    "tr": "İstasyonun yakınındaki hangi küçük fırın her sabah en taze ekmeği satar?",
+    "ua": "Яка́ мале́нька пека́рня бі́ля ста́нції продає́ найсвіжі́ший хліб щора́нку?",
+    "uaPron": "yaKA maLENka peKARnya Bİlya STANtsiyi prodaYE naysviJİşıy hlib şçoRANku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Which small bakery near the station sells freshest bread every morning?",
+        "pron": "viç smool BEYkıri niır dı STEYşın selz FREşıst bred EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the freshest') bulunmalıdır."
+      },
+      {
+        "en": "Which small bakery near the station sells the freshest bread every morning?",
+        "pron": "viç smool BEYkıri niır dı STEYşın selz dı FREşıst bred EVri MOORning",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the corner bakery fresher than the big supermarket near the station?",
+        "pron": "iz dı KOORnır BEYkıri FREşır den dı big SUUpırmarkıt niır dı STEYşın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en taze ekmeği satan fırını değil, süpermarketle kıyaslamayı sorar."
+      },
+      {
+        "en": "Which small bakery near the station sells the most freshest bread every morning?",
+        "pron": "viç smool BEYkıri niır dı STEYşın selz dı moust FREşıst bred EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: '-est' takısı almış kısa sıfatın önüne tekrar 'most' getirilmez."
+      },
+      {
+        "en": "Which quiet cafe near the park serves the sweetest fruit cake today?",
+        "pron": "viç KVAYıt kaFEY niır dı paark sörvz dı SVİİtıst fruut keyk tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak en tatlı meyveli keki servis eden kafeyi sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla en üstün nitelikte bir ürün sunan yeri sorarken 'Which + isim + fiil + the + sıfat-est' (the freshest bread) kalıbı kullanılır.",
+    "expEN": "Use 'Which + noun + verb + the + adjective-est' (the freshest bread) to ask which place offers the superlative item.",
+    "expUA": "Щоб запитати, який заклад пропонує найкращий товар, вживається 'Which + іменник + дієслово + the + прикметник-est' (the freshest)."
+  },
+// ============================================================================
+// A2 SUPERLATIVES (SUPERLATIVE) — PAKET 10 / FİNAL (SORULAR: 146 - 150 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Düzensiz En Üstünlük (good → the best)",
+    "tr": "Daniel'ın komik yeni hikayesi okul partimizdeki en iyi şakadır.",
+    "ua": "Смішна́ нова́ істо́рія Де́ніела — найкра́щий жарт на на́шій шкільні́й вечі́рці.",
+    "uaPron": "smişNA noVA isTOriya DEniela — nayKRAşçıy jart na NAşiy şkilNİY veÇİRtsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Daniel's funny new story is best joke at our school party.",
+        "pron": "DENyılz FAni nyuu STOri iz best couk et aur skuul PAARti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'best' kelimesinin önünde mutlaka 'the' ('the best') bulunmalıdır."
+      },
+      {
+        "en": "Daniel's funny new story is the best joke at our school party.",
+        "pron": "DENyılz FAni nyuu STOri iz dı best couk et aur skuul PAARti",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Daniel's new story is better than Kevin's short joke at the party.",
+        "pron": "DENyılz nyuu STOri iz BEtır den KEvinz şoort couk et dı PAARti",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak partideki en iyi şakayı değil, Kevin'in şakasıyla kıyaslamayı bildirir."
+      },
+      {
+        "en": "Daniel's funny new story is the goodest joke at our school party.",
+        "pron": "DENyılz FAni nyuu STOri iz dı GUdıst couk et aur skuul PAARti",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; en üstünlük hali 'goodest' değil 'the best' olur."
+      },
+      {
+        "en": "Sophia's sweet fruit cake is the most popular food at our party.",
+        "pron": "souFİyız sviit fruut keyk iz dı moust PApyulır fuud et aur PAARti",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Sophia'nın meyveli kekinin en popüler yiyecek olduğunu söyler; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Good' düzensiz bir sıfattır; en üstünlük derecesi her zaman 'the best' olarak kurulur ve 'the' tanımlığı atlanmaz.",
+    "expEN": "'Good' is an irregular adjective; its superlative form is always 'the best', and 'the' must be included.",
+    "expUA": "'Good' — неправильний прикметник; його найвищий ступінь завжди має форму 'the best', і артикль 'the' не опускається."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Kısa Sıfat Olumsuz En Üstünlük (not the -est)",
+    "tr": "O yağmurlu Pazartesi öğleden sonrası tatilimizin en üzücü günü değildi.",
+    "ua": "Той дощови́й понеді́лок пі́сля обі́ду не був найсумні́шим днем на́шої відпу́стки.",
+    "uaPron": "toy doşçoVIY poneDİlok Pİslya oBİdu ne buv naysumNİşım dnem NAşoyi vidPUSTkı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "That rainy Monday afternoon was not saddest day of our vacation.",
+        "pron": "det REYni MANdey eftırNUUN vaz nat SEdıst dey ov aur veyKEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' tanımlığı ('the saddest') bulunmalıdır."
+      },
+      {
+        "en": "That rainy Monday afternoon was sadder than Tuesday morning on our trip.",
+        "pron": "det REYni MANdey eftırNUUN vaz SEdır den TUUZdey MOORning aan aur trip",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz en üstünlük değil, Salı sabahıyla kıyaslamayı bildirir."
+      },
+      {
+        "en": "That rainy Monday afternoon was not the sadest day of our vacation.",
+        "pron": "det REYni MANdey eftırNUUN vaz nat dı SEdıst dey ov aur veyKEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Tek sesli + tek sessiz harfle biten 'sad' sıfatında son ünsüz çift yazılır: 'the saddest'."
+      },
+      {
+        "en": "Last sunny Sunday afternoon was the happiest day of our family vacation.",
+        "pron": "lest SAni SANdey eftırNUUN vaz dı HEpiıst dey ov aur FEmıli veyKEYşın",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak geçen Pazar gününün tatilin en mutlu günü olduğunu söyler; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "That rainy Monday afternoon was not the saddest day of our vacation.",
+        "pron": "det REYni MANdey eftırNUUN vaz nat dı SEdıst dey ov aur veyKEYşın",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tek heceli 'sad' sıfatı en üstünlük derecesinde son ünsüzü çift yazılarak 'the saddest' biçimine dönüşür.",
+    "expEN": "Double the final consonant in 'sad' to form the superlative 'the saddest', keeping 'the' before it.",
+    "expUA": "У короткому прикметнику 'sad' у найвищому ступені подвоюється приголосна: 'the saddest'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Yes/No Uzun Sıfat En Üstünlük Sorusu (Is ... the most + sıfat)",
+    "tr": "Yeşil köşe kafe genç öğrenciler için en popüler yer midir?",
+    "ua": "Зеле́не кутове́ кафе́ — найпопуля́рніше мі́сце для молоди́х студе́нтів?",
+    "uaPron": "zeLEne kutoVE kaFE — naypopuLYARnişe MİStse dlya moloDIH stuDENtiv",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Is the green corner cafe the most popular place for young students?",
+        "pron": "iz dı griin KOORnır kaFEY dı moust PApyulır pleys for yang STYUUdınts",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the green corner cafe most popular place for young students?",
+        "pron": "iz dı griin KOORnır kaFEY moust PApyulır pleys for yang STYUUdınts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most popular') bulunmalıdır."
+      },
+      {
+        "en": "Is the green corner cafe more popular than the small library today?",
+        "pron": "iz dı griin KOORnır kaFEY moor PApyulır den dı smool LAYbreri tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en popüler yeri değil, küçük kütüphaneyle kıyaslamayı sorar."
+      },
+      {
+        "en": "Is the green corner cafe the popularest place for young students?",
+        "pron": "iz dı griin KOORnır kaFEY dı PApyulırıst pleys for yang STYUUdınts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'popular' çok heceli uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most popular' şeklinde kurulur."
+      },
+      {
+        "en": "Is the new city park the quietest place for old people today?",
+        "pron": "iz dı nyuu Sİti paark dı KVAYıtıst pleys for ould Pİİpıl tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak yeni şehir parkının en sessiz yer olup olmadığını sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çok heceli uzun sıfatlarla en üstünlük sorusu sorarken 'Is + özne + the most + sıfat' (the most popular) kalıbı kullanılır.",
+    "expEN": "For multi-syllable adjectives, ask superlative questions using 'Is + subject + the most + adjective' (the most popular).",
+    "expUA": "Для питань найвищого ступеня з багатоскладовими прикметниками вживається 'Is + підмет + the most + прикметник' (the most popular)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Wh- Kısa Sıfat En Üstünlük Sorusu (Where ... the -est)",
+    "tr": "Hannah ve Rachel'ın küçük kasabasının yakınındaki en yüksek dağ nerededir?",
+    "ua": "Де знахо́диться найви́ща гора́ бі́ля мале́нького місте́чка Ха́нни та Ре́йчел?",
+    "uaPron": "de znaHOdıtsya nayVIşça hoRA Bİlya maLENkoho misTEÇka HANnı ta REYçel",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where is highest mountain near Hannah and Rachel's small town?",
+        "pron": "veer iz HAYıst MAUNtın niır HEnı end REYçılz smool taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda sıfatın önünde mutlaka 'the' ('the highest') bulunmalıdır."
+      },
+      {
+        "en": "Is the white mountain higher than the green hill near our town?",
+        "pron": "iz dı vayt MAUNtın HAYır den dı griin hil niır aur taun",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak en yüksek dağın yerini değil, tepeyle kıyaslamayı sorar."
+      },
+      {
+        "en": "Where the highest mountain is near Hannah and Rachel's small town?",
+        "pron": "veer dı HAYıst MAUNtın iz niır HEnı end REYçılz smool taun",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('is') özneden ('the highest mountain') önce gelmelidir."
+      },
+      {
+        "en": "Where is the highest mountain near Hannah and Rachel's small town?",
+        "pron": "veer iz dı HAYıst MAUNtın niır HEnı end REYçılz smool taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where is the longest blue river near David and Liam's quiet village?",
+        "pron": "veer iz dı LONGgıst bluu Rİvır niır DEYvid end Lİımz KVAYıt Vİlıc",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak en uzun mavi nehrin yerini sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla bir yerdeki en üstün nesnenin konumunu sorarken 'Where is + the + sıfat-est' (Where is the highest mountain) kalıbı kullanılır.",
+    "expEN": "Use 'Where is + the + adjective-est' (Where is the highest mountain) to ask for the location of a superlative noun.",
+    "expUA": "Щоб запитати про місцезнаходження об'єкта найвищого ступеня, вживається 'Where is + the + прикметник-est' (the highest)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "SUPERLATIVE",
+    "category": "Uzun Sıfat Olumsuz En Üstünlük Sorusu (Isn't ... the most + sıfat)",
+    "tr": "Bugünkü final futbol oyunu sezonun en heyecan verici maçı değil midir?",
+    "ua": "Хіба́ сього́днішня фіна́льна футбо́льна гра не найзахопли́віший матч сезо́ну?",
+    "uaPron": "hiBA syoHODnişnya fiNALna futBOLna hra ne nayzahopLIvişıy matç seZOnu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Isn't today's final soccer game most exciting match of the season?",
+        "pron": "İzınt tıDEYz FAYnıl SAkır geym moust ikSAYting meç ov dı Sİİzın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'the' Eksikliği: Superlative yapılarda 'most' kelimesinin önünde mutlaka 'the' ('the most exciting') bulunmalıdır."
+      },
+      {
+        "en": "Is today's final soccer game more exciting than last Sunday's match?",
+        "pron": "iz tıDEYz FAYnıl SAkır geym moor ikSAYting den lest SANdeyz meç",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak sezonun en heyecan verici maçını değil, geçen Pazar günkü maçla kıyaslamayı sorar."
+      },
+      {
+        "en": "Isn't today's final soccer game the most exciting match of the season?",
+        "pron": "İzınt tıDEYz FAYnıl SAkır geym dı moust ikSAYting meç ov dı Sİİzın",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't today's final soccer game the excitingest match of the season?",
+        "pron": "İzınt tıDEYz FAYnıl SAkır geym di ikSAYtingıst meç ov dı Sİİzın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'exciting' çok heceli uzun bir sıfattır; sonuna '-est' takısı almaz, 'the most exciting' şeklinde kurulur."
+      },
+      {
+        "en": "Isn't Lucas's older brother the fastest player on our soccer team?",
+        "pron": "İzınt LUUkısız OULdır BRAdır dı FAStıst PLEYır aan aur SAkır tiim",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Lucas'ın ağabeyinin en hızlı oyuncu olup olmadığını sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çok heceli sıfatlarla olumsuz en üstünlük sorusu sorarken 'Isn't + özne + the most + sıfat' (the most exciting) kalıbı kullanılır.",
+    "expEN": "For multi-syllable adjectives, ask negative superlative questions using 'Isn't + subject + the most + adjective' (the most exciting).",
+    "expUA": "Для заперечних питань найвищого ступеня з багатоскладовими прикметниками вживається 'Isn't + підмет + the most + прикметник'."
+  },
+// ============================================================================
+// A2 COMPARATIVES (COMPARATIVE) — PAKET 1 (SORULAR: 116 - 120 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Kısa Sıfat Karşılaştırması (Comparative -er than)",
+    "tr": "Emily'nin yeni kışlık ceketi eski mavi paltosundan çok daha sıcaktır.",
+    "ua": "Нова́ зимо́ва ку́ртка Е́мілі набага́то теплі́ша за її́ старе́ си́нє пальто́.",
+    "uaPron": "noVA zıMOva KURtka EmiLi nabaHAto tepLİşa za yiYİ staRE Sİnye palTO",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Emily's new winter jacket is much more warmer than her old blue coat.",
+        "pron": "Emıliz nyuu VİNtır CEkıt iz maç moor VOORmır den hör ould bluu kout",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'warm' kısa sıfatı '-er' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "Emily's new winter jacket is warm than her old blue coat.",
+        "pron": "Emıliz nyuu VİNtır CEkıt iz voorm den hör ould bluu kout",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Karşılaştırma Eki Eksikliği: 'than' bağlacıyla iki giysi kıyaslanırken sıfat '-er' ('warmer') almalıdır."
+      },
+      {
+        "en": "Emily's new winter jacket is much warmer than her old blue coat.",
+        "pron": "Emıliz nyuu VİNtır CEkıt iz maç VOORmır den hör ould bluu kout",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Emily's new winter jacket is the warmest coat in her small bedroom.",
+        "pron": "Emıliz nyuu VİNtır CEkıt iz dı VOORmıst kout in hör smool BEDruum",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eski mavi paltoyla kıyaslama yapmaz, yatak odasındaki en sıcak paltoyu bildirir."
+      },
+      {
+        "en": "Kevin's light summer shirt is much cooler than his heavy winter sweater.",
+        "pron": "KEvinz layt SAmır şört iz maç KUULır den hiz HEvi VİNtır SVEtır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Kevin'in yazlık gömleği ile kışlık kazağını kıyaslar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla iki nesneyi kıyaslarken 'sıfat-er + than' (warmer than) kalıbı kullanılır; önüne 'more' eklenmez.",
+    "expEN": "Use 'adjective-er + than' (warmer than) to compare two items with short adjectives; do not add 'more'.",
+    "expUA": "Для порівняння двох речей з короткими прикметниками вживається 'прикметник-er + than' (warmer than) без 'more'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Uzun Sıfat Olumsuz Karşılaştırma (not more ... than)",
+    "tr": "Bu kısa matematik ödevi dünkü İngilizce testinden daha zor değildir.",
+    "ua": "Це коро́тке дома́шнє завда́ння з матема́тики не складні́ше за вчора́шній тест з англі́йської.",
+    "uaPron": "tse koROTke doMAŞnye zavDANnya z mateMAtıkı ne skladNİşe za vçoRAŞniy test z anhLİYSkoyi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "This short math homework is not more difficult than yesterday's English test.",
+        "pron": "dis şoort meθ HOUMvörk iz nat moor Dİfıkılt den YEStırdeyz İNGgliş test",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This short math homework is not difficulter than yesterday's English test.",
+        "pron": "dis şoort meθ HOUMvörk iz nat Dİfıkıltır den YEStırdeyz İNGgliş test",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'difficult' çok heceli uzun bir sıfattır; sonuna '-er' takısı almaz, önüne 'more' getirilir."
+      },
+      {
+        "en": "This short math homework is not most difficult than yesterday's English test.",
+        "pron": "dis şoort meθ HOUMvörk iz nat moust Dİfıkılt den YEStırdeyz İNGgliş test",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: İki şeyi 'than' ile kıyaslarken 'most' değil 'more' ('more difficult than') kullanılır."
+      },
+      {
+        "en": "Yesterday's long English test was the most difficult exam this week.",
+        "pron": "YEStırdeyz long İNGgliş test vaz dı moust Dİfıkılt igZEM dis viik",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz karşılaştırma değil, haftanın en zor sınavını bildirir."
+      },
+      {
+        "en": "Our new science book is much more interesting than the old history book.",
+        "pron": "aur nyuu SAYıns buk iz maç moor İNtrısting den di ould HİStıri buk",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak fen kitabıyla tarih kitabını kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çok heceli uzun sıfatlarla olumsuz karşılaştırma yaparken 'is not + more + sıfat + than' (is not more difficult than) kalıbı kullanılır.",
+    "expEN": "Use 'is not + more + adjective + than' (is not more difficult than) for negative comparisons with long adjectives.",
+    "expUA": "Для заперечного порівняння з довгими прикметниками вживається 'is not + more + прикметник + than' (is not more difficult than)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Yes/No Düzensiz Karşılaştırma Sorusu (Is ... better than)",
+    "tr": "Bu küçük kafedeki taze portakal suyu tatlı çaydan daha iyi midir?",
+    "ua": "Сві́жий апельси́новий сік у цьо́му мале́нькому кафе́ кра́щий за соло́дкий чай?",
+    "uaPron": "SVİjıy apelSİnovıy sik u TSYOmu maLENkomu kaFE KRAşçıy za soLODkıy çay",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Is fresh orange juice at this small cafe gooder than sweet tea?",
+        "pron": "iz freş ORınc cuus et dis smool kaFEY GUdır den sviit tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' alarak 'gooder' olmaz, karşılaştırma hali 'better' olur."
+      },
+      {
+        "en": "Is fresh orange juice at this small cafe more better than sweet tea?",
+        "pron": "iz freş ORınc cuus et dis smool kaFEY moor BEtır den sviit tii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma bildirdiği için önüne tekrar 'more' eklenmez."
+      },
+      {
+        "en": "Is fresh orange juice the best cold drink at this small cafe?",
+        "pron": "iz freş ORınc cuus dı best kould drink et dis smool kaFEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak tatlı çayla kıyaslama yapmaz, kafedeki en iyi soğuk içeceği sorar."
+      },
+      {
+        "en": "Is hot black coffee cheaper than fresh apple juice at the bakery?",
+        "pron": "iz hat blek KAfi Çİİpır den freş Epıl cuus et dı BEYkıri",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak fırındaki kahve ile elma suyunun fiyatını kıyaslar; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Is fresh orange juice at this small cafe better than sweet tea?",
+        "pron": "iz freş ORınc cuus et dis smool kaFEY BEtır den sviit tii",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Good' düzensiz bir sıfattır; iki içeceği soru cümlesinde kıyaslarken 'Is + özne + better than' kalıbı kullanılır.",
+    "expEN": "'Good' is irregular; use 'Is + subject + better than' when comparing two items in a Yes/No question.",
+    "expUA": "'Good' — виняток; у питанні для порівняння двох предметів вживається 'Is + підмет + better than'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "'-y' ile Biten Sıfat Olumsuz Karşılaştırma Sorusu (Isn't ... -ier than)",
+    "tr": "Merkez tren istasyonu Cuma akşamları havaalanından daha kalabalık değil midir?",
+    "ua": "Хіба́ центра́льний залізни́чний вокза́л не лю́дніший за аеропо́рт по п'я́тницях уве́чері?",
+    "uaPron": "hiBA tsentRALnıy zalizNIÇnıy vokZAL ne LYUDnişıy za aeroPORT po PYATnıtsyah uVEçeri",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Isn't the central train station more busier than the airport on Friday evenings?",
+        "pron": "İzınt dı SENtrıl treyn STEYşın moor Bİziır den di ERpoort aan FRAYdey İİVningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'busy' sıfatı '-ier' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "Isn't the central train station busier than the airport on Friday evenings?",
+        "pron": "İzınt dı SENtrıl treyn STEYşın Bİziır den di ERpoort aan FRAYdey İİVningz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't the central train station busyier than the airport on Friday evenings?",
+        "pron": "İzınt dı SENtrıl treyn STEYşın Bİziır den di ERpoort aan FRAYdey İİVningz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-ier' eklenir ('busier')."
+      },
+      {
+        "en": "Isn't the central train station the busiest place in our city on Fridays?",
+        "pron": "İzınt dı SENtrıl treyn STEYşın dı Bİziıst pleys in aur Sİti aan FRAYdeyz",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak havaalanıyla kıyaslama yapmaz, şehirdeki en kalabalık yeri sorar."
+      },
+      {
+        "en": "Isn't the quiet city library emptier than the big shopping mall today?",
+        "pron": "İzınt dı KVAYıt Sİti LAYbreri EMPtiır den dı big ŞAping mool tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak kütüphane ile alışveriş merkezini kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten 'busy' sıfatı karşılaştırma halinde 'y' düşürülerek 'busier than' biçimine dönüşür ve olumsuz soruda 'Isn't' başta yer alır.",
+    "expEN": "Drop 'y' and add '-ier' in 'busy' ('busier than'), placing 'Isn't' at the start of negative comparative questions.",
+    "expUA": "У прикметнику 'busy' літера 'y' замінюється на '-ier' ('busier than'), а в заперечному питанні 'Isn't' стоїть на початку."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Wh- Düzensiz Karşılaştırma Sorusu (Why ... farther than)",
+    "tr": "David'in okula yürüyüşü Sarah'nın sabah otobüs yolculuğundan neden daha uzaktır?",
+    "ua": "Чому́ прогу́лянка Де́віда до шко́ли да́лі за ра́нкову пої́здку Са́ри авто́бусом?",
+    "uaPron": "çoMU proHULyanka DEvida do ŞKOlı DAli za RANkovu poYİZDku SAri avTObusom",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why is David's walk to school farer than Sarah's morning bus ride?",
+        "pron": "vay iz DEYvidz vook tu skuul FAArır den SErız MOORning bas rayd",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'far' düzensiz bir sıfattır; mesafe anlamında '-er' alarak 'farer' olmaz, 'farther' olur."
+      },
+      {
+        "en": "Why David's walk to school is farther than Sarah's morning bus ride?",
+        "pron": "vay DEYvidz vook tu skuul iz FAArdır den SErız MOORning bas rayd",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('is') özneden ('David's walk to school') önce gelmelidir."
+      },
+      {
+        "en": "Which student has the farthest walk to school in our English class?",
+        "pron": "viç STYUUdınt hez dı FAARdıst vook tu skuul in aur İNGgliş kles",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak iki kişiyi kıyaslamaz, sınıfta okula en uzak yürüyüşü kimin yaptığını sorar."
+      },
+      {
+        "en": "Why is David's walk to school farther than Sarah's morning bus ride?",
+        "pron": "vay iz DEYvidz vook tu skuul FAArdır den SErız MOORning bas rayd",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When is Ryan's evening train trip faster than Lucas's weekend car drive?",
+        "pron": "ven iz RAYınz İİVning treyn trip FAStır den LUUkısız Vİİkend kaar drayv",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Ryan'ın tren yolculuğu ile Lucas'ın araba yolculuğunu kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Far' mesafe anlamında düzensiz bir sıfattır; karşılaştırma hali 'farther than' olarak kurulur ve Wh- sorusunda 'is' özneden önce gelir.",
+    "expEN": "'Far' is irregular for distance; use 'farther than' for comparisons and place 'is' before the subject in Wh- questions.",
+    "expUA": "'Far' для відстані є винятком; у порівнянні вживається 'farther than', а в спеціальному питанні 'is' стоїть перед підметом."
+  },
+// ============================================================================
+// A2 COMPARATIVES (COMPARATIVE) — PAKET 2 (SORULAR: 121 - 125 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Uzun Sıfat Karşılaştırması (Comparative - more ... than)",
+    "tr": "Yeni trendeki yumuşak yeşil koltuklar eski koltuklardan daha rahattır.",
+    "ua": "М'які́ зеле́ні сиді́ння в ново́му по́тязі зручні́ші за старі́ сиді́ння.",
+    "uaPron": "myaKİ zeLEni sıDİNnya v noVOmu POtyazi zručNİşi za staRİ sıDİNnya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "The soft green seats on the new train are comfortabler than the old seats.",
+        "pron": "dı saft griin siits aan dı nyuu treyn aar KAMfırtıbılır den di ould siits",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'comfortable' çok heceli uzun bir sıfattır; sonuna '-er' takısı almaz, önüne 'more' getirilir."
+      },
+      {
+        "en": "The soft green seats on the new train are more comfortabler than the old seats.",
+        "pron": "dı saft griin siits aan dı nyuu treyn aar moor KAMfırtıbılır den di ould siits",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'more' ve '-er' takısı aynı sıfat üzerinde birlikte kullanılmaz."
+      },
+      {
+        "en": "The soft green seats on the new train are the most comfortable seats today.",
+        "pron": "dı saft griin siits aan dı nyuu treyn aar dı moust KAMfırtıbıl siits tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eski koltuklarla kıyaslama yapmaz, bugünkü en rahat koltukları bildirir."
+      },
+      {
+        "en": "The soft green seats on the new train are more comfortable than the old seats.",
+        "pron": "dı saft griin siits aan dı nyuu treyn aar moor KAMfırtıbıl den di ould siits",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The small wooden chairs in our kitchen are much cheaper than the blue sofa.",
+        "pron": "dı smool VUdın çeırz in aur Kİçın aar maç Çİİpır den dı bluu SOUfı",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak mutfaktaki ahşap sandalyeler ile mavi kanepeyi kıyaslar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çok heceli uzun sıfatlarla iki şeyi kıyaslarken 'more + sıfat + than' (more comfortable than) kalıbı kullanılır.",
+    "expEN": "Use 'more + adjective + than' (more comfortable than) to compare two items with multi-syllable adjectives.",
+    "expUA": "Для порівняння двох предметів з багатоскладовими прикметниками вживається 'more + прикметник + than' (more comfortable than)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Kısa Sıfat Olumsuz Karşılaştırma (not -er than)",
+    "tr": "Küçük kasabamızdaki hava Londra'daki havadan daha soğuk değildir.",
+    "ua": "Пого́да в на́шому мале́нькому місте́чку не холодні́ша за пого́ду в Ло́ндоні.",
+    "uaPron": "poHOda v NAşomu maLENkomu misTEÇku ne holodNİşa za poHOdu v LONdoni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The weather in our little town is not more colder than the weather in London.",
+        "pron": "dı VEdır in aur Lİtıl taun iz nat moor KOULdır den dı VEdır in LANdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'cold' kısa sıfatı '-er' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "The weather in our little town is not colder than the weather in London.",
+        "pron": "dı VEdır in aur Lİtıl taun iz nat KOULdır den dı VEdır in LANdın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The weather in our little town is not cold than the weather in London.",
+        "pron": "dı VEdır in aur Lİtıl taun iz nat kould den dı VEdır in LANdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Karşılaştırma Eki Eksikliği: 'than' bağlacıyla iki yer kıyaslanırken sıfat '-er' ('colder') almalıdır."
+      },
+      {
+        "en": "Last January was the coldest winter month in London this year.",
+        "pron": "lest CENyueri vaz dı KOULdıst VİNtır manθ in LANdın dis yiır",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz karşılaştırma değil, Londra'daki en soğuk ayı bildirir."
+      },
+      {
+        "en": "Summer in our sunny village is much warmer than spring in the mountains.",
+        "pron": "SAmır in aur SAni Vİlıc iz maç VOORmır den spring in dı MAUNtınz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak köyümüzdeki yazı dağlardaki baharla kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla olumsuz karşılaştırma yaparken 'is not + sıfat-er + than' (is not colder than) kalıbı kullanılır.",
+    "expEN": "Use 'is not + adjective-er + than' (is not colder than) for negative comparisons with short adjectives.",
+    "expUA": "Для заперечного порівняння з короткими прикметниками вживається 'is not + прикметник-er + than' (is not colder than)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "'-y' ile Biten Sıfat Yes/No Karşılaştırma Sorusu (Are ... -ier than)",
+    "tr": "Rachel'ın yeni okul kitapları Kevin'ın eski spor çantasından daha ağır mıdır?",
+    "ua": "Нові́ шкільні́ кни́ги Ре́йчел ва́жчі за стару́ спорти́вну су́мку Ке́віна?",
+    "uaPron": "noVİ şkilNİ KNIhı REYçel VAJçi za staRU sporTIVnu SUMku KEvina",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Are Rachel's new school books more heavier than Kevin's old sports bag?",
+        "pron": "aar REYçılz nyuu skuul buks moor HEviır den KEvinz ould spoorts beg",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'heavy' sıfatı '-ier' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "Are Rachel's new school books heavyer than Kevin's old sports bag?",
+        "pron": "aar REYçılz nyuu skuul buks HEviır den KEvinz ould spoorts beg",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-ier' eklenir ('heavier')."
+      },
+      {
+        "en": "Is Kevin's old sports bag the heaviest item in the classroom today?",
+        "pron": "iz KEvinz ould spoorts beg dı HEviıst AYtım in dı KLESruum tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak iki eşyayı kıyaslamaz, sınıftaki en ağır eşyayı sorar."
+      },
+      {
+        "en": "Are Daniel's gray running shoes lighter than Liam's wet winter boots?",
+        "pron": "aar DENyılz grey RAning şuuz LAYtır den Lİımz vet VİNtır buuts",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Daniel'in koşu ayakkabıları ile Liam'ın botlarını kıyaslar; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Are Rachel's new school books heavier than Kevin's old sports bag?",
+        "pron": "aar REYçılz nyuu skuul buks HEviır den KEvinz ould spoorts beg",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten 'heavy' sıfatı karşılaştırma sorusunda 'y' düşürülerek 'Are + özne + heavier than' biçiminde kurulur.",
+    "expEN": "Drop 'y' and add '-ier' in 'heavy' ('heavier than'), placing 'Are' before plural subjects in questions.",
+    "expUA": "У прикметнику 'heavy' літера 'y' замінюється на '-ier' ('heavier than'), а в питанні у множині 'Are' стоїть перед підметом."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Wh- Düzensiz Karşılaştırma Sorusu (Which ... worse)",
+    "tr": "Hangi yağmurlu sabahta ana yolda daha kötü trafik vardı, Pazartesi mi Cuma mı?",
+    "ua": "Яко́го дощово́го ра́нку на головні́й доро́зі був гі́рший рух — у понеді́лок чи в п'я́тницю?",
+    "uaPron": "yaKOho doşçoVOho RANku na holovNİY doROzi buv HİRşıy ruh — u poneDİlok çı v PYATnıtsyu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Which rainy morning had worse traffic on the main road, Monday or Friday?",
+        "pron": "viç REYni MOORning hed vörs TREfik aan dı meyn roud, MANdey or FRAYdey",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Which rainy morning had badder traffic on the main road, Monday or Friday?",
+        "pron": "viç REYni MOORning hed BEdır TREfik aan dı meyn roud, MANdey or FRAYdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' alarak 'badder' olmaz, karşılaştırma hali 'worse' olur."
+      },
+      {
+        "en": "Which rainy morning had more worse traffic on the main road, Monday or Friday?",
+        "pron": "viç REYni MOORning hed moor vörs TREfik aan dı meyn roud, MANdey or FRAYdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma bildirdiği için önüne tekrar 'more' eklenmez."
+      },
+      {
+        "en": "Which day of the week had the worst traffic on the main road?",
+        "pron": "viç dey ov dı viik hed dı vörst TREfik aan dı meyn roud",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak iki günü kıyaslamaz, haftanın en kötü trafiğinin hangi gün olduğunu sorar."
+      },
+      {
+        "en": "Which sunny afternoon had better weather at the beach, Saturday or Sunday?",
+        "pron": "viç SAni eftırNUUN hed BEtır VEdır et dı biiç, SEtırdey or SANdey",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak plajdaki havayı kıyaslar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "İki seçenek arasında ('Monday or Friday') seçim sorulurken düzensiz 'bad' sıfatının karşılaştırma hali 'worse' kullanılır.",
+    "expEN": "When choosing between two options ('Monday or Friday'), use the irregular comparative 'worse' for 'bad'.",
+    "expUA": "Коли вибирають між двома варіантами ('Monday or Friday'), вживається неправильний вищий ступінь 'worse' від 'bad'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Wh- Uzun Sıfat Karşılaştırma Sorusu (When ... more crowded than)",
+    "tr": "Büyük şehir pazarı küçük köşe fırınından ne zaman daha kalabalıktır?",
+    "ua": "Коли́ вели́кий міськи́й ри́нок лю́дніший за мале́ньку кутову́ пека́рню?",
+    "uaPron": "koLI veLIkıy misKIY Rİnok LYUDnişıy za maLENku kutoVU peKARnyu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "When is the big city market crowdeder than the small corner bakery?",
+        "pron": "ven iz dı big Sİti MAARkıt KRAUdıdır den dı smool KOORnır BEYkıri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'crowded' sıfatı sonuna '-er' takısı almaz; önüne 'more' getirilerek 'more crowded' şeklinde kurulur."
+      },
+      {
+        "en": "When the big city market is more crowded than the small corner bakery?",
+        "pron": "ven dı big Sİti MAARkıt iz moor KRAUdıd den dı smool KOORnır BEYkıri",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('is') özneden ('the big city market') önce gelmelidir."
+      },
+      {
+        "en": "When is the big city market more crowded than the small corner bakery?",
+        "pron": "ven iz dı big Sİti MAARkıt moor KRAUdıd den dı smool KOORnır BEYkıri",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When is the big city market the most crowded place in our town?",
+        "pron": "ven iz dı big Sİti MAARkıt dı moust KRAUdıd pleys in aur taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak fırınla kıyaslama yapmaz, kasabadaki en kalabalık yer olduğu zamanı sorar."
+      },
+      {
+        "en": "Where is the new supermarket busier than the old fruit shop on Sundays?",
+        "pron": "veer iz dı nyuu SUUpırmarkıt Bİziır den di ould fruut şap aan SANdeyz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak süpermarket ile manavı kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çok heceli sıfatlarla Wh- karşılaştırma sorusu kurarken 'When + is + özne + more + sıfat + than' (more crowded than) kalıbı kullanılır.",
+    "expEN": "Use 'When + is + subject + more + adjective + than' (more crowded than) to form Wh- comparative questions.",
+    "expUA": "Для спеціального питання з довгим прикметником у вищому ступені вживається 'When + is + підмет + more + прикметник + than'."
+  },
+// ============================================================================
+// A2 COMPARATIVES (COMPARATIVE) — PAKET 3 (SORULAR: 126 - 130 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Düzensiz Sıfat Karşılaştırması (bad → worse than)",
+    "tr": "Mahallemizdeki eski gri otobüsler yeni trenlerden daha kötüdür.",
+    "ua": "Старі́ сі́рі авто́буси в на́шому райо́ні гі́рші за нові́ по́тяги.",
+    "uaPron": "staRİ Sİri avTObusı v NAşomu raYOni HİRşi za noVİ POtyahı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The old gray buses in our neighborhood are badder than the new trains.",
+        "pron": "di ould grey BAsız in aur NEYbırhud aar BEdır den dı nyuu treynz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' alarak 'badder' olmaz, karşılaştırma hali 'worse' olur."
+      },
+      {
+        "en": "The old gray buses in our neighborhood are worse than the new trains.",
+        "pron": "di ould grey BAsız in aur NEYbırhud aar vörs den dı nyuu treynz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The old gray buses in our neighborhood are more worse than the new trains.",
+        "pron": "di ould grey BAsız in aur NEYbırhud aar moor vörs den dı nyuu treynz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma bildirdiği için önüne tekrar 'more' eklenmez."
+      },
+      {
+        "en": "The old gray buses in our neighborhood are the worst vehicles in town.",
+        "pron": "di ould grey BAsız in aur NEYbırhud aar dı vörst Vİİıkılz in taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak yeni trenlerle kıyaslama yapmaz, kasabadaki en kötü araçları bildirir."
+      },
+      {
+        "en": "The fast white trains in our city are cleaner than the old yellow taxis.",
+        "pron": "dı fest vayt treynz in aur Sİti aar KLİİnır den di ould YElou TEKsiz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak hızlı beyaz trenler ile eski sarı taksileri kıyaslar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Bad' düzensiz bir sıfattır; iki grubu karşılaştırırken 'badder' yerine 'worse than' kalıbı kullanılır.",
+    "expEN": "'Bad' is an irregular adjective; use 'worse than' (not 'badder' or 'more worse') when comparing two things.",
+    "expUA": "'Bad' — неправильний прикметник; для порівняння двох груп вживається 'worse than' (а не 'badder')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Kısa Sıfat Olumsuz Karşılaştırma (not -r than)",
+    "tr": "Sophia'nın yeni mutfak masası eski ahşap yemek masasından daha geniş değildir.",
+    "ua": "Нови́й ку́хонний стіл Софі́ї не ши́рший за стари́й дерев'я́ний обі́дній стіл.",
+    "uaPron": "noVIY KUhonniy stil soFİyi ne ŞIRşıy za staRIY derevYAnıy oBİdniy stil",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Sophia's new kitchen table is not more wider than the old wooden dining table.",
+        "pron": "souFİyız nyuu Kİçın TEYbıl iz nat moor VAYdır den di ould VUdın DAYning TEYbıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'wide' kısa sıfatı '-r' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "Sophia's new kitchen table is not wide than the old wooden dining table.",
+        "pron": "souFİyız nyuu Kİçın TEYbıl iz nat vayd den di ould VUdın DAYning TEYbıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Karşılaştırma Eki Eksikliği: 'than' bağlacıyla iki masa kıyaslanırken sıfat '-r' ('wider') almalıdır."
+      },
+      {
+        "en": "The old wooden dining table is the widest table in Sophia's small house.",
+        "pron": "di ould VUdın DAYning TEYbıl iz dı VAYdıst TEYbıl in souFİyız smool haus",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz karşılaştırma değil, evdeki en geniş masayı bildirir."
+      },
+      {
+        "en": "Elena's round glass desk is much smaller than David's heavy brown bookcase.",
+        "pron": "eLEnız raund gles desk iz maç SMOolır den DEYvidz HEvi braun BUKkeys",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Elena'nın cam masası ile David'in kitaplığını kıyaslar; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Sophia's new kitchen table is not wider than the old wooden dining table.",
+        "pron": "souFİyız nyuu Kİçın TEYbıl iz nat VAYdır den di ould VUdın DAYning TEYbıl",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Sonu 'e' ile biten tek heceli sıfatlarda olumsuz karşılaştırma 'is not + sıfat-r + than' (is not wider than) kalıbıyla kurulur.",
+    "expEN": "For short adjectives ending in 'e', form negative comparisons with 'is not + adjective-r + than' (is not wider than).",
+    "expUA": "Для коротких прикметників на 'e' заперечне порівняння утворюється за формулою 'is not + прикметник-r + than' (is not wider than)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Yes/No Uzun Sıfat Karşılaştırma Sorusu (Is ... more ... than)",
+    "tr": "Küçük adaya hafta sonu tekne gezisi otobüsten daha pahalı mıdır?",
+    "ua": "По́дорож човно́м на вихідни́х до мале́нького о́строва доро́жча за авто́бус?",
+    "uaPron": "POdorož çovNOM na vıhidNIH do maLENkoho OStrova doROJça za avTObus",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Is the weekend boat trip to the small island more expensive than the bus?",
+        "pron": "iz dı Vİİkend bout trip tu dı smool AYlınd moor iksPENsiv den dı bas",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the weekend boat trip to the small island expensiver than the bus?",
+        "pron": "iz dı Vİİkend bout trip tu dı smool AYlınd iksPENsivır den dı bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'expensive' çok heceli uzun bir sıfattır; sonuna '-er' takısı almaz, önüne 'more' getirilir."
+      },
+      {
+        "en": "Is the weekend boat trip to the small island most expensive than the bus?",
+        "pron": "iz dı Vİİkend bout trip tu dı smool AYlınd moust iksPENsiv den dı bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: İki ulaşım seçeneği 'than' ile kıyaslanırken 'most' değil 'more' ('more expensive than') kullanılır."
+      },
+      {
+        "en": "Is the fast ferry ticket the most expensive ticket at the harbor today?",
+        "pron": "iz dı fest FEri Tİkıt dı moust iksPENsiv Tİkıt et dı HAARbır tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak otobüsle kıyaslama yapmaz, limandaki en pahalı bileti sorar."
+      },
+      {
+        "en": "Is the morning train ticket to London cheaper than the afternoon plane ticket?",
+        "pron": "iz dı MOORning treyn Tİkıt tu LANdın Çİİpır den di eftırNUUN pleyn Tİkıt",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak tren bileti ile uçak biletini kıyaslar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çok heceli uzun sıfatlarla karşılaştırma sorusu sorarken 'Is + özne + more + sıfat + than' (more expensive than) kalıbı kullanılır.",
+    "expEN": "For multi-syllable adjectives, ask comparative questions using 'Is + subject + more + adjective + than' (more expensive than).",
+    "expUA": "Для питань вищого ступеня з багатоскладовими прикметниками вживається 'Is + підмет + more + прикметник + than'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "'-y' ile Biten Sıfat Olumsuz Karşılaştırma Sorusu (Aren't ... -ier than)",
+    "tr": "Hannah ve Liam güneşli öğleden sonraki futbol maçından sonra arkadaşlarından daha mutlu değil midir?",
+    "ua": "Хіба́ Ха́нна і Лі́ам не щасли́віші за свої́х дру́зів пі́сля со́нячного денно́го футбо́льного ма́тчу?",
+    "uaPron": "hiBA HANna i Lİam ne şçasLIvişi za svoYİH DRUziv Pİslya SOnyaçnoho denNOho futBOLnoho MATçu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Aren't Hannah and Liam more happier than their friends after the sunny afternoon soccer match?",
+        "pron": "AARınt HEnı end Lİım moor HEpiır den deır frendz EFtır dı SAni eftırNUUN SAkır meç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'happy' sıfatı '-ier' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "Aren't Hannah and Liam happyer than their friends after the sunny afternoon soccer match?",
+        "pron": "AARınt HEnı end Lİım HEpiır den deır frendz EFtır dı SAni eftırNUUN SAkır meç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-ier' eklenir ('happier')."
+      },
+      {
+        "en": "Aren't Hannah and Liam the happiest players on our school team today?",
+        "pron": "AARınt HEnı end Lİım dı HEpiıst PLEYırz aan aur skuul tiim tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak arkadaşlarıyla kıyaslama yapmaz, takımdaki en mutlu oyuncuları sorar."
+      },
+      {
+        "en": "Aren't Hannah and Liam happier than their friends after the sunny afternoon soccer match?",
+        "pron": "AARınt HEnı end Lİım HEpiır den deır frendz EFtır dı SAni eftırNUUN SAkır meç",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't Ryan and Emily faster than the other runners during morning practice today?",
+        "pron": "AARınt RAYın end Emıli FAStır den di Adır RAnırz DYUUring MOORning PREKtıs tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Ryan ve Emily'nin diğer koşuculardan daha hızlı olup olmadığını sorar."
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten 'happy' sıfatı karşılaştırma halinde 'y' düşürülerek 'happier than' biçimine dönüşür ve çoğul olumsuz soruda 'Aren't' başta yer alır.",
+    "expEN": "Drop 'y' and add '-ier' in 'happy' ('happier than'), placing 'Aren't' at the start of plural negative questions.",
+    "expUA": "У прикметнику 'happy' літера 'y' замінюється на '-ier' ('happier than'), а в заперечному питанні у множині 'Aren't' стоїть на початку."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Wh- Düzensiz Zarf Karşılaştırma Sorusu (Who ... better than)",
+    "tr": "Cuma akşamı müzik kulübümüzde piyanoyu Daniel'dan daha iyi kim çalar?",
+    "ua": "Хто гра́є на піані́но кра́ще за Де́ніела в на́шому п'я́тничному вечі́рньому музи́чному клу́бі?",
+    "uaPron": "hto HRAye na piaNİno KRAşçe za DEniela v NAşomu PYATnıçnomu veÇİRnyomu muZIÇnomu KLUbi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Who plays the piano gooder than Daniel at our Friday evening music club?",
+        "pron": "huu pleyz dı piEnou GUdır den DENyıl et aur FRAYdey İİVning MYUUzik klab",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Zarf Hatası: 'well' zarfının karşılaştırma hali 'gooder' değil 'better' olur."
+      },
+      {
+        "en": "Who plays the piano more well than Daniel at our Friday evening music club?",
+        "pron": "huu pleyz dı piEnou moor vel den DENyıl et aur FRAYdey İİVning MYUUzik klab",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Zarf Hatası: 'well' düzensizdir; 'more well' şeklinde değil 'better' olarak kullanılır."
+      },
+      {
+        "en": "Who plays the piano better than Daniel at our Friday evening music club?",
+        "pron": "huu pleyz dı piEnou BEtır den DENyıl et aur FRAYdey İİVning MYUUzik klab",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who plays the piano the best in our Friday evening school music club?",
+        "pron": "huu pleyz dı piEnou dı best in aur FRAYdey İİVning skuul MYUUzik klab",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Daniel'la kıyaslama yapmaz, kulüpte en iyi piyano çalan kişiyi sorar."
+      },
+      {
+        "en": "Who sings English songs louder than Sarah during our Wednesday morning music lesson?",
+        "pron": "huu singz İNGgliş songz LAUdır den SErı DYUUring aur VENZdey MOORning MYUUzik LEsın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sarah'dan daha yüksek sesle şarkı söyleyen kişiyi sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Well' (iyi) zarfı düzensizdir; bir eylemin ('plays') kimin tarafından daha iyi yapıldığını sorarken 'Who + fiil + better than' kalıbı kullanılır.",
+    "expEN": "'Well' is an irregular adverb; use 'Who + verb + better than' to ask who performs an action better.",
+    "expUA": "'Well' — неправильний прислівник; щоб запитати, хто виконує дію краще, вживається 'Who + дієслово + better than'."
+  },
+// ============================================================================
+// A2 COMPARATIVES (COMPARATIVE) — PAKET 4 (SORULAR: 131 - 135 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Kısa Sıfat Karşılaştırması (Comparative -er than)",
+    "tr": "Liam'ın yeni futbol topu David'in eski beyaz basketbol topundan daha büyüktür.",
+    "ua": "Нови́й футбо́льний м'яч Лі́ама бі́льший за стари́й бі́лий баскетбо́льний м'яч Де́віда.",
+    "uaPron": "noVIY futBOLnıy myaç Lİama BİLşıy za staRIY Bİlıy basketBOLnıy myaç DEvida",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Liam's new soccer ball is biger than David's old white basketball.",
+        "pron": "Lİımz nyuu SAkır bool iz Bİgır den DEYvidz ould vayt BESkıtbool",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Tek sesli + tek sessiz harfle biten 'big' sıfatında son ünsüz çift yazılır: 'bigger'."
+      },
+      {
+        "en": "Liam's new soccer ball is more bigger than David's old white basketball.",
+        "pron": "Lİımz nyuu SAkır bool iz moor Bİgır den DEYvidz ould vayt BESkıtbool",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'big' kısa sıfatı '-er' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "Liam's new soccer ball is the biggest ball in our school gym.",
+        "pron": "Lİımz nyuu SAkır bool iz dı Bİgıst bool in aur skuul cim",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak basketbol topuyla kıyaslama yapmaz, spor salonundaki en büyük topu bildirir."
+      },
+      {
+        "en": "Kevin's small tennis ball is much lighter than Ryan's heavy gray bag.",
+        "pron": "KEvinz smool TEnıs bool iz maç LAYtır den RAYınz HEvi grey beg",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Kevin'ın tenis topu ile Ryan'ın çantasını kıyaslar; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "Liam's new soccer ball is bigger than David's old white basketball.",
+        "pron": "Lİımz nyuu SAkır bool iz Bİgır den DEYvidz ould vayt BESkıtbool",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Tek sesli + tek sessiz harfle biten 'big' sıfatı karşılaştırma halinde son ünsüzü çift yazılarak 'bigger than' biçimine dönüşür.",
+    "expEN": "Double the final consonant in 'big' to form the comparative 'bigger than' without 'more'.",
+    "expUA": "У короткому прикметнику 'big' у вищому ступені подвоюється приголосна: 'bigger than'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Düzensiz Olumsuz Karşılaştırma (not better than)",
+    "tr": "Bu köşe kafedeki soğuk makarna annemin çorbasından daha iyi değildir.",
+    "ua": "Холо́дна па́ста в цьо́му кутово́му кафе́ не кра́ща за ма́мин суп.",
+    "uaPron": "hoLODna PAsta v TSYOmu kutoVOmu kaFE ne KRAşça za MAmin sup",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The cold pasta at this corner cafe is not gooder than mom's soup.",
+        "pron": "dı kould PAStı et dis KOORnır kaFEY iz nat GUdır den mamz suup",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' alarak 'gooder' olmaz, karşılaştırma hali 'better' olur."
+      },
+      {
+        "en": "The cold pasta at this corner cafe is not more better than mom's soup.",
+        "pron": "dı kould PAStı et dis KOORnır kaFEY iz nat moor BEtır den mamz suup",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma bildirdiği için önüne tekrar 'more' eklenmez."
+      },
+      {
+        "en": "The cold pasta at this corner cafe is not better than mom's soup.",
+        "pron": "dı kould PAStı et dis KOORnır kaFEY iz nat BEtır den mamz suup",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My mother's warm vegetable soup is the best dish in our kitchen.",
+        "pron": "may MAdırz voorm VECtıbıl suup iz dı best diş in aur Kİçın",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz karşılaştırma değil, mutfaktaki en iyi yemeği bildirir."
+      },
+      {
+        "en": "The fresh green salad at the restaurant is cheaper than the warm chicken.",
+        "pron": "dı freş griin SElıd et dı REStırant iz Çİİpır den dı voorm Çİkın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak salatayla tavuğun fiyatını kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Good' düzensiz bir sıfattır; olumsuz karşılaştırma cümlesi 'is not + better than' kalıbıyla kurulur.",
+    "expEN": "'Good' is irregular; form negative comparisons with 'is not + better than' (not 'gooder').",
+    "expUA": "'Good' — виняток; заперечне порівняння утворюється за допомогою 'is not + better than'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Yes/No Kısa Sıfat Karşılaştırma Sorusu (Is ... -er than)",
+    "tr": "Sarı sabah treni bugün kırmızı şehir otobüsünden daha hızlı mıdır?",
+    "ua": "Жо́втий ра́нковий по́тяг сього́дні шви́дший за черво́ний міськи́й авто́бус?",
+    "uaPron": "JOVtıy RANkovıy POtyah syoHODni ŞVIDşıy za çerVOnıy misKIY avTObus",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Is the yellow morning train faster than the red city bus today?",
+        "pron": "iz dı YElou MOORning treyn FAStır den dı red Sİti bas tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the yellow morning train more fast than the red city bus today?",
+        "pron": "iz dı YElou MOORning treyn moor fest den dı red Sİti bas tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Tek Heceli Sıfat Hatası: 'fast' tek heceli bir sıfattır; önüne 'more' almaz, sonuna '-er' eklenir ('faster')."
+      },
+      {
+        "en": "Is the yellow morning train fast than the red city bus today?",
+        "pron": "iz dı YElou MOORning treyn fest den dı red Sİti bas tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Karşılaştırma Eki Eksikliği: 'than' bağlacıyla iki araç kıyaslanırken sıfat '-er' ('faster') almalıdır."
+      },
+      {
+        "en": "Is the yellow morning train the fastest transport in our town today?",
+        "pron": "iz dı YElou MOORning treyn dı FAStıst TRENSport in aur taun tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak kırmızı otobüsle kıyaslama yapmaz, kasabadaki en hızlı ulaşımı sorar."
+      },
+      {
+        "en": "Is the blue evening ferry slower than the white airport bus today?",
+        "pron": "iz dı bluu İİVning FEri SLOUır den dı vayt EERport bas tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak akşam feribotu ile havaalanı otobüsünü kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla karşılaştırma sorusu sorarken 'Is + özne + sıfat-er + than' (faster than) kalıbı kullanılır.",
+    "expEN": "Ask comparative questions with short adjectives using 'Is + subject + adjective-er + than' (faster than).",
+    "expUA": "Для питань вищого ступеня з короткими прикметниками вживається 'Is + підмет + прикметник-er + than' (faster than)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Uzun Sıfat Olumsuz Karşılaştırma Sorusu (Isn't ... more ... than)",
+    "tr": "Emily'nin yeni hikayesi Kevin'ın kısa macera kitabından daha heyecan verici değil midir?",
+    "ua": "Хіба́ нова́ істо́рія Е́мілі не захопли́віша за коро́тку приго́дницьку кни́гу Ке́віна?",
+    "uaPron": "hiBA noVA isTOriya EmiLi ne zahopLIvişa za koROTku prıHODnıtsku KNIhu KEvina",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Isn't Emily's new story excitinger than Kevin's short adventure book?",
+        "pron": "İzınt Emıliz nyuu STOri ikSAYtingır den KEvinz şoort edVENçır buk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'exciting' çok heceli uzun bir sıfattır; sonuna '-er' takısı almaz, önüne 'more' getirilir."
+      },
+      {
+        "en": "Isn't Emily's new story most exciting than Kevin's short adventure book?",
+        "pron": "İzınt Emıliz nyuu STOri moust ikSAYting den KEvinz şoort edVENçır buk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: İki kitap 'than' ile kıyaslanırken 'most' değil 'more' ('more exciting than') kullanılır."
+      },
+      {
+        "en": "Isn't Emily's new story the most exciting book in our school library?",
+        "pron": "İzınt Emıliz nyuu STOri dı moust ikSAYting buk in aur skuul LAYbreri",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Kevin'ın kitabıyla kıyaslama yapmaz, kütüphanedeki en heyecan verici kitabı sorar."
+      },
+      {
+        "en": "Isn't Emily's new story more exciting than Kevin's short adventure book?",
+        "pron": "İzınt Emıliz nyuu STOri moor ikSAYting den KEvinz şoort edVENçır buk",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't Daniel's old history lesson more boring than Sarah's funny music class?",
+        "pron": "İzınt DENyılz ould HİStıri LEsın moor BOOring den SErız FAni MYUUzik kles",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak tarih dersi ile müzik dersini kıyaslar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çok heceli uzun sıfatlarla olumsuz karşılaştırma sorusu sorarken 'Isn't + özne + more + sıfat + than' (more exciting than) kalıbı kullanılır.",
+    "expEN": "For multi-syllable adjectives, ask negative comparative questions using 'Isn't + subject + more + adjective + than'.",
+    "expUA": "Для заперечних питань вищого ступеня з багатоскладовими прикметниками вживається 'Isn't + підмет + more + прикметник + than'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Wh- Kısa Sıfat Karşılaştırma Sorusu (Where ... -er than)",
+    "tr": "Güneşli plajlar kalabalık şehir merkezinden nerede daha sessizdir?",
+    "ua": "Де со́нячні пля́жі тихі́ші за лю́дний центр мі́ста?",
+    "uaPron": "de SOnyaçni PLYAji tıHİşi za LYUDnıy tsentr MİSta",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where are the sunny beaches more quieter than the busy city center?",
+        "pron": "veer aar dı SAni Bİİçız moor KVAYıtır den dı Bİzi Sİti SENtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'quiet' kısa sıfatı '-er' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "Where are the sunny beaches quieter than the busy city center?",
+        "pron": "veer aar dı SAni Bİİçız KVAYıtır den dı Bİzi Sİti SENtır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where the sunny beaches are quieter than the busy city center?",
+        "pron": "veer dı SAni Bİİçız aar KVAYıtır den dı Bİzi Sİti SENtır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('are') özneden ('the sunny beaches') önce gelmelidir."
+      },
+      {
+        "en": "Where are the quietest sunny beaches near our small coastal village?",
+        "pron": "veer aar dı KVAYıtıst SAni Bİİçız niır aur smool KOUStıl Vİlıc",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak şehir merkeziyle kıyaslama yapmaz, en sessiz plajların yerini sorar."
+      },
+      {
+        "en": "When are the green parks cleaner than the main shopping street?",
+        "pron": "ven aar dı griin paarks KLİİnır den dı meyn ŞAping striit",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak yeşil parklar ile alışveriş caddesini kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Quiet' kısa sıfat olarak kabul edilir ve Wh- karşılaştırma sorusunda 'Where + are + özne + quieter than' kalıbıyla kullanılır.",
+    "expEN": "'Quiet' is treated as a short adjective; use 'Where + are + subject + quieter than' in Wh- comparative questions.",
+    "expUA": "'Quiet' вважається коротким прикметником; у спеціальному питанні вживається 'Where + are + підмет + quieter than'."
+  },
+// ============================================================================
+// A2 COMPARATIVES (COMPARATIVE) — PAKET 5 (SORULAR: 136 - 140 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "'-y' ile Biten Sıfat Karşılaştırması (Comparative -ier than)",
+    "tr": "Küçük sarı okul otobüsü yeni beyaz şehir treninden daha gürültülüdür.",
+    "ua": "Мале́нький жо́втий шкільни́й авто́бус гучні́ший за нови́й бі́лий міськи́й по́тяг.",
+    "uaPron": "maLENkıy JOVtıy şkilNİY avTObus huçNİşıy za noVIY Bİlıy misKIY POtyah",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "The small yellow school bus is more noisier than the new white city train.",
+        "pron": "dı smool YElou skuul bas iz moor NOYziır den dı nyuu vayt Sİti treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'noisy' sıfatı '-ier' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "The small yellow school bus is noisyier than the new white city train.",
+        "pron": "dı smool YElou skuul bas iz NOYziır den dı nyuu vayt Sİti treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-ier' eklenir ('noisier')."
+      },
+      {
+        "en": "The small yellow school bus is noisier than the new white city train.",
+        "pron": "dı smool YElou skuul bas iz NOYziır den dı nyuu vayt Sİti treyn",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The small yellow school bus is the noisiest vehicle on our street today.",
+        "pron": "dı smool YElou skuul bas iz dı NOYziıst Vİİıkıl aan aur striit tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak şehir treniyle kıyaslama yapmaz, caddedeki en gürültülü aracı bildirir."
+      },
+      {
+        "en": "The old green river ferry is much slower than the fast airport taxi.",
+        "pron": "di ould griin Rİvır FEri iz maç SLOUır den dı fest EERport TEKsi",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak nehir feribotu ile havaalanı taksisini kıyaslar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten 'noisy' sıfatı karşılaştırma halinde 'y' harfini düşürerek 'noisier than' biçimine dönüşür.",
+    "expEN": "Adjectives ending in consonant + 'y' like 'noisy' drop 'y' and take '-ier + than' ('noisier than').",
+    "expUA": "Прикметники на приголосну + 'y', як 'noisy', замінюють 'y' на '-ier + than' ('noisier than')."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Uzun Sıfat Olumsuz Karşılaştırma (not more ... than)",
+    "tr": "Bu eski mavi bisiklet Kevin'ın küçük yeşil skuterından daha pahalı değildir.",
+    "ua": "Цей стари́й си́ній велосипе́д не доро́жчий за мале́нький зеле́ний самока́т Ке́віна.",
+    "uaPron": "tsey staRIY Sİniy velosıPED ne doROJçıy za maLENkıy zeLEnıy samoKAT KEvina",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "This old blue bicycle is not more expensive than Kevin's small green scooter.",
+        "pron": "dis ould bluu BAYsıkıl iz nat moor iksPENsiv den KEvinz smool griin SKUUtır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This old blue bicycle is not expensiver than Kevin's small green scooter.",
+        "pron": "dis ould bluu BAYsıkıl iz nat iksPENsivır den KEvinz smool griin SKUUtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'expensive' çok heceli uzun bir sıfattır; sonuna '-er' takısı almaz, önüne 'more' getirilir."
+      },
+      {
+        "en": "This old blue bicycle is not most expensive than Kevin's small green scooter.",
+        "pron": "dis ould bluu BAYsıkıl iz nat moust iksPENsiv den KEvinz smool griin SKUUtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: İki araç 'than' ile kıyaslanırken 'most' değil 'more' ('more expensive than') kullanılır."
+      },
+      {
+        "en": "Kevin's small green scooter is the most expensive gift in the shop.",
+        "pron": "KEvinz smool griin SKUUtır iz dı moust iksPENsiv gift in dı şap",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz karşılaştırma değil, dükkandaki en pahalı hediyeyi bildirir."
+      },
+      {
+        "en": "Elena's new white jacket is much cheaper than Daniel's heavy winter coat.",
+        "pron": "eLEnız nyuu vayt CEkıt iz maç Çİİpır den DENyılz HEvi VİNtır kout",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Elena'nın ceketi ile Daniel'in paltosunu kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çok heceli uzun sıfatlarla olumsuz karşılaştırma yaparken 'is not + more + sıfat + than' (is not more expensive than) kalıbı kullanılır.",
+    "expEN": "For multi-syllable adjectives, form negative comparisons with 'is not + more + adjective + than' (more expensive than).",
+    "expUA": "Для заперечного порівняння з багатоскладовими прикметниками вживається 'is not + more + прикметник + than'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Yes/No Düzensiz Karşılaştırma Sorusu (Was ... worse than)",
+    "tr": "Pazar sabahındaki soğuk yağmur Cumartesi günkü şiddetli gri rüzgardan daha kötü müydü?",
+    "ua": "Холо́дний дощ у неді́лю вра́нці був гі́ршим за си́льний сі́рий ві́тер у субо́ту?",
+    "uaPron": "hoLODnıy doşç u neDİlyu VRANtsi buv HİRşım za SILnıy Sİrıy Vİter u suBOtu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Was the cold rain on Sunday morning badder than Saturday's strong gray wind?",
+        "pron": "vaz dı kould reyn aan SANdey MOORning BEdır den SEtırdeyz strong grey vind",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' alarak 'badder' olmaz, karşılaştırma hali 'worse' olur."
+      },
+      {
+        "en": "Was the cold rain on Sunday morning more worse than Saturday's strong gray wind?",
+        "pron": "vaz dı kould reyn aan SANdey MOORning moor vörs den SEtırdeyz strong grey vind",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma bildirdiği için önüne tekrar 'more' eklenmez."
+      },
+      {
+        "en": "Was Sunday morning the worst weather of our entire weekend family trip?",
+        "pron": "vaz SANdey MOORning dı vörst VEdır ov aur enTAYır Vİİkend FEmıli trip",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Cumartesi rüzgarıyla kıyaslama yapmaz, gezinin en kötü havasını sorar."
+      },
+      {
+        "en": "Was the sunny weather on Friday afternoon warmer than Thursday's cool evening?",
+        "pron": "vaz dı SAni VEdır aan FRAYdey eftırNUUN VOORmır den ΘÖRZdeyz kuul İİVning",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Cuma öğleden sonranın havası ile Perşembe akşamını kıyaslar; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Was the cold rain on Sunday morning worse than Saturday's strong gray wind?",
+        "pron": "vaz dı kould reyn aan SANdey MOORning vörs den SEtırdeyz strong grey vind",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Bad' düzensiz bir sıfattır; geçmiş zaman karşılaştırma sorusunda 'Was + özne + worse than' kalıbı kullanılır.",
+    "expEN": "'Bad' is irregular; use 'Was + subject + worse than' for past Yes/No comparative questions.",
+    "expUA": "'Bad' — виняток; у питанні в минулому часі для порівняння вживається 'Was + підмет + worse than'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Kısa Sıfat Olumsuz Karşılaştırma Sorusu (Isn't ... -r than)",
+    "tr": "Rachel'ın yeni yatak odası penceresi mutfaktaki küçük pencereden daha geniş değil midir?",
+    "ua": "Хіба́ нове́ вікно́ спа́льні Ре́йчел не ши́рше за мале́ньке вікно́ на ку́хні?",
+    "uaPron": "hiBA noVE vikNO SPALni REYçel ne ŞIRşe za maLENke vikNO na KUHni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Isn't Rachel's new bedroom window more wider than the small window in the kitchen?",
+        "pron": "İzınt REYçılz nyuu BEDruum VİNdou moor VAYdır den dı smool VİNdou in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'wide' kısa sıfatı '-r' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "Isn't Rachel's new bedroom window wider than the small window in the kitchen?",
+        "pron": "İzınt REYçılz nyuu BEDruum VİNdou VAYdır den dı smool VİNdou in dı Kİçın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't Rachel's new bedroom window wide than the small window in the kitchen?",
+        "pron": "İzınt REYçılz nyuu BEDruum VİNdou vayd den dı smool VİNdou in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Karşılaştırma Eki Eksikliği: 'than' bağlacıyla iki pencere kıyaslanırken sıfat '-r' ('wider') almalıdır."
+      },
+      {
+        "en": "Isn't Rachel's new bedroom window the widest window in her family's house?",
+        "pron": "İzınt REYçılz nyuu BEDruum VİNdou dı VAYdıst VİNdou in hör FEmıliz haus",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak mutfak penceresiyle kıyaslama yapmaz, evdeki en geniş pencereyi sorar."
+      },
+      {
+        "en": "Isn't David's sunny living room brighter than the dark hall near the door?",
+        "pron": "İzınt DEYvidz SAni Lİving ruum BRAYtır den dı daark hool niır dı door",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak David'in oturma odası ile karanlık holü kıyaslar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Sonu 'e' ile biten tek heceli sıfatlarda olumsuz karşılaştırma sorusu 'Isn't + özne + sıfat-r + than' (wider than) kalıbıyla kurulur.",
+    "expEN": "For short adjectives ending in 'e', form negative comparative questions with 'Isn't + subject + adjective-r + than' (wider than).",
+    "expUA": "Для заперечних питань з короткими прикметниками на 'e' вживається 'Isn't + підмет + прикметник-r + than' (wider than)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Wh- Uzun Sıfat Karşılaştırma Sorusu (Which ... more ... than)",
+    "tr": "Sarah ve Ryan'ın okulunda hangi öğleden sonra sporu tenisten daha popülerdir?",
+    "ua": "Яки́й післяобі́дній вид спо́рту популя́рніший за те́ніс у шко́лі Са́ри та Ра́яна?",
+    "uaPron": "yaKIY pislyaobİDniy vıd SPORtu popuLYARnişıy za TEnis u ŞKOli SAri ta RAyana",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Which afternoon sport is popularer than tennis at Sarah and Ryan's school?",
+        "pron": "viç eftırNUUN spoort iz PApyulırır den TEnıs et SErı end RAYınz skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'popular' çok heceli uzun bir sıfattır; sonuna '-er' takısı almaz, önüne 'more' getirilir."
+      },
+      {
+        "en": "Which afternoon sport is most popular than tennis at Sarah and Ryan's school?",
+        "pron": "viç eftırNUUN spoort iz moust PApyulır den TEnıs et SErı end RAYınz skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: İki spor 'than' ile kıyaslanırken 'most' değil 'more' ('more popular than') kullanılır."
+      },
+      {
+        "en": "Which afternoon sport is the most popular game at Sarah and Ryan's school?",
+        "pron": "viç eftırNUUN spoort iz dı moust PApyulır geym et SErı end RAYınz skuul",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak tenisle kıyaslama yapmaz, okuldaki en popüler oyunu sorar."
+      },
+      {
+        "en": "Which afternoon sport is more popular than tennis at Sarah and Ryan's school?",
+        "pron": "viç eftırNUUN spoort iz moor PApyulır den TEnıs et SErı end RAYınz skuul",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Which morning class is more interesting than history at Emily and Lucas's school?",
+        "pron": "viç MOORning kles iz moor İNtrısting den HİStıri et Emıli end LUUkısız skuul",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak sabah dersleri ile tarih dersini kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çok heceli uzun sıfatlarla Wh- karşılaştırma sorusu kurarken 'Which + isim + is + more + sıfat + than' (more popular than) kalıbı kullanılır.",
+    "expEN": "Use 'Which + noun + is + more + adjective + than' (more popular than) to form Wh- comparative questions.",
+    "expUA": "Для спеціального питання з довгим прикметником у вищому ступені вживається 'Which + іменник + is + more + прикметник + than'."
+  },
+// ============================================================================
+// A2 COMPARATIVES (COMPARATIVE) — PAKET 6 (SORULAR: 141 - 145 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Kısa Sıfat Karşılaştırması (Comparative -er than)",
+    "tr": "Elena'nın yeni beyaz mutfağı eski karanlık oturma odasından çok daha aydınlıktır.",
+    "ua": "Нова́ бі́ла ку́хня Еле́ни набага́то світлі́ша за її́ стару́ те́мну віта́льню.",
+    "uaPron": "noVA Bİla KUHnya eLEnı nabaHAto svitLİşa za yiYİ staRU TEMnu viTALnyu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Elena's new white kitchen is much more brighter than her old dark living room.",
+        "pron": "eLEnız nyuu vayt Kİçın iz maç moor BRAYtır den hör ould daark Lİving ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'bright' kısa sıfatı '-er' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "Elena's new white kitchen is much bright than her old dark living room.",
+        "pron": "eLEnız nyuu vayt Kİçın iz maç brayt den hör ould daark Lİving ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Karşılaştırma Eki Eksikliği: 'than' bağlacıyla iki oda kıyaslanırken sıfat '-er' ('brighter') almalıdır."
+      },
+      {
+        "en": "Elena's new white kitchen is the brightest room in her family's house.",
+        "pron": "eLEnız nyuu vayt Kİçın iz dı BRAYtıst ruum in hör FEmıliz haus",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak oturma odasıyla kıyaslama yapmaz, evdeki en aydınlık odayı bildirir."
+      },
+      {
+        "en": "Elena's new white kitchen is much brighter than her old dark living room.",
+        "pron": "eLEnız nyuu vayt Kİçın iz maç BRAYtır den hör ould daark Lİving ruum",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "David's small green garden is much cleaner than the busy street outside.",
+        "pron": "DEYvidz smool griin GAARdın iz maç KLİİnır den dı Bİzi striit autSAYD",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak David'in bahçesi ile dışarıdaki caddeyi kıyaslar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla iki odayı kıyaslarken 'sıfat-er + than' (brighter than) kalıbı kullanılır; önüne 'more' eklenmez.",
+    "expEN": "Use 'adjective-er + than' (brighter than) to compare two rooms with short adjectives; do not add 'more'.",
+    "expUA": "Для порівняння двох кімнат з короткими прикметниками вживається 'прикметник-er + than' (brighter than) без 'more'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Düzensiz Olumsuz Karşılaştırma (not worse than)",
+    "tr": "Küçük parkın yakınındaki akşam trafiği dünkü sabah trafiğinden daha kötü değildir.",
+    "ua": "Вечі́рній рух бі́ля мале́нького па́рку не гі́рший за вчора́шній ра́нковий рух.",
+    "uaPron": "veÇİRniy ruh Bİlya maLENkoho PARku ne HİRşıy za vçoRAŞniy RANkovıy ruh",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The evening traffic near the small park is not worse than yesterday's morning traffic.",
+        "pron": "di İİVning TREfik niır dı smool paark iz nat vörs den YEStırdeyz MOORning TREfik",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The evening traffic near the small park is not badder than yesterday's morning traffic.",
+        "pron": "di İİVning TREfik niır dı smool paark iz nat BEdır den YEStırdeyz MOORning TREfik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' alarak 'badder' olmaz, karşılaştırma hali 'worse' olur."
+      },
+      {
+        "en": "The evening traffic near the small park is not more worse than yesterday's traffic.",
+        "pron": "di İİVning TREfik niır dı smool paark iz nat moor vörs den YEStırdeyz TREfik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma bildirdiği için önüne tekrar 'more' eklenmez."
+      },
+      {
+        "en": "Yesterday morning had the worst traffic on the main road this week.",
+        "pron": "YEStırdey MOORning hed dı vörst TREfik aan dı meyn roud dis viik",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz karşılaştırma değil, haftanın en kötü trafiğini bildirir."
+      },
+      {
+        "en": "The sunny weather at the beach today is warmer than last Sunday's weather.",
+        "pron": "dı SAni VEdır et dı biiç tıDEY iz VOORmır den lest SANdeyz VEdır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak plajdaki havayı geçen Pazar günkü havayla kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Bad' düzensiz bir sıfattır; olumsuz karşılaştırma cümlesi 'is not + worse than' kalıbıyla kurulur.",
+    "expEN": "'Bad' is irregular; form negative comparisons with 'is not + worse than' (not 'badder').",
+    "expUA": "'Bad' — виняток; заперечне порівняння утворюється за допомогою 'is not + worse than'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Yes/No Uzun Sıfat Karşılaştırma Sorusu (Are ... more ... than)",
+    "tr": "Daniel'ın yeni matematik dersleri bu yıl eski tarih derslerinden daha ilginç midir?",
+    "ua": "Нові́ уро́ки матема́тики Де́ніела ціка́віші за його́ старі́ уро́ки істо́рії цьо́го ро́ку?",
+    "uaPron": "noVİ uROkı mateMAtıkı DEniela tsikaVİşi za yoHO staRİ uROkı isTOriyi TSOho ROku",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Are Daniel's new math lessons interestinger than his old history classes this year?",
+        "pron": "aar DENyılz nyuu meθ LEsınz İNtrıstingır den hiz ould HİStıri KLEsız dis yiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'interesting' çok heceli uzun bir sıfattır; sonuna '-er' takısı almaz, önüne 'more' getirilir."
+      },
+      {
+        "en": "Are Daniel's new math lessons most interesting than his old history classes this year?",
+        "pron": "aar DENyılz nyuu meθ LEsınz moust İNtrısting den hiz ould HİStıri KLEsız dis yiır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Derece Hatası: İki ders grubu 'than' ile kıyaslanırken 'most' değil 'more' ('more interesting than') kullanılır."
+      },
+      {
+        "en": "Are Daniel's new math lessons the most interesting classes at school this year?",
+        "pron": "aar DENyılz nyuu meθ LEsınz dı moust İNtrısting KLEsız et skuul dis yiır",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak tarih dersleriyle kıyaslama yapmaz, okuldaki en ilginç dersleri sorar."
+      },
+      {
+        "en": "Are Sophia's short English stories easier than Kevin's long science homework today?",
+        "pron": "aar souFİyız şoort İNGgliş STOriz İİziır den KEvinz long SAYıns HOUMvörk tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sophia'nın hikayeleri ile Kevin'ın fen ödevini kıyaslar; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Are Daniel's new math lessons more interesting than his old history classes this year?",
+        "pron": "aar DENyılz nyuu meθ LEsınz moor İNtrısting den hiz ould HİStıri KLEsız dis yiır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle ve uzun sıfatlarla karşılaştırma sorusu sorarken 'Are + özne + more + sıfat + than' (more interesting than) kalıbı kullanılır.",
+    "expEN": "With plural subjects and multi-syllable adjectives, ask comparative questions using 'Are + subject + more + adjective + than'.",
+    "expUA": "З підметами у множині та довгими прикметниками питання вищого ступеня будується за схемою 'Are + підмет + more + прикметник + than'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Düzensiz Olumsuz Karşılaştırma Sorusu (Isn't ... better than)",
+    "tr": "Lucas'ın taze sıcak ekmeği şu küçük dükkandaki soğuk ekmekten daha iyi değil midir?",
+    "ua": "Хіба́ сві́жий те́плий хліб Лу́каса не кра́щий за холо́дний хліб із того́ мале́нького магази́ну?",
+    "uaPron": "hiBA SVİjıy TEPlıy hlib LUkasa ne KRAşçıy za hoLODnıy hlib iz TOho maLENkoho mahaZInu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Isn't Lucas's fresh warm bread gooder than the cold bread from that small shop?",
+        "pron": "İzınt LUUkısız freş voorm bred GUdır den dı kould bred fram det smool şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'good' düzensiz bir sıfattır; '-er' alarak 'gooder' olmaz, karşılaştırma hali 'better' olur."
+      },
+      {
+        "en": "Isn't Lucas's fresh warm bread more better than the cold bread from that shop?",
+        "pron": "İzınt LUUkısız freş voorm bred moor BEtır den dı kould bred fram det şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'better' zaten karşılaştırma bildirdiği için önüne tekrar 'more' eklenmez."
+      },
+      {
+        "en": "Isn't Lucas's fresh warm bread better than the cold bread from that small shop?",
+        "pron": "İzınt LUUkısız freş voorm bred BEtır den dı kould bred fram det smool şap",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't Lucas's fresh warm bread the best food in our neighborhood bakery today?",
+        "pron": "İzınt LUUkısız freş voorm bred dı best fuud in aur NEYbırhud BEYkıri tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak soğuk ekmekle kıyaslama yapmaz, fırındaki en iyi yiyeceği sorar."
+      },
+      {
+        "en": "Isn't Rachel's sweet apple juice fresher than the old bottle on the table?",
+        "pron": "İzınt REYçılz sviit Epıl cuus FREşır den di ould BAtıl aan dı TEYbıl",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Rachel'ın elma suyu ile masadaki eski şişeyi kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Good' düzensiz bir sıfattır; olumsuz karşılaştırma sorusunda 'Isn't + özne + better than' kalıbı kullanılır.",
+    "expEN": "'Good' is irregular; use 'Isn't + subject + better than' for negative Yes/No comparative questions.",
+    "expUA": "'Good' — виняток; у заперечному питанні для порівняння вживається 'Isn't + підмет + better than'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Wh- Kısa Sıfat Karşılaştırma Sorusu (What ... -er than)",
+    "tr": "Pazar sabahı hızlı tren biletinden ne tür bir bilet daha ucuzdur?",
+    "ua": "Яки́й вид квитка́ деше́вший за квито́к на шви́дкий по́тяг у неді́лю вра́нці?",
+    "uaPron": "yaKIY vıd kvıtKA deŞEVşıy za kvıTOK na şvıdKIY POtyah u neDİlyu VRANtsi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What kind of ticket is more cheaper than a fast train ticket on Sunday morning?",
+        "pron": "vat kaynd ov Tİkıt iz moor Çİİpır den ı fest treyn Tİkıt aan SANdey MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'cheap' kısa sıfatı '-er' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "What kind of ticket is cheaper than a fast train ticket on Sunday morning?",
+        "pron": "vat kaynd ov Tİkıt iz Çİİpır den ı fest treyn Tİkıt aan SANdey MOORning",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What kind of ticket is cheap than a fast train ticket on Sunday morning?",
+        "pron": "vat kaynd ov Tİkıt iz çiip den ı fest treyn Tİkıt aan SANdey MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Karşılaştırma Eki Eksikliği: 'than' bağlacıyla iki bilet kıyaslanırken sıfat '-er' ('cheaper') almalıdır."
+      },
+      {
+        "en": "What is the cheapest bus ticket at the central station on Sunday morning?",
+        "pron": "vat iz dı Çİİpıst bas Tİkıt et dı SENtrıl STEYşın aan SANdey MOORning",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak tren biletiyle kıyaslama yapmaz, istasyondaki en ucuz otobüs biletini sorar."
+      },
+      {
+        "en": "Which yellow boat is faster than the small green ferry on Saturday afternoon?",
+        "pron": "viç YElou bout iz FAStır den dı smool griin FEri aan SEtırdey eftırNUUN",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak sarı tekne ile küçük yeşil feribotu kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla Wh- karşılaştırma sorusu kurarken 'What + isim + is + sıfat-er + than' (cheaper than) kalıbı kullanılır.",
+    "expEN": "Use 'What + noun + is + adjective-er + than' (cheaper than) to form Wh- comparative questions with short adjectives.",
+    "expUA": "Для спеціального питання з коротким прикметником у вищому ступені вживається 'What + іменник + is + прикметник-er + than' (cheaper than)."
+  },
+// ============================================================================
+// A2 COMPARATIVES (COMPARATIVE) — PAKET 7 / FİNAL (SORULAR: 146 - 150 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Uzun Sıfat Karşılaştırması (Comparative - more ... than)",
+    "tr": "Okulumuzun yakınındaki küçük yeşil park ana caddeden daha güzeldir.",
+    "ua": "Мале́нький зеле́ний парк бі́ля на́шої шко́ли краси́віший за головну́ ву́лицю.",
+    "uaPron": "maLENkıy zeLEnıy park Bİlya NAşoyi ŞKOlı kraSIvişıy za holovNU VUlıtsyu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The small green park near our school is beautifuler than the main street.",
+        "pron": "dı smool griin paark niır aur skuul iz BYUUtiſılır den dı meyn striit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Kalıp Hatası: 'beautiful' çok heceli uzun bir sıfattır; sonuna '-er' takısı almaz, önüne 'more' getirilir."
+      },
+      {
+        "en": "The small green park near our school is more beautifuler than the main street.",
+        "pron": "dı smool griin paark niır aur skuul iz moor BYUUtiſılır den dı meyn striit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'more' ve '-er' takısı aynı sıfat üzerinde birlikte kullanılmaz."
+      },
+      {
+        "en": "The small green park near our school is the most beautiful place in town.",
+        "pron": "dı smool griin paark niır aur skuul iz dı moust BYUUtiſıl pleys in taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ana caddeyle kıyaslama yapmaz, kasabadaki en güzel yeri bildirir."
+      },
+      {
+        "en": "The new city library near the station is quieter than the busy shopping mall.",
+        "pron": "dı nyuu Sİti LAYbreri niır dı STEYşın iz KVAYıtır den dı Bİzi ŞAping mool",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak şehir kütüphanesi ile alışveriş merkezini kıyaslar; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "The small green park near our school is more beautiful than the main street.",
+        "pron": "dı smool griin paark niır aur skuul iz moor BYUUtiſıl den dı meyn striit",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çok heceli uzun sıfatlarla iki yeri kıyaslarken 'more + sıfat + than' (more beautiful than) kalıbı kullanılır.",
+    "expEN": "Use 'more + adjective + than' (more beautiful than) to compare two places with multi-syllable adjectives.",
+    "expUA": "Для порівняння двох місць з багатоскладовими прикметниками вживається 'more + прикметник + than' (more beautiful than)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Kısa Sıfat Olumsuz Karşılaştırma (not -er than)",
+    "tr": "Mavi göldeki soğuk su nehirden daha derin değildir.",
+    "ua": "Холо́дна вода́ в си́ньому о́зері не гли́бша за рі́чку.",
+    "uaPron": "hoLODna voDA v Sİnyomu Ozeri ne HLIBşa za RİÇku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "The cold water in the blue lake is not more deeper than the river.",
+        "pron": "dı kould VOtır in dı bluu leyk iz nat moor Dİİpır den dı Rİvır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'deep' kısa sıfatı '-er' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "The cold water in the blue lake is not deeper than the river.",
+        "pron": "dı kould VOtır in dı bluu leyk iz nat Dİİpır den dı Rİvır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The cold water in the blue lake is not deep than the river.",
+        "pron": "dı kould VOtır in dı bluu leyk iz nat diip den dı Rİvır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Karşılaştırma Eki Eksikliği: 'than' bağlacıyla iki yer kıyaslanırken sıfat '-er' ('deeper') almalıdır."
+      },
+      {
+        "en": "This long blue river is the deepest water in our small green valley.",
+        "pron": "dis long bluu Rİvır iz dı Dİİpıst VOtır in aur smool griin VEli",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz karşılaştırma değil, vadideki en derin suyu bildirir."
+      },
+      {
+        "en": "The warm swimming pool at the hotel is cleaner than the small beach.",
+        "pron": "dı voorm SVİming puul et dı houTEL iz KLİİnır den dı smool biiç",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak otel havuzu ile küçük plajı kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla olumsuz karşılaştırma yaparken 'is not + sıfat-er + than' (is not deeper than) kalıbı kullanılır.",
+    "expEN": "Use 'is not + adjective-er + than' (is not deeper than) for negative comparisons with short adjectives.",
+    "expUA": "Для заперечного порівняння з короткими прикметниками вживається 'is not + прикметник-er + than' (is not deeper than)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Düzensiz Yes/No Karşılaştırma Sorusu (Is ... worse than)",
+    "tr": "Bugünkü yağışlı hava dün sabahki soğuk rüzgardan daha kötü müdür?",
+    "ua": "Воло́га пого́да сього́дні гі́рша за холо́дний ві́тер учо́ра вра́нці?",
+    "uaPron": "voLOha poHOda syoHODni HİRşa za hoLODnıy Vİter uÇOra VRANtsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Is the wet weather today badder than the cold wind yesterday morning?",
+        "pron": "iz dı vet VEdır tıDEY BEdır den dı kould vind YEStırdey MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Düzensiz Sıfat Hatası: 'bad' düzensiz bir sıfattır; '-er' alarak 'badder' olmaz, karşılaştırma hali 'worse' olur."
+      },
+      {
+        "en": "Is the wet weather today more worse than the cold wind yesterday morning?",
+        "pron": "iz dı vet VEdır tıDEY moor vörs den dı kould vind YEStırdey MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'worse' zaten karşılaştırma bildirdiği için önüne tekrar 'more' eklenmez."
+      },
+      {
+        "en": "Was yesterday morning the worst weather of our entire autumn trip?",
+        "pron": "vaz YEStırdey MOORning dı vörst VEdır ov aur enTAYır OOtım trip",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak bugünle kıyaslama yapmaz, gezinin en kötü havasını sorar."
+      },
+      {
+        "en": "Is the wet weather today worse than the cold wind yesterday morning?",
+        "pron": "iz dı vet VEdır tıDEY vörs den dı kould vind YEStırdey MOORning",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the sunny afternoon today warmer than last Saturday's cloudy morning?",
+        "pron": "iz dı SAni eftırNUUN tıDEY VOORmır den lest SEtırdeyz KLAUdi MOORning",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak bugünkü güneşli öğleden sonrayı geçen Cumartesiyle kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Bad' düzensiz bir sıfattır; soru cümlesinde iki hava durumunu kıyaslarken 'Is + özne + worse than' kalıbı kullanılır.",
+    "expEN": "'Bad' is irregular; use 'Is + subject + worse than' when comparing two weather conditions in a question.",
+    "expUA": "'Bad' — виняток; у питанні для порівняння погоди вживається 'Is + підмет + worse than'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "Kısa Sıfat Olumsuz Karşılaştırma Sorusu (Aren't ... -er than)",
+    "tr": "Şu dükkandaki yeni beyaz ayakkabılar eski kahverengi botlardan daha ucuz değil midir?",
+    "ua": "Хіба́ нове́ бі́ле взуття́ в то́му магази́ні не деше́вше за старі́ кори́чневі чо́боти?",
+    "uaPron": "hiBA noVE Bİle vzutTYA v TOmu mahaZİni ne deŞEVşe za staRİ koRIÇnevi ÇObotı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Aren't the new white shoes cheaper than the old brown boots in that shop?",
+        "pron": "AARınt dı nyuu vayt şuuz Çİİpır den di ould braun buuts in det şap",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't the new white shoes more cheaper than the old brown boots in that shop?",
+        "pron": "AARınt dı nyuu vayt şuuz moor Çİİpır den di ould braun buuts in det şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'cheap' kısa sıfatı '-er' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "Aren't the new white shoes cheap than the old brown boots in that shop?",
+        "pron": "AARınt dı nyuu vayt şuuz çiip den di ould braun buuts in det şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Karşılaştırma Eki Eksikliği: 'than' bağlacıyla iki ürün kıyaslanırken sıfat '-er' ('cheaper') almalıdır."
+      },
+      {
+        "en": "Aren't the new white shoes the cheapest pair in that small shoe shop?",
+        "pron": "AARınt dı nyuu vayt şuuz dı Çİİpıst peır in det smool şuu şap",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eski botlarla kıyaslama yapmaz, dükkandaki en ucuz çifti sorar."
+      },
+      {
+        "en": "Aren't Lucas's blue running socks lighter than Kevin's heavy winter jacket today?",
+        "pron": "AARınt LUUkısız bluu RAning saks LAYtır den KEvinz HEvi VİNtır CEkıt tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak çoraplar ile kışlık ceketi kıyaslar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Tek heceli sıfatlarla çoğul öznede olumsuz karşılaştırma sorusu 'Aren't + özne + sıfat-er + than' (cheaper than) kalıbıyla kurulur.",
+    "expEN": "With plural subjects and short adjectives, form negative comparative questions using 'Aren't + subject + adjective-er + than'.",
+    "expUA": "З підметами у множині та короткими прикметниками заперечне питання будується за схемою 'Aren't + підмет + прикметник-er + than'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "COMPARATIVE",
+    "category": "'-y' ile Biten Sıfat Wh- Karşılaştırma Sorusu (Why ... -ier than)",
+    "tr": "Emily'nin yeni okul çantası bugün Hannah'nın küçük sırt çantasından neden daha ağırdır?",
+    "ua": "Чому́ нова́ шкільна́ су́мка Е́мілі сього́дні ва́жча за мале́нький рюкза́к Ха́нни?",
+    "uaPron": "çoMU noVA şkilNA SUMka EmiLi syoHODni VAJça za maLENkıy ryukZAK HANnı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why is Emily's new school bag more heavier than Hannah's small backpack today?",
+        "pron": "vay iz Emıliz nyuu skuul beg moor HEviır den HEnız smool BEKpek tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Çift Karşılaştırma Hatası: 'heavy' sıfatı '-ier' aldığı için önüne ayrıca 'more' getirilmez."
+      },
+      {
+        "en": "Why is Emily's new school bag heavyer than Hannah's small backpack today?",
+        "pron": "vay iz Emıliz nyuu skuul beg HEviır den HEnız smool BEKpek tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yazım Hatası: Ünsüz + 'y' ile biten sıfatlarda 'y' düşer ve '-ier' eklenir ('heavier')."
+      },
+      {
+        "en": "Why is Emily's new school bag heavier than Hannah's small backpack today?",
+        "pron": "vay iz Emıliz nyuu skuul beg HEviır den HEnız smool BEKpek tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Whose school bag is the heaviest item in our English classroom today?",
+        "pron": "huuz skuul beg iz dı HEviıst AYtım in aur İNGgliş KLESruum tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak iki çantayı kıyaslamaz, sınıftaki en ağır eşyanın kime ait olduğunu sorar."
+      },
+      {
+        "en": "When is Daniel's gray sports bag cleaner than Ryan's old tennis shoes?",
+        "pron": "ven iz DENyılz grey spoorts beg KLİİnır den RAYınz ould TEnıs şuuz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Daniel'in spor çantası ile Ryan'ın ayakkabılarını kıyaslar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Ünsüz + 'y' ile biten 'heavy' sıfatı karşılaştırma halinde 'y' düşürülerek 'heavier than' biçimine dönüşür ve Wh- sorusunda 'is' özneden önce gelir.",
+    "expEN": "Drop 'y' and add '-ier' in 'heavy' ('heavier than'), placing 'is' before the subject in Wh- questions.",
+    "expUA": "У прикметнику 'heavy' літера 'y' замінюється на '-ier' ('heavier than'), а в спеціальному питанні 'is' стоїть перед підметом."
+  },
+// ============================================================================
+// A2 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 1 (SORULAR: 126 - 130 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Eşitlik Kıyaslaması (as + sıfat + as)",
+    "tr": "Elena'nın yeni beyaz mutfağı güneşli oturma odası kadar aydınlıktır.",
+    "ua": "Нова́ бі́ла ку́хня Еле́ни така́ ж сві́тла, як її́ со́нячна віта́льня.",
+    "uaPron": "noVA Bİla KUHnya eLEnı taKA j SVİTla, yak yiYİ SOnyaçna viTALnya",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Elena's new white kitchen is as brighter as her sunny living room.",
+        "pron": "eLEnız nyuu vayt Kİçın iz ez BRAYtır ez hör SAni Lİving ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('brighter') konmaz; yalın hal ('bright') gerekir."
+      },
+      {
+        "en": "Elena's new white kitchen is as bright as her sunny living room.",
+        "pron": "eLEnız nyuu vayt Kİçın iz ez brayt ez hör SAni Lİving ruum",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Elena's new white kitchen is brighter than her dark bedroom today.",
+        "pron": "eLEnız nyuu vayt Kİçın iz BRAYtır den hör daark BEDruum tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, yatak odasından daha aydınlık olduğunu bildirir."
+      },
+      {
+        "en": "Elena's new white kitchen is as bright than her sunny living room.",
+        "pron": "eLEnız nyuu vayt Kİçın iz ez brayt den hör SAni Lİving ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "David's small green garden is the cleanest place in his family house.",
+        "pron": "DEYvidz smool griin GAARdın iz dı KLİİnıst pleys in hiz FEmıli haus",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak David'in bahçesinin en temiz yer olduğunu söyler; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "İki yerin aynı derecede aydınlık olduğunu anlatırken 'as + yalın sıfat + as' (as bright as) kalıbı kullanılır; araya '-er' girmez.",
+    "expEN": "Use 'as + base adjective + as' (as bright as) to express equal brightness between two rooms.",
+    "expUA": "Щоб виразити однакову освітленість двох кімнат, вживається 'as + початковий прикметник + as' (as bright as)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not ... as + zarf + as)",
+    "tr": "Eski yeşil şehir otobüsü sabah treni kadar hızlı hareket etmez.",
+    "ua": "Стари́й зеле́ний міськи́й авто́бус не ру́хається так са́мо шви́дко, як ра́нковий по́тяг.",
+    "uaPron": "staRIY zeLEnıy misKIY avTObus ne RUhayetsya tak SAmo ŞVIDko, yak RANkovıy POtyah",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "The old green city bus does not move as faster as the morning train.",
+        "pron": "di ould griin Sİti bas daz nat muuv ez FAStır ez dı MOORning treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış kelime ('faster') konmaz; yalın zarf ('fast') gerekir."
+      },
+      {
+        "en": "The white airport taxi moves faster than the old green city bus.",
+        "pron": "dı vayt EERport TEKsi muuvz FAStır den di ould griin Sİti bas",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine taksinin daha hızlı hareket ettiğini bildirir."
+      },
+      {
+        "en": "The old green city bus does not move fast as the morning train.",
+        "pron": "di ould griin Sİti bas daz nat muuv fest ez dı MOORning treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında zarftan önceki ilk 'as' ('as fast as') atlanamaz."
+      },
+      {
+        "en": "The small river ferry is the slowest boat in our coastal town.",
+        "pron": "dı smool Rİvır FEri iz dı SLOUıst bout in aur KOUStıl taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak nehir feribotunun en yavaş tekne olduğunu söyler; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "The old green city bus does not move as fast as the morning train.",
+        "pron": "di ould griin Sİti bas daz nat muuv ez fest ez dı MOORning treyn",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Fast' hem sıfat hem zarf olarak yalın kullanılır ('fastly' yoktur); olumsuz zarf eşitliğinde 'does not + fiil + as fast as' kalıbı kurulur.",
+    "expEN": "'Fast' works as both an adjective and an adverb; use 'does not + verb + as fast as' for negative adverb equality.",
+    "expUA": "'Fast' є і прикметником, і прислівником; для заперечної рівності дії вживається 'does not + дієслово + as fast as'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as)",
+    "tr": "Kevin küçük mavi arabasını babası kadar dikkatli mi sürer?",
+    "ua": "Ке́він во́дить свою́ мале́ньку си́ню маши́ну так са́мо обере́жно, як його́ ба́тько?",
+    "uaPron": "KEvin VOdit svoYU maLENku Sİnyu maŞInu tak SAmo obeREJno, yak yoHO BATko",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does Kevin drive his small blue car as carefully as his father?",
+        "pron": "daz KEvin drayv hiz smool bluu kaar ez KEIRfuli ez hiz FAdır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Kevin drive his small blue car as careful as his father?",
+        "pron": "daz KEvin drayv hiz smool bluu kaar ez KEIRful ez hiz FAdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'drive' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "Does Kevin drive his small blue car more carefully than his brother?",
+        "pron": "daz KEvin drayv hiz smool bluu kaar moor KEIRfuli den hiz BRAdır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak babasıyla eşitlik kıyaslaması yapmaz, erkek kardeşinden daha dikkatli sürüp sürmediğini sorar."
+      },
+      {
+        "en": "Does Kevin drive his small blue car as carefully than his father?",
+        "pron": "daz KEvin drayv hiz smool bluu kaar ez KEIRfuli den hiz FAdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Liam ride his yellow bicycle as slowly as Daniel in the park?",
+        "pron": "daz Lİım rayd hiz YElou BAYsıkıl ez SLOuli ez DENyıl in dı paark",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Liam'ın bisikleti Daniel kadar yavaş sürüp sürmediğini sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('drive') aynı dikkatte yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as carefully as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as carefully as) to ask if an action is performed equally.",
+    "expUA": "Щоб запитати, чи дія виконується однаково обережно, вживається 'Does + підмет + дієслово + as + прислівник + as'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Isn't ... as + sıfat + as)",
+    "tr": "Rachel'ın yumuşak sarı kazağı ağır kışlık paltosu kadar sıcak değil midir?",
+    "ua": "Хіба́ м'яки́й жо́втий све́тр Ре́йчел не таки́й те́плий, як її́ важке́ зимо́ве пальто́?",
+    "uaPron": "hiBA myaKİy JOVtıy svetr REYçel ne taKIY TEPlıy, yak yiYİ vajKE zıMOve palTO",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Isn't Rachel's soft yellow sweater as warmer as her heavy winter coat?",
+        "pron": "İzınt REYçılz saft YElou SVEtır ez VOORmır ez hör HEvi VİNtır kout",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına '-er' almış sıfat ('warmer') konmaz; yalın hal ('warm') gerekir."
+      },
+      {
+        "en": "Is Rachel's heavy winter coat warmer than her soft yellow sweater today?",
+        "pron": "iz REYçılz HEvi VİNtır kout VOORmır den hör saft YElou SVEtır tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, kışlık paltonun daha sıcak olup olmadığını sorar."
+      },
+      {
+        "en": "Isn't Rachel's soft yellow sweater as warm than her heavy winter coat?",
+        "pron": "İzınt REYçılz saft YElou SVEtır ez voorm den hör HEvi VİNtır kout",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Isn't Rachel's soft yellow sweater as warm as her heavy winter coat?",
+        "pron": "İzınt REYçılz saft YElou SVEtır ez voorm ez hör HEvi VİNtır kout",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't Sophia's light cotton shirt the coolest garment in her bedroom closet?",
+        "pron": "İzınt souFİyız layt KAtın şört dı KUULıst GAARmınt in hör BEDruum KLAzıt",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sophia'nın pamuklu gömleğini sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Olumsuz eşitlik sorusu sorarken 'Isn't + özne + as + yalın sıfat + as' (Isn't Rachel's soft yellow sweater as warm as...) kalıbı kullanılır.",
+    "expEN": "To ask a negative equality question, use 'Isn't + subject + as + base adjective + as' (as warm as).",
+    "expUA": "Для заперечного питання про рівність вживається 'Isn't + підмет + as + початковий прикметник + as' (as warm as)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Why ... as + zarf + as)",
+    "tr": "David ve Ryan İngilizceyi neden öğretmenimiz kadar net konuşurlar?",
+    "ua": "Чому́ Де́від і Ра́ян говоря́ть англі́йською так са́мо чі́тко, як наш вчи́тель?",
+    "uaPron": "çoMU DEvid i RAyan hoVOryat anhLİYskoyu tak SAmo ÇİTko, yak naş VÇItel",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why do David and Ryan speak English as clear as our teacher?",
+        "pron": "vay duu DEYvid end RAYın spiik İNGgliş ez kliır ez aur Tİİçır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'speak' fiilini nitelemek için sıfat ('clear') değil zarf ('clearly') kullanılmalıdır."
+      },
+      {
+        "en": "Why do David and Ryan speak English more clearly than the new students?",
+        "pron": "vay duu DEYvid end RAYın spiik İNGgliş moor KLİIrli den dı nyuu STYUUdınts",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak öğretmenle eşitlik kıyaslaması yapmaz, yeni öğrencilerden neden daha net konuştuklarını sorar."
+      },
+      {
+        "en": "Why do David and Ryan speak English as clearly as our teacher?",
+        "pron": "vay duu DEYvid end RAYın spiik İNGgliş ez KLİIrli ez aur Tİİçır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why David and Ryan speak English as clearly as our teacher?",
+        "pron": "vay DEYvid end RAYın spiik İNGgliş ez KLİIrli ez aur Tİİçır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('do') özneden ('David and Ryan') önce gelmelidir."
+      },
+      {
+        "en": "How well do Sarah and Emily read French stories in class today?",
+        "pron": "hau vel duu SErı end Emıli riid frenç STOriz in kles tıDEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sarah ve Emily'nin Fransızca hikayeleri ne kadar iyi okuduğunu sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir fiilin ('speak') aynı netlikte yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as clearly as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as clearly as' with proper Wh- question word order ('Why do David and Ryan speak...') to ask about equal action.",
+    "expUA": "Щоб запитати про однаково чітку дію, у правильному порядку слів спеціального питання вживається 'as clearly as'."
+  },
+// ============================================================================
+// A2 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 2 (SORULAR: 131 - 135 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Zarf Eşitliği (as + zarf + as)",
+    "tr": "Sarah evde piyanoyu ablası kadar iyi çalar.",
+    "ua": "Са́ра гра́є на піані́но вдо́ма так са́мо до́бре, як її́ ста́рша сестра́.",
+    "uaPron": "SAra HRAye na piaNİno VDOma tak SAmo DObre, yak yiYİ STARşa seSTRA",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Sarah plays the piano as good as her older sister at home.",
+        "pron": "SErı pleyz dı piEnou ez gud ez hör OULdır SİStır et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'good' bir sıfattır; 'plays' fiilini nitelemek için zarf olan 'well' ('as well as') kullanılmalıdır."
+      },
+      {
+        "en": "Sarah plays the piano as better as her older sister at home.",
+        "pron": "SErı pleyz dı piEnou ez BEtır ez hör OULdır SİStır et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına karşılaştırma hali ('better') konmaz; yalın zarf ('well') gerekir."
+      },
+      {
+        "en": "Sarah plays the piano as well as her older sister at home.",
+        "pron": "SErı pleyz dı piEnou ez vel ez hör OULdır SİStır et houm",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah plays the piano better than her younger brother at school today.",
+        "pron": "SErı pleyz dı piEnou BEtır den hör YANGgır BRAdır et skuul tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, erkek kardeşinden daha iyi çaldığını bildirir."
+      },
+      {
+        "en": "Daniel plays the guitar as loudly as his cousin in the garden.",
+        "pron": "DENyıl pleyz dı giTAAR ez LAUDli ez hiz KAzın in dı GAARdın",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Daniel'in gitar çalmasını anlatır; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir fiilin ('plays') aynı kalitede yapıldığını anlatırken sıfat ('good') değil düzensiz zarf ('well') kullanılır: 'as well as'.",
+    "expEN": "Use the adverb 'well' instead of the adjective 'good' to compare an action equally: 'as well as'.",
+    "expUA": "Для порівняння дії на рівних замість прикметника 'good' вживається прислівник 'well': 'as well as'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik (not as + sıfat + as)",
+    "tr": "Bu küçük yeşil park şehir pazarı kadar kalabalık değildir.",
+    "ua": "Цей мале́нький зеле́ний парк не таки́й лю́дний, як міськи́й ри́нок.",
+    "uaPron": "tsey maLENkıy zeLEnıy park ne taKIY LYUDnıy, yak misKIY Rİnok",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "This small green park is not as crowded as the city market.",
+        "pron": "dis smool griin paark iz nat ez KRAUdıd ez dı Sİti MAARkıt",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "This small green park is not as more crowded as the city market.",
+        "pron": "dis smool griin paark iz nat ez moor KRAUdıd ez dı Sİti MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında iki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın ('crowded') kalmalıdır."
+      },
+      {
+        "en": "This small green park is not crowded as the city market today.",
+        "pron": "dis smool griin paark iz nat KRAUdıd ez dı Sİti MAARkıt tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' ('not as crowded as') atlanamaz."
+      },
+      {
+        "en": "The city market is more crowded than this small green park today.",
+        "pron": "dı Sİti MAARkıt iz moor KRAUdıd den dis smool griin paark tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine pazarın daha kalabalık olduğunu bildirir."
+      },
+      {
+        "en": "The new city library is the quietest building near our old school.",
+        "pron": "dı nyuu Sİti LAYbreri iz dı KVAYıtıst BİLding niır aur ould skuul",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak yeni kütüphanenin en sessiz bina olduğunu söyler; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Kadar ... değil' anlamı vermek için 'not as + yalın sıfat + as' (not as crowded as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'not as + base adjective + as' (not as crowded as) to express unequal comparison; do not insert 'more'.",
+    "expUA": "Щоб сказати «не такий ..., як», вживається 'not as + початковий прикметник + as' (not as crowded as) без 'more'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Do ... as + zarf + as)",
+    "tr": "Genç oyuncular her sabah antrenörleri kadar hızlı mı koşarlar?",
+    "ua": "Молоді́ гравці́ щора́нку бі́гають так са́мо шви́дко, як їхній тре́нер?",
+    "uaPron": "moloDİ hravTSİ şçoRANku Bİhayut tak SAmo ŞVIDko, yak YİHniy TREner",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Do the young players run as faster as their coach every morning?",
+        "pron": "duu dı yang PLEYırz ran ez FAStır ez deır kouç EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış kelime ('faster') konmaz; yalın zarf ('fast') gerekir."
+      },
+      {
+        "en": "Do the young players run faster than their coach on the field?",
+        "pron": "duu dı yang PLEYırz ran FAStır den deır kouç aan dı fiild",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, antrenörlerinden daha hızlı koşup koşmadıklarını sorar."
+      },
+      {
+        "en": "Do the young players run as fast than their coach every morning?",
+        "pron": "duu dı yang PLEYırz ran ez fest den deır kouç EVri MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Do Emily and Sophia swim as well as their older sister today?",
+        "pron": "duu Emıli end souFİya svim ez vel ez deır OULdır SİStır tıDEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Emily ve Sophia'nın yüzmesini sorar; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "Do the young players run as fast as their coach every morning?",
+        "pron": "duu dı yang PLEYırz ran ez fest ez deır kouç EVri MOORning",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Fast' hem sıfat hem zarf olarak yalın kullanılır ('fastly' yoktur); çoğul öznelerde eşitlik sorusu 'Do + özne + fiil + as fast as' kalıbıyla kurulur.",
+    "expEN": "'Fast' works as both an adjective and an adverb; ask plural equality questions using 'Do + subject + verb + as fast as'.",
+    "expUA": "'Fast' є і прикметником, і прислівником; питання про рівність у множині будується за схемою 'Do + підмет + дієслово + as fast as'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitlik Sorusu (Doesn't ... as + zarf + as)",
+    "tr": "Liam yeni İngilizce dersini arkadaşı kadar yavaş okumaz mı?",
+    "ua": "Хіба́ Лі́ам не чита́є нови́й уро́к англі́йської так са́мо пові́льно, як його́ друг?",
+    "uaPron": "hiBA Lİam ne çıTAye noVIY uROK anhLİYSkoyi tak SAmo poVİLno, yak yoHO druh",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Doesn't Liam read the new English lesson as slow as his friend?",
+        "pron": "DAzınt Lİım riid dı nyuu İNGgliş LEsın ez slou ez hiz frend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'read' fiilini nitelemek için sıfat ('slow') değil '-ly' takılı zarf ('slowly') kullanılmalıdır."
+      },
+      {
+        "en": "Doesn't Liam read the new English lesson as slowly as his friend?",
+        "pron": "DAzınt Lİım riid dı nyuu İNGgliş LEsın ez SLOuli ez hiz frend",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Liam read the new English lesson more slowly than his friend?",
+        "pron": "daz Lİım riid dı nyuu İNGgliş LEsın moor SLOuli den hiz frend",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, arkadaşından daha yavaş okuyup okumadığını sorar."
+      },
+      {
+        "en": "Doesn't Liam read the new English lesson as more slowly as his friend?",
+        "pron": "DAzınt Lİım riid dı nyuu İNGgliş LEsın ez moor SLOuli ez hiz frend",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('slowly') gerekir."
+      },
+      {
+        "en": "Doesn't Lucas write his math homework as carefully as Hannah at school?",
+        "pron": "DAzınt LUUkıs rayt hiz meθ HOUMvörk ez KEIRfuli ez HEnı et skuul",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Lucas'ın matematik ödevini yazmasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Olumsuz zarf eşitlik sorusunda 'Doesn't + özne + fiil + as + zarf + as' (as slowly as) kalıbı kullanılır.",
+    "expEN": "Use 'Doesn't + subject + verb + as + adverb + as' (as slowly as) for negative adverb equality questions.",
+    "expUA": "Для заперечного питання про рівність дії вживається 'Doesn't + підмет + дієслово + as + прислівник + as' (as slowly as)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Eşitlik Sorusu (Where ... as + sıfat + as)",
+    "tr": "Taze meyve nerede bizim köşe dükkanımızdaki kadar ucuzdur?",
+    "ua": "Де сві́жі фру́кти такі́ ж деше́ві, як у на́шому кутово́му магази́ні?",
+    "uaPron": "de SVİji FRUKtı taKİ j deŞEvi, yak u NAşomu kutoVOmu mahaZİni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where is the fresh fruit as cheaper as at our corner shop?",
+        "pron": "veer iz dı freş fruut ez Çİİpır ez et aur KOORnır şap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik sorusunda iki 'as' arasına '-er' almış sıfat ('cheaper') konmaz; yalın hal ('cheap') gerekir."
+      },
+      {
+        "en": "Where is the fresh fruit cheaper than at the big city supermarket?",
+        "pron": "veer iz dı freş fruut Çİİpır den et dı big Sİti SUUpırmarkıt",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, süpermarketten nerede daha ucuz olduğunu sorar."
+      },
+      {
+        "en": "Where the fresh fruit is as cheap as at our corner shop?",
+        "pron": "veer dı freş fruut iz ez çiip ez et aur KOORnır şap",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('is') özneden ('the fresh fruit') önce gelmelidir."
+      },
+      {
+        "en": "Where is the fresh fruit as cheap as at our corner shop?",
+        "pron": "veer iz dı freş fruut ez çiip ez et aur KOORnır şap",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When is the morning weather as warm as in our sunny summer?",
+        "pron": "ven iz dı MOORning VEdır ez voorm ez in aur SAni SAmır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak sabah havasının ne zaman yaz kadar ılık olduğunu sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Eşitlik sorusu sorarken 'Where + is + özne + as + yalın sıfat + as' (as cheap as) kalıbı ve doğru soru dizilimi kullanılır.",
+    "expEN": "Use 'Where + is + subject + as + base adjective + as' (as cheap as) with proper question word order.",
+    "expUA": "Для питання про рівність вживається 'Where + is + підмет + as + початковий прикметник + as' (as cheap as)."
+  },
+// ============================================================================
+// A2 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 3 (SORULAR: 136 - 140 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Eşitlik Kıyaslaması (as + sıfat + as)",
+    "tr": "Emily'nin kahverengi köpeği küçük beyaz kedisi kadar arkadaş canlısıdır.",
+    "ua": "Кори́чневий соба́ка Е́мілі таки́й же приві́тний, як її́ мале́нький бі́лий кіт.",
+    "uaPron": "koRIÇnevıy soBAka EmiLi taKIY je prıVİTnıy, yak yiYİ maLENkıy Bİlıy kit",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Emily's brown dog is as friendlier as her little white cat.",
+        "pron": "Emıliz braun dog iz ez FRENDliır ez hör Lİtıl vayt ket",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-ier' almış sıfat ('friendlier') konmaz; yalın hal ('friendly') gerekir."
+      },
+      {
+        "en": "Emily's brown dog is friendlier than her little white cat today.",
+        "pron": "Emıliz braun dog iz FRENDliır den hör Lİtıl vayt ket tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, kedisinden daha arkadaş canlısı olduğunu bildirir."
+      },
+      {
+        "en": "Emily's brown dog is as friendly than her little white cat.",
+        "pron": "Emıliz braun dog iz ez FRENDli den hör Lİtıl vayt ket",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "David's young black dog is the fastest animal in our city park.",
+        "pron": "DEYvidz yang blek dog iz dı FAStıst Enımıl in aur Sİti paark",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak David'in köpeğinin parktaki en hızlı hayvan olduğunu söyler; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Emily's brown dog is as friendly as her little white cat.",
+        "pron": "Emıliz braun dog iz ez FRENDli ez hör Lİtıl vayt ket",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "İki hayvanın aynı derecede arkadaş canlısı olduğunu anlatırken 'as + yalın sıfat + as' (as friendly as) kalıbı kullanılır.",
+    "expEN": "Use 'as + base adjective + as' (as friendly as) to show two animals share the same friendly quality.",
+    "expUA": "Щоб показати однакову привітність двох тварин, вживається 'as + початковий прикметник + as' (as friendly as)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not ... as + zarf + as)",
+    "tr": "Hannah havuzda Lucas kadar hızlı yüzmez.",
+    "ua": "Ха́нна не пла́ває в басе́йні так са́мо шви́дко, як Лу́кас.",
+    "uaPron": "HANna ne PLAvaye v baSEYni tak SAmo ŞVIDko, yak LUkas",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Hannah does not swim as quick as Lucas in the pool.",
+        "pron": "HEnı daz nat svim ez kvik ez LUUkıs in dı puul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'swim' fiilini nitelemek için sıfat ('quick') değil '-ly' takılı zarf ('quickly') kullanılmalıdır."
+      },
+      {
+        "en": "Hannah does not swim as quickly as Lucas in the pool.",
+        "pron": "HEnı daz nat svim ez KVİKli ez LUUkıs in dı puul",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Lucas swims more quickly than Hannah in the school swimming pool.",
+        "pron": "LUUkıs svimz moor KVİKli den HEnı in dı skuul SVİming puul",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine Lucas'ın daha hızlı yüzdüğünü bildirir."
+      },
+      {
+        "en": "Hannah does not swim as more quickly as Lucas in the pool.",
+        "pron": "HEnı daz nat svim ez moor KVİKli ez LUUkıs in dı puul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('quickly') gerekir."
+      },
+      {
+        "en": "Kevin runs as fast as his older cousin in the green park.",
+        "pron": "KEvin ranz ez fest ez hiz OULdır KAzın in dı griin paark",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Kevin'ın parkta kuzeni kadar hızlı koştuğunu söyler; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('swim') aynı hızda yapılmadığını anlatırken 'does not + fiil + as + zarf + as' (as quickly as) kalıbı kullanılır.",
+    "expEN": "Use 'does not + verb + as + adverb + as' (as quickly as) to show an action is not performed equally fast.",
+    "expUA": "Для заперечення однакової швидкості дії вживається 'does not + дієслово + as + прислівник + as' (as quickly as)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Eşitlik Sorusu (Is ... as + sıfat + as)",
+    "tr": "Sarı sabah feribotu şehir treni kadar güvenli midir?",
+    "ua": "Жо́втий ра́нковий поро́м таки́й же безпе́чний, як міськи́й по́тяг?",
+    "uaPron": "JOVtıy RANkovıy poROM taKIY je bezPEÇnıy, yak misKIY POtyah",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Is the yellow morning ferry as safer as the city train?",
+        "pron": "iz dı YElou MOORning FEri ez SEYfır ez dı Sİti treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Soru cümlesinde iki 'as' arasına '-r' almış sıfat ('safer') konmaz; yalın hal ('safe') gerekir."
+      },
+      {
+        "en": "Is the yellow morning ferry safer than the old river boat?",
+        "pron": "iz dı YElou MOORning FEri SEYfır den di ould Rİvır bout",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak şehir treniyle eşitlik kıyaslaması yapmaz, eski tekneden daha güvenli olup olmadığını sorar."
+      },
+      {
+        "en": "Is the yellow morning ferry as safe than the city train?",
+        "pron": "iz dı YElou MOORning FEri ez seyf den dı Sİti treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Is the yellow morning ferry as safe as the city train?",
+        "pron": "iz dı YElou MOORning FEri ez seyf ez dı Sİti treyn",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the white airport bus the fastest transport in our town?",
+        "pron": "iz dı vayt EERport bas dı FAStıst TRENSport in aur taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak beyaz havaalanı otobüsünün en hızlı ulaşım olup olmadığını sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Eşitlik sorusu sorarken yardımcı fiil başa gelir ve 'Is + özne + as + yalın sıfat + as' (as safe as) kalıbı korunur.",
+    "expEN": "To ask an equality question, place 'Is' first and keep 'as + base adjective + as' (as safe as).",
+    "expUA": "У питанні про рівність 'Is' ставиться на початок, а конструкція 'as + початковий прикметник + as' (as safe as) зберігається."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Aren't ... as + sıfat + as)",
+    "tr": "Daniel'ın yeni koşu ayakkabıları Ryan'ın eski ayakkabıları kadar hafif değil midir?",
+    "ua": "Хіба́ нові́ бігові́ кросі́вки Де́ніела не такі́ ле́гкі, як старе́ взуття́ Ра́яна?",
+    "uaPron": "hiBA noVİ bihoVİ kroSİVkı DEniela ne taKİ lehKİ, yak staRE vzutTYA RAyana",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Aren't Daniel's new running shoes as light as Ryan's old shoes?",
+        "pron": "AARınt DENyılz nyuu RAning şuuz ez layt ez RAYınz ould şuuz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't Daniel's new running shoes as lighter as Ryan's old shoes?",
+        "pron": "AARınt DENyılz nyuu RAning şuuz ez LAYtır ez RAYınz ould şuuz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına '-er' almış sıfat ('lighter') konmaz; yalın hal ('light') gerekir."
+      },
+      {
+        "en": "Are Daniel's new running shoes lighter than Ryan's heavy winter boots?",
+        "pron": "aar DENyılz nyuu RAning şuuz LAYtır den RAYınz HEvi VİNtır buuts",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, kışlık botlardan daha hafif olup olmadığını sorar."
+      },
+      {
+        "en": "Aren't Daniel's new running shoes as light than Ryan's old shoes?",
+        "pron": "AARınt DENyılz nyuu RAning şuuz ez layt den RAYınz ould şuuz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Aren't Rachel's small gray bags the lightest suitcases on the bus?",
+        "pron": "AARınt REYçılz smool grey begz dı LAYtıst SUUTkeysız aan dı bas",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Rachel'ın küçük gri çantalarını sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle olumsuz eşitlik sorusu sorarken 'Aren't + özne + as + yalın sıfat + as' (as light as) kalıbı kullanılır.",
+    "expEN": "With plural subjects, ask negative equality questions using 'Aren't + subject + as + base adjective + as' (as light as).",
+    "expUA": "З підметами у множині для заперечного питання про рівність вживається 'Aren't + підмет + as + прикметник + as' (as light as)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (When ... as + zarf + as)",
+    "tr": "Sophia ne zaman ağabeyi kadar erken uyanır?",
+    "ua": "Коли́ Софі́я прокида́ється так са́мо ра́но, як її́ ста́рший брат?",
+    "uaPron": "koLI soFİya prokıDAyetsya tak SAmo RAno, yak yiYİ STARşıy brat",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "When does Sophia wake up as earlier as her older brother?",
+        "pron": "ven daz souFİya veyk ap ez ÖRliır ez hör OULdır BRAdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-ier' almış zarf ('earlier') konmaz; yalın hal ('early') gerekir."
+      },
+      {
+        "en": "When does Sophia wake up earlier than her younger sister at home?",
+        "pron": "ven daz souFİya veyk ap ÖRliır den hör YANGgır SİStır et houm",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak ağabeyiyle eşitlik kıyaslaması yapmaz, kız kardeşinden ne zaman daha erken uyandığını sorar."
+      },
+      {
+        "en": "When does Sophia wake up as early as her older brother?",
+        "pron": "ven daz souFİya veyk ap ez ÖRli ez hör OULdır BRAdır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When Sophia wakes up as early as her older brother at home?",
+        "pron": "ven souFİya veyks ap ez ÖRli ez hör OULdır BRAdır et houm",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('Sophia') önce gelmelidir."
+      },
+      {
+        "en": "Where does Sarah study English as quietly as her best friend?",
+        "pron": "veer daz SErı STAdi İNGgliş ez KVAYıtli ez hör best frend",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sarah'nın nerede sessizce ders çalıştığını sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Early' hem sıfat hem zarf olarak yalın kullanılır; Wh- sorusunda 'When + does + özne + wake up + as early as' kalıbı kurulur.",
+    "expEN": "'Early' works as both an adjective and an adverb; use 'When + does + subject + wake up + as early as' in questions.",
+    "expUA": "'Early' є і прикметником, і прислівником; у питанні вживається 'When + does + підмет + wake up + as early as'."
+  },
+// ============================================================================
+// A2 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 4 (SORULAR: 141 - 145 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Zarf Eşitliği (as + zarf + as)",
+    "tr": "Rachel İngilizce ödevini ablası kadar dikkatli yazar.",
+    "ua": "Ре́йчел пи́ше своє́ дома́шнє завда́ння з англі́йської так са́мо ува́жно, як її́ ста́рша сестра́.",
+    "uaPron": "REYçel PIşe svoYE doMAŞnye zavDANnya z anhLİYSkoyi tak SAmo uVAJno, yak yiYİ STARşa seSTRA",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Rachel writes her English homework as careful as her older sister.",
+        "pron": "REYçıl rayts hör İNGgliş HOUMvörk ez KEIRful ez hör OULdır SİStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'writes' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "Rachel writes her English homework as carefully as her older sister.",
+        "pron": "REYçıl rayts hör İNGgliş HOUMvörk ez KEIRfuli ez hör OULdır SİStır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Rachel writes her English homework more carefully than her younger brother.",
+        "pron": "REYçıl rayts hör İNGgliş HOUMvörk moor KEIRfuli den hör YANGgır BRAdır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, erkek kardeşinden daha dikkatli yazdığını bildirir."
+      },
+      {
+        "en": "Rachel writes her English homework as more carefully as her older sister.",
+        "pron": "REYçıl rayts hör İNGgliş HOUMvörk ez moor KEIRfuli ez hör OULdır SİStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('carefully') gerekir."
+      },
+      {
+        "en": "Emma reads her short history book as quietly as her cousin.",
+        "pron": "EMı riidz hör şoort HİStıri buk ez KVAYıtli ez hör KAzın",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Emma'nın tarih kitabını sessizce okumasını anlatır; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('writes') aynı dikkatle yapıldığını anlatırken 'as + zarf + as' (as carefully as) kalıbı kullanılır; araya 'more' eklenmez.",
+    "expEN": "Use 'as + adverb + as' (as carefully as) to express equal care in an action without adding 'more'.",
+    "expUA": "Щоб виразити однакову уважність під час дії, вживається 'as + прислівник + as' (as carefully as) без 'more'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik (not as + sıfat + as)",
+    "tr": "Küçük köşe fırını şehir istasyonu kadar gürültülü değildir.",
+    "ua": "Мале́нька кутова́ пека́рня не така́ гучна́, як міська́ ста́нція.",
+    "uaPron": "maLENka kutoVA peKARnya ne taKA huçNA, yak misKA STANtsiya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "The small corner bakery is not as noisier as the city station.",
+        "pron": "dı smool KOORnır BEYkıri iz nat ez NOYziır ez dı Sİti STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında iki 'as' arasına '-ier' almış sıfat ('noisier') konmaz; yalın hal ('noisy') gerekir."
+      },
+      {
+        "en": "The city station is noisier than the small corner bakery today.",
+        "pron": "dı Sİti STEYşın iz NOYziır den dı smool KOORnır BEYkıri tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine istasyonun daha gürültülü olduğunu bildirir."
+      },
+      {
+        "en": "The small corner bakery is not noisy as the city station.",
+        "pron": "dı smool KOORnır BEYkıri iz nat NOYzi ez dı Sİti STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' ('not as noisy as') atlanamaz."
+      },
+      {
+        "en": "The small corner bakery is not as noisy as the city station.",
+        "pron": "dı smool KOORnır BEYkıri iz nat ez NOYzi ez dı Sİti STEYşın",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The central train station is the busiest place in our town.",
+        "pron": "dı SENtrıl treyn STEYşın iz dı Bİziıst pleys in aur taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak merkez tren istasyonunun en kalabalık yer olduğunu söyler; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Kadar ... değil' anlamı vermek için 'not as + yalın sıfat + as' (not as noisy as) kalıbı kullanılır; sıfat '-ier' almaz.",
+    "expEN": "Use 'not as + base adjective + as' (not as noisy as) to express unequal comparison; keep the adjective in base form.",
+    "expUA": "Щоб сказати «не такий гучний, як», вживається 'not as + початковий прикметник + as' (not as noisy as)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Eşitlik Sorusu (Are ... as + sıfat + as)",
+    "tr": "Yeni mavi sandalyeler eski ahşap kanepe kadar rahat mıdır?",
+    "ua": "Нові́ си́ні стільці́ такі́ ж зручні́, як стари́й дерев'я́ний дива́н?",
+    "uaPron": "noVİ Sİni stilTSİ taKİ j zručNİ, yak staRIY derevYAnıy dıVAN",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Are the new blue chairs as comfortable as the old wooden sofa?",
+        "pron": "aar dı nyuu bluu çeırz ez KAMfırtıbıl ez di ould VUdın SOUfı",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are the new blue chairs as more comfortable as the old wooden sofa?",
+        "pron": "aar dı nyuu bluu çeırz ez moor KAMfırtıbıl ez di ould VUdın SOUfı",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Soru cümlesinde iki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın ('comfortable') olmalıdır."
+      },
+      {
+        "en": "Are the new blue chairs more comfortable than the old wooden sofa?",
+        "pron": "aar dı nyuu bluu çeırz moor KAMfırtıbıl den di ould VUdın SOUfı",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, sandalyelerin kanepeden daha rahat olup olmadığını sorar."
+      },
+      {
+        "en": "Are the new blue chairs as comfortable than the old wooden sofa?",
+        "pron": "aar dı nyuu bluu çeırz ez KAMfırtıbıl den di ould VUdın SOUfı",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Are the soft green chairs the most comfortable seats in our kitchen?",
+        "pron": "aar dı saft griin çeırz dı moust KAMfırtıbıl siits in aur Kİçın",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak mutfaktaki en rahat koltukları sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle ve uzun sıfatlarla eşitlik sorusu sorarken 'Are + özne + as + yalın sıfat + as' (as comfortable as) kalıbı kullanılır.",
+    "expEN": "With plural subjects and long adjectives, ask equality questions using 'Are + subject + as + base adjective + as'.",
+    "expUA": "З підметами у множині та довгими прикметниками питання про рівність будується за схемою 'Are + підмет + as + прикметник + as'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitlik Sorusu (Isn't ... as + zarf + as)",
+    "tr": "Noah bugün İngilizceyi öğretmenimiz kadar net konuşmuyor mu?",
+    "ua": "Хіба́ Но́а сього́дні не говори́ть англі́йською так са́мо чі́тко, як наш вчи́тель?",
+    "uaPron": "hiBA NOa syoHODni ne hoVOrit anhLİYskoyu tak SAmo ÇİTko, yak naş VÇItel",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Isn't Noah speaking English as clear as our teacher today?",
+        "pron": "İzınt NOuı SPİİking İNGgliş ez kliır ez aur Tİİçır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'speaking' fiilini nitelemek için sıfat ('clear') değil '-ly' takılı zarf ('clearly') kullanılmalıdır."
+      },
+      {
+        "en": "Is Noah speaking English more clearly than the new student today?",
+        "pron": "iz NOuı SPİİking İNGgliş moor KLİIrli den dı nyuu STYUUdınt tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak öğretmenle eşitlik kıyaslaması yapmaz, yeni öğrenciden daha net konuşup konuşmadığını sorar."
+      },
+      {
+        "en": "Isn't Noah speaking English as more clearly as our teacher today?",
+        "pron": "İzınt NOuı SPİİking İNGgliş ez moor KLİIrli ez aur Tİİçır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('clearly') gerekir."
+      },
+      {
+        "en": "Isn't Elena reading her French story as slowly as Lucas today?",
+        "pron": "İzınt eLEnı Rİİding hör frenç STOri ez SLOuli ez LUUkıs tıDEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Elena'nın Fransızca hikayesini okumasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "Isn't Noah speaking English as clearly as our teacher today?",
+        "pron": "İzınt NOuı SPİİking İNGgliş ez KLİIrli ez aur Tİİçır tıDEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Şimdiki zamanda olumsuz zarf eşitlik sorusu sorarken 'Isn't + özne + fiil-ing + as + zarf + as' (as clearly as) kalıbı kullanılır.",
+    "expEN": "Use 'Isn't + subject + verb-ing + as + adverb + as' (as clearly as) for negative present continuous equality questions.",
+    "expUA": "Для заперечного питання про рівність дії в теперішньому тривалому часі вживається 'Isn't + підмет + дієслово-ing + as + прислівник + as'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Who ... as + zarf + as)",
+    "tr": "Kasabada sarı bir bisikleti Ryan kadar güvenli kim sürer?",
+    "ua": "Хто ї́здить на жо́втому велосипе́ді так са́мо безпе́чно, як Ра́ян у місте́чку?",
+    "uaPron": "hto YİZdıt na JOVtomu velosıPEdi tak SAmo bezPEÇno, yak RAyan u misTEÇku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Who rides a yellow bicycle as safe as Ryan in town?",
+        "pron": "huu raydz ı YElou BAYsıkıl ez seyf ez RAYın in taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'rides' fiilini nitelemek için sıfat ('safe') değil '-ly' takılı zarf ('safely') kullanılmalıdır."
+      },
+      {
+        "en": "Who rides a yellow bicycle more safely than Ryan in town?",
+        "pron": "huu raydz ı YElou BAYsıkıl moor SEYFli den RAYın in taun",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Ryan'dan daha güvenli kimin sürdüğünü sorar."
+      },
+      {
+        "en": "Who rides a yellow bicycle as safely as Ryan in town?",
+        "pron": "huu raydz ı YElou BAYsıkıl ez SEYFli ez RAYın in taun",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who rides a yellow bicycle as safely than Ryan in town?",
+        "pron": "huu raydz ı YElou BAYsıkıl ez SEYFli den RAYın in taun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Who drives a small blue car as carefully as David today?",
+        "pron": "huu drayvz ı smool bluu kaar ez KEIRfuli ez DEYvid tıDEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak küçük mavi arabayı David kadar dikkatli kimin sürdüğünü sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir fiilin ('rides') aynı güvenlikte yapıldığını sorarken 'Who + fiil + as + zarf + as' (as safely as) kalıbı kullanılır.",
+    "expEN": "Use 'Who + verb + as + adverb + as' (as safely as) to ask who performs an action equally safely.",
+    "expUA": "Щоб запитати, хто виконує дію так само безпечно, вживається 'Who + дієслово + as + прислівник + as' (as safely as)."
+  },
+// ============================================================================
+// A2 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 5 / FİNAL (SORULAR: 146 - 150 / 150)
+// ============================================================================
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Eşitlik Kıyaslaması (as + sıfat + as)",
+    "tr": "Liam'ın küçük gri kedisi evde uykulu köpeği kadar sessizdir.",
+    "ua": "Мале́нький сі́рий кіт Лі́ама таки́й же ти́хий удо́ма, як його́ со́нний соба́ка.",
+    "uaPron": "maLENkıy Sİrıy kit Lİama taKIY je TIhıy uDOma, yak yoHO SONnıy soBAka",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Liam's small gray cat is as quieter as his sleepy dog at home.",
+        "pron": "Lİımz smool grey ket iz ez KVAYıtır ez hiz SLİİpi dog et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('quieter') konmaz; yalın hal ('quiet') gerekir."
+      },
+      {
+        "en": "Liam's small gray cat is quieter than his noisy brown dog at home.",
+        "pron": "Lİımz smool grey ket iz KVAYıtır den hiz NOYzi braun dog et houm",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, gürültülü köpeğinden daha sessiz olduğunu bildirir."
+      },
+      {
+        "en": "Liam's small gray cat is as quiet than his sleepy dog at home.",
+        "pron": "Lİımz smool grey ket iz ez KVAYıt den hiz SLİİpi dog et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Liam's small gray cat is as quiet as his sleepy dog at home.",
+        "pron": "Lİımz smool grey ket iz ez KVAYıt ez hiz SLİİpi dog et houm",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hannah's little white rabbit is the cleanest pet in her family's house.",
+        "pron": "HEnız Lİtıl vayt REbıt iz dı KLİİnıst pet in hör FEmıliz haus",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Hannah'nın beyaz tavşanının en temiz evcil hayvan olduğunu söyler; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "İki hayvanın aynı derecede sessiz olduğunu anlatırken 'as + yalın sıfat + as' (as quiet as) kalıbı kullanılır; araya '-er' girmez.",
+    "expEN": "Use 'as + base adjective + as' (as quiet as) to show two pets are equally quiet without adding '-er'.",
+    "expUA": "Щоб показати однакову тихість двох тварин, вживається 'as + початковий прикметник + as' (as quiet as)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik (not as + sıfat + as)",
+    "tr": "Havuzdaki soğuk su deniz kadar ılık değildir.",
+    "ua": "Холо́дна вода́ в басе́йні не така́ те́пла, як мо́ре.",
+    "uaPron": "hoLODna voDA v baSEYni ne taKA TEPla, yak MOre",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "The cold water in the pool is not as warm as the sea.",
+        "pron": "dı kould VOtır in dı puul iz nat ez voorm ez dı sii",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "The cold water in the pool is not as warmer as the sea.",
+        "pron": "dı kould VOtır in dı puul iz nat ez VOORmır ez dı sii",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında sıfat '-er' ('warmer') almaz, yalın halde ('warm') kalmalıdır."
+      },
+      {
+        "en": "The sunny blue sea is warmer than the cold water in the pool.",
+        "pron": "dı SAni bluu sii iz VOORmır den dı kould VOtır in dı puul",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine denizin daha ılık olduğunu bildirir."
+      },
+      {
+        "en": "The cold water in the pool is not warm as the sea today.",
+        "pron": "dı kould VOtır in dı puul iz nat voorm ez dı sii tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' ('not as warm as') atlanamaz."
+      },
+      {
+        "en": "The deep blue lake near the mountain is the coldest water in summer.",
+        "pron": "dı diip bluu leyk niır dı MAUNtın iz dı KOULdıst VOtır in SAmır",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak dağ yakınındaki gölün yazın en soğuk su olduğunu söyler; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Kadar ... değil' anlamı vermek için 'not as + yalın sıfat + as' (not as warm as) kalıbı kullanılır; ilk 'as' atlanmaz.",
+    "expEN": "Use 'not as + base adjective + as' (not as warm as) to express unequal temperature; keep both 'as' words.",
+    "expUA": "Щоб сказати «не такий теплий, як», вживається 'not as + початковий прикметник + as' (not as warm as)."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Düzensiz Zarf Eşitlik Sorusu (Does ... as well as)",
+    "tr": "Emily mavi gölde erkek kardeşi kadar iyi mi yüzer?",
+    "ua": "Е́мілі пла́ває в си́ньому о́зері так са́мо до́бре, як її́ брат?",
+    "uaPron": "EmiLi PLAvaye v Sİnyomu Ozeri tak SAmo DObre, yak yiYİ brat",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does Emily swim in the blue lake as good as her brother?",
+        "pron": "daz Emıli svim in dı bluu leyk ez gud ez hör BRAdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'good' bir sıfattır; 'swim' fiilini nitelemek için düzensiz zarf olan 'well' ('as well as') kullanılmalıdır."
+      },
+      {
+        "en": "Does Emily swim in the blue lake better than her brother today?",
+        "pron": "daz Emıli svim in dı bluu leyk BEtır den hör BRAdır tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, erkek kardeşinden daha iyi yüzüp yüzmediğini sorar."
+      },
+      {
+        "en": "Does Emily swim in the blue lake as better as her brother?",
+        "pron": "daz Emıli svim in dı bluu leyk ez BEtır ez hör BRAdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına karşılaştırma hali ('better') konmaz; yalın zarf ('well') gerekir."
+      },
+      {
+        "en": "Does Sophia play the piano as well as her cousin at school?",
+        "pron": "daz souFİya pley dı piEnou ez vel ez hör KAzın et skuul",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sophia'nın piyano çalmasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "Does Emily swim in the blue lake as well as her brother?",
+        "pron": "daz Emıli svim in dı bluu leyk ez vel ez hör BRAdır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir fiilin ('swim') eşit kalitede yapıldığını sorarken sıfat ('good') değil düzensiz zarf ('well') kullanılır: 'as well as'.",
+    "expEN": "Use the irregular adverb 'well' (not 'good') when asking if an action is performed equally well: 'as well as'.",
+    "expUA": "Для питання про однакову якість дії замість прикметника 'good' вживається прислівник 'well': 'as well as'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitlik Sorusu (Doesn't ... as + zarf + as)",
+    "tr": "Kevin tren istasyonuna Sarah kadar erken varmaz mı?",
+    "ua": "Хіба́ Ке́він не прибува́є на залізни́чну ста́нцію так са́мо ра́но, як Са́ра?",
+    "uaPron": "hiBA KEvin ne prıbuVAye na zalizNIÇnu STANtsiyu tak SAmo RAno, yak SAra",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Doesn't Kevin arrive at the train station as earlier as Sarah?",
+        "pron": "DAzınt KEvin ıRAYv et dı treyn STEYşın ez ÖRliır ez SErı",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-ier' almış zarf ('earlier') konmaz; yalın hal ('early') gerekir."
+      },
+      {
+        "en": "Does Kevin arrive at the train station earlier than Sarah every morning?",
+        "pron": "daz KEvin ıRAYv et dı treyn STEYşın ÖRliır den SErı EVri MOORning",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, Sarah'dan daha erken varıp varmadığını sorar."
+      },
+      {
+        "en": "Doesn't Kevin arrive at the train station as early as Sarah?",
+        "pron": "DAzınt KEvin ıRAYv et dı treyn STEYşın ez ÖRli ez SErı",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Doesn't Kevin arrive at the train station as early than Sarah?",
+        "pron": "DAzınt KEvin ıRAYv et dı treyn STEYşın ez ÖRli den SErı",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Doesn't Rachel leave the school library as late as Elena today?",
+        "pron": "DAzınt REYçıl liiv dı skuul LAYbreri ez leyt ez eLEnı tıDEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Rachel'ın kütüphaneden Elena kadar geç ayrılıp ayrılmadığını sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Early' hem sıfat hem zarf olarak yalın kullanılır; olumsuz zarf eşitlik sorusunda 'Doesn't + özne + fiil + as early as' kalıbı kurulur.",
+    "expEN": "'Early' works as both an adjective and an adverb; use 'Doesn't + subject + verb + as early as' in negative questions.",
+    "expUA": "'Early' є і прикметником, і прислівником; у заперечному питанні вживається 'Doesn't + підмет + дієслово + as early as'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Why ... as + zarf + as)",
+    "tr": "David ve Lucas parkta neden Daniel kadar hızlı koşarlar?",
+    "ua": "Чому́ Де́від і Лу́кас бі́гають у па́рку так са́мо шви́дко, як Де́ніел?",
+    "uaPron": "çoMU DEvid i LUkas Bİhayut u PARku tak SAmo ŞVIDko, yak DEniel",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why do David and Lucas run in the park as faster as Daniel?",
+        "pron": "vay duu DEYvid end LUUkıs ran in dı paark ez FAStır ez DENyıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış kelime ('faster') konmaz; yalın zarf ('fast') gerekir."
+      },
+      {
+        "en": "Why do David and Lucas run in the park as fast as Daniel?",
+        "pron": "vay duu DEYvid end LUUkıs ran in dı paark ez fest ez DENyıl",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why do David and Lucas run in the park faster than Daniel?",
+        "pron": "vay duu DEYvid end LUUkıs ran in dı paark FAStır den DENyıl",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Daniel'la eşitlik kıyaslaması yapmaz, ondan neden daha hızlı koştuklarını sorar."
+      },
+      {
+        "en": "Why David and Lucas run in the park as fast as Daniel?",
+        "pron": "vay DEYvid end LUUkıs ran in dı paark ez fest ez DENyıl",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('do') özneden ('David and Lucas') önce gelmelidir."
+      },
+      {
+        "en": "When do Ryan and Liam ride their yellow bicycles as quickly as Noah?",
+        "pron": "ven duu RAYın end Lİım rayd deır YElou BAYsıkılz ez KVİKli ez NOuı",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Ryan ve Liam'ın ne zaman bisiklet sürdüğünü sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Fast' hem sıfat hem zarf olarak yalın kullanılır ('fastly' yoktur); Wh- sorusunda 'Why + do + özne + run + as fast as' kalıbı kurulur.",
+    "expEN": "'Fast' acts as both an adjective and an adverb; use 'Why + do + subject + run + as fast as' in Wh- questions.",
+    "expUA": "'Fast' є і прикметником, і прислівником; у спеціальному питанні вживається 'Why + do + підмет + run + as fast as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 1 (SORULAR: 69 - 73 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Sıfat Eşitliği (as + sıfat + as) + Bağlaç (Although)",
+    "tr": "Akşam yerel treni oldukça kalabalık olmasına rağmen, ekspres otobüs kadar rahattır.",
+    "ua": "Хоча́ вечі́рній місце́вий по́тяг до́сить лю́дний, він таки́й же зручни́й, як експре́с-авто́бус.",
+    "uaPron": "hoÇA veÇİRniy misTSEvıy POtyah DOsıt LYUDnıy, vin taKIY je zručNIY, yak eksPRES-avTObus",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Although the evening local train is quite crowded, it is just as comfortabler as the express bus.",
+        "pron": "oolDOU di İİVning LOUkıl treyn iz kvayt KRAUdıd, it iz cast ez KAMfırtıbılır ez di iksPRES bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat konmaz; ayrıca 'comfortable' uzun sıfatı yalın halde ('comfortable') kullanılmalıdır."
+      },
+      {
+        "en": "Although the evening local train is quite crowded, it is just as comfortable than the express bus.",
+        "pron": "oolDOU di İİVning LOUkıl treyn iz kvayt KRAUdıd, it iz cast ez KAMfırtıbıl den di iksPRES bas",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak karşılaştırma bağlacı 'than' değil tekrar 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Although the evening local train is quite crowded, it is just as comfortable as the express bus.",
+        "pron": "oolDOU di İİVning LOUkıl treyn iz kvayt KRAUdıd, it iz cast ez KAMfırtıbıl ez di iksPRES bas",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Although the evening local train is quite crowded, it is much more comfortable than the old city bus.",
+        "pron": "oolDOU di İİVning LOUkıl treyn iz kvayt KRAUdıd, it iz maç moor KAMfırtıbıl den di ould Sİti bas",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, eski şehir otobüsünden daha rahat olduğunu bildirir."
+      },
+      {
+        "en": "Although the evening local train is quite crowded, it is the most comfortable transport in our town.",
+        "pron": "oolDOU di İİVning LOUkıl treyn iz kvayt KRAUdıd, it iz dı moust KAMfırtıbıl TRENSport in aur taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak ekspres otobüsle kıyaslama yapmaz, kasabadaki en rahat ulaşımı bildirir."
+      }
+    ],
+    "expTR": "İki ulaşım aracının aynı rahatlık derecesine sahip olduğunu vurgularken 'just as + yalın sıfat + as' (just as comfortable as) kalıbı kullanılır.",
+    "expEN": "Use 'just as + base adjective + as' (just as comfortable as) to emphasize equal comfort between two options.",
+    "expUA": "Для підкреслення однакового рівня комфорту двох варіантів вживається конструкція 'just as + прикметник + as' (just as comfortable as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not as + zarf + as) + Bağlaç (Because)",
+    "tr": "Dağ yolu dün gece ıslak olduğu için, Daniel kuzeni kadar hızlı araba sürmedi.",
+    "ua": "Оскі́льки гірська́ доро́га мину́лої но́чі була́ мо́крою, Де́ніел не вів маши́ну так шви́дко, як його́ кузе́н.",
+    "uaPron": "osKİLkı hirsKA doROha mıNUloyi NOçi buLA MOkroyu, DEniel ne viv maŞInu tak ŞVIDko, yak yoHO kuZEN",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Because the mountain road was wet last night, Daniel did not drive as quick as his cousin.",
+        "pron": "biKAZ dı MAUNtın roud vaz vet lest nayt, DENyıl did nat drayv ez kvik ez hiz KAzın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'drive' fiilini nitelemek için sıfat ('quick') değil '-ly' takılı zarf ('quickly') kullanılmalıdır."
+      },
+      {
+        "en": "Because the mountain road was wet last night, Daniel did not drive as more quickly as his cousin.",
+        "pron": "biKAZ dı MAUNtın roud vaz vet lest nayt, DENyıl did nat drayv ez moor KVİKli ez hiz KAzın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('quickly') gerekir."
+      },
+      {
+        "en": "Because the mountain road was wet last night, Daniel drove much more slowly than his cousin.",
+        "pron": "biKAZ dı MAUNtın roud vaz vet lest nayt, DENyıl drouv maç moor SLOUli den hiz KAzın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine kuzeninden daha yavaş sürdüğünü bildirir."
+      },
+      {
+        "en": "Because the mountain road was wet last night, Daniel drove the most carefully among all drivers.",
+        "pron": "biKAZ dı MAUNtın roud vaz vet lest nayt, DENyıl drouv dı moust KEIRfuli ıMANG ool DRAYvırz",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak tüm sürücüler arasında en dikkatli araba sürdüğünü bildirir; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Because the mountain road was wet last night, Daniel did not drive as quickly as his cousin.",
+        "pron": "biKAZ dı MAUNtın roud vaz vet lest nayt, DENyıl did nat drayv ez KVİKli ez hiz KAzın",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir eylemin ('drive') aynı hızda gerçekleşmediğini anlatırken 'did not + fiil + as + -ly zarfı + as' (as quickly as) kalıbı kullanılır.",
+    "expEN": "Use 'did not + verb + as + -ly adverb + as' (as quickly as) to show an action was not performed equally fast.",
+    "expUA": "Щоб вказати, що дія ('drive') виконувалася не так швидко, вживається 'did not + дієслово + as + прислівник на -ly + as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Zaman Bağlacı (when)",
+    "tr": "Genç öğrenciler zor sorular sorduğunda Rachel yeni kütüphane kurallarını Sarah kadar sabırlı bir şekilde açıklar mı?",
+    "ua": "Чи поясню́є Ре́йчел нові́ бібліоте́чні пра́вила так са́мо терпля́че, як Са́ра, коли́ молоді́ у́чні ста́влять скла́дні запита́ння?",
+    "uaPron": "çı poYASnyuye REYçel noVİ biblioTEÇni PRAvıla tak SAmo terPLYAçe, yak SAra, koLI moloDİ UÇni STAVlyat skladNİ zapıTANnya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does Rachel explain the new library rules as patiently as Sarah when young students ask difficult questions?",
+        "pron": "daz REYçıl iksPLEYN dı nyuu LAYbreri ruulz ez PEYşıntli ez SErı ven yang STYUUdınts esk Dİfıkılt KVESçınz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Rachel explain the new library rules as patient as Sarah when young students ask difficult questions?",
+        "pron": "daz REYçıl iksPLEYN dı nyuu LAYbreri ruulz ez PEYşınt ez SErı ven yang STYUUdınts esk Dİfıkılt KVESçınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'explain' fiilini nitelemek için sıfat ('patient') değil '-ly' takılı zarf ('patiently') kullanılmalıdır."
+      },
+      {
+        "en": "Does Rachel explain the new library rules more patiently than Sarah when young students ask difficult questions?",
+        "pron": "daz REYçıl iksPLEYN dı nyuu LAYbreri ruulz moor PEYşıntli den SErı ven yang STYUUdınts esk Dİfıkılt KVESçınz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Sarah'dan daha sabırlı açıklayıp açıklamadığını sorar."
+      },
+      {
+        "en": "Does Rachel explain the new library rules as patiently than Sarah when young students ask difficult questions?",
+        "pron": "daz REYçıl iksPLEYN dı nyuu LAYbreri ruulz ez PEYşıntli den SErı ven yang STYUUdınts esk Dİfıkılt KVESçınz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Emily check the returned science books as quickly as David at the main desk every morning?",
+        "pron": "daz Emıli çek dı riTÖRND SAYıns buks ez KVİKli ez DEYvid et dı meyn desk EVri MOORning",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Emily'nin kitapları kontrol etmesini sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir fiilin ('explain') aynı sabırla yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as patiently as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as patiently as) to ask if an action is performed equally patiently.",
+    "expUA": "Щоб запитати, чи дія виконується так само терпляче, вживається 'Does + підмет + дієслово + as + прислівник + as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Isn't ... as + sıfat + as) + Bağlaç (though)",
+    "tr": "Daha küçük olmasına rağmen Emily'nin parkın yakınındaki dairesi eski evi kadar huzurlu değil midir?",
+    "ua": "Хіба́ кварти́ра Е́мілі бі́ля па́рку не така́ спокі́йна, як її́ стари́й буди́нок, хоча́ вона́ ме́нша?",
+    "uaPron": "hiBA kvarTIra EmiLi Bİlya PARku ne taKA spoKİXna, yak yiYİ staRIY buDInok, hoÇA voNA MENşa",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Isn't Emily's apartment near the park as more peaceful as her old house though it is smaller?",
+        "pron": "İzınt Emıliz ıPAARTmınt niır dı paark ez moor PİİSfıl ez hör ould haus dou it iz SMOolır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın ('peaceful') olmalıdır."
+      },
+      {
+        "en": "Is Emily's apartment near the park more peaceful than her old house though it is smaller?",
+        "pron": "iz Emıliz ıPAARTmınt niır dı paark moor PİİSfıl den hör ould haus dou it iz SMOolır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, eski evinden daha huzurlu olup olmadığını sorar."
+      },
+      {
+        "en": "Isn't Emily's apartment near the park as peaceful than her old house though it is smaller?",
+        "pron": "İzınt Emıliz ıPAARTmınt niır dı paark ez PİİSfıl den hör ould haus dou it iz SMOolır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Isn't Emily's apartment near the park as peaceful as her old house though it is smaller?",
+        "pron": "İzınt Emıliz ıPAARTmınt niır dı paark ez PİİSfıl ez hör ould haus dou it iz SMOolır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't Sophia's bright bedroom on the top floor the quietest room in the entire building?",
+        "pron": "İzınt souFİyız brayt BEDruum aan dı tap floor dı KVAYıtıst ruum in di inTAYır BİLding",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sophia'nın yatak odasının binadaki en sessiz oda olup olmadığını sorar."
+      }
+    ],
+    "expTR": "Olumsuz eşitlik sorusunda 'Isn't + özne + as + yalın sıfat + as' (as peaceful as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'Isn't + subject + as + base adjective + as' (as peaceful as) in negative equality questions without 'more'.",
+    "expUA": "У заперечному питанні про рівність вживається 'Isn't + підмет + as + початковий прикметник + as' (as peaceful as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Why ... as + zarf + as) + Bağlaç (while)",
+    "tr": "Yolcular kapıda beklerken Lucas neden her seyahat biletini Kevin kadar dikkatli bir şekilde kontrol eder?",
+    "ua": "Чому́ Лу́кас перевіря́є ко́жен проїзни́й квито́к так са́мо ува́жно, як Ке́він, по́ки пасажи́ри чека́ють бі́ля ви́ходу?",
+    "uaPron": "çoMU LUkas pereviRYAye KOjen proyızNIY kvıTOK tak SAmo uVAJno, yak KEvin, POkı pasaJIrı çeKAyut Bİlya VIhodu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why does Lucas check every travel ticket as careful as Kevin while passengers wait at the gate?",
+        "pron": "vay daz LUUkıs çek EVri TREvıl Tİkıt ez KEIRful ez KEvin vayl PEsıncırz veyt et dı geyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'check' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "Why does Lucas check every travel ticket as carefully as Kevin while passengers wait at the gate?",
+        "pron": "vay daz LUUkıs çek EVri TREvıl Tİkıt ez KEIRfuli ez KEvin vayl PEsıncırz veyt et dı geyt",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why does Lucas check every travel ticket more carefully than Kevin while passengers wait at the gate?",
+        "pron": "vay daz LUUkıs çek EVri TREvıl Tİkıt moor KEIRfuli den KEvin vayl PEsıncırz veyt et dı geyt",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Kevin'dan neden daha dikkatli kontrol ettiğini sorar."
+      },
+      {
+        "en": "Why Lucas checks every travel ticket as carefully as Kevin while passengers wait at the gate?",
+        "pron": "vay LUUkıs çeks EVri TREvıl Tİkıt ez KEIRfuli ez KEvin vayl PEsıncırz veyt et dı geyt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('Lucas') önce gelmelidir."
+      },
+      {
+        "en": "When does Hannah pack her heavy travel suitcase as neatly as Ryan before an early morning flight?",
+        "pron": "ven daz HEnı pek hör HEvi TREvıl SUUTkeys ez NİİTli ez RAYın biFOOR en ÖRli MOORning flayt",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Hannah'nın bavulunu toplamasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('check') aynı dikkatle yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as carefully as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as carefully as' with proper Wh- question word order ('Why does Lucas check...') to ask about equal care.",
+    "expUA": "Щоб запитати про однаково уважну дію, у правильному порядку слів спеціального питання вживається 'as carefully as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 2 (SORULAR: 74 - 78 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Zarf Eşitliği (as + zarf + as) + Bağlaç (Because)",
+    "tr": "Sophia her öğleden sonra pratik yaptığı için, bugün kemanı müzik öğretmeni kadar güzel çalar.",
+    "ua": "Оскі́льки Софі́я трену́ється щодня́ пі́сля обі́ду, сього́дні вона́ гра́є на скри́пці так са́мо га́рно, як її́ вчи́тель му́зики.",
+    "uaPron": "osKİLkı soFİya treNUyetsya şçoDNYA Pİslya oBİdu, syoHODni voNA HRAye na SKRİPtsi tak SAmo HARno, yak yiYİ VÇItel MUzıkı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Because Sophia practices every afternoon, she plays the violin as beautiful as her music teacher today.",
+        "pron": "biKAZ souFİya PREKtısız EVri eftırNUUN, şi pleyz dı vayəLİN ez BYUUtiſıl ez hör MYUUzik Tİİçır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'plays' fiilini nitelemek için sıfat ('beautiful') değil '-ly' takılı zarf ('beautifully') kullanılmalıdır."
+      },
+      {
+        "en": "Because Sophia practices every afternoon, she plays the violin as more beautifully as her music teacher today.",
+        "pron": "biKAZ souFİya PREKtısız EVri eftırNUUN, şi pleyz dı vayəLİN ez moor BYUUtiſuli ez hör MYUUzik Tİİçır tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('beautifully') gerekir."
+      },
+      {
+        "en": "Because Sophia practices every afternoon, she plays the violin more beautifully than the younger students today.",
+        "pron": "biKAZ souFİya PREKtısız EVri eftırNUUN, şi pleyz dı vayəLİN moor BYUUtiſuli den dı YANGgır STYUUdınts tıDEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, genç öğrencilerden daha güzel çaldığını bildirir."
+      },
+      {
+        "en": "Because Sophia practices every afternoon, she plays the violin as beautifully as her music teacher today.",
+        "pron": "biKAZ souFİya PREKtısız EVri eftırNUUN, şi pleyz dı vayəLİN ez BYUUtiſuli ez hör MYUUzik Tİİçır tıDEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because Sophia practices every afternoon, she plays the violin the most beautifully in our school orchestra.",
+        "pron": "biKAZ souFİya PREKtısız EVri eftırNUUN, şi pleyz dı vayəLİN dı moust BYUUtiſuli in aur skuul OORkıstrı",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak okul orkestrasında en güzel çalan kişi olduğunu söyler; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('plays') aynı güzellikte yapıldığını anlatırken 'as + -ly zarfı + as' (as beautifully as) kalıbı kullanılır.",
+    "expEN": "Use 'as + -ly adverb + as' (as beautifully as) to show an action is performed with equal beauty.",
+    "expUA": "Щоб показати, що дія виконується так само гарно, вживається 'as + прислівник на -ly + as' (as beautifully as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Sıfat Eşitliği (not as + sıfat + as) + Bağlaç (Although)",
+    "tr": "Yeni şehir oteli çok modern görünmesine rağmen, küçük odaları bizimkiler kadar aydınlık değildir.",
+    "ua": "Хоча́ нови́й міськи́й готе́ль вигляда́є ду́же суча́сним, його́ мале́нькі кімна́ти не такі́ сві́тлі, як на́ші.",
+    "uaPron": "hoÇA noVIY misKIY hoTEL vıhlyaDAye DUje suÇASnım, yoHO maLENki kimNAtı ne taKİ SVİTli, yak NAşi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Although the new city hotel looks very modern, its small rooms are not as bright as ours.",
+        "pron": "oolDOU dı nyuu Sİti houTEL luks VEri MAdırn, its smool ruumz aar nat ez brayt ez aurz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Although the new city hotel looks very modern, its small rooms are not as brighter as ours.",
+        "pron": "oolDOU dı nyuu Sİti houTEL luks VEri MAdırn, its smool ruumz aar nat ez BRAYtır ez aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında iki 'as' arasına '-er' almış sıfat ('brighter') konmaz; yalın hal ('bright') gerekir."
+      },
+      {
+        "en": "Although the new city hotel looks very modern, its small rooms are not bright as ours.",
+        "pron": "oolDOU dı nyuu Sİti houTEL luks VEri MAdırn, its smool ruumz aar nat brayt ez aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' ('not as bright as') atlanamaz."
+      },
+      {
+        "en": "Although the new city hotel looks very modern, our sunny rooms are much brighter than its rooms.",
+        "pron": "oolDOU dı nyuu Sİti houTEL luks VEri MAdırn, aur SAni ruumz aar maç BRAYtır den its ruumz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine bizim odalarımızın daha aydınlık olduğunu bildirir."
+      },
+      {
+        "en": "Although the old coastal hotel looks quite simple, its large windows are the brightest in town.",
+        "pron": "oolDOU di ould KOUStıl houTEL luks kvayt SİMpıl, its laarc VİNdouz aar dı BRAYtıst in taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak eski sahil otelinin pencerelerinden söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Kadar ... değil' anlamı vermek için 'not as + yalın sıfat + as' (not as bright as) kalıbı kullanılır; ilk 'as' atlanmaz.",
+    "expEN": "Use 'not as + base adjective + as' (not as bright as) to express unequal brightness; keep both 'as' words.",
+    "expUA": "Щоб сказати «не такі світлі, як», вживається 'not as + початковий прикметник + as' (not as bright as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Do ... as + zarf + as) + Bağlaç (when)",
+    "tr": "Hannah ve Ryan gezilere hazırlandıklarında ağır seyahat çantalarını Elena kadar düzenli bir şekilde mi toplarlar?",
+    "ua": "Чи паку́ють Ха́нна та Ра́ян свої́ важкі́ доро́жні су́мки так са́мо оха́йно, як Еле́на, коли́ готу́ються до по́дорожей?",
+    "uaPron": "çı paKUyut HANna ta RAyan svoYİ vajKİ doROJni SUMkı tak SAmo oHAYno, yak eLEna, koLI hoTUyutsya do POdorožey",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Do Hannah and Ryan pack their heavy travel bags as neat as Elena when they prepare for trips?",
+        "pron": "duu HEnı end RAYın pek deır HEvi TREvıl begz ez niit ez eLEnı ven dey priPEIR for trips",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'pack' fiilini nitelemek için sıfat ('neat') değil '-ly' takılı zarf ('neatly') kullanılmalıdır."
+      },
+      {
+        "en": "Do Hannah and Ryan pack their heavy travel bags more neatly than Elena when they prepare for trips?",
+        "pron": "duu HEnı end RAYın pek deır HEvi TREvıl begz moor NİİTli den eLEnı ven dey priPEIR for trips",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Elena'dan daha düzenli toplayıp toplamadıklarını sorar."
+      },
+      {
+        "en": "Do Hannah and Ryan pack their heavy travel bags as neatly than Elena when they prepare for trips?",
+        "pron": "duu HEnı end RAYın pek deır HEvi TREvıl begz ez NİİTli den eLEnı ven dey priPEIR for trips",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Do David and Liam carry their large backpacks as easily as Kevin during long mountain walks?",
+        "pron": "duu DEYvid end Lİım KEri deır laarc BEKpeks ez İİzıli ez KEvin DYUUring long MAUNtın vooks",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak David ve Liam'ın sırt çantalarını taşımasını sorar; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Do Hannah and Ryan pack their heavy travel bags as neatly as Elena when they prepare for trips?",
+        "pron": "duu HEnı end RAYın pek deır HEvi TREvıl begz ez NİİTli ez eLEnı ven dey priPEIR for trips",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir eylemin ('pack') aynı düzenle yapıldığını sorarken 'Do + özne + fiil + as + zarf + as' (as neatly as) kalıbı kullanılır.",
+    "expEN": "Use 'Do + subject + verb + as + adverb + as' (as neatly as) to ask if an action is performed equally neatly.",
+    "expUA": "Щоб запитати, чи дія виконується так само охайно, вживається 'Do + підмет + дієслово + as + прислівник + as' (as neatly as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Aren't ... as + sıfat + as)",
+    "tr": "Yerel pazardaki bu taze yeşil elmalar süpermarketteki pahalı olanlar kadar tatlı değil midir?",
+    "ua": "Хіба́ ці сві́жі зеле́ні я́блука з місце́вого ри́нку не такі́ соло́дкі, як дорогі́ я́блука в суперма́ркеті?",
+    "uaPron": "hiBA tsi SVİji zeLEni YABluka z misTSEvoho Rİnku ne taKİ soLODki, yak doroHİ YABluka v superMARketi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Aren't these fresh green apples from the local market as sweeter as the expensive ones at the supermarket?",
+        "pron": "AARınt diiz freş griin Epılz fram dı LOUkıl MAARkıt ez SVİİtır ez di iksPENsiv vanz et dı SUUpırmarkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına '-er' almış sıfat ('sweeter') konmaz; yalın hal ('sweet') gerekir."
+      },
+      {
+        "en": "Aren't these fresh green apples from the local market as sweet as the expensive ones at the supermarket?",
+        "pron": "AARınt diiz freş griin Epılz fram dı LOUkıl MAARkıt ez sviit ez di iksPENsiv vanz et dı SUUpırmarkıt",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are these fresh green apples from the local market sweeter than the expensive ones at the supermarket?",
+        "pron": "aar diiz freş griin Epılz fram dı LOUkıl MAARkıt SVİİtır den di iksPENsiv vanz et dı SUUpırmarkıt",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, süpermarkettekilerden daha tatlı olup olmadığını sorar."
+      },
+      {
+        "en": "Aren't these fresh green apples from the local market as sweet than the expensive ones at the supermarket?",
+        "pron": "AARınt diiz freş griin Epılz fram dı LOUkıl MAARkıt ez sviit den di iksPENsiv vanz et dı SUUpırmarkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Aren't the sweet red oranges from our corner fruit shop the cheapest fruit in the whole town?",
+        "pron": "AARınt dı sviit red ORıncız fram aur KOORnır fruut şap dı Çİİpıst fruut in dı houl taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak köşe manavındaki kırmızı portakalların en ucuz meyve olup olmadığını sorar."
+      }
+    ],
+    "expTR": "Çoğul öznelerle olumsuz eşitlik sorusu sorarken 'Aren't + özne + as + yalın sıfat + as' (as sweet as) kalıbı kullanılır.",
+    "expEN": "With plural subjects, ask negative equality questions using 'Aren't + subject + as + base adjective + as' (as sweet as).",
+    "expUA": "З підметами у множині для заперечного питання про рівність вживається 'Aren't + підмет + as + прикметник + as' (as sweet as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (How often ... as + zarf + as)",
+    "tr": "Daniel yoğun okul haftası boyunca zor fen ödevini ne sıklıkla Kevin kadar erken bitirir?",
+    "ua": "Як ча́сто Де́ніел закінчу́є своє́ складне́ дома́шнє завда́ння з природозна́вства так са́мо ра́но, як Ке́він, про́тягом напру́женого шкільно́го ти́жня?",
+    "uaPron": "yak ÇASto DEniel zaKİNçuye svoYE skladNE doMAŞnye zavDANnya z prırodoZNAVstva tak SAmo RAno, yak KEvin, PROtyahom naPRUjenoho şkilNOho TIJnya",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How often does Daniel finish his difficult science homework as earlier as Kevin during the busy school week?",
+        "pron": "hau Ofın daz DENyıl Fİniş hiz Dİfıkılt SAYıns HOUMvörk ez ÖRliır ez KEvin DYUUring dı Bİzi skuul viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-ier' almış zarf ('earlier') konmaz; yalın hal ('early') gerekir."
+      },
+      {
+        "en": "How often does Daniel finish his difficult science homework earlier than Kevin during the busy school week?",
+        "pron": "hau Ofın daz DENyıl Fİniş hiz Dİfıkılt SAYıns HOUMvörk ÖRliır den KEvin DYUUring dı Bİzi skuul viik",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Kevin'la eşitlik kıyaslaması yapmaz, ondan ne sıklıkla daha erken bitirdiğini sorar."
+      },
+      {
+        "en": "How often does Daniel finish his difficult science homework as early as Kevin during the busy school week?",
+        "pron": "hau Ofın daz DENyıl Fİniş hiz Dİfıkılt SAYıns HOUMvörk ez ÖRli ez KEvin DYUUring dı Bİzi skuul viik",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How often Daniel finishes his difficult science homework as early as Kevin during the busy school week?",
+        "pron": "hau Ofın DENyıl Fİnişız hiz Dİfıkılt SAYıns HOUMvörk ez ÖRli ez KEvin DYUUring dı Bİzi skuul viik",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('Daniel') önce gelmelidir."
+      },
+      {
+        "en": "Where does Rachel study her English lessons as quietly as Sarah before important morning exams?",
+        "pron": "veer daz REYçıl STAdi hör İNGgliş LEsınz ez KVAYıtli ez SErı biFOOR imPOORtınt MOORning igZEMZ",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Rachel'ın İngilizce derslerine nerede çalıştığını sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Early' hem sıfat hem zarf olarak yalın kullanılır; Wh- sorusunda 'How often + does + özne + fiil + as early as' kalıbı kurulur.",
+    "expEN": "'Early' acts as both an adjective and an adverb; use 'How often + does + subject + verb + as early as' in questions.",
+    "expUA": "'Early' є і прикметником, і прислівником; у питанні вживається 'How often + does + підмет + дієслово + as early as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 3 (SORULAR: 79 - 83 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Sıfat Eşitliği (as + sıfat + as) + Bağlaç (Even though)",
+    "tr": "Mahalle kütüphanemiz küçük olmasına rağmen, sessiz çalışma odası bir kafe kadar rahattır.",
+    "ua": "Хоча́ на́ша райо́нна бібліоте́ка мале́нька, її́ ти́ха кімна́та для навча́ння така́ ж зручна́, як кафе́.",
+    "uaPron": "hoÇA NAşa raYONna biblioTEka maLENka, yiYİ TIha kimNAta dlya navÇANnya taKA j zručNA, yak kaFE",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Even though our neighborhood library is small, its quiet study room is as comfortable as a cafe.",
+        "pron": "İİvın dou aur NEYbırhud LAYbreri iz smool, its KVAYıt STAdi ruum iz ez KAMfırtıbıl ez ı kaFEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Even though our neighborhood library is small, its quiet study room is as more comfortable as a cafe.",
+        "pron": "İİvın dou aur NEYbırhud LAYbreri iz smool, its KVAYıt STAdi ruum iz ez moor KAMfırtıbıl ez ı kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın halde ('comfortable') kullanılmalıdır."
+      },
+      {
+        "en": "Even though our neighborhood library is small, its quiet study room is as comfortable than a cafe.",
+        "pron": "İİvın dou aur NEYbırhud LAYbreri iz smool, its KVAYıt STAdi ruum iz ez KAMfırtıbıl den ı kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil tekrar 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Even though our neighborhood library is small, its quiet study room is much more comfortable than a cafe.",
+        "pron": "İİvın dou aur NEYbırhud LAYbreri iz smool, its KVAYıt STAdi ruum iz maç moor KAMfırtıbıl den ı kaFEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, kafeden daha rahat olduğunu bildirir."
+      },
+      {
+        "en": "Even though our neighborhood library is small, its quiet study room is the most comfortable place in town.",
+        "pron": "İİvın dou aur NEYbırhud LAYbreri iz smool, its KVAYıt STAdi ruum iz dı moust KAMfırtıbıl pleys in taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak kasabadaki en rahat yeri bildirir; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "İki mekanın aynı rahatlık düzeyine sahip olduğunu anlatırken 'as + yalın sıfat + as' (as comfortable as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'as + base adjective + as' (as comfortable as) to express equal comfort between two places without 'more'.",
+    "expUA": "Щоб виразити однаковий рівень комфорту двох місць, вживається 'as + початковий прикметник + as' (as comfortable as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not as + zarf + as) + Bağlaç (while)",
+    "tr": "Sınıf arkadaşları dikkatlice dinlerken, Liam zor tarih sorularını Elena kadar kendinden emin bir şekilde yanıtlamadı.",
+    "ua": "По́ки однокла́сники ува́жно слу́хали, Лі́ам не відповіда́в на складні́ запита́ння з істо́рії так са́мо впе́внено, як Еле́на.",
+    "uaPron": "POkı odnoKLASnıkı uVAJno SLUhalı, Lİam ne vidpoviDAV na skladNİ zapıTANnya z isTOriyi tak SAmo VPEVneno, yak eLEna",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Liam did not answer the difficult history questions as confident as Elena while their classmates listened carefully.",
+        "pron": "Lİım did nat ENsır dı Dİfıkılt HİStıri KVESçınz ez KANfıdınt ez eLEnı vayl deır KLESmeyts Lİsınd KEIRfuli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'answer' fiilini nitelemek için sıfat ('confident') değil '-ly' takılı zarf ('confidently') kullanılmalıdır."
+      },
+      {
+        "en": "Liam did not answer the difficult history questions as more confidently as Elena while their classmates listened carefully.",
+        "pron": "Lİım did nat ENsır dı Dİfıkılt HİStıri KVESçınz ez moor KANfıdıntli ez eLEnı vayl deır KLESmeyts Lİsınd KEIRfuli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi eklenmez; yalın zarf ('confidently') gerekir."
+      },
+      {
+        "en": "Elena answered the difficult history questions much more confidently than Liam while their classmates listened carefully.",
+        "pron": "eLEnı ENsırd dı Dİfıkılt HİStıri KVESçınz maç moor KANfıdıntli den Lİım vayl deır KLESmeyts Lİsınd KEIRfuli",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine Elena'nın daha kendinden emin yanıtladığını bildirir."
+      },
+      {
+        "en": "Liam did not answer the difficult history questions as confidently as Elena while their classmates listened carefully.",
+        "pron": "Lİım did nat ENsır dı Dİfıkılt HİStıri KVESçınz ez KANfıdıntli ez eLEnı vayl deır KLESmeyts Lİsınd KEIRfuli",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sophia answered the difficult science questions the most confidently in our class during yesterday's oral exam.",
+        "pron": "souFİya ENsırd dı Dİfıkılt SAYıns KVESçınz dı moust KANfıdıntli in aur kles DYUUring YEStırdeyz OOrıl igZEM",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Sophia'nın dünkü sınavdaki performansını anlatır; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('answer') aynı özgüvenle yapılmadığını anlatırken 'did not + fiil + as + -ly zarfı + as' (as confidently as) kalıbı kullanılır.",
+    "expEN": "Use 'did not + verb + as + -ly adverb + as' (as confidently as) to show an action was not performed with equal confidence.",
+    "expUA": "Щоб показати, що дія ('answer') виконувалася не так впевнено, вживається 'did not + дієслово + as + прислівник на -ly + as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Bağlaç (before)",
+    "tr": "Sarah işe gitmek için evden ayrılmadan önce sabah tren tarifesini David kadar düzenli kontrol eder mi?",
+    "ua": "Чи перевіря́є Са́ра свій ра́нковий ро́зклад по́тягів так са́мо регуля́рно, як Де́від, пе́ред тим як ви́йти з до́му на робо́ту?",
+    "uaPron": "çı pereviRYAye SAra sviy RANkovıy ROZklad POtyahiv tak SAmo rehuLYARno, yak DEvid, PEred tım yak VİYtı z DOmu na roBOtu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Does Sarah check her morning train schedule as regular as David before she leaves home for work?",
+        "pron": "daz SErı çek hör MOORning treyn SKEcuul ez REGyulır ez DEYvid biFOOR şi liivz houm for vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'check' fiilini nitelemek için sıfat ('regular') değil '-ly' takılı zarf ('regularly') kullanılmalıdır."
+      },
+      {
+        "en": "Does Sarah check her morning train schedule as regularly as David before she leaves home for work?",
+        "pron": "daz SErı çek hör MOORning treyn SKEcuul ez REGyulırli ez DEYvid biFOOR şi liivz houm for vörk",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Sarah check her morning train schedule more regularly than David before she leaves home for work?",
+        "pron": "daz SErı çek hör MOORning treyn SKEcuul moor REGyulırli den DEYvid biFOOR şi liivz houm for vörk",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, David'den daha düzenli kontrol edip etmediğini sorar."
+      },
+      {
+        "en": "Does Sarah check her morning train schedule as regularly than David before she leaves home for work?",
+        "pron": "daz SErı çek hör MOORning treyn SKEcuul ez REGyulırli den DEYvid biFOOR şi liivz houm for vörk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Kevin read the local weather report as carefully as Rachel before he rides his bike today?",
+        "pron": "daz KEvin riid dı LOUkıl VEdır riPOORT ez KEIRfuli ez REYçıl biFOOR hi raydz hiz bayk tıDEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Kevin'ın hava durumunu okumasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('check') aynı düzenlilikle yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as regularly as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as regularly as) to ask if an action is performed equally regularly.",
+    "expUA": "Щоб запитати, чи дія виконується так само регулярно, вживається 'Does + підмет + дієслово + as + прислівник + as' (as regularly as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Isn't ... as + sıfat + as) + Bağlaç (since)",
+    "tr": "İşçiler yolu onardığından beri yeni sahil bisiklet yolu şehir parkı kadar güvenli değil midir?",
+    "ua": "Хіба́ нова́ берегова́ велосипе́дна дорі́жка не така́ безпе́чна, як міськи́й парк, відто́ді як робі́тники відремонтува́ли доро́гу?",
+    "uaPron": "hiBA noVA berehoVA velosıPEDna doRİJka ne taKA bezPEÇna, yak misKIY park, vidTOdi yak robitnıKI vidremontuVAli doROhu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Isn't the new coastal bicycle path as safer as the city park since workers repaired the road?",
+        "pron": "İzınt dı nyuu KOUStıl BAYsıkıl peθ ez SEYfır ez dı Sİti paark sins VÖRkırz riPEIRD dı roud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına '-r' almış sıfat ('safer') konmaz; yalın hal ('safe') gerekir."
+      },
+      {
+        "en": "Is the new coastal bicycle path safer than the busy main street since workers repaired the road?",
+        "pron": "iz dı nyuu KOUStıl BAYsıkıl peθ SEYfır den dı Bİzi meyn striit sins VÖRkırz riPEIRD dı roud",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak şehir parkıyla olumsuz eşitlik değil, ana caddeden daha güvenli olup olmadığını sorar."
+      },
+      {
+        "en": "Isn't the new coastal bicycle path as safe than the city park since workers repaired the road?",
+        "pron": "İzınt dı nyuu KOUStıl BAYsıkıl peθ ez seyf den dı Sİti paark sins VÖRkırz riPEIRD dı roud",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Isn't the quiet mountain village path the safest cycling route in our entire green valley today?",
+        "pron": "İzınt dı KVAYıt MAUNtın Vİlıc peθ dı SEYfıst SAYkling ruut in aur inTAYır griin VEli tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak dağ köyündeki yolun en güvenli rota olup olmadığını sorar; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Isn't the new coastal bicycle path as safe as the city park since workers repaired the road?",
+        "pron": "İzınt dı nyuu KOUStıl BAYsıkıl peθ ez seyf ez dı Sİti paark sins VÖRkırz riPEIRD dı roud",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Olumsuz eşitlik sorusu sorarken 'Isn't + özne + as + yalın sıfat + as' (as safe as) kalıbı kullanılır; araya '-r' eki girmez.",
+    "expEN": "Use 'Isn't + subject + as + base adjective + as' (as safe as) in negative equality questions without '-r'.",
+    "expUA": "Для заперечного питання про рівність вживається 'Isn't + підмет + as + початковий прикметник + as' (as safe as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Which ... as + zarf + as) + Edat (during)",
+    "tr": "Yıllık okul festivalimiz sırasında hangi genç koşucu uzun sabah yarışını Noah kadar güçlü bir şekilde bitirir?",
+    "ua": "Яки́й молоди́й бігу́н закінчу́є до́вгий ра́нковий забі́г так са́мо си́льно, як Но́а, під час на́шого щорі́чного шкільно́го фестива́лю?",
+    "uaPron": "yaKIY moloDIY biHUN zaKİNçuye DOVhıy RANkovıy zaBİH tak SAmo SILno, yak NOa, pid ças NAşoho şçoRİÇnoho şkilNOho festıVAlyu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Which young runner finishes the long morning race as strong as Noah during our annual school festival?",
+        "pron": "viç yang RAnır Fİnişız dı long MOORning reys ez strong ez NOuı DYUUring aur ENyuıl skuul FEStıvıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'finishes' fiilini nitelemek için sıfat ('strong') değil '-ly' takılı zarf ('strongly') kullanılmalıdır."
+      },
+      {
+        "en": "Which young runner finishes the long morning race more strongly than Noah during our annual school festival?",
+        "pron": "viç yang RAnır Fİnişız dı long MOORning reys moor STRONGli den NOuı DYUUring aur ENyuıl skuul FEStıvıl",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Noah'yla eşitlik kıyaslaması yapmaz, ondan daha güçlü bitiren koşucuyu sorar."
+      },
+      {
+        "en": "Which young runner finishes the long morning race as strongly as Noah during our annual school festival?",
+        "pron": "viç yang RAnır Fİnişız dı long MOORning reys ez STRONGli ez NOuı DYUUring aur ENyuıl skuul FEStıvıl",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Which young runner finishes the long morning race as more strongly as Noah during our annual school festival?",
+        "pron": "viç yang RAnır Fİnişız dı long MOORning reys ez moor STRONGli ez NOuı DYUUring aur ENyuıl skuul FEStıvıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi eklenmez; yalın zarf ('strongly') gerekir."
+      },
+      {
+        "en": "Which experienced swimmer crosses the wide blue lake as quickly as Ryan during our summer sports camp?",
+        "pron": "viç iksPİriınst SVİmır KROsız dı vayd bluu leyk ez KVİKli ez RAYın DYUUring aur SAmır spoorts kemp",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak gölü Ryan kadar hızlı geçen yüzücüyü sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('finishes') aynı güçle tamamlandığını sorarken 'Which + isim + fiil + as + zarf + as' (as strongly as) kalıbı kullanılır.",
+    "expEN": "Use 'Which + noun + verb + as + adverb + as' (as strongly as) to ask who finishes an action equally strongly.",
+    "expUA": "Щоб запитати, хто завершує дію так само сильно, вживається 'Which + іменник + дієслово + as + прислівник + as' (as strongly as)."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 4 (SORULAR: 84 - 88 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Sıfat Eşitliği (as + sıfat + as) + Bağlaç (Although)",
+    "tr": "Modern spor merkezi oldukça uzakta olmasına rağmen, kapalı yüzme havuzu bizimki kadar temizdir.",
+    "ua": "Хоча́ суча́сний спорти́вний центр до́сить дале́ко, його́ крити́й басе́йн таки́й же чи́стий, як наш.",
+    "uaPron": "hoÇA suÇASnıy sporTIVnıy tsentr DOsıt daLEko, yoHO krıTIY baSEYN taKIY je ÇIStıy, yak naş",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Although the modern sports center is quite far away, its indoor swimming pool is as cleaner as ours.",
+        "pron": "oolDOU dı MAdırn spoorts SENtır iz kvayt faar ıVEY, its İNdoor SVİming puul iz ez KLİİnır ez aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('cleaner') konmaz; yalın hal ('clean') gerekir."
+      },
+      {
+        "en": "Although the modern sports center is quite far away, its indoor swimming pool is as clean than ours.",
+        "pron": "oolDOU dı MAdırn spoorts SENtır iz kvayt faar ıVEY, its İNdoor SVİming puul iz ez kliin den aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak karşılaştırma bağlacı 'than' değil tekrar 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Although the modern sports center is quite far away, its indoor swimming pool is much cleaner than the old hotel pool.",
+        "pron": "oolDOU dı MAdırn spoorts SENtır iz kvayt faar ıVEY, its İNdoor SVİming puul iz maç KLİİnır den di ould houTEL puul",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, eski otel havuzundan daha temiz olduğunu bildirir."
+      },
+      {
+        "en": "Although the new coastal hotel looks quite expensive, its outdoor swimming pool is the warmest water in our town.",
+        "pron": "oolDOU dı nyuu KOUStıl houTEL luks kvayt iksPENsiv, its AUTdoor SVİming puul iz dı VOORmıst VOtır in aur taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak yeni sahil otelinin açık havuzundan söz eder; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "Although the modern sports center is quite far away, its indoor swimming pool is as clean as ours.",
+        "pron": "oolDOU dı MAdırn spoorts SENtır iz kvayt faar ıVEY, its İNdoor SVİming puul iz ez kliin ez aurz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "İki yerin aynı temizlik düzeyinde olduğunu anlatırken 'as + yalın sıfat + as' (as clean as) kalıbı kullanılır; araya '-er' eki girmez.",
+    "expEN": "Use 'as + base adjective + as' (as clean as) to express equal cleanliness between two places without adding '-er'.",
+    "expUA": "Щоб виразити однакову чистоту двох місць, вживається 'as + початковий прикметник + as' (as clean as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not as + zarf + as) + Bağlaç (Because)",
+    "tr": "Akşam treni çok gürültülü olduğu için, Kevin küçük erkek kardeşi kadar huzurlu bir şekilde uyumadı.",
+    "ua": "Оскі́льки вечі́рній по́тяг був ду́же гучни́м, Ке́він не спав так спокі́йно, як його́ моло́дший брат.",
+    "uaPron": "osKİLkı veÇİRniy POtyah buv DUje huçNIM, KEvin ne spav tak spoKİYno, yak yoHO moLODşiy brat",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Because the evening train was very noisy, Kevin did not sleep as peaceful as his younger brother.",
+        "pron": "biKAZ di İİVning treyn vaz VEri NOYzi, KEvin did nat sliip ez PİİSfıl ez hiz YANGgır BRAdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'sleep' fiilini nitelemek için sıfat ('peaceful') değil '-ly' takılı zarf ('peacefully') kullanılmalıdır."
+      },
+      {
+        "en": "Because the evening train was very noisy, Kevin did not sleep as peacefully as his younger brother.",
+        "pron": "biKAZ di İİVning treyn vaz VEri NOYzi, KEvin did nat sliip ez PİİSfıli ez hiz YANGgır BRAdır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because the evening train was very noisy, Kevin did not sleep as more peacefully as his younger brother.",
+        "pron": "biKAZ di İİVning treyn vaz VEri NOYzi, KEvin did nat sliip ez moor PİİSfıli ez hiz YANGgır BRAdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('peacefully') gerekir."
+      },
+      {
+        "en": "Because the evening train was very noisy, his younger brother slept much more peacefully than Kevin.",
+        "pron": "biKAZ di İİVning treyn vaz VEri NOYzi, hiz YANGgır BRAdır slept maç moor PİİSfıli den KEvin",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine küçük kardeşinin daha huzurlu uyuduğunu bildirir."
+      },
+      {
+        "en": "Because the night bus was quite empty, Liam rested comfortably in the back seat during the whole trip.",
+        "pron": "biKAZ dı nayt bas vaz kvayt EMPti, Lİım REStıd KAMfırtıbli in dı bek siit DYUUring dı houl trip",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Liam'ın gece otobüsünde rahatça dinlenmesini anlatır; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('sleep') aynı huzurla gerçekleşmediğini anlatırken 'did not + fiil + as + -ly zarfı + as' (as peacefully as) kalıbı kullanılır.",
+    "expEN": "Use 'did not + verb + as + -ly adverb + as' (as peacefully as) to show an action did not happen with equal peace.",
+    "expUA": "Щоб показати, що дія ('sleep') відбувалася не так спокійно, вживається 'did not + дієслово + as + прислівник на -ly + as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Bağlaç (when)",
+    "tr": "Sınıf arkadaşları yardım istediğinde Elena zor dilbilgisi kurallarını öğretmenimiz kadar net bir şekilde açıklar mı?",
+    "ua": "Чи поясню́є Еле́на складні́ грамати́чні пра́вила так са́мо чі́тко, як наш вчи́тель, коли́ однокла́сники про́сять про допомо́гу?",
+    "uaPron": "çı poYASnyuye eLEna skladNİ hramaTIÇni PRAvıla tak SAmo ÇİTko, yak naş VÇItel, koLI odnoKLASnıkı PROsyat pro dopoMOhu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Does Elena explain the difficult grammar rules as clear as our teacher when classmates ask for help?",
+        "pron": "daz eLEnı iksPLEYN dı Dİfıkılt GREmır ruulz ez kliır ez aur Tİİçır ven KLESmeyts esk for help",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'explain' fiilini nitelemek için sıfat ('clear') değil '-ly' takılı zarf ('clearly') kullanılmalıdır."
+      },
+      {
+        "en": "Does Elena explain the difficult grammar rules more clearly than our teacher when classmates ask for help?",
+        "pron": "daz eLEnı iksPLEYN dı Dİfıkılt GREmır ruulz moor KLİIrli den aur Tİİçır ven KLESmeyts esk for help",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, öğretmenimizden daha net açıklayıp açıklamadığını sorar."
+      },
+      {
+        "en": "Does Elena explain the difficult grammar rules as clearly than our teacher when classmates ask for help?",
+        "pron": "daz eLEnı iksPLEYN dı Dİfıkılt GREmır ruulz ez KLİIrli den aur Tİİçır ven KLESmeyts esk for help",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Elena explain the difficult grammar rules as clearly as our teacher when classmates ask for help?",
+        "pron": "daz eLEnı iksPLEYN dı Dİfıkılt GREmır ruulz ez KLİIrli ez aur Tİİçır ven KLESmeyts esk for help",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Sophia write her English essays as neatly as Rachel when students prepare for final exams?",
+        "pron": "daz souFİya rayt hör İNGgliş Eseyz ez NİİTli ez REYçıl ven STYUUdınts priPEIR for FAYnıl igZEMZ",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sophia'nın İngilizce kompozisyonlarını yazmasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('explain') aynı netlikte yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as clearly as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as clearly as) to ask if an action is performed equally clearly.",
+    "expUA": "Щоб запитати, чи дія виконується так само чітко, вживається 'Does + підмет + дієслово + as + прислівник + as' (as clearly as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Isn't ... as + sıfat + as) + Bağlaç (though)",
+    "tr": "Çok daha küçük görünmesine rağmen David'in yeni mavi sırt çantası eski seyahat çantası kadar kullanışlı değil midir?",
+    "ua": "Хіба́ нови́й си́ній рюкза́к Де́віда не таки́й кори́сний, як його́ стара́ доро́жня су́мка, хоча́ він вигляда́є набага́то ме́ншим?",
+    "uaPron": "hiBA noVIY Sİniy ryukZAK DEvida ne taKIY koRİSnıy, yak yoHO staRA doROJnya SUMka, hoÇA vin vıhlyaDAye nabaHAto MENşım",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Isn't David's new blue backpack as useful as his old travel bag though it looks much smaller?",
+        "pron": "İzınt DEYvidz nyuu bluu BEKpek ez YUUSfıl ez hiz ould TREvıl beg dou it luks maç SMOolır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't David's new blue backpack as more useful as his old travel bag though it looks much smaller?",
+        "pron": "İzınt DEYvidz nyuu bluu BEKpek ez moor YUUSfıl ez hiz ould TREvıl beg dou it luks maç SMOolır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın ('useful') olmalıdır."
+      },
+      {
+        "en": "Is David's new blue backpack more useful than his old travel bag though it looks much smaller?",
+        "pron": "iz DEYvidz nyuu bluu BEKpek moor YUUSfıl den hiz ould TREvıl beg dou it luks maç SMOolır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, eski çantasından daha kullanışlı olup olmadığını sorar."
+      },
+      {
+        "en": "Isn't David's new blue backpack as useful than his old travel bag though it looks much smaller?",
+        "pron": "İzınt DEYvidz nyuu bluu BEKpek ez YUUSfıl den hiz ould TREvıl beg dou it luks maç SMOolır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Isn't Hannah's light gray suitcase the most practical bag for short weekend train trips this summer?",
+        "pron": "İzınt HEnız layt grey SUUTkeys dı moust PREKtıkıl beg for şoort Vİİkend treyn trips dis SAmır",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Hannah'nın açık gri bavulunu sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Olumsuz eşitlik sorusu sorarken 'Isn't + özne + as + yalın sıfat + as' (as useful as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'Isn't + subject + as + base adjective + as' (as useful as) in negative equality questions without 'more'.",
+    "expUA": "Для заперечного питання про рівність вживається 'Isn't + підмет + as + початковий прикметник + as' (as useful as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Where ... as + zarf + as) + Bağlaç (while)",
+    "tr": "Komşular evde dinlenirken Sarah ve Emily en sevdikleri şarkıları nerede Daniel kadar sessizce çalışırlar?",
+    "ua": "Де Са́ра та Е́мілі репети́рують свої́ улю́блені пісні́ так са́мо ти́хо, як Де́ніел, по́ки сусі́ди відпочива́ють удо́ма?",
+    "uaPron": "de SAra ta EmiLi repeTIruyut svoYİ uLYUbleni pisNİ tak SAmo TIho, yak DEniel, POkı suSİdı vidpoçıVAyut uDOma",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where do Sarah and Emily practice their favorite songs as quiet as Daniel while neighbors rest at home?",
+        "pron": "veer duu SErı end Emıli PREKtıs deır FEYvırıt songz ez KVAYıt ez DENyıl vayl NEYbırz rest et houm",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'practice' fiilini nitelemek için sıfat ('quiet') değil '-ly' takılı zarf ('quietly') kullanılmalıdır."
+      },
+      {
+        "en": "Where do Sarah and Emily practice their favorite songs more quietly than Daniel while neighbors rest at home?",
+        "pron": "veer duu SErı end Emıli PREKtıs deır FEYvırıt songz moor KVAYıtli den DENyıl vayl NEYbırz rest et houm",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Daniel'la eşitlik kıyaslaması yapmaz, ondan nerede daha sessiz çalıştıklarını sorar."
+      },
+      {
+        "en": "Where do Sarah and Emily practice their favorite songs as quietly as Daniel while neighbors rest at home?",
+        "pron": "veer duu SErı end Emıli PREKtıs deır FEYvırıt songz ez KVAYıtli ez DENyıl vayl NEYbırz rest et houm",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Sarah and Emily practice their favorite songs as quietly as Daniel while neighbors rest at home?",
+        "pron": "veer SErı end Emıli PREKtıs deır FEYvırıt songz ez KVAYıtli ez DENyıl vayl NEYbırz rest et houm",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('do') özneden ('Sarah and Emily') önce gelmelidir."
+      },
+      {
+        "en": "When do Lucas and Noah play their acoustic guitars as softly as Ryan in the evening?",
+        "pron": "ven duu LUUkıs end NOuı pley deır ıKUUStık giTAARZ ez SAFTli ez RAYın in di İİVning",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Lucas ve Noah'nın gitar çalmasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('practice') aynı sessizlikte yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as quietly as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as quietly as' with proper Wh- question word order ('Where do Sarah and Emily practice...') to ask about equal quietness.",
+    "expUA": "Щоб запитати, де дія виконується так само тихо, у правильному порядку слів питання вживається 'as quietly as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 5 (SORULAR: 89 - 93 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Zarf Eşitliği (as + zarf + as) + Bağlaç (Although)",
+    "tr": "Noah okul orkestrasına geçen ay katılmasına rağmen, flütü Rachel kadar akıcı bir şekilde çalar.",
+    "ua": "Хоча́ Но́а приєдна́вся до шкільно́го орке́стру мину́лого мі́сяця, він гра́є на фле́йті так са́мо пла́вно, як Ре́йчел.",
+    "uaPron": "hoÇA NOa prıyedNAVsya do şkilNOho orKEStru mıNUloho Mİsyatsya, vin HRAye na FLEYti tak SAmo PLAVno, yak REYçel",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Although Noah joined the school orchestra last month, he plays the flute as smoothly as Rachel.",
+        "pron": "oolDOU NOuı coynd dı skuul OORkıstrı lest manθ, hi pleyz dı fluut ez SMUUĐli ez REYçıl",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Although Noah joined the school orchestra last month, he plays the flute as smooth as Rachel.",
+        "pron": "oolDOU NOuı coynd dı skuul OORkıstrı lest manθ, hi pleyz dı fluut ez smuuđ ez REYçıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'plays' fiilini nitelemek için sıfat ('smooth') değil '-ly' takılı zarf ('smoothly') kullanılmalıdır."
+      },
+      {
+        "en": "Although Noah joined the school orchestra last month, he plays the flute as more smoothly as Rachel.",
+        "pron": "oolDOU NOuı coynd dı skuul OORkıstrı lest manθ, hi pleyz dı fluut ez moor SMUUĐli ez REYçıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('smoothly') gerekir."
+      },
+      {
+        "en": "Although Noah joined the school orchestra last month, he plays the flute more smoothly than his younger brother.",
+        "pron": "oolDOU NOuı coynd dı skuul OORkıstrı lest manθ, hi pleyz dı fluut moor SMUUĐli den hiz YANGgır BRAdır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak Rachel'la eşitlik değil, küçük erkek kardeşinden daha akıcı çaldığını bildirir."
+      },
+      {
+        "en": "Although Elena started piano lessons this spring, she reads new sheet music as quickly as her older cousin.",
+        "pron": "oolDOU eLEnı STAARtıd piEnou LEsınz dis spring, şi riidz nyuu şiit MYUUzik ez KVİKli ez hör OULdır KAzın",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Elena'nın nota okumasını anlatır; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('plays') aynı akıcılıkla yapıldığını anlatırken 'as + -ly zarfı + as' (as smoothly as) kalıbı kullanılır; araya 'more' eklenmez.",
+    "expEN": "Use 'as + -ly adverb + as' (as smoothly as) to show an action is performed equally smoothly without adding 'more'.",
+    "expUA": "Щоб показати, що дія виконується так само плавно, вживається 'as + прислівник на -ly + as' (as smoothly as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Sıfat Eşitliği (not as + sıfat + as) + Bağlaç (Because)",
+    "tr": "Sonbahar rüzgarı bugün oldukça şiddetli olduğu için, sahil feribotu her zamanki kadar rahat değildi.",
+    "ua": "Оскі́льки осі́нній ві́тер сього́дні був до́сить си́льним, берегови́й поро́м не був таки́м зручни́м, як зазвича́й.",
+    "uaPron": "osKİLkı oSİNniy Vİter syoHODni buv DOsıt SILnım, berehoVIY poROM ne buv taKIM zručNIM, yak zazvıÇAY",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Because the autumn wind was quite strong today, the coastal ferry was not as comfortabler as usual.",
+        "pron": "biKAZ di OOtım vind vaz kvayt strong tıDEY, dı KOUStıl FEri vaz nat ez KAMfırtıbılır ez YUUjuıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat konmaz; 'comfortable' uzun sıfatı yalın halde ('comfortable') kullanılmalıdır."
+      },
+      {
+        "en": "Because the autumn wind was quite strong today, the coastal ferry was not comfortable as usual.",
+        "pron": "biKAZ di OOtım vind vaz kvayt strong tıDEY, dı KOUStıl FEri vaz nat KAMfırtıbıl ez YUUjuıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' ('not as comfortable as') atlanamaz."
+      },
+      {
+        "en": "Because the autumn wind was quite strong today, the morning express train was much more comfortable than the ferry.",
+        "pron": "biKAZ di OOtım vind vaz kvayt strong tıDEY, dı MOORning iksPRES treyn vaz maç moor KAMfırtıbıl den dı FEri",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine ekspres trenin feribottan daha rahat olduğunu bildirir."
+      },
+      {
+        "en": "Because the autumn wind was quite strong today, the coastal ferry was not as comfortable as usual.",
+        "pron": "biKAZ di OOtım vind vaz kvayt strong tıDEY, dı KOUStıl FEri vaz nat ez KAMfırtıbıl ez YUUjuıl",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because the winter rain was very heavy yesterday, the mountain road was the most dangerous route in our valley.",
+        "pron": "biKAZ dı VİNtır reyn vaz VEri HEvi YEStırdey, dı MAUNtın roud vaz dı moust DEYNcırıs ruut in aur VEli",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak dünkü yağmurdan ve dağ yolundan söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Her zamanki kadar ... değildi' anlamı vermek için 'was not + as + yalın sıfat + as usual' (not as comfortable as usual) kalıbı kullanılır.",
+    "expEN": "Use 'was not + as + base adjective + as usual' (not as comfortable as usual) to show less comfort than normal.",
+    "expUA": "Щоб сказати «не був таким зручним, як зазвичай», вживається 'was not + as + прикметник + as usual'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Düzensiz Zarf Eşitlik Sorusu (Does ... as well as) + Bağlaç (when)",
+    "tr": "Takımımız hızlı rakiplere karşı oynadığında Daniel futbol topunu Liam kadar iyi pas atar mı?",
+    "ua": "Чи передає́ Де́ніел футбо́льний м'яч так са́мо до́бре, як Лі́ам, коли́ на́ша кома́нда гра́є про́ти шви́дких супе́рників?",
+    "uaPron": "çı peredaYE DEniel futBOLnıy myaç tak SAmo DObre, yak Lİam, koLI NAşa koMANda HRAye PROtı şvıdKIH suPERnıkiv",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Does Daniel pass the soccer ball as good as Liam when our team plays against fast opponents?",
+        "pron": "daz DENyıl pes dı SAkır bool ez gud ez Lİım ven aur tiim pleyz ıGENST fest ıPOUnınts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'good' bir sıfattır; 'pass' fiilini nitelemek için düzensiz zarf olan 'well' ('as well as') kullanılmalıdır."
+      },
+      {
+        "en": "Does Daniel pass the soccer ball better than Liam when our team plays against fast opponents?",
+        "pron": "daz DENyıl pes dı SAkır bool BEtır den Lİım ven aur tiim pleyz ıGENST fest ıPOUnınts",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Liam'dan daha iyi pas atıp atmadığını sorar."
+      },
+      {
+        "en": "Does Daniel pass the soccer ball as well as Liam when our team plays against fast opponents?",
+        "pron": "daz DENyıl pes dı SAkır bool ez vel ez Lİım ven aur tiim pleyz ıGENST fest ıPOUnınts",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Daniel pass the soccer ball as better as Liam when our team plays against fast opponents?",
+        "pron": "daz DENyıl pes dı SAkır bool ez BEtır ez Lİım ven aur tiim pleyz ıGENST fest ıPOUnınts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına karşılaştırma hali ('better') konmaz; yalın zarf ('well') gerekir."
+      },
+      {
+        "en": "Does Sarah serve the tennis ball as strongly as David during important weekend matches at the club?",
+        "pron": "daz SErı sörv dı TEnıs bool ez STRONGli ez DEYvid DYUUring imPOORtınt Vİİkend MEçız et dı klab",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sarah'nın tenis servisinden söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('pass') aynı kalitede yapıldığını sorarken sıfat ('good') değil düzensiz zarf ('well') kullanılır: 'as well as'.",
+    "expEN": "Use the irregular adverb 'well' instead of 'good' to ask if an action is done equally well: 'as well as'.",
+    "expUA": "Щоб запитати, чи дія виконується так само добре, замість прикметника 'good' вживається прислівник 'well': 'as well as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitlik Sorusu (Aren't ... as + zarf + as) + Bağlaç (before)",
+    "tr": "Sabah uçuşları kalkmadan önce Kevin ve Ryan her seyahat belgesini Emily kadar dikkatli kontrol etmiyorlar mı?",
+    "ua": "Хіба́ Ке́він і Ра́ян не перевіря́ють ко́жен доро́жній докуме́нт так са́мо ува́жно, як Е́мілі, пе́ред ви́льотом їхнього ра́нкового ре́йсу?",
+    "uaPron": "hiBA KEvin i RAyan ne pereviRYAyut KOjen doROJnıy dokuMENT tak SAmo uVAJno, yak EmiLi, PEred VIlyotom YİHnyoho RANkovoho REYsu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Aren't Kevin and Ryan checking every travel document as careful as Emily before their morning flight leaves?",
+        "pron": "AARınt KEvin end RAYın ÇEking EVri TREvıl DAAkyumınt ez KEIRful ez Emıli biFOOR deır MOORning flayt liivz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'checking' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "Are Kevin and Ryan checking every travel document more carefully than Emily before their morning flight leaves?",
+        "pron": "aar KEvin end RAYın ÇEking EVri TREvıl DAAkyumınt moor KEIRfuli den Emıli biFOOR deır MOORning flayt liivz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, Emily'den daha dikkatli kontrol edip etmediklerini sorar."
+      },
+      {
+        "en": "Aren't Kevin and Ryan checking every travel document as more carefully as Emily before their morning flight leaves?",
+        "pron": "AARınt KEvin end RAYın ÇEking EVri TREvıl DAAkyumınt ez moor KEIRfuli ez Emıli biFOOR deır MOORning flayt liivz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi eklenmez; yalın zarf ('carefully') gerekir."
+      },
+      {
+        "en": "Aren't Lucas and Elena packing their heavy backpacks as neatly as Rachel before the evening train arrives?",
+        "pron": "AARınt LUUkıs end eLEnı PEking deır HEvi BEKpeks ez NİİTli ez REYçıl biFOOR di İİVning treyn ıRAYVZ",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Lucas ve Elena'nın sırt çantalarını toplamasını sorar; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Aren't Kevin and Ryan checking every travel document as carefully as Emily before their morning flight leaves?",
+        "pron": "AARınt KEvin end RAYın ÇEking EVri TREvıl DAAkyumınt ez KEIRfuli ez Emıli biFOOR deır MOORning flayt liivz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Çoğul öznelerle şimdiki zamanda olumsuz zarf eşitlik sorusu sorarken 'Aren't + özne + fiil-ing + as + zarf + as' (as carefully as) kalıbı kullanılır.",
+    "expEN": "With plural subjects in present continuous, ask negative equality questions using 'Aren't + subject + verb-ing + as + adverb + as'.",
+    "expUA": "З підметами у множині в теперішньому тривалому часі заперечне питання будується за схемою 'Aren't + підмет + дієслово-ing + as + прислівник + as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Sıfat Eşitliği Sorusu (How ... as + sıfat + as) + Bağlaç (after)",
+    "tr": "Hannah final sınavı hakkında beklenmedik haberler duyduktan sonra nasıl Sophia kadar sakin kalır?",
+    "ua": "Як Ха́нна залиша́ється тако́ю ж спокі́йною, як Софі́я, пі́сля того́ як чу́є несподі́вані нови́ни про свій фіна́льний і́спит?",
+    "uaPron": "yak HANna zalıŞAyetsya taKOyu j spoKİYnoyu, yak soFİya, Pİslya TOho yak ÇUye nespoDİvani noVInı pro sviy fiNALnıy İSpıt",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How does Hannah stay as calmer as Sophia after she hears unexpected news about her final exam?",
+        "pron": "hau daz HEnı stey ez KAAMır ez souFİya EFtır şi hiırz aniksPEKtıd nyuuz ıBAUT hör FAYnıl igZEM",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('calmer') konmaz; yalın hal ('calm') gerekir."
+      },
+      {
+        "en": "How does Hannah stay as calm as Sophia after she hears unexpected news about her final exam?",
+        "pron": "hau daz HEnı stey ez kaam ez souFİya EFtır şi hiırz aniksPEKtıd nyuuz ıBAUT hör FAYnıl igZEM",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How does Hannah stay calmer than Sophia after she hears unexpected news about her final exam?",
+        "pron": "hau daz HEnı stey KAAMır den souFİya EFtır şi hiırz aniksPEKtıd nyuuz ıBAUT hör FAYnıl igZEM",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Sophia'yla eşitlik kıyaslaması yapmaz, ondan nasıl daha sakin kaldığını sorar."
+      },
+      {
+        "en": "How Hannah stays as calm as Sophia after she hears unexpected news about her final exam?",
+        "pron": "hau HEnı steyz ez kaam ez souFİya EFtır şi hiırz aniksPEKtıd nyuuz ıBAUT hör FAYnıl igZEM",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('Hannah') önce gelmelidir."
+      },
+      {
+        "en": "Why does David feel as excited as Ryan before their school team plays in the final match?",
+        "pron": "vay daz DEYvid fiil ez ikSAYtıd ez RAYın biFOOR deır skuul tiim pleyz in dı FAYnıl meç",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak David'in final maçından önce neden heyecanlı hissettiğini sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Stay' bağ fiilinden sonra durum bildiren yalın sıfat gelir; Wh- eşitlik sorusunda 'How + does + özne + stay + as calm as' kalıbı kullanılır.",
+    "expEN": "Use a base adjective after the linking verb 'stay'; form Wh- equality questions with 'How + does + subject + stay + as calm as'.",
+    "expUA": "Після дієслова-зв'язки 'stay' вживається початковий прикметник; у питанні використовується 'How + does + підмет + stay + as calm as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 6 (SORULAR: 94 - 98 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Sıfat Eşitliği (as + sıfat + as) + Bağlaç (Even though)",
+    "tr": "Yerel müze oldukça eski olmasına rağmen, aydınlık sergi salonları bizimkiler kadar temizdir.",
+    "ua": "Хоча́ місце́вий музе́й до́сить стари́й, його́ сві́тлі виставко́ві за́ли такі́ ж чи́сті, як на́ші.",
+    "uaPron": "hoÇA misTSEvıy muZEY DOsıt staRIY, yoHO SVİTli vıstavKOvi ZAli taKİ j ÇİSti, yak NAşi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Even though the local museum is quite old, its bright exhibition halls are as cleaner as ours.",
+        "pron": "İİvın dou dı LOUkıl myuuZİİım iz kvayt ould, its brayt eksiBİşın hoolz aar ez KLİİnır ez aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('cleaner') konmaz; yalın hal ('clean') gerekir."
+      },
+      {
+        "en": "Even though the local museum is quite old, its bright exhibition halls are as clean as ours.",
+        "pron": "İİvın dou dı LOUkıl myuuZİİım iz kvayt ould, its brayt eksiBİşın hoolz aar ez kliin ez aurz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Even though the local museum is quite old, its bright exhibition halls are as clean than ours.",
+        "pron": "İİvın dou dı LOUkıl myuuZİİım iz kvayt ould, its brayt eksiBİşın hoolz aar ez kliin den aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak karşılaştırma bağlacı 'than' değil tekrar 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Even though the local museum is quite old, its bright exhibition halls are much cleaner than the old city library.",
+        "pron": "İİvın dou dı LOUkıl myuuZİİım iz kvayt ould, its brayt eksiBİşın hoolz aar maç KLİİnır den di ould Sİti LAYbreri",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, eski şehir kütüphanesinden daha temiz olduğunu bildirir."
+      },
+      {
+        "en": "Even though the modern art gallery is quite small, its white rooms are the brightest spaces in our town.",
+        "pron": "İİvın dou dı MAdırn aart GElıri iz kvayt smool, its vayt ruumz aar dı BRAYtıst SPEYsız in aur taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak modern sanat galerisinin beyaz odalarından söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "İki mekanın aynı temizlik düzeyine sahip olduğunu anlatırken 'as + yalın sıfat + as' (as clean as) kalıbı kullanılır; araya '-er' eki girmez.",
+    "expEN": "Use 'as + base adjective + as' (as clean as) to express equal cleanliness between two places without adding '-er'.",
+    "expUA": "Щоб виразити однакову чистоту двох місць, вживається 'as + початковий прикметник + as' (as clean as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not as + zarf + as) + Bağlaç (Because)",
+    "tr": "Maç sırasında şiddetli yağmur başladığı için, Lucas yaşça büyük takım arkadaşı kadar hızlı koşmadı.",
+    "ua": "Оскі́льки під час ма́тчу поча́вся си́льний дощ, Лу́кас не біг так шви́дко, як його́ ста́рший партне́р по кома́нді.",
+    "uaPron": "osKİLkı pid ças MATçu poÇAVsya SILnıy doşç, LUkas ne bih tak ŞVIDko, yak yoHO STARşıy partNER po koMANdi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Because heavy rain started during the match, Lucas did not run as faster as his older teammate.",
+        "pron": "biKAZ HEvi reyn STAARtıd DYUUring dı meç, LUUkıs did nat ran ez FAStır ez hiz OULdır TİİMmeyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış kelime ('faster') konmaz; yalın zarf ('fast') gerekir."
+      },
+      {
+        "en": "Because heavy rain started during the match, Lucas did not run fast as his older teammate.",
+        "pron": "biKAZ HEvi reyn STAARtıd DYUUring dı meç, LUUkıs did nat ran fest ez hiz OULdır TİİMmeyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında zarftan önceki ilk 'as' ('not as fast as') atlanamaz."
+      },
+      {
+        "en": "Because heavy rain started during the match, his older teammate ran much faster than Lucas on the wet field.",
+        "pron": "biKAZ HEvi reyn STAARtıd DYUUring dı meç, hiz OULdır TİİMmeyt ren maç FAStır den LUUkıs aan dı vet fiild",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine takım arkadaşının daha hızlı koştuğunu bildirir."
+      },
+      {
+        "en": "Because the sunny weather returned before noon, David cycled the fastest among all young riders in the park.",
+        "pron": "biKAZ dı SAni VEdır riTÖRND biFOOR nuun, DEYvid SAYkıld dı FAStıst ıMANG ool yang RAYdırz in dı paark",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak David'in parkta en hızlı bisiklet süren kişi olduğunu söyler; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Because heavy rain started during the match, Lucas did not run as fast as his older teammate.",
+        "pron": "biKAZ HEvi reyn STAARtıd DYUUring dı meç, LUUkıs did nat ran ez fest ez hiz OULdır TİİMmeyt",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Fast' hem sıfat hem zarf olarak yalın kullanılır ('fastly' yoktur); olumsuz zarf eşitliğinde 'did not + fiil + as fast as' kalıbı kurulur.",
+    "expEN": "'Fast' acts as both an adjective and an adverb; use 'did not + verb + as fast as' for negative adverb equality.",
+    "expUA": "'Fast' є і прикметником, і прислівником; для заперечної рівності дії вживається 'did not + дієслово + as fast as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Bağlaç (before)",
+    "tr": "Sabah trenine binmeden önce Emily küçük seyahat çantasını Rachel kadar dikkatli bir şekilde toplar mı?",
+    "ua": "Чи паку́є Е́мілі свою́ мале́ньку доро́жню су́мку так са́мо ува́жно, як Ре́йчел, пе́ред тим як вони́ ся́дуть на ра́нковий по́тяг?",
+    "uaPron": "çı paKUye EmiLi svoYU maLENku doROJnyu SUMku tak SAmo uVAJno, yak REYçel, PEred tım yak voNI SYAdut na RANkovıy POtyah",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does Emily pack her small travel bag as carefully as Rachel before they catch the morning train?",
+        "pron": "daz Emıli pek hör smool TREvıl beg ez KEIRfuli ez REYçıl biFOOR dey keç dı MOORning treyn",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Emily pack her small travel bag as careful as Rachel before they catch the morning train?",
+        "pron": "daz Emıli pek hör smool TREvıl beg ez KEIRful ez REYçıl biFOOR dey keç dı MOORning treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'pack' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "Does Emily pack her small travel bag more carefully than Rachel before they catch the morning train?",
+        "pron": "daz Emıli pek hör smool TREvıl beg moor KEIRfuli den REYçıl biFOOR dey keç dı MOORning treyn",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Rachel'dan daha dikkatli toplayıp toplamadığını sorar."
+      },
+      {
+        "en": "Does Emily pack her small travel bag as carefully than Rachel before they catch the morning train?",
+        "pron": "daz Emıli pek hör smool TREvıl beg ez KEIRfuli den REYçıl biFOOR dey keç dı MOORning treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Sophia check her heavy suitcase as quickly as Sarah before they enter the busy airport gate?",
+        "pron": "daz souFİya çek hör HEvi SUUTkeys ez KVİKli ez SErı biFOOR dey ENtır dı Bİzi ERpoort geyt",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sophia ve Sarah'nın havaalanı kapısından geçmesini sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('pack') aynı dikkatle yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as carefully as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as carefully as) to ask if an action is performed equally carefully.",
+    "expUA": "Щоб запитати, чи дія виконується так само уважно, вживається 'Does + підмет + дієслово + as + прислівник + as' (as carefully as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Aren't ... as + sıfat + as)",
+    "tr": "Bahçemizdeki bu taze yeşil sebzeler pazardaki pahalı olanlar kadar lezzetli değil midir?",
+    "ua": "Хіба́ ці сві́жі зеле́ні о́вочі з на́шого са́ду не такі́ смачні́, як дорогі́ на ри́нку?",
+    "uaPron": "hiBA tsi SVİji zeLEni Ovoçi z NAşoho SAdu ne taKİ smačNİ, yak doroHİ na RİNku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Aren't these fresh green vegetables from our garden as tastier as the expensive ones at the market?",
+        "pron": "AARınt diiz freş griin VECtıbılz fram aur GAARdın ez TEYStiır ez di iksPENsiv vanz et dı MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına '-ier' almış sıfat ('tastier') konmaz; yalın hal ('tasty') gerekir."
+      },
+      {
+        "en": "Are these fresh green vegetables from our garden tastier than the expensive ones at the market?",
+        "pron": "aar diiz freş griin VECtıbılz fram aur GAARdın TEYStiır den di iksPENsiv vanz et dı MAARkıt",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, pazardakilerden daha lezzetli olup olmadığını sorar."
+      },
+      {
+        "en": "Aren't these fresh green vegetables from our garden as tasty as the expensive ones at the market?",
+        "pron": "AARınt diiz freş griin VECtıbılz fram aur GAARdın ez TEYSti ez di iksPENsiv vanz et dı MAARkıt",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't these fresh green vegetables from our garden as tasty than the expensive ones at the market?",
+        "pron": "AARınt diiz freş griin VECtıbılz fram aur GAARdın ez TEYSti den di iksPENsiv vanz et dı MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Aren't the sweet red strawberries from our small farm the freshest berries at the weekend market?",
+        "pron": "AARınt dı sviit red STROOberiz fram aur smool faarm dı FREşıst BEriz et dı Vİİkend MAARkıt",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak çiftlikteki kırmızı çileklerin en taze meyve olup olmadığını sorar."
+      }
+    ],
+    "expTR": "Çoğul öznelerle olumsuz eşitlik sorusu sorarken 'Aren't + özne + as + yalın sıfat + as' (as tasty as) kalıbı kullanılır.",
+    "expEN": "With plural subjects, ask negative equality questions using 'Aren't + subject + as + base adjective + as' (as tasty as).",
+    "expUA": "З підметами у множині для заперечного питання про рівність вживається 'Aren't + підмет + as + прикметник + as' (as tasty as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (How ... as + zarf + as) + Bağlaç (while)",
+    "tr": "Genç öğrenciler sınıfta dinlerken Ryan zor matematik problemlerini nasıl Daniel kadar sabırlı bir şekilde açıklar?",
+    "ua": "Як Ра́ян поясню́є складні́ математи́чні зада́чі так са́мо терпля́че, як Де́ніел, по́ки моло́дші у́чні слу́хають у кла́сі?",
+    "uaPron": "yak RAyan poYASnyuye skladNİ matemaTIÇni zaDAçi tak SAmo terPLYAçe, yak DEniel, POkı moLODşi UÇni SLUhayut u KLAsi",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "How does Ryan explain difficult math problems as patient as Daniel while younger students listen in class?",
+        "pron": "hau daz RAYın iksPLEYN Dİfıkılt meθ PRAblımz ez PEYşınt ez DENyıl vayl YANGgır STYUUdınts Lİsın in kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'explain' fiilini nitelemek için sıfat ('patient') değil '-ly' takılı zarf ('patiently') kullanılmalıdır."
+      },
+      {
+        "en": "How does Ryan explain difficult math problems more patiently than Daniel while younger students listen in class?",
+        "pron": "hau daz RAYın iksPLEYN Dİfıkılt meθ PRAblımz moor PEYşıntli den DENyıl vayl YANGgır STYUUdınts Lİsın in kles",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Daniel'la eşitlik kıyaslaması yapmaz, ondan nasıl daha sabırlı açıkladığını sorar."
+      },
+      {
+        "en": "How Ryan explains difficult math problems as patiently as Daniel while younger students listen in class?",
+        "pron": "hau RAYın iksPLEYNZ Dİfıkılt meθ PRAblımz ez PEYşıntli ez DENyıl vayl YANGgır STYUUdınts Lİsın in kles",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('Ryan') önce gelmelidir."
+      },
+      {
+        "en": "How does Ryan explain difficult math problems as patiently as Daniel while younger students listen in class?",
+        "pron": "hau daz RAYın iksPLEYN Dİfıkılt meθ PRAblımz ez PEYşıntli ez DENyıl vayl YANGgır STYUUdınts Lİsın in kles",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why does Hannah solve difficult science exercises as accurately as Noah during our afternoon study group?",
+        "pron": "vay daz HEnı salv Dİfıkılt SAYıns EKsırsayzız ez EKyurıtli ez NOuı DYUUring aur eftırNUUN STAdi gruup",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Hannah'nın fen alıştırmalarını çözmesini sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('explain') aynı sabırla yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as patiently as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as patiently as' with proper Wh- question word order ('How does Ryan explain...') to ask about equal patience.",
+    "expUA": "Щоб запитати, як дія виконується так само терпляче, у правильному порядку слів питання вживається 'as patiently as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 7 (SORULAR: 99 - 103 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Sıfat Eşitliği (as + sıfat + as) + Bağlaç (Because)",
+    "tr": "Dağ patikası çok dik olduğu için, dönüş yürüyüşü tam olarak tırmanış kadar yorucu hissettirdi.",
+    "ua": "Оскі́льки гірська́ сте́жка була́ ду́же круто́ю, зворо́тна прогу́лянка відчува́лася тако́ю ж висна́жливою, як і підйо́м.",
+    "uaPron": "osKİLkı hirsKA STEJka buLA DUje kruTOyu, zvoROTna proHULyanka vidçuVAlasya taKOyu j vısNAJlıvoyu, yak i pidYOM",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Because the mountain trail was very steep, the return walk felt just as more tiring as the climb.",
+        "pron": "biKAZ dı MAUNtın treyl vaz VEri stiip, dı riTÖRN vook felt cast ez moor TAYıring ez dı klaym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın halde ('tiring') kullanılmalıdır."
+      },
+      {
+        "en": "Because the mountain trail was very steep, the return walk felt just as tiring than the climb.",
+        "pron": "biKAZ dı MAUNtın treyl vaz VEri stiip, dı riTÖRN vook felt cast ez TAYıring den dı klaym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak karşılaştırma bağlacı 'than' değil tekrar 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Because the mountain trail was very steep, the return walk felt just as tiring as the climb.",
+        "pron": "biKAZ dı MAUNtın treyl vaz VEri stiip, dı riTÖRN vook felt cast ez TAYıring ez dı klaym",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because the mountain trail was very steep, the return walk felt much more tiring than the morning climb.",
+        "pron": "biKAZ dı MAUNtın treyl vaz VEri stiip, dı riTÖRN vook felt maç moor TAYıring den dı MOORning klaym",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, sabah tırmanışından daha yorucu hissettirdiğini bildirir."
+      },
+      {
+        "en": "Because the rocky valley path was very long, yesterday's hike was the most tiring trip of our vacation.",
+        "pron": "biKAZ dı RAki VEli peθ vaz VEri long, YEStırdeyz hayk vaz dı moust TAYıring trip ov aur veyKEYşın",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak dünkü yürüyüşün tatilin en yorucu gezisi olduğunu söyler; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "İki deneyimin aynı derecede yorucu olduğunu vurgularken 'just as + yalın sıfat + as' (just as tiring as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'just as + base adjective + as' (just as tiring as) to emphasize equal tiredness without adding 'more'.",
+    "expUA": "Для підкреслення однакової втоми вживається конструкція 'just as + початковий прикметник + as' (just as tiring as) без 'more'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not as + zarf + as) + Bağlaç (Although)",
+    "tr": "Hannah her akşam pratik yapmasına rağmen, piyanoyu ablası kadar kendinden emin bir şekilde çalmadı.",
+    "ua": "Хоча́ Ха́нна тренува́лася щове́чора, вона́ не гра́ла на піані́но так са́мо впе́внено, як її́ ста́рша сестра́.",
+    "uaPron": "hoÇA HANna trenuVAlasya şçoVEçora, voNA ne HRAla na piaNİno tak SAmo VPEVneno, yak yiYİ STARşa seSTRA",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Although Hannah practiced every evening, she did not play the piano as confidently as her older sister.",
+        "pron": "oolDOU HEnı PREKtıst EVri İİVning, şi did nat pley dı piEnou ez KANfıdıntli ez hör OULdır SİStır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Although Hannah practiced every evening, she did not play the piano as confident as her older sister.",
+        "pron": "oolDOU HEnı PREKtıst EVri İİVning, şi did nat pley dı piEnou ez KANfıdınt ez hör OULdır SİStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'play' fiilini nitelemek için sıfat ('confident') değil '-ly' takılı zarf ('confidently') kullanılmalıdır."
+      },
+      {
+        "en": "Although Hannah practiced every evening, she did not play the piano as more confidently as her older sister.",
+        "pron": "oolDOU HEnı PREKtıst EVri İİVning, şi did nat pley dı piEnou ez moor KANfıdıntli ez hör OULdır SİStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('confidently') gerekir."
+      },
+      {
+        "en": "Although Hannah practiced every evening, her older sister still played the piano more confidently than her.",
+        "pron": "oolDOU HEnı PREKtıst EVri İİVning, hör OULdır SİStır stil pleyd dı piEnou moor KANfıdıntli den hör",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine ablasının daha kendinden emin çaldığını bildirir."
+      },
+      {
+        "en": "Although Elena studied every weekend, she did not speak French as fluently as her cousin in class.",
+        "pron": "oolDOU eLEnı STAdid EVri Vİİkend, şi did nat spiik frenç ez FLUUıntli ez hör KAzın in kles",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Elena'nın Fransızca konuşmasından söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('play') aynı özgüvenle yapılmadığını anlatırken 'did not + fiil + as + -ly zarfı + as' (as confidently as) kalıbı kullanılır.",
+    "expEN": "Use 'did not + verb + as + -ly adverb + as' (as confidently as) to show an action was not performed with equal confidence.",
+    "expUA": "Щоб вказати, що дія ('play') виконувалася не так впевнено, вживається 'did not + дієслово + as + прислівник на -ly + as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Bağlaç (when)",
+    "tr": "David garajda çalıştığında eski ahşap sandalyeleri büyükbabası kadar dikkatli bir şekilde onarır mı?",
+    "ua": "Чи ремонту́є Де́від старі́ дерев'я́ні стільці́ так са́мо ува́жно, як його́ діду́сь, коли́ працю́є в гаражі́?",
+    "uaPron": "çı remonTUye DEvid staRİ derevYAni stilTSİ tak SAmo uVAJno, yak yoHO diDUS, koLI praTSYUye v haraJİ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does David repair old wooden chairs as careful as his grandfather when he works in the garage?",
+        "pron": "daz DEYvid riPEIR ould VUdın çeırz ez KEIRful ez hiz GRENDfaadır ven hi vörks in dı gıRAAJ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'repair' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "Does David repair old wooden chairs more carefully than his grandfather when he works in the garage?",
+        "pron": "daz DEYvid riPEIR ould VUdın çeırz moor KEIRfuli den hiz GRENDfaadır ven hi vörks in dı gıRAAJ",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, büyükbabasından daha dikkatli onarıp onarmadığını sorar."
+      },
+      {
+        "en": "Does David repair old wooden chairs as carefully than his grandfather when he works in the garage?",
+        "pron": "daz DEYvid riPEIR ould VUdın çeırz ez KEIRfuli den hiz GRENDfaadır ven hi vörks in dı gıRAAJ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Kevin clean his small blue bicycle as neatly as his brother when they return from school?",
+        "pron": "daz KEvin kliin hiz smool bluu BAYsıkıl ez NİİTli ez hiz BRAdır ven dey riTÖRN fram skuul",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Kevin'ın bisikletini temizlemesini sorar; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "Does David repair old wooden chairs as carefully as his grandfather when he works in the garage?",
+        "pron": "daz DEYvid riPEIR ould VUdın çeırz ez KEIRfuli ez hiz GRENDfaadır ven hi vörks in dı gıRAAJ",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir eylemin ('repair') aynı dikkatle yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as carefully as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as carefully as) to ask if an action is performed equally carefully.",
+    "expUA": "Щоб запитати, чи дія виконується так само уважно, вживається 'Does + підмет + дієслово + as + прислівник + as' (as carefully as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Isn't ... as + sıfat + as) + Bağlaç (though)",
+    "tr": "Bileti daha ucuza mal olmasına rağmen yeni sahil otobüs hattı sabah treni kadar elverişli değil midir?",
+    "ua": "Хіба́ нови́й берегови́й авто́бусний маршру́т не таки́й зручни́й, як ра́нковий по́тяг, хоча́ квито́к ко́штує деше́вше?",
+    "uaPron": "hiBA noVIY berehoVIY avTObusnıy marŞRUT ne taKIY zručNIY, yak RANkovıy POtyah, hoÇA kvıTOK KOŞtuye deŞEVşe",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Isn't the new coastal bus route as more convenient as the morning train though the ticket costs less?",
+        "pron": "İzınt dı nyuu KOUStıl bas ruut ez moor kınVİİnyınt ez dı MOORning treyn dou dı Tİkıt kosts les",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın ('convenient') olmalıdır."
+      },
+      {
+        "en": "Isn't the new coastal bus route as convenient as the morning train though the ticket costs less?",
+        "pron": "İzınt dı nyuu KOUStıl bas ruut ez kınVİİnyınt ez dı MOORning treyn dou dı Tİkıt kosts les",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Is the new coastal bus route more convenient than the morning train though the ticket costs less?",
+        "pron": "iz dı nyuu KOUStıl bas ruut moor kınVİİnyınt den dı MOORning treyn dou dı Tİkıt kosts les",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, sabah treninden daha elverişli olup olmadığını sorar."
+      },
+      {
+        "en": "Isn't the new coastal bus route as convenient than the morning train though the ticket costs less?",
+        "pron": "İzınt dı nyuu KOUStıl bas ruut ez kınVİİnyınt den dı MOORning treyn dou dı Tİkıt kosts les",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Isn't the fast airport express train the most convenient transport for busy travelers in our city today?",
+        "pron": "İzınt dı fest EERport iksPRES treyn dı moust kınVİİnyınt TRENSport for Bİzi TREvılır in aur Sİti tıDEY",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak havaalanı ekspres treninin en elverişli ulaşım olup olmadığını sorar."
+      }
+    ],
+    "expTR": "Olumsuz eşitlik sorusu sorarken 'Isn't + özne + as + yalın sıfat + as' (as convenient as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'Isn't + subject + as + base adjective + as' (as convenient as) in negative equality questions without 'more'.",
+    "expUA": "Для заперечного питання про рівність вживається 'Isn't + підмет + as + початковий прикметник + as' (as convenient as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Where ... as + zarf + as) + Bağlaç (while)",
+    "tr": "Sınıf arkadaşları not alırken Liam ve Noah İngilizce konuşmalarını nerede Sarah kadar net bir şekilde çalışırlar?",
+    "ua": "Де Лі́ам і Но́а репети́рують свої́ англі́йські промо́ви так са́мо чі́тко, як Са́ра, по́ки однокла́сники ро́блять нота́тки?",
+    "uaPron": "de Lİam i NOa repeTIruyut svoYİ anhLİYski proMOvı tak SAmo ÇİTko, yak SAra, POkı odnoKLASnıkı ROBlyat noTATkı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where do Liam and Noah practice their English speeches as clear as Sarah while classmates take notes?",
+        "pron": "veer duu Lİım end NOuı PREKtıs deır İNGgliş SPİİçız ez kliır ez SErı vayl KLESmeyts teyk nouts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'practice' fiilini nitelemek için sıfat ('clear') değil '-ly' takılı zarf ('clearly') kullanılmalıdır."
+      },
+      {
+        "en": "Where do Liam and Noah practice their English speeches more clearly than Sarah while classmates take notes?",
+        "pron": "veer duu Lİım end NOuı PREKtıs deır İNGgliş SPİİçız moor KLİIrli den SErı vayl KLESmeyts teyk nouts",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Sarah'yla eşitlik kıyaslaması yapmaz, ondan nerede daha net çalıştıklarını sorar."
+      },
+      {
+        "en": "Where Liam and Noah practice their English speeches as clearly as Sarah while classmates take notes?",
+        "pron": "veer Lİım end NOuı PREKtıs deır İNGgliş SPİİçız ez KLİIrli ez SErı vayl KLESmeyts teyk nouts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('do') özneden ('Liam and Noah') önce gelmelidir."
+      },
+      {
+        "en": "Where do Liam and Noah practice their English speeches as clearly as Sarah while classmates take notes?",
+        "pron": "veer duu Lİım end NOuı PREKtıs deır İNGgliş SPİİçız ez KLİIrli ez SErı vayl KLESmeyts teyk nouts",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When do Emily and Rachel review their history lessons as quietly as Daniel in the school library?",
+        "pron": "ven duu Emıli end REYçıl riVYUU deır HİStıri LEsınz ez KVAYıtli ez DENyıl in dı skuul LAYbreri",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Emily ve Rachel'ın tarih derslerini ne zaman tekrar ettiğini sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('practice') aynı netlikte yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as clearly as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as clearly as' with proper Wh- question word order ('Where do Liam and Noah practice...') to ask about equal clarity.",
+    "expUA": "Щоб запитати, де дія виконується так само чітко, у правильному порядку слів питання вживається 'as clearly as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 8 (SORULAR: 104 - 108 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Sıfat Eşitliği (as + sıfat + as) + Bağlaç (Even though)",
+    "tr": "Yerel marketimiz oldukça küçük olmasına rağmen, taze meyvesi onlarınki kadar uygun fiyatlıdır.",
+    "ua": "Хоча́ наш місце́вий проду́ктовий магази́н до́сить мале́нький, його́ сві́жі фру́кти такі́ ж досту́пні за ціно́ю, як їхні.",
+    "uaPron": "hoÇA naş misTSEvıy produkTOvıy mahaZİN DOsıt maLENkıy, yoHO SVİji FRUKtı taKİ j doSTUPni za tsiNOyu, yak YİHni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Even though our local grocery store is quite small, its fresh fruit is as more affordable as theirs.",
+        "pron": "İİvın dou aur LOUkıl GROUsıri stoor iz kvayt smool, its freş fruut iz ez moor ıFOORdıbıl ez deırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın halde ('affordable') kullanılmalıdır."
+      },
+      {
+        "en": "Even though our local grocery store is quite small, its fresh fruit is as affordable than theirs.",
+        "pron": "İİvın dou aur LOUkıl GROUsıri stoor iz kvayt smool, its freş fruut iz ez ıFOORdıbıl den deırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak karşılaştırma bağlacı 'than' değil tekrar 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Even though our local grocery store is quite small, its fresh fruit is as affordable as theirs.",
+        "pron": "İİvın dou aur LOUkıl GROUsıri stoor iz kvayt smool, its freş fruut iz ez ıFOORdıbıl ez deırz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Even though our local grocery store is quite small, its fresh fruit is much more affordable than the big supermarket.",
+        "pron": "İİvın dou aur LOUkıl GROUsıri stoor iz kvayt smool, its freş fruut iz maç moor ıFOORdıbıl den dı big SUUpırmarkıt",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, büyük süpermarketten daha uygun fiyatlı olduğunu bildirir."
+      },
+      {
+        "en": "Even though our corner fruit shop is quite busy, its sweet red apples are the cheapest berries in town.",
+        "pron": "İİvın dou aur KOORnır fruut şap iz kvayt Bİzi, its sviit red Epılz aar dı Çİİpıst BEriz in taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak köşe manavındaki kırmızı elmalardan söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "İki yerin ürünlerinin aynı fiyat düzeyinde olduğunu anlatırken 'as + yalın sıfat + as' (as affordable as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'as + base adjective + as' (as affordable as) to express equal affordability between two stores without 'more'.",
+    "expUA": "Щоб виразити однакову доступність цін у двох магазинах, вживається 'as + початковий прикметник + as' (as affordable as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not as + zarf + as) + Bağlaç (Because)",
+    "tr": "Akşam feribotu sis yüzünden geciktiği için, Ryan arkadaşları kadar erken varmadı.",
+    "ua": "Оскі́льки вечі́рній поро́м затрима́вся че́рез тума́н, Ра́ян не прибу́в так са́мо ра́но, як його́ дру́зі.",
+    "uaPron": "osKİLkı veÇİRniy poROM zaTRİmavsya ÇErez tuMAN, RAyan ne prıBUV tak SAmo RAno, yak yoHO DRUzi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Because the evening ferry was delayed by fog, Ryan did not arrive as early as his friends.",
+        "pron": "biKAZ di İİVning FEri vaz diLEYD bay fog, RAYın did nat ıRAYv ez ÖRli ez hiz frendz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because the evening ferry was delayed by fog, Ryan did not arrive as earlier as his friends.",
+        "pron": "biKAZ di İİVning FEri vaz diLEYD bay fog, RAYın did nat ıRAYv ez ÖRliır ez hiz frendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-ier' almış zarf ('earlier') konmaz; yalın hal ('early') gerekir."
+      },
+      {
+        "en": "Because the evening ferry was delayed by fog, Ryan did not arrive early as his friends.",
+        "pron": "biKAZ di İİVning FEri vaz diLEYD bay fog, RAYın did nat ıRAYv ÖRli ez hiz frendz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında zarftan önceki ilk 'as' ('not as early as') atlanamaz."
+      },
+      {
+        "en": "Because the evening ferry was delayed by fog, his friends arrived much earlier than Ryan at the station.",
+        "pron": "biKAZ di İİVning FEri vaz diLEYD bay fog, hiz frendz ıRAYVD maç ÖRliır den RAYın et dı STEYşın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine arkadaşlarının Ryan'dan daha erken vardığını bildirir."
+      },
+      {
+        "en": "Because the morning train was delayed by heavy snow, Kevin missed his first science class at school.",
+        "pron": "biKAZ dı MOORning treyn vaz diLEYD bay HEvi snou, KEvin mist hiz först SAYıns kles et skuul",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Kevin'ın kar yüzünden fen dersini kaçırmasını anlatır; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Early' hem sıfat hem zarf olarak yalın kullanılır; olumsuz zarf eşitliğinde 'did not + fiil + as early as' kalıbı kurulur.",
+    "expEN": "'Early' works as both an adjective and an adverb; use 'did not + verb + as early as' for negative adverb equality.",
+    "expUA": "'Early' є і прикметником, і прислівником; для заперечної рівності дії вживається 'did not + дієслово + as early as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Bağlaç (before)",
+    "tr": "Final sınavlarına hazırlanmadan önce Sophia haftalık ders notlarını Elena kadar düzenli bir şekilde düzenler mi?",
+    "ua": "Чи впорядко́вує Софі́я свої́ щотижне́ві конспе́кти так са́мо оха́йно, як Еле́на, пе́ред підгото́вкою до фіна́льних і́спитів?",
+    "uaPron": "çı vporyadKOvuye soFİya svoYİ şçotıjNEvi konSPEKtı tak SAmo oHAYno, yak eLEna, PEred pidhoTOVkoyu do fiNALnıh İSpıtiv",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does Sophia organize her weekly study notes as neat as Elena before they prepare for final exams?",
+        "pron": "daz souFİya OORgınayz hör Vİİkli STAdi nouts ez niit ez eLEnı biFOOR dey priPEIR for FAYnıl igZEMZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'organize' fiilini nitelemek için sıfat ('neat') değil '-ly' takılı zarf ('neatly') kullanılmalıdır."
+      },
+      {
+        "en": "Does Sophia organize her weekly study notes more neatly than Elena before they prepare for final exams?",
+        "pron": "daz souFİya OORgınayz hör Vİİkli STAdi nouts moor NİİTli den eLEnı biFOOR dey priPEIR for FAYnıl igZEMZ",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Elena'dan daha düzenli düzenleyip düzenlemediğini sorar."
+      },
+      {
+        "en": "Does Sophia organize her weekly study notes as neatly than Elena before they prepare for final exams?",
+        "pron": "daz souFİya OORgınayz hör Vİİkli STAdi nouts ez NİİTli den eLEnı biFOOR dey priPEIR for FAYnıl igZEMZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Rachel review her difficult grammar exercises as carefully as Hannah before the Friday morning test?",
+        "pron": "daz REYçıl riVYUU hör Dİfıkılt GREmır EKsırsayzız ez KEIRfuli ez HEnı biFOOR dı FRAYdey MOORning test",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Rachel'ın dilbilgisi alıştırmalarını tekrar etmesini sorar; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Does Sophia organize her weekly study notes as neatly as Elena before they prepare for final exams?",
+        "pron": "daz souFİya OORgınayz hör Vİİkli STAdi nouts ez NİİTli ez eLEnı biFOOR dey priPEIR for FAYnıl igZEMZ",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir eylemin ('organize') aynı düzenle yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as neatly as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as neatly as) to ask if an action is performed equally neatly.",
+    "expUA": "Щоб запитати, чи дія виконується так само охайно, вживається 'Does + підмет + дієслово + as + прислівник + as' (as neatly as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Aren't ... as + sıfat + as)",
+    "tr": "Güneşli balkonumuzdaki ahşap sandalyeler oturma odasındaki yumuşak kanepe kadar rahat değil midir?",
+    "ua": "Хіба́ дерев'я́ні стільці́ на на́шому со́нячному балко́ні не такі́ зручні́, як м'яки́й дива́н у віта́льні?",
+    "uaPron": "hiBA derevYAni stilTSİ na NAşomu SOnyaçnomu balKOni ne taKİ zručNİ, yak myaKIY dıVAN u viTALni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Aren't the wooden chairs on our sunny balcony as more comfortable as the soft sofa in the living room?",
+        "pron": "AARınt dı VUdın çeırz aan aur SAni BELkıni ez moor KAMfırtıbıl ez dı saft SOUfı in dı Lİving ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın ('comfortable') olmalıdır."
+      },
+      {
+        "en": "Aren't the wooden chairs on our sunny balcony as comfortable as the soft sofa in the living room?",
+        "pron": "AARınt dı VUdın çeırz aan aur SAni BELkıni ez KAMfırtıbıl ez dı saft SOUfı in dı Lİving ruum",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are the wooden chairs on our sunny balcony more comfortable than the soft sofa in the living room?",
+        "pron": "aar dı VUdın çeırz aan aur SAni BELkıni moor KAMfırtıbıl den dı saft SOUfı in dı Lİving ruum",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, yumuşak kanepeden daha rahat olup olmadığını sorar."
+      },
+      {
+        "en": "Aren't the wooden chairs on our sunny balcony as comfortable than the soft sofa in the living room?",
+        "pron": "AARınt dı VUdın çeırz aan aur SAni BELkıni ez KAMfırtıbıl den dı saft SOUfı in dı Lİving ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Aren't the new green armchairs in Emily's apartment the most comfortable seats in her entire family home?",
+        "pron": "AARınt dı nyuu griin AARMçeırz in Emıliz ıPAARTmınt dı moust KAMfırtıbıl siits in hör inTAYır FEmıli houm",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Emily'nin dairesindeki yeşil koltukları sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle olumsuz eşitlik sorusu sorarken 'Aren't + özne + as + yalın sıfat + as' (as comfortable as) kalıbı kullanılır.",
+    "expEN": "With plural subjects, ask negative equality questions using 'Aren't + subject + as + base adjective + as' (as comfortable as).",
+    "expUA": "З підметами у множині для заперечного питання про рівність вживається 'Aren't + підмет + as + прикметник + as' (as comfortable as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Why ... as + zarf + as) + Edat (during)",
+    "tr": "Kafedeki yoğun hafta sonu vardiyaları sırasında Daniel zor müşteri sorularını neden Sarah kadar nazik bir şekilde yanıtlar?",
+    "ua": "Чому́ Де́ніел відповіда́є на скла́дні запита́ння кліє́нтів так са́мо вві́чливо, як Са́ра, під час напру́жених вихідни́х змін у кафе́?",
+    "uaPron": "çoMU DEniel vidpoviDAye na skladNİ zapıTANnya kliYENtiv tak SAmo VVİÇlıvo, yak SAra, pid ças naPRUjenıh vıhidNIH zmin u kaFE",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why does Daniel answer difficult customer questions as polite as Sarah during busy weekend shifts at the cafe?",
+        "pron": "vay daz DENyıl ENsır Dİfıkılt KAStımır KVESçınz ez pıLAYT ez SErı DYUUring Bİzi Vİİkend şifts et dı kaFEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'answer' fiilini nitelemek için sıfat ('polite') değil '-ly' takılı zarf ('politely') kullanılmalıdır."
+      },
+      {
+        "en": "Why does Daniel answer difficult customer questions more politely than Sarah during busy weekend shifts at the cafe?",
+        "pron": "vay daz DENyıl ENsır Dİfıkılt KAStımır KVESçınz moor pıLAYTli den SErı DYUUring Bİzi Vİİkend şifts et dı kaFEY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Sarah'yla eşitlik kıyaslaması yapmaz, ondan neden daha nazik yanıtladığını sorar."
+      },
+      {
+        "en": "Why Daniel answers difficult customer questions as politely as Sarah during busy weekend shifts at the cafe?",
+        "pron": "vay DENyıl ENsırz Dİfıkılt KAStımır KVESçınz ez pıLAYTli ez SErı DYUUring Bİzi Vİİkend şifts et dı kaFEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('Daniel') önce gelmelidir."
+      },
+      {
+        "en": "Why does Daniel answer difficult customer questions as politely as Sarah during busy weekend shifts at the cafe?",
+        "pron": "vay daz DENyıl ENsır Dİfıkılt KAStımır KVESçınz ez pıLAYTli ez SErı DYUUring Bİzi Vİİkend şifts et dı kaFEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How does Lucas prepare warm drinks as quickly as Noah during crowded morning hours at the corner bakery?",
+        "pron": "hau daz LUUkıs priPEIR voorm drinks ez KVİKli ez NOuı DYUUring KRAUdıd MOORning aurz et dı KOORnır BEYkıri",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Lucas'ın sıcak içecekleri hazırlamasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('answer') aynı nezaketle yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as politely as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as politely as' with proper Wh- question word order ('Why does Daniel answer...') to ask about equal politeness.",
+    "expUA": "Щоб запитати, чому дія виконується так само ввічливо, у правильному порядку слів питання вживається 'as politely as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 9 (SORULAR: 109 - 113 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Sıfat Eşitliği (as + sıfat + as) + Bağlaç (Although)",
+    "tr": "Küçük liman feribotu oldukça eski olmasına rağmen, üst yolcu güvertesi bizimki kadar temizdir.",
+    "ua": "Хоча́ мале́нький по́ртовий поро́м до́сить стари́й, його́ ве́рхня пасажи́рська па́луба така́ ж чи́ста, як на́ша.",
+    "uaPron": "hoÇA maLENkıy PORtovıy poROM DOsıt staRIY, yoHO VERHnya pasaJIRska PAluba taKA j ÇİSta, yak NAşa",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Although the small harbor ferry is quite old, its upper passenger deck is as clean as ours.",
+        "pron": "oolDOU dı smool HAARbır FEri iz kvayt ould, its Apır PEsıncır dek iz ez kliin ez aurz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Although the small harbor ferry is quite old, its upper passenger deck is as cleaner as ours.",
+        "pron": "oolDOU dı smool HAARbır FEri iz kvayt ould, its Apır PEsıncır dek iz ez KLİİnır ez aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('cleaner') konmaz; yalın hal ('clean') gerekir."
+      },
+      {
+        "en": "Although the small harbor ferry is quite old, its upper passenger deck is as clean than ours.",
+        "pron": "oolDOU dı smool HAARbır FEri iz kvayt ould, its Apır PEsıncır dek iz ez kliin den aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak karşılaştırma bağlacı 'than' değil tekrar 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Although the small harbor ferry is quite old, its upper passenger deck is much cleaner than the old river boat.",
+        "pron": "oolDOU dı smool HAARbır FEri iz kvayt ould, its Apır PEsıncır dek iz maç KLİİnır den di ould Rİvır bout",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, eski nehir teknesinden daha temiz olduğunu bildirir."
+      },
+      {
+        "en": "Although the new airport express train is quite busy, its white seats are the cleanest places on the platform.",
+        "pron": "oolDOU dı nyuu ERpoort iksPRES treyn iz kvayt Bİzi, its vayt siits aar dı KLİİnıst PLEYsız aan dı PLETfoorm",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak yeni havaalanı ekspres treninden söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "İki yerin aynı temizlik düzeyine sahip olduğunu anlatırken 'as + yalın sıfat + as' (as clean as) kalıbı kullanılır; araya '-er' eki girmez.",
+    "expEN": "Use 'as + base adjective + as' (as clean as) to express equal cleanliness between two places without adding '-er'.",
+    "expUA": "Щоб виразити однакову чистоту двох місць, вживається 'as + початковий прикметник + as' (as clean as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not as + zarf + as) + Bağlaç (Because)",
+    "tr": "Stadyum boyunca şiddetli rüzgar estiği için, Kevin topu Daniel kadar uzağa fırlatmadı.",
+    "ua": "Оскі́льки че́рез стадіо́н дув си́льний ві́тер, Ке́він не ки́нув м'яч так дале́ко, як Де́ніел.",
+    "uaPron": "osKİLkı ÇErez stadiON duv SILnıy Vİter, KEvin ne KInuv myaç tak daLEko, yak DEniel",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Because strong wind blew across the stadium, Kevin did not throw the ball as farther as Daniel.",
+        "pron": "biKAZ strong vind bluu ıKROS dı STEYdiım, KEvin did nat θrou dı bool ez FAARdır ez DENyıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına karşılaştırma hali ('farther') konmaz; yalın zarf ('far') gerekir."
+      },
+      {
+        "en": "Because strong wind blew across the stadium, Kevin did not throw the ball far as Daniel.",
+        "pron": "biKAZ strong vind bluu ıKROS dı STEYdiım, KEvin did nat θrou dı bool faar ez DENyıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında zarftan önceki ilk 'as' ('not as far as') atlanamaz."
+      },
+      {
+        "en": "Because strong wind blew across the stadium, Daniel threw the ball much farther than Kevin during practice.",
+        "pron": "biKAZ strong vind bluu ıKROS dı STEYdiım, DENyıl θruu dı bool maç FAARdır den KEvin DYUUring PREKtıs",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine Daniel'ın daha uzağa fırlattığını bildirir."
+      },
+      {
+        "en": "Because strong wind blew across the stadium, Kevin did not throw the ball as far as Daniel.",
+        "pron": "biKAZ strong vind bluu ıKROS dı STEYdiım, KEvin did nat θrou dı bool ez faar ez DENyıl",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because heavy rain fell on the field, Liam ran the fastest among all young players on Sunday.",
+        "pron": "biKAZ HEvi reyn fel aan dı fiild, Lİım ren dı FAStıst ıMANG ool yang PLEYırz aan SANdey",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Liam'ın Pazar günü sahada en hızlı koştuğunu söyler; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Far' hem sıfat hem zarf olarak yalın kullanılır; olumsuz zarf eşitliğinde 'did not + fiil + as far as' kalıbı kurulur.",
+    "expEN": "'Far' works as both an adjective and an adverb; use 'did not + verb + as far as' for negative adverb equality.",
+    "expUA": "'Far' є і прикметником, і прислівником; для заперечної рівності дії вживається 'did not + дієслово + as far as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Bağlaç (before)",
+    "tr": "Önemli sabah sınavlarına girmeden önce Rachel zor fen notlarını Emily kadar düzenli bir şekilde tekrar eder mi?",
+    "ua": "Чи повто́рює Ре́йчел свої́ складні́ конспе́кти з природозна́вства так са́мо регуля́рно, як Е́мілі, пе́ред важли́вими ра́нковими і́спитами?",
+    "uaPron": "çı povTOryuye REYçel svoYİ skladNİ konSPEKtı z prırodoZNAVstva tak SAmo rehuLYARno, yak EmiLi, PEred vajLIvımı RANkovımı İSpıtamı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Does Rachel review her difficult science notes as regular as Emily before they take important morning exams?",
+        "pron": "daz REYçıl riVYUU hör Dİfıkılt SAYıns nouts ez REGyulır ez Emıli biFOOR dey teyk imPOORtınt MOORning igZEMZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'review' fiilini nitelemek için sıfat ('regular') değil '-ly' takılı zarf ('regularly') kullanılmalıdır."
+      },
+      {
+        "en": "Does Rachel review her difficult science notes as regularly as Emily before they take important morning exams?",
+        "pron": "daz REYçıl riVYUU hör Dİfıkılt SAYıns nouts ez REGyulırli ez Emıli biFOOR dey teyk imPOORtınt MOORning igZEMZ",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Rachel review her difficult science notes more regularly than Emily before they take important morning exams?",
+        "pron": "daz REYçıl riVYUU hör Dİfıkılt SAYıns nouts moor REGyulırli den Emıli biFOOR dey teyk imPOORtınt MOORning igZEMZ",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Emily'den daha düzenli tekrar edip etmediğini sorar."
+      },
+      {
+        "en": "Does Rachel review her difficult science notes as regularly than Emily before they take important morning exams?",
+        "pron": "daz REYçıl riVYUU hör Dİfıkılt SAYıns nouts ez REGyulırli den Emıli biFOOR dey teyk imPOORtınt MOORning igZEMZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Sarah check her weekly math homework as carefully as David before the afternoon class begins today?",
+        "pron": "daz SErı çek hör Vİİkli meθ HOUMvörk ez KEIRfuli ez DEYvid biFOOR di eftırNUUN kles biGİNZ tıDEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sarah'nın matematik ödevini kontrol etmesini sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('review') aynı düzenlilikle yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as regularly as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as regularly as) to ask if an action is performed equally regularly.",
+    "expUA": "Щоб запитати, чи дія виконується так само регулярно, вживається 'Does + підмет + дієслово + as + прислівник + as' (as regularly as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Isn't ... as + sıfat + as)",
+    "tr": "Yerel şehir parkımızın yakınındaki yeni sahil bisiklet yolu ana yol kadar geniş değil midir?",
+    "ua": "Хіба́ нова́ берегова́ велосипе́дна дорі́жка бі́ля на́шого місце́вого місько́го па́рку не така́ широ́ка, як головна́ доро́га?",
+    "uaPron": "hiBA noVA berehoVA velosıPEDna doRİJka Bİlya NAşoho misTSEvoho misKOho PARku ne taKA şıROka, yak holovNA doROha",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Isn't the new coastal bicycle path as wider as the main road near our local city park?",
+        "pron": "İzınt dı nyuu KOUStıl BAYsıkıl peθ ez VAYdır ez dı meyn roud niır aur LOUkıl Sİti paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına '-r' almış sıfat ('wider') konmaz; yalın hal ('wide') gerekir."
+      },
+      {
+        "en": "Is the new coastal bicycle path wider than the main road near our local city park?",
+        "pron": "iz dı nyuu KOUStıl BAYsıkıl peθ VAYdır den dı meyn roud niır aur LOUkıl Sİti paark",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, ana yoldan daha geniş olup olmadığını sorar."
+      },
+      {
+        "en": "Isn't the new coastal bicycle path as wide than the main road near our local city park?",
+        "pron": "İzınt dı nyuu KOUStıl BAYsıkıl peθ ez vayd den dı meyn roud niır aur LOUkıl Sİti paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Isn't the wide stone bridge over the river the safest path for morning walkers in our town?",
+        "pron": "İzınt dı vayd stoun bric OUvır dı Rİvır dı SEYfıst peθ for MOORning VOOkırz in aur taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak nehir üzerindeki geniş taş köprünün en güvenli yol olup olmadığını sorar."
+      },
+      {
+        "en": "Isn't the new coastal bicycle path as wide as the main road near our local city park?",
+        "pron": "İzınt dı nyuu KOUStıl BAYsıkıl peθ ez vayd ez dı meyn roud niır aur LOUkıl Sİti paark",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Olumsuz eşitlik sorusu sorarken 'Isn't + özne + as + yalın sıfat + as' (as wide as) kalıbı kullanılır; araya '-r' eki girmez.",
+    "expEN": "Use 'Isn't + subject + as + base adjective + as' (as wide as) in negative equality questions without adding '-r'.",
+    "expUA": "Для заперечного питання про рівність вживається 'Isn't + підмет + as + початковий прикметник + as' (as wide as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (When ... as + zarf + as)",
+    "tr": "Hannah ve Sophia stüdyoda yeni dans adımlarını ne zaman Elena kadar dikkatli bir şekilde çalışırlar?",
+    "ua": "Коли́ Ха́нна та Софі́я відпрацьо́вують свої́ нові́ танцюва́льні кро́ки так са́мо ува́жно, як Еле́на, у сту́дії?",
+    "uaPron": "koLI HANna ta soFİya vidpratsoVUyut svoYİ noVİ tantsyuVALni KROkı tak SAmo uVAJno, yak eLEna, u STUdiyi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "When do Hannah and Sophia practice their new dance steps as careful as Elena at the studio?",
+        "pron": "ven duu HEnı end souFİya PREKtıs deır nyuu dens steps ez KEIRful ez eLEnı et dı STUUdiou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'practice' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "When do Hannah and Sophia practice their new dance steps more carefully than Elena at the studio?",
+        "pron": "ven duu HEnı end souFİya PREKtıs deır nyuu dens steps moor KEIRfuli den eLEnı et dı STUUdiou",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Elena'yla eşitlik kıyaslaması yapmaz, ondan ne zaman daha dikkatli çalıştıklarını sorar."
+      },
+      {
+        "en": "When do Hannah and Sophia practice their new dance steps as carefully as Elena at the studio?",
+        "pron": "ven duu HEnı end souFİya PREKtıs deır nyuu dens steps ez KEIRfuli ez eLEnı et dı STUUdiou",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When Hannah and Sophia practice their new dance steps as carefully as Elena at the studio?",
+        "pron": "ven HEnı end souFİya PREKtıs deır nyuu dens steps ez KEIRfuli ez eLEnı et dı STUUdiou",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('do') özneden ('Hannah and Sophia') önce gelmelidir."
+      },
+      {
+        "en": "Where do Ryan and Noah play their acoustic guitars as smoothly as Lucas during weekend music rehearsals?",
+        "pron": "veer duu RAYın end NOuı pley deır ıKUUStık giTAARZ ez SMUUĐli ez LUUkıs DYUUring Vİİkend MYUUzik riHÖRsılz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Ryan ve Noah'nın akustik gitar çalmasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('practice') aynı dikkatle yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as carefully as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as carefully as' with proper Wh- question word order ('When do Hannah and Sophia practice...') to ask about equal care.",
+    "expUA": "Щоб запитати, коли дія виконується так само уважно, у правильному порядку слів питання вживається 'as carefully as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 10 (SORULAR: 114 - 118 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Sıfat Eşitliği (as + sıfat + as) + Bağlaç (Because)",
+    "tr": "Yeni koşu pisti bu sabah kuru olduğu için, Kevin tam olarak Ryan kadar enerjik hissetti.",
+    "ua": "Оскі́льки нова́ бігова́ дорі́жка бу́ла сухо́ю сього́дні вра́нці, Ке́він почува́вся таки́м же енергі́йним, як Ра́ян.",
+    "uaPron": "osKİLkı noVA bihoVA doRİJka buLA suHOyu syoHODni VRANtsi, KEvin poçuVAVsya taKIM je enerHİYnım, yak RAyan",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Because the new running track was dry this morning, Kevin felt just as more energetic as Ryan.",
+        "pron": "biKAZ dı nyuu RAning trek vaz dray dis MOORning, KEvin felt cast ez moor enırCEtık ez RAYın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın halde ('energetic') kullanılmalıdır."
+      },
+      {
+        "en": "Because the new running track was dry this morning, Kevin felt just as energetic than Ryan.",
+        "pron": "biKAZ dı nyuu RAning trek vaz dray dis MOORning, KEvin felt cast ez enırCEtık den RAYın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak karşılaştırma bağlacı 'than' değil tekrar 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Because the new running track was dry this morning, Kevin felt much more energetic than his cousin.",
+        "pron": "biKAZ dı nyuu RAning trek vaz dray dis MOORning, KEvin felt maç moor enırCEtık den hiz KAzın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, kuzeninden daha enerjik hissettiğini bildirir."
+      },
+      {
+        "en": "Because the new running track was dry this morning, Kevin felt just as energetic as Ryan.",
+        "pron": "biKAZ dı nyuu RAning trek vaz dray dis MOORning, KEvin felt cast ez enırCEtık ez RAYın",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because the coastal mountain trail was sunny today, David felt the most energetic among all young runners.",
+        "pron": "biKAZ dı KOUStıl MAUNtın treyl vaz SAni tıDEY, DEYvid felt dı moust enırCEtık ıMANG ool yang RAnırz",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak David'in genç koşucular arasında en enerjik hissettiğini söyler; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "İki kişinin aynı enerji düzeyine sahip olduğunu vurgularken 'just as + yalın sıfat + as' (just as energetic as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'just as + base adjective + as' (just as energetic as) to emphasize equal energy between two people without 'more'.",
+    "expUA": "Для підкреслення однакового рівня енергії двох людей вживається 'just as + початковий прикметник + as' (just as energetic as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not as + zarf + as) + Bağlaç (Although)",
+    "tr": "Elena basit tarifi dikkatlice takip etmesine rağmen, taze sebzeleri Sarah kadar hızlı bir şekilde doğramadı.",
+    "ua": "Хоча́ Еле́на ува́жно дотри́мувалася просто́го реце́пту, вона́ не нарі́зала сві́жі о́вочі так шви́дко, як Са́ра.",
+    "uaPron": "hoÇA eLEna uVAJno doTRImuvalasya proSTOho reTSEPtu, voNA ne naRİzala SVİji Ovoçi tak ŞVIDko, yak SAra",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Although Elena followed the simple recipe carefully, she did not chop the fresh vegetables as quick as Sarah.",
+        "pron": "oolDOU eLEnı FAloud dı SİMpıl REsıpi KEIRfuli, şi did nat çap dı freş VECtıbılz ez kvik ez SErı",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'chop' fiilini nitelemek için sıfat ('quick') değil '-ly' takılı zarf ('quickly') kullanılmalıdır."
+      },
+      {
+        "en": "Although Elena followed the simple recipe carefully, she did not chop the fresh vegetables as quickly as Sarah.",
+        "pron": "oolDOU eLEnı FAloud dı SİMpıl REsıpi KEIRfuli, şi did nat çap dı freş VECtıbılz ez KVİKli ez SErı",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Although Elena followed the simple recipe carefully, she did not chop the fresh vegetables as more quickly as Sarah.",
+        "pron": "oolDOU eLEnı FAloud dı SİMpıl REsıpi KEIRfuli, şi did nat çap dı freş VECtıbılz ez moor KVİKli ez SErı",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('quickly') gerekir."
+      },
+      {
+        "en": "Although Elena followed the simple recipe carefully, Sarah still chopped the fresh vegetables much more quickly than her.",
+        "pron": "oolDOU eLEnı FAloud dı SİMpıl REsıpi KEIRfuli, SErı stil çapt dı freş VECtıbılz maç moor KVİKli den hör",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine Sarah'nın daha hızlı doğradığını bildirir."
+      },
+      {
+        "en": "Although Rachel prepared the warm tomato soup early, she served the fresh bread the fastest in the kitchen.",
+        "pron": "oolDOU REYçıl priPEIRD dı voorm tıMEYtou suup ÖRli, şi sörvd dı freş bred dı FAStıst in dı Kİçın",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Rachel'ın mutfakta en hızlı servis yapmasından söz eder; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('chop') aynı hızda yapılmadığını anlatırken 'did not + fiil + as + -ly zarfı + as' (as quickly as) kalıbı kullanılır.",
+    "expEN": "Use 'did not + verb + as + -ly adverb + as' (as quickly as) to show an action was not performed equally fast.",
+    "expUA": "Щоб показати, що дія ('chop') виконувалася не так швидко, вживається 'did not + дієслово + as + прислівник на -ly + as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Düzensiz Zarf Eşitlik Sorusu (Does ... as well as) + Bağlaç (when)",
+    "tr": "Hafta sonu resim dersine katıldıklarında Sophia renkli dağ manzaralarını Emily kadar iyi boyar mı?",
+    "ua": "Чи малю́є Софі́я барви́сті гірські́ пейза́жі так са́мо до́бре, як Е́мілі, коли́ вони́ відві́дують вихідни́й уро́к малюва́ння?",
+    "uaPron": "çı maLYUye soFİya barVISti hirsKİ peyZAji tak SAmo DObre, yak EmiLi, koLI voNI vidVİduyut vıhidNIY uROK malyuVANnya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does Sophia paint colorful mountain landscapes as good as Emily when they attend the weekend art class?",
+        "pron": "daz souFİya peynt KAlırfıl MAUNtın LENDskeyps ez gud ez Emıli ven dey ıTEND dı Vİİkend aart kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'good' bir sıfattır; 'paint' fiilini nitelemek için düzensiz zarf olan 'well' ('as well as') kullanılmalıdır."
+      },
+      {
+        "en": "Does Sophia paint colorful mountain landscapes better than Emily when they attend the weekend art class?",
+        "pron": "daz souFİya peynt KAlırfıl MAUNtın LENDskeyps BEtır den Emıli ven dey ıTEND dı Vİİkend aart kles",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Emily'den daha iyi boyayıp boyamadığını sorar."
+      },
+      {
+        "en": "Does Sophia paint colorful mountain landscapes as better as Emily when they attend the weekend art class?",
+        "pron": "daz souFİya peynt KAlırfıl MAUNtın LENDskeyps ez BEtır ez Emıli ven dey ıTEND dı Vİİkend aart kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına karşılaştırma hali ('better') konmaz; yalın zarf ('well') gerekir."
+      },
+      {
+        "en": "Does Hannah draw quiet river scenes as neatly as Rachel when students visit the local museum?",
+        "pron": "daz HEnı droo KVAYıt Rİvır siinz ez NİİTli ez REYçıl ven STYUUdınts Vİzıt dı LOUkıl myuuZİİım",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Hannah'nın nehir manzaraları çizmesini sorar; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "Does Sophia paint colorful mountain landscapes as well as Emily when they attend the weekend art class?",
+        "pron": "daz souFİya peynt KAlırfıl MAUNtın LENDskeyps ez vel ez Emıli ven dey ıTEND dı Vİİkend aart kles",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir eylemin ('paint') aynı kalitede yapıldığını sorarken sıfat ('good') değil düzensiz zarf ('well') kullanılır: 'as well as'.",
+    "expEN": "Use the irregular adverb 'well' instead of 'good' to ask if an action is performed equally well: 'as well as'.",
+    "expUA": "Щоб запитати, чи дія виконується так само добре, замість прикметника 'good' вживається прислівник 'well': 'as well as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Aren't ... as + sıfat + as) + Bağlaç (even though)",
+    "tr": "Biletler daha ucuza mal olmasına rağmen yeni elektrikli şehir otobüsleri modern trenler kadar sessiz değil midir?",
+    "ua": "Хіба́ нові́ електри́чні міські́ авто́буси не такі́ ти́хі, як суча́сні по́тяги, хоча́ квитки́ ко́штують деше́вше?",
+    "uaPron": "hiBA noVİ elekTRIÇni misKİ avTObusı ne taKİ TIhi, yak suÇASni POtyahı, hoÇA kvıtKI KOŞtuyut deŞEVşe",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Aren't the new electric city buses as quiet as the modern trains even though tickets cost less?",
+        "pron": "AARınt dı nyuu iLEKtrık Sİti BAsız ez KVAYıt ez dı MAdırn treynz İİvın dou Tİkıts kost les",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't the new electric city buses as quieter as the modern trains even though tickets cost less?",
+        "pron": "AARınt dı nyuu iLEKtrık Sİti BAsız ez KVAYıtır ez dı MAdırn treynz İİvın dou Tİkıts kost les",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına '-er' almış sıfat ('quieter') konmaz; yalın hal ('quiet') gerekir."
+      },
+      {
+        "en": "Are the new electric city buses quieter than the old yellow taxis even though tickets cost less?",
+        "pron": "aar dı nyuu iLEKtrık Sİti BAsız KVAYıtır den di ould YElou TEKsiz İİvın dou Tİkıts kost les",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak modern trenlerle olumsuz eşitlik değil, sarı taksilerden daha sessiz olup olmadığını sorar."
+      },
+      {
+        "en": "Aren't the new electric city buses as quiet than the modern trains even though tickets cost less?",
+        "pron": "AARınt dı nyuu iLEKtrık Sİti BAsız ez KVAYıt den dı MAdırn treynz İİvın dou Tİkıts kost les",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Aren't the fast white airport trains the cleanest vehicles in our busy city center every morning?",
+        "pron": "AARınt dı fest vayt ERpoort treynz dı KLİİnıst Vİİıkılz in aur Bİzi Sİti SENtır EVri MOORning",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak havaalanı trenlerinin en temiz araçlar olup olmadığını sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle olumsuz eşitlik sorusu sorarken 'Aren't + özne + as + yalın sıfat + as' (as quiet as) kalıbı kullanılır; araya '-er' girmez.",
+    "expEN": "With plural subjects, ask negative equality questions using 'Aren't + subject + as + base adjective + as' (as quiet as).",
+    "expUA": "З підметами у множині для заперечного питання про рівність вживається 'Aren't + підмет + as + прикметник + as' (as quiet as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Why ... as + zarf + as) + Bağlaç (before)",
+    "tr": "Erken trenleri kalkmadan önce Daniel her bir seyahat çantasını neden Liam kadar dikkatli bir şekilde kontrol eder?",
+    "ua": "Чому́ Де́ніел перевіря́є ко́жну окре́му доро́жню су́мку так са́мо ува́жно, як Лі́ам, пе́ред відпра́вленням їхнього ра́ннього по́тяга?",
+    "uaPron": "çoMU DEniel pereviRYAye KOJnu oKREmu doROJnyu SUMku tak SAmo uVAJno, yak Lİam, PEred vidPRAVlennyam YİHnyoho RANnyoho POtyaha",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why does Daniel check every single travel bag as careful as Liam before their early train departs?",
+        "pron": "vay daz DENyıl çek EVri SİNGgıl TREvıl beg ez KEIRful ez Lİım biFOOR deır ÖRli treyn diPAARTS",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'check' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "Why does Daniel check every single travel bag more carefully than Liam before their early train departs?",
+        "pron": "vay daz DENyıl çek EVri SİNGgıl TREvıl beg moor KEIRfuli den Lİım biFOOR deır ÖRli treyn diPAARTS",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Liam'la eşitlik kıyaslaması yapmaz, ondan neden daha dikkatli kontrol ettiğini sorar."
+      },
+      {
+        "en": "Why does Daniel check every single travel bag as carefully as Liam before their early train departs?",
+        "pron": "vay daz DENyıl çek EVri SİNGgıl TREvıl beg ez KEIRfuli ez Lİım biFOOR deır ÖRli treyn diPAARTS",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why Daniel checks every single travel bag as carefully as Liam before their early train departs?",
+        "pron": "vay DENyıl çeks EVri SİNGgıl TREvıl beg ez KEIRfuli ez Lİım biFOOR deır ÖRli treyn diPAARTS",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('Daniel') önce gelmelidir."
+      },
+      {
+        "en": "How does Noah organize his heavy camping equipment as neatly as Lucas before their weekend mountain trip?",
+        "pron": "hau daz NOuı OORgınayz hiz HEvi KEMping iKVİPmınt ez NİİTli ez LUUkıs biFOOR deır Vİİkend MAUNtın trip",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Noah'nın kamp ekipmanlarını düzenlemesini sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('check') aynı dikkatle yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as carefully as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as carefully as' with proper Wh- question word order ('Why does Daniel check...') to ask about equal care.",
+    "expUA": "Щоб запитати, чому дія виконується так само уважно, у правильному порядку слів питання вживається 'as carefully as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 11 (SORULAR: 119 - 123 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Zarf Eşitliği (as + zarf + as) + Bağlaç (Although)",
+    "tr": "Olivia fotoğrafçılık kursuna geçen sonbahar başlamasına rağmen, seyahat fotoğraflarını öğretmeni kadar akıcı bir şekilde düzenler.",
+    "ua": "Хоча́ Олі́вія розпочала́ свій курс фотогра́фії мину́лої о́сені, вона́ редагу́є фотогра́фії з по́дорожей так са́мо пла́вно, як її́ вчи́тель.",
+    "uaPron": "hoÇA oLİviya rozpoçaLA sviy kurs fotoHRAfiyi mıNUloyi Oseni, voNA redaHUye fotoHRAfiyi z POdorožey tak SAmo PLAVno, yak yiYİ VÇItel",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Although Olivia started her photography course last autumn, she edits travel pictures as smooth as her teacher.",
+        "pron": "oolDOU ıLİviya STAARtıd hör fıTAGrıfi koors lest OOtım, şi Edıts TREvıl PİKçırz ez smuuđ ez hör Tİİçır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'edits' fiilini nitelemek için sıfat ('smooth') değil '-ly' takılı zarf ('smoothly') kullanılmalıdır."
+      },
+      {
+        "en": "Although Olivia started her photography course last autumn, she edits travel pictures as more smoothly as her teacher.",
+        "pron": "oolDOU ıLİviya STAARtıd hör fıTAGrıfi koors lest OOtım, şi Edıts TREvıl PİKçırz ez moor SMUUĐli ez hör Tİİçır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi eklenmez; yalın zarf ('smoothly') gerekir."
+      },
+      {
+        "en": "Although Olivia started her photography course last autumn, she edits travel pictures more smoothly than her younger cousin.",
+        "pron": "oolDOU ıLİviya STAARtıd hör fıTAGrıfi koors lest OOtım, şi Edıts TREvıl PİKçırz moor SMUUĐli den hör YANGgır KAzın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak öğretmeniyle eşitlik değil, küçük kuzeninden daha akıcı düzenlediğini bildirir."
+      },
+      {
+        "en": "Although Sophia joined the weekend art club this spring, she paints mountain landscapes as neatly as her sister.",
+        "pron": "oolDOU souFİya coynd dı Vİİkend aart klab dis spring, şi peynts MAUNtın LENDskeyps ez NİİTli ez hör SİStır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Sophia'nın resim kulübünden ve manzara boyamasından söz eder; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "Although Olivia started her photography course last autumn, she edits travel pictures as smoothly as her teacher.",
+        "pron": "oolDOU ıLİviya STAARtıd hör fıTAGrıfi koors lest OOtım, şi Edıts TREvıl PİKçırz ez SMUUĐli ez hör Tİİçır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir eylemin ('edits') aynı akıcılıkla yapıldığını anlatırken 'as + -ly zarfı + as' (as smoothly as) kalıbı kullanılır; araya 'more' eklenmez.",
+    "expEN": "Use 'as + -ly adverb + as' (as smoothly as) to show an action is performed equally smoothly without adding 'more'.",
+    "expUA": "Щоб показати, що дія виконується так само плавно, вживається 'as + прислівник на -ly + as' (as smoothly as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Sıfat Eşitliği (not as + sıfat + as) + Bağlaç (Because)",
+    "tr": "Dağ yolu dar ve ıslak olduğu için, akşam otobüsü her zamanki kadar rahat değildi.",
+    "ua": "Оскі́льки гірська́ доро́га була́ вузько́ю та мо́крою, вечі́рній авто́бус не був таки́м зручни́м, як зазвича́й.",
+    "uaPron": "osKİLkı hirsKA doROha buLA vuzKOyu ta MOkroyu, veÇİRniy avTObus ne buv taKIM zručNIM, yak zazvıÇAY",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Because the mountain road was narrow and wet, the evening bus was not as comfortabler as usual.",
+        "pron": "biKAZ dı MAUNtın roud vaz NErou end vet, di İİVning bas vaz nat ez KAMfırtıbılır ez YUUjuıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat konmaz; 'comfortable' uzun sıfatı yalın halde ('comfortable') kullanılmalıdır."
+      },
+      {
+        "en": "Because the mountain road was narrow and wet, the evening bus was not comfortable as usual.",
+        "pron": "biKAZ dı MAUNtın roud vaz NErou end vet, di İİVning bas vaz nat KAMfırtıbıl ez YUUjuıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' ('not as comfortable as') atlanamaz."
+      },
+      {
+        "en": "Because the mountain road was narrow and wet, the evening bus was not as comfortable as usual.",
+        "pron": "biKAZ dı MAUNtın roud vaz NErou end vet, di İİVning bas vaz nat ez KAMfırtıbıl ez YUUjuıl",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because the mountain road was narrow and wet, the morning express train was much more comfortable than the bus.",
+        "pron": "biKAZ dı MAUNtın roud vaz NErou end vet, dı MOORning iksPRES treyn vaz maç moor KAMfırtıbıl den dı bas",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine ekspres trenin otobüsten daha rahat olduğunu bildirir."
+      },
+      {
+        "en": "Because the winter storm was very heavy last night, the coastal highway was the most dangerous road in town.",
+        "pron": "biKAZ dı VİNtır stoorm vaz VEri HEvi lest nayt, dı KOUStıl HAYvey vaz dı moust DEYNcırıs roud in taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak kış fırtınasından ve sahil otoyolundan söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Her zamanki kadar ... değildi' anlamı vermek için 'was not + as + yalın sıfat + as usual' (not as comfortable as usual) kalıbı kullanılır.",
+    "expEN": "Use 'was not + as + base adjective + as usual' (not as comfortable as usual) to show less comfort than normal.",
+    "expUA": "Щоб сказати «не був таким зручним, як зазвичай», вживається 'was not + as + прикметник + as usual'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Bağlaç (before)",
+    "tr": "Otoyolu geçmeden önce Lucas her bir köprü uyarı işaretini David kadar dikkatli bir şekilde kontrol eder mi?",
+    "ua": "Чи перевіря́є Лу́кас ко́жен окре́мий попереджува́льний знак мо́сту так са́мо ува́жно, як Де́від, пе́ред тим як вони́ перетну́ть шосе́?",
+    "uaPron": "çı pereviRYAye LUkas KOjen oKREmıy poperedjuVALnıy znak MOStu tak SAmo uVAJno, yak DEvid, PEred tım yak voNI peretNUT şoSE",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does Lucas check every single bridge warning sign as carefully as David before they cross the highway?",
+        "pron": "daz LUUkıs çek EVri SİNGgıl bric VOORning sayn ez KEIRfuli ez DEYvid biFOOR dey kros dı HAYvey",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Lucas check every single bridge warning sign as careful as David before they cross the highway?",
+        "pron": "daz LUUkıs çek EVri SİNGgıl bric VOORning sayn ez KEIRful ez DEYvid biFOOR dey kros dı HAYvey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'check' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "Does Lucas check every single bridge warning sign more carefully than David before they cross the highway?",
+        "pron": "daz LUUkıs çek EVri SİNGgıl bric VOORning sayn moor KEIRfuli den DEYvid biFOOR dey kros dı HAYvey",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, David'den daha dikkatli kontrol edip etmediğini sorar."
+      },
+      {
+        "en": "Does Lucas check every single bridge warning sign as carefully than David before they cross the highway?",
+        "pron": "daz LUUkıs çek EVri SİNGgıl bric VOORning sayn ez KEIRfuli den DEYvid biFOOR dey kros dı HAYvey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Kevin ride his new bicycle as safely as Ryan when they travel along the busy city avenue?",
+        "pron": "daz KEvin rayd hiz nyuu BAYsıkıl ez SEYFli ez RAYın ven dey TREvıl ıLONG dı Bİzi Sİti Evınyuu",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Kevin ve Ryan'ın bisiklet sürmesini sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('check') aynı dikkatle yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as carefully as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as carefully as) to ask if an action is performed equally carefully.",
+    "expUA": "Щоб запитати, чи дія виконується так само уважно, вживається 'Does + підмет + дієслово + as + прислівник + as' (as carefully as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Isn't ... as + sıfat + as) + Bağlaç (even though)",
+    "tr": "Birçok öğrenci orada ders çalışmasına rağmen yeni şehir merkezi kütüphanesi mahalle parkımız kadar huzurlu değil midir?",
+    "ua": "Хіба́ нова́ бібліоте́ка в це́нтрі мі́ста не така́ спокі́йна, як наш райо́нний парк, хоча́ там навча́ється бага́то студе́нтів?",
+    "uaPron": "hiBA noVA biblioTEka v TSENtri MİSta ne taKA spoKİYna, yak naş raYONnıy park, hoÇA tam navÇAyetsya baHAto stuDENtiv",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Isn't the new downtown library as more peaceful as our neighborhood park even though many students study there?",
+        "pron": "İzınt dı nyuu DAUNtaun LAYbreri ez moor PİİSfıl ez aur NEYbırhud paark İİvın dou MEni STYUUdınts STAdi deır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın ('peaceful') olmalıdır."
+      },
+      {
+        "en": "Is the new downtown library more peaceful than our neighborhood park even though many students study there?",
+        "pron": "iz dı nyuu DAUNtaun LAYbreri moor PİİSfıl den aur NEYbırhud paark İİvın dou MEni STYUUdınts STAdi deır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, mahalle parkımızdan daha huzurlu olup olmadığını sorar."
+      },
+      {
+        "en": "Isn't the new downtown library as peaceful than our neighborhood park even though many students study there?",
+        "pron": "İzınt dı nyuu DAUNtaun LAYbreri ez PİİSfıl den aur NEYbırhud paark İİvın dou MEni STYUUdınts STAdi deır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Isn't the new downtown library as peaceful as our neighborhood park even though many students study there?",
+        "pron": "İzınt dı nyuu DAUNtaun LAYbreri ez PİİSfıl ez aur NEYbırhud paark İİvın dou MEni STYUUdınts STAdi deır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't the quiet university garden near the river the cleanest study place in our entire green city?",
+        "pron": "İzınt dı KVAYıt yuunıVÖRsıti GAARdın niır dı Rİvır dı KLİİnıst STAdi pleys in aur inTAYır griin Sİti",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak nehir yakınındaki üniversite bahçesinin en temiz çalışma yeri olup olmadığını sorar."
+      }
+    ],
+    "expTR": "Olumsuz eşitlik sorusu sorarken 'Isn't + özne + as + yalın sıfat + as' (as peaceful as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'Isn't + subject + as + base adjective + as' (as peaceful as) in negative equality questions without 'more'.",
+    "expUA": "Для заперечного питання про рівність вживається 'Isn't + підмет + as + початковий прикметник + as' (as peaceful as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Düzensiz Zarf Eşitlik Sorusu (When ... as well as) + Edat (during)",
+    "tr": "Hafta sonu müzik kulübü toplantılarımız sırasında Rachel akustik gitarı ne zaman Noah kadar iyi çalar?",
+    "ua": "Коли́ Ре́йчел гра́є на акусти́чній гіта́рі так са́мо до́бре, як Но́а, під ча́с на́ших вихідни́х зу́стрічей музи́чного клу́бу?",
+    "uaPron": "koLI REYçel HRAye na akusTİÇniy hiTAri tak SAmo DObre, yak NOa, pid ças NAşih vıhidNIH ZUStriçey muZIÇnoho KLUbu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "When does Rachel play the acoustic guitar as good as Noah during our weekend music club meetings?",
+        "pron": "ven daz REYçıl pley di ıKUUStık giTAAR ez gud ez NOuı DYUUring aur Vİİkend MYUUzik klab Mİİtingz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'good' bir sıfattır; 'play' fiilini nitelemek için düzensiz zarf olan 'well' ('as well as') kullanılmalıdır."
+      },
+      {
+        "en": "When does Rachel play the acoustic guitar as well as Noah during our weekend music club meetings?",
+        "pron": "ven daz REYçıl pley di ıKUUStık giTAAR ez vel ez NOuı DYUUring aur Vİİkend MYUUzik klab Mİİtingz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When does Rachel play the acoustic guitar better than Noah during our weekend music club meetings?",
+        "pron": "ven daz REYçıl pley di ıKUUStık giTAAR BEtır den NOuı DYUUring aur Vİİkend MYUUzik klab Mİİtingz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Noah'yla eşitlik kıyaslaması yapmaz, ondan ne zaman daha iyi çaldığını sorar."
+      },
+      {
+        "en": "When Rachel plays the acoustic guitar as well as Noah during our weekend music club meetings?",
+        "pron": "ven REYçıl pleyz di ıKUUStık giTAAR ez vel ez NOuı DYUUring aur Vİİkend MYUUzik klab Mİİtingz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('Rachel') önce gelmelidir."
+      },
+      {
+        "en": "Where do Elena and Hannah practice their choir songs as loudly as Emily before the school concert?",
+        "pron": "veer duu eLEnı end HEnı PREKtıs deır KVAYır songz ez LAUDli ez Emıli biFOOR dı skuul KANsırt",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Elena ve Hannah'nın koro şarkılarını nerede çalıştığını sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir fiilin ('play') aynı kalitede yapıldığını sorarken sıfat ('good') değil düzensiz zarf ('well') kullanılır: 'as well as'.",
+    "expEN": "Use the irregular adverb 'well' instead of 'good' in Wh- equality questions about performance: 'as well as'.",
+    "expUA": "У спеціальному питанні про однакову якість дії замість прикметника 'good' вживається прислівник 'well': 'as well as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 12 (SORULAR: 124 - 128 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Zarf Eşitliği (as + zarf + as) + Bağlaç (Because)",
+    "tr": "Elena konuşmasını her sabah çalıştığı için, velilere müdürümüz kadar sakin bir şekilde hitap etti.",
+    "ua": "Оскі́льки Еле́на тренува́ла свою́ промо́ву щора́нку, вона́ говори́ла до батькі́в так са́мо спокі́йно, як наш дире́ктор.",
+    "uaPron": "osKİLkı eLEna trenuVAla svoYU proMOvu şçoRANku, voNA hoVOriła do batKİV tak SAmo spoKİYno, yak naş dıREKtor",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Because Elena practiced her speech every morning, she spoke to the parents as calm as our principal.",
+        "pron": "biKAZ eLEnı PREKtıst hör spiiç EVri MOORning, şi spouk tu dı PErınts ez kaam ez aur PRİNcıpıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'spoke' fiilini nitelemek için sıfat ('calm') değil '-ly' takılı zarf ('calmly') kullanılmalıdır."
+      },
+      {
+        "en": "Because Elena practiced her speech every morning, she spoke to the parents as calmly as our principal.",
+        "pron": "biKAZ eLEnı PREKtıst hör spiiç EVri MOORning, şi spouk tu dı PErınts ez KAAMli ez aur PRİNcıpıl",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because Elena practiced her speech every morning, she spoke to the parents as more calmly as our principal.",
+        "pron": "biKAZ eLEnı PREKtıst hör spiiç EVri MOORning, şi spouk tu dı PErınts ez moor KAAMli ez aur PRİNcıpıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi eklenmez; yalın zarf ('calmly') gerekir."
+      },
+      {
+        "en": "Because Elena practiced her speech every morning, she spoke to the parents more calmly than her younger classmates.",
+        "pron": "biKAZ eLEnı PREKtıst hör spiiç EVri MOORning, şi spouk tu dı PErınts moor KAAMli den hör YANGgır KLESmeyts",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak müdürümüzle eşitlik değil, genç sınıf arkadaşlarından daha sakin konuştuğunu bildirir."
+      },
+      {
+        "en": "Because Sophia prepared her presentation last week, she answered every question the most clearly at the school meeting.",
+        "pron": "biKAZ souFİya priPEIRD hör prezınTEYşın lest viik, şi ENsırd EVri KVESçın dı moust KLİIrli et dı skuul Mİİting",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Sophia'nın okul toplantısında soruları yanıtlamasından söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('spoke') aynı sakinlikle yapıldığını anlatırken 'as + -ly zarfı + as' (as calmly as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'as + -ly adverb + as' (as calmly as) to show an action was performed equally calmly without adding 'more'.",
+    "expUA": "Щоб показати, що дія виконувалася так само спокійно, вживається 'as + прислівник на -ly + as' (as calmly as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Sıfat Eşitliği (not as + sıfat + as) + Bağlaç (Although)",
+    "tr": "Yeni nehir köprüsü çok modern görünmesine rağmen, dar yürüyüş yolu bizimki kadar güvenli değildir.",
+    "ua": "Хоча́ нови́й річкови́й міст вигляда́є ду́же суча́сним, його́ вузька́ пішохі́дна дорі́жка не така́ безпе́чна, як на́ша.",
+    "uaPron": "hoÇA noVIY riçkoVIY mist vıhlyaDAye DUje suÇASnım, yoHO vuzKA pişoHİDna doRİJka ne taKA bezPEÇna, yak NAşa",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Although the new river bridge looks very modern, its narrow walkway is not as safer as ours.",
+        "pron": "oolDOU dı nyuu Rİvır bric luks VEri MAdırn, its NErou VOOKvey iz nat ez SEYfır ez aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında iki 'as' arasına '-r' almış sıfat ('safer') konmaz; yalın hal ('safe') gerekir."
+      },
+      {
+        "en": "Although the new river bridge looks very modern, its narrow walkway is not safe as ours.",
+        "pron": "oolDOU dı nyuu Rİvır bric luks VEri MAdırn, its NErou VOOKvey iz nat seyf ez aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik kalıbında sıfattan önceki ilk 'as' ('not as safe as') atlanamaz."
+      },
+      {
+        "en": "Although the new river bridge looks very modern, our wide stone bridge is much safer than its walkway.",
+        "pron": "oolDOU dı nyuu Rİvır bric luks VEri MAdırn, aur vayd stoun bric iz maç SEYfır den its VOOKvey",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine taş köprümüzün daha güvenli olduğunu bildirir."
+      },
+      {
+        "en": "Although the old valley trail looks quite quiet, its wooden bridge is the safest path in our park.",
+        "pron": "oolDOU di ould VEli treyl luks kvayt KVAYıt, its VUdın bric iz dı SEYfıst peθ in aur paark",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak vadi patikasındaki ahşap köprüden söz eder; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "Although the new river bridge looks very modern, its narrow walkway is not as safe as ours.",
+        "pron": "oolDOU dı nyuu Rİvır bric luks VEri MAdırn, its NErou VOOKvey iz nat ez seyf ez aurz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Kadar ... değil' anlamı vermek için 'not as + yalın sıfat + as' (not as safe as) kalıbı kullanılır; ilk 'as' atlanmaz.",
+    "expEN": "Use 'not as + base adjective + as' (not as safe as) to express unequal safety; keep both 'as' words.",
+    "expUA": "Щоб сказати «не така безпечна, як», вживається 'not as + початковий прикметник + as' (not as safe as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Bağlaç (when)",
+    "tr": "Hafta sonu antrenmanından döndüklerinde Kevin çamurlu futbol kramponlarını Ryan kadar dikkatli bir şekilde yıkar mı?",
+    "ua": "Чи ми́є Ке́він свої́ брудні́ футбо́льні бу́тси так са́мо ува́жно, як Ра́ян, коли́ вони́ поверта́ються з вихідно́го тренува́ння?",
+    "uaPron": "çı MIye KEvin svoYİ brudNİ futBOLni BUTsı tak SAmo uVAJno, yak RAyan, koLI voNI poverTAyutsya z vıhidNOho trenuVANnya",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Does Kevin wash his muddy soccer boots as careful as Ryan when they return from weekend practice?",
+        "pron": "daz KEvin vaş hiz MAdi SAkır buuts ez KEIRful ez RAYın ven dey riTÖRN fram Vİİkend PREKtıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'wash' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "Does Kevin wash his muddy soccer boots more carefully than Ryan when they return from weekend practice?",
+        "pron": "daz KEvin vaş hiz MAdi SAkır buuts moor KEIRfuli den RAYın ven dey riTÖRN fram Vİİkend PREKtıs",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Ryan'dan daha dikkatli yıkayıp yıkamadığını sorar."
+      },
+      {
+        "en": "Does Kevin wash his muddy soccer boots as carefully as Ryan when they return from weekend practice?",
+        "pron": "daz KEvin vaş hiz MAdi SAkır buuts ez KEIRfuli ez RAYın ven dey riTÖRN fram Vİİkend PREKtıs",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Kevin wash his muddy soccer boots as carefully than Ryan when they return from weekend practice?",
+        "pron": "daz KEvin vaş hiz MAdi SAkır buuts ez KEIRfuli den RAYın ven dey riTÖRN fram Vİİkend PREKtıs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Liam dry his wet running shoes as quickly as Daniel after they finish their morning training?",
+        "pron": "daz Lİım dray hiz vet RAning şuuz ez KVİKli ez DENyıl EFtır dey Fİniş deır MOORning TREYning",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Liam'ın koşu ayakkabılarını kurutmasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('wash') aynı dikkatle yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as carefully as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as carefully as) to ask if an action is performed equally carefully.",
+    "expUA": "Щоб запитати, чи дія виконується так само уважно, вживається 'Does + підмет + дієслово + as + прислівник + as' (as carefully as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Isn't ... as + sıfat + as) + Bağlaç (even though)",
+    "tr": "Deniz rüzgarlı olmasına rağmen akşam sahil feribotu sabah treni kadar popüler değil midir?",
+    "ua": "Хіба́ вечі́рній берегови́й поро́м не таки́й популя́рний, як ра́нковий по́тяг, хоча́ мо́ре вітряне́?",
+    "uaPron": "hiBA veÇİRniy berehoVIY poROM ne taKIY popuLYARnıy, yak RANkovıy POtyah, hoÇA MOre vitryaNE",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Isn't the evening coastal ferry as popular as the morning train even though the sea is windy?",
+        "pron": "İzınt di İİVning KOUStıl FEri ez PApyulır ez dı MOORning treyn İİvın dou dı sii iz VİNdi",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't the evening coastal ferry as more popular as the morning train even though the sea is windy?",
+        "pron": "İzınt di İİVning KOUStıl FEri ez moor PApyulır ez dı MOORning treyn İİvın dou dı sii iz VİNdi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın ('popular') olmalıdır."
+      },
+      {
+        "en": "Is the evening coastal ferry more popular than the morning train even though the sea is windy?",
+        "pron": "iz di İİVning KOUStıl FEri moor PApyulır den dı MOORning treyn İİvın dou dı sii iz VİNdi",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, sabah treninden daha popüler olup olmadığını sorar."
+      },
+      {
+        "en": "Isn't the evening coastal ferry as popular than the morning train even though the sea is windy?",
+        "pron": "İzınt di İİVning KOUStıl FEri ez PApyulır den dı MOORning treyn İİvın dou dı sii iz VİNdi",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Isn't the fast white harbor boat the most popular transport for summer tourists in our coastal town?",
+        "pron": "İzınt dı fest vayt HAARbır bout dı moust PApyulır TRENSport for SAmır TUrısts in aur KOUStıl taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak liman teknesinin yaz turistleri için en popüler ulaşım olup olmadığını sorar."
+      }
+    ],
+    "expTR": "Olumsuz eşitlik sorusu sorarken 'Isn't + özne + as + yalın sıfat + as' (as popular as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'Isn't + subject + as + base adjective + as' (as popular as) in negative equality questions without 'more'.",
+    "expUA": "Для заперечного питання про рівність вживається 'Isn't + підмет + as + початковий прикметник + as' (as popular as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Where ... as + zarf + as) + Edat (during)",
+    "tr": "Olivia ve Hannah öğleden sonra ders çalışma saatlerinde fen ders kitaplarını nerede Sarah kadar sessizce okurlar?",
+    "ua": "Де Олі́вія та Ха́нна чита́ють свої́ підру́чники з природозна́вства так са́мо ти́хо, як Са́ра, під час післяобі́дніх годи́н навча́ння?",
+    "uaPron": "de oLİviya ta HANna çıTAyut svoYİ pidRUÇnıkı z prırodoZNAVstva tak SAmo TIho, yak SAra, pid ças pislyaobİDnih hoDIN navÇANnya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where do Olivia and Hannah read their science textbooks as quiet as Sarah during afternoon study hours?",
+        "pron": "veer duu ıLİviya end HEnı riid deır SAYıns TEKSTbuks ez KVAYıt ez SErı DYUUring eftırNUUN STAdi aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'read' fiilini nitelemek için sıfat ('quiet') değil '-ly' takılı zarf ('quietly') kullanılmalıdır."
+      },
+      {
+        "en": "Where do Olivia and Hannah read their science textbooks more quietly than Sarah during afternoon study hours?",
+        "pron": "veer duu ıLİviya end HEnı riid deır SAYıns TEKSTbuks moor KVAYıtli den SErı DYUUring eftırNUUN STAdi aurz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Sarah'yla eşitlik kıyaslaması yapmaz, ondan nerede daha sessiz okuduklarını sorar."
+      },
+      {
+        "en": "Where Olivia and Hannah read their science textbooks as quietly as Sarah during afternoon study hours?",
+        "pron": "veer ıLİviya end HEnı riid deır SAYıns TEKSTbuks ez KVAYıtli ez SErı DYUUring eftırNUUN STAdi aurz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('do') özneden ('Olivia and Hannah') önce gelmelidir."
+      },
+      {
+        "en": "Where do Olivia and Hannah read their science textbooks as quietly as Sarah during afternoon study hours?",
+        "pron": "veer duu ıLİviya end HEnı riid deır SAYıns TEKSTbuks ez KVAYıtli ez SErı DYUUring eftırNUUN STAdi aurz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When do Rachel and Emily write their history reports as neatly as Elena in the quiet library?",
+        "pron": "ven duu REYçıl end Emıli rayt deır HİStıri riPOORTS ez NİİTli ez eLEnı in dı KVAYıt LAYbreri",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Rachel ve Emily'nin tarih raporlarını ne zaman yazdığını sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('read') aynı sessizlikte yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as quietly as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as quietly as' with proper Wh- question word order ('Where do Olivia and Hannah read...') to ask about equal quietness.",
+    "expUA": "Щоб запитати, де дія виконується так само тихо, у правильному порядку слів питання вживається 'as quietly as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 13 (SORULAR: 129 - 133 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Sıfat Eşitliği (as + sıfat + as) + Bağlaç (Although)",
+    "tr": "Sahil yürüyüş parkuru oldukça kayalık olmasına rağmen, yukarıdaki manzara noktası tam olarak bizimki kadar huzurludur.",
+    "ua": "Хоча́ берегова́ пішохі́дна сте́жка до́сить кам'яни́ста, ве́рхній оглядо́вий майда́нчик таки́й же спокі́йний, як наш.",
+    "uaPron": "hoÇA berehoVA pişoHİDna STEJka DOsıt kamyaNİSta, VERHniy ohlyaDOvıy mayDANçık taKIY je spoKİYnıy, yak naş",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Although the coastal hiking trail is quite rocky, the upper viewpoint is just as more peaceful as ours.",
+        "pron": "oolDOU dı KOUStıl HAYking treyl iz kvayt RAki, di Apır VYUUpoynt iz cast ez moor PİİSfıl ez aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın halde ('peaceful') kullanılmalıdır."
+      },
+      {
+        "en": "Although the coastal hiking trail is quite rocky, the upper viewpoint is just as peaceful than ours.",
+        "pron": "oolDOU dı KOUStıl HAYking treyl iz kvayt RAki, di Apır VYUUpoynt iz cast ez PİİSfıl den aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak karşılaştırma bağlacı 'than' değil tekrar 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Although the coastal hiking trail is quite rocky, the upper viewpoint is just as peaceful as ours.",
+        "pron": "oolDOU dı KOUStıl HAYking treyl iz kvayt RAki, di Apır VYUUpoynt iz cast ez PİİSfıl ez aurz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Although the coastal hiking trail is quite rocky, the upper viewpoint is much more peaceful than the busy harbor.",
+        "pron": "oolDOU dı KOUStıl HAYking treyl iz kvayt RAki, di Apır VYUUpoynt iz maç moor PİİSfıl den dı Bİzi HAARbır",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, kalabalık limandan daha huzurlu olduğunu bildirir."
+      },
+      {
+        "en": "Although the mountain forest path is quite long, the wooden cabin is the quietest shelter in our valley.",
+        "pron": "oolDOU dı MAUNtın FOOrıst peθ iz kvayt long, dı VUdın KEbın iz dı KVAYıtıst ŞELtır in aur VEli",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak orman patikasındaki ahşap kulübeden söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "İki yerin aynı huzur düzeyine sahip olduğunu vurgularken 'just as + yalın sıfat + as' (just as peaceful as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'just as + base adjective + as' (just as peaceful as) to emphasize equal peace between two places without 'more'.",
+    "expUA": "Для підкреслення однакового рівня спокою двох місць вживається 'just as + початковий прикметник + as' (just as peaceful as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not as + zarf + as) + Bağlaç (Because)",
+    "tr": "Dağ otoyolu dün buzlu olduğu için, Daniel minibüsünü Kevin kadar hızlı sürmedi.",
+    "ua": "Оскі́льки гірське́ шосе́ вчо́ра було́ вкри́те льо́дом, Де́ніел не вів свій фурго́н так шви́дко, як Ке́він.",
+    "uaPron": "osKİLkı hirsKE şoSE VÇOra buLO VKRİte LYOdom, DEniel ne viv sviy furHON tak ŞVIDko, yak KEvin",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Because the mountain highway was icy yesterday, Daniel did not drive his van as fast as Kevin.",
+        "pron": "biKAZ dı MAUNtın HAYvey vaz AYsi YEStırdey, DENyıl did nat drayv hiz ven ez fest ez KEvin",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because the mountain highway was icy yesterday, Daniel did not drive his van as faster as Kevin.",
+        "pron": "biKAZ dı MAUNtın HAYvey vaz AYsi YEStırdey, DENyıl did nat drayv hiz ven ez FAStır ez KEvin",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış kelime ('faster') konmaz; yalın zarf ('fast') gerekir."
+      },
+      {
+        "en": "Because the mountain highway was icy yesterday, Daniel did not drive his van fast as Kevin.",
+        "pron": "biKAZ dı MAUNtın HAYvey vaz AYsi YEStırdey, DENyıl did nat drayv hiz ven fest ez KEvin",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında zarftan önceki ilk 'as' ('not as fast as') atlanamaz."
+      },
+      {
+        "en": "Because the mountain highway was icy yesterday, Kevin drove his small car much faster than Daniel.",
+        "pron": "biKAZ dı MAUNtın HAYvey vaz AYsi YEStırdey, KEvin drouv hiz smool kaar maç FAStır den DENyıl",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine Kevin'ın daha hızlı sürdüğünü bildirir."
+      },
+      {
+        "en": "Because the coastal road was wet last night, Noah drove the most carefully among all young drivers.",
+        "pron": "biKAZ dı KOUStıl roud vaz vet lest nayt, NOuı drouv dı moust KEIRfuli ıMANG ool yang DRAYvırz",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Noah'nın dün gece en dikkatli araba sürdüğünü söyler; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Fast' hem sıfat hem zarf olarak yalın kullanılır ('fastly' yoktur); olumsuz zarf eşitliğinde 'did not + fiil + as fast as' kalıbı kurulur.",
+    "expEN": "'Fast' acts as both an adjective and an adverb; use 'did not + verb + as fast as' for negative adverb equality.",
+    "expUA": "'Fast' є і прикметником, і прислівником; для заперечної рівності дії вживається 'did not + дієслово + as fast as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Bağlaç (before)",
+    "tr": "Göle doğru yola çıkmadan önce Emily küçük kamp çadırını Rachel kadar düzenli bir şekilde toplar mı?",
+    "ua": "Чи паку́є Е́мілі свій мале́нький туристи́чний наме́т так са́мо оха́йно, як Ре́йчел, пе́ред ви́їздом на о́зеро?",
+    "uaPron": "çı paKUye EmiLi sviy maLENkıy turısTİÇnıy naMET tak SAmo oHAYno, yak REYçel, PEred VIyizdom na Ozero",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does Emily pack her small camping tent as neat as Rachel before they leave for the lake?",
+        "pron": "daz Emıli pek hör smool KEMping tent ez niit ez REYçıl biFOOR dey liiv for dı leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'pack' fiilini nitelemek için sıfat ('neat') değil '-ly' takılı zarf ('neatly') kullanılmalıdır."
+      },
+      {
+        "en": "Does Emily pack her small camping tent more neatly than Rachel before they leave for the lake?",
+        "pron": "daz Emıli pek hör smool KEMping tent moor NİİTli den REYçıl biFOOR dey liiv for dı leyk",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Rachel'dan daha düzenli toplayıp toplamadığını sorar."
+      },
+      {
+        "en": "Does Emily pack her small camping tent as neatly than Rachel before they leave for the lake?",
+        "pron": "daz Emıli pek hör smool KEMping tent ez NİİTli den REYçıl biFOOR dey liiv for dı leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Sarah fold her warm wool blanket as carefully as Elena before they enter the mountain cabin?",
+        "pron": "daz SErı fould hör voorm vuul BLENkıt ez KEIRfuli ez eLEnı biFOOR dey ENtır dı MAUNtın KEbın",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sarah'nın battaniye katlamasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "Does Emily pack her small camping tent as neatly as Rachel before they leave for the lake?",
+        "pron": "daz Emıli pek hör smool KEMping tent ez NİİTli ez REYçıl biFOOR dey liiv for dı leyk",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir eylemin ('pack') aynı düzenle yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as neatly as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as neatly as) to ask if an action is performed equally neatly.",
+    "expUA": "Щоб запитати, чи дія виконується так само охайно, вживається 'Does + підмет + дієслово + as + прислівник + as' (as neatly as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Aren't ... as + sıfat + as)",
+    "tr": "Yerel bahçemizdeki taze şeftaliler pazardaki pahalı olanlar kadar tatlı değil midir?",
+    "ua": "Хіба́ сві́жі пе́рсики з на́шого місце́вого са́ду не такі́ соло́дкі, як дорогі́ на ри́нку?",
+    "uaPron": "hiBA SVİji PERsıkı z NAşoho misTSEvoho SAdu ne taKİ soLODki, yak doroHİ na RİNku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Aren't the fresh peaches from our local garden as sweeter as the expensive ones at the market?",
+        "pron": "AARınt dı freş Pİİçız fram aur LOUkıl GAARdın ez SVİİtır ez di iksPENsiv vanz et dı MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına '-er' almış sıfat ('sweeter') konmaz; yalın hal ('sweet') gerekir."
+      },
+      {
+        "en": "Aren't the fresh peaches from our local garden as sweet as the expensive ones at the market?",
+        "pron": "AARınt dı freş Pİİçız fram aur LOUkıl GAARdın ez sviit ez di iksPENsiv vanz et dı MAARkıt",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are the fresh peaches from our local garden sweeter than the expensive ones at the market?",
+        "pron": "aar dı freş Pİİçız fram aur LOUkıl GAARdın SVİİtır den di iksPENsiv vanz et dı MAARkıt",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, pazardakilerden daha tatlı olup olmadığını sorar."
+      },
+      {
+        "en": "Aren't the fresh peaches from our local garden as sweet than the expensive ones at the market?",
+        "pron": "AARınt dı freş Pİİçız fram aur LOUkıl GAARdın ez sviit den di iksPENsiv vanz et dı MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Aren't the sweet yellow pears from our small farm the freshest fruit at the Sunday market?",
+        "pron": "AARınt dı sviit YElou peırz fram aur smool faarm dı FREşıst fruut et dı SANdey MAARkıt",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak çiftlikteki sarı armutların Pazar pazarındaki en taze meyve olup olmadığını sorar."
+      }
+    ],
+    "expTR": "Çoğul öznelerle olumsuz eşitlik sorusu sorarken 'Aren't + özne + as + yalın sıfat + as' (as sweet as) kalıbı kullanılır.",
+    "expEN": "With plural subjects, ask negative equality questions using 'Aren't + subject + as + base adjective + as' (as sweet as).",
+    "expUA": "З підметами у множині для заперечного питання про рівність вживається 'Aren't + підмет + as + прикметник + as' (as sweet as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (How ... as + zarf + as) + Edat (during)",
+    "tr": "Akşam konser provaları sırasında Lucas klasik kemanı nasıl Sophia kadar akıcı bir şekilde çalar?",
+    "ua": "Як Лу́кас гра́є на класи́чній скри́пці так са́мо пла́вно, як Софі́я, під час вечі́рніх репети́цій конце́рту?",
+    "uaPron": "yak LUkas HRAye na klaSİÇniy SKRİPtsi tak SAmo PLAVno, yak soFİya, pid ças veÇİRnih repeTİtsiy konTSERtu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "How does Lucas play the classical violin as smooth as Sophia during their evening concert rehearsals?",
+        "pron": "hau daz LUUkıs pley dı KLEsıkıl vayəLİN ez smuuđ ez souFİya DYUUring deır İİVning KANsırt riHÖRsılz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'play' fiilini nitelemek için sıfat ('smooth') değil '-ly' takılı zarf ('smoothly') kullanılmalıdır."
+      },
+      {
+        "en": "How does Lucas play the classical violin more smoothly than Sophia during their evening concert rehearsals?",
+        "pron": "hau daz LUUkıs pley dı KLEsıkıl vayəLİN moor SMUUĐli den souFİya DYUUring deır İİVning KANsırt riHÖRsılz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Sophia'yla eşitlik kıyaslaması yapmaz, ondan nasıl daha akıcı çaldığını sorar."
+      },
+      {
+        "en": "How Lucas plays the classical violin as smoothly as Sophia during their evening concert rehearsals?",
+        "pron": "hau LUUkıs pleyz dı KLEsıkıl vayəLİN ez SMUUĐli ez souFİya DYUUring deır İİVning KANsırt riHÖRsılz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('Lucas') önce gelmelidir."
+      },
+      {
+        "en": "How does Lucas play the classical violin as smoothly as Sophia during their evening concert rehearsals?",
+        "pron": "hau daz LUUkıs pley dı KLEsıkıl vayəLİN ez SMUUĐli ez souFİya DYUUring deır İİVning KANsırt riHÖRsılz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why does David practice his piano pieces as patiently as Ryan before their school music festival?",
+        "pron": "vay daz DEYvid PREKtıs hiz piEnou Pİİsız ez PEYşıntli ez RAYın biFOOR deır skuul MYUUzik FEStıvıl",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak David'in piyano parçalarını çalışmasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('play') aynı akıcılıkla yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as smoothly as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as smoothly as' with proper Wh- question word order ('How does Lucas play...') to ask about equal smoothness.",
+    "expUA": "Щоб запитати, як дія виконується так само плавно, у правильному порядку слів питання вживається 'as smoothly as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 14 (SORULAR: 134 - 138 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Sıfat Eşitliği (as + sıfat + as) + Bağlaç (Because)",
+    "tr": "Yeni toplum havuzu geçen hafta açıldığı için, aydınlık soyunma odaları bizimkiler kadar temizdir.",
+    "ua": "Оскі́льки нови́й грома́дський басе́йн відкри́вся мину́лого ти́жня, його́ сві́тлі роздяга́льні такі́ ж чи́сті, як на́ші.",
+    "uaPron": "osKİLkı noVIY hroMADskıy baSEYN vidKRIVsya mıNUloho TIJnya, yoHO SVİTli rozdyaHALni taKİ j ÇİSti, yak NAşi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Because the new community pool opened last week, its bright locker rooms are as cleaner as ours.",
+        "pron": "biKAZ dı nyuu kıMYUUnıti puul OUpınd lest viik, its brayt LAkır ruumz aar ez KLİİnır ez aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış sıfat ('cleaner') konmaz; yalın hal ('clean') gerekir."
+      },
+      {
+        "en": "Because the new community pool opened last week, its bright locker rooms are as clean as ours.",
+        "pron": "biKAZ dı nyuu kıMYUUnıti puul OUpınd lest viik, its brayt LAkır ruumz aar ez kliin ez aurz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because the new community pool opened last week, its bright locker rooms are as clean than ours.",
+        "pron": "biKAZ dı nyuu kıMYUUnıti puul OUpınd lest viik, its brayt LAkır ruumz aar ez kliin den aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak karşılaştırma bağlacı 'than' değil tekrar 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Because the new community pool opened last week, its bright locker rooms are much cleaner than the old gym.",
+        "pron": "biKAZ dı nyuu kıMYUUnıti puul OUpınd lest viik, its brayt LAkır ruumz aar maç KLİİnır den di ould cim",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, eski spor salonundan daha temiz olduğunu bildirir."
+      },
+      {
+        "en": "Because the modern sports club opened this spring, its large swimming pool is the warmest water in our town.",
+        "pron": "biKAZ dı MAdırn spoorts klab OUpınd dis spring, its laarc SVİming puul iz dı VOORmıst VOtır in aur taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak modern spor kulübünün büyük havuzundan söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "İki yerin aynı temizlik düzeyine sahip olduğunu anlatırken 'as + yalın sıfat + as' (as clean as) kalıbı kullanılır; araya '-er' eki girmez.",
+    "expEN": "Use 'as + base adjective + as' (as clean as) to express equal cleanliness between two places without adding '-er'.",
+    "expUA": "Щоб виразити однакову чистоту двох місць, вживається 'as + початковий прикметник + as' (as clean as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not as + zarf + as) + Bağlaç (Although)",
+    "tr": "Rachel konuşmasını her öğleden sonra çalışmasına rağmen, toplantı sırasında Sarah kadar sakin bir şekilde konuşmadı.",
+    "ua": "Хоча́ Ре́йчел тренува́ла свою́ промо́ву щодня́ пі́сля обі́ду, вона́ не говори́ла так спокі́йно, як Са́ра, під час зу́стрічі.",
+    "uaPron": "hoÇA REYçel trenuVAla svoYU proMOvu şçoDNYA Pİslya oBİdu, voNA ne hoVOriła tak spoKİYno, yak SAra, pid ças ZUStriçi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Although Rachel practiced her speech every afternoon, she did not speak as calm as Sarah during the meeting.",
+        "pron": "oolDOU REYçıl PREKtıst hör spiiç EVri eftırNUUN, şi did nat spiik ez kaam ez SErı DYUUring dı Mİİting",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'speak' fiilini nitelemek için sıfat ('calm') değil '-ly' takılı zarf ('calmly') kullanılmalıdır."
+      },
+      {
+        "en": "Although Rachel practiced her speech every afternoon, she did not speak as more calmly as Sarah during the meeting.",
+        "pron": "oolDOU REYçıl PREKtıst hör spiiç EVri eftırNUUN, şi did nat spiik ez moor KAAMli ez SErı DYUUring dı Mİİting",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi konmaz; yalın zarf ('calmly') gerekir."
+      },
+      {
+        "en": "Although Rachel practiced her speech every afternoon, Sarah still spoke much more calmly than her during the meeting.",
+        "pron": "oolDOU REYçıl PREKtıst hör spiiç EVri eftırNUUN, SErı stil spouk maç moor KAAMli den hör DYUUring dı Mİİting",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine Sarah'nın daha sakin konuştuğunu bildirir."
+      },
+      {
+        "en": "Although Elena reviewed her project notes yesterday, she answered every difficult question the most clearly in our class.",
+        "pron": "oolDOU eLEnı riVYUUD hör PRAcekt nouts YEStırdey, şi ENsırd EVri Dİfıkılt KVESçın dı moust KLİIrli in aur kles",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Elena'nın sınıfta soruları en net yanıtlamasından söz eder; verilen cümleyle uyuşmaz."
+      },
+      {
+        "en": "Although Rachel practiced her speech every afternoon, she did not speak as calmly as Sarah during the meeting.",
+        "pron": "oolDOU REYçıl PREKtıst hör spiiç EVri eftırNUUN, şi did nat spiik ez KAAMli ez SErı DYUUring dı Mİİting",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir eylemin ('speak') aynı sakinlikle gerçekleşmediğini anlatırken 'did not + fiil + as + -ly zarfı + as' (as calmly as) kalıbı kullanılır.",
+    "expEN": "Use 'did not + verb + as + -ly adverb + as' (as calmly as) to show an action was not performed equally calmly.",
+    "expUA": "Щоб показати, що дія ('speak') відбувалася не так спокійно, вживається 'did not + дієслово + as + прислівник на -ly + as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Bağlaç (when)",
+    "tr": "Dik orman patikalarından aşağı sürdüklerinde Noah dağ bisikleti frenlerini David kadar dikkatli bir şekilde kontrol eder mi?",
+    "ua": "Чи перевіря́є Но́а га́льма свого́ гірсько́го велосипе́да так са́мо ува́жно, як Де́від, коли́ вони́ ї́дуть крути́ми лісови́ми сте́жками?",
+    "uaPron": "çı pereviRYAye NOa HALma svoHO hirsKOho velosıPEda tak SAmo uVAJno, yak DEvid, koLI voNI Yİdut kruTImı lisoVImı STEJkamı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Does Noah check his mountain bicycle brakes as careful as David when they ride down steep forest paths?",
+        "pron": "daz NOuı çek hiz MAUNtın BAYsıkıl breyks ez KEIRful ez DEYvid ven dey rayd daun stiip FOOrıst peθs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'check' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "Does Noah check his mountain bicycle brakes more carefully than David when they ride down steep forest paths?",
+        "pron": "daz NOuı çek hiz MAUNtın BAYsıkıl breyks moor KEIRfuli den DEYvid ven dey rayd daun stiip FOOrıst peθs",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, David'den daha dikkatli kontrol edip etmediğini sorar."
+      },
+      {
+        "en": "Does Noah check his mountain bicycle brakes as carefully as David when they ride down steep forest paths?",
+        "pron": "daz NOuı çek hiz MAUNtın BAYsıkıl breyks ez KEIRfuli ez DEYvid ven dey rayd daun stiip FOOrıst peθs",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Noah check his mountain bicycle brakes as carefully than David when they ride down steep forest paths?",
+        "pron": "daz NOuı çek hiz MAUNtın BAYsıkıl breyks ez KEIRfuli den DEYvid ven dey rayd daun stiip FOOrıst peθs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Ryan clean his dusty hiking boots as neatly as Lucas after they return from weekend camping trips?",
+        "pron": "daz RAYın kliin hiz DASti HAYking buuts ez NİİTli ez LUUkıs EFtır dey riTÖRN fram Vİİkend KEMping trips",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Ryan'ın yürüyüş botlarını temizlemesini sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('check') aynı dikkatle yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as carefully as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as carefully as) to ask if an action is performed equally carefully.",
+    "expUA": "Щоб запитати, чи дія виконується так само уважно, вживається 'Does + підмет + дієслово + as + прислівник + as' (as carefully as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Aren't ... as + sıfat + as)",
+    "tr": "Mahalle parkımızdaki ahşap banklar istasyondaki yenileri kadar rahat değil midir?",
+    "ua": "Хіба́ дерев'я́ні ла́вки в на́шому райо́нному па́рку не такі́ зручні́, як нові́ на ста́нції?",
+    "uaPron": "hiBA derevYAni LAVkı v NAşomu raYONnomu PARku ne taKİ zručNİ, yak noVİ na STANtsiyi",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Aren't the wooden benches in our neighborhood park as comfortable as the new ones at the station?",
+        "pron": "AARınt dı VUdın BENçız in aur NEYbırhud paark ez KAMfırtıbıl ez dı nyuu vanz et dı STEYşın",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Aren't the wooden benches in our neighborhood park as more comfortable as the new ones at the station?",
+        "pron": "AARınt dı VUdın BENçız in aur NEYbırhud paark ez moor KAMfırtıbıl ez dı nyuu vanz et dı STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın ('comfortable') olmalıdır."
+      },
+      {
+        "en": "Are the wooden benches in our neighborhood park more comfortable than the old ones at the bus stop?",
+        "pron": "aar dı VUdın BENçız in aur NEYbırhud paark moor KAMfırtıbıl den di ould vanz et dı bas stap",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, otobüs durağındakilerden daha rahat olup olmadığını sorar."
+      },
+      {
+        "en": "Aren't the wooden benches in our neighborhood park as comfortable than the new ones at the station?",
+        "pron": "AARınt dı VUdın BENçız in aur NEYbırhud paark ez KAMfırtıbıl den dı nyuu vanz et dı STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Aren't the soft leather armchairs in our downtown library the quietest seats in the entire study hall?",
+        "pron": "AARınt dı saft LEdır AARMçeırz in aur DAUNtaun LAYbreri dı KVAYıtıst siits in di inTAYır STAdi hool",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak şehir kütüphanesindeki deri koltukları sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Çoğul öznelerle olumsuz eşitlik sorusu sorarken 'Aren't + özne + as + yalın sıfat + as' (as comfortable as) kalıbı kullanılır.",
+    "expEN": "With plural subjects, ask negative equality questions using 'Aren't + subject + as + base adjective + as' (as comfortable as).",
+    "expUA": "З підметами у множині для заперечного питання про рівність вживається 'Aren't + підмет + as + прикметник + as' (as comfortable as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Düzensiz Zarf Eşitlik Sorusu (Why ... as well as) + Edat (during)",
+    "tr": "Güçlü takımlara karşı önemli hafta sonu maçları sırasında Liam futbol topunu neden Kevin kadar iyi pas atar?",
+    "ua": "Чому́ Лі́ам передає́ футбо́льний м'яч так са́мо до́бре, як Ке́він, під час важли́вих вихідни́х ма́тчів про́ти си́льних кома́нд?",
+    "uaPron": "çoMU Lİam peredaYE futBOLnıy myaç tak SAmo DObre, yak KEvin, pid ças vajLIvıh vıhidNIH MATçiv PROtı SILnıh koMAND",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why does Liam pass the soccer ball as good as Kevin during important weekend matches against strong teams?",
+        "pron": "vay daz Lİım pes dı SAkır bool ez gud ez KEvin DYUUring imPOORtınt Vİİkend MEçız ıGENST strong tiimz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'good' bir sıfattır; 'pass' fiilini nitelemek için düzensiz zarf olan 'well' ('as well as') kullanılmalıdır."
+      },
+      {
+        "en": "Why does Liam pass the soccer ball better than Kevin during important weekend matches against strong teams?",
+        "pron": "vay daz Lİım pes dı SAkır bool BEtır den KEvin DYUUring imPOORtınt Vİİkend MEçız ıGENST strong tiimz",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Kevin'la eşitlik kıyaslaması yapmaz, ondan neden daha iyi pas attığını sorar."
+      },
+      {
+        "en": "Why Liam passes the soccer ball as well as Kevin during important weekend matches against strong teams?",
+        "pron": "vay Lİım PEsız dı SAkır bool ez vel ez KEvin DYUUring imPOORtınt Vİİkend MEçız ıGENST strong tiimz",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('Liam') önce gelmelidir."
+      },
+      {
+        "en": "Why does Liam pass the soccer ball as well as Kevin during important weekend matches against strong teams?",
+        "pron": "vay daz Lİım pes dı SAkır bool ez vel ez KEvin DYUUring imPOORtınt Vİİkend MEçız ıGENST strong tiimz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How does Emily serve the tennis ball as fast as Olivia during summer tournaments at our club?",
+        "pron": "hau daz Emıli sörv dı TEnıs bool ez fest ez ıLİviya DYUUring SAmır TOORnımınts et aur klab",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Emily'nin tenis servisinden söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir fiilin ('pass') aynı kalitede yapıldığını sorarken sıfat ('good') değil düzensiz zarf ('well') kullanılır: 'as well as'.",
+    "expEN": "Use the irregular adverb 'well' instead of 'good' in Wh- equality questions about performance: 'as well as'.",
+    "expUA": "У спеціальному питанні про однакову якість дії замість прикметника 'good' вживається прислівник 'well': 'as well as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 15 (SORULAR: 139 - 143 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Sıfat Eşitliği (as + sıfat + as) + Bağlaç (Even though)",
+    "tr": "Sahil tren istasyonu oldukça eski olmasına rağmen, bekleme salonu bizimki kadar rahattır.",
+    "ua": "Хоча́ берегова́ залізни́чна ста́нція до́сить стара́, її́ зал очі́кування таки́й же зручни́й, як наш.",
+    "uaPron": "hoÇA berehoVA zalizNIÇna STANtsiya DOsıt staRA, yiYİ zal oÇİkuvannya taKIY je zručNIY, yak naş",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Even though the coastal railway station is quite old, its waiting hall is as more comfortable as ours.",
+        "pron": "İİvın dou dı KOUStıl REYLvey STEYşın iz kvayt ould, its VEYting hool iz ez moor KAMfırtıbıl ez aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına 'more' kelimesi eklenmez; sıfat yalın halde ('comfortable') kullanılmalıdır."
+      },
+      {
+        "en": "Even though the coastal railway station is quite old, its waiting hall is as comfortable than ours.",
+        "pron": "İİvın dou dı KOUStıl REYLvey STEYşın iz kvayt ould, its VEYting hool iz ez KAMfırtıbıl den aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak karşılaştırma bağlacı 'than' değil tekrar 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Even though the coastal railway station is quite old, its waiting hall is much more comfortable than the old bus stop.",
+        "pron": "İİvın dou dı KOUStıl REYLvey STEYşın iz kvayt ould, its VEYting hool iz maç moor KAMfırtıbıl den di ould bas stap",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, eski otobüs durağından daha rahat olduğunu bildirir."
+      },
+      {
+        "en": "Even though the central airport terminal is quite busy, its quiet lounge is the cleanest room in our city.",
+        "pron": "İİvın dou dı SENtrıl ERpoort TÖRmınıl iz kvayt Bİzi, its KVAYıt launc iz dı KLİİnıst ruum in aur Sİti",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak merkez havaalanı terminalinden söz eder; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "Even though the coastal railway station is quite old, its waiting hall is as comfortable as ours.",
+        "pron": "İİvın dou dı KOUStıl REYLvey STEYşın iz kvayt ould, its VEYting hool iz ez KAMfırtıbıl ez aurz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "İki yerin aynı rahatlık düzeyine sahip olduğunu anlatırken 'as + yalın sıfat + as' (as comfortable as) kalıbı kullanılır; araya 'more' girmez.",
+    "expEN": "Use 'as + base adjective + as' (as comfortable as) to express equal comfort between two places without adding 'more'.",
+    "expUA": "Щоб виразити однаковий рівень комфорту двох місць, вживається 'as + початковий прикметник + as' (as comfortable as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not as + zarf + as) + Bağlaç (Because)",
+    "tr": "Bu sabah limanı yoğun sis kapladığı için, kaptan her zamanki kadar hızlı yelken açmadı.",
+    "ua": "Оскі́льки сього́дні вра́нці густи́й тума́н вкрив порт, капіта́н не плив так шви́дко, як зазвича́й.",
+    "uaPron": "osKİLkı syoHODni VRANtsi husTIY tuMAN vkrıv port, kapiTAN ne plıv tak ŞVIDko, yak zazvıÇAY",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Because thick fog covered the harbor this morning, the captain did not sail as faster as usual.",
+        "pron": "biKAZ θik fog KAvırd dı HAARbır dis MOORning, dı KEPtın did nat seyl ez FAStır ez YUUjuıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış kelime ('faster') konmaz; yalın zarf ('fast') gerekir."
+      },
+      {
+        "en": "Because thick fog covered the harbor this morning, the captain did not sail fast as usual.",
+        "pron": "biKAZ θik fog KAvırd dı HAARbır dis MOORning, dı KEPtın did nat seyl fest ez YUUjuıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında zarftan önceki ilk 'as' ('not as fast as') atlanamaz."
+      },
+      {
+        "en": "Because thick fog covered the harbor this morning, the captain did not sail as fast as usual.",
+        "pron": "biKAZ θik fog KAvırd dı HAARbır dis MOORning, dı KEPtın did nat seyl ez fest ez YUUjuıl",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because thick fog covered the harbor this morning, the evening ferry sailed much more slowly than usual.",
+        "pron": "biKAZ θik fog KAvırd dı HAARbır dis MOORning, di İİVning FEri seyld maç moor SLOUli den YUUjuıl",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine akşam feribotunun daha yavaş yol aldığını bildirir."
+      },
+      {
+        "en": "Because sunny weather returned before noon, the white tourist boat sailed the fastest across the calm bay.",
+        "pron": "biKAZ SAni VEdır riTÖRND biFOOR nuun, dı vayt TUrıst bout seyld dı FAStıst ıKROS dı kaam bey",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak beyaz turist teknesinin körfezde en hızlı gitmesinden söz eder; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Fast' hem sıfat hem zarf olarak yalın kullanılır ('fastly' yoktur); olumsuz zarf eşitliğinde 'did not + fiil + as fast as' kalıbı kurulur.",
+    "expEN": "'Fast' acts as both an adjective and an adverb; use 'did not + verb + as fast as' for negative adverb equality.",
+    "expUA": "'Fast' є і прикметником, і прислівником; для заперечної рівності дії вживається 'did not + дієслово + as fast as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Bağlaç (before)",
+    "tr": "Gece trenine binmeden önce Olivia küçük cam hediyelerini Hannah kadar dikkatli bir şekilde paketler mi?",
+    "ua": "Чи паку́є Олі́вія свої́ мале́нькі скляні́ подару́нки так са́мо ува́жно, як Ха́нна, пе́ред поса́дкою на нічни́й по́тяг?",
+    "uaPron": "çı paKUye oLİviya svoYİ maLENki sklyaNİ podaRUNkı tak SAmo uVAJno, yak HANna, PEred poSADkoyu na niçNIY POtyah",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Does Olivia pack her small glass gifts as carefully as Hannah before they board the night train?",
+        "pron": "daz ıLİviya pek hör smool gles gifts ez KEIRfuli ez HEnı biFOOR dey boord dı nayt treyn",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Does Olivia pack her small glass gifts as careful as Hannah before they board the night train?",
+        "pron": "daz ıLİviya pek hör smool gles gifts ez KEIRful ez HEnı biFOOR dey boord dı nayt treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'pack' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "Does Olivia pack her small glass gifts more carefully than Hannah before they board the night train?",
+        "pron": "daz ıLİviya pek hör smool gles gifts moor KEIRfuli den HEnı biFOOR dey boord dı nayt treyn",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Hannah'dan daha dikkatli paketleyip paketlemediğini sorar."
+      },
+      {
+        "en": "Does Olivia pack her small glass gifts as carefully than Hannah before they board the night train?",
+        "pron": "daz ıLİviya pek hör smool gles gifts ez KEIRfuli den HEnı biFOOR dey boord dı nayt treyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Rachel wrap her colorful birthday boxes as neatly as Emily before they leave for the party?",
+        "pron": "daz REYçıl rep hör KAlırfıl BÖRθdey BAKsız ez NİİTli ez Emıli biFOOR dey liiv for dı PAARti",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Rachel'ın doğum günü kutularını sarmasını sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('pack') aynı dikkatle yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as carefully as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as carefully as) to ask if an action is performed equally carefully.",
+    "expUA": "Щоб запитати, чи дія виконується так само уважно, вживається 'Does + підмет + дієслово + as + прислівник + as' (as carefully as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Isn't ... as + sıfat + as) + Bağlaç (even though)",
+    "tr": "Yakınlarda kayalar bulunmasına rağmen yeni dağ bisikleti parkuru vadi yolu kadar güvenli değil midir?",
+    "ua": "Хіба́ нова́ гірська́ велосипе́дна сте́жка не така́ безпе́чна, як доро́га в доли́ні, хоча́ по́руч лежать ка́мені?",
+    "uaPron": "hiBA noVA hirsKA velosıPEDna STEJka ne taKA bezPEÇna, yak doROha v doLİni, hoÇA POruč leJAT KAmeni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Isn't the new mountain bike trail as safer as the valley road even though rocks lie nearby?",
+        "pron": "İzınt dı nyuu MAUNtın bayk treyl ez SEYfır ez dı VEli roud İİvın dou raks lay niırBAY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına '-r' almış sıfat ('safer') konmaz; yalın hal ('safe') gerekir."
+      },
+      {
+        "en": "Is the new mountain bike trail safer than the valley road even though rocks lie nearby?",
+        "pron": "iz dı nyuu MAUNtın bayk treyl SEYfır den dı VEli roud İİvın dou raks lay niırBAY",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, vadi yolundan daha güvenli olup olmadığını sorar."
+      },
+      {
+        "en": "Isn't the new mountain bike trail as safe than the valley road even though rocks lie nearby?",
+        "pron": "İzınt dı nyuu MAUNtın bayk treyl ez seyf den dı VEli roud İİvın dou raks lay niırBAY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Isn't the new mountain bike trail as safe as the valley road even though rocks lie nearby?",
+        "pron": "İzınt dı nyuu MAUNtın bayk treyl ez seyf ez dı VEli roud İİvın dou raks lay niırBAY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isn't the wide forest path near the wooden bridge the safest cycling route in our green park?",
+        "pron": "İzınt dı vayd FOOrıst peθ niır dı VUdın bric dı SEYfıst SAYkling ruut in aur griin paark",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak ahşap köprü yakınındaki orman yolunun en güvenli rota olup olmadığını sorar."
+      }
+    ],
+    "expTR": "Olumsuz eşitlik sorusu sorarken 'Isn't + özne + as + yalın sıfat + as' (as safe as) kalıbı kullanılır; araya '-r' eki girmez.",
+    "expEN": "Use 'Isn't + subject + as + base adjective + as' (as safe as) in negative equality questions without adding '-r'.",
+    "expUA": "Для заперечного питання про рівність вживається 'Isn't + підмет + as + початковий прикметник + as' (as safe as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (When ... as + zarf + as) + Edat (during)",
+    "tr": "Emma ve Sophia sıcak yaz haftaları boyunca renkli balkon çiçeklerini ne zaman Elena kadar nazikçe sularlar?",
+    "ua": "Коли́ Е́мма та Софі́я полива́ють свої́ барви́сті балко́нні кві́ти так са́мо ні́жно, як Еле́на, про́тягом спеко́тних лі́тніх ти́жнів?",
+    "uaPron": "koLI EMma ta soFİya polıVAyut svoYİ barVISti balKONni KVİtı tak SAmo NİJno, yak eLEna, PROtyahom speKOTnıh LİTnıh TIJniv",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "When do Emma and Sophia water their colorful balcony flowers as gentle as Elena during hot summer weeks?",
+        "pron": "ven duu EMı end souFİya VOtır deır KAlırfıl BELkıni FLAUırz ez CENtıl ez eLEnı DYUUring hat SAmır viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'water' fiilini nitelemek için sıfat ('gentle') değil '-ly' takılı zarf ('gently') kullanılmalıdır."
+      },
+      {
+        "en": "When do Emma and Sophia water their colorful balcony flowers as gently as Elena during hot summer weeks?",
+        "pron": "ven duu EMı end souFİya VOtır deır KAlırfıl BELkıni FLAUırz ez CENTli ez eLEnı DYUUring hat SAmır viiks",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "When do Emma and Sophia water their colorful balcony flowers more gently than Elena during hot summer weeks?",
+        "pron": "ven duu EMı end souFİya VOtır deır KAlırfıl BELkıni FLAUırz moor CENTli den eLEnı DYUUring hat SAmır viiks",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Elena'yla eşitlik kıyaslaması yapmaz, ondan ne zaman daha nazik suladıklarını sorar."
+      },
+      {
+        "en": "When Emma and Sophia water their colorful balcony flowers as gently as Elena during hot summer weeks?",
+        "pron": "ven EMı end souFİya VOtır deır KAlırfıl BELkıni FLAUırz ez CENTli ez eLEnı DYUUring hat SAmır viiks",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('do') özneden ('Emma and Sophia') önce gelmelidir."
+      },
+      {
+        "en": "Where do Sarah and Rachel plant fresh garden vegetables as carefully as David every spring afternoon?",
+        "pron": "veer duu SErı end REYçıl plent freş GAARdın VECtıbılz ez KEIRfuli ez DEYvid EVri spring eftırNUUN",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sarah ve Rachel'ın bahçe sebzelerini nerede diktiğini sorar; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('water') aynı naziklikte yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as gently as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as gently as' with proper Wh- question word order ('When do Emma and Sophia water...') to ask about equal gentleness.",
+    "expUA": "Щоб запитати, коли дія виконується так само ніжно, у правильному порядку слів питання вживається 'as gently as'."
+  },
+// ============================================================================
+// B1 EQUALITY & ADVERBS (EQUAL_ADVERB) — PAKET 16 / FİNAL (SORULAR: 144 - 150 / 150)
+// ============================================================================
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Sıfat Eşitliği (as + sıfat + as) + Bağlaç (Although)",
+    "tr": "Dağ köyü hanı oldukça sade olmasına rağmen, ahşap misafir odaları bizimkiler kadar rahattır.",
+    "ua": "Хоча́ гірськи́й сільськи́й готе́ль до́сить прости́й, його́ дерев'я́ні кімна́ти для госте́й такі́ ж за́тишні, як на́ші.",
+    "uaPron": "hoÇA hirsKIY silsKIY hoTEL DOsıt proSTIY, yoHO derevYAni kimNAtı dlya hosTEY taKİ j ZAtışni, yak NAşi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Although the mountain village inn is quite simple, its wooden guest rooms are as cozier as ours.",
+        "pron": "oolDOU dı MAUNtın Vİlıc in iz kvayt SİMpıl, its VUdın gest ruumz aar ez KOUziır ez aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-ier' almış sıfat ('cozier') konmaz; yalın hal ('cozy') gerekir."
+      },
+      {
+        "en": "Although the mountain village inn is quite simple, its wooden guest rooms are as cozy than ours.",
+        "pron": "oolDOU dı MAUNtın Vİlıc in iz kvayt SİMpıl, its VUdın gest ruumz aar ez KOUzi den aurz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak karşılaştırma bağlacı 'than' değil tekrar 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Although the mountain village inn is quite simple, its wooden guest rooms are as cozy as ours.",
+        "pron": "oolDOU dı MAUNtın Vİlıc in iz kvayt SİMpıl, its VUdın gest ruumz aar ez KOUzi ez aurz",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Although the mountain village inn is quite simple, its wooden guest rooms are much cozier than the city hotel.",
+        "pron": "oolDOU dı MAUNtın Vİlıc in iz kvayt SİMpıl, its VUdın gest ruumz aar maç KOUziır den dı Sİti houTEL",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, şehir otelinden daha rahat olduğunu bildirir."
+      },
+      {
+        "en": "Although the coastal family hotel is quite old, its sunny attic rooms are the warmest spaces in town.",
+        "pron": "oolDOU dı KOUStıl FEmıli houTEL iz kvayt ould, its SAni Etık ruumz aar dı VOORmıst SPEYsız in taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak sahildeki aile otelinin çatı katı odalarından söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "İki yerin aynı rahatlık düzeyine sahip olduğunu anlatırken 'as + yalın sıfat + as' (as cozy as) kalıbı kullanılır; araya '-ier' eki girmez.",
+    "expEN": "Use 'as + base adjective + as' (as cozy as) to express equal coziness between two places without adding '-ier'.",
+    "expUA": "Щоб виразити однаковий затишок двох місць, вживається 'as + початковий прикметник + as' (as cozy as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Zarf Eşitliği (not as + zarf + as) + Bağlaç (Because)",
+    "tr": "Havaalanı otoyolu dün gece kalabalık olduğu için, Kevin arabasını Daniel kadar hızlı sürmedi.",
+    "ua": "Оскі́льки шосе́ до аеропо́рту мину́лої но́чі бу́ло лю́дним, Ке́він не вів свою́ маши́ну так шви́дко, як Де́ніел.",
+    "uaPron": "osKİLkı şoSE do aeroPORtu mıNUloyi NOçi buLO LYUDnım, KEvin ne viv svoYU maŞInu tak ŞVIDko, yak DEniel",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Because the airport highway was crowded last night, Kevin did not drive his car as fast as Daniel.",
+        "pron": "biKAZ di ERpoort HAYvey vaz KRAUdıd lest nayt, KEvin did nat drayv hiz kaar ez fest ez DENyıl",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because the airport highway was crowded last night, Kevin did not drive his car as faster as Daniel.",
+        "pron": "biKAZ di ERpoort HAYvey vaz KRAUdıd lest nayt, KEvin did nat drayv hiz kaar ez FAStır ez DENyıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına '-er' almış kelime ('faster') konmaz; yalın zarf ('fast') gerekir."
+      },
+      {
+        "en": "Because the airport highway was crowded last night, Kevin did not drive his car fast as Daniel.",
+        "pron": "biKAZ di ERpoort HAYvey vaz KRAUdıd lest nayt, KEvin did nat drayv hiz kaar fest ez DENyıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik yapısında zarftan önceki ilk 'as' ('not as fast as') atlanamaz."
+      },
+      {
+        "en": "Because the airport highway was crowded last night, Daniel drove his small car much faster than Kevin.",
+        "pron": "biKAZ di ERpoort HAYvey vaz KRAUdıd lest nayt, DENyıl drouv hiz smool kaar maç FAStır den KEvin",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak olumsuz eşitlik yerine Daniel'ın daha hızlı sürdüğünü bildirir."
+      },
+      {
+        "en": "Because the city tunnel was closed yesterday evening, Lucas arrived the latest at our weekend family dinner.",
+        "pron": "biKAZ dı Sİti TAnıl vaz klouzd YEStırdey İİVning, LUUkıs ıRAYVD dı LEYtıst et aur Vİİkend FEmıli Dİnır",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Lucas'ın aile yemeğine en geç varmasından söz eder; verilen cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "'Fast' hem sıfat hem zarf olarak yalın kullanılır ('fastly' yoktur); olumsuz zarf eşitliğinde 'did not + fiil + as fast as' kalıbı kurulur.",
+    "expEN": "'Fast' acts as both an adjective and an adverb; use 'did not + verb + as fast as' for negative adverb equality.",
+    "expUA": "'Fast' є і прикметником, і прислівником; для заперечної рівності дії вживається 'did not + дієслово + as fast as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Yes/No Zarf Eşitlik Sorusu (Does ... as + zarf + as) + Bağlaç (before)",
+    "tr": "Sabah dersine katılmadan önce Elena haftalık matematik notlarını Rachel kadar dikkatli bir şekilde kontrol eder mi?",
+    "ua": "Чи перевіря́є Еле́на свої́ щотижне́ві конспе́кти з матема́тики так са́мо ува́жно, як Ре́йчел, пе́ред тим як вони́ відві́дають ра́нковий уро́к?",
+    "uaPron": "çı pereviRYAye eLEna svoYİ şçotıjNEvi konSPEKtı z mateMAtıkı tak SAmo uVAJno, yak REYçel, PEred tım yak voNI vidVİdayut RANkovıy uROK",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Does Elena check her weekly math notes as careful as Rachel before they attend the morning class?",
+        "pron": "daz eLEnı çek hör Vİİkli meθ nouts ez KEIRful ez REYçıl biFOOR dey ıTEND dı MOORning kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'check' fiilini nitelemek için sıfat ('careful') değil '-ly' takılı zarf ('carefully') kullanılmalıdır."
+      },
+      {
+        "en": "Does Elena check her weekly math notes more carefully than Rachel before they attend the morning class?",
+        "pron": "daz eLEnı çek hör Vİİkli meθ nouts moor KEIRfuli den REYçıl biFOOR dey ıTEND dı MOORning kles",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak eşitlik değil, Rachel'dan daha dikkatli kontrol edip etmediğini sorar."
+      },
+      {
+        "en": "Does Elena check her weekly math notes as carefully than Rachel before they attend the morning class?",
+        "pron": "daz eLEnı çek hör Vİİkli meθ nouts ez KEIRfuli den REYçıl biFOOR dey ıTEND dı MOORning kles",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Does Sophia review her difficult history chapters as quietly as Emily in the school library today?",
+        "pron": "daz souFİya riVYUU hör Dİfıkılt HİStıri ÇEPtırz ez KVAYıtli ez Emıli in dı skuul LAYbreri tıDEY",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Sophia ve Emily'nin tarih bölümlerini tekrar etmesini sorar; verilen Türkçe cümleyle uyuşmaz."
+      },
+      {
+        "en": "Does Elena check her weekly math notes as carefully as Rachel before they attend the morning class?",
+        "pron": "daz eLEnı çek hör Vİİkli meθ nouts ez KEIRfuli ez REYçıl biFOOR dey ıTEND dı MOORning kles",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Bir eylemin ('check') aynı dikkatle yapıldığını sorarken 'Does + özne + fiil + as + zarf + as' (as carefully as) kalıbı kullanılır.",
+    "expEN": "Use 'Does + subject + verb + as + adverb + as' (as carefully as) to ask if an action is performed equally carefully.",
+    "expUA": "Щоб запитати, чи дія виконується так само уважно, вживається 'Does + підмет + дієслово + as + прислівник + as' (as carefully as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Olumsuz Eşitlik Sorusu (Aren't ... as + sıfat + as)",
+    "tr": "Güneşli bahçemizdeki taze sarı limonlar pazardakiler kadar ekşi değil midir?",
+    "ua": "Хіба́ сві́жі жо́вті лимо́ни з на́шого со́нячного са́ду не такі́ ки́слі, як ті, що на ри́нку?",
+    "uaPron": "hiBA SVİji JOVti lıMOnı z NAşoho SOnyaçnoho SAdu ne taKİ Kİsli, yak ti, şço na RİNku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Aren't the fresh yellow lemons from our sunny garden as sourer as the ones at the market?",
+        "pron": "AARınt dı freş YElou LEmınz fram aur SAni GAARdın ez SAUırır ez dı vanz et dı MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Olumsuz eşitlik sorusunda iki 'as' arasına '-er' almış sıfat ('sourer') konmaz; yalın hal ('sour') gerekir."
+      },
+      {
+        "en": "Aren't the fresh yellow lemons from our sunny garden as sour as the ones at the market?",
+        "pron": "AARınt dı freş YElou LEmınz fram aur SAni GAARdın ez SAUır ez dı vanz et dı MAARkıt",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Are the fresh yellow lemons from our sunny garden sourer than the ones at the local market?",
+        "pron": "aar dı freş YElou LEmınz fram aur SAni GAARdın SAUırır den dı vanz et dı LOUkıl MAARkıt",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak olumsuz eşitlik değil, pazardakilerden daha ekşi olup olmadığını sorar."
+      },
+      {
+        "en": "Aren't the fresh yellow lemons from our sunny garden as sour than the ones at the market?",
+        "pron": "AARınt dı freş YElou LEmınz fram aur SAni GAARdın ez SAUır den dı vanz et dı MAARkıt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: Eşitlik yapısında ikinci bağlaç olarak 'than' değil 'as' kullanılmalıdır."
+      },
+      {
+        "en": "Aren't the sweet red apples from our small farm the freshest fruit at the weekend market?",
+        "pron": "AARınt dı sviit red Epılz fram aur smool faarm dı FREşıst fruut et dı Vİİkend MAARkıt",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak çiftlikteki kırmızı elmaların hafta sonu pazarındaki en taze meyve olup olmadığını sorar."
+      }
+    ],
+    "expTR": "Çoğul öznelerle olumsuz eşitlik sorusu sorarken 'Aren't + özne + as + yalın sıfat + as' (as sour as) kalıbı kullanılır.",
+    "expEN": "With plural subjects, ask negative equality questions using 'Aren't + subject + as + base adjective + as' (as sour as).",
+    "expUA": "З підметами у множині для заперечного питання про рівність вживається 'Aren't + підмет + as + прикметник + as' (as sour as)."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (How ... as + zarf + as) + Edat (during)",
+    "tr": "Öğleden sonra okul çalışma grubumuz sırasında David zor fen derslerini nasıl Sarah kadar net bir şekilde açıklar?",
+    "ua": "Як Де́від поясню́є складні́ уро́ки природозна́вства так са́мо чі́тко, як Са́ра, під час на́шої післяобі́дньої шкільно́ї навча́льної гру́пи?",
+    "uaPron": "yak DEvid poYASnyuye skladNİ uROkı prırodoZNAVstva tak SAmo ÇİTko, yak SAra, pid ças NAşoyi pislyaobİDnyoyi şkilNOyi navÇALnoyi HRUpı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "How does David explain difficult science lessons as clear as Sarah during our afternoon school study group?",
+        "pron": "hau daz DEYvid iksPLEYN Dİfıkılt SAYıns LEsınz ez kliır ez SErı DYUUring aur eftırNUUN skuul STAdi gruup",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'explain' fiilini nitelemek için sıfat ('clear') değil '-ly' takılı zarf ('clearly') kullanılmalıdır."
+      },
+      {
+        "en": "How does David explain difficult science lessons more clearly than Sarah during our afternoon school study group?",
+        "pron": "hau daz DEYvid iksPLEYN Dİfıkılt SAYıns LEsınz moor KLİIrli den SErı DYUUring aur eftırNUUN skuul STAdi gruup",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Sarah'yla eşitlik kıyaslaması yapmaz, ondan nasıl daha net açıkladığını sorar."
+      },
+      {
+        "en": "How David explains difficult science lessons as clearly as Sarah during our afternoon school study group?",
+        "pron": "hau DEYvid iksPLEYNZ Dİfıkılt SAYıns LEsınz ez KLİIrli ez SErı DYUUring aur eftırNUUN skuul STAdi gruup",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('does') özneden ('David') önce gelmelidir."
+      },
+      {
+        "en": "How does David explain difficult science lessons as clearly as Sarah during our afternoon school study group?",
+        "pron": "hau daz DEYvid iksPLEYN Dİfıkılt SAYıns LEsınz ez KLİIrli ez SErı DYUUring aur eftırNUUN skuul STAdi gruup",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why does Hannah solve difficult math problems as patiently as Emily during our weekend exam preparation?",
+        "pron": "vay daz HEnı salv Dİfıkılt meθ PRAblımz ez PEYşıntli ez Emıli DYUUring aur Vİİkend igZEM prepıREYşın",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Hannah'nın matematik problemlerini çözmesini sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('explain') aynı netlikte yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as clearly as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as clearly as' with proper Wh- question word order ('How does David explain...') to ask about equal clarity.",
+    "expUA": "Щоб запитати, як дія виконується так само чітко, у правильному порядку слів питання вживається 'as clearly as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Düzensiz Zarf Eşitliği (as well as) + Bağlaç (Because)",
+    "tr": "Ryan her sabah yüzme antrenmanı yaptığı için, geniş havuzu ağabeyi kadar iyi geçer.",
+    "ua": "Оскі́льки Ра́ян трену́ється в пла́ванні щора́нку, він переплива́є широ́кий басе́йн так са́мо до́бре, як його́ ста́рший брат.",
+    "uaPron": "osKİLkı RAyan treNUyetsya v PLAvanni şçoRANku, vin pereplıVAye şıROkıy baSEYN tak SAmo DObre, yak yoHO STARşiy brat",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Because Ryan practices swimming every morning, he crosses the wide pool as good as his older brother.",
+        "pron": "biKAZ RAYın PREKtısız SVİming EVri MOORning, hi KROsız dı vayd puul ez gud ez hiz OULdır BRAdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'good' bir sıfattır; 'crosses' fiilini nitelemek için düzensiz zarf olan 'well' ('as well as') kullanılmalıdır."
+      },
+      {
+        "en": "Because Ryan practices swimming every morning, he crosses the wide pool as better as his older brother.",
+        "pron": "biKAZ RAYın PREKtısız SVİming EVri MOORning, hi KROsız dı vayd puul ez BEtır ez hiz OULdır BRAdır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "'as ... as' Tuzağı: İki 'as' arasına karşılaştırma hali ('better') konmaz; yalın zarf ('well') gerekir."
+      },
+      {
+        "en": "Because Ryan practices swimming every morning, he crosses the wide pool as well as his older brother.",
+        "pron": "biKAZ RAYın PREKtısız SVİming EVri MOORning, hi KROsız dı vayd puul ez vel ez hiz OULdır BRAdır",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Because Ryan practices swimming every morning, he crosses the wide pool better than his younger cousin.",
+        "pron": "biKAZ RAYın PREKtısız SVİming EVri MOORning, hi KROsız dı vayd puul BEtır den hiz YANGgır KAzın",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu cümle kurallıdır ancak eşitlik değil, genç kuzeninden daha iyi geçtiğini bildirir."
+      },
+      {
+        "en": "Because Lucas trains at the club daily, he swims the fastest among all young swimmers in town.",
+        "pron": "biKAZ LUUkıs treynz et dı klab DEYli, hi svimz dı FAStıst ıMANG ool yang SVİmırz in taun",
+        "tag": "Superlative (the -est / most)",
+        "tagClass": "kt-sup",
+        "whyNotTR": "Bağlam Hatası: Bu cümle kurallıdır ancak Lucas'ın kasabadaki en hızlı yüzücü olmasından söz eder; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('crosses') aynı kalitede yapıldığını anlatırken sıfat ('good') değil düzensiz zarf ('well') kullanılır: 'as well as'.",
+    "expEN": "Use the irregular adverb 'well' instead of the adjective 'good' to compare an action equally: 'as well as'.",
+    "expUA": "Для порівняння дії на рівних замість прикметника 'good' вживається прислівник 'well': 'as well as'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "EQUAL_ADVERB",
+    "category": "Wh- Zarf Eşitlik Sorusu (Why ... as + zarf + as) + Bağlaç (while)",
+    "tr": "Sınavlara hazırlanırken Liam ve Noah ortak çalışma masalarını neden Olivia kadar düzenli bir şekilde düzenlerler?",
+    "ua": "Чому́ Лі́ам і Но́а впорядко́вують свій спі́льний робо́чий стіл так са́мо оха́йно, як Олі́вія, під час підгото́вки до і́спитів?",
+    "uaPron": "çoMU Lİam i NOa vporyadKOvuyut sviy SPİLniy roBOçıy stil tak SAmo oHAYno, yak oLİviya, pid ças pidhoTOVkı do İSpıtiv",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Why do Liam and Noah organize their shared study desk as neatly as Olivia while preparing for exams?",
+        "pron": "vay duu Lİım end NOuı OORgınayz deır şeırd STAdi desk ez NİİTli ez ıLİviya vayl priPEIRing for igZEMZ",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why do Liam and Noah organize their shared study desk as neat as Olivia while preparing for exams?",
+        "pron": "vay duu Lİım end NOuı OORgınayz deır şeırd STAdi desk ez niit ez ıLİviya vayl priPEIRing for igZEMZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Sıfat/Zarf Hatası: 'organize' fiilini nitelemek için sıfat ('neat') değil '-ly' takılı zarf ('neatly') kullanılmalıdır."
+      },
+      {
+        "en": "Why do Liam and Noah organize their shared study desk more neatly than Olivia while preparing for exams?",
+        "pron": "vay duu Lİım end NOuı OORgınayz deır şeırd STAdi desk moor NİİTli den ıLİviya vayl priPEIRing for igZEMZ",
+        "tag": "Comparative (-er / more)",
+        "tagClass": "kt-comp",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu soru kurallıdır ancak Olivia'yla eşitlik kıyaslaması yapmaz, ondan neden daha düzenli düzenlediklerini sorar."
+      },
+      {
+        "en": "Why Liam and Noah organize their shared study desk as neatly as Olivia while preparing for exams?",
+        "pron": "vay Lİım end NOuı OORgınayz deır şeırd STAdi desk ez NİİTli ez ıLİviya vayl priPEIRing for igZEMZ",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru Dizilimi Hatası: Wh- soru cümlelerinde yardımcı fiil ('do') özneden ('Liam and Noah') önce gelmelidir."
+      },
+      {
+        "en": "Where do Rachel and Hannah pack their heavy school bags as carefully as Daniel before morning classes?",
+        "pron": "veer duu REYçıl end HEnı pek deır HEvi skuul begz ez KEIRfuli ez DENyıl biFOOR MOORning KLEsız",
+        "tag": "Equality / Adverb",
+        "tagClass": "kt-equal",
+        "whyNotTR": "Bağlam Hatası: Bu soru kurallıdır ancak Rachel ve Hannah'nın okul çantalarını nerede topladığını sorar; verilen Türkçe cümleyle uyuşmaz."
+      }
+    ],
+    "expTR": "Bir eylemin ('organize') aynı düzenle yapıldığını sorarken Wh- soru dizilimiyle birlikte 'as neatly as' zarf kalıbı kullanılır.",
+    "expEN": "Use 'as neatly as' with proper Wh- question word order ('Why do Liam and Noah organize...') to ask about equal neatness.",
+    "expUA": "Щоб запитати, чому дія виконується так само охайно, у правильному порядку слів питання вживається 'as neatly as'."
   }
 ];
