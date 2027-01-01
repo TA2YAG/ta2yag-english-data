@@ -98,7 +98,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння з багатоскладовими прикметниками вживається конструкція 'more + прикметник + than' (more comfortable than)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Düzensiz Sıfat Karşılaştırması (Comparative - better than)",
     "tr": "Liman yanındaki bu küçük kafede taze kahve çaydan daha iyidir.",
@@ -441,7 +441,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Коли запитується про найвищий ступінь серед усіх варіантів, вживається 'What is + the + прикметник-est' (What is the fastest way)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Düzensiz En Üstünlük (Superlative - the worst)",
     "tr": "Geçen hafta sonu adaya yapılan feribot yolculuğu için en kötü zamandı.",
@@ -539,7 +539,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Щоб виразити рівність, вживається 'as + початковий прикметник + as' (as light as) без '-er' чи 'more'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Eşitlik (not as + sıfat + as)",
     "tr": "Havaalanındaki küçük kafe şehir merkezindeki restoran kadar kalabalık değil.",
@@ -588,7 +588,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Щоб сказати «не такий ..., як», вживається конструкція 'not as + початковий прикметник + as' (not as busy as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Zarf Eşitliği (Equality - as well as)",
     "tr": "En yakın arkadaşım bugün sahil parkında benim kadar iyi koşuyor.",
@@ -4900,7 +4900,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Щоб запитати про найвищий ступінь з довгим прикметником, вживається 'Which is + the most + прикметник'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Düzensiz Sıfat Karşılaştırması (good → better than)",
     "tr": "Kafedeki müzik sinemadaki müzikten daha iyidir.",
@@ -6027,7 +6027,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння способу дії на рівних вживається 'as + прислівник + as' (as carefully as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Düzensiz Sıfat Karşılaştırması (bad → worse than)",
     "tr": "Fabrika yakınındaki gürültü parktaki gürültüden daha kötüdür.",
@@ -30331,7 +30331,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення меншої корисності предмета вживається 'less + початковий прикметник + than'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Eylem Zarfı Karşılaştırması (more + zarf + than)",
     "tr": "Şehirde kar yağarken şoför, ev arkadaşımdan daha güvenli araba kullanır.",
@@ -30380,7 +30380,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння способу дії ('drives') перед прислівниками на '-ly' вживається 'more' ('more safely than')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Düzensiz Sıfat Karşılaştırması (far → further)",
     "tr": "Yeni havaalanı, otelimizden tren istasyonuna göre çok daha uzaktır.",
@@ -30674,7 +30674,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для підсилення великої різниці в ціні перед 'more expensive' вживається 'much'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Düzensiz Sıfat Karşılaştırması (good → better)",
     "tr": "Bir sporcu için yatakta uyumak, sağlık açısından sandalyede dinlenmekten daha iyidir.",
@@ -30919,7 +30919,7 @@ const CS_QUESTION_BANK = [
     "expUA": "До односкладового прикметника 'light' додається '-er' для порівняння двох речей ('lighter than')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Pekiştiricili Kısa Sıfat (a bit + -er + than)",
     "tr": "İlacı almadan önce hasta sporcu kendini dünden biraz daha halsiz hissediyordu.",
@@ -31262,7 +31262,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Good' — неправильний прикметник; його вищий ступінь порівняння — 'better'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Azlık Karşılaştırması (less + sıfat + than)",
     "tr": "Mağazadaki küçük bir havlu, büyük bir battaniyeden daha az pahalıdır.",
@@ -31311,7 +31311,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення меншої вартості товару вживається конструкція 'less + початковий прикметник + than'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Eylem Zarfı Karşılaştırması (more + zarf + than)",
     "tr": "Yeni metro, müzeye eski otobüsten daha doğrudan gider.",
@@ -31801,7 +31801,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення меншої вартості одягу вживається конструкція 'less + початковий прикметник + than'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Eylem Zarfı Karşılaştırması (more + zarf + than)",
     "tr": "Şehir festivali sırasında tur rehberi, programı müdürden daha net açıklar.",
@@ -32144,7 +32144,7 @@ const CS_QUESTION_BANK = [
     "expUA": "До двоскладового прикметника 'quiet' додається '-er' для порівняння двох речей ('quieter than')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Pekiştiricili Düzensiz Sıfat (much + better + than)",
     "tr": "Evde taze yemek pişirmek, sağlık açısından restoranda yemek yemekten çok daha iyidir.",
@@ -32242,7 +32242,7 @@ const CS_QUESTION_BANK = [
     "expUA": "До односкладового прикметника 'kind' додається '-er' для порівняння людей ('kinder than')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Azlık Karşılaştırması (less + sıfat + than)",
     "tr": "Fırındaki taze ekmek, kafedeki tatlıdan daha az pahalıdır.",
@@ -32879,7 +32879,7 @@ const CS_QUESTION_BANK = [
     "expUA": "У прикметнику 'busy' '-y' змінюється на '-ier' ('busier'), а 'much' підсилює велику різницю."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Düzensiz Sıfat Karşılaştırması (bad → worse)",
     "tr": "Yorgun bir sporcu için sıcak havada antrenman yapmak, evde dinlenmekten daha kötüdür.",
@@ -32977,7 +32977,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Двоскладові прикметники на приголосну + '-y', як 'friendly', змінюють '-y' на '-ier' ('friendlier than')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Azlık Karşılaştırması (less + sıfat + than)",
     "tr": "Yağmurlu bir günde eski bir şemsiye, sıcak tutan bir yağmurluktan daha az kullanışlıdır.",
@@ -33222,7 +33222,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Good' — неправильний прикметник; його вищий ступінь порівняння — 'better'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Azlık Karşılaştırması (less + sıfat + than)",
     "tr": "Mağazadaki sıcak tutan bir kazak, ağır bir paltodan daha az pahalıdır.",
@@ -33614,7 +33614,7 @@ const CS_QUESTION_BANK = [
     "expUA": "До односкладового прикметника 'safe', що закінчується на '-e', додається '-r' ('safer than')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Pekiştiricili Düzensiz Sıfat (a lot + better + than)",
     "tr": "Antrenmandan sonra yeterince uyumak, sporcular için tatlı yemekten çok daha iyidir.",
@@ -33761,7 +33761,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення меншої людності місця вживається конструкція 'less + початковий прикметник + than'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Eylem Zarfı Karşılaştırması (more + zarf + than)",
     "tr": "Kar yağarken otobüs şoförü, köprüyü turistlerden daha dikkatli geçer.",
@@ -33957,7 +33957,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Bad' — неправильний прикметник; його вищий ступінь порівняння — 'worse'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Azlık Karşılaştırması (less + sıfat + than)",
     "tr": "Mağazadaki küçük battaniye, sıcak tutan paltodan daha az pahalıdır.",
@@ -34006,7 +34006,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення меншої вартості товару вживається конструкція 'less + початковий прикметник + than'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Eylem Zarfı Karşılaştırması (more + zarf + than)",
     "tr": "Yağmurlu bir akşamda otobüs şoförü, turistten daha güvenli araba kullanır.",
@@ -34055,7 +34055,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння способу дії ('drives') перед прислівниками на '-ly' вживається 'more' ('more safely than')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Pekiştiricili '-y' Sıfatı (much + busier + than)",
     "tr": "Hafta sonları şehirdeki otopark, tren istasyonundan çok daha yoğundur.",
@@ -34104,7 +34104,7 @@ const CS_QUESTION_BANK = [
     "expUA": "У прикметнику 'busy' '-y' змінюється на '-ier' ('busier'), а 'much' підсилює велику різницю."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Klasik Kısa Sıfat Karşılaştırması (-er + than)",
     "tr": "Spor salonunda egzersiz yaptıktan sonra genç sporcu kendini eski takım arkadaşından daha güçlü hissediyor.",
@@ -34251,7 +34251,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення меншої ваги предмета вживається конструкція 'less + початковий прикметник + than'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Eylem Zarfı Karşılaştırması (more + zarf + than)",
     "tr": "Güneşli bir günde tur rehberi, haritayı kasiyerden daha net açıklar.",
@@ -34545,7 +34545,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння способу дії ('drives') перед прислівниками на '-ly' вживається 'more' ('more carefully than')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Pekiştiricili Düzensiz Sıfat (much + further + than)",
     "tr": "Yeni tren istasyonu, şehir merkezine eski otobüs durağından çok daha uzaktır.",
@@ -34594,7 +34594,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Far' — неправильний прикметник; для підсилення великої різниці у відстані вживається 'much further ... than'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Pekiştiricili Kısa Sıfat (a lot + -er + than)",
     "tr": "İki gün dinlendikten sonra takım arkadaşım kendini geçen haftadan çok daha güçlü hissediyor.",
@@ -35182,7 +35182,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Good' — неправильний прикметник; його вищий ступінь порівняння — 'better'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Azlık Karşılaştırması (less + sıfat + than)",
     "tr": "Hafta içi sabahları küçük fırın, büyük süpermarketten daha az kalabalıktır.",
@@ -35231,7 +35231,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення меншої людності місця вживається конструкція 'less + початковий прикметник + than'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Eylem Zarfı Karşılaştırması (more + zarf + than)",
     "tr": "Şiddetli yağmur sırasında otobüs şoförü, genç turistten daha güvenli araba kullanır.",
@@ -35525,7 +35525,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння способу дії ('speaks') перед прислівниками на '-ly' вживається 'more' ('more calmly than')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Klasik Kısa Sıfat Karşılaştırması (-er + than)",
     "tr": "Hafta içi bir otobüs bileti, tatilde bir uçak biletinden daha ucuzdur.",
@@ -35770,7 +35770,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння способу дії ('speaks') перед прислівниками на '-ly' вживається 'more' ('more politely than')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Klasik Kısa Sıfat Karşılaştırması (close → closer)",
     "tr": "Yeni metro istasyonu, otele eski otobüs durağından daha yakındır.",
@@ -36015,7 +36015,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння способу дії ('drives') перед прислівниками на '-ly' вживається 'more' ('more carefully than')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "COMPARATIVE",
     "category": "Klasik Uzun Sıfat Karşılaştırması (more + sıfat + than)",
     "tr": "Güneşli hafta sonlarında şehir plajı, sessiz dağ parkından daha kalabalıktır.",
@@ -36211,7 +36211,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best friend')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "En Azlık Üstünlük Derecesi (the least + sıfat)",
     "tr": "Fırındaki taze ekmek, bu mağazadaki en az pahalı üründür.",
@@ -36456,7 +36456,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Найвищий ступінь від 'old' — 'oldest'; після присвійного займенника 'my' артикль 'the' опускається ('my oldest cousin')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "En Azlık Üstünlük Derecesi (the least + sıfat)",
     "tr": "Salı sabahları küçük eczane, kasabadaki en az kalabalık mağazadır.",
@@ -36995,7 +36995,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
     "tr": "Kalabalık şehir müzesinde tur rehberi, herkes arasında en nazik şekilde konuşur.",
@@ -37044,7 +37044,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для найвищого ступеня способу дії ('speaks') перед прислівниками на '-ly' вживається 'the most' ('the most politely')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
     "tr": "Hızlı tren, şehir merkezinden havaalanına ulaşmanın en hızlı yoludur.",
@@ -37289,7 +37289,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для найвищого ступеня способу дії ('explains') перед прислівниками на '-ly' вживається 'the most' ('the most clearly')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
     "tr": "Yeni metro, şehrimizde seyahat etmenin en rahat yoludur.",
@@ -37534,7 +37534,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
     "tr": "Yaz tatilinde bu havaalanı, ülkedeki en yoğun istasyondur.",
@@ -37583,7 +37583,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Прикметники на приголосну + '-y', як 'busy', змінюють '-y' на '-iest' ('the busiest')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Eylem Zarfı Üstünlük Derecesi (the + zarf-est)",
     "tr": "Yüzme havuzunda takım arkadaşım, okul takımımızda en hızlı yüzer.",
@@ -37779,7 +37779,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Düzensiz Sıfat Üstünlük Derecesi (far → the furthest)",
     "tr": "Eski tren istasyonu, şehrimizdeki havaalanına en uzak yerdir.",
@@ -37926,7 +37926,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best cook')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "En Azlık Üstünlük Derecesi (the least + sıfat)",
     "tr": "Eczanedeki basit sabun, alışveriş sepetimdeki en az pahalı üründür.",
@@ -38269,7 +38269,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
     "tr": "Hafta içi otobüs bileti, şehirde seyahat etmenin en ucuz yoludur.",
@@ -38710,7 +38710,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
     "tr": "Şiddetli yağmur sırasında şoför, şehirdeki herkes arasında en dikkatli şekilde araba kullanır.",
@@ -38808,7 +38808,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Прикметники на приголосну + '-y', як 'busy', змінюють '-y' на '-iest' ('the busiest')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
     "tr": "Ağabeyim, yerel spor kulübümüzdeki en güçlü tenis oyuncusudur.",
@@ -39004,7 +39004,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Düzensiz Sıfat Üstünlük Derecesi (far → the furthest)",
     "tr": "Göl kenarındaki kamp alanı, şehir merkezine bölgemizdeki en uzak yerdir.",
@@ -39151,7 +39151,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Найвищий ступінь від 'close' — 'closest'; після присвійного займенника 'my' артикль 'the' опускається ('my closest friend')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "En Azlık Üstünlük Derecesi (the least + sıfat)",
     "tr": "Cuma sabahları küçük manav, caddedeki en az kalabalık dükkandır.",
@@ -39249,7 +39249,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Klasik Kısa Sıfat Üstünlük Derecesi (safe → the safest)",
     "tr": "Şehir metrosu, gece geç saatlerde eve gitmenin en güvenli yoludur.",
@@ -39445,7 +39445,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Düzensiz Sıfat Üstünlük Derecesi (bad → the worst)",
     "tr": "Dün öğleden sonraki şiddetli rüzgar, bu ay şehirdeki en kötü havaydı.",
@@ -39494,7 +39494,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
     "tr": "Hızlı tren, havaalanına gitmenin en rahat yoludur.",
@@ -39690,7 +39690,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
     "tr": "Yoğun yağmurda otobüs şoförü, caddedeki herkes arasında en dikkatli şekilde araba kullanır.",
@@ -39739,7 +39739,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
     "tr": "Sabah treni, şehir merkezinden havaalanına ulaşmanın en hızlı yoludur.",
@@ -39984,7 +39984,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для найвищого ступеня способу дії ('spoke') перед прислівниками на '-ly' вживається 'the most' ('the most calmly')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
     "tr": "Hızlı tren, şehrimizde seyahat etmenin en rahat yoludur.",
@@ -40425,7 +40425,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
     "tr": "Karlı havalarda otobüs şoförü, caddedeki herkes arasında en dikkatli şekilde araba kullanır.",
@@ -40670,7 +40670,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Düzensiz Sıfat Üstünlük Derecesi (bad → the worst)",
     "tr": "Dün sabahki yoğun sis, bu kış şehirdeki en kötü havaydı.",
@@ -40719,7 +40719,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
     "tr": "Hızlı tren, uzun bir tatil gezisi için en rahat ulaşım aracıdır.",
@@ -41013,7 +41013,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Прикметники на приголосну + '-y', як 'busy', змінюють '-y' на '-iest' ('the busiest')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Eylem Zarfı Üstünlük Derecesi (the + zarf-est)",
     "tr": "Okul yarışında genç koşucu, takımdaki herkes arasında en hızlı koşar.",
@@ -41356,7 +41356,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best storyteller')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "En Azlık Üstünlük Derecesi (the least + sıfat)",
     "tr": "Bu küçük cam bardak, oturma odasındaki en az pahalı eşyadır.",
@@ -41699,7 +41699,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Klasik Kısa Sıfat Üstünlük Derecesi (safe → the safest)",
     "tr": "Büyük feribot, rüzgarlı havalarda adaya gitmenin en güvenli yoludur.",
@@ -41895,7 +41895,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
     "tr": "Yoğun tatil günlerinde bilet memuru, istasyondaki herkes arasında en nazik şekilde konuşur.",
@@ -42728,7 +42728,7 @@ const CS_QUESTION_BANK = [
     "expUA": "До односкладового прикметника 'fast' додається артикль 'the' і закінчення '-est' ('the fastest')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Klasik Kısa Sıfat Üstünlük Derecesi (the + sıfat-est)",
     "tr": "Antrenmanlardan sonra yeni yüzücü, spor kulübümüzdeki en güçlü sporcudur.",
@@ -42875,7 +42875,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
     "tr": "Yoğun yağmurda kamyon şoförü, caddedeki herkes arasında en dikkatli şekilde araba kullanır.",
@@ -42924,7 +42924,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для найвищого ступеня способу дії ('drives') перед прислівниками на '-ly' вживається 'the most' ('the most carefully')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "'-y' ile Biten Sıfat Üstünlük Derecesi (the + -iest)",
     "tr": "Cumartesi akşamları şehir merkezi tren istasyonu, bölgemizdeki en yoğun yerdir.",
@@ -43071,7 +43071,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Найвищий ступінь від 'good' — 'best'; після присвійного займенника 'my' артикль 'the' опускається ('my best friend')."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "En Azlık Üstünlük Derecesi (the least + sıfat)",
     "tr": "Perşembe sabahları küçük eczane, caddedeki en az kalabalık mağazadır.",
@@ -43120,7 +43120,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення найменшого ступеня людності в групі вживається 'the least + початковий прикметник' (the least crowded)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Düzensiz Sıfat Üstünlük Derecesi (bad → the worst)",
     "tr": "Dün öğleden sonraki şiddetli fırtına, bu yıl şehirdeki en kötü havaydı.",
@@ -43169,7 +43169,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Bad' — неправильний прикметник; його найвищий ступінь порівняння — 'the worst'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Klasik Uzun Sıfat Üstünlük Derecesi (the most + sıfat)",
     "tr": "Gece hızlı treni, başka bir şehre seyahat etmenin en rahat yoludur.",
@@ -43365,7 +43365,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для позначення найменшої вартості в групі вживається 'the least + початковий прикметник' (the least expensive)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "SUPERLATIVE",
     "category": "Eylem Zarfı Üstünlük Derecesi (the most + zarf)",
     "tr": "Yoğun siste taksi şoförü, caddedeki herkes arasında en dikkatli şekilde araba kullanır.",
@@ -43757,7 +43757,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису дії ('swim') замість прикметника 'safe' вживається прислівник 'safely'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "İki Heceli '-y' Sıfatı ile Eşitlik (as + funny + as)",
     "tr": "Küçük yeğenim, aile partisinde amcam kadar komiktir.",
@@ -44051,7 +44051,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння однакової чуйності двох людей вживається конструкція 'as + початковий прикметник + as' (as helpful as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Eşitlik (not as + sıfat + as)",
     "tr": "Bu plastik masa, oturma odasındaki şu ahşap masa kadar ağır değildir.",
@@ -44933,7 +44933,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння однакової комфортності транспорту вживається конструкція 'as + початковий прикметник + as' (as comfortable as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Yalın Durum Zarfı Kullanımı (hard)",
     "tr": "Genç yüzücüler, yaz yarışmasından önce her sabah havuzda çok sıkı çalışır.",
@@ -45570,7 +45570,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для заперечення однакової завантаженості вживається конструкція 'not as + початковий прикметник + as' (not as busy as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Durum Zarfı Kullanımı (-ly Zarfı: quietly)",
     "tr": "Hafif kar yağarken insanlar, şehir meydanındaki eski müzenin içinde sessizce yürür.",
@@ -45668,7 +45668,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння однакової комфортності транспорту вживається конструкція 'as + початковий прикметник + as' (as comfortable as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Durum Zarfı Kullanımı (-ly Zarfı: carefully)",
     "tr": "Yüzme antrenörü, her sabah havuzda genç öğrencilerin hareketlerini dikkatlice kontrol eder.",
@@ -45717,7 +45717,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису дії ('checks') замість прикметника 'careful' вживається прислівник 'carefully'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "İki Heceli Sıfat ile Eşitlik (as + helpful + as)",
     "tr": "Ağabeyim, hafta sonları evde babam kadar yardımseverdir.",
@@ -45766,7 +45766,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння однакової чуйності двох людей вживається конструкція 'as + початковий прикметник + as' (as helpful as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Eşitlik (not as + sıfat + as)",
     "tr": "Bu plastik sandalye, oturma odasındaki şu ahşap kanepe kadar pahalı değildir.",
@@ -45815,7 +45815,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для заперечення рівної ціни меблів вживається конструкція 'not as + початковий прикметник + as' (not as expensive as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Durum Zarfı Kullanımı (-ly Zarfı: politely)",
     "tr": "Yoğun yağmurda bilet memuru, istasyondaki yolcuların sorularını nazikçe yanıtlar.",
@@ -46109,7 +46109,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису способу дії ('drive') замість прикметника 'safe' вживається прислівник 'safely'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Çok Heceli Sıfat ile Eşitlik (as + sıfat + as)",
     "tr": "Modern tur otobüsü, uzun yolculuklarda hızlı tren kadar rahattır.",
@@ -46207,7 +46207,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису дії ('watches') замість прикметника 'careful' вживається прислівник 'carefully'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "İki Heceli Sıfat ile Eşitlik (as + helpful + as)",
     "tr": "Ablam, hafta sonu aile pikniğinde teyzem kadar yardımseverdir.",
@@ -46501,7 +46501,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння однакової доброти двох людей вживається конструкція 'as + початковий прикметник + as' (as kind as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Olumsuz Eşitlik (not as + sıfat + as)",
     "tr": "Bu küçük sırt çantası, kapının yanındaki şu büyük bavul kadar ağır değildir.",
@@ -46599,7 +46599,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису способу дії ('directs') замість прикметника 'calm' вживається прислівник 'calmly'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Çok Heceli Sıfat ile Eşitlik (as + sıfat + as)",
     "tr": "Gece feribotu, uzun yolculuklarda yeni yataklı tren kadar rahattır.",
@@ -46795,7 +46795,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для заперечення рівної ціни товарів для дому вживається конструкція 'not as + початковий прикметник + as' (not as expensive as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Durum Zarfı Kullanımı (-ly Zarfı: quietly)",
     "tr": "Serin akşam yağmurunda öğrenciler, şehir merkezindeki çalışma salonunda sessizce çalışır.",
@@ -47334,7 +47334,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису способу дії ('crash') замість прикметника 'loud' вживається прислівник 'loudly'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Çok Heceli Sıfat ile Eşitlik (as + sıfat + as)",
     "tr": "Yeni yolcu feribotu, uzun deniz yolculuklarında büyük gemi kadar rahattır.",
@@ -48265,7 +48265,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для заперечення однакової ваги предметів вживається конструкція 'not as + початковий прикметник + as' (not as heavy as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Durum Zarfı Kullanımı (-ly Zarfı: politely)",
     "tr": "Güneşli öğleden sonralarda müze rehberi, şehir meydanındaki turistlerle nazikçe konuşur.",
@@ -48314,7 +48314,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису способу дії ('speaks') замість прикметника 'polite' вживається прислівник 'politely'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Tek Heceli Sıfat ile Eşitlik (as + sıfat + as)",
     "tr": "Modern şehir içi metro, uzun yolculuklarda hızlı tren kadar güvenlidir.",
@@ -48559,7 +48559,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису способу дії ('roars') замість прикметника 'loud' вживається прислівник 'loudly'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Çok Heceli Sıfat ile Eşitlik (as + sıfat + as)",
     "tr": "Yeni havaalanı treni, uzun yolculuklarda modern tur otobüsü kadar rahattır.",
@@ -48902,7 +48902,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису дії ('examines') замість прикметника 'careful' вживається прислівник 'carefully'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "İki Heceli Sıfat ile Eşitlik (as + helpful + as)",
     "tr": "Erkek yeğenim, hafta sonu aile toplantısında kız kardeşim kadar yardımseverdir.",
@@ -49000,7 +49000,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для заперечення рівної ціни меблів вживається конструкція 'not as + початковий прикметник + as' (not as expensive as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Durum Zarfı Kullanımı (-ly Zarfı: politely)",
     "tr": "Hafif yağmurda şehir polisi, meydandaki ziyaretçilerin sorularını nazikçe yanıtlar.",
@@ -49147,7 +49147,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Well' — неправильний прислівник від 'good'; для опису приготування їжі вживається 'very well' замість 'very good'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Tek Heceli Sıfat ile Eşitlik (as + kind + as)",
     "tr": "En iyi arkadaşım, aile yemeğinde büyükannem kadar naziktir.",
@@ -49294,7 +49294,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису способу дії ('sit') замість прикметника 'quiet' вживається прислівник 'quietly'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Çok Heceli Sıfat ile Eşitlik (as + sıfat + as)",
     "tr": "Havaalanı servis otobüsü, uzun yolculuklarda şehir içi tren kadar rahattır.",
@@ -49392,7 +49392,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису дії ('checks') замість прикметника 'careful' вживається прислівник 'carefully'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "İki Heceli Sıfat ile Eşitlik (as + helpful + as)",
     "tr": "Kuzenim, hafta sonu aile yemeğinde ablam kadar yardımseverdir.",
@@ -49588,7 +49588,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Fast' є і прикметником, і прислівником (форми 'fastly' не існує); для однакової швидкості вживається 'as fast as'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Düzensiz Zarf Kullanımı (good → well)",
     "tr": "Genç sporcu, her sabah antrenmandan önce sağlıklı beslenme planını çok iyi takip eder.",
@@ -49784,7 +49784,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису способу дії ('explains') замість прикметника 'calm' вживається прислівник 'calmly'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Çok Heceli Sıfat ile Eşitlik (as + sıfat + as)",
     "tr": "Yeni şehir içi otobüs, uzun yolculuklarda modern yataklı tren kadar rahattır.",
@@ -49833,7 +49833,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння однакової комфортності транспорту вживається конструкція 'as + початковий прикметник + as' (as comfortable as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Durum Zarfı Kullanımı (-ly Zarfı: carefully)",
     "tr": "Yüzme antrenörü, her sabah havuzda genç öğrencilerin hareketlerini dikkatlice izler.",
@@ -50225,7 +50225,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для заперечення рівної ціни товарів для дому вживається конструкція 'not as + початковий прикметник + as' (not as expensive as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Durum Zarfı Kullanımı (-ly Zarfı: politely)",
     "tr": "Serin sabah rüzgarında kafe çalışanı, şehir meydanındaki müşterileri nazikçe selamlar.",
@@ -50274,7 +50274,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису способу дії ('greets') замість прикметника 'polite' вживається прислівник 'politely'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Çok Heceli Sıfat ile Eşitlik (as + sıfat + as)",
     "tr": "Gece tur otobüsü, uzun yolculuklarda modern şehir treni kadar rahattır.",
@@ -50323,7 +50323,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для порівняння однакової комфортності транспорту вживається конструкція 'as + початковий прикметник + as' (as comfortable as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Durum Zarfı Kullanımı (-ly Zarfı: carefully)",
     "tr": "Basketbol antrenörü, her sabah spor salonunda genç oyuncuları dikkatlice çalıştırır.",
@@ -50617,7 +50617,7 @@ const CS_QUESTION_BANK = [
     "expUA": "'Well' — неправильний прислівник від 'good'; для опису їзди на велосипеді вживається 'very well' замість 'very good'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Tek Heceli Sıfat ile Eşitlik (as + kind + as)",
     "tr": "Ablam, sokağımızdaki tüm komşulara büyükannem kadar naziktir.",
@@ -50715,7 +50715,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для заперечення рівної ціни товарів для дому вживається конструкція 'not as + початковий прикметник + as' (not as expensive as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Durum Zarfı Kullanımı (-ly Zarfı: politely)",
     "tr": "Serin sonbahar rüzgarında müze rehberi, şehir merkezindeki ziyaretçilerin sorularını nazikçe yanıtlar.",
@@ -50862,7 +50862,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для опису дії ('checks') замість прикметника 'careful' вживається прислівник 'carefully'."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "İki Heceli Sıfat ile Eşitlik (as + helpful + as)",
     "tr": "Kuzenim, hafta sonu aile pikniğinde ev arkadaşım kadar yardımseverdir.",
@@ -50960,7 +50960,7 @@ const CS_QUESTION_BANK = [
     "expUA": "Для заперечення однакової ваги меблів вживається конструкція 'not as + початковий прикметник + as' (not as heavy as)."
   },
   {
-    "level": "B1",
+    "level": "A2",
     "sentenceType": "EQUAL_ADVERB",
     "category": "Durum Zarfı Kullanımı (-ly Zarfı: quietly)",
     "tr": "Hafif akşam yağmurunda insanlar, şehir merkezindeki kütüphanenin önünde sessizce bekler.",
