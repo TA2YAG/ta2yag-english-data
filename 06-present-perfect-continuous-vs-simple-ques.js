@@ -46254,5 +46254,9502 @@ const PPCS_QUESTION_BANK = [
     "expTR": "'Own' (sahip olmak) durum fiili olduğu için '-ing' almaz; 'since + Simple Past' ile geçmişten bugüne süren sahiplik 'has/have owned' ile anlatılır.",
     "expEN": "'Own' is a stative verb and cannot take '-ing'; ownership continuing from a 'since + Simple Past' clause uses 'has/have owned'.",
     "expUA": "'Own' є дієсловом стану і не приймає '-ing'; володіння, що триває від моменту 'since + Simple Past' дотепер, передається через 'has/have owned'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Süren Eylem - Okul Şarkısı Provası (Perfect Continuous 'for')",
+    "tr": "Sarah ve sınıf arkadaşları kırk dakikadır okul şarkısını çalışıyorlar.",
+    "ua": "Са́ра та її́ однокла́сники репетиру́ють шкільну́ пі́сню вже со́рок хвили́н.",
+    "uaPron": "SAra ta yiYİ odnoKLASnıkı repetıRUyut şkilNU PİSnyu vje SOrok hvıLIN",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Sarah and her classmates are practicing the school song for forty minutes.",
+        "pron": "SEra end hör KLESmeyts aar PREKtısing dı skuul song for FOORti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are practicing' yerine 'have been practicing' kullanılır."
+      },
+      {
+        "en": "Sarah and her classmates have practicing the school song for forty minutes.",
+        "pron": "SEra end hör KLESmeyts hev PREKtısing dı skuul song for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Sarah and her classmates have been practicing the school song for forty minutes.",
+        "pron": "SEra end hör KLESmeyts hev biin PREKtısing dı skuul song for FOORti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sarah and her classmates has been practicing the school song for forty minutes.",
+        "pron": "SEra end hör KLESmeyts hez biin PREKtısing dı skuul song for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Sarah and her classmates' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Sarah and her classmates have practiced the school song for forty minutes.",
+        "pron": "SEra end hör KLESmeyts hev PREKtıst dı skuul song for FOORti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kırk dakikadır kesintisiz devam eden prova sürecini vurgulamak için Present Perfect Continuous ('have been practicing') tercih edilir."
+      }
+    ],
+    "expTR": "Geçmişte başlayıp şu an da devam eden eylemlerde süre ('for forty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for forty minutes') of an action that started in the past and is still continuing, use 'have been + V-ing' for plural subjects.",
+    "expUA": "Коли підкреслюється тривалість ('for forty minutes') дії, яка почалася в минулому і триває досі, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Durakta Otobüs Bekleme Süresi (Perfect Continuous 'How long')",
+    "tr": "David köşedeki durakta ne kadar süredir sabah otobüsünü bekliyor?",
+    "ua": "Як до́вго Де́від чека́є на ра́нковий авто́бус на зупи́нці на розі́?",
+    "uaPron": "yak DOVho DEvid çeKAye na RANkovıy avTObus na zuPINtsi na roZİ",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "How long has David been waiting for the morning bus at the corner stop?",
+        "pron": "hau long hez DEYvıd biin VEYting for dı MOORning bas et dı KOORnır stap",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long is David waiting for the morning bus at the corner stop?",
+        "pron": "hau long iz DEYvıd VEYting for dı MOORning bas et dı KOORnır stap",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan bekleme süresini sorduğu için 'is David waiting' yerine 'has David been waiting' kullanılır."
+      },
+      {
+        "en": "How long David has been waiting for the morning bus at the corner stop?",
+        "pron": "hau long DEYvıd hez biin VEYting for dı MOORning bas et dı KOORnır stap",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('David') önce gelmelidir."
+      },
+      {
+        "en": "How long have David been waiting for the morning bus at the corner stop?",
+        "pron": "hau long hev DEYvıd biin VEYting for dı MOORning bas et dı KOORnır stap",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'David' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has David waited for the morning bus at the corner stop?",
+        "pron": "hau long hez DEYvıd VEYtıd for dı MOORning bas et dı KOORnır stap",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle 'How long' sorularında Continuous ('has David been waiting') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir eylemin süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing action with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість незавершеної дії в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Ders Çalışma (Perfect Continuous Yes/No)",
+    "tr": "Gözlerin çok yorgun görünüyor! Matematik sınavın için ders mi çalışıyordun?",
+    "ua": "Твої́ о́чі вигляда́ють ду́же вто́мленими! Ти готува́вся до те́сту з матема́тики?",
+    "uaPron": "tvoYİ Oçi vıhlyaDAyut DUje VTOMlenımı tı hotuVAVsya do TEStu z mateMAtıkı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Your eyes look very tired! Are you studying for your math test?",
+        "pron": "yor ayz luk VEri tayrd aar yuu STAdiing for yor meθ test",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Kişinin gözlerindeki yorgunluk az önce sürmüş bir çalışma sürecinin sonucudur; 'Have you been studying' kullanılır."
+      },
+      {
+        "en": "Your eyes look very tired! Have you studying for your math test?",
+        "pron": "yor ayz luk VEri tayrd hev yuu STAdiing for yor meθ test",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your eyes look very tired! Has you been studying for your math test?",
+        "pron": "yor ayz luk VEri tayrd hez yuu biin STAdiing for yor meθ test",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your eyes look very tired! Have you studied for your math test?",
+        "pron": "yor ayz luk VEri tayrd hev yuu STAdiid for yor meθ test",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Sınavın bitip bitmediğini değil, gözlerdeki yorgunluğa sebep olan yoğun çalışma sürecini sorarken Continuous ('Have you been studying') kullanılır."
+      },
+      {
+        "en": "Your eyes look very tired! Have you been studying for your math test?",
+        "pron": "yor ayz luk VEri tayrd hev yuu biin STAdiing for yor meθ test",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Az önce sona ermiş ancak etkisi/izi şu an gözle görülen ('eyes look very tired') eylemleri sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity with visible present evidence ('eyes look very tired').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимим результатом у теперішньому ('eyes look very tired') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Bisiklet Kullanmama (Negative Perfect Continuous 'since')",
+    "tr": "Emily geçen pazartesiden beri işe mavi bisikletiyle gitmiyor.",
+    "ua": "Е́мілі не ї́здить на робо́ту свої́м си́нім велосипе́дом із мину́лого понеді́лка.",
+    "uaPron": "Emili ne YİZdıt na roBOtu svoYİM Sİnim velosıPEdom iz mıNUlohor poneDİLka",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Emily isn't riding her blue bicycle to work since last Monday.",
+        "pron": "Emıli İzınt RAYding hör bluu BAYsıkıl tu vörk sins lest MANdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last Monday' (geçen pazartesiden beri) başlangıç noktası varken 'isn't riding' değil 'hasn't been riding' kullanılır."
+      },
+      {
+        "en": "Emily hasn't been riding her blue bicycle to work since last Monday.",
+        "pron": "Emıli HEzınt biin RAYding hör bluu BAYsıkıl tu vörk sins lest MANdey",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Emily hasn't riding her blue bicycle to work since last Monday.",
+        "pron": "Emıli HEzınt RAYding hör bluu BAYsıkıl tu vörk sins lest MANdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına 'been' eklenmelidir."
+      },
+      {
+        "en": "Emily haven't been riding her blue bicycle to work since last Monday.",
+        "pron": "Emıli HEvınt biin RAYding hör bluu BAYsıkıl tu vörk sins lest MANdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Emily' tekil özne ('she') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Emily hasn't ridden her blue bicycle to work since last Monday.",
+        "pron": "Emıli HEzınt Rİdın hör bluu BAYsıkıl tu vörk sins lest MANdey",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen pazartesiden bu yana devam eden geçici ulaşım alışkanlığı değişikliğini vurgularken Continuous ('hasn't been riding') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + başlangıç zamanı' ('since last Monday') ile geçmişten bugüne süren geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with 'since + starting point' ('since last Monday') to describe an ongoing temporary change for singular subjects.",
+    "expUA": "Зі словом 'since + початковий момент' ('since last Monday') для опису тимчасової зміни в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Süren Eylem - Sabah Saatinden Beri Oda Temizleme (Perfect Continuous 'since')",
+    "tr": "Kuzenlerim bu sabah saat dokuzdan beri dağınık yatak odalarını temizliyorlar.",
+    "ua": "Мої́ двою́рідні брати́ прибира́ють свою́ безла́дну спа́льню з дев'я́тої годи́ни ра́нку.",
+    "uaPron": "moYİ dvoYUrıdni braTI prıbıRAyut svoYU bezLADnu SPALnyu z devYAtoyi hoDInı RANku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My cousins are cleaning their messy bedroom since nine o'clock this morning.",
+        "pron": "may KAzınz aar KLİİning deer MEsi BEDruum sins nayn ıKLAK dis MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since nine o'clock this morning' (bu sabah saat dokuzdan beri) ifadesi varken 'are cleaning' yerine 'have been cleaning' kullanılır."
+      },
+      {
+        "en": "My cousins have cleaning their messy bedroom since nine o'clock this morning.",
+        "pron": "may KAzınz hev KLİİning deer MEsi BEDruum sins nayn ıKLAK dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "My cousins has been cleaning their messy bedroom since nine o'clock this morning.",
+        "pron": "may KAzınz hez biin KLİİning deer MEsi BEDruum sins nayn ıKLAK dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My cousins' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "My cousins have been cleaning their messy bedroom since nine o'clock this morning.",
+        "pron": "may KAzınz hev biin KLİİning deer MEsi BEDruum sins nayn ıKLAK dis MOORning",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousins have cleaned their messy bedroom since nine o'clock this morning.",
+        "pron": "may KAzınz hev kliind deer MEsi BEDruum sins nayn ıKLAK dis MOORning",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İşin henüz bitmediğini ve saat dokuzdan beri aktif olarak sürdüğünü vurgulamak için Continuous ('have been cleaning') kullanılır."
+      }
+    ],
+    "expTR": "'Since + saat' ('since nine o'clock this morning') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "For actions that started at a specific time ('since nine o'clock this morning') and are still ongoing, use 'have been + V-ing' with plural subjects.",
+    "expUA": "Для дій, що почалися о певній годині ('since nine o'clock this morning') і тривають досі, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Öğleden Sonra Futbol Oynama Yeri (Perfect Continuous 'Where')",
+    "tr": "Kevin ve Daniel bu öğleden sonra saat üçten beri nerede futbol oynuyorlar?",
+    "ua": "Де Ке́він і Де́ніел гра́ють у футбо́л з тре́тьої годи́ни сього́дні пі́сля обі́ду?",
+    "uaPron": "de KEvin i DEniel HRAyut u futBOL z TREtyoyi hoDInı syoHODni PİSlya oBİdu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where are Kevin and Daniel playing soccer since three o'clock this afternoon?",
+        "pron": "veer aar KEvın end DENyıl PLEYing SAkır sins θrii ıKLAK dis eftırNUUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since three o'clock this afternoon' (bu öğleden sonra saat üçten beri) başlangıç noktası verildiği için 'are playing' yerine 'have been playing' kullanılır."
+      },
+      {
+        "en": "Where Kevin and Daniel have been playing soccer since three o'clock this afternoon?",
+        "pron": "veer KEvın end DENyıl hev biin PLEYing SAkır sins θrii ıKLAK dis eftırNUUN",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('Kevin and Daniel') önce gelmelidir."
+      },
+      {
+        "en": "Where has Kevin and Daniel been playing soccer since three o'clock this afternoon?",
+        "pron": "veer hez KEvın end DENyıl biin PLEYing SAkır sins θrii ıKLAK dis eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Kevin and Daniel' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Where have Kevin and Daniel been playing soccer since three o'clock this afternoon?",
+        "pron": "veer hev KEvın end DENyıl biin PLEYing SAkır sins θrii ıKLAK dis eftırNUUN",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where have Kevin and Daniel played soccer since three o'clock this afternoon?",
+        "pron": "veer hev KEvın end DENyıl pleyd SAkır sins θrii ıKLAK dis eftırNUUN",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Saat üçten beri kesintisiz devam eden oyun sürecini vurgulamak için Present Perfect Continuous ('have been playing') tercih edilir."
+      }
+    ],
+    "expTR": "'Since + saat' ile başlayıp hâlâ süren bir eylemin yerini sorarken çoğul öznelerle 'Where + have + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask where an ongoing action that started at a specific time is happening, use 'Where + have + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати, де відбувається тривала дія, що почалася о певній годині, у множині вживається 'Where + have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Yağmurluk Giymeme Sebebi (Negative Perfect Continuous Question)",
+    "tr": "Rachel bu şiddetli yağmurda neden yeni sarı yağmurluğunu giymiyor?",
+    "ua": "Чому́ Ре́йчел не но́сить сві́й нови́й жо́втий дощови́к у цей си́льний дощ?",
+    "uaPron": "çoMU REYçel ne NOsıt sviy noVIY JOVtıy doşçoVIK u tsey SILnıy doşç",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why isn't Rachel wearing her new yellow raincoat in this heavy rain?",
+        "pron": "vay İzınt REYçıl VEring hör nyuu YElou REYNkout in dis HEvi reyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Yağmur boyunca süregelen bir durumu ve alışılmadık davranışı vurgularken 'Why hasn't Rachel been wearing' kullanılır."
+      },
+      {
+        "en": "Why hasn't Rachel been wearing her new yellow raincoat in this heavy rain?",
+        "pron": "vay HEzınt REYçıl biin VEring hör nyuu YElou REYNkout in dis HEvi reyn",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why hasn't Rachel wearing her new yellow raincoat in this heavy rain?",
+        "pron": "vay HEzınt REYçıl VEring hör nyuu YElou REYNkout in dis HEvi reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda 'hasn't Rachel' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why haven't Rachel been wearing her new yellow raincoat in this heavy rain?",
+        "pron": "vay HEvınt REYçıl biin VEring hör nyuu YElou REYNkout in dis HEvi reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Rachel' tekil özne ('she') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Why hasn't Rachel worn her new yellow raincoat in this heavy rain?",
+        "pron": "vay HEzınt REYçıl voorn hör nyuu YElou REYNkout in dis HEvi reyn",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Devam eden yağmur süresince süren giymeme durumunu vurgularken Continuous ('hasn't been wearing') daha doğaldır."
+      }
+    ],
+    "expTR": "Bir süreç boyunca devam eden olumsuz bir durumu şaşkınlıkla sorarken tekil öznelerde 'Why + hasn't + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Why + hasn't + singular subject + been + V-ing?' to ask about an ongoing negative situation during a period.",
+    "expUA": "Щоб запитати про тривалу заперечну дію в однині, використовується конструкція 'Why + hasn't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Görünen İz - Kızarmış Eller ve Bulaşık Yıkama (Perfect Continuous Evidence)",
+    "tr": "Sophia'nın elleri kırmızı çünkü kirli bulaşıkları yıkıyordu.",
+    "ua": "Ру́ки Софі́ї черво́ні, тому́ що вона́ ми́ла брудни́й по́суд.",
+    "uaPron": "RUkı soFİyi çerVOni, toMU şço voNA MIla brudNIY POsud",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Sophia's hands are red because she is washing the dirty dishes.",
+        "pron": "soFİyız hendz aar red biKOZ şii iz VAşing dı DÖRti Dİşız",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Ellerindeki kızarıklık az önce sürmüş bir bulaşık yıkama eyleminin gözle görülür sonucudur; 'has been washing' kullanılır."
+      },
+      {
+        "en": "Sophia's hands are red because she has washing the dirty dishes.",
+        "pron": "soFİyız hendz aar red biKOZ şii hez VAşing dı DÖRti Dİşız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Sophia's hands are red because she have been washing the dirty dishes.",
+        "pron": "soFİyız hendz aar red biKOZ şii hev biin VAşing dı DÖRti Dİşız",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'she' tekil özne olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Sophia's hands are red because she has washed the dirty dishes.",
+        "pron": "soFİyız hendz aar red biKOZ şii hez vaşt dı DÖRti Dİşız",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İşin bittiğini değil, ellerin kızarmasına yol açan yıkama sürecini açıklarken Continuous ('has been washing') tercih edilir."
+      },
+      {
+        "en": "Sophia's hands are red because she has been washing the dirty dishes.",
+        "pron": "soFİyız hendz aar red biKOZ şii hez biin VAşing dı DÖRti Dİşız",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel bir sonucun ('hands are red') sebebini açıklarken tekil öznelerde 'has been + V-ing' kullanılır.",
+    "expEN": "Use 'has been + V-ing' with singular subjects to explain the continuous activity behind a visible present result ('hands are red').",
+    "expUA": "Для пояснення тривалої дії, яка спричинила видимий результат ('hands are red'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Mutfakta Yemek Pişirme Süreci (Perfect Continuous 'What')",
+    "tr": "Oliver son bir saattir küçük mutfakta ne pişiriyor?",
+    "ua": "Що О́лівер готу́є на мале́нькій ку́хні оста́нню годи́ну?",
+    "uaPron": "şço Oliver hoTUye na maLENkiy KUHni osTANnyu hoDInu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "What has Oliver been cooking in the small kitchen for the last hour?",
+        "pron": "vat hez Alıvır biin KUking in dı smool Kİçın for dı lest AUır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What is Oliver cooking in the small kitchen for the last hour?",
+        "pron": "vat iz Alıvır KUking in dı smool Kİçın for dı lest AUır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for the last hour' (son bir saattir) geçmişten bugüne uzanan süreyi bildirdiği için 'is Oliver cooking' yerine 'has Oliver been cooking' kullanılır."
+      },
+      {
+        "en": "What Oliver has been cooking in the small kitchen for the last hour?",
+        "pron": "vat Alıvır hez biin KUking in dı smool Kİçın for dı lest AUır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Oliver') önce gelmelidir."
+      },
+      {
+        "en": "What have Oliver been cooking in the small kitchen for the last hour?",
+        "pron": "vat hev Alıvır biin KUking in dı smool Kİçın for dı lest AUır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Oliver' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "What has Oliver cooked in the small kitchen for the last hour?",
+        "pron": "vat hez Alıvır kukt in dı smool Kİçın for dı lest AUır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Son bir saattir devam eden pişirme eylemini sorarken Present Perfect Continuous ('has Oliver been cooking') kullanılır."
+      }
+    ],
+    "expTR": "'For the last hour' gibi süren zaman ifadeleriyle devam eden eylemi sorarken tekil öznelerde 'What + has + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask what someone has been doing over a period ('for the last hour'), use 'What + has + singular subject + been + V-ing?'.",
+    "expUA": "Щоб запитати, що людина робить протягом певного часу ('for the last hour'), в однині вживається 'What + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - İki Haftadır Televizyon İzlememe (Negative Perfect Continuous 'for')",
+    "tr": "Hannah ve Lucas iki haftadır akşamları televizyon izlemiyorlar.",
+    "ua": "Ха́нна та Лу́кас не ди́вляться телеві́зор уве́чері вже два ти́жні.",
+    "uaPron": "HANna ta LUkas ne DIVlyatsya teleVİzor uVEçeri vje dva TIJni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Hannah and Lucas aren't watching television in the evening for two weeks.",
+        "pron": "HEnı end LUUkıs aarnt VAçing TElıvijın in dı İİVning for tuu viiks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for two weeks' (iki haftadır) süresince devam eden alışkanlık değişikliğini anlatırken 'aren't watching' değil 'haven't been watching' kullanılır."
+      },
+      {
+        "en": "Hannah and Lucas haven't watching television in the evening for two weeks.",
+        "pron": "HEnı end LUUkıs HEvınt VAçing TElıvijın in dı İİVning for tuu viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'haven't' ile '-ing' arasına 'been' eklenmelidir."
+      },
+      {
+        "en": "Hannah and Lucas haven't been watching television in the evening for two weeks.",
+        "pron": "HEnı end LUUkıs HEvınt biin VAçing TElıvijın in dı İİVning for tuu viiks",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hannah and Lucas hasn't been watching television in the evening for two weeks.",
+        "pron": "HEnı end LUUkıs HEzınt biin VAçing TElıvijın in dı İİVning for tuu viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Hannah and Lucas' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Hannah and Lucas haven't watched television in the evening for two weeks.",
+        "pron": "HEnı end LUUkıs HEvınt vaçt TElıvijın in dı İİVning for tuu viiks",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İki haftadır süren geçici akşam rutini değişikliğini vurgularken Continuous ('haven't been watching') daha doğaldır."
+      }
+    ],
+    "expTR": "'For two weeks' gibi bir süredir devam eden geçici alışkanlık değişikliklerini anlatırken çoğul öznelerde 'haven't been + V-ing' kullanılır.",
+    "expEN": "Use 'haven't been + V-ing' with plural subjects to describe temporary routine changes lasting 'for two weeks'.",
+    "expUA": "Для опису тимчасових змін у розпорядку протягом певного часу ('for two weeks') у множині вживається 'haven't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Eylül Ayından Beri Piyano Öğrenme (Perfect Continuous Yes/No)",
+    "tr": "Elena eylül ayından beri müzik okulunda piyano mu öğreniyor?",
+    "ua": "Еле́на вчить гру на піані́но в музи́чній шко́лі з ве́ресня?",
+    "uaPron": "eLEna vçıt hru na piaNİno v muZIÇniy ŞKOli z VEresnya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Is Elena learning the piano at the music school since September?",
+        "pron": "iz eLEYnı LÖRning dı piEnou et dı MYUUzik skuul sins sepTEMbır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since September' (eylül ayından beri) başlangıç zamanı verildiğinde 'Is Elena learning' yerine 'Has Elena been learning' kullanılır."
+      },
+      {
+        "en": "Has Elena learning the piano at the music school since September?",
+        "pron": "hez eLEYnı LÖRning dı piEnou et dı MYUUzik skuul sins sepTEMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Has Elena' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Have Elena been learning the piano at the music school since September?",
+        "pron": "hev eLEYnı biin LÖRning dı piEnou et dı MYUUzik skuul sins sepTEMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Elena' tekil özne ('she') olduğu için 'Have' değil 'Has' kullanılır."
+      },
+      {
+        "en": "Has Elena learned the piano at the music school since September?",
+        "pron": "hez eLEYnı lörnd dı piEnou et dı MYUUzik skuul sins sepTEMbır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Eylül ayından bu yana aktif olarak devam eden öğrenme sürecini sorarken Continuous ('Has Elena been learning') daha doğaldır."
+      },
+      {
+        "en": "Has Elena been learning the piano at the music school since September?",
+        "pron": "hez eLEYnı biin LÖRning dı piEnou et dı MYUUzik skuul sins sepTEMbır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Since + ay adı' ('since September') ile başlayıp hâlâ süren bir öğrenme eylemini sorarken tekil öznelerde 'Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask about an ongoing learning activity that started at a specific time ('since September'), use 'Has + singular subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривале навчання, яке почалося в певний час ('since September'), в однині вживається 'Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Wh- Sorusu - İngilizce Ödevine Yardım Eden Kişi (Perfect Continuous 'Who')",
+    "tr": "Bugün küçük erkek kardeşine İngilizce ödevinde kim yardım ediyor?",
+    "ua": "Хто сього́дні допомага́є твоє́му моло́дшому бра́тові з дома́шнім завда́нням з англі́йської?",
+    "uaPron": "hto syoHODni dopomaHAye tvoYEmu moLODşomu BRAtoyi z doMAŞnim zavDANnyam z anhLİYskoyi",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Who is helping your younger brother with his English homework today?",
+        "pron": "huu iz HELping yor YANGgır BRAdır viθ hiz İNGgliş HOUMvörk tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Gün boyunca süregelen destek sürecini vurgularken 'Who has been helping' yapısı tercih edilir."
+      },
+      {
+        "en": "Who has been helping your younger brother with his English homework today?",
+        "pron": "huu hez biin HELping yor YANGgır BRAdır viθ hiz İNGgliş HOUMvörk tıDEY",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who has helping your younger brother with his English homework today?",
+        "pron": "huu hez HELping yor YANGgır BRAdır viθ hiz İNGgliş HOUMvörk tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Who have been helping your younger brother with his English homework today?",
+        "pron": "huu hev biin HELping yor YANGgır BRAdır viθ hiz İNGgliş HOUMvörk tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: Özne konumundaki 'Who' tekil kabul edildiği için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Who has helped your younger brother with his English homework today?",
+        "pron": "huu hez helpt yor YANGgır BRAdır viθ hiz İNGgliş HOUMvörk tıDEY",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Tamamlanmış tek bir sonucu değil, bugün devam eden yardım sürecini sorarken Continuous ('Who has been helping') daha uygundur."
+      }
+    ],
+    "expTR": "Özne konumundaki 'Who' ile gün içinde ('today') süren bir eylemi sorarken tekil çekimle 'Who + has been + V-ing?' kullanılır.",
+    "expEN": "When 'Who' is the subject asking about an ongoing activity 'today', use singular 'Who + has been + V-ing?'.",
+    "expUA": "Коли 'Who' є підметом і запитує про дію, що триває сьогодні ('today'), вживається однина 'Who + has been + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Görünen İz - Hızlı Nefes Alma ve Parkta Koşma (Perfect Continuous Evidence)",
+    "tr": "Ryan hızlı nefes alıyor çünkü parkın etrafında koşuyordu.",
+    "ua": "Ра́ян шви́дко ди́хає, тому́ що він бі́гав навко́ло па́рку.",
+    "uaPron": "RAyan ŞVIDko DIhaye, toMU şço vin Bİhav navKOlo PARku",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Ryan is breathing fast because he is running around the park.",
+        "pron": "RAYın iz BRİİding fest biKOZ hii iz RAning ıRAUND dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Kişi şu an durmuş hızlı nefes alıyor; nefes nefese kalması az önce sürmüş koşu eyleminin sonucudur ('has been running')."
+      },
+      {
+        "en": "Ryan is breathing fast because he has running around the park.",
+        "pron": "RAYın iz BRİİding fest biKOZ hii hez RAning ıRAUND dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Ryan is breathing fast because he have been running around the park.",
+        "pron": "RAYın iz BRİİding fest biKOZ hii hev biin RAning ıRAUND dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'he' tekil özne olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Ryan is breathing fast because he has been running around the park.",
+        "pron": "RAYın iz BRİİding fest biKOZ hii hez biin RAning ıRAUND dı paark",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ryan is breathing fast because he has run around the park.",
+        "pron": "RAYın iz BRİİding fest biKOZ hii hez ran ıRAUND dı paark",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Koşunun tamamlanmasını değil, hızlı nefes almaya yol açan fiziksel efor sürecini açıklarken Continuous ('has been running') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel belirtinin ('is breathing fast') arkasındaki yakın geçmiş sürecini açıklarken tekil öznelerde 'has been + V-ing' kullanılır.",
+    "expEN": "Use 'has been + V-ing' with singular subjects to explain the recent continuous activity behind a visible physical sign ('is breathing fast').",
+    "expUA": "Для пояснення нещодавньої тривалої дії, що спричинила видиму ознаку ('is breathing fast'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - On Gündür Çiçekleri Sulamama (Negative Perfect Continuous 'for')",
+    "tr": "Komşularımız on gündür ön bahçe çiçeklerini sulamıyorlar.",
+    "ua": "На́ші сусі́ди не полива́ють кві́ти в пере́дньому саду́ вже де́сять днів.",
+    "uaPron": "NAşi suSİdı ne polıVAyut KVİtı v peREDnomu saDU vje DEsyat dniv",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Our neighbors haven't been watering their front garden flowers for ten days.",
+        "pron": "auır NEYbırz HEvınt biin VAtering deer frant GAARdın FLAUırz for ten deyz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our neighbors aren't watering their front garden flowers for ten days.",
+        "pron": "auır NEYbırz aarnt VAtering deer frant GAARdın FLAUırz for ten deyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for ten days' (on gündür) geçmişten bugüne süren bir süreyi bildirdiği için 'aren't watering' yerine 'haven't been watering' kullanılır."
+      },
+      {
+        "en": "Our neighbors haven't watering their front garden flowers for ten days.",
+        "pron": "auır NEYbırz HEvınt VAtering deer frant GAARdın FLAUırz for ten deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'haven't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Our neighbors hasn't been watering their front garden flowers for ten days.",
+        "pron": "auır NEYbırz HEzınt biin VAtering deer frant GAARdın FLAUırz for ten deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Our neighbors' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Our neighbors haven't watered their front garden flowers for ten days.",
+        "pron": "auır NEYbırz HEvınt VAtırd deer frant GAARdın FLAUırz for ten deyz",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: On gündür devam eden düzenli bakım eksikliğini vurgularken Continuous ('haven't been watering') daha doğaldır."
+      }
+    ],
+    "expTR": "'For ten days' gibi bir süredir devam eden olumsuz eylemlerde çoğul öznelerle 'haven't been + V-ing' kullanılır.",
+    "expEN": "Use 'haven't been + V-ing' with plural subjects for negative actions continuing over a period ('for ten days').",
+    "expUA": "Для заперечних дій, що тривають протягом певного часу ('for ten days'), у множині вживається 'haven't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Sessiz Masada Oturma Süresi (Perfect Continuous 'How long')",
+    "tr": "Leo ve Mia ne kadar süredir şu sessiz masada oturuyorlar?",
+    "ua": "Як до́вго Ле́о та Мі́а сидя́ть за тим ти́хим сто́лом?",
+    "uaPron": "yak DOVho LEo ta Mİa sıDYAT za tım TIhım STOlom",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How long are Leo and Mia sitting at that quiet table?",
+        "pron": "hau long aar Lİİou end Mİİı Sİting et det KWAYıt TEYbıl",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan oturma süresini sorduğu için 'are Leo and Mia sitting' yerine 'have Leo and Mia been sitting' kullanılır."
+      },
+      {
+        "en": "How long Leo and Mia have been sitting at that quiet table?",
+        "pron": "hau long Lİİou end Mİİı hev biin Sİting et det KWAYıt TEYbıl",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('Leo and Mia') önce gelmelidir."
+      },
+      {
+        "en": "How long have Leo and Mia been sitting at that quiet table?",
+        "pron": "hau long hev Lİİou end Mİİı biin Sİting et det KWAYıt TEYbıl",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long has Leo and Mia been sitting at that quiet table?",
+        "pron": "hau long hez Lİİou end Mİİı biin Sİting et det KWAYıt TEYbıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Leo and Mia' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "How long have Leo and Mia sat at that quiet table?",
+        "pron": "hau long hev Lİİou end Mİİı set et det KWAYıt TEYbıl",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'sit' gibi devam eden duruş/eylem bildiren fiillerle 'How long' sorularında Continuous ('have Leo and Mia been sitting') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir eylemin süresini sorarken çoğul öznelerde 'How long + have + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing action with plural subjects, use 'How long + have + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість незавершеної дії у множині, використовується конструкція 'How long + have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Öğleden Sonra Boyunca Kitap Okuma (Perfect Continuous 'all afternoon')",
+    "tr": "Daniel bütün öğleden sonra yumuşak sarı koltukta komik bir kitap okuyor.",
+    "ua": "Де́ніел чита́є смішну́ кни́гу в м'яко́му жо́втому крі́слі весь ве́чір пі́сля обі́ду.",
+    "uaPron": "DEnyel çıTAye smişNU KNIhu v myaKOmu JOVtomu KRİsli ves VEçir PİSlya oBİdu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Daniel is reading a funny book in the soft yellow armchair all afternoon.",
+        "pron": "DENyıl iz Rİİding ı FAni buk in dı soft YElou AARMçeer ool eftırNUUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'all afternoon' (bütün öğleden sonra) geçmişten ana kesintisiz süren bir zaman dilimini vurguladığı için 'is reading' yerine 'has been reading' kullanılır."
+      },
+      {
+        "en": "Daniel has reading a funny book in the soft yellow armchair all afternoon.",
+        "pron": "DENyıl hez Rİİding ı FAni buk in dı soft YElou AARMçeer ool eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Daniel have been reading a funny book in the soft yellow armchair all afternoon.",
+        "pron": "DENyıl hev biin Rİİding ı FAni buk in dı soft YElou AARMçeer ool eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Daniel' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Daniel has been reading a funny book in the soft yellow armchair all afternoon.",
+        "pron": "DENyıl hez biin Rİİding ı FAni buk in dı soft YElou AARMçeer ool eftırNUUN",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Daniel has read a funny book in the soft yellow armchair all afternoon.",
+        "pron": "DENyıl hez red ı FAni buk in dı soft YElou AARMçeer ool eftırNUUN",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kitabın bittiğini değil, bütün öğleden sonra süren okuma sürecini vurgularken Continuous ('has been reading') daha doğaldır."
+      }
+    ],
+    "expTR": "'All afternoon' gibi kesintisiz süren zaman ifadeleriyle devam eden eylemleri anlatırken tekil öznelerde 'has been + V-ing' kullanılır.",
+    "expEN": "Use 'has been + V-ing' with singular subjects to emphasize an ongoing activity continuing 'all afternoon'.",
+    "expUA": "Щоб підкреслити безперервну дію протягом усього дня ('all afternoon'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - İki Gündür Birlikte Yürümeme (Negative Perfect Continuous Question)",
+    "tr": "Sarah ve Elena iki gündür neden okula birlikte yürümüyorlar?",
+    "ua": "Чому́ Са́ра та Еле́на не хо́дять ра́зом пі́шки до шко́ли вже два дні?",
+    "uaPron": "çoMU SAra ta eLEna ne HOdyat RAzom PİŞkı do ŞKOlı vje dva dni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Why haven't Sarah and Elena been walking to school together for two days?",
+        "pron": "vay HEvınt SEra end eLEYnı biin VAAking tu skuul tıGEdır for tuu deyz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why aren't Sarah and Elena walking to school together for two days?",
+        "pron": "vay aarnt SEra end eLEYnı VAAking tu skuul tıGEdır for tuu deyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for two days' (iki gündür) geçmişten bugüne süren durumu bildirdiği için 'aren't walking' yerine 'haven't been walking' kullanılır."
+      },
+      {
+        "en": "Why haven't Sarah and Elena walking to school together for two days?",
+        "pron": "vay HEvınt SEra end eLEYnı VAAking tu skuul tıGEdır for tuu deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why hasn't Sarah and Elena been walking to school together for two days?",
+        "pron": "vay HEzınt SEra end eLEYnı biin VAAking tu skuul tıGEdır for tuu deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Sarah and Elena' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't Sarah and Elena walked to school together for two days?",
+        "pron": "vay HEvınt SEra end eLEYnı vaakt tu skuul tıGEdır for tuu deyz",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İki gündür devam eden günlük rutin değişikliğini sorarken Continuous ('haven't been walking') daha doğaldır."
+      }
+    ],
+    "expTR": "'For two days' süresi boyunca devam eden olumsuz bir durumu sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about a negative situation lasting 'for two days', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про заперечну ситуацію, яка триває 'for two days', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Görünen İz - Islak Saçlar ve Yüzme Havuzu (Perfect Continuous Evidence)",
+    "tr": "Saçların çok ıslak! Spor salonundaki büyük havuzda mı yüzüyordun?",
+    "ua": "Твоє́ воло́сся ду́же мо́кре! Ти пла́вав у вели́кому басе́йні в спортза́лі?",
+    "uaPron": "tvoYE voLOSsya DUje MOkre tı PLAvav u veLIkomu baSEYni v sportZAli",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Your hair is very wet! Are you swimming in the big gym pool?",
+        "pron": "yor heer iz VEri vet aar yuu SVİming in dı big cim puul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Kişi havuzdan çıkmış ve ıslak saçları az önce sürmüş bir yüzme aktivitesinin izidir; 'Have you been swimming' kullanılır."
+      },
+      {
+        "en": "Your hair is very wet! Have you swimming in the big gym pool?",
+        "pron": "yor heer iz VEri vet hev yuu SVİming in dı big cim puul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your hair is very wet! Has you been swimming in the big gym pool?",
+        "pron": "yor heer iz VEri vet hez yuu biin SVİming in dı big cim puul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your hair is very wet! Have you swum in the big gym pool?",
+        "pron": "yor heer iz VEri vet hev yuu svam in dı big cim puul",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Islak saçların sebebini az önce gerçekleşen hareketli süreçle sorarken Continuous ('Have you been swimming') tercih edilir."
+      },
+      {
+        "en": "Your hair is very wet! Have you been swimming in the big gym pool?",
+        "pron": "yor heer iz VEri vet hev yuu biin SVİming in dı big cim puul",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel izin ('Your hair is very wet') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible present evidence ('Your hair is very wet').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('Your hair is very wet') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Yatak Odası Duvarını Boyama Rengi (Perfect Continuous 'What color')",
+    "tr": "David bu sabah saat sekizden beri yatak odası duvarını hangi renge boyuyor?",
+    "ua": "У яки́й ко́лір Де́від фа́рбує сті́ну своєї́ спа́льні з восьмої годи́ни ра́нку?",
+    "uaPron": "u yaKIY KOlir DEvid FARbuye STİnu svoYEyi SPALni z VOSmoyi hoDInı RANku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What color is David painting his bedroom wall since eight o'clock this morning?",
+        "pron": "vat KAlır iz DEYvıd PEYNting hiz BEDruum vool sins eyt ıKLAK dis MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since eight o'clock this morning' (bu sabah saat sekizden beri) başlangıç noktası varken 'is David painting' yerine 'has David been painting' kullanılır."
+      },
+      {
+        "en": "What color has David been painting his bedroom wall since eight o'clock this morning?",
+        "pron": "vat KAlır hez DEYvıd biin PEYNting hiz BEDruum vool sins eyt ıKLAK dis MOORning",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What color David has been painting his bedroom wall since eight o'clock this morning?",
+        "pron": "vat KAlır DEYvıd hez biin PEYNting hiz BEDruum vool sins eyt ıKLAK dis MOORning",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('David') önce gelmelidir."
+      },
+      {
+        "en": "What color have David been painting his bedroom wall since eight o'clock this morning?",
+        "pron": "vat KAlır hev DEYvıd biin PEYNting hiz BEDruum vool sins eyt ıKLAK dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'David' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "What color has David painted his bedroom wall since eight o'clock this morning?",
+        "pron": "vat KAlır hez DEYvıd PEYNtıd hiz BEDruum vool sins eyt ıKLAK dis MOORning",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Boyama işleminin tamamlandığını değil, saat sekizden beri aktif olarak sürdüğünü vurgularken Continuous ('has David been painting') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + saat' ile başlayıp hâlâ devam eden eylemi sorarken tekil öznelerde 'Wh- + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about an ongoing action that started at a specific time ('since eight o'clock this morning'), use 'Wh- + has + singular subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалу дію, що почалася о певній годині ('since eight o'clock this morning'), в однині вживається 'Wh- + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Kış Başından Beri Ağır Çanta Taşımama (Negative Perfect Continuous 'since')",
+    "tr": "Emily kış başından beri uzun tren yolculuklarında ağır sırt çantası taşımıyor.",
+    "ua": "Е́мілі не но́сить важки́й рюкза́к у до́вгих по́їздках по́тягом із поча́тку зими́.",
+    "uaPron": "Emili ne NOsıt vajKIY ryukZAK u DOVhıh POyizdkah POtyahom iz poÇATku zıMI",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Emily isn't carrying a heavy backpack on long train trips since early winter.",
+        "pron": "Emıli İzınt KEriing ı HEvi BEKpek on long treyn trips sins ÖRli VİNtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since early winter' (kış başından beri) ifadesi geçmişten bugüne süren durumu bildirdiği için 'isn't carrying' yerine 'hasn't been carrying' kullanılır."
+      },
+      {
+        "en": "Emily hasn't carrying a heavy backpack on long train trips since early winter.",
+        "pron": "Emıli HEzınt KEriing ı HEvi BEKpek on long treyn trips sins ÖRli VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Emily hasn't been carrying a heavy backpack on long train trips since early winter.",
+        "pron": "Emıli HEzınt biin KEriing ı HEvi BEKpek on long treyn trips sins ÖRli VİNtır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Emily haven't been carrying a heavy backpack on long train trips since early winter.",
+        "pron": "Emıli HEvınt biin KEriing ı HEvi BEKpek on long treyn trips sins ÖRli VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Emily' tekil özne ('she') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Emily hasn't carried a heavy backpack on long train trips since early winter.",
+        "pron": "Emıli HEzınt KEriid ı HEvi BEKpek on long treyn trips sins ÖRli VİNtır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kış başından bu yana devam eden geçici alışkanlık değişikliğini anlatırken Continuous ('hasn't been carrying') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + başlangıç dönemi' ('since early winter') ile geçmişten bugüne devam eden geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since early winter'.",
+    "expUA": "Зі словом 'since + початковий період' ('since early winter') для опису тривалої зміни в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Mutfakta Doğum Günü Kartı Yapma (Perfect Continuous 'for')",
+    "tr": "Grace ve Lily iki saattir mutfakta doğum günü kartları yapıyorlar.",
+    "ua": "Грейс і Лі́лі ро́блять листі́вки до дня наро́дження на ку́хні вже дві годи́ни.",
+    "uaPron": "hreys i Lİli ROblyat lısTİVkı do dnya naROdjennya na KUHni vje dvi hoDInı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Grace and Lily have been making birthday cards in the kitchen for two hours.",
+        "pron": "greys end Lİli hev biin MEYking BÖRΘdey kaardz in dı Kİçın for tuu AUırz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Grace and Lily are making birthday cards in the kitchen for two hours.",
+        "pron": "greys end Lİli aar MEYking BÖRΘdey kaardz in dı Kİçın for tuu AUırz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are making' yerine 'have been making' kullanılır."
+      },
+      {
+        "en": "Grace and Lily have making birthday cards in the kitchen for two hours.",
+        "pron": "greys end Lİli hev MEYking BÖRΘdey kaardz in dı Kİçın for tuu AUırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Grace and Lily has been making birthday cards in the kitchen for two hours.",
+        "pron": "greys end Lİli hez biin MEYking BÖRΘdey kaardz in dı Kİçın for tuu AUırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Grace and Lily' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Grace and Lily have made birthday cards in the kitchen for two hours.",
+        "pron": "greys end Lİli hev meyd BÖRΘdey kaardz in dı Kİçın for tuu AUırz",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Tamamlanmış kart sayısını değil, iki saattir devam eden yapım sürecini vurgularken Continuous ('have been making') tercih edilir."
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden bir aktivitenin süresini ('for two hours') vurgularken çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for two hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for two hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Soğuk İstasyonda Tren Bekleme Süresi (Perfect Continuous 'How long')",
+    "tr": "Luke soğuk istasyonda ne kadar süredir sabah trenini bekliyor?",
+    "ua": "Як до́вго Люк чека́є на ра́нковий по́тяг на холо́дній ста́нції?",
+    "uaPron": "yak DOVho lyuk çeKAye na RANkovıy POtyah na hoLODniy STANtsiyi",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How long is Luke waiting for the morning train at the cold station?",
+        "pron": "hau long iz luuk VEYting for dı MOORning treyn et dı kould STEYşın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan bekleme süresini sorduğu için 'is Luke waiting' yerine 'has Luke been waiting' kullanılır."
+      },
+      {
+        "en": "How long Luke has been waiting for the morning train at the cold station?",
+        "pron": "hau long luuk hez biin VEYting for dı MOORning treyn et dı kould STEYşın",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Luke') önce gelmelidir."
+      },
+      {
+        "en": "How long has Luke been waiting for the morning train at the cold station?",
+        "pron": "hau long hez luuk biin VEYting for dı MOORning treyn et dı kould STEYşın",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long have Luke been waiting for the morning train at the cold station?",
+        "pron": "hau long hev luuk biin VEYting for dı MOORning treyn et dı kould STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Luke' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Luke waited for the morning train at the cold station?",
+        "pron": "hau long hez luuk VEYtıd for dı MOORning treyn et dı kould STEYşın",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi kesintisiz süren bir eylemin süresini 'How long' ile sorarken Continuous ('has Luke been waiting') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir bekleme süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing wait with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість очікування в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Islak Bahçe (Perfect Continuous Yes/No)",
+    "tr": "Beyaz ayakkabıların çok kirli! Islak bahçede mi yürüyordun?",
+    "ua": "Твої́ бі́лі череви́ки ду́же брудні́! Ти ходи́в у мо́крому саду́?",
+    "uaPron": "tvoYİ Bİli çereVIkı DUje brudNİ tı hoDIV u MOkromu saDU",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Your white shoes are very dirty! Are you walking in the wet garden?",
+        "pron": "yor vayt şuuz aar VEri DÖRti aar yuu VAAking in dı vet GAARdın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Ayakkabıların kirli olması az önce sürmüş bir yürüyüşün gözle görülür sonucudur; 'Have you been walking' kullanılır."
+      },
+      {
+        "en": "Your white shoes are very dirty! Have you walking in the wet garden?",
+        "pron": "yor vayt şuuz aar VEri DÖRti hev yuu VAAking in dı vet GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your white shoes are very dirty! Has you been walking in the wet garden?",
+        "pron": "yor vayt şuuz aar VEri DÖRti hez yuu biin VAAking in dı vet GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your white shoes are very dirty! Have you walked in the wet garden?",
+        "pron": "yor vayt şuuz aar VEri DÖRti hev yuu vaakt in dı vet GAARdın",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kirli ayakkabıların sebebini yakın geçmişteki hareketli süreçle sorarken Continuous ('Have you been walking') tercih edilir."
+      },
+      {
+        "en": "Your white shoes are very dirty! Have you been walking in the wet garden?",
+        "pron": "yor vayt şuuz aar VEri DÖRti hev yuu biin VAAking in dı vet GAARdın",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel izin ('Your white shoes are very dirty') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible present evidence ('Your white shoes are very dirty').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('Your white shoes are very dirty') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Kış Başından Beri Basketbol Oynamama (Negative Perfect Continuous 'since')",
+    "tr": "Caleb kışın başından beri arkadaşlarıyla basketbol oynamıyor.",
+    "ua": "Ка́леб не гра́є в баскетбо́л зі свої́ми дру́зями з поча́тку зими́.",
+    "uaPron": "KAleb ne HRAye v basketBOL zi svoYİmı DRUzyamı z poÇATku zıMI",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Caleb isn't playing basketball with his friends since the start of winter.",
+        "pron": "KEYlıb İzınt PLEYing BEskıtbool viθ hiz frendz sins dı staart ov VİNtır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since the start of winter' (kışın başından beri) başlangıç noktası varken 'isn't playing' yerine 'hasn't been playing' kullanılır."
+      },
+      {
+        "en": "Caleb hasn't been playing basketball with his friends since the start of winter.",
+        "pron": "KEYlıb HEzınt biin PLEYing BEskıtbool viθ hiz frendz sins dı staart ov VİNtır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Caleb hasn't playing basketball with his friends since the start of winter.",
+        "pron": "KEYlıb HEzınt PLEYing BEskıtbool viθ hiz frendz sins dı staart ov VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Caleb haven't been playing basketball with his friends since the start of winter.",
+        "pron": "KEYlıb HEvınt biin PLEYing BEskıtbool viθ hiz frendz sins dı staart ov VİNtır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Caleb' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Caleb hasn't played basketball with his friends since the start of winter.",
+        "pron": "KEYlıb HEzınt pleyd BEskıtbool viθ hiz frendz sins dı staart ov VİNtır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kışın başından bu yana süren spor arası sürecini vurgularken Continuous ('hasn't been playing') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + başlangıç zamanı' ('since the start of winter') ile geçmişten bugüne devam eden geçici bir arayı anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing break 'since the start of winter'.",
+    "expUA": "Зі словом 'since + початковий момент' ('since the start of winter') для опису тривалої перерви в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Dün Öğleden Sonradan Beri Konuşmama (Negative Perfect Continuous Question)",
+    "tr": "Sen ve Zoe dün öğleden sonradan beri neden birbirinizle konuşmuyorsunuz?",
+    "ua": "Чому́ ви з Зо́ї не розмовля́єте одне́ з о́дним із учора́шнього дня?",
+    "uaPron": "çoMU vı z ZOyi ne rozmovLYAyete odNE z ODnim iz uçoRAŞnyoho dnya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why aren't you and Zoe talking to each other since yesterday afternoon?",
+        "pron": "vay aarnt yuu end ZOUi TAAking tu iiç Adır sins YEStırdey eftırNUUN",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since yesterday afternoon' (dün öğleden sonradan beri) geçmişten bugüne süren durumu bildirdiği için 'aren't' yerine 'haven't ... been' kullanılır."
+      },
+      {
+        "en": "Why haven't you and Zoe talking to each other since yesterday afternoon?",
+        "pron": "vay HEvınt yuu end ZOUi TAAking tu iiç Adır sins YEStırdey eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why hasn't you and Zoe been talking to each other since yesterday afternoon?",
+        "pron": "vay HEzınt yuu end ZOUi biin TAAking tu iiç Adır sins YEStırdey eftırNUUN",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you and Zoe' çoğul özne olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't you and Zoe been talking to each other since yesterday afternoon?",
+        "pron": "vay HEvınt yuu end ZOUi biin TAAking tu iiç Adır sins YEStırdey eftırNUUN",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why haven't you and Zoe talked to each other since yesterday afternoon?",
+        "pron": "vay HEvınt yuu end ZOUi taakt tu iiç Adır sins YEStırdey eftırNUUN",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Dün öğleden sonradan beri süren küslük/konuşmama sürecini vurgularken Continuous ('haven't ... been talking') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + geçmiş zaman' ('since yesterday afternoon') ile devam eden olumsuz bir durumu sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask about an ongoing negative situation 'since yesterday afternoon', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалу заперечну ситуацію 'since yesterday afternoon', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Nehir Boyunca Bisiklet Sürme Süresi (Perfect Continuous 'How long')",
+    "tr": "Noah ve Liam ne kadar süredir nehir boyunca bisikletlerini sürüyorlar?",
+    "ua": "Як до́вго Но́а та Лі́ам ї́здять на свої́х велосипе́дах вздовж рі́чки?",
+    "uaPron": "yak DOVho NOa ta Lİam YİZdyat na svoYİH velosıPEdah vzdovj RİÇkı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How long are Noah and Liam riding their bikes along the river?",
+        "pron": "hau long aar NOUı end Lİİım RAYding deer bayks ıLONG dı Rİvır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan sürüş süresini sorduğu için 'are Noah and Liam riding' yerine 'have Noah and Liam been riding' kullanılır."
+      },
+      {
+        "en": "How long have Noah and Liam been riding their bikes along the river?",
+        "pron": "hau long hev NOUı end Lİİım biin RAYding deer bayks ıLONG dı Rİvır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long Noah and Liam have been riding their bikes along the river?",
+        "pron": "hau long NOUı end Lİİım hev biin RAYding deer bayks ıLONG dı Rİvır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('Noah and Liam') önce gelmelidir."
+      },
+      {
+        "en": "How long has Noah and Liam been riding their bikes along the river?",
+        "pron": "hau long hez NOUı end Lİİım biin RAYding deer bayks ıLONG dı Rİvır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Noah and Liam' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "How long have Noah and Liam ridden their bikes along the river?",
+        "pron": "hau long hev NOUı end Lİİım Rİdın deer bayks ıLONG dı Rİvır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Hâlâ devam eden hareketli bisiklet sürme sürecini 'How long' ile sorarken Continuous ('have Noah and Liam been riding') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir eylemin süresini sorarken çoğul öznelerde 'How long + have + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing activity with plural subjects, use 'How long + have + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість незавершеної дії у множині, використовується конструкція 'How long + have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Görünen İz - Kızarmış Yüz ve Sıcak Odada Dans (Perfect Continuous Evidence)",
+    "tr": "Ava'nın yüzü çok kırmızı çünkü sıcak odada dans ediyordu.",
+    "ua": "Обли́ччя А́ви ду́же черво́не, тому́ що вона́ танцюва́ла в те́плій кімна́ті.",
+    "uaPron": "obLIÇçya Avı DUje çerVOne, toMU şço voNA tantsyuVAla v TEpliy kimNAti",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Ava's face is very red because she is dancing in the warm room.",
+        "pron": "EYvız feys iz VEri red biKOZ şii iz DENsing in dı voorm ruum",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Yüzündeki kızarıklık az önce sürmüş bir dans aktivitesinin gözle görülür sonucudur; 'has been dancing' kullanılır."
+      },
+      {
+        "en": "Ava's face is very red because she has dancing in the warm room.",
+        "pron": "EYvız feys iz VEri red biKOZ şii hez DENsing in dı voorm ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Ava's face is very red because she have been dancing in the warm room.",
+        "pron": "EYvız feys iz VEri red biKOZ şii hev biin DENsing in dı voorm ruum",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'she' tekil özne olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Ava's face is very red because she has danced in the warm room.",
+        "pron": "EYvız feys iz VEri red biKOZ şii hez denst in dı voorm ruum",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Yüzün kızarmasına yol açan fiziksel hareket sürecini açıklarken Continuous ('has been dancing') tercih edilir."
+      },
+      {
+        "en": "Ava's face is very red because she has been dancing in the warm room.",
+        "pron": "EYvız feys iz VEri red biKOZ şii hez biin DENsing in dı voorm ruum",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel sonucun ('face is very red') arkasındaki yakın geçmiş sürecini açıklarken tekil öznelerde 'has been + V-ing' kullanılır.",
+    "expEN": "Use 'has been + V-ing' with singular subjects to explain the recent continuous activity behind a visible result ('face is very red').",
+    "expUA": "Для пояснення нещодавньої тривалої дії, яка спричинила видимий результат ('face is very red'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Nisan Başından Beri Şekerli Kahve İçmeme (Negative Perfect Continuous 'since')",
+    "tr": "Chloe nisan ayının başından beri kahvaltıda şekerli kahve içmiyor.",
+    "ua": "Хло́я не п'є соло́дку ка́ву на сніда́нок із поча́тку кві́тня.",
+    "uaPron": "HLOya ne pye soLODku KAvu na sniDAnok iz poÇATku KVİTnya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Chloe hasn't been drinking sweet coffee at breakfast since the start of April.",
+        "pron": "KLOUi HEzınt biin DRİNking sviit KAAfi et BREKfıst sins dı staart ov EYprıl",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Chloe isn't drinking sweet coffee at breakfast since the start of April.",
+        "pron": "KLOUi İzınt DRİNking sviit KAAfi et BREKfıst sins dı staart ov EYprıl",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since the start of April' (nisan ayının başından beri) başlangıç noktası varken 'isn't drinking' yerine 'hasn't been drinking' kullanılır."
+      },
+      {
+        "en": "Chloe hasn't drinking sweet coffee at breakfast since the start of April.",
+        "pron": "KLOUi HEzınt DRİNking sviit KAAfi et BREKfıst sins dı staart ov EYprıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Chloe haven't been drinking sweet coffee at breakfast since the start of April.",
+        "pron": "KLOUi HEvınt biin DRİNking sviit KAAfi et BREKfıst sins dı staart ov EYprıl",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Chloe' tekil özne ('she') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Chloe hasn't drunk sweet coffee at breakfast since the start of April.",
+        "pron": "KLOUi HEzınt drank sviit KAAfi et BREKfıst sins dı staart ov EYprıl",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Nisan başından bu yana devam eden geçici beslenme alışkanlığı değişikliğini vurgularken Continuous ('hasn't been drinking') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + başlangıç zamanı' ('since the start of April') ile geçmişten bugüne süren geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since the start of April'.",
+    "expUA": "Зі словом 'since + початковий момент' ('since the start of April') для опису тривалої зміни в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Üç Haftadır Yaz Tatili Planlama (Perfect Continuous Yes/No)",
+    "tr": "Ebeveynlerin üç haftadır İspanya'daki yaz tatilimizi mi planlıyorlar?",
+    "ua": "Твої́ батьки́ планую́ть на́шу лі́тню відпу́стку в Іспа́нії вже три ти́жні?",
+    "uaPron": "tvoYİ batKI plaNUyut NAşu LİTnyu vidPUstku v isPAniyi vje trı TIJni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Are your parents planning our summer holiday in Spain for three weeks?",
+        "pron": "aar yor PErınts PLEning auır SAmır HAlıdey in speyn for θrii viiks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for three weeks' (üç haftadır) geçmişten bugüne uzanan süreyi bildirdiği için 'Are your parents planning' yerine 'Have your parents been planning' kullanılır."
+      },
+      {
+        "en": "Have your parents planning our summer holiday in Spain for three weeks?",
+        "pron": "hev yor PErınts PLEning auır SAmır HAlıdey in speyn for θrii viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have your parents' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Has your parents been planning our summer holiday in Spain for three weeks?",
+        "pron": "hez yor PErınts biin PLEning auır SAmır HAlıdey in speyn for θrii viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your parents' çoğul özne ('they') olduğu için 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Have your parents been planning our summer holiday in Spain for three weeks?",
+        "pron": "hev yor PErınts biin PLEning auır SAmır HAlıdey in speyn for θrii viiks",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Have your parents planned our summer holiday in Spain for three weeks?",
+        "pron": "hev yor PErınts plend auır SAmır HAlıdey in speyn for θrii viiks",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Planın bittiğini değil, üç haftadır devam eden hazırlık sürecini sorarken Continuous ('Have your parents been planning') daha doğaldır."
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden bir sürecin ('for three weeks') sürüp sürmediğini sorarken çoğul öznelerde 'Have + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask whether an ongoing activity has been continuing 'for three weeks' with plural subjects, use 'Have + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати, чи триває незавершена дія протягом певного часу ('for three weeks'), у множині вживається 'Have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Beş Gündür Yemek Kutusu Getirmeme (Negative Perfect Continuous Question)",
+    "tr": "Ethan beş gündür neden öğle yemeği kutusunu okula getirmiyor?",
+    "ua": "Чому́ І́тан не прино́сить сві́й ланчбо́кс до шко́ли вже п'ять днів?",
+    "uaPron": "çoMU İtan ne prıNOsıt sviy lançBOKS do ŞKOlı vje pyat dniv",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why isn't Ethan bringing his lunch box to school for five days?",
+        "pron": "vay İzınt İİθın BRİNg-ing hiz lanç baks tu skuul for fayv deyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for five days' (beş gündür) geçmişten bugüne süren durumu bildirdiği için 'isn't bringing' yerine 'hasn't been bringing' kullanılır."
+      },
+      {
+        "en": "Why hasn't Ethan bringing his lunch box to school for five days?",
+        "pron": "vay HEzınt İİθın BRİNg-ing hiz lanç baks tu skuul for fayv deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why hasn't Ethan been bringing his lunch box to school for five days?",
+        "pron": "vay HEzınt İİθın biin BRİNg-ing hiz lanç baks tu skuul for fayv deyz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why haven't Ethan been bringing his lunch box to school for five days?",
+        "pron": "vay HEvınt İİθın biin BRİNg-ing hiz lanç baks tu skuul for fayv deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Ethan' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Why hasn't Ethan brought his lunch box to school for five days?",
+        "pron": "vay HEzınt İİθın broot hiz lanç baks tu skuul for fayv deyz",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Beş gündür süren alışkanlık değişikliğini sorarken Continuous ('hasn't been bringing') daha doğaldır."
+      }
+    ],
+    "expTR": "'For five days' süresi boyunca devam eden olumsuz bir durumu sorarken tekil öznelerde 'Why + hasn't + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about a negative situation lasting 'for five days', use 'Why + hasn't + singular subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про заперечну ситуацію, яка триває 'for five days', в однині вживається 'Why + hasn't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Öğleden Sonradan Beri Bahçede Top Oynama (Perfect Continuous 'since')",
+    "tr": "Küçük köpeğimiz saat ikiden beri sıcak bahçede kırmızı topuyla oynuyor.",
+    "ua": "Наш мале́нький пе́сик гра́ється свої́м черво́ним м'яче́м у те́плому саду́ з другої годи́ни.",
+    "uaPron": "naş maLENkıy PEsık HRAyetsya svoYİM çerVOnım myaÇEM u TEplomu saDU z DRUhoyi hoDInı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Our little dog is playing with his red ball in the warm garden since two o'clock.",
+        "pron": "auır Lİtıl dog iz PLEYing viθ hiz red bool in dı voorm GAARdın sins tuu ıKLAK",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since two o'clock' (saat ikiden beri) başlangıç zamanı verildiğinde 'is playing' yerine 'has been playing' kullanılır."
+      },
+      {
+        "en": "Our little dog has playing with his red ball in the warm garden since two o'clock.",
+        "pron": "auır Lİtıl dog hez PLEYing viθ hiz red bool in dı voorm GAARdın sins tuu ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Our little dog have been playing with his red ball in the warm garden since two o'clock.",
+        "pron": "auır Lİtıl dog hev biin PLEYing viθ hiz red bool in dı voorm GAARdın sins tuu ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Our little dog' tekil özne ('it') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Our little dog has been playing with his red ball in the warm garden since two o'clock.",
+        "pron": "auır Lİtıl dog hez biin PLEYing viθ hiz red bool in dı voorm GAARdın sins tuu ıKLAK",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Our little dog has played with his red ball in the warm garden since two o'clock.",
+        "pron": "auır Lİtıl dog hez pleyd viθ hiz red bool in dı voorm GAARdın sins tuu ıKLAK",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Saat ikiden bu yana kesintisiz devam eden oyun sürecini vurgularken Continuous ('has been playing') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + saat' ('since two o'clock') ile başlayıp şu an hâlâ süren hareketli eylemlerde tekil öznelerle 'has been + V-ing' kullanılır.",
+    "expEN": "For lively actions that started at a specific time ('since two o'clock') and are still ongoing, use 'has been + V-ing' with singular subjects.",
+    "expUA": "Для жвавих дій, що почалися о певній годині ('since two o'clock') і тривають досі, в однині вживається 'has been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Göl Kenarında Balık Tutma Süresi (Perfect Continuous 'How long')",
+    "tr": "Amcan ve büyükbaban ne kadar süredir bu sakin gölde balık tutuyorlar?",
+    "ua": "Як до́вго тві́й дя́дько та діду́сь ло́влять ри́бу на цьо́му ти́хому о́зері?",
+    "uaPron": "yak DOVho tviy DYADko ta diDUS LOVlyat RIbu na TSYOmu TIhomu Ozeri",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "How long have your uncle and grandfather been fishing at this quiet lake?",
+        "pron": "hau long hev yor ANkıl end GRENDfaadır biin Fİşing et dis KWAYıt leyk",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long are your uncle and grandfather fishing at this quiet lake?",
+        "pron": "hau long aar yor ANkıl end GRENDfaadır Fİşing et dis KWAYıt leyk",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan süreyi sorduğu için 'are ... fishing' yerine 'have ... been fishing' kullanılır."
+      },
+      {
+        "en": "How long your uncle and grandfather have been fishing at this quiet lake?",
+        "pron": "hau long yor ANkıl end GRENDfaadır hev biin Fİşing et dis KWAYıt leyk",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your uncle and grandfather') önce gelmelidir."
+      },
+      {
+        "en": "How long has your uncle and grandfather been fishing at this quiet lake?",
+        "pron": "hau long hez yor ANkıl end GRENDfaadır biin Fİşing et dis KWAYıt leyk",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your uncle and grandfather' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "How long have your uncle and grandfather fished at this quiet lake?",
+        "pron": "hau long hev yor ANkıl end GRENDfaadır fişt et dis KWAYıt leyk",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Hâlâ devam eden balık tutma sürecini 'How long' ile sorarken Continuous ('have ... been fishing') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir aktivitenin süresini sorarken çoğul öznelerde 'How long + have + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing activity with plural subjects, use 'How long + have + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість незавершеної дії у множині, використовується конструкція 'How long + have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Görünen İz - Boyalı Eller ve Güzel Resim Çizme (Perfect Continuous Evidence)",
+    "tr": "Mavi ellerine bak! Kız kardeşin için güzel bir resim mi çiziyordun?",
+    "ua": "Подиви́ся на свої́ си́ні ру́ки! Ти малюва́в га́рну карти́ну для своєї́ сестри́?",
+    "uaPron": "podıVIsya na svoYİ Sİni RUkı tı malyuVAV HARnu karTInu dlya svoYEyi sesTRI",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Look at your blue hands! Are you painting a nice picture for your sister?",
+        "pron": "luk et yor bluu hendz aar yuu PEYNting ı nays PİKçır for yor SİStır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Ellerdeki mavi boya az önce sürmüş bir resim yapma sürecinin gözle görülür izidir; 'Have you been painting' kullanılır."
+      },
+      {
+        "en": "Look at your blue hands! Have you painting a nice picture for your sister?",
+        "pron": "luk et yor bluu hendz hev yuu PEYNting ı nays PİKçır for yor SİStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Look at your blue hands! Has you been painting a nice picture for your sister?",
+        "pron": "luk et yor bluu hendz hez yuu biin PEYNting ı nays PİKçır for yor SİStır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Look at your blue hands! Have you painted a nice picture for your sister?",
+        "pron": "luk et yor bluu hendz hev yuu PEYNtıd ı nays PİKçır for yor SİStır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Resmin bitip bitmediğini değil, ellerin boya olmasına yol açan süreci sorarken Continuous ('Have you been painting') tercih edilir."
+      },
+      {
+        "en": "Look at your blue hands! Have you been painting a nice picture for your sister?",
+        "pron": "luk et yor bluu hendz hev yuu biin PEYNting ı nays PİKçır for yor SİStır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel izin ('Look at your blue hands') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible present evidence ('Look at your blue hands').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('Look at your blue hands') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Geçen Aydan Beri Sütlü Çay İçmeme (Negative Perfect Continuous 'since')",
+    "tr": "Ruby ve Oscar geçen aydan beri sabahları sütlü çay içmiyorlar.",
+    "ua": "Ру́бі та О́скар не п'ють чай із молоко́м ура́нці з мину́лого мі́сяця.",
+    "uaPron": "RUbi ta OSkar ne pyut çay iz moloKOM uRANtsi z mıNUloho Mİsyatsya",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Ruby and Oscar aren't drinking tea with milk in the morning since last month.",
+        "pron": "RUUbi end ASkır aarnt DRİNking tii viθ milk in dı MOORning sins lest manθ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last month' (geçen aydan beri) başlangıç zamanı varken 'aren't drinking' yerine 'haven't been drinking' kullanılır."
+      },
+      {
+        "en": "Ruby and Oscar haven't been drinking tea with milk in the morning since last month.",
+        "pron": "RUUbi end ASkır HEvınt biin DRİNking tii viθ milk in dı MOORning sins lest manθ",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ruby and Oscar haven't drinking tea with milk in the morning since last month.",
+        "pron": "RUUbi end ASkır HEvınt DRİNking tii viθ milk in dı MOORning sins lest manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'haven't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Ruby and Oscar hasn't been drinking tea with milk in the morning since last month.",
+        "pron": "RUUbi end ASkır HEzınt biin DRİNking tii viθ milk in dı MOORning sins lest manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Ruby and Oscar' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Ruby and Oscar haven't drunk tea with milk in the morning since last month.",
+        "pron": "RUUbi end ASkır HEvınt drank tii viθ milk in dı MOORning sins lest manθ",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen aydan bu yana devam eden sabah alışkanlığı değişikliğini vurgularken Continuous ('haven't been drinking') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + başlangıç zamanı' ('since last month') ile geçmişten bugüne süren geçici durumları anlatırken çoğul öznelerde 'haven't been + V-ing' kullanılır.",
+    "expEN": "Use 'haven't been + V-ing' with plural subjects to describe an ongoing temporary change 'since last month'.",
+    "expUA": "Зі словом 'since + початковий момент' ('since last month') для опису тривалої зміни у множині вживається 'haven't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Büyük Yemek Masasında Okuma (Perfect Continuous 'What')",
+    "tr": "Hannah son otuz dakikadır büyük yemek masasında ne okuyor?",
+    "ua": "Що Ха́нна чита́є за вели́ким обі́днім сто́лом оста́нні три́дцять хвили́н?",
+    "uaPron": "şço HANna çıTAye za veLIkım oBİdnim stoLOM osTANni TRIDtsyat hvıLIN",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "What is Hannah reading at the big dining table for the last thirty minutes?",
+        "pron": "vat iz HEnı Rİİding et dı big DAYning TEYbıl for dı lest ΘÖRti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for the last thirty minutes' (son otuz dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is Hannah reading' yerine 'has Hannah been reading' kullanılır."
+      },
+      {
+        "en": "What Hannah has been reading at the big dining table for the last thirty minutes?",
+        "pron": "vat HEnı hez biin Rİİding et dı big DAYning TEYbıl for dı lest ΘÖRti Mİnıts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Hannah') önce gelmelidir."
+      },
+      {
+        "en": "What has Hannah been reading at the big dining table for the last thirty minutes?",
+        "pron": "vat hez HEnı biin Rİİding et dı big DAYning TEYbıl for dı lest ΘÖRti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What have Hannah been reading at the big dining table for the last thirty minutes?",
+        "pron": "vat hev HEnı biin Rİİding et dı big DAYning TEYbıl for dı lest ΘÖRti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Hannah' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "What has Hannah read at the big dining table for the last thirty minutes?",
+        "pron": "vat hez HEnı red et dı big DAYning TEYbıl for dı lest ΘÖRti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Son otuz dakikadır kesintisiz devam eden okuma eylemini sorarken Continuous ('has Hannah been reading') tercih edilir."
+      }
+    ],
+    "expTR": "'For the last thirty minutes' gibi süren zaman ifadeleriyle devam eden eylemi sorarken tekil öznelerde 'What + has + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask what someone has been reading over a period ('for the last thirty minutes'), use 'What + has + singular subject + been + V-ing?'.",
+    "expUA": "Щоб запитати, що людина читає протягом певного часу ('for the last thirty minutes'), в однині вживається 'What + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Bütün Sabah Taze Elma Suyu Yapma (Perfect Continuous 'all morning')",
+    "tr": "Mason ve Ella bütün sabah mutfakta taze elma suyu yapıyorlar.",
+    "ua": "Ме́йсон і Е́лла ро́блять сві́жий я́блучний сік на ку́хні весь ра́нок.",
+    "uaPron": "MEYson i ELla ROblyat SVİjıy YAbluçnıy sik na KUHni ves RAnok",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Mason and Ella are making fresh apple juice in the kitchen all morning.",
+        "pron": "MEYsın end ELı aar MEYking freş Epıl cuus in dı Kİçın ool MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'all morning' (bütün sabah) geçmişten ana kesintisiz süren bir zaman dilimini vurguladığı için 'are making' yerine 'have been making' kullanılır."
+      },
+      {
+        "en": "Mason and Ella have been making fresh apple juice in the kitchen all morning.",
+        "pron": "MEYsın end ELı hev biin MEYking freş Epıl cuus in dı Kİçın ool MOORning",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Mason and Ella have making fresh apple juice in the kitchen all morning.",
+        "pron": "MEYsın end ELı hev MEYking freş Epıl cuus in dı Kİçın ool MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Mason and Ella has been making fresh apple juice in the kitchen all morning.",
+        "pron": "MEYsın end ELı hez biin MEYking freş Epıl cuus in dı Kİçın ool MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Mason and Ella' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Mason and Ella have made fresh apple juice in the kitchen all morning.",
+        "pron": "MEYsın end ELı hev meyd freş Epıl cuus in dı Kİçın ool MOORning",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Tamamlanmış bardak veya şişe sayısını değil, bütün sabah devam eden yapım sürecini vurgularken Continuous ('have been making') daha doğaldır."
+      }
+    ],
+    "expTR": "'All morning' gibi kesintisiz süren zaman ifadeleriyle devam eden eylemleri anlatırken çoğul öznelerde 'have been + V-ing' kullanılır.",
+    "expEN": "Use 'have been + V-ing' with plural subjects to emphasize an ongoing activity continuing 'all morning'.",
+    "expUA": "Щоб підкреслити безперервну дію протягом усього ранку ('all morning'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Geçen Haftadan Beri Müzik Dinleme (Perfect Continuous 'What kind of')",
+    "tr": "Nathan geçen haftadan beri ne tür müzik dinliyor?",
+    "ua": "Яку́ му́зику Не́йтан слу́хає з мину́лого ти́жня?",
+    "uaPron": "yaKU MUzıku NEYtan SLUhaye z mıNUloho TIJnya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "What kind of music is Nathan listening to since last week?",
+        "pron": "vat kaynd ov MYUUzik iz NEYθın Lİsınıng tu sins lest viik",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last week' (geçen haftadan beri) başlangıç zamanı verildiğinde 'is Nathan listening' yerine 'has Nathan been listening' kullanılır."
+      },
+      {
+        "en": "What kind of music Nathan has been listening to since last week?",
+        "pron": "vat kaynd ov MYUUzik NEYθın hez biin Lİsınıng tu sins lest viik",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Nathan') önce gelmelidir."
+      },
+      {
+        "en": "What kind of music have Nathan been listening to since last week?",
+        "pron": "vat kaynd ov MYUUzik hev NEYθın biin Lİsınıng tu sins lest viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Nathan' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "What kind of music has Nathan listened to since last week?",
+        "pron": "vat kaynd ov MYUUzik hez NEYθın Lİsınd tu sins lest viik",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen haftadan bu yana süregelen dinleme alışkanlığını sorarken Continuous ('has Nathan been listening') daha doğaldır."
+      },
+      {
+        "en": "What kind of music has Nathan been listening to since last week?",
+        "pron": "vat kaynd ov MYUUzik hez NEYθın biin Lİsınıng tu sins lest viik",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Since + zaman' ('since last week') ile geçmişten bugüne devam eden bir alışkanlığı sorarken tekil öznelerde 'Wh- + has + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask about an ongoing habit 'since last week', use 'Wh- + has + singular subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалу звичку з минулого тижня ('since last week'), в однині вживається 'Wh- + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Kumsalda Yürüme (Perfect Continuous Yes/No)",
+    "tr": "Ayakkabıların kumla dolu! Kumsalda mı yürüyordun?",
+    "ua": "Твої́ череви́ки по́вні піску́! Ти гуля́в на пля́жі?",
+    "uaPron": "tvoYİ çereVIkı POVni pisKU tı huLYAV na PLYAji",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Your shoes are full of sand! Have you been walking on the beach?",
+        "pron": "yor şuuz aar ful ov send hev yuu biin VAAking on dı biiç",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your shoes are full of sand! Are you walking on the beach?",
+        "pron": "yor şuuz aar ful ov send aar yuu VAAking on dı biiç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Ayakkabıların kumla dolu olması az önce sürmüş bir yürüyüşün gözle görülür izidir; 'Have you been walking' kullanılır."
+      },
+      {
+        "en": "Your shoes are full of sand! Have you walking on the beach?",
+        "pron": "yor şuuz aar ful ov send hev yuu VAAking on dı biiç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your shoes are full of sand! Has you been walking on the beach?",
+        "pron": "yor şuuz aar ful ov send hez yuu biin VAAking on dı biiç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your shoes are full of sand! Have you walked on the beach?",
+        "pron": "yor şuuz aar ful ov send hev yuu vaakt on dı biiç",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kumlu ayakkabıların sebebini yakın geçmişteki hareketli süreçle sorarken Continuous ('Have you been walking') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel izin ('Your shoes are full of sand') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible present evidence ('Your shoes are full of sand').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('Your shoes are full of sand') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Altı Aydır Sabah Otobüsüne Binmeme (Negative Perfect Continuous 'for')",
+    "tr": "Avery altı aydır okula gitmek için sabah erken otobüse binmiyor.",
+    "ua": "Е́йвері не ї́здить ра́ннім ра́нковим авто́бусом до шко́ли вже шість мі́сяців.",
+    "uaPron": "EYveri ne YİZdıt RANnim RANkovım avTObusom do ŞKOlı vje şist Mİsyatsiv",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Avery isn't taking the early morning bus to school for six months.",
+        "pron": "EYvıri İzınt TEYking dı ÖRli MOORning bas tu skuul for siks manθs",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for six months' (altı aydır) geçmişten bugüne süren durumu bildirdiği için 'isn't taking' yerine 'hasn't been taking' kullanılır."
+      },
+      {
+        "en": "Avery hasn't taking the early morning bus to school for six months.",
+        "pron": "EYvıri HEzınt TEYking dı ÖRli MOORning bas tu skuul for siks manθs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Avery hasn't been taking the early morning bus to school for six months.",
+        "pron": "EYvıri HEzınt biin TEYking dı ÖRli MOORning bas tu skuul for siks manθs",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Avery haven't been taking the early morning bus to school for six months.",
+        "pron": "EYvıri HEvınt biin TEYking dı ÖRli MOORning bas tu skuul for siks manθs",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Avery' tekil özne ('he/she') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Avery hasn't taken the early morning bus to school for six months.",
+        "pron": "EYvıri HEzınt TEYkın dı ÖRli MOORning bas tu skuul for siks manθs",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Altı aydır devam eden ulaşım alışkanlığı değişikliğini vurgularken Continuous ('hasn't been taking') daha doğaldır."
+      }
+    ],
+    "expTR": "'For six months' gibi bir süredir devam eden olumsuz ulaşım alışkanlığını anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing change in routine lasting 'for six months'.",
+    "expUA": "Для опису тривалої зміни у звичках протягом певного часу ('for six months') в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Salı Gününden Beri Birlikte Tenis Çalışmama (Negative Perfect Continuous Question)",
+    "tr": "Sen ve Jack salı gününden beri neden birlikte tenis çalışmıyorsunuz?",
+    "ua": "Чому́ ви з Дже́ком не трену́єтеся ра́зом у те́ніс із вівто́рка?",
+    "uaPron": "çoMU vı z DJEkom ne treNUyetesya RAzom u TEnis iz vivTORka",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why aren't you and Jack practicing tennis together since Tuesday?",
+        "pron": "vay aarnt yuu end cek PREKtısing TEnıs tıGEdır sins TUUZdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since Tuesday' (salı gününden beri) başlangıç zamanı verildiğinde 'aren't' yerine 'haven't ... been' kullanılır."
+      },
+      {
+        "en": "Why haven't you and Jack practicing tennis together since Tuesday?",
+        "pron": "vay HEvınt yuu end cek PREKtısing TEnıs tıGEdır sins TUUZdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why hasn't you and Jack been practicing tennis together since Tuesday?",
+        "pron": "vay HEzınt yuu end cek biin PREKtısing TEnıs tıGEdır sins TUUZdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you and Jack' çoğul özne olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't you and Jack been practicing tennis together since Tuesday?",
+        "pron": "vay HEvınt yuu end cek biin PREKtısing TEnıs tıGEdır sins TUUZdey",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why haven't you and Jack practiced tennis together since Tuesday?",
+        "pron": "vay HEvınt yuu end cek PREKtıst TEnıs tıGEdır sins TUUZdey",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Salı gününden bu yana devam eden antrenman arasını sorarken Continuous ('haven't ... been practicing') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + gün adı' ('since Tuesday') ile devam eden olumsuz bir durumu sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask about an ongoing negative situation 'since Tuesday', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалу заперечну ситуацію 'since Tuesday', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Öğle Vaktinden Beri Okul Dansı Çalışma (Perfect Continuous Yes/No)",
+    "tr": "Owen ve Nora öğle yemeği vaktinden beri yeni okul dansını mı çalışıyorlar?",
+    "ua": "О́уен і Но́ра репетиру́ють нови́й шкільни́й та́нець з о́бідньої пере́рви?",
+    "uaPron": "Ouen i NOra repetıRUyut noVIY şkilNIY TAnets z oBİdnyoyi peRERvı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Are Owen and Nora practicing the new school dance since lunchtime?",
+        "pron": "aar OUın end NOOrı PREKtısing dı nyuu skuul dens sins LANÇtaym",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since lunchtime' (öğle yemeği vaktinden beri) başlangıç zamanı verildiğinde 'Are Owen and Nora practicing' yerine 'Have Owen and Nora been practicing' kullanılır."
+      },
+      {
+        "en": "Have Owen and Nora practicing the new school dance since lunchtime?",
+        "pron": "hev OUın end NOOrı PREKtısing dı nyuu skuul dens sins LANÇtaym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have Owen and Nora' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Has Owen and Nora been practicing the new school dance since lunchtime?",
+        "pron": "hez OUın end NOOrı biin PREKtısing dı nyuu skuul dens sins LANÇtaym",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Owen and Nora' çoğul özne ('they') olduğu için 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Have Owen and Nora been practicing the new school dance since lunchtime?",
+        "pron": "hev OUın end NOOrı biin PREKtısing dı nyuu skuul dens sins LANÇtaym",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Have Owen and Nora practiced the new school dance since lunchtime?",
+        "pron": "hev OUın end NOOrı PREKtıst dı nyuu skuul dens sins LANÇtaym",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Öğle vaktinden bu yana kesintisiz süren prova sürecini sorarken Continuous ('Have Owen and Nora been practicing') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + zaman' ('since lunchtime') ile başlayıp hâlâ devam eden bir aktiviteyi sorarken çoğul öznelerde 'Have + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask about an ongoing activity that started at a specific time ('since lunchtime'), use 'Have + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалу дію, яка почалася в певний час ('since lunchtime'), у множині вживається 'Have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Küçük Köpekle Oturma Yeri (Perfect Continuous 'Where')",
+    "tr": "Stella küçük köpeğiyle kırk dakikadır nerede oturuyor?",
+    "ua": "Де Сте́лла сиди́ть зі свої́м мале́ньким пе́сиком уже со́рок хвили́н?",
+    "uaPron": "de STELla sıDIT zi svoYİM maLENkım PEsıkom uJE SOrok hvıLIN",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Where is Stella sitting with her little dog for forty minutes?",
+        "pron": "veer iz STELı Sİting viθ hör Lİtıl dog for FOORti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is Stella sitting' yerine 'has Stella been sitting' kullanılır."
+      },
+      {
+        "en": "Where has Stella been sitting with her little dog for forty minutes?",
+        "pron": "veer hez STELı biin Sİting viθ hör Lİtıl dog for FOORti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where Stella has been sitting with her little dog for forty minutes?",
+        "pron": "veer STELı hez biin Sİting viθ hör Lİtıl dog for FOORti Mİnıts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Stella') önce gelmelidir."
+      },
+      {
+        "en": "Where have Stella been sitting with her little dog for forty minutes?",
+        "pron": "veer hev STELı biin Sİting viθ hör Lİtıl dog for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Stella' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Where has Stella sat with her little dog for forty minutes?",
+        "pron": "veer hez STELı set viθ hör Lİtıl dog for FOORti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'sit' gibi devam eden duruş/oturma sürecini 'for forty minutes' ile sorarken Continuous ('has Stella been sitting') daha doğaldır."
+      }
+    ],
+    "expTR": "'For + süre' ('for forty minutes') ile devam eden bir eylemin yerini sorarken tekil öznelerde 'Where + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask where an ongoing activity has been happening 'for forty minutes', use 'Where + has + singular subject + been + V-ing?'.",
+    "expUA": "Щоб запитати, де триває дія протягом певного часу ('for forty minutes'), в однині вживається 'Where + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Görünen İz - Güzel Koku ve Taze Ekmek Pişirme (Perfect Continuous Evidence)",
+    "tr": "Mutfağın harika kokuyor! Bu sabah taze ekmek mi pişiriyordun?",
+    "ua": "Твоя́ ку́хня чу́дово па́хне! Ти пе́кла сві́жий хліб сього́дні вра́нці?",
+    "uaPron": "tvoYA KUHnya çuDOvo PAHne tı PEKla SVİjıy hlib syoHODni VRANtsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Your kitchen smells wonderful! Are you baking fresh bread this morning?",
+        "pron": "yor Kİçın smelz VANdırfıl aar yuu BEYking freş bred dis MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Mutfaktaki güzel koku az önce sürmüş bir ekmek pişirme sürecinin duyularla fark edilen sonucudur; 'Have you been baking' kullanılır."
+      },
+      {
+        "en": "Your kitchen smells wonderful! Have you baking fresh bread this morning?",
+        "pron": "yor Kİçın smelz VANdırfıl hev yuu BEYking freş bred dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your kitchen smells wonderful! Has you been baking fresh bread this morning?",
+        "pron": "yor Kİçın smelz VANdırfıl hez yuu biin BEYking freş bred dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your kitchen smells wonderful! Have you baked fresh bread this morning?",
+        "pron": "yor Kİçın smelz VANdırfıl hev yuu beykt freş bred dis MOORning",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kaç somun ekmek bittiğini değil, mutfaktaki kokuya sebep olan pişirme sürecini sorarken Continuous ('Have you been baking') tercih edilir."
+      },
+      {
+        "en": "Your kitchen smells wonderful! Have you been baking fresh bread this morning?",
+        "pron": "yor Kİçın smelz VANdırfıl hev yuu biin BEYking freş bred dis MOORning",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Şu an hissedilen bir iz/kokunun ('kitchen smells wonderful') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind present sensory evidence ('kitchen smells wonderful').",
+    "expUA": "Для запитань про нещодавню тривалу дію з відчутним результатом у теперішньому ('kitchen smells wonderful') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Çarşamba Gününden Beri İşe Araba Sürmeme (Negative Perfect Continuous 'since')",
+    "tr": "Isaac çarşamba gününden beri eski mavi arabasını işe sürmüyor.",
+    "ua": "А́йзек не ї́здить за кермо́м своєї́ старо́ї си́ньої маши́ни на робо́ту з середи́.",
+    "uaPron": "AYzek ne YİZdıt za kerMOM svoYEyi staROyi Sİnyoyi maŞInı na roBOtu z sereDI",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Isaac hasn't been driving his old blue car to work since Wednesday.",
+        "pron": "AYzık HEzınt biin DRAYving hiz ould bluu kaar tu vörk sins VENZdey",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Isaac isn't driving his old blue car to work since Wednesday.",
+        "pron": "AYzık İzınt DRAYving hiz ould bluu kaar tu vörk sins VENZdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since Wednesday' (çarşamba gününden beri) başlangıç zamanı verildiğinde 'isn't driving' yerine 'hasn't been driving' kullanılır."
+      },
+      {
+        "en": "Isaac hasn't driving his old blue car to work since Wednesday.",
+        "pron": "AYzık HEzınt DRAYving hiz ould bluu kaar tu vörk sins VENZdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Isaac haven't been driving his old blue car to work since Wednesday.",
+        "pron": "AYzık HEvınt biin DRAYving hiz ould bluu kaar tu vörk sins VENZdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Isaac' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Isaac hasn't driven his old blue car to work since Wednesday.",
+        "pron": "AYzık HEzınt DRİvın hiz ould bluu kaar tu vörk sins VENZdey",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Çarşamba gününden bu yana devam eden geçici ulaşım değişikliğini vurgularken Continuous ('hasn't been driving') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + gün adı' ('since Wednesday') ile geçmişten bugüne devam eden geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since Wednesday'.",
+    "expUA": "Зі словом 'since + день тижня' ('since Wednesday') для опису тривалої зміни в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Son Zamanlarda Birlikte Öğle Yemeği Yememe (Negative Perfect Continuous 'lately')",
+    "tr": "Mia ve Sofia son zamanlarda okulda neden birlikte öğle yemeği yemiyorlar?",
+    "ua": "Чому́ Мі́а та Софі́я оста́ннім ча́сом не обі́дають ра́зом у шко́лі?",
+    "uaPron": "çoMU Mİa ta soFİya osTANnim ÇAsom ne oBİdayut RAzom u ŞKOli",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why aren't Mia and Sofia eating lunch together at school lately?",
+        "pron": "vay aarnt Mİİı end soFİİı İİting lanç tıGEdır et skuul LEYTli",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'lately' (son zamanlarda) yakın geçmişten bugüne uzanan süreci anlattığı için 'aren't eating' yerine 'haven't ... been eating' kullanılır."
+      },
+      {
+        "en": "Why haven't Mia and Sofia eating lunch together at school lately?",
+        "pron": "vay HEvınt Mİİı end soFİİı İİting lanç tıGEdır et skuul LEYTli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why haven't Mia and Sofia been eating lunch together at school lately?",
+        "pron": "vay HEvınt Mİİı end soFİİı biin İİting lanç tıGEdır et skuul LEYTli",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why hasn't Mia and Sofia been eating lunch together at school lately?",
+        "pron": "vay HEzınt Mİİı end soFİİı biin İİting lanç tıGEdır et skuul LEYTli",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Mia and Sofia' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't Mia and Sofia eaten lunch together at school lately?",
+        "pron": "vay HEvınt Mİİı end soFİİı İİtın lanç tıGEdır et skuul LEYTli",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Son zamanlarda süregelen tekrarlı öğle yemeği alışkanlığı değişikliğini sorarken Continuous ('haven't ... been eating') daha doğaldır."
+      }
+    ],
+    "expTR": "'Lately' (son zamanlarda) ile yakın geçmişten bugüne süren olumsuz bir alışkanlık değişikliğini sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask about a recent ongoing change in routine with 'lately', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про нещодавню тривалу зміну звички зі словом 'lately', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Oturma Odasında Gitar Şarkısı Çalışma (Perfect Continuous 'for')",
+    "tr": "Olivia bir saattir oturma odasında yeni gitar şarkısını çalışıyor.",
+    "ua": "Олі́вія репетиру́є свою́ нову́ гіта́рну пі́сню у віта́льні вже годи́ну.",
+    "uaPron": "oLİviya repetıRUye svoYU noVU hiTARnu PİSnyu u viTALni vje hoDInu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Olivia is practicing her new guitar song in the living room for an hour.",
+        "pron": "oLİviı iz PREKtısing hör nyuu giTAAR song in dı Lİving ruum for en AUır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for an hour' (bir saattir) geçmişten bugüne uzanan süreyi bildirdiği için 'is practicing' yerine 'has been practicing' kullanılır."
+      },
+      {
+        "en": "Olivia has practicing her new guitar song in the living room for an hour.",
+        "pron": "oLİviı hez PREKtısing hör nyuu giTAAR song in dı Lİving ruum for en AUır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Olivia have been practicing her new guitar song in the living room for an hour.",
+        "pron": "oLİviı hev biin PREKtısing hör nyuu giTAAR song in dı Lİving ruum for en AUır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Olivia' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Olivia has practiced her new guitar song in the living room for an hour.",
+        "pron": "oLİviı hez PREKtıst hör nyuu giTAAR song in dı Lİving ruum for en AUır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bir saattir kesintisiz devam eden çalışma sürecini vurgularken Continuous ('has been practicing') daha doğaldır."
+      },
+      {
+        "en": "Olivia has been practicing her new guitar song in the living room for an hour.",
+        "pron": "oLİviı hez biin PREKtısing hör nyuu giTAAR song in dı Lİving ruum for en AUır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for an hour') vurgulandığında tekil öznelerle 'has been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for an hour') of an ongoing action with singular subjects, use 'has been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for an hour') незавершеної дії, в однині вживається 'has been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Havaalanı Kapısında Bekleme Süresi (Perfect Continuous 'How long')",
+    "tr": "Liam ve Lucas ne kadar süredir kalabalık havaalanı kapısında bekliyorlar?",
+    "ua": "Як до́вго Лі́ам і Лу́кас чека́ють бі́ля лю́дного ви́ходу в аеропорту́?",
+    "uaPron": "yak DOVho Lİam i LUkas çeKAyut Bİlya LYUDnoho VIhodu v aeroporTU",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How long are Liam and Lucas waiting at the busy airport gate?",
+        "pron": "hau long aar Lİİım end LUUkıs VEYting et dı Bİzi EERpoort geyt",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan bekleme süresini sorduğu için 'are ... waiting' yerine 'have ... been waiting' kullanılır."
+      },
+      {
+        "en": "How long Liam and Lucas have been waiting at the busy airport gate?",
+        "pron": "hau long Lİİım end LUUkıs hev biin VEYting et dı Bİzi EERpoort geyt",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('Liam and Lucas') önce gelmelidir."
+      },
+      {
+        "en": "How long have Liam and Lucas been waiting at the busy airport gate?",
+        "pron": "hau long hev Lİİım end LUUkıs biin VEYting et dı Bİzi EERpoort geyt",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long has Liam and Lucas been waiting at the busy airport gate?",
+        "pron": "hau long hez Lİİım end LUUkıs biin VEYting et dı Bİzi EERpoort geyt",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Liam and Lucas' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "How long have Liam and Lucas waited at the busy airport gate?",
+        "pron": "hau long hev Lİİım end LUUkıs VEYtıd et dı Bİzi EERpoort geyt",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi süren eylem bildiren fiillerle 'How long' sorularında Continuous ('have ... been waiting') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir bekleme süresini sorarken çoğul öznelerde 'How long + have + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing wait with plural subjects, use 'How long + have + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість очікування у множині, використовується конструкція 'How long + have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Ağır Kutu Taşıma (Perfect Continuous Yes/No)",
+    "tr": "Yüzün çok yorgun görünüyor! Yukarıya ağır kutular mı taşıyordun?",
+    "ua": "Твоє́ обли́ччя вигляда́є ду́же вто́мленим! Ти но́сив важкі́ коро́бки наго́ру?",
+    "uaPron": "tvoYE obLIÇçya vıhlyaDAye DUje VTOMlenım tı NOsıv vajKİ koROBkı naHOru",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Your face looks very tired! Have you been carrying heavy boxes upstairs?",
+        "pron": "yor feys luks VEri tayrd hev yuu biin KEriing HEvi BAKsız apSTEERZ",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your face looks very tired! Are you carrying heavy boxes upstairs?",
+        "pron": "yor feys luks VEri tayrd aar yuu KEriing HEvi BAKsız apSTEERZ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Yüzdeki yorgunluk az önce sürmüş fiziksel bir taşıma işinin gözle görülür sonucudur; 'Have you been carrying' kullanılır."
+      },
+      {
+        "en": "Your face looks very tired! Have you carrying heavy boxes upstairs?",
+        "pron": "yor feys luks VEri tayrd hev yuu KEriing HEvi BAKsız apSTEERZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your face looks very tired! Has you been carrying heavy boxes upstairs?",
+        "pron": "yor feys luks VEri tayrd hez yuu biin KEriing HEvi BAKsız apSTEERZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your face looks very tired! Have you carried heavy boxes upstairs?",
+        "pron": "yor feys luks VEri tayrd hev yuu KEriid HEvi BAKsız apSTEERZ",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kaç kutunun bittiğini değil, yorgunluğa sebep olan fiziksel efor sürecini sorarken Continuous ('Have you been carrying') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel belirtinin ('Your face looks very tired') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('Your face looks very tired').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимою ознакою у теперішньому ('Your face looks very tired') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Geçen Aralıktan Beri Gece Trenine Binmeme (Negative Perfect Continuous 'since')",
+    "tr": "Kuzenlerim geçen aralıktan beri gece geç saat trenine binmiyorlar.",
+    "ua": "Мої́ двою́рідні брати́ не ї́здять пі́знім нічни́м по́тягом із мину́лого гру́дня.",
+    "uaPron": "moYİ dvoYUrıdni braTI ne YİZdyat Pİznim niçNIM POtyahom iz mıNUloho HRUDnya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "My cousins aren't taking the late night train since last December.",
+        "pron": "may KAzınz aarnt TEYking dı leyt nayt treyn sins lest diSEMbır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last December' (geçen aralıktan beri) başlangıç zamanı verildiğinde 'aren't taking' yerine 'haven't been taking' kullanılır."
+      },
+      {
+        "en": "My cousins haven't taking the late night train since last December.",
+        "pron": "may KAzınz HEvınt TEYking dı leyt nayt treyn sins lest diSEMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'haven't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "My cousins hasn't been taking the late night train since last December.",
+        "pron": "may KAzınz HEzınt biin TEYking dı leyt nayt treyn sins lest diSEMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My cousins' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "My cousins haven't been taking the late night train since last December.",
+        "pron": "may KAzınz HEvınt biin TEYking dı leyt nayt treyn sins lest diSEMbır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My cousins haven't taken the late night train since last December.",
+        "pron": "may KAzınz HEvınt TEYkın dı leyt nayt treyn sins lest diSEMbır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen aralıktan bu yana süren ulaşım alışkanlığı değişikliğini vurgularken Continuous ('haven't been taking') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + ay adı' ('since last December') ile geçmişten bugüne devam eden geçici durumları anlatırken çoğul öznelerde 'haven't been + V-ing' kullanılır.",
+    "expEN": "Use 'haven't been + V-ing' with plural subjects to describe an ongoing temporary change 'since last December'.",
+    "expUA": "Зі словом 'since + назва місяця' ('since last December') для опису тривалої зміни у множині вживається 'haven't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Wh- Sorusu - Sabah Erkenden Beri Mutfak Zeminini Temizleme (Perfect Continuous 'Who')",
+    "tr": "Bu sabah erkenden beri ıslak mutfak zeminini kim temizliyor?",
+    "ua": "Хто прибира́є мо́кру підло́гу на ку́хні з ра́ннього ра́нку?",
+    "uaPron": "hto prıbıRAye MOkru pidLOhu na KUHni z RANnyoho RANku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Who is cleaning the wet kitchen floor since early this morning?",
+        "pron": "huu iz KLİİning dı vet Kİçın floor sins ÖRli dis MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since early this morning' (bu sabah erkenden beri) başlangıç zamanı verildiğinde 'is cleaning' yerine 'has been cleaning' kullanılır."
+      },
+      {
+        "en": "Who has been cleaning the wet kitchen floor since early this morning?",
+        "pron": "huu hez biin KLİİning dı vet Kİçın floor sins ÖRli dis MOORning",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who has cleaning the wet kitchen floor since early this morning?",
+        "pron": "huu hez KLİİning dı vet Kİçın floor sins ÖRli dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Who have been cleaning the wet kitchen floor since early this morning?",
+        "pron": "huu hev biin KLİİning dı vet Kİçın floor sins ÖRli dis MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: Özne konumundaki 'Who' tekil kabul edildiği için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Who has cleaned the wet kitchen floor since early this morning?",
+        "pron": "huu hez kliind dı vet Kİçın floor sins ÖRli dis MOORning",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İşin bittiğini değil, sabah erkenden beri aktif olarak devam eden temizlik sürecini sorarken Continuous ('Who has been cleaning') daha doğaldır."
+      }
+    ],
+    "expTR": "Özne konumundaki 'Who' ile 'since' zaman zarfı eşliğinde devam eden bir eylemi sorarken tekil çekimle 'Who + has been + V-ing?' kullanılır.",
+    "expEN": "When 'Who' is the subject asking about an ongoing activity 'since early this morning', use singular 'Who + has been + V-ing?'.",
+    "expUA": "Коли 'Who' є підметом і запитує про тривалу дію зі словом 'since', вживається однина 'Who + has been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Resim Dersinde Renkli Hayvanlar Çizme (Perfect Continuous 'since')",
+    "tr": "Clara ve Sam saat ondan beri resim dersinde renkli hayvanlar çiziyorlar.",
+    "ua": "Кла́ра та Сем малю́ють кольоро́вих твари́н на уро́ці малюва́ння з деся́тої годи́ни.",
+    "uaPron": "KLAra ta sem maLYUyut kolyoROvıh tvaRIN na uROtsi malyuVANnya z deSYAtoyi hoDInı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Clara and Sam are drawing colorful animals in art class since ten o'clock.",
+        "pron": "KLErı end sem aar DRAAing KAlırfıl Enımılz in aart kles sins ten ıKLAK",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since ten o'clock' (saat ondan beri) başlangıç zamanı verildiğinde 'are drawing' yerine 'have been drawing' kullanılır."
+      },
+      {
+        "en": "Clara and Sam have drawing colorful animals in art class since ten o'clock.",
+        "pron": "KLErı end sem hev DRAAing KAlırfıl Enımılz in aart kles sins ten ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Clara and Sam have been drawing colorful animals in art class since ten o'clock.",
+        "pron": "KLErı end sem hev biin DRAAing KAlırfıl Enımılz in aart kles sins ten ıKLAK",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Clara and Sam has been drawing colorful animals in art class since ten o'clock.",
+        "pron": "KLErı end sem hez biin DRAAing KAlırfıl Enımılz in aart kles sins ten ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Clara and Sam' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Clara and Sam have drawn colorful animals in art class since ten o'clock.",
+        "pron": "KLErı end sem hev droon KAlırfıl Enımılz in aart kles sins ten ıKLAK",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Tamamlanmış resim sayısını değil, saat ondan beri devam eden çizim sürecini vurgularken Continuous ('have been drawing') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + saat' ('since ten o'clock') ile başlayıp hâlâ süren bir aktiviteyi anlatırken çoğul öznelerde 'have been + V-ing' kullanılır.",
+    "expEN": "For ongoing activities that started at a specific time ('since ten o'clock'), use 'have been + V-ing' with plural subjects.",
+    "expUA": "Для тривалих дій, що почалися о певній годині ('since ten o'clock'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Tren İstasyonu Dışında Bekleme Süresi (Perfect Continuous 'How long')",
+    "tr": "Henry ne kadar süredir tren istasyonunun dışında geç kalan arkadaşını bekliyor?",
+    "ua": "Як до́вго Ге́нрі чека́є на свого́ запізні́лого дру́га бі́ля залізни́чного вокза́лу?",
+    "uaPron": "yak DOVho HENri çeKAye na svoHO zapizNİloho DRUha Bİlya zalizNIÇnoho vokZAlu",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "How long is Henry waiting for his late friend outside the train station?",
+        "pron": "hau long iz HENri VEYting for hiz leyt frend autSAYD dı treyn STEYşın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan bekleme süresini sorduğu için 'is Henry waiting' yerine 'has Henry been waiting' kullanılır."
+      },
+      {
+        "en": "How long Henry has been waiting for his late friend outside the train station?",
+        "pron": "hau long HENri hez biin VEYting for hiz leyt frend autSAYD dı treyn STEYşın",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Henry') önce gelmelidir."
+      },
+      {
+        "en": "How long have Henry been waiting for his late friend outside the train station?",
+        "pron": "hau long hev HENri biin VEYting for hiz leyt frend autSAYD dı treyn STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Henry' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Henry waited for his late friend outside the train station?",
+        "pron": "hau long hez HENri VEYtıd for hiz leyt frend autSAYD dı treyn STEYşın",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi kesintisiz süren hareketli bekleme eylemlerinde 'How long' ile Continuous ('has Henry been waiting') daha doğaldır."
+      },
+      {
+        "en": "How long has Henry been waiting for his late friend outside the train station?",
+        "pron": "hau long hez HENri biin VEYting for hiz leyt frend autSAYD dı treyn STEYşın",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir bekleme süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing wait with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість очікування в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Taze Soğan Doğrama (Perfect Continuous Yes/No)",
+    "tr": "Gözlerin çok kırmızı! Mutfakta taze soğan mı doğruyordun?",
+    "ua": "Твої́ о́чі ду́же черво́ні! Ти рі́зав сві́жу цибу́лю на ку́хні?",
+    "uaPron": "tvoYİ Oçi DUje çerVOni tı Rİzav SVİju tsıBUlyu na KUHni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Your eyes are very red! Are you cutting fresh onions in the kitchen?",
+        "pron": "yor ayz aar VEri red aar yuu KAting freş ANyınz in dı Kİçın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Gözlerin kızarması az önce sürmüş bir soğan doğrama sürecinin gözle görülür sonucudur; 'Have you been cutting' kullanılır."
+      },
+      {
+        "en": "Your eyes are very red! Have you been cutting fresh onions in the kitchen?",
+        "pron": "yor ayz aar VEri red hev yuu biin KAting freş ANyınz in dı Kİçın",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your eyes are very red! Have you cutting fresh onions in the kitchen?",
+        "pron": "yor ayz aar VEri red hev yuu KAting freş ANyınz in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your eyes are very red! Has you been cutting fresh onions in the kitchen?",
+        "pron": "yor ayz aar VEri red hez yuu biin KAting freş ANyınz in dı Kİçın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your eyes are very red! Have you cut fresh onions in the kitchen?",
+        "pron": "yor ayz aar VEri red hev yuu kat freş ANyınz in dı Kİçın",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Gözlerdeki kızarıklığın sebebini yakın geçmişteki süregelen hareketle sorarken Continuous ('Have you been cutting') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel belirtinin ('Your eyes are very red') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('Your eyes are very red').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимою ознакою у теперішньому ('Your eyes are very red') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Eylül Sonundan Beri Açık Havuzda Yüzmeme (Negative Perfect Continuous 'since')",
+    "tr": "Alice eylül ayının sonundan beri soğuk açık havuzda yüzmüyor.",
+    "ua": "Е́ліс не пла́ває в холо́дному відкри́тому басе́йні з кінця́ ве́ресня.",
+    "uaPron": "Elıs ne PLAvaye v hoLODnomu vidKRItomu baSEYni z kinTSYA VEresnya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Alice hasn't been swimming in the cold outdoor pool since the end of September.",
+        "pron": "Elıs HEzınt biin SVİming in dı kould autDOOR puul sins di end ov sepTEMbır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Alice isn't swimming in the cold outdoor pool since the end of September.",
+        "pron": "Elıs İzınt SVİming in dı kould autDOOR puul sins di end ov sepTEMbır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since the end of September' (eylül ayının sonundan beri) başlangıç zamanı verildiğinde 'isn't swimming' yerine 'hasn't been swimming' kullanılır."
+      },
+      {
+        "en": "Alice hasn't swimming in the cold outdoor pool since the end of September.",
+        "pron": "Elıs HEzınt SVİming in dı kould autDOOR puul sins di end ov sepTEMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Alice haven't been swimming in the cold outdoor pool since the end of September.",
+        "pron": "Elıs HEvınt biin SVİming in dı kould autDOOR puul sins di end ov sepTEMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Alice' tekil özne ('she') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Alice hasn't swum in the cold outdoor pool since the end of September.",
+        "pron": "Elıs HEzınt svam in dı kould autDOOR puul sins di end ov sepTEMbır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Eylül sonundan bu yana süren spor rutini değişikliğini anlatırken Continuous ('hasn't been swimming') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + başlangıç zamanı' ('since the end of September') ile geçmişten bugüne devam eden geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since the end of September'.",
+    "expUA": "Зі словом 'since + початковий момент' ('since the end of September') для опису тривалої зміни в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Bu Hafta Okula Bisikletle Gitmeme (Negative Perfect Continuous Question)",
+    "tr": "Dylan ve Toby bu hafta okula neden bisikletleriyle gitmiyorlar?",
+    "ua": "Чому́ Ді́лан і То́бі не ї́здять до шко́ли свої́ми велосипе́дами цьо́го ти́жня?",
+    "uaPron": "çoMU Dİlan i TObi ne YİZdyat do ŞKOlı svoYİmı velosıPEdamı TSYOho TIJnya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why aren't Dylan and Toby riding their bikes to school this week?",
+        "pron": "vay aarnt Dİlın end TOUbi RAYding deer bayks tu skuul dis viik",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this week' (bu hafta) hafta başından şu ana kadar devam eden süreci vurgularken 'aren't' yerine 'haven't ... been' kullanılır."
+      },
+      {
+        "en": "Why haven't Dylan and Toby riding their bikes to school this week?",
+        "pron": "vay HEvınt Dİlın end TOUbi RAYding deer bayks tu skuul dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why hasn't Dylan and Toby been riding their bikes to school this week?",
+        "pron": "vay HEzınt Dİlın end TOUbi biin RAYding deer bayks tu skuul dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Dylan and Toby' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't Dylan and Toby been riding their bikes to school this week?",
+        "pron": "vay HEvınt Dİlın end TOUbi biin RAYding deer bayks tu skuul dis viik",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why haven't Dylan and Toby ridden their bikes to school this week?",
+        "pron": "vay HEvınt Dİlın end TOUbi Rİdın deer bayks tu skuul dis viik",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu hafta boyunca süregelen geçici ulaşım değişikliğini sorarken Continuous ('haven't ... been riding') daha doğaldır."
+      }
+    ],
+    "expTR": "'This week' gibi henüz bitmemiş bir zaman diliminde süren olumsuz bir alışkanlık değişikliğini sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask about a temporary change in routine continuing 'this week', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тимчасову зміну звички протягом незавершеного тижня ('this week'), у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Okul Spor Salonunda Basketbol Çalışma (Perfect Continuous 'for')",
+    "tr": "Evan ve Grace elli dakikadır okul spor salonunda basketbol çalışıyorlar.",
+    "ua": "Е́ван і Грейс трену́ються в баскетбо́л у шкільно́му спортза́лі вже п'ятдеся́т хвили́н.",
+    "uaPron": "Evan i hreys treNUyutsya v basketBOL u şkilNOmu sportZAli vje pyatdeSYAT hvıLIN",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Evan and Grace are practicing basketball in the school gym for fifty minutes.",
+        "pron": "Evın end greys aar PREKtısing BEskıtbool in dı skuul cim for FİFti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for fifty minutes' (elli dakikadır) geçmişten bugüne uzanan süreyi bildirdiği için 'are practicing' yerine 'have been practicing' kullanılır."
+      },
+      {
+        "en": "Evan and Grace have practicing basketball in the school gym for fifty minutes.",
+        "pron": "Evın end greys hev PREKtısing BEskıtbool in dı skuul cim for FİFti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Evan and Grace has been practicing basketball in the school gym for fifty minutes.",
+        "pron": "Evın end greys hez biin PREKtısing BEskıtbool in dı skuul cim for FİFti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Evan and Grace' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Evan and Grace have practiced basketball in the school gym for fifty minutes.",
+        "pron": "Evın end greys hev PREKtıst BEskıtbool in dı skuul cim for FİFti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Elli dakikadır kesintisiz devam eden antrenman sürecini vurgularken Continuous ('have been practicing') daha doğaldır."
+      },
+      {
+        "en": "Evan and Grace have been practicing basketball in the school gym for fifty minutes.",
+        "pron": "Evın end greys hev biin PREKtısing BEskıtbool in dı skuul cim for FİFti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for fifty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for fifty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for fifty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Sıcak Fırının Yakınında Bekleme Süresi (Perfect Continuous 'How long')",
+    "tr": "Maya sıcak fırının yakınında ne kadar süredir kız kardeşini bekliyor?",
+    "ua": "Як до́вго Ма́я чека́є на свою́ сестру́ бі́ля те́плої пека́рні?",
+    "uaPron": "yak DOVho MAya çeKAye na svoYU sesTRU Bİlya TEployi peKARni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How long is Maya waiting for her sister near the warm bakery?",
+        "pron": "hau long iz MAYı VEYting for hör SİStır niır dı voorm BEYkıri",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan bekleme süresini sorduğu için 'is Maya waiting' yerine 'has Maya been waiting' kullanılır."
+      },
+      {
+        "en": "How long Maya has been waiting for her sister near the warm bakery?",
+        "pron": "hau long MAYı hez biin VEYting for hör SİStır niır dı voorm BEYkıri",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Maya') önce gelmelidir."
+      },
+      {
+        "en": "How long has Maya been waiting for her sister near the warm bakery?",
+        "pron": "hau long hez MAYı biin VEYting for hör SİStır niır dı voorm BEYkıri",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long have Maya been waiting for her sister near the warm bakery?",
+        "pron": "hau long hev MAYı biin VEYting for hör SİStır niır dı voorm BEYkıri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Maya' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Maya waited for her sister near the warm bakery?",
+        "pron": "hau long hez MAYı VEYtıd for hör SİStır niır dı voorm BEYkıri",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle 'How long' sorularında Continuous ('has Maya been waiting') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir bekleme süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing wait with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість очікування в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Bahçede Çiçek Dikme (Perfect Continuous Yes/No)",
+    "tr": "Ellerin çok yeşil! Bahçede çiçek mi dikiyordun?",
+    "ua": "Твої́ ру́ки ду́же зеле́ні! Ти саджа́в кві́ти в саду́?",
+    "uaPron": "tvoYİ RUkı DUje zeLEni tı sadJAV KVİtı v saDU",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Your hands are very green! Have you been planting flowers in the garden?",
+        "pron": "yor hendz aar VEri griin hev yuu biin PLENting FLAUırz in dı GAARdın",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your hands are very green! Are you planting flowers in the garden?",
+        "pron": "yor hendz aar VEri griin aar yuu PLENting FLAUırz in dı GAARdın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Ellerdeki toprak ve bitki izi az önce sürmüş bir bahçe işinin gözle görülür sonucudur; 'Have you been planting' kullanılır."
+      },
+      {
+        "en": "Your hands are very green! Have you planting flowers in the garden?",
+        "pron": "yor hendz aar VEri griin hev yuu PLENting FLAUırz in dı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your hands are very green! Has you been planting flowers in the garden?",
+        "pron": "yor hendz aar VEri griin hez yuu biin PLENting FLAUırz in dı GAARdın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your hands are very green! Have you planted flowers in the garden?",
+        "pron": "yor hendz aar VEri griin hev yuu PLENtıd FLAUırz in dı GAARdın",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kaç çiçek bittiğini değil, ellerin yeşil olmasına yol açan bahçe çalışmasını sorarken Continuous ('Have you been planting') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel izin ('Your hands are very green') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('Your hands are very green').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('Your hands are very green') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Ocak Başından Beri Çikolatalı Kek Yememe (Negative Perfect Continuous 'since')",
+    "tr": "Nora ocak ayının başından beri akşam yemeğinden sonra tatlı çikolatalı kek yemiyor.",
+    "ua": "Но́ра не їсть соло́дкий шокола́дний торт пі́сля вече́рі з поча́тку сі́чня.",
+    "uaPron": "NOra ne yist soLODkıy şokoLADnıy tort PİSlya veÇEri z poÇATku SİÇnya",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Nora isn't eating sweet chocolate cake after dinner since early January.",
+        "pron": "NOOrı İzınt İİting sviit ÇAAklıt keyk EFtır Dİnır sins ÖRli CENyueri",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since early January' (ocak ayının başından beri) başlangıç zamanı verildiğinde 'isn't eating' yerine 'hasn't been eating' kullanılır."
+      },
+      {
+        "en": "Nora hasn't eating sweet chocolate cake after dinner since early January.",
+        "pron": "NOOrı HEzınt İİting sviit ÇAAklıt keyk EFtır Dİnır sins ÖRli CENyueri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Nora haven't been eating sweet chocolate cake after dinner since early January.",
+        "pron": "NOOrı HEvınt biin İİting sviit ÇAAklıt keyk EFtır Dİnır sins ÖRli CENyueri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Nora' tekil özne ('she') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Nora hasn't been eating sweet chocolate cake after dinner since early January.",
+        "pron": "NOOrı HEzınt biin İİting sviit ÇAAklıt keyk EFtır Dİnır sins ÖRli CENyueri",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Nora hasn't eaten sweet chocolate cake after dinner since early January.",
+        "pron": "NOOrı HEzınt İİtın sviit ÇAAklıt keyk EFtır Dİnır sins ÖRli CENyueri",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Ocak ayının başından bu yana devam eden geçici beslenme alışkanlığı değişikliğini anlatırken Continuous ('hasn't been eating') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + başlangıç zamanı' ('since early January') ile geçmişten bugüne süren geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since early January'.",
+    "expUA": "Зі словом 'since + початковий момент' ('since early January') для опису тривалої зміни в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Üç Haftadır Parkta Bisiklet Sürmeme (Negative Perfect Continuous Question)",
+    "tr": "Liam ve Owen üç haftadır parkta neden bisikletlerini sürmüyorlar?",
+    "ua": "Чому́ Лі́ам і О́уен не ката́ються на свої́х велосипе́дах у па́рку вже три ти́жні?",
+    "uaPron": "çoMU Lİam i Ouen ne kaTAyutsya na svoYİH velosıPEdah u PARku vje trı TIJni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why aren't Liam and Owen riding their bikes in the park for three weeks?",
+        "pron": "vay aarnt Lİİım end OUın RAYding deer bayks in dı paark for θrii viiks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for three weeks' (üç haftadır) geçmişten bugüne uzanan süreyi bildirdiği için 'aren't riding' yerine 'haven't ... been riding' kullanılır."
+      },
+      {
+        "en": "Why haven't Liam and Owen been riding their bikes in the park for three weeks?",
+        "pron": "vay HEvınt Lİİım end OUın biin RAYding deer bayks in dı paark for θrii viiks",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why haven't Liam and Owen riding their bikes in the park for three weeks?",
+        "pron": "vay HEvınt Lİİım end OUın RAYding deer bayks in dı paark for θrii viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why hasn't Liam and Owen been riding their bikes in the park for three weeks?",
+        "pron": "vay HEzınt Lİİım end OUın biin RAYding deer bayks in dı paark for θrii viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Liam and Owen' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't Liam and Owen ridden their bikes in the park for three weeks?",
+        "pron": "vay HEvınt Lİİım end OUın Rİdın deer bayks in dı paark for θrii viiks",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Üç haftadır devam eden alışkanlık değişikliğini sorarken Continuous ('haven't ... been riding') daha doğaldır."
+      }
+    ],
+    "expTR": "'For three weeks' süresi boyunca devam eden olumsuz bir durumu sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about a negative situation lasting 'for three weeks', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про заперечну ситуацію, яка триває 'for three weeks', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Mutfakta Sıcak Domates Çorbası Yapma (Perfect Continuous 'for')",
+    "tr": "Ben ve Clara kırk dakikadır mutfakta sıcak domates çorbası yapıyorlar.",
+    "ua": "Бен і Кла́ра готу́ють те́плий тома́тний суп на ку́хні вже со́рок хвили́н.",
+    "uaPron": "ben i KLAra hoTUyut TEplıy toMATnıy sup na KUHni vje SOrok hvıLIN",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Ben and Clara are making warm tomato soup in the kitchen for forty minutes.",
+        "pron": "ben end KLErı aar MEYking voorm tıMEYtou suup in dı Kİçın for FOORti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are making' yerine 'have been making' kullanılır."
+      },
+      {
+        "en": "Ben and Clara have making warm tomato soup in the kitchen for forty minutes.",
+        "pron": "ben end KLErı hev MEYking voorm tıMEYtou suup in dı Kİçın for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Ben and Clara have been making warm tomato soup in the kitchen for forty minutes.",
+        "pron": "ben end KLErı hev biin MEYking voorm tıMEYtou suup in dı Kİçın for FOORti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ben and Clara has been making warm tomato soup in the kitchen for forty minutes.",
+        "pron": "ben end KLErı hez biin MEYking voorm tıMEYtou suup in dı Kİçın for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Ben and Clara' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Ben and Clara have made warm tomato soup in the kitchen for forty minutes.",
+        "pron": "ben end KLErı hev meyd voorm tıMEYtou suup in dı Kİçın for FOORti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Çorbanın bittiğini değil, kırk dakikadır kesintisiz devam eden pişirme sürecini vurgularken Continuous ('have been making') daha doğaldır."
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for forty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Karlı Sokakta Okul Otobüsü Bekleme (Perfect Continuous 'How long')",
+    "tr": "Sophie karlı sokakta ne kadar süredir okul otobüsünü bekliyor?",
+    "ua": "Як до́вго Со́фі чека́є на сві́й шкільни́й авто́бус на засні́женій ву́лиці?",
+    "uaPron": "yak DOVho SOfi çeKAye na sviy şkilNIY avTObus na zasNİjeniy VUlıtsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "How long is Sophie waiting for her school bus on the snowy street?",
+        "pron": "hau long iz SOUfi VEYting for hör skuul bas on dı SNOUi striit",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan bekleme süresini sorduğu için 'is Sophie waiting' yerine 'has Sophie been waiting' kullanılır."
+      },
+      {
+        "en": "How long Sophie has been waiting for her school bus on the snowy street?",
+        "pron": "hau long SOUfi hez biin VEYting for hör skuul bas on dı SNOUi striit",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Sophie') önce gelmelidir."
+      },
+      {
+        "en": "How long have Sophie been waiting for her school bus on the snowy street?",
+        "pron": "hau long hev SOUfi biin VEYting for hör skuul bas on dı SNOUi striit",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Sophie' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Sophie waited for her school bus on the snowy street?",
+        "pron": "hau long hez SOUfi VEYtıd for hör skuul bas on dı SNOUi striit",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle 'How long' sorularında Continuous ('has Sophie been waiting') daha doğaldır."
+      },
+      {
+        "en": "How long has Sophie been waiting for her school bus on the snowy street?",
+        "pron": "hau long hez SOUfi biin VEYting for hör skuul bas on dı SNOUi striit",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir bekleme süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing wait with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість очікування в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Yağmurda Bisiklet Sürme (Perfect Continuous Yes/No)",
+    "tr": "Ceketin çok ıslak! Yağmurda bisikletini mi sürüyordun?",
+    "ua": "Твоя́ ку́ртка ду́же мо́кра! Ти ката́вся на своє́му велосипе́ді під доще́м?",
+    "uaPron": "tvoYA KURtka DUje MOkra tı kaTAVsya na svoYEmu velosıPEdi pid doşÇEM",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Your jacket is very wet! Have you been riding your bike in the rain?",
+        "pron": "yor CEkıt iz VEri vet hev yuu biin RAYding yor bayk in dı reyn",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your jacket is very wet! Are you riding your bike in the rain?",
+        "pron": "yor CEkıt iz VEri vet aar yuu RAYding yor bayk in dı reyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Ceketin ıslak olması az önce sürmüş bir bisiklet yolculuğunun gözle görülür sonucudur; 'Have you been riding' kullanılır."
+      },
+      {
+        "en": "Your jacket is very wet! Have you riding your bike in the rain?",
+        "pron": "yor CEkıt iz VEri vet hev yuu RAYding yor bayk in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your jacket is very wet! Has you been riding your bike in the rain?",
+        "pron": "yor CEkıt iz VEri vet hez yuu biin RAYding yor bayk in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your jacket is very wet! Have you ridden your bike in the rain?",
+        "pron": "yor CEkıt iz VEri vet hev yuu Rİdın yor bayk in dı reyn",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Islak ceketin sebebini yakın geçmişteki süregelen sürüş eylemiyle sorarken Continuous ('Have you been riding') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel izin ('Your jacket is very wet') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('Your jacket is very wet').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('Your jacket is very wet') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Sonbahar Başından Beri Dondurma Yememe (Negative Perfect Continuous 'since')",
+    "tr": "Toby sonbaharın başından beri okuldan sonra tatlı dondurma yemiyor.",
+    "ua": "То́бі не їсть соло́дке моро́зиво пі́сля шко́ли з поча́тку о́сені.",
+    "uaPron": "TObi ne yist soLODke moROzıvo PİSlya ŞKOlı z poÇATku Oseni",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Toby isn't eating sweet ice cream after school since the start of autumn.",
+        "pron": "TOUbi İzınt İİting sviit ays kriim EFtır skuul sins dı staart ov AAtım",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since the start of autumn' (sonbaharın başından beri) başlangıç zamanı verildiğinde 'isn't eating' yerine 'hasn't been eating' kullanılır."
+      },
+      {
+        "en": "Toby hasn't eating sweet ice cream after school since the start of autumn.",
+        "pron": "TOUbi HEzınt İİting sviit ays kriim EFtır skuul sins dı staart ov AAtım",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Toby haven't been eating sweet ice cream after school since the start of autumn.",
+        "pron": "TOUbi HEvınt biin İİting sviit ays kriim EFtır skuul sins dı staart ov AAtım",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Toby' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Toby hasn't been eating sweet ice cream after school since the start of autumn.",
+        "pron": "TOUbi HEzınt biin İİting sviit ays kriim EFtır skuul sins dı staart ov AAtım",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Toby hasn't eaten sweet ice cream after school since the start of autumn.",
+        "pron": "TOUbi HEzınt İİtın sviit ays kriim EFtır skuul sins dı staart ov AAtım",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Sonbahar başından bu yana süren geçici beslenme alışkanlığı değişikliğini anlatırken Continuous ('hasn't been eating') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + başlangıç zamanı' ('since the start of autumn') ile geçmişten bugüne süren geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since the start of autumn'.",
+    "expUA": "Зі словом 'since + початковий момент' ('since the start of autumn') для опису тривалої зміни в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - İki Haftadır Kütüphanede Çalışmama (Negative Perfect Continuous Question)",
+    "tr": "Mia ve Ruby iki haftadır kütüphanede neden İngilizce çalışmıyorlar?",
+    "ua": "Чому́ Мі́а та Ру́бі не вча́ть англі́йську в бібліоте́ці вже два ти́жні?",
+    "uaPron": "çoMU Mİa ta RUbi ne vçat anhLİYsku v biblioTEtsi vje dva TIJni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why aren't Mia and Ruby studying English at the library for two weeks?",
+        "pron": "vay aarnt Mİİı end RUUbi STAdiing İNGgliş et dı LAYbreri for tuu viiks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for two weeks' (iki haftadır) geçmişten bugüne uzanan süreyi bildirdiği için 'aren't studying' yerine 'haven't ... been studying' kullanılır."
+      },
+      {
+        "en": "Why haven't Mia and Ruby been studying English at the library for two weeks?",
+        "pron": "vay HEvınt Mİİı end RUUbi biin STAdiing İNGgliş et dı LAYbreri for tuu viiks",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why haven't Mia and Ruby studying English at the library for two weeks?",
+        "pron": "vay HEvınt Mİİı end RUUbi STAdiing İNGgliş et dı LAYbreri for tuu viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why hasn't Mia and Ruby been studying English at the library for two weeks?",
+        "pron": "vay HEzınt Mİİı end RUUbi biin STAdiing İNGgliş et dı LAYbreri for tuu viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Mia and Ruby' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't Mia and Ruby studied English at the library for two weeks?",
+        "pron": "vay HEvınt Mİİı end RUUbi STAdiid İNGgliş et dı LAYbreri for tuu viiks",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İki haftadır süregelen ders çalışma rutini değişikliğini sorarken Continuous ('haven't ... been studying') daha doğaldır."
+      }
+    ],
+    "expTR": "'For two weeks' süresi boyunca devam eden olumsuz bir durumu sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about a negative situation lasting 'for two weeks', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про заперечну ситуацію, яка триває 'for two weeks', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Küçük Oyuncak Ev Yapma (Perfect Continuous 'for')",
+    "tr": "Zoe ve Leo bir saattir küçük bir oyuncak ev inşa ediyorlar.",
+    "ua": "Зо́ї та Ле́о буду́ють мале́нький іграшко́вий буди́ночок уже годи́ну.",
+    "uaPron": "ZOyi ta LEo buDUyut maLENkıy ihraşKOvıy buDInoçok uJE hoDInu",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Zoe and Leo have been building a small toy house for an hour.",
+        "pron": "ZOUi end Lİİou hev biin BİLding ı smool toy haus for en AUır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Zoe and Leo are building a small toy house for an hour.",
+        "pron": "ZOUi end Lİİou aar BİLding ı smool toy haus for en AUır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for an hour' (bir saattir) geçmişten bugüne uzanan süreyi bildirdiği için 'are building' yerine 'have been building' kullanılır."
+      },
+      {
+        "en": "Zoe and Leo have building a small toy house for an hour.",
+        "pron": "ZOUi end Lİİou hev BİLding ı smool toy haus for en AUır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Zoe and Leo has been building a small toy house for an hour.",
+        "pron": "ZOUi end Lİİou hez biin BİLding ı smool toy haus for en AUır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Zoe and Leo' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Zoe and Leo have built a small toy house for an hour.",
+        "pron": "ZOUi end Lİİou hev bilt ı smool toy haus for en AUır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İşin tamamlandığını değil, bir saattir kesintisiz devam eden yapım sürecini vurgularken Continuous ('have been building') daha doğaldır."
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for an hour') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for an hour') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for an hour') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Telefonda Büyükanneyle Konuşma Süresi (Perfect Continuous 'How long')",
+    "tr": "Rachel ne kadar süredir telefonda büyükannesiyle konuşuyor?",
+    "ua": "Як до́вго Ре́йчел розмовля́є зі своє́ю бабу́сею по телефо́ну?",
+    "uaPron": "yak DOVho REYçel rozmovLYAye zi svoYEyu baBUseyu po teleFOnu",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "How long is Rachel talking to her grandmother on the phone?",
+        "pron": "hau long iz REYçıl TAAking tu hör GRENDmadır on dı foun",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan konuşma süresini sorduğu için 'is Rachel talking' yerine 'has Rachel been talking' kullanılır."
+      },
+      {
+        "en": "How long Rachel has been talking to her grandmother on the phone?",
+        "pron": "hau long REYçıl hez biin TAAking tu hör GRENDmadır on dı foun",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Rachel') önce gelmelidir."
+      },
+      {
+        "en": "How long have Rachel been talking to her grandmother on the phone?",
+        "pron": "hau long hev REYçıl biin TAAking tu hör GRENDmadır on dı foun",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Rachel' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Rachel been talking to her grandmother on the phone?",
+        "pron": "hau long hez REYçıl biin TAAking tu hör GRENDmadır on dı foun",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long has Rachel talked to her grandmother on the phone?",
+        "pron": "hau long hez REYçıl taakt tu hör GRENDmadır on dı foun",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Hâlâ devam eden telefon görüşmesinin süresini 'How long' ile sorarken Continuous ('has Rachel been talking') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir eylemin süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing conversation with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість розмови в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Soğuk Rüzgârda Koşma (Perfect Continuous Yes/No)",
+    "tr": "Kulakların çok kırmızı! Soğuk rüzgârda mı koşuyordun?",
+    "ua": "Твої́ ву́ха ду́же черво́ні! Ти бі́гав на холо́дному ві́трі?",
+    "uaPron": "tvoYİ VUha DUje çerVOni tı Bİhav na hoLODnomu Vİtri",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Your ears are very red! Are you running in the cold wind?",
+        "pron": "yor iırz aar VEri red aar yuu RAning in dı kould vind",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Kulakların kızarmış olması az önce sürmüş bir koşunun gözle görülür sonucudur; 'Have you been running' kullanılır."
+      },
+      {
+        "en": "Your ears are very red! Have you been running in the cold wind?",
+        "pron": "yor iırz aar VEri red hev yuu biin RAning in dı kould vind",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your ears are very red! Have you running in the cold wind?",
+        "pron": "yor iırz aar VEri red hev yuu RAning in dı kould vind",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your ears are very red! Has you been running in the cold wind?",
+        "pron": "yor iırz aar VEri red hez yuu biin RAning in dı kould vind",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your ears are very red! Have you run in the cold wind?",
+        "pron": "yor iırz aar VEri red hev yuu ran in dı kould vind",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kızarmış kulakların sebebini yakın geçmişteki süregelen egzersiz süreciyle sorarken Continuous ('Have you been running') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel belirtinin ('Your ears are very red') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('Your ears are very red').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимою ознакою у теперішньому ('Your ears are very red') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Geçen Cumadan Beri Yeni Yatakta İyi Uyumama (Negative Perfect Continuous 'since')",
+    "tr": "Kevin geçen cumadan beri yeni yatağında iyi uyumuyor.",
+    "ua": "Ке́він не спить до́бре у своє́му ново́му лі́жку з мину́лої п'я́тниці.",
+    "uaPron": "KEvin ne spıt DObre u svoYEmu noVOmu LİJku z mıNUloyi PYATnıtsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Kevin isn't sleeping well in his new bed since last Friday.",
+        "pron": "KEvın İzınt SLİİping vel in hiz nyuu bed sins lest FRAYdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last Friday' (geçen cumadan beri) başlangıç zamanı verildiğinde 'isn't sleeping' yerine 'hasn't been sleeping' kullanılır."
+      },
+      {
+        "en": "Kevin hasn't sleeping well in his new bed since last Friday.",
+        "pron": "KEvın HEzınt SLİİping vel in hiz nyuu bed sins lest FRAYdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Kevin haven't been sleeping well in his new bed since last Friday.",
+        "pron": "KEvın HEvınt biin SLİİping vel in hiz nyuu bed sins lest FRAYdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Kevin' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Kevin hasn't slept well in his new bed since last Friday.",
+        "pron": "KEvın HEzınt slept vel in hiz nyuu bed sins lest FRAYdey",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen cumadan bu yana süregelen geçici uyku düzeni değişikliğini vurgularken Continuous ('hasn't been sleeping') daha doğaldır."
+      },
+      {
+        "en": "Kevin hasn't been sleeping well in his new bed since last Friday.",
+        "pron": "KEvın HEzınt biin SLİİping vel in hiz nyuu bed sins lest FRAYdey",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Since + gün adı' ('since last Friday') ile geçmişten bugüne süren geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary situation 'since last Friday'.",
+    "expUA": "Зі словом 'since + день тижня' ('since last Friday') для опису тривалої тимчасової ситуації в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - İki Haftadır Dağınık Odayı Temizlememe (Negative Perfect Continuous Question)",
+    "tr": "Erkek kardeşlerin iki haftadır dağınık odalarını neden temizlemiyorlar?",
+    "ua": "Чому́ твої́ брати́ не прибира́ють свою́ безла́дну кімна́ту вже два ти́жні?",
+    "uaPron": "çoMU tvoYİ braTI ne prıbıRAyut svoYU bezLADnu kimNAtu vje dva TIJni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why aren't your brothers cleaning their messy room for two weeks?",
+        "pron": "vay aarnt yor BRAdırz KLİİning deer MEsi ruum for tuu viiks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for two weeks' (iki haftadır) geçmişten bugüne uzanan süreyi bildirdiği için 'aren't cleaning' yerine 'haven't ... been cleaning' kullanılır."
+      },
+      {
+        "en": "Why haven't your brothers cleaning their messy room for two weeks?",
+        "pron": "vay HEvınt yor BRAdırz KLİİning deer MEsi ruum for tuu viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why haven't your brothers been cleaning their messy room for two weeks?",
+        "pron": "vay HEvınt yor BRAdırz biin KLİİning deer MEsi ruum for tuu viiks",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why hasn't your brothers been cleaning their messy room for two weeks?",
+        "pron": "vay HEzınt yor BRAdırz biin KLİİning deer MEsi ruum for tuu viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your brothers' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't your brothers cleaned their messy room for two weeks?",
+        "pron": "vay HEvınt yor BRAdırz kliind deer MEsi ruum for tuu viiks",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İki haftadır devam eden düzen eksikliğini ve temizlik yapmama sürecini sorarken Continuous ('haven't ... been cleaning') daha doğaldır."
+      }
+    ],
+    "expTR": "'For two weeks' süresi boyunca devam eden olumsuz bir durumu sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about a negative situation lasting 'for two weeks', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про заперечну ситуацію, яка триває 'for two weeks', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Bahçede Mavi Araba Yıkama (Perfect Continuous 'for')",
+    "tr": "Daniel ve Hannah otuz dakikadır bahçede mavi arabalarını yıkıyorlar.",
+    "ua": "Де́ніел і Ха́нна ми́ють свою́ си́ню маши́ну у дворі́ вже три́дцять хвили́н.",
+    "uaPron": "DEnyel i HANna MIyut svoYU Sİnyu maŞInu u dvoRİ vje TRIDtsyat hvıLIN",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Daniel and Hannah are washing their blue car in the yard for thirty minutes.",
+        "pron": "DENyıl end HEnı aar VAşing deer bluu kaar in dı yaard for ΘÖRti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are washing' yerine 'have been washing' kullanılır."
+      },
+      {
+        "en": "Daniel and Hannah have been washing their blue car in the yard for thirty minutes.",
+        "pron": "DENyıl end HEnı hev biin VAşing deer bluu kaar in dı yaard for ΘÖRti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Daniel and Hannah have washing their blue car in the yard for thirty minutes.",
+        "pron": "DENyıl end HEnı hev VAşing deer bluu kaar in dı yaard for ΘÖRti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Daniel and Hannah has been washing their blue car in the yard for thirty minutes.",
+        "pron": "DENyıl end HEnı hez biin VAşing deer bluu kaar in dı yaard for ΘÖRti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Daniel and Hannah' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Daniel and Hannah have washed their blue car in the yard for thirty minutes.",
+        "pron": "DENyıl end HEnı hev vaşt deer bluu kaar in dı yaard for ΘÖRti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İşin bittiğini değil, otuz dakikadır aktif olarak devam eden yıkama sürecini vurgularken Continuous ('have been washing') daha doğaldır."
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for thirty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for thirty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for thirty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Akşam Okulunda İspanyolca Öğrenme Süresi (Perfect Continuous 'How long')",
+    "tr": "Emily ne kadar süredir akşam okulunda İspanyolca öğreniyor?",
+    "ua": "Як до́вго Е́мілі вивча́є іспа́нську мо́ву у вечі́рній шко́лі?",
+    "uaPron": "yak DOVho Emili vıvÇAye isPANsku MOvu u veÇİRniy ŞKOli",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "How long is Emily learning Spanish at the evening school?",
+        "pron": "hau long iz Emıli LÖRning SPEniş et dı İİVning skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan öğrenme süresini sorduğu için 'is Emily learning' yerine 'has Emily been learning' kullanılır."
+      },
+      {
+        "en": "How long Emily has been learning Spanish at the evening school?",
+        "pron": "hau long Emıli hez biin LÖRning SPEniş et dı İİVning skuul",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Emily') önce gelmelidir."
+      },
+      {
+        "en": "How long have Emily been learning Spanish at the evening school?",
+        "pron": "hau long hev Emıli biin LÖRning SPEniş et dı İİVning skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Emily' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Emily been learning Spanish at the evening school?",
+        "pron": "hau long hez Emıli biin LÖRning SPEniş et dı İİVning skuul",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long has Emily learned Spanish at the evening school?",
+        "pron": "hau long hez Emıli lörnd SPEniş et dı İİVning skuul",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Hâlâ devam eden dil öğrenme sürecini 'How long' ile sorarken Continuous ('has Emily been learning') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir öğrenme sürecinin süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing learning process with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість тривалого навчання в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Parkta Egzersiz Yapma (Perfect Continuous Yes/No)",
+    "tr": "Çok sıcaklamış görünüyorsun! Parkta egzersiz mi yapıyordun?",
+    "ua": "Ти вигляда́єш ду́же розпа́шілим! Ти тренува́вся в па́рку?",
+    "uaPron": "tı vıhlyaDAyeş DUje rozPAşilım tı trenuVAVsya v PARku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "You look very hot! Have you been exercising in the park?",
+        "pron": "yuu luk VEri hat hev yuu biin EKşırsayzing in dı paark",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "You look very hot! Are you exercising in the park?",
+        "pron": "yuu luk VEri hat aar yuu EKşırsayzing in dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Kişinin çok sıcaklamış görünmesi az önce sürmüş bir spor aktivitesinin gözle görülür sonucudur; 'Have you been exercising' kullanılır."
+      },
+      {
+        "en": "You look very hot! Have you exercising in the park?",
+        "pron": "yuu luk VEri hat hev yuu EKşırsayzing in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "You look very hot! Has you been exercising in the park?",
+        "pron": "yuu luk VEri hat hez yuu biin EKşırsayzing in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "You look very hot! Have you exercised in the park?",
+        "pron": "yuu luk VEri hat hev yuu EKşırsayzd in dı paark",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Sıcaklamış görünümün sebebini yakın geçmişteki hareketli süreçle sorarken Continuous ('Have you been exercising') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel belirtinin ('You look very hot') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('You look very hot').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимою ознакою у теперішньому ('You look very hot') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Geçen Pazardan Beri Bilgisayar Oyunu Oynamama (Negative Perfect Continuous 'since')",
+    "tr": "Lucas geçen pazardan beri odasında bilgisayar oyunları oynamıyor.",
+    "ua": "Лу́кас не гра́є в комп'ю́терні і́гри у свої́й кімна́ті з мину́лої неді́лі.",
+    "uaPron": "LUkas ne HRAye v komPYUterni İhrı u svoYİY kimNAti z mıNUloyi neDİli",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Lucas isn't playing computer games in his room since last Sunday.",
+        "pron": "LUUkıs İzınt PLEYing kımPYUUdır geymz in hiz ruum sins lest SANdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last Sunday' (geçen pazardan beri) başlangıç zamanı verildiğinde 'isn't playing' yerine 'hasn't been playing' kullanılır."
+      },
+      {
+        "en": "Lucas hasn't playing computer games in his room since last Sunday.",
+        "pron": "LUUkıs HEzınt PLEYing kımPYUUdır geymz in hiz ruum sins lest SANdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Lucas haven't been playing computer games in his room since last Sunday.",
+        "pron": "LUUkıs HEvınt biin PLEYing kımPYUUdır geymz in hiz ruum sins lest SANdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Lucas' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Lucas hasn't played computer games in his room since last Sunday.",
+        "pron": "LUUkıs HEzınt pleyd kımPYUUdır geymz in hiz ruum sins lest SANdey",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen pazardan bu yana devam eden geçici alışkanlık değişikliğini vurgularken Continuous ('hasn't been playing') daha doğaldır."
+      },
+      {
+        "en": "Lucas hasn't been playing computer games in his room since last Sunday.",
+        "pron": "LUUkıs HEzınt biin PLEYing kımPYUUdır geymz in hiz ruum sins lest SANdey",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Since + gün adı' ('since last Sunday') ile geçmişten bugüne süren geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since last Sunday'.",
+    "expUA": "Зі словом 'since + день тижня' ('since last Sunday') для опису тривалої зміни в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Bu Hafta Okul Otobüsüne Binmeme (Negative Perfect Continuous Question)",
+    "tr": "Sarah ve David bu hafta neden okul otobüsüne binmiyorlar?",
+    "ua": "Чому́ Са́ра та Де́від не ї́здять шкільни́м авто́бусом цьо́го ти́жня?",
+    "uaPron": "çoMU SAra ta DEvid ne YİZdyat şkilNIM avTObusom TSYOho TIJnya",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why aren't Sarah and David riding the school bus this week?",
+        "pron": "vay aarnt SEra end DEYvıd RAYding dı skuul bas dis viik",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'this week' (bu hafta) hafta başından şu ana kadar devam eden süreci vurgularken 'aren't riding' yerine 'haven't ... been riding' kullanılır."
+      },
+      {
+        "en": "Why haven't Sarah and David riding the school bus this week?",
+        "pron": "vay HEvınt SEra end DEYvıd RAYding dı skuul bas dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why haven't Sarah and David been riding the school bus this week?",
+        "pron": "vay HEvınt SEra end DEYvıd biin RAYding dı skuul bas dis viik",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why hasn't Sarah and David been riding the school bus this week?",
+        "pron": "vay HEzınt SEra end DEYvıd biin RAYding dı skuul bas dis viik",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Sarah and David' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't Sarah and David ridden the school bus this week?",
+        "pron": "vay HEvınt SEra end DEYvıd Rİdın dı skuul bas dis viik",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bu hafta boyunca süregelen geçici ulaşım değişikliğini sorarken Continuous ('haven't ... been riding') daha doğaldır."
+      }
+    ],
+    "expTR": "'This week' gibi henüz bitmemiş bir zaman diliminde süren olumsuz bir alışkanlık değişikliğini sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask about a temporary change in routine continuing 'this week', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тимчасову зміну звички протягом незавершеного тижня ('this week'), у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Yeni Okul Şarkısını Çalışma (Perfect Continuous 'for')",
+    "tr": "Liam ve Nora kırk dakikadır yeni okul şarkısını çalışıyorlar.",
+    "ua": "Лі́ам і Но́ра репетиру́ють нову́ шкільну́ пі́сню вже со́рок хвили́н.",
+    "uaPron": "Lİam i NOra repetıRUyut noVU şkilNU PİSnyu vje SOrok hvıLIN",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Liam and Nora are practicing the new school song for forty minutes.",
+        "pron": "Lİİım end NOOrı aar PREKtısing dı nyuu skuul song for FOORti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are practicing' yerine 'have been practicing' kullanılır."
+      },
+      {
+        "en": "Liam and Nora have practicing the new school song for forty minutes.",
+        "pron": "Lİİım end NOOrı hev PREKtısing dı nyuu skuul song for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Liam and Nora has been practicing the new school song for forty minutes.",
+        "pron": "Lİİım end NOOrı hez biin PREKtısing dı nyuu skuul song for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Liam and Nora' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Liam and Nora have been practicing the new school song for forty minutes.",
+        "pron": "Lİİım end NOOrı hev biin PREKtısing dı nyuu skuul song for FOORti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Liam and Nora have practiced the new school song for forty minutes.",
+        "pron": "Lİİım end NOOrı hev PREKtıst dı nyuu skuul song for FOORti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Şarkının tamamlandığını değil, kırk dakikadır kesintisiz devam eden prova sürecini vurgularken Continuous ('have been practicing') daha doğaldır."
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for forty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Kütüphane Dışında Bekleme Süresi (Perfect Continuous 'How long')",
+    "tr": "Chloe kütüphanenin dışında ne kadar süredir küçük erkek kardeşini bekliyor?",
+    "ua": "Як до́вго Хло́я чека́є на свого́ моло́дшого бра́та бі́ля бібліоте́ки?",
+    "uaPron": "yak DOVho HLOya çeKAye na svoHO moLODşoho BRAta Bİlya biblioTEkı",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "How long has Chloe been waiting for her younger brother outside the library?",
+        "pron": "hau long hez KLOUi biin VEYting for hör YANGgır BRAdır autSAYD dı LAYbreri",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long is Chloe waiting for her younger brother outside the library?",
+        "pron": "hau long iz KLOUi VEYting for hör YANGgır BRAdır autSAYD dı LAYbreri",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan bekleme süresini sorduğu için 'is Chloe waiting' yerine 'has Chloe been waiting' kullanılır."
+      },
+      {
+        "en": "How long Chloe has been waiting for her younger brother outside the library?",
+        "pron": "hau long KLOUi hez biin VEYting for hör YANGgır BRAdır autSAYD dı LAYbreri",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Chloe') önce gelmelidir."
+      },
+      {
+        "en": "How long have Chloe been waiting for her younger brother outside the library?",
+        "pron": "hau long hev KLOUi biin VEYting for hör YANGgır BRAdır autSAYD dı LAYbreri",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Chloe' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Chloe waited for her younger brother outside the library?",
+        "pron": "hau long hez KLOUi VEYtıd for hör YANGgır BRAdır autSAYD dı LAYbreri",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle 'How long' sorularında Continuous ('has Chloe been waiting') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir bekleme süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing wait with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість очікування в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Bahçede Çiçek Dikme (Perfect Continuous Yes/No)",
+    "tr": "Ellerin çok kirli! Bahçede çiçek mi dikiyordun?",
+    "ua": "Твої́ ру́ки ду́же брудні́! Ти саджа́в кві́ти у дворі́?",
+    "uaPron": "tvoYİ RUkı DUje brudNİ tı sadJAV KVİtı u dvoRİ",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Your hands are very dirty! Are you planting flowers in the yard?",
+        "pron": "yor hendz aar VEri DÖRti aar yuu PLENting FLAUırz in dı yaard",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Ellerin kirli olması az önce sürmüş bir bahçe işinin gözle görülür sonucudur; 'Have you been planting' kullanılır."
+      },
+      {
+        "en": "Your hands are very dirty! Have you planting flowers in the yard?",
+        "pron": "yor hendz aar VEri DÖRti hev yuu PLENting FLAUırz in dı yaard",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your hands are very dirty! Has you been planting flowers in the yard?",
+        "pron": "yor hendz aar VEri DÖRti hez yuu biin PLENting FLAUırz in dı yaard",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your hands are very dirty! Have you planted flowers in the yard?",
+        "pron": "yor hendz aar VEri DÖRti hev yuu PLENtıd FLAUırz in dı yaard",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kirli ellerin sebebini yakın geçmişteki süregelen bahçe çalışmasıyla sorarken Continuous ('Have you been planting') tercih edilir."
+      },
+      {
+        "en": "Your hands are very dirty! Have you been planting flowers in the yard?",
+        "pron": "yor hendz aar VEri DÖRti hev yuu biin PLENting FLAUırz in dı yaard",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel izin ('Your hands are very dirty') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('Your hands are very dirty').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимим слідом у теперішньому ('Your hands are very dirty') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Geçen Kasımdan Beri Soğuk Süt İçmeme (Negative Perfect Continuous 'since')",
+    "tr": "Caleb geçen kasımdan beri kahvaltısıyla soğuk süt içmiyor.",
+    "ua": "Ка́леб не п'є холо́дне молоко́ зі свої́м сніда́нком із мину́лого листопа́да.",
+    "uaPron": "KAleb ne pye hoLODne moloKO zi svoYİM sniDANkom iz mıNUloho lıstoPAda",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Caleb isn't drinking cold milk with his breakfast since last November.",
+        "pron": "KEYlıb İzınt DRİNking kould milk viθ hiz BREKfıst sins lest nouVEMbır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last November' (geçen kasımdan beri) başlangıç zamanı verildiğinde 'isn't drinking' yerine 'hasn't been drinking' kullanılır."
+      },
+      {
+        "en": "Caleb hasn't been drinking cold milk with his breakfast since last November.",
+        "pron": "KEYlıb HEzınt biin DRİNking kould milk viθ hiz BREKfıst sins lest nouVEMbır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Caleb hasn't drinking cold milk with his breakfast since last November.",
+        "pron": "KEYlıb HEzınt DRİNking kould milk viθ hiz BREKfıst sins lest nouVEMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Caleb haven't been drinking cold milk with his breakfast since last November.",
+        "pron": "KEYlıb HEvınt biin DRİNking kould milk viθ hiz BREKfıst sins lest nouVEMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Caleb' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Caleb hasn't drunk cold milk with his breakfast since last November.",
+        "pron": "KEYlıb HEzınt drank kould milk viθ hiz BREKfıst sins lest nouVEMbır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen kasımdan bu yana devam eden geçici kahvaltı alışkanlığı değişikliğini anlatırken Continuous ('hasn't been drinking') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + ay adı' ('since last November') ile geçmişten bugüne süren geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since last November'.",
+    "expUA": "Зі словом 'since + назва місяця' ('since last November') для опису тривалої зміни в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Üç Gündür Okula Birlikte Yürümeme (Negative Perfect Continuous Question)",
+    "tr": "Mia ve Owen üç gündür neden okula birlikte yürümüyorlar?",
+    "ua": "Чому́ Мі́а та О́уен не хо́дять ра́зом пі́шки до шко́ли вже три дні?",
+    "uaPron": "çoMU Mİa ta Ouen ne HOdyat RAzom PİŞkı do ŞKOlı vje trı dni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why aren't Mia and Owen walking to school together for three days?",
+        "pron": "vay aarnt Mİİı end OUın VAAking tu skuul tıGEdır for θrii deyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for three days' (üç gündür) geçmişten bugüne uzanan süreyi bildirdiği için 'aren't walking' yerine 'haven't ... been walking' kullanılır."
+      },
+      {
+        "en": "Why haven't Mia and Owen walking to school together for three days?",
+        "pron": "vay HEvınt Mİİı end OUın VAAking tu skuul tıGEdır for θrii deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why haven't Mia and Owen been walking to school together for three days?",
+        "pron": "vay HEvınt Mİİı end OUın biin VAAking tu skuul tıGEdır for θrii deyz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why hasn't Mia and Owen been walking to school together for three days?",
+        "pron": "vay HEzınt Mİİı end OUın biin VAAking tu skuul tıGEdır for θrii deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Mia and Owen' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't Mia and Owen walked to school together for three days?",
+        "pron": "vay HEvınt Mİİı end OUın vaakt tu skuul tıGEdır for θrii deyz",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Üç gündür süregelen yürüyüş rutini değişikliğini sorarken Continuous ('haven't ... been walking') daha doğaldır."
+      }
+    ],
+    "expTR": "'For three days' süresi boyunca devam eden olumsuz bir durumu sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about a negative situation lasting 'for three days', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про заперечну ситуацію, яка триває 'for three days', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Büyük Oturma Odasını Temizleme (Perfect Continuous 'since')",
+    "tr": "Ryan ve Elena saat ondan beri büyük oturma odasını temizliyorlar.",
+    "ua": "Ра́ян і Еле́на прибира́ють вели́ку віта́льню з деся́тої годи́ни.",
+    "uaPron": "RAyan i eLEna prıbıRAyut veLIku viTALnyu z deSYAtoyi hoDInı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Ryan and Elena are cleaning the big living room since ten o'clock.",
+        "pron": "RAYın end eLEYnı aar KLİİning dı big Lİving ruum sins ten ıKLAK",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since ten o'clock' (saat ondan beri) başlangıç zamanı verildiğinde 'are cleaning' yerine 'have been cleaning' kullanılır."
+      },
+      {
+        "en": "Ryan and Elena have cleaning the big living room since ten o'clock.",
+        "pron": "RAYın end eLEYnı hev KLİİning dı big Lİving ruum sins ten ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Ryan and Elena have been cleaning the big living room since ten o'clock.",
+        "pron": "RAYın end eLEYnı hev biin KLİİning dı big Lİving ruum sins ten ıKLAK",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ryan and Elena has been cleaning the big living room since ten o'clock.",
+        "pron": "RAYın end eLEYnı hez biin KLİİning dı big Lİving ruum sins ten ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Ryan and Elena' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Ryan and Elena have cleaned the big living room since ten o'clock.",
+        "pron": "RAYın end eLEYnı hev kliind dı big Lİving ruum sins ten ıKLAK",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İşin tamamlandığını değil, saat ondan beri kesintisiz devam eden temizlik sürecini vurgularken Continuous ('have been cleaning') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + saat' ('since ten o'clock') ile başlayıp hâlâ süren bir temizlik sürecini anlatırken çoğul öznelerde 'have been + V-ing' kullanılır.",
+    "expEN": "For ongoing cleaning activities that started at a specific time ('since ten o'clock'), use 'have been + V-ing' with plural subjects.",
+    "expUA": "Для тривалого прибирання, яке почалося о певній годині ('since ten o'clock'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Soğuk Şehir Havuzunda Yüzme Süresi (Perfect Continuous 'How long')",
+    "tr": "Daniel bugün soğuk şehir havuzunda ne kadar süredir yüzüyor?",
+    "ua": "Як до́вго Де́ніел пла́ває в холо́дному місько́му басе́йні сього́дні?",
+    "uaPron": "yak DOVho DEniel PLAvaye v hoLODnomu misKOmu baSEYni syoHODni",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "How long is Daniel swimming in the cold city pool today?",
+        "pron": "hau long iz DENyıl SVİming in dı kould Sİti puul tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan yüzme süresini sorduğu için 'is Daniel swimming' yerine 'has Daniel been swimming' kullanılır."
+      },
+      {
+        "en": "How long Daniel has been swimming in the cold city pool today?",
+        "pron": "hau long DENyıl hez biin SVİming in dı kould Sİti puul tıDEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Daniel') önce gelmelidir."
+      },
+      {
+        "en": "How long have Daniel been swimming in the cold city pool today?",
+        "pron": "hau long hev DENyıl biin SVİming in dı kould Sİti puul tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Daniel' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Daniel swum in the cold city pool today?",
+        "pron": "hau long hez DENyıl svam in dı kould Sİti puul tıDEY",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Hâlâ devam eden hareketli yüzme sürecini 'How long' ile sorarken Continuous ('has Daniel been swimming') daha doğaldır."
+      },
+      {
+        "en": "How long has Daniel been swimming in the cold city pool today?",
+        "pron": "hau long hez DENyıl biin SVİming in dı kould Sİti puul tıDEY",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir yüzme süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing swim with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість плавання в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Parkta Koşma (Perfect Continuous Yes/No)",
+    "tr": "Yüzün çok kırmızı! Parkta mı koşuyordun?",
+    "ua": "Твоє́ обли́ччя ду́же черво́не! Ти бі́гав у па́рку?",
+    "uaPron": "tvoYE obLIÇçya DUje çerVOne tı Bİhav u PARku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Your face is very red! Are you running in the park?",
+        "pron": "yor feys iz VEri red aar yuu RAning in dı paark",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Yüzün kızarmış olması az önce sürmüş bir koşunun gözle görülür sonucudur; 'Have you been running' kullanılır."
+      },
+      {
+        "en": "Your face is very red! Have you been running in the park?",
+        "pron": "yor feys iz VEri red hev yuu biin RAning in dı paark",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your face is very red! Have you running in the park?",
+        "pron": "yor feys iz VEri red hev yuu RAning in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your face is very red! Has you been running in the park?",
+        "pron": "yor feys iz VEri red hez yuu biin RAning in dı paark",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your face is very red! Have you run in the park?",
+        "pron": "yor feys iz VEri red hev yuu ran in dı paark",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kızarmış yüzün sebebini yakın geçmişteki süregelen egzersiz süreciyle sorarken Continuous ('Have you been running') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel belirtinin ('Your face is very red') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('Your face is very red').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимою ознакою у теперішньому ('Your face is very red') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Üç Haftadır Akşam Yemeğinden Sonra Çikolata Yememe (Negative Perfect Continuous 'for')",
+    "tr": "Rachel üç haftadır akşam yemeğinden sonra tatlı çikolata yemiyor.",
+    "ua": "Ре́йчел не їсть соло́дкий шокола́д пі́сля вече́рі вже три ти́жні.",
+    "uaPron": "REYçel ne yist soLODkıy şokoLAD PİSlya veÇEri vje trı TIJni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Rachel hasn't been eating sweet chocolate after dinner for three weeks.",
+        "pron": "REYçıl HEzınt biin İİting sviit ÇAAklıt EFtır Dİnır for θrii viiks",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Rachel isn't eating sweet chocolate after dinner for three weeks.",
+        "pron": "REYçıl İzınt İİting sviit ÇAAklıt EFtır Dİnır for θrii viiks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for three weeks' (üç haftadır) geçmişten bugüne süren durumu bildirdiği için 'isn't eating' yerine 'hasn't been eating' kullanılır."
+      },
+      {
+        "en": "Rachel hasn't eating sweet chocolate after dinner for three weeks.",
+        "pron": "REYçıl HEzınt İİting sviit ÇAAklıt EFtır Dİnır for θrii viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Rachel haven't been eating sweet chocolate after dinner for three weeks.",
+        "pron": "REYçıl HEvınt biin İİting sviit ÇAAklıt EFtır Dİnır for θrii viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Rachel' tekil özne ('she') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Rachel hasn't eaten sweet chocolate after dinner for three weeks.",
+        "pron": "REYçıl HEzınt İİtın sviit ÇAAklıt EFtır Dİnır for θrii viiks",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Üç haftadır devam eden geçici beslenme alışkanlığı değişikliğini anlatırken Continuous ('hasn't been eating') daha doğaldır."
+      }
+    ],
+    "expTR": "'For three weeks' süresi boyunca devam eden geçici alışkanlık değişikliklerini anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change in habit lasting 'for three weeks'.",
+    "expUA": "Для опису тривалої тимчасової зміни звички протягом певного часу ('for three weeks') в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Geçen Cumartesiden Beri Birlikte Futbol Oynamama (Negative Perfect Continuous Question)",
+    "tr": "David ve Kevin geçen cumartesiden beri neden birlikte futbol oynamıyorlar?",
+    "ua": "Чому́ Де́від і Ке́він не гра́ють ра́зом у футбо́л із мину́лої субо́ти?",
+    "uaPron": "çoMU DEvid i KEvin ne HRAyut RAzom u futBOL iz mıNUloyi suBOtı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Why aren't David and Kevin playing soccer together since last Saturday?",
+        "pron": "vay aarnt DEYvıd end KEvın PLEYing SAkır tıGEdır sins lest SEtırdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last Saturday' (geçen cumartesiden beri) başlangıç zamanı verildiğinde 'aren't playing' yerine 'haven't ... been playing' kullanılır."
+      },
+      {
+        "en": "Why haven't David and Kevin playing soccer together since last Saturday?",
+        "pron": "vay HEvınt DEYvıd end KEvın PLEYing SAkır tıGEdır sins lest SEtırdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why hasn't David and Kevin been playing soccer together since last Saturday?",
+        "pron": "vay HEzınt DEYvıd end KEvın biin PLEYing SAkır tıGEdır sins lest SEtırdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'David and Kevin' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't David and Kevin been playing soccer together since last Saturday?",
+        "pron": "vay HEvınt DEYvıd end KEvın biin PLEYing SAkır tıGEdır sins lest SEtırdey",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why haven't David and Kevin played soccer together since last Saturday?",
+        "pron": "vay HEvınt DEYvıd end KEvın pleyd SAkır tıGEdır sins lest SEtırdey",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen cumartesiden bu yana devam eden spor rutini değişikliğini sorarken Continuous ('haven't ... been playing') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + gün adı' ('since last Saturday') ile devam eden olumsuz bir durumu sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about an ongoing negative situation 'since last Saturday', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалу заперечну ситуацію 'since last Saturday', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Sessiz Kütüphanede Kısa Hikâyeler Yazma (Perfect Continuous 'for')",
+    "tr": "Mason ve Ella iki saattir sessiz kütüphanede kısa hikâyeler yazıyorlar.",
+    "ua": "Ме́йсон і Е́лла пи́шуть коро́ткі оповіда́ння в ти́хій бібліоте́ці вже дві годи́ни.",
+    "uaPron": "MEYson i ELla PIşut koROtki opoviDANnya v TIhiy biblioTEtsi vje dvi hoDInı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Mason and Ella are writing short stories in the quiet library for two hours.",
+        "pron": "MEYsın end ELı aar RAYting şoort STOOriz in dı KWAYıt LAYbreri for tuu AUırz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are writing' yerine 'have been writing' kullanılır."
+      },
+      {
+        "en": "Mason and Ella have writing short stories in the quiet library for two hours.",
+        "pron": "MEYsın end ELı hev RAYting şoort STOOriz in dı KWAYıt LAYbreri for tuu AUırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Mason and Ella has been writing short stories in the quiet library for two hours.",
+        "pron": "MEYsın end ELı hez biin RAYting şoort STOOriz in dı KWAYıt LAYbreri for tuu AUırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Mason and Ella' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Mason and Ella have written short stories in the quiet library for two hours.",
+        "pron": "MEYsın end ELı hev Rİtın şoort STOOriz in dı KWAYıt LAYbreri for tuu AUırz",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Tamamlanmış hikâye sayısını değil, iki saattir kesintisiz devam eden yazma sürecini vurgularken Continuous ('have been writing') daha doğaldır."
+      },
+      {
+        "en": "Mason and Ella have been writing short stories in the quiet library for two hours.",
+        "pron": "MEYsın end ELı hev biin RAYting şoort STOOriz in dı KWAYıt LAYbreri for tuu AUırz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for two hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for two hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Büyük Tren İstasyonunun İçinde Bekleme Süresi (Perfect Continuous 'How long')",
+    "tr": "Noah büyük tren istasyonunun içinde ne kadar süredir büyükbabasını bekliyor?",
+    "ua": "Як до́вго Но́а чека́є на свого́ дідуся́ всере́дині вели́кого залізни́чного вокза́лу?",
+    "uaPron": "yak DOVho NOa çeKAye na svoHO diduSYA vseREdıni veLIkoho zalizNIÇnoho vokZAlu",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How long is Noah waiting for his grandfather inside the big train station?",
+        "pron": "hau long iz NOUı VEYting for hiz GRENDfaadır inSAYD dı big treyn STEYşın",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan bekleme süresini sorduğu için 'is Noah waiting' yerine 'has Noah been waiting' kullanılır."
+      },
+      {
+        "en": "How long has Noah been waiting for his grandfather inside the big train station?",
+        "pron": "hau long hez NOUı biin VEYting for hiz GRENDfaadır inSAYD dı big treyn STEYşın",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long Noah has been waiting for his grandfather inside the big train station?",
+        "pron": "hau long NOUı hez biin VEYting for hiz GRENDfaadır inSAYD dı big treyn STEYşın",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Noah') önce gelmelidir."
+      },
+      {
+        "en": "How long have Noah been waiting for his grandfather inside the big train station?",
+        "pron": "hau long hev NOUı biin VEYting for hiz GRENDfaadır inSAYD dı big treyn STEYşın",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Noah' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Noah waited for his grandfather inside the big train station?",
+        "pron": "hau long hez NOUı VEYtıd for hiz GRENDfaadır inSAYD dı big treyn STEYşın",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle 'How long' sorularında Continuous ('has Noah been waiting') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir bekleme süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing wait with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість очікування в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Kumsalda Top Oynama (Perfect Continuous Yes/No)",
+    "tr": "Saçların kumla dolu! Kumsalda voleybol mu oynuyordun?",
+    "ua": "Твоє́ воло́сся по́вне піску́! Ти грав у волейбо́л на пля́жі?",
+    "uaPron": "tvoYE voLOSsya POVne pisKU tı hrav u voleyBOL na PLYAji",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Your hair is full of sand! Are you playing volleyball on the beach?",
+        "pron": "yor heer iz ful ov send aar yuu PLEYing VAliibool on dı biiç",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Saçların kumla dolu olması az önce sürmüş bir oyunun gözle görülür sonucudur; 'Have you been playing' kullanılır."
+      },
+      {
+        "en": "Your hair is full of sand! Have you playing volleyball on the beach?",
+        "pron": "yor heer iz ful ov send hev yuu PLEYing VAliibool on dı biiç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your hair is full of sand! Has you been playing volleyball on the beach?",
+        "pron": "yor heer iz ful ov send hez yuu biin PLEYing VAliibool on dı biiç",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your hair is full of sand! Have you been playing volleyball on the beach?",
+        "pron": "yor heer iz ful ov send hev yuu biin PLEYing VAliibool on dı biiç",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your hair is full of sand! Have you played volleyball on the beach?",
+        "pron": "yor heer iz ful ov send hev yuu pleyd VAliibool on dı biiç",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kumlu saçların sebebini yakın geçmişteki hareketli oyun süreciyle sorarken Continuous ('Have you been playing') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel belirtinin ('Your hair is full of sand') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('Your hair is full of sand').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимою ознакою у теперішньому ('Your hair is full of sand') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Geçen Pazartesiden Beri Yeni Kitap Okumama (Negative Perfect Continuous 'since')",
+    "tr": "Ava geçen pazartesiden beri yatmadan önce yeni kitabını okumuyor.",
+    "ua": "А́ва не чита́є свою́ нову́ кни́гу пе́ред сном із мину́лого понеді́лка.",
+    "uaPron": "Ava ne çıTAye svoYU noVU KNIhu PEred snom iz mıNUloho poneDİLka",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Ava hasn't been reading her new book before sleep since last Monday.",
+        "pron": "EYvı HEzınt biin Rİİding hör nyuu buk biFOOR sliip sins lest MANdey",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ava isn't reading her new book before sleep since last Monday.",
+        "pron": "EYvı İzınt Rİİding hör nyuu buk biFOOR sliip sins lest MANdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last Monday' (geçen pazartesiden beri) başlangıç zamanı verildiğinde 'isn't reading' yerine 'hasn't been reading' kullanılır."
+      },
+      {
+        "en": "Ava hasn't reading her new book before sleep since last Monday.",
+        "pron": "EYvı HEzınt Rİİding hör nyuu buk biFOOR sliip sins lest MANdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Ava haven't been reading her new book before sleep since last Monday.",
+        "pron": "EYvı HEvınt biin Rİİding hör nyuu buk biFOOR sliip sins lest MANdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Ava' tekil özne ('she') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Ava hasn't read her new book before sleep since last Monday.",
+        "pron": "EYvı HEzınt red hör nyuu buk biFOOR sliip sins lest MANdey",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen pazartesiden bu yana süregelen geçici okuma rutini değişikliğini vurgularken Continuous ('hasn't been reading') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + gün adı' ('since last Monday') ile geçmişten bugüne süren geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since last Monday'.",
+    "expUA": "Зі словом 'since + день тижня' ('since last Monday') для опису тривалої зміни в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Dört Gündür Parkta Birlikte Koşmama (Negative Perfect Continuous Question)",
+    "tr": "Isaac ve Stella dört gündür parkta neden birlikte koşmuyorlar?",
+    "ua": "Чому́ А́йзек і Сте́лла не бі́гають ра́зом у па́рку вже чоти́ри дні?",
+    "uaPron": "çoMU AYzek i STELla ne Bİhayut RAzom u PARku vje çoTIrı dni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why aren't Isaac and Stella running together in the park for four days?",
+        "pron": "vay aarnt AYzık end STELı RAning tıGEdır in dı paark for foor deyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for four days' (dört gündür) geçmişten bugüne uzanan süreyi bildirdiği için 'aren't running' yerine 'haven't ... been running' kullanılır."
+      },
+      {
+        "en": "Why haven't Isaac and Stella running together in the park for four days?",
+        "pron": "vay HEvınt AYzık end STELı RAning tıGEdır in dı paark for foor deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why haven't Isaac and Stella been running together in the park for four days?",
+        "pron": "vay HEvınt AYzık end STELı biin RAning tıGEdır in dı paark for foor deyz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why hasn't Isaac and Stella been running together in the park for four days?",
+        "pron": "vay HEzınt AYzık end STELı biin RAning tıGEdır in dı paark for foor deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Isaac and Stella' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't Isaac and Stella run together in the park for four days?",
+        "pron": "vay HEvınt AYzık end STELı ran tıGEdır in dı paark for foor deyz",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Dört gündür süregelen koşu rutini değişikliğini sorarken Continuous ('haven't ... been running') daha doğaldır."
+      }
+    ],
+    "expTR": "'For four days' süresi boyunca devam eden olumsuz bir durumu sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about a negative situation lasting 'for four days', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про заперечну ситуацію, яка триває 'for four days', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Parkta Küçük Yeşil Ağaçlar Dikme (Perfect Continuous 'for')",
+    "tr": "Mia ve Lucas iki saattir parkta küçük yeşil ağaçlar dikiyorlar.",
+    "ua": "Мі́а та Лу́кас саджа́ють мале́нькі зеле́ні дере́ва в па́рку вже дві годи́ни.",
+    "uaPron": "Mİa ta LUkas sadJAyut maLENki zeLEni deREva v PARku vje dvi hoDInı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Mia and Lucas are planting small green trees in the park for two hours.",
+        "pron": "Mİİı end LUUkıs aar PLENting smool griin triiz in dı paark for tuu AUırz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are planting' yerine 'have been planting' kullanılır."
+      },
+      {
+        "en": "Mia and Lucas have been planting small green trees in the park for two hours.",
+        "pron": "Mİİı end LUUkıs hev biin PLENting smool griin triiz in dı paark for tuu AUırz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Mia and Lucas have planting small green trees in the park for two hours.",
+        "pron": "Mİİı end LUUkıs hev PLENting smool griin triiz in dı paark for tuu AUırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Mia and Lucas has been planting small green trees in the park for two hours.",
+        "pron": "Mİİı end LUUkıs hez biin PLENting smool griin triiz in dı paark for tuu AUırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Mia and Lucas' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Mia and Lucas have planted small green trees in the park for two hours.",
+        "pron": "Mİİı end LUUkıs hev PLENtıd smool griin triiz in dı paark for tuu AUırz",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Dikilen ağaç sayısını değil, iki saattir kesintisiz devam eden dikim sürecini vurgularken Continuous ('have been planting') daha doğaldır."
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for two hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for two hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Büyük Kahverengi Köpeği Gezdirme Yeri (Perfect Continuous 'Where')",
+    "tr": "Ebeveynlerin saat sekizden beri büyük kahverengi köpeklerini nerede gezdiriyorlar?",
+    "ua": "Де твої́ батьки́ вигу́люють свого́ вели́кого кори́чневого соба́ку з восьмої годи́ни?",
+    "uaPron": "de tvoYİ batKI vıHUlyuyut svoHO veLIkoho koRIÇnevoho soBAku z VOSmoyi hoDInı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where are your parents walking their big brown dog since eight o'clock?",
+        "pron": "veer aar yor PErınts VAAking deer big braun dog sins eyt ıKLAK",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since eight o'clock' (saat sekizden beri) başlangıç zamanı verildiğinde 'are your parents walking' yerine 'have your parents been walking' kullanılır."
+      },
+      {
+        "en": "Where your parents have been walking their big brown dog since eight o'clock?",
+        "pron": "veer yor PErınts hev biin VAAking deer big braun dog sins eyt ıKLAK",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('your parents') önce gelmelidir."
+      },
+      {
+        "en": "Where has your parents been walking their big brown dog since eight o'clock?",
+        "pron": "veer hez yor PErınts biin VAAking deer big braun dog sins eyt ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your parents' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Where have your parents been walking their big brown dog since eight o'clock?",
+        "pron": "veer hev yor PErınts biin VAAking deer big braun dog sins eyt ıKLAK",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where have your parents walked their big brown dog since eight o'clock?",
+        "pron": "veer hev yor PErınts vaakt deer big braun dog sins eyt ıKLAK",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Saat sekizden bu yana devam eden yürüyüş sürecini sorarken Continuous ('have your parents been walking') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + saat' ('since eight o'clock') ile başlayıp hâlâ süren bir eylemin yerini sorarken çoğul öznelerde 'Where + have + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask where an ongoing activity that started at a specific time ('since eight o'clock') is happening, use 'Where + have + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати, де відбувається тривала дія, що почалася о певній годині ('since eight o'clock'), у множині вживається 'Where + have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Şiddetli Karda Yürüme (Perfect Continuous Yes/No)",
+    "tr": "Palton çok ıslak! Şiddetli karda mı yürüyordun?",
+    "ua": "Твоє́ пальто́ ду́же мо́кре! Ти ходи́в у си́льний сніг?",
+    "uaPron": "tvoYE palTO DUje MOkre tı hoDIV u SILnıy snih",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Your coat is very wet! Have you been walking in the heavy snow?",
+        "pron": "yor kout iz VEri vet hev yuu biin VAAking in dı HEvi snou",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your coat is very wet! Are you walking in the heavy snow?",
+        "pron": "yor kout iz VEri vet aar yuu VAAking in dı HEvi snou",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Paltonun ıslak olması az önce sürmüş bir yürüyüşün gözle görülür sonucudur; 'Have you been walking' kullanılır."
+      },
+      {
+        "en": "Your coat is very wet! Have you walking in the heavy snow?",
+        "pron": "yor kout iz VEri vet hev yuu VAAking in dı HEvi snou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your coat is very wet! Has you been walking in the heavy snow?",
+        "pron": "yor kout iz VEri vet hez yuu biin VAAking in dı HEvi snou",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your coat is very wet! Have you walked in the heavy snow?",
+        "pron": "yor kout iz VEri vet hev yuu vaakt in dı HEvi snou",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Islak paltonun sebebini yakın geçmişteki süregelen yürüyüşle sorarken Continuous ('Have you been walking') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel belirtinin ('Your coat is very wet') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('Your coat is very wet').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимою ознакою у теперішньому ('Your coat is very wet') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Geçen Aydan Beri Okul Geceleri Geç Film İzlememe (Negative Perfect Continuous 'since')",
+    "tr": "Owen geçen aydan beri okul geceleri geç saat filmleri izlemiyor.",
+    "ua": "О́уен не ди́виться пі́зні фі́льми у шкільні́ вечори́ з мину́лого мі́сяця.",
+    "uaPron": "Ouen ne DIvıtsya Pİzni FİLmi u şkilNİ veçoRI z mıNUloho Mİsyatsya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Owen isn't watching late movies on school nights since last month.",
+        "pron": "OUın İzınt VAçing leyt MUUviz on skuul nayts sins lest manθ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last month' (geçen aydan beri) başlangıç zamanı verildiğinde 'isn't watching' yerine 'hasn't been watching' kullanılır."
+      },
+      {
+        "en": "Owen hasn't watching late movies on school nights since last month.",
+        "pron": "OUın HEzınt VAçing leyt MUUviz on skuul nayts sins lest manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Owen haven't been watching late movies on school nights since last month.",
+        "pron": "OUın HEvınt biin VAçing leyt MUUviz on skuul nayts sins lest manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Owen' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Owen hasn't watched late movies on school nights since last month.",
+        "pron": "OUın HEzınt vaçt leyt MUUviz on skuul nayts sins lest manθ",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen aydan bu yana süren geçici akşam alışkanlığı değişikliğini anlatırken Continuous ('hasn't been watching') daha doğaldır."
+      },
+      {
+        "en": "Owen hasn't been watching late movies on school nights since last month.",
+        "pron": "OUın HEzınt biin VAçing leyt MUUviz on skuul nayts sins lest manθ",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Since + zaman' ('since last month') ile geçmişten bugüne süren geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since last month'.",
+    "expUA": "Зі словом 'since + час' ('since last month') для опису тривалої зміни звички в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - İki Haftadır Sabah Trenine Binmeme (Negative Perfect Continuous Question)",
+    "tr": "Lily iki haftadır işe gitmek için neden sabah trenine binmiyor?",
+    "ua": "Чому́ Лі́лі не ї́здить ра́нковим по́тягом на робо́ту вже два ти́жні?",
+    "uaPron": "çoMU Lİli ne YİZdıt RANkovım POtyahom na roBOtu vje dva TIJni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why isn't Lily taking the morning train to work for two weeks?",
+        "pron": "vay İzınt Lİli TEYking dı MOORning treyn tu vörk for tuu viiks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for two weeks' (iki haftadır) geçmişten bugüne uzanan süreyi bildirdiği için 'isn't taking' yerine 'hasn't ... been taking' kullanılır."
+      },
+      {
+        "en": "Why hasn't Lily taking the morning train to work for two weeks?",
+        "pron": "vay HEzınt Lİli TEYking dı MOORning treyn tu vörk for tuu viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why hasn't Lily been taking the morning train to work for two weeks?",
+        "pron": "vay HEzınt Lİli biin TEYking dı MOORning treyn tu vörk for tuu viiks",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why haven't Lily been taking the morning train to work for two weeks?",
+        "pron": "vay HEvınt Lİli biin TEYking dı MOORning treyn tu vörk for tuu viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Lily' tekil özne ('she') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Why hasn't Lily taken the morning train to work for two weeks?",
+        "pron": "vay HEzınt Lİli TEYkın dı MOORning treyn tu vörk for tuu viiks",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İki haftadır süregelen ulaşım rutini değişikliğini sorarken Continuous ('hasn't ... been taking') daha doğaldır."
+      }
+    ],
+    "expTR": "'For two weeks' süresi boyunca devam eden olumsuz bir durumu sorarken tekil öznelerde 'Why + hasn't + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about a negative situation lasting 'for two weeks', use 'Why + hasn't + singular subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про заперечну ситуацію, яка триває 'for two weeks', в однині вживається 'Why + hasn't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Sessiz Kütüphanede İngilizce Kelimeler Çalışma (Perfect Continuous 'for')",
+    "tr": "Hannah ve Oliver kırk dakikadır sessiz kütüphanede İngilizce kelimeler çalışıyorlar.",
+    "ua": "Ха́нна та О́лівер вчать англі́йські слова́ в ти́хій бібліоте́ці вже со́рок хвили́н.",
+    "uaPron": "HANna ta Oliver vçat anhLİYski sloVA v TIhiy biblioTEtsi vje SOrok hvıLIN",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Hannah and Oliver are studying English words in the quiet library for forty minutes.",
+        "pron": "HEnı end Alıvır aar STAdiing İNGgliş vördz in dı KWAYıt LAYbreri for FOORti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are studying' yerine 'have been studying' kullanılır."
+      },
+      {
+        "en": "Hannah and Oliver have studying English words in the quiet library for forty minutes.",
+        "pron": "HEnı end Alıvır hev STAdiing İNGgliş vördz in dı KWAYıt LAYbreri for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Hannah and Oliver has been studying English words in the quiet library for forty minutes.",
+        "pron": "HEnı end Alıvır hez biin STAdiing İNGgliş vördz in dı KWAYıt LAYbreri for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Hannah and Oliver' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Hannah and Oliver have been studying English words in the quiet library for forty minutes.",
+        "pron": "HEnı end Alıvır hev biin STAdiing İNGgliş vördz in dı KWAYıt LAYbreri for FOORti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Hannah and Oliver have studied English words in the quiet library for forty minutes.",
+        "pron": "HEnı end Alıvır hev STAdiid İNGgliş vördz in dı KWAYıt LAYbreri for FOORti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Ezberlenen kelime sayısını değil, kırk dakikadır kesintisiz devam eden ders çalışma sürecini vurgularken Continuous ('have been studying') daha doğaldır."
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for forty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Soğuk Köşede Kırmızı Okul Otobüsü Bekleme (Perfect Continuous 'How long')",
+    "tr": "Sophia soğuk köşede ne kadar süredir kırmızı okul otobüsünü bekliyor?",
+    "ua": "Як до́вго Софі́я чека́є на сві́й черво́ний шкільни́й авто́бус на холо́дному розі́?",
+    "uaPron": "yak DOVho soFİya çeKAye na sviy çerVOnıy şkilNIY avTObus na hoLODnomu roZİ",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "How long has Sophia been waiting for her red school bus at the cold corner?",
+        "pron": "hau long hez soFİİı biin VEYting for hör red skuul bas et dı kould KOORnır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long is Sophia waiting for her red school bus at the cold corner?",
+        "pron": "hau long iz soFİİı VEYting for hör red skuul bas et dı kould KOORnır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan bekleme süresini sorduğu için 'is Sophia waiting' yerine 'has Sophia been waiting' kullanılır."
+      },
+      {
+        "en": "How long Sophia has been waiting for her red school bus at the cold corner?",
+        "pron": "hau long soFİİı hez biin VEYting for hör red skuul bas et dı kould KOORnır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Sophia') önce gelmelidir."
+      },
+      {
+        "en": "How long have Sophia been waiting for her red school bus at the cold corner?",
+        "pron": "hau long hev soFİİı biin VEYting for hör red skuul bas et dı kould KOORnır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Sophia' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Sophia waited for her red school bus at the cold corner?",
+        "pron": "hau long hez soFİİı VEYtıd for hör red skuul bas et dı kould KOORnır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle 'How long' sorularında Continuous ('has Sophia been waiting') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir bekleme süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing wait with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість очікування в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Dışarıda Kardan Adam Yapma (Perfect Continuous Yes/No)",
+    "tr": "Ellerin çok soğuk! Dışarıda büyük bir kardan adam mı yapıyordun?",
+    "ua": "Твої́ ру́ки ду́же холо́дні! Ти ліпи́в вели́кого сніговика́ на вули́ці?",
+    "uaPron": "tvoYİ RUkı DUje hoLODni tı lıPIV veLIkoho snihovıKA na VUlıtsi",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Your hands are very cold! Are you making a big snowman outside?",
+        "pron": "yor hendz aar VEri kould aar yuu MEYking ı big SNOumen autSAYD",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Ellerin çok soğuk olması az önce sürmüş bir dış mekân aktivitesinin gözle görülür sonucudur; 'Have you been making' kullanılır."
+      },
+      {
+        "en": "Your hands are very cold! Have you making a big snowman outside?",
+        "pron": "yor hendz aar VEri kould hev yuu MEYking ı big SNOumen autSAYD",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your hands are very cold! Has you been making a big snowman outside?",
+        "pron": "yor hendz aar VEri kould hez yuu biin MEYking ı big SNOumen autSAYD",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your hands are very cold! Have you made a big snowman outside?",
+        "pron": "yor hendz aar VEri kould hev yuu meyd ı big SNOumen autSAYD",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kardan adamın bitip bitmediğini değil, ellerin soğumasına sebep olan süreci sorarken Continuous ('Have you been making') tercih edilir."
+      },
+      {
+        "en": "Your hands are very cold! Have you been making a big snowman outside?",
+        "pron": "yor hendz aar VEri kould hev yuu biin MEYking ı big SNOumen autSAYD",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel belirtinin ('Your hands are very cold') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('Your hands are very cold').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимою ознакою у теперішньому ('Your hands are very cold') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Geçen Salıdan Beri Tatlı Portakal Suyu İçmeme (Negative Perfect Continuous 'since')",
+    "tr": "Daniel geçen salıdan beri kahvaltıda tatlı portakal suyu içmiyor.",
+    "ua": "Де́ніел не п'є соло́дкий апельси́новий сік на сніда́нок із мину́лого вівто́рка.",
+    "uaPron": "DEniel ne pye soLODkıy apelSInovıy sik na sniDAnok iz mıNUloho vivTORka",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Daniel isn't drinking sweet orange juice at breakfast since last Tuesday.",
+        "pron": "DENyıl İzınt DRİNking sviit ORınc cuus et BREKfıst sins lest TUUZdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last Tuesday' (geçen salıdan beri) başlangıç zamanı verildiğinde 'isn't drinking' yerine 'hasn't been drinking' kullanılır."
+      },
+      {
+        "en": "Daniel hasn't been drinking sweet orange juice at breakfast since last Tuesday.",
+        "pron": "DENyıl HEzınt biin DRİNking sviit ORınc cuus et BREKfıst sins lest TUUZdey",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Daniel hasn't drinking sweet orange juice at breakfast since last Tuesday.",
+        "pron": "DENyıl HEzınt DRİNking sviit ORınc cuus et BREKfıst sins lest TUUZdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Daniel haven't been drinking sweet orange juice at breakfast since last Tuesday.",
+        "pron": "DENyıl HEvınt biin DRİNking sviit ORınc cuus et BREKfıst sins lest TUUZdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Daniel' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Daniel hasn't drunk sweet orange juice at breakfast since last Tuesday.",
+        "pron": "DENyıl HEzınt drank sviit ORınc cuus et BREKfıst sins lest TUUZdey",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen salıdan bu yana devam eden geçici kahvaltı alışkanlığı değişikliğini anlatırken Continuous ('hasn't been drinking') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + gün adı' ('since last Tuesday') ile geçmişten bugüne süren geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since last Tuesday'.",
+    "expUA": "Зі словом 'since + день тижня' ('since last Tuesday') для опису тривалої зміни в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Beş Gündür Küçük Köpeği Birlikte Gezdirmeme (Negative Perfect Continuous Question)",
+    "tr": "Kevin ve Emily beş gündür küçük köpeklerini neden birlikte gezdirmiyorlar?",
+    "ua": "Чому́ Ке́він і Е́мілі не вигу́люють свого́ мале́нького пе́сика ра́зом уже п'ять днів?",
+    "uaPron": "çoMU KEvin i Emili ne vıHUlyuyut svoHO maLENkoho PEsıka RAzom uJE pyat dniv",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why aren't Kevin and Emily walking their small dog together for five days?",
+        "pron": "vay aarnt KEvın end Emıli VAAking deer smool dog tıGEdır for fayv deyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for five days' (beş gündür) geçmişten bugüne uzanan süreyi bildirdiği için 'aren't walking' yerine 'haven't ... been walking' kullanılır."
+      },
+      {
+        "en": "Why haven't Kevin and Emily walking their small dog together for five days?",
+        "pron": "vay HEvınt KEvın end Emıli VAAking deer smool dog tıGEdır for fayv deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why haven't Kevin and Emily been walking their small dog together for five days?",
+        "pron": "vay HEvınt KEvın end Emıli biin VAAking deer smool dog tıGEdır for fayv deyz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why hasn't Kevin and Emily been walking their small dog together for five days?",
+        "pron": "vay HEzınt KEvın end Emıli biin VAAking deer smool dog tıGEdır for fayv deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Kevin and Emily' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't Kevin and Emily walked their small dog together for five days?",
+        "pron": "vay HEvınt KEvın end Emıli vaakt deer smool dog tıGEdır for fayv deyz",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Beş gündür süregelen yürüyüş rutini değişikliğini sorarken Continuous ('haven't ... been walking') daha doğaldır."
+      }
+    ],
+    "expTR": "'For five days' süresi boyunca devam eden olumsuz bir durumu sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about a negative situation lasting 'for five days', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про заперечну ситуацію, яка триває 'for five days', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "B1",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Mutfakta Sıcak Elmalı Turta Yapma (Perfect Continuous 'for')",
+    "tr": "Grace ve Ethan elli dakikadır mutfakta sıcak elmalı turta yapıyorlar.",
+    "ua": "Грейс та І́тан готу́ють те́плий я́блучний пирі́г на ку́хні вже п'ятдеся́т хвили́н.",
+    "uaPron": "hreys ta İtan hoTUyut TEplıy YAbluçnıy pıRİH na KUHni vje pyatdeSYAT hvıLIN",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Grace and Ethan are making warm apple pie in the kitchen for fifty minutes.",
+        "pron": "greys end İİθın aar MEYking voorm Epıl pay in dı Kİçın for FİFti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for fifty minutes' (elli dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are making' yerine 'have been making' kullanılır."
+      },
+      {
+        "en": "Grace and Ethan have making warm apple pie in the kitchen for fifty minutes.",
+        "pron": "greys end İİθın hev MEYking voorm Epıl pay in dı Kİçın for FİFti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Grace and Ethan has been making warm apple pie in the kitchen for fifty minutes.",
+        "pron": "greys end İİθın hez biin MEYking voorm Epıl pay in dı Kİçın for FİFti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Grace and Ethan' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Grace and Ethan have made warm apple pie in the kitchen for fifty minutes.",
+        "pron": "greys end İİθın hev meyd voorm Epıl pay in dı Kİçın for FİFti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Turtanın tamamlandığını değil, elli dakikadır kesintisiz devam eden hazırlık ve pişirme sürecini vurgularken Continuous ('have been making') daha doğaldır."
+      },
+      {
+        "en": "Grace and Ethan have been making warm apple pie in the kitchen for fifty minutes.",
+        "pron": "greys end İİθın hev biin MEYking voorm Epıl pay in dı Kİçın for FİFti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for fifty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for fifty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for fifty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Müzik Okulu Dışında Bekleme Süresi (Perfect Continuous 'How long')",
+    "tr": "Ryan müzik okulunun dışında ne kadar süredir küçük kız kardeşini bekliyor?",
+    "ua": "Як до́вго Ра́ян чека́є на свою́ моло́дшу сестру́ бі́ля музи́чної шко́ли?",
+    "uaPron": "yak DOVho RAyan çeKAye na svoYU moLODşu sesTRU Bİlya muZIÇnoyi ŞKOlı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "How long is Ryan waiting for his younger sister outside the music school?",
+        "pron": "hau long iz RAYın VEYting for hiz YANGgır SİStır autSAYD dı MYUUzik skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan bekleme süresini sorduğu için 'is Ryan waiting' yerine 'has Ryan been waiting' kullanılır."
+      },
+      {
+        "en": "How long Ryan has been waiting for his younger sister outside the music school?",
+        "pron": "hau long RAYın hez biin VEYting for hiz YANGgır SİStır autSAYD dı MYUUzik skuul",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Ryan') önce gelmelidir."
+      },
+      {
+        "en": "How long has Ryan been waiting for his younger sister outside the music school?",
+        "pron": "hau long hez RAYın biin VEYting for hiz YANGgır SİStır autSAYD dı MYUUzik skuul",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long have Ryan been waiting for his younger sister outside the music school?",
+        "pron": "hau long hev RAYın biin VEYting for hiz YANGgır SİStır autSAYD dı MYUUzik skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Ryan' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Ryan waited for his younger sister outside the music school?",
+        "pron": "hau long hez RAYın VEYtıd for hiz YANGgır SİStır autSAYD dı MYUUzik skuul",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle 'How long' sorularında Continuous ('has Ryan been waiting') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir bekleme süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing wait with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість очікування в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Yukarıya Ağır Kitap Taşıma (Perfect Continuous Yes/No)",
+    "tr": "Kolların çok yorgun! Yukarıya ağır kitaplar mı taşıyordun?",
+    "ua": "Твої́ ру́ки ду́же вто́млені! Ти но́сив важкі́ кни́ги наго́ру?",
+    "uaPron": "tvoYİ RUkı DUje VTOMleni tı NOsıv vajKİ KNIhı naHOru",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Your arms are very tired! Have you been carrying heavy books upstairs?",
+        "pron": "yor aarmz aar VEri tayrd hev yuu biin KEriing HEvi buks apSTEERZ",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your arms are very tired! Are you carrying heavy books upstairs?",
+        "pron": "yor aarmz aar VEri tayrd aar yuu KEriing HEvi buks apSTEERZ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Kolların yorgun olması az önce sürmüş bir taşıma eforunun gözle görülür sonucudur; 'Have you been carrying' kullanılır."
+      },
+      {
+        "en": "Your arms are very tired! Have you carrying heavy books upstairs?",
+        "pron": "yor aarmz aar VEri tayrd hev yuu KEriing HEvi buks apSTEERZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your arms are very tired! Has you been carrying heavy books upstairs?",
+        "pron": "yor aarmz aar VEri tayrd hez yuu biin KEriing HEvi buks apSTEERZ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your arms are very tired! Have you carried heavy books upstairs?",
+        "pron": "yor aarmz aar VEri tayrd hev yuu KEriid HEvi buks apSTEERZ",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kaç kitap taşındığını değil, kollardaki yorgunluğa sebep olan fiziksel hareket sürecini sorarken Continuous ('Have you been carrying') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel belirtinin ('Your arms are very tired') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('Your arms are very tired').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимою ознакою у теперішньому ('Your arms are very tired') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Geçen Perşembeden Beri Sıcak Çikolata İçmeme (Negative Perfect Continuous 'since')",
+    "tr": "Stella geçen perşembeden beri okuldan sonra tatlı sıcak çikolata içmiyor.",
+    "ua": "Сте́лла не п'є соло́дкий гаря́чий шокола́д пі́сля шко́ли з мину́лого четве́рга.",
+    "uaPron": "STELla ne pye soLODkıy haRYAçıy şokoLAD PİSlya ŞKOlı z mıNUloho çetVERha",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Stella isn't drinking sweet hot chocolate after school since last Thursday.",
+        "pron": "STELı İzınt DRİNking sviit hat ÇAAklıt EFtır skuul sins lest ΘÖRZdey",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last Thursday' (geçen perşembeden beri) başlangıç zamanı verildiğinde 'isn't drinking' yerine 'hasn't been drinking' kullanılır."
+      },
+      {
+        "en": "Stella hasn't drinking sweet hot chocolate after school since last Thursday.",
+        "pron": "STELı HEzınt DRİNking sviit hat ÇAAklıt EFtır skuul sins lest ΘÖRZdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Stella haven't been drinking sweet hot chocolate after school since last Thursday.",
+        "pron": "STELı HEvınt biin DRİNking sviit hat ÇAAklıt EFtır skuul sins lest ΘÖRZdey",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Stella' tekil özne ('she') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Stella hasn't been drinking sweet hot chocolate after school since last Thursday.",
+        "pron": "STELı HEzınt biin DRİNking sviit hat ÇAAklıt EFtır skuul sins lest ΘÖRZdey",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Stella hasn't drunk sweet hot chocolate after school since last Thursday.",
+        "pron": "STELı HEzınt drank sviit hat ÇAAklıt EFtır skuul sins lest ΘÖRZdey",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen perşembeden bu yana süren geçici içecek alışkanlığı değişikliğini anlatırken Continuous ('hasn't been drinking') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + gün adı' ('since last Thursday') ile geçmişten bugüne süren geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since last Thursday'.",
+    "expUA": "Зі словом 'since + день тижня' ('since last Thursday') для опису тривалої зміни в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - Altı Gündür İki Köpeği Birlikte Gezdirmeme (Negative Perfect Continuous Question)",
+    "tr": "David ve Clara altı gündür iki köpeklerini neden birlikte gezdirmiyorlar?",
+    "ua": "Чому́ Де́від і Кла́ра не вигу́люють свої́х двох соба́к ра́зом уже шість днів?",
+    "uaPron": "çoMU DEvid i KLAra ne vıHUlyuyut svoYİH dvoh soBAK RAzom uJE şist dniv",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Why aren't David and Clara walking their two dogs together for six days?",
+        "pron": "vay aarnt DEYvıd end KLErı VAAking deer tuu dogz tıGEdır for siks deyz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for six days' (altı gündür) geçmişten bugüne uzanan süreyi bildirdiği için 'aren't walking' yerine 'haven't ... been walking' kullanılır."
+      },
+      {
+        "en": "Why haven't David and Clara been walking their two dogs together for six days?",
+        "pron": "vay HEvınt DEYvıd end KLErı biin VAAking deer tuu dogz tıGEdır for siks deyz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why haven't David and Clara walking their two dogs together for six days?",
+        "pron": "vay HEvınt DEYvıd end KLErı VAAking deer tuu dogz tıGEdır for siks deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why hasn't David and Clara been walking their two dogs together for six days?",
+        "pron": "vay HEzınt DEYvıd end KLErı biin VAAking deer tuu dogz tıGEdır for siks deyz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'David and Clara' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't David and Clara walked their two dogs together for six days?",
+        "pron": "vay HEvınt DEYvıd end KLErı vaakt deer tuu dogz tıGEdır for siks deyz",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Altı gündür süregelen yürüyüş rutini değişikliğini sorarken Continuous ('haven't ... been walking') daha doğaldır."
+      }
+    ],
+    "expTR": "'For six days' süresi boyunca devam eden olumsuz bir durumu sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about a negative situation lasting 'for six days', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про заперечну ситуацію, яка триває 'for six days', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Okuldan Sonra Büyük Sınıfı Temizleme (Perfect Continuous 'for')",
+    "tr": "Jack ve Nora kırk dakikadır okuldan sonra büyük sınıfı temizliyorlar.",
+    "ua": "Джек і Но́ра прибира́ють вели́кий клас пі́сля шко́ли вже со́рок хвили́н.",
+    "uaPron": "djek i NOra prıbıRAyut veLIkıy klas PİSlya ŞKOlı vje SOrok hvıLIN",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Jack and Nora have been cleaning the big classroom after school for forty minutes.",
+        "pron": "cek end NOOrı hev biin KLİİning dı big KLESruum EFtır skuul for FOORti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Jack and Nora are cleaning the big classroom after school for forty minutes.",
+        "pron": "cek end NOOrı aar KLİİning dı big KLESruum EFtır skuul for FOORti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are cleaning' yerine 'have been cleaning' kullanılır."
+      },
+      {
+        "en": "Jack and Nora have cleaning the big classroom after school for forty minutes.",
+        "pron": "cek end NOOrı hev KLİİning dı big KLESruum EFtır skuul for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Jack and Nora has been cleaning the big classroom after school for forty minutes.",
+        "pron": "cek end NOOrı hez biin KLİİning dı big KLESruum EFtır skuul for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Jack and Nora' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Jack and Nora have cleaned the big classroom after school for forty minutes.",
+        "pron": "cek end NOOrı hev kliind dı big KLESruum EFtır skuul for FOORti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İşin tamamlandığını değil, kırk dakikadır kesintisiz devam eden temizlik sürecini vurgularken Continuous ('have been cleaning') daha doğaldır."
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for forty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Büyük Kız Kardeşi Bekleme Yeri (Perfect Continuous 'Where')",
+    "tr": "Elena saat dörtten beri büyük kız kardeşini nerede bekliyor?",
+    "ua": "Де Еле́на чека́є на свою́ ста́ршу сестру́ з четве́ртої годи́ни?",
+    "uaPron": "de eLEna çeKAye na svoYU STARşu sesTRU z çetVERtoyi hoDInı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where is Elena waiting for her older sister since four o'clock?",
+        "pron": "veer iz eLEYnı VEYting for hör OULdır SİStır sins foor ıKLAK",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since four o'clock' (saat dörtten beri) başlangıç zamanı verildiğinde 'is Elena waiting' yerine 'has Elena been waiting' kullanılır."
+      },
+      {
+        "en": "Where Elena has been waiting for her older sister since four o'clock?",
+        "pron": "veer eLEYnı hez biin VEYting for hör OULdır SİStır sins foor ıKLAK",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Elena') önce gelmelidir."
+      },
+      {
+        "en": "Where have Elena been waiting for her older sister since four o'clock?",
+        "pron": "veer hev eLEYnı biin VEYting for hör OULdır SİStır sins foor ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Elena' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Where has Elena been waiting for her older sister since four o'clock?",
+        "pron": "veer hez eLEYnı biin VEYting for hör OULdır SİStır sins foor ıKLAK",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where has Elena waited for her older sister since four o'clock?",
+        "pron": "veer hez eLEYnı VEYtıd for hör OULdır SİStır sins foor ıKLAK",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle 'since four o'clock' eşliğinde Continuous ('has Elena been waiting') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + saat' ('since four o'clock') ile başlayıp hâlâ süren bir bekleme eyleminin yerini sorarken tekil öznelerde 'Where + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask where an ongoing wait that started at a specific time ('since four o'clock') is happening, use 'Where + has + singular subject + been + V-ing?'.",
+    "expUA": "Щоб запитати, де триває очікування, яке почалося о певній годині ('since four o'clock'), в однині вживається 'Where + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Görünen İz ve Yağmurda Futbol Oynama (Perfect Continuous Yes/No)",
+    "tr": "Kıyafetlerin çok kirli! Yağmurda futbol mu oynuyordun?",
+    "ua": "Тві́й о́дяг ду́же брудни́й! Ти грав у футбо́л під доще́м?",
+    "uaPron": "tviy Odyah DUje brudNIY tı hrav u futBOL pid doşÇEM",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Your clothes are very dirty! Are you playing soccer in the rain?",
+        "pron": "yor kloudz aar VEri DÖRti aar yuu PLEYing SAkır in dı reyn",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: Kıyafetlerin kirli olması az önce sürmüş bir oyunun gözle görülür sonucudur; 'Have you been playing' kullanılır."
+      },
+      {
+        "en": "Your clothes are very dirty! Have you been playing soccer in the rain?",
+        "pron": "yor kloudz aar VEri DÖRti hev yuu biin PLEYing SAkır in dı reyn",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Your clothes are very dirty! Have you playing soccer in the rain?",
+        "pron": "yor kloudz aar VEri DÖRti hev yuu PLEYing SAkır in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have you' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Your clothes are very dirty! Has you been playing soccer in the rain?",
+        "pron": "yor kloudz aar VEri DÖRti hez yuu biin PLEYing SAkır in dı reyn",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'you' öznesi ile 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Your clothes are very dirty! Have you played soccer in the rain?",
+        "pron": "yor kloudz aar VEri DÖRti hev yuu pleyd SAkır in dı reyn",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kirli kıyafetlerin sebebini yakın geçmişteki hareketli oyun süreciyle sorarken Continuous ('Have you been playing') tercih edilir."
+      }
+    ],
+    "expTR": "Şu an gözle görülen fiziksel belirtinin ('Your clothes are very dirty') sebebini yakın geçmişteki bir aktiviteyle sorarken 'Have/Has + özne + been + V-ing?' kullanılır.",
+    "expEN": "Use 'Have/Has + subject + been + V-ing?' to ask about a recent continuous activity behind visible physical evidence ('Your clothes are very dirty').",
+    "expUA": "Для запитань про нещодавню тривалу дію з видимою ознакою у теперішньому ('Your clothes are very dirty') вживається 'Have/Has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumsuz Süreç - Geçen Aydan Beri Okula Eski Yeşil Bisikletle Gitmeme (Negative Perfect Continuous 'since')",
+    "tr": "Lucas geçen aydan beri okula eski yeşil bisikletiyle gitmiyor.",
+    "ua": "Лу́кас не ї́здить до шко́ли свої́м стари́м зеле́ним велосипе́дом із мину́лого мі́сяця.",
+    "uaPron": "LUkas ne YİZdıt do ŞKOlı svoYİM staRIM zeLEnım velosıPEdom iz mıNUloho Mİsyatsya",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Lucas isn't riding his old green bike to school since last month.",
+        "pron": "LUUkıs İzınt RAYding hiz ould griin bayk tu skuul sins lest manθ",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since last month' (geçen aydan beri) başlangıç zamanı verildiğinde 'isn't riding' yerine 'hasn't been riding' kullanılır."
+      },
+      {
+        "en": "Lucas hasn't riding his old green bike to school since last month.",
+        "pron": "LUUkıs HEzınt RAYding hiz ould griin bayk tu skuul sins lest manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous yapısında 'hasn't' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Lucas haven't been riding his old green bike to school since last month.",
+        "pron": "LUUkıs HEvınt biin RAYding hiz ould griin bayk tu skuul sins lest manθ",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Lucas' tekil özne ('he') olduğu için 'haven't' değil 'hasn't' kullanılır."
+      },
+      {
+        "en": "Lucas hasn't ridden his old green bike to school since last month.",
+        "pron": "LUUkıs HEzınt Rİdın hiz ould griin bayk tu skuul sins lest manθ",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Geçen aydan bu yana süregelen geçici ulaşım alışkanlığı değişikliğini anlatırken Continuous ('hasn't been riding') daha doğaldır."
+      },
+      {
+        "en": "Lucas hasn't been riding his old green bike to school since last month.",
+        "pron": "LUUkıs HEzınt biin RAYding hiz ould griin bayk tu skuul sins lest manθ",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Since + zaman' ('since last month') ile geçmişten bugüne süren geçici durumları anlatırken tekil öznelerde 'hasn't been + V-ing' kullanılır.",
+    "expEN": "Use 'hasn't been + V-ing' with singular subjects to describe an ongoing temporary change 'since last month'.",
+    "expUA": "Зі словом 'since + час' ('since last month') для опису тривалої зміни звички в однині вживається 'hasn't been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Olumsuz Soru - İki Haftadır Evde Birlikte Ders Çalışmama (Negative Perfect Continuous Question)",
+    "tr": "Sophie ve Maya iki haftadır evde neden birlikte ders çalışmıyorlar?",
+    "ua": "Чому́ Со́фі та Ма́я не вча́ться ра́зом удо́ма вже два ти́жні?",
+    "uaPron": "çoMU SOfi ta MAya ne VÇATsya RAzom uDOma vje dva TIJni",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Why aren't Sophie and Maya studying together at home for two weeks?",
+        "pron": "vay aarnt SOUfi end MAYı STAdiing tıGEdır et houm for tuu viiks",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for two weeks' (iki haftadır) geçmişten bugüne uzanan süreyi bildirdiği için 'aren't studying' yerine 'haven't ... been studying' kullanılır."
+      },
+      {
+        "en": "Why haven't Sophie and Maya studying together at home for two weeks?",
+        "pron": "vay HEvınt SOUfi end MAYı STAdiing tıGEdır et houm for tuu viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Olumsuz Present Perfect Continuous sorusunda özneden sonra mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Why haven't Sophie and Maya been studying together at home for two weeks?",
+        "pron": "vay HEvınt SOUfi end MAYı biin STAdiing tıGEdır et houm for tuu viiks",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Why hasn't Sophie and Maya been studying together at home for two weeks?",
+        "pron": "vay HEzınt SOUfi end MAYı biin STAdiing tıGEdır et houm for tuu viiks",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Sophie and Maya' çoğul özne ('they') olduğu için 'hasn't' değil 'haven't' kullanılır."
+      },
+      {
+        "en": "Why haven't Sophie and Maya studied together at home for two weeks?",
+        "pron": "vay HEvınt SOUfi end MAYı STAdiid tıGEdır et houm for tuu viiks",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İki haftadır süregelen ders çalışma rutini değişikliğini sorarken Continuous ('haven't ... been studying') daha doğaldır."
+      }
+    ],
+    "expTR": "'For two weeks' süresi boyunca devam eden olumsuz bir durumu sorarken çoğul öznelerde 'Why + haven't + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about a negative situation lasting 'for two weeks', use 'Why + haven't + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про заперечну ситуацію, яка триває 'for two weeks', у множині вживається 'Why + haven't + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Küçük Bahçeyi Temizleme (Perfect Continuous 'for')",
+    "tr": "Noah ve Chloe kırk dakikadır küçük bahçeyi temizliyorlar.",
+    "ua": "Но́а та Хло́я прибира́ють мале́нький сад уже со́рок хвили́н.",
+    "uaPron": "NOa ta HLOya prıbıRAyut maLENkıy sad uJE SOrok hvıLIN",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Noah and Chloe are cleaning the small garden for forty minutes.",
+        "pron": "NOUı end KLOUi aar KLİİning dı smool GAARdın for FOORti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are cleaning' yerine 'have been cleaning' kullanılır."
+      },
+      {
+        "en": "Noah and Chloe have cleaning the small garden for forty minutes.",
+        "pron": "NOUı end KLOUi hev KLİİning dı smool GAARdın for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Noah and Chloe has been cleaning the small garden for forty minutes.",
+        "pron": "NOUı end KLOUi hez biin KLİİning dı smool GAARdın for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Noah and Chloe' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Noah and Chloe have cleaned the small garden for forty minutes.",
+        "pron": "NOUı end KLOUi hev kliind dı smool GAARdın for FOORti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İşin tamamlandığını değil, kırk dakikadır kesintisiz devam eden temizlik sürecini vurgularken Continuous ('have been cleaning') daha doğaldır."
+      },
+      {
+        "en": "Noah and Chloe have been cleaning the small garden for forty minutes.",
+        "pron": "NOUı end KLOUi hev biin KLİİning dı smool GAARdın for FOORti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for forty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Okulun Yakınında Arkadaş Bekleme Süresi (Perfect Continuous 'How long')",
+    "tr": "Ava okulun yakınında ne kadar süredir arkadaşını bekliyor?",
+    "ua": "Як до́вго А́ва чека́є на свою́ по́другу бі́ля шко́ли?",
+    "uaPron": "yak DOVho Ava çeKAye na svoYU POdruhu Bİlya ŞKOlı",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How long is Ava waiting for her friend near the school?",
+        "pron": "hau long iz EYvı VEYting for hör frend niır dı skuul",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan bekleme süresini sorduğu için 'is Ava waiting' yerine 'has Ava been waiting' kullanılır."
+      },
+      {
+        "en": "How long has Ava been waiting for her friend near the school?",
+        "pron": "hau long hez EYvı biin VEYting for hör frend niır dı skuul",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long Ava has been waiting for her friend near the school?",
+        "pron": "hau long EYvı hez biin VEYting for hör frend niır dı skuul",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Ava') önce gelmelidir."
+      },
+      {
+        "en": "How long have Ava been waiting for her friend near the school?",
+        "pron": "hau long hev EYvı biin VEYting for hör frend niır dı skuul",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Ava' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Ava waited for her friend near the school?",
+        "pron": "hau long hez EYvı VEYtıd for hör frend niır dı skuul",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle 'How long' sorularında Continuous ('has Ava been waiting') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir bekleme süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing wait with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість очікування в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Saat İkiden Beri Komik Filmler İzleme (Perfect Continuous Yes/No)",
+    "tr": "Liam ve Zoe saat ikiden beri komik filmler mi izliyorlar?",
+    "ua": "Лі́ам і Зо́ї ди́вляться смішні́ фі́льми з другої годи́ни?",
+    "uaPron": "Lİam i ZOyi DIvlyatsya smişNİ FİLmi z DRUhoyi hoDInı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Are Liam and Zoe watching funny movies since two o'clock?",
+        "pron": "aar Lİİım end ZOUi VAçing FAni MUUviz sins tuu ıKLAK",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since two o'clock' (saat ikiden beri) başlangıç zamanı verildiğinde 'Are Liam and Zoe watching' yerine 'Have Liam and Zoe been watching' kullanılır."
+      },
+      {
+        "en": "Have Liam and Zoe watching funny movies since two o'clock?",
+        "pron": "hev Lİİım end ZOUi VAçing FAni MUUviz sins tuu ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have Liam and Zoe' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Has Liam and Zoe been watching funny movies since two o'clock?",
+        "pron": "hez Lİİım end ZOUi biin VAçing FAni MUUviz sins tuu ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Liam and Zoe' çoğul özne ('they') olduğu için 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Have Liam and Zoe been watching funny movies since two o'clock?",
+        "pron": "hev Lİİım end ZOUi biin VAçing FAni MUUviz sins tuu ıKLAK",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Have Liam and Zoe watched funny movies since two o'clock?",
+        "pron": "hev Lİİım end ZOUi vaçt FAni MUUviz sins tuu ıKLAK",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Saat ikiden beri devam eden film izleme sürecini sorarken Continuous ('Have Liam and Zoe been watching') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + saat' ('since two o'clock') ile başlayıp hâlâ süren bir aktiviteyi sorarken çoğul öznelerde 'Have + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask about an ongoing activity that started 'since two o'clock', use 'Have + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалу дію, яка почалася о другій годині ('since two o'clock'), у множині вживається 'Have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Sabahtan Beri Bahçede Beyaz Ayakkabı Yıkama (Perfect Continuous 'since')",
+    "tr": "Ethan sabahtan beri bahçede beyaz ayakkabılarını yıkıyor.",
+    "ua": "І́тан ми́є свої́ бі́лі череви́ки у дворі́ з ра́нку.",
+    "uaPron": "İtan MIye svoYİ Bİli çereVIkı u dvoRİ z RANku",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Ethan has been washing his white shoes in the yard since morning.",
+        "pron": "İİθın hez biin VAşing hiz vayt şuuz in dı yaard sins MOORning",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Ethan is washing his white shoes in the yard since morning.",
+        "pron": "İİθın iz VAşing hiz vayt şuuz in dı yaard sins MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'is washing' yerine 'has been washing' kullanılır."
+      },
+      {
+        "en": "Ethan has washing his white shoes in the yard since morning.",
+        "pron": "İİθın hez VAşing hiz vayt şuuz in dı yaard sins MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Ethan have been washing his white shoes in the yard since morning.",
+        "pron": "İİθın hev biin VAşing hiz vayt şuuz in dı yaard sins MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Ethan' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Ethan has washed his white shoes in the yard since morning.",
+        "pron": "İİθın hez vaşt hiz vayt şuuz in dı yaard sins MOORning",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İşin bittiğini değil, sabahtan beri devam eden yıkama sürecini vurgularken Continuous ('has been washing') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + zaman' ('since morning') ile başlayıp hâlâ devam eden eylemlerde tekil öznelerle 'has been + V-ing' kullanılır.",
+    "expEN": "For ongoing activities that started 'since morning', use 'has been + V-ing' with singular subjects.",
+    "expUA": "Для тривалих дій, що почалися з ранку ('since morning'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Bir Saattir Bisiklet Sürme Yeri (Perfect Continuous 'Where')",
+    "tr": "Stella ve Ben bir saattir bisikletlerini nerede sürüyorlar?",
+    "ua": "Де Сте́лла та Бен ката́ються на свої́х велосипе́дах уже годи́ну?",
+    "uaPron": "de STELla ta ben kaTAyutsya na svoYİH velosıPEdah uJE hoDInu",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Where are Stella and Ben riding their bikes for an hour?",
+        "pron": "veer aar STELı end ben RAYding deer bayks for en AUır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for an hour' (bir saattir) geçmişten ana uzanan süreyi bildirdiği için 'are ... riding' yerine 'have ... been riding' kullanılır."
+      },
+      {
+        "en": "Where Stella and Ben have been riding their bikes for an hour?",
+        "pron": "veer STELı end ben hev biin RAYding deer bayks for en AUır",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('Stella and Ben') önce gelmelidir."
+      },
+      {
+        "en": "Where have Stella and Ben been riding their bikes for an hour?",
+        "pron": "veer hev STELı end ben biin RAYding deer bayks for en AUır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where has Stella and Ben been riding their bikes for an hour?",
+        "pron": "veer hez STELı end ben biin RAYding deer bayks for en AUır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Stella and Ben' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Where have Stella and Ben ridden their bikes for an hour?",
+        "pron": "veer hev STELı end ben Rİdın deer bayks for en AUır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Bir saattir devam eden bisiklet sürme sürecini sorarken Continuous ('have ... been riding') daha doğaldır."
+      }
+    ],
+    "expTR": "'For + süre' ('for an hour') ile devam eden bir eylemin yerini sorarken çoğul öznelerde 'Where + have + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask where an ongoing activity has been happening 'for an hour', use 'Where + have + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати, де триває дія протягом години ('for an hour'), у множині вживається 'Where + have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Kütüphanede Yeni Kitaplar Okuma (Perfect Continuous 'for')",
+    "tr": "Claire ve Daniel iki saattir kütüphanede yeni kitaplar okuyorlar.",
+    "ua": "Клер і Де́ніел чита́ють нові́ кни́ги в бібліоте́ці вже дві годи́ни.",
+    "uaPron": "kler i DEniel çıTAyut noVİ KNIhı v biblioTEtsi vje dvi hoDInı",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Claire and Daniel are reading new books in the library for two hours.",
+        "pron": "kleır end DENyıl aar Rİİding nyuu buks in dı LAYbreri for tuu AUırz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are reading' yerine 'have been reading' kullanılır."
+      },
+      {
+        "en": "Claire and Daniel have reading new books in the library for two hours.",
+        "pron": "kleır end DENyıl hev Rİİding nyuu buks in dı LAYbreri for tuu AUırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Claire and Daniel has been reading new books in the library for two hours.",
+        "pron": "kleır end DENyıl hez biin Rİİding nyuu buks in dı LAYbreri for tuu AUırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Claire and Daniel' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Claire and Daniel have been reading new books in the library for two hours.",
+        "pron": "kleır end DENyıl hev biin Rİİding nyuu buks in dı LAYbreri for tuu AUırz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Claire and Daniel have read new books in the library for two hours.",
+        "pron": "kleır end DENyıl hev red nyuu buks in dı LAYbreri for tuu AUırz",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Tamamlanan kitap sayısını değil, iki saattir kesintisiz devam eden okuma sürecini vurgularken Continuous ('have been reading') daha doğaldır."
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for two hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for two hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Okul Otobüsünü Bekleme Süresi (Perfect Continuous 'How long')",
+    "tr": "Grace bugün ne kadar süredir okul otobüsünü bekliyor?",
+    "ua": "Як до́вго Грейс чека́є на шкільни́й авто́бус сього́дні?",
+    "uaPron": "yak DOVho hreys çeKAye na şkilNIY avTObus syoHODni",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "How long has Grace been waiting for the school bus today?",
+        "pron": "hau long hez greys biin VEYting for dı skuul bas tıDEY",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long is Grace waiting for the school bus today?",
+        "pron": "hau long iz greys VEYting for dı skuul bas tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan bekleme süresini sorduğu için 'is Grace waiting' yerine 'has Grace been waiting' kullanılır."
+      },
+      {
+        "en": "How long Grace has been waiting for the school bus today?",
+        "pron": "hau long greys hez biin VEYting for dı skuul bas tıDEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Grace') önce gelmelidir."
+      },
+      {
+        "en": "How long have Grace been waiting for the school bus today?",
+        "pron": "hau long hev greys biin VEYting for dı skuul bas tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Grace' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Grace waited for the school bus today?",
+        "pron": "hau long hez greys VEYtıd for dı skuul bas tıDEY",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle 'How long' sorularında Continuous ('has Grace been waiting') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir bekleme süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing wait with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість очікування в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Saat Dokuzdan Beri Müzik Çalma (Perfect Continuous Yes/No)",
+    "tr": "Kız kardeşlerin saat dokuzdan beri oturma odasında müzik mi çalıyorlar?",
+    "ua": "Твої́ се́стри гра́ють му́зику у віта́льні з дев'я́тої годи́ни?",
+    "uaPron": "tvoYİ SEstrı HRAyut MUzıku u viTALni z devYAtoyi hoDInı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Are your sisters playing music in the living room since nine o'clock?",
+        "pron": "aar yor SİStırz PLEYing MYUUzik in dı Lİving ruum sins nayn ıKLAK",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since nine o'clock' (saat dokuzdan beri) başlangıç zamanı verildiğinde 'Are your sisters playing' yerine 'Have your sisters been playing' kullanılır."
+      },
+      {
+        "en": "Have your sisters playing music in the living room since nine o'clock?",
+        "pron": "hev yor SİStırz PLEYing MYUUzik in dı Lİving ruum sins nayn ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have your sisters' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Has your sisters been playing music in the living room since nine o'clock?",
+        "pron": "hez yor SİStırz biin PLEYing MYUUzik in dı Lİving ruum sins nayn ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your sisters' çoğul özne ('they') olduğu için 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Have your sisters played music in the living room since nine o'clock?",
+        "pron": "hev yor SİStırz pleyd MYUUzik in dı Lİving ruum sins nayn ıKLAK",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Saat dokuzdan beri kesintisiz devam eden müzik çalma sürecini sorarken Continuous ('Have your sisters been playing') daha doğaldır."
+      },
+      {
+        "en": "Have your sisters been playing music in the living room since nine o'clock?",
+        "pron": "hev yor SİStırz biin PLEYing MYUUzik in dı Lİving ruum sins nayn ıKLAK",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "'Since + saat' ('since nine o'clock') ile başlayıp hâlâ süren bir aktiviteyi sorarken çoğul öznelerde 'Have + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask about an ongoing activity that started 'since nine o'clock', use 'Have + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалу дію, яка почалася о дев'ятій годині ('since nine o'clock'), у множині вживається 'Have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Sabahtan Beri Soğuk Bahçede Çalışma (Perfect Continuous 'since')",
+    "tr": "Babam sabah erkenden beri soğuk bahçede çalışıyor.",
+    "ua": "Мі́й ба́тько працю́є в холо́дному саду́ з ра́ннього ра́нку.",
+    "uaPron": "miy BATko praTSYUye v hoLODnomu saDU z RANnyoho RANku",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My father is working in the cold garden since early morning.",
+        "pron": "may FAadır iz VÖRking in dı kould GAARdın sins ÖRli MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since early morning' (sabah erkenden beri) başlangıç zamanı verildiğinde 'is working' yerine 'has been working' kullanılır."
+      },
+      {
+        "en": "My father has working in the cold garden since early morning.",
+        "pron": "may FAadır hez VÖRking in dı kould GAARdın sins ÖRli MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "My father has been working in the cold garden since early morning.",
+        "pron": "may FAadır hez biin VÖRking in dı kould GAARdın sins ÖRli MOORning",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My father have been working in the cold garden since early morning.",
+        "pron": "may FAadır hev biin VÖRking in dı kould GAARdın sins ÖRli MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My father' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "My father has worked in the cold garden since early morning.",
+        "pron": "may FAadır hez vörkt in dı kould GAARdın sins ÖRli MOORning",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İşin bittiğini değil, sabah erkenden beri devam eden çalışma sürecini vurgularken Continuous ('has been working') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + zaman' ('since early morning') ile başlayıp hâlâ devam eden eylemlerde tekil öznelerle 'has been + V-ing' kullanılır.",
+    "expEN": "For ongoing activities that started 'since early morning', use 'has been + V-ing' with singular subjects.",
+    "expUA": "Для тривалих дій, що почалися з раннього ранку ('since early morning'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Mutfakta Pişirme Süreci (Perfect Continuous 'What')",
+    "tr": "Kevin ve Toby otuz dakikadır mutfakta ne pişiriyorlar?",
+    "ua": "Що Ке́він і То́бі готу́ють на ку́хні вже три́дцять хвили́н?",
+    "uaPron": "şço KEvin i TObi hoTUyut na KUHni vje TRIDtsyat hvıLIN",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "What are Kevin and Toby cooking in the kitchen for thirty minutes?",
+        "pron": "vat aar KEvın end TOUbi KUking in dı Kİçın for ΘÖRti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'are ... cooking' yerine 'have ... been cooking' kullanılır."
+      },
+      {
+        "en": "What have Kevin and Toby been cooking in the kitchen for thirty minutes?",
+        "pron": "vat hev KEvın end TOUbi biin KUking in dı Kİçın for ΘÖRti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "What Kevin and Toby have been cooking in the kitchen for thirty minutes?",
+        "pron": "vat KEvın end TOUbi hev biin KUking in dı Kİçın for ΘÖRti Mİnıts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('Kevin and Toby') önce gelmelidir."
+      },
+      {
+        "en": "What has Kevin and Toby been cooking in the kitchen for thirty minutes?",
+        "pron": "vat hez KEvın end TOUbi biin KUking in dı Kİçın for ΘÖRti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Kevin and Toby' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "What have Kevin and Toby cooked in the kitchen for thirty minutes?",
+        "pron": "vat hev KEvın end TOUbi kukt in dı Kİçın for ΘÖRti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Otuz dakikadır kesintisiz devam eden yemek pişirme eylemini sorarken Continuous ('have ... been cooking') daha doğaldır."
+      }
+    ],
+    "expTR": "'For + süre' ('for thirty minutes') ile devam eden bir eylemi sorarken çoğul öznelerde 'What + have + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask what people have been cooking over a period ('for thirty minutes'), use 'What + have + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати, що люди готують протягом певного часу ('for thirty minutes'), у множині вживається 'What + have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Okulda Basketbol Oynama (Perfect Continuous 'for')",
+    "tr": "Oliver ve Mia iki saattir okulda basketbol oynuyorlar.",
+    "ua": "О́лівер і Мі́а гра́ють у баскетбо́л у шко́лі вже дві годи́ни.",
+    "uaPron": "Oliver i Mİa HRAyut u basketBOL u ŞKOli vje dvi hoDInı",
+    "correctIndex": 4,
+    "options": [
+      {
+        "en": "Oliver and Mia are playing basketball at school for two hours.",
+        "pron": "Alıvır end Mİİı aar PLEYing BEskıtbool et skuul for tuu AUırz",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are playing' yerine 'have been playing' kullanılır."
+      },
+      {
+        "en": "Oliver and Mia have playing basketball at school for two hours.",
+        "pron": "Alıvır end Mİİı hev PLEYing BEskıtbool et skuul for tuu AUırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Oliver and Mia has been playing basketball at school for two hours.",
+        "pron": "Alıvır end Mİİı hez biin PLEYing BEskıtbool et skuul for tuu AUırz",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Oliver and Mia' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Oliver and Mia have played basketball at school for two hours.",
+        "pron": "Alıvır end Mİİı hev pleyd BEskıtbool et skuul for tuu AUırz",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İki saattir kesintisiz devam eden spor sürecini vurgularken Continuous ('have been playing') daha doğaldır."
+      },
+      {
+        "en": "Oliver and Mia have been playing basketball at school for two hours.",
+        "pron": "Alıvır end Mİİı hev biin PLEYing BEskıtbool et skuul for tuu AUırz",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      }
+    ],
+    "expTR": "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "When emphasizing the duration ('for two hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    "expUA": "Коли підкреслюється тривалість ('for two hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Arkadaşa Mektup Yazma Süresi (Perfect Continuous 'How long')",
+    "tr": "Noah bugün ne kadar süredir arkadaşına mektuplar yazıyor?",
+    "ua": "Як до́вго Но́а пи́ше листи́ своє́му дру́гові сього́дні?",
+    "uaPron": "yak DOVho NOa PIşe lısTI svoYEmu DRUhovi syoHODni",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "How long is Noah writing letters to his friend today?",
+        "pron": "hau long iz NOUı RAYting LEtırz tu hiz frend tıDEY",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'How long...?' (Ne kadar süredir?) sorusu geçmişten ana uzanan yazma süresini sorduğu için 'is Noah writing' yerine 'has Noah been writing' kullanılır."
+      },
+      {
+        "en": "How long has Noah been writing letters to his friend today?",
+        "pron": "hau long hez NOUı biin RAYting LEtırz tu hiz frend tıDEY",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "How long Noah has been writing letters to his friend today?",
+        "pron": "hau long NOUı hez biin RAYting LEtırz tu hiz frend tıDEY",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'has' yardımcı fiili özneden ('Noah') önce gelmelidir."
+      },
+      {
+        "en": "How long have Noah been writing letters to his friend today?",
+        "pron": "hau long hev NOUı biin RAYting LEtırz tu hiz frend tıDEY",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Noah' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "How long has Noah written letters to his friend today?",
+        "pron": "hau long hez NOUı Rİtın LEtırz tu hiz frend tıDEY",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Mektup adedini değil, devam eden yazma sürecinin süresini 'How long' ile sorarken Continuous ('has Noah been writing') daha doğaldır."
+      }
+    ],
+    "expTR": "Hâlâ devam eden bir eylemin süresini sorarken tekil öznelerde 'How long + has + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask about the duration of an ongoing writing activity with singular subjects, use 'How long + has + subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалість написання в однині, використовується конструкція 'How long + has + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Evet/Hayır Sorusu - Saat Ondan Beri Aile Arabasını Yıkama (Perfect Continuous Yes/No)",
+    "tr": "Erkek kardeşlerin saat ondan beri aile arabasını mı yıkıyorlar?",
+    "ua": "Твої́ брати́ ми́ють сіме́йну маши́ну з деся́тої годи́ни?",
+    "uaPron": "tvoYİ braTI MIyut siMEYnu maŞInu z deSYAtoyi hoDInı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "Are your brothers washing the family car since ten o'clock?",
+        "pron": "aar yor BRAdırz VAşing dı FEmıli kaar sins ten ıKLAK",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since ten o'clock' (saat ondan beri) başlangıç zamanı verildiğinde 'Are your brothers washing' yerine 'Have your brothers been washing' kullanılır."
+      },
+      {
+        "en": "Have your brothers washing the family car since ten o'clock?",
+        "pron": "hev yor BRAdırz VAşing dı FEmıli kaar sins ten ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous sorusunda 'Have your brothers' ile '-ing' arasına mutlaka 'been' getirilmelidir."
+      },
+      {
+        "en": "Have your brothers been washing the family car since ten o'clock?",
+        "pron": "hev yor BRAdırz biin VAşing dı FEmıli kaar sins ten ıKLAK",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Has your brothers been washing the family car since ten o'clock?",
+        "pron": "hez yor BRAdırz biin VAşing dı FEmıli kaar sins ten ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'your brothers' çoğul özne ('they') olduğu için 'Has' değil 'Have' kullanılır."
+      },
+      {
+        "en": "Have your brothers washed the family car since ten o'clock?",
+        "pron": "hev yor BRAdırz vaşt dı FEmıli kaar sins ten ıKLAK",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İşin bittiğini değil, saat ondan beri devam eden yıkama sürecini sorarken Continuous ('Have your brothers been washing') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + saat' ('since ten o'clock') ile başlayıp hâlâ süren bir aktiviteyi sorarken çoğul öznelerde 'Have + özne + been + V-ing?' kullanılır.",
+    "expEN": "To ask about an ongoing activity that started 'since ten o'clock', use 'Have + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати про тривалу дію, яка почалася о десятій годині ('since ten o'clock'), у множині вживається 'Have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Eylülden Beri Yeni İngilizce Şarkılar Öğrenme (Perfect Continuous 'since')",
+    "tr": "Sophie eylülden beri okulda yeni İngilizce şarkılar öğreniyor.",
+    "ua": "Со́фі вивча́є нові́ англі́йські пісні́ у шко́лі з ве́ресня.",
+    "uaPron": "SOfi vıvÇAye noVİ anhLİYski pisNİ u ŞKOli z VEresnya",
+    "correctIndex": 0,
+    "options": [
+      {
+        "en": "Sophie has been learning new English songs at school since September.",
+        "pron": "SOUfi hez biin LÖRning nyuu İNGgliş songz et skuul sins sepTEMbır",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Sophie is learning new English songs at school since September.",
+        "pron": "SOUfi iz LÖRning nyuu İNGgliş songz et skuul sins sepTEMbır",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since September' (eylülden beri) başlangıç zamanı verildiğinde 'is learning' yerine 'has been learning' kullanılır."
+      },
+      {
+        "en": "Sophie has learning new English songs at school since September.",
+        "pron": "SOUfi hez LÖRning nyuu İNGgliş songz et skuul sins sepTEMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Sophie have been learning new English songs at school since September.",
+        "pron": "SOUfi hev biin LÖRning nyuu İNGgliş songz et skuul sins sepTEMbır",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Sophie' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Sophie has learned new English songs at school since September.",
+        "pron": "SOUfi hez lörnd nyuu İNGgliş songz et skuul sins sepTEMbır",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Öğrenilen şarkı sayısını değil, eylülden beri devam eden öğrenme sürecini vurgularken Continuous ('has been learning') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + ay adı' ('since September') ile başlayıp hâlâ devam eden eylemlerde tekil öznelerle 'has been + V-ing' kullanılır.",
+    "expEN": "For ongoing activities that started 'since September', use 'has been + V-ing' with singular subjects.",
+    "expUA": "Для тривалих дій, що почалися з вересня ('since September'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_SIMPLE",
+    "category": "Wh- Sorusu - Birlikte Koşma Yeri (Perfect Continuous 'Where')",
+    "tr": "Sam ve Zoe kırk dakikadır nerede birlikte koşuyorlar?",
+    "ua": "Де Сем і Зо́ї бі́гають ра́зом уже со́рок хвили́н?",
+    "uaPron": "de sem i ZOyi Bİhayut RAzom uJE SOrok hvıLIN",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Where are Sam and Zoe running together for forty minutes?",
+        "pron": "veer aar sem end ZOUi RAning tıGEdır for FOORti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'are ... running' yerine 'have ... been running' kullanılır."
+      },
+      {
+        "en": "Where Sam and Zoe have been running together for forty minutes?",
+        "pron": "veer sem end ZOUi hev biin RAning tıGEdır for FOORti Mİnıts",
+        "tag": "Soru Hali",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Soru cümlesinde 'have' yardımcı fiili özneden ('Sam and Zoe') önce gelmelidir."
+      },
+      {
+        "en": "Where has Sam and Zoe been running together for forty minutes?",
+        "pron": "veer hez sem end ZOUi biin RAning tıGEdır for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Sam and Zoe' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "Where have Sam and Zoe been running together for forty minutes?",
+        "pron": "veer hev sem end ZOUi biin RAning tıGEdır for FOORti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Where have Sam and Zoe run together for forty minutes?",
+        "pron": "veer hev sem end ZOUi ran tıGEdır for FOORti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kırk dakikadır kesintisiz devam eden koşu sürecini sorarken Continuous ('have ... been running') daha doğaldır."
+      }
+    ],
+    "expTR": "'For + süre' ('for forty minutes') ile devam eden bir eylemin yerini sorarken çoğul öznelerde 'Where + have + özne + been + V-ing?' kalıbı kullanılır.",
+    "expEN": "To ask where an ongoing activity has been happening 'for forty minutes', use 'Where + have + plural subject + been + V-ing?'.",
+    "expUA": "Щоб запитати, де триває дія протягом сорока хвилин ('for forty minutes'), у множині вживається 'Where + have + підмет + been + V-ing?'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Sabahtan Beri Uzun Mektuplar Yazma (Perfect Continuous 'since')",
+    "tr": "Noah sabahtan beri arkadaşına uzun mektuplar yazıyor.",
+    "ua": "Но́а пи́ше до́вгі листи́ своє́му дру́гові з ра́нку.",
+    "uaPron": "NOa PIşe DOVhi lısTI svoYEmu DRUhovi z RANku",
+    "correctIndex": 1,
+    "options": [
+      {
+        "en": "Noah is writing long letters to his friend since morning.",
+        "pron": "NOUı iz RAYting long LEtırz tu hiz frend sins MOORning",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'is writing' yerine 'has been writing' kullanılır."
+      },
+      {
+        "en": "Noah has been writing long letters to his friend since morning.",
+        "pron": "NOUı hez biin RAYting long LEtırz tu hiz frend sins MOORning",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Noah has writing long letters to his friend since morning.",
+        "pron": "NOUı hez RAYting long LEtırz tu hiz frend sins MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Noah have been writing long letters to his friend since morning.",
+        "pron": "NOUı hev biin RAYting long LEtırz tu hiz frend sins MOORning",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Noah' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Noah has written long letters to his friend since morning.",
+        "pron": "NOUı hez Rİtın long LEtırz tu hiz frend sins MOORning",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Tamamlanmış mektup sayısını değil, sabahtan beri devam eden yazma sürecini vurgularken Continuous ('has been writing') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + zaman' ('since morning') ile başlayıp hâlâ devam eden eylemlerde tekil öznelerle 'has been + V-ing' kullanılır.",
+    "expEN": "For ongoing activities that started 'since morning', use 'has been + V-ing' with singular subjects.",
+    "expUA": "Для тривалих дій, що почалися з ранку ('since morning'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Olumlu Süreç - Saat Ondan Beri Aile Arabasını Yıkama (Perfect Continuous 'since')",
+    "tr": "Erkek kardeşlerim saat ondan beri aile arabasını yıkıyorlar.",
+    "ua": "Мої́ брати́ ми́ють сіме́йну маши́ну з деся́тої годи́ни.",
+    "uaPron": "moYİ braTI MIyut siMEYnu maŞInu z deSYAtoyi hoDInı",
+    "correctIndex": 2,
+    "options": [
+      {
+        "en": "My brothers are washing the family car since ten o'clock.",
+        "pron": "may BRAdırz aar VAşing dı FEmıli kaar sins ten ıKLAK",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'since ten o'clock' (saat ondan beri) başlangıç zamanı verildiğinde 'are washing' yerine 'have been washing' kullanılır."
+      },
+      {
+        "en": "My brothers have washing the family car since ten o'clock.",
+        "pron": "may BRAdırz hev VAşing dı FEmıli kaar sins ten ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "My brothers have been washing the family car since ten o'clock.",
+        "pron": "may BRAdırz hev biin VAşing dı FEmıli kaar sins ten ıKLAK",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "My brothers has been washing the family car since ten o'clock.",
+        "pron": "may BRAdırz hez biin VAşing dı FEmıli kaar sins ten ıKLAK",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'My brothers' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        "en": "My brothers have washed the family car since ten o'clock.",
+        "pron": "may BRAdırz hev vaşt dı FEmıli kaar sins ten ıKLAK",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: İşin bittiğini değil, saat ondan beri devam eden yıkama sürecini vurgularken Continuous ('have been washing') daha doğaldır."
+      }
+    ],
+    "expTR": "'Since + saat' ('since ten o'clock') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    "expEN": "For ongoing activities that started at a specific time ('since ten o'clock'), use 'have been + V-ing' with plural subjects.",
+    "expUA": "Для тривалих дій, що почалися о певній годині ('since ten o'clock'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    "level": "A2",
+    "sentenceType": "PERFECT_CONT",
+    "category": "Wh- Özne Sorusu - Parkta Birlikte Koşma Süreci (Perfect Continuous 'Who has been')",
+    "tr": "Kim kırk dakikadır Sam ile parkta koşuyor?",
+    "ua": "Хто бі́гає в па́рку з Се́мом уже со́рок хвили́н?",
+    "uaPron": "hto Bİhaye v PARku z SEmom uJE SOrok hvıLIN",
+    "correctIndex": 3,
+    "options": [
+      {
+        "en": "Who is running in the park with Sam for forty minutes?",
+        "pron": "huu iz RAning in dı paark viθ sem for FOORti Mİnıts",
+        "tag": "Zaman Hatası",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is running' yerine 'has been running' kullanılır."
+      },
+      {
+        "en": "Who has running in the park with Sam for forty minutes?",
+        "pron": "huu hez RAning in dı paark viθ sem for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        "en": "Who have been running in the park with Sam for forty minutes?",
+        "pron": "huu hev biin RAning in dı paark viθ sem for FOORti Mİnıts",
+        "tag": "Hatalı Kalıp",
+        "tagClass": "kt-trap",
+        "whyNotTR": "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        "en": "Who has been running in the park with Sam for forty minutes?",
+        "pron": "huu hez biin RAning in dı paark viθ sem for FOORti Mİnıts",
+        "tag": "Continuous (Süren Eylem)",
+        "tagClass": "kt-pcont",
+        "whyNotTR": ""
+      },
+      {
+        "en": "Who has run in the park with Sam for forty minutes?",
+        "pron": "huu hez ran in dı paark viθ sem for FOORti Mİnıts",
+        "tag": "Zıt Yapı (Simple)",
+        "tagClass": "kt-psimple",
+        "whyNotTR": "Zıt Yapı Çeldiricisi: Kırk dakikadır kesintisiz devam eden koşu sürecini sorarken Continuous ('has been running') daha doğaldır."
+      }
+    ],
+    "expTR": "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kalır: 'Who + has been + V-ing?' kalıbı kullanılır.",
+    "expEN": "In subject questions with 'Who', 'has' and 'been' stay together: use 'Who + has been + V-ing?'.",
+    "expUA": "У питаннях до підмета зі словом 'Who' дієслова 'has' і 'been' стоять поруч: 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — PAKET (SORULAR: 85 - 89 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Sabahtan Beri Birlikte Piyano Çalışma (Perfect Continuous 'since')",
+    tr: "Elena ve David sabahtan beri birlikte piyano çalışıyorlar.",
+    ua: "Еле́на та Де́від ра́зом займа́ються на піані́но з ра́нку.",
+    uaPron: "eLEna ta DEvid RAzom zayMAyutsya na piaNİno z RANku",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Elena and David have been practicing the piano together since morning.",
+        pron: "eLEYnı end DEYvıd hev biin PREKtısing dı piEnou tıGEdır sins MOORning",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Elena and David are practicing the piano together since morning.",
+        pron: "eLEYnı end DEYvıd aar PREKtısing dı piEnou tıGEdır sins MOORning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'are practicing' yerine 'have been practicing' kullanılır."
+      },
+      {
+        en: "Elena and David have practicing the piano together since morning.",
+        pron: "eLEYnı end DEYvıd hev PREKtısing dı piEnou tıGEdır sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Elena and David has been practicing the piano together since morning.",
+        pron: "eLEYnı end DEYvıd hez biin PREKtısing dı piEnou tıGEdır sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Elena and David' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Elena and David have practiced the piano together since morning.",
+        pron: "eLEYnı end DEYvıd hev PREKtıst dı piEnou tıGEdır sins MOORning",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Sabahtan beri kesintisiz devam eden çalışma sürecini vurgularken Continuous ('have been practicing') daha doğaldır."
+      }
+    ],
+    expTR: "'Since + zaman' ('since morning') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since morning', use 'have been + V-ing' with plural subjects.",
+    expUA: "Для тривалих дій, що почалися з ранку ('since morning'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Sıcak Fırının Yakınında Bekleme Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim yirmi dakikadır sıcak fırının yakınında bekliyor?",
+    ua: "Хто чека́є бі́ля те́плої пека́рні вже два́дцять хвили́н?",
+    uaPron: "hto çeKAye Bİlya TEployi peKARni vje DVADtsyat hvıLIN",
+    correctIndex: 3,
+    options: [
+      {
+        en: "Who is waiting near the warm bakery for twenty minutes?",
+        pron: "huu iz VEYting niır dı voorm BEYkıri for TVENti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for twenty minutes' (yirmi dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has waiting near the warm bakery for twenty minutes?",
+        pron: "huu hez VEYting niır dı voorm BEYkıri for TVENti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting near the warm bakery for twenty minutes?",
+        pron: "huu hev biin VEYting niır dı voorm BEYkıri for TVENti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has been waiting near the warm bakery for twenty minutes?",
+        pron: "huu hez biin VEYting niır dı voorm BEYkıri for TVENti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who has waited near the warm bakery for twenty minutes?",
+        pron: "huu hez VEYtıd niır dı voorm BEYkıri for TVENti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing action lasting 'for twenty minutes'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалої дії вживається конструкція 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Öğleden Beri Renkli Çiçekler Çizme (Perfect Continuous 'since')",
+    tr: "Chloe ve küçük kız kardeşi öğleden beri renkli çiçekler çiziyorlar.",
+    ua: "Хло́я та її́ мале́нька сестра́ малю́ють кольоро́ві кві́ти з полу́дня.",
+    uaPron: "HLOya ta yiYİ maLENka sesTRA maLYUyut kolyoROvi KVİtı z poLUDnya",
+    correctIndex: 1,
+    options: [
+      {
+        en: "Chloe and her little sister are drawing colorful flowers since noon.",
+        pron: "KLOUi end hör Lİtıl SİStır aar DRAAing KAlırfıl FLAUırz sins nuun",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since noon' (öğleden beri) başlangıç zamanı verildiğinde 'are drawing' yerine 'have been drawing' kullanılır."
+      },
+      {
+        en: "Chloe and her little sister have been drawing colorful flowers since noon.",
+        pron: "KLOUi end hör Lİtıl SİStır hev biin DRAAing KAlırfıl FLAUırz sins nuun",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Chloe and her little sister have drawing colorful flowers since noon.",
+        pron: "KLOUi end hör Lİtıl SİStır hev DRAAing KAlırfıl FLAUırz sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Chloe and her little sister has been drawing colorful flowers since noon.",
+        pron: "KLOUi end hör Lİtıl SİStır hez biin DRAAing KAlırfıl FLAUırz sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Chloe and her little sister' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Chloe and her little sister have drawn colorful flowers since noon.",
+        pron: "KLOUi end hör Lİtıl SİStır hev droon KAlırfıl FLAUırz sins nuun",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Tamamlanmış resim sayısını değil, öğleden beri devam eden çizim sürecini vurgularken Continuous ('have been drawing') daha doğaldır."
+      }
+    ],
+    expTR: "'Since + zaman' ('since noon') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since noon', use 'have been + V-ing' with plural subjects.",
+    expUA: "Для тривалих дій, що почалися з полудня ('since noon'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Sabahtan Beri Yeşil Bahçede Büyükbabaya Yardım Etme (Perfect Continuous 'since')",
+    tr: "Ryan sabahtan beri yeşil bahçede büyükbabasına yardım ediyor.",
+    ua: "Ра́ян допомага́є своє́му дідусе́ві в зеле́ному саду́ з ра́нку.",
+    uaPron: "RAyan dopomaHAye svoYEmu diduSEvi v zeLEnomu saDU z RANku",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Ryan is helping his grandfather in the green garden since morning.",
+        pron: "RAYın iz HELping hiz GRENDfaadır in dı griin GAARdın sins MOORning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'is helping' yerine 'has been helping' kullanılır."
+      },
+      {
+        en: "Ryan has helping his grandfather in the green garden since morning.",
+        pron: "RAYın hez HELping hiz GRENDfaadır in dı griin GAARdın sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Ryan have been helping his grandfather in the green garden since morning.",
+        pron: "RAYın hev biin HELping hiz GRENDfaadır in dı griin GAARdın sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Ryan' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Ryan has helped his grandfather in the green garden since morning.",
+        pron: "RAYın hez helpt hiz GRENDfaadır in dı griin GAARdın sins MOORning",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin bittiğini değil, sabahtan beri devam eden yardım sürecini vurgularken Continuous ('has been helping') daha doğaldır."
+      },
+      {
+        en: "Ryan has been helping his grandfather in the green garden since morning.",
+        pron: "RAYın hez biin HELping hiz GRENDfaadır in dı griin GAARdın sins MOORning",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "'Since + zaman' ('since morning') ile başlayıp hâlâ devam eden eylemlerde tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since morning', use 'has been + V-ing' with singular subjects.",
+    expUA: "Для тривалих дій, що почалися з ранку ('since morning'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Büyük Sınıfı Temizleme Süreci (Perfect Continuous 'Who has been')",
+    tr: "Kim otuz dakikadır Emily ile büyük sınıfı temizliyor?",
+    ua: "Хто прибира́є вели́кий клас з Е́мілі вже три́дцять хвили́н?",
+    uaPron: "hto prıbıRAye veLIkıy klas z Emili vje TRIDtsyat hvıLIN",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Who is cleaning the big classroom with Emily for thirty minutes?",
+        pron: "huu iz KLİİning dı big KLESruum viθ Emıli for ΘÖRti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is cleaning' yerine 'has been cleaning' kullanılır."
+      },
+      {
+        en: "Who has cleaning the big classroom with Emily for thirty minutes?",
+        pron: "huu hez KLİİning dı big KLESruum viθ Emıli for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who has been cleaning the big classroom with Emily for thirty minutes?",
+        pron: "huu hez biin KLİİning dı big KLESruum viθ Emıli for ΘÖRti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who have been cleaning the big classroom with Emily for thirty minutes?",
+        pron: "huu hev biin KLİİning dı big KLESruum viθ Emıli for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has cleaned the big classroom with Emily for thirty minutes?",
+        pron: "huu hez kliind dı big KLESruum viθ Emıli for ΘÖRti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin tamamlandığını değil, otuz dakikadır kesintisiz devam eden temizlik sürecini sorarken Continuous ('has been cleaning') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing cleaning activity lasting 'for thirty minutes'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалої дії вживається конструкція 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — PAKET (SORULAR: 90 - 94 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Şehir Parkında Tenis Oynama (Perfect Continuous 'for')",
+    tr: "Grace ve Toby iki saattir şehir parkında tenis oynuyorlar.",
+    ua: "Грейс і То́бі гра́ють у те́ніс у місько́му па́рку вже дві годи́ни.",
+    uaPron: "hreys i TObi HRAyut u TEnis u misKOmu PARku vje dvi hoDInı",
+    correctIndex: 1,
+    options: [
+      {
+        en: "Grace and Toby are playing tennis at the city park for two hours.",
+        pron: "greys end TOUbi aar PLEYing TEnıs et dı Sİti paark for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are playing' yerine 'have been playing' kullanılır."
+      },
+      {
+        en: "Grace and Toby have been playing tennis at the city park for two hours.",
+        pron: "greys end TOUbi hev biin PLEYing TEnıs et dı Sİti paark for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Grace and Toby have playing tennis at the city park for two hours.",
+        pron: "greys end TOUbi hev PLEYing TEnıs et dı Sİti paark for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Grace and Toby has been playing tennis at the city park for two hours.",
+        pron: "greys end TOUbi hez biin PLEYing TEnıs et dı Sİti paark for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Grace and Toby' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Grace and Toby have played tennis at the city park for two hours.",
+        pron: "greys end TOUbi hev pleyd TEnıs et dı Sİti paark for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İki saattir kesintisiz devam eden spor sürecini vurgularken Continuous ('have been playing') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for two hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for two hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Sabah Trenini Bekleme Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim saat sekizden beri sabah trenini bekliyor?",
+    ua: "Хто чека́є на ра́нковий по́тяг із восьмої годи́ни?",
+    uaPron: "hto çeKAye na RANkovıy POtyah iz VOSmoyi hoDInı",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Who is waiting for the morning train since eight o'clock?",
+        pron: "huu iz VEYting for dı MOORning treyn sins eyt ıKLAK",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since eight o'clock' (saat sekizden beri) başlangıç zamanı verildiğinde 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has waiting for the morning train since eight o'clock?",
+        pron: "huu hez VEYting for dı MOORning treyn sins eyt ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting for the morning train since eight o'clock?",
+        pron: "huu hev biin VEYting for dı MOORning treyn sins eyt ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has waited for the morning train since eight o'clock?",
+        pron: "huu hez VEYtıd for dı MOORning treyn sins eyt ıKLAK",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      },
+      {
+        en: "Who has been waiting for the morning train since eight o'clock?",
+        pron: "huu hez biin VEYting for dı MOORning treyn sins eyt ıKLAK",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing action that started 'since eight o'clock'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалої дії, що почалася о восьмій годині ('since eight o'clock'), вживається 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Mutfakta Sıcak Sebze Çorbası Yapma (Perfect Continuous 'for')",
+    tr: "Mia kırk dakikadır mutfakta sıcak sebze çorbası yapıyor.",
+    ua: "Мі́а готу́є те́плий овоче́вий суп на ку́хні вже со́рок хвили́н.",
+    uaPron: "Mİa hoTUye TEplıy ovoÇEvıy sup na KUHni vje SOrok hvıLIN",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Mia has been making warm vegetable soup in the kitchen for forty minutes.",
+        pron: "Mİİı hez biin MEYking voorm VECtıbıl suup in dı Kİçın for FOORti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Mia is making warm vegetable soup in the kitchen for forty minutes.",
+        pron: "Mİİı iz MEYking voorm VECtıbıl suup in dı Kİçın for FOORti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'is making' yerine 'has been making' kullanılır."
+      },
+      {
+        en: "Mia has making warm vegetable soup in the kitchen for forty minutes.",
+        pron: "Mİİı hez MEYking voorm VECtıbıl suup in dı Kİçın for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Mia have been making warm vegetable soup in the kitchen for forty minutes.",
+        pron: "Mİİı hev biin MEYking voorm VECtıbıl suup in dı Kİçın for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Mia' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Mia has made warm vegetable soup in the kitchen for forty minutes.",
+        pron: "Mİİı hez meyd voorm VECtıbıl suup in dı Kİçın for FOORti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Çorbanın bittiğini değil, kırk dakikadır kesintisiz devam eden pişirme sürecini vurgularken Continuous ('has been making') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for forty minutes') of an ongoing activity with singular subjects, use 'has been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Öğleden Beri Bahçeye Küçük Kırmızı Çiçekler Dikme (Perfect Continuous 'since')",
+    tr: "Ebeveynlerim öğleden beri bahçeye küçük kırmızı çiçekler dikiyorlar.",
+    ua: "Мої́ батьки́ саджа́ють мале́нькі черво́ні кві́ти у дворі́ з полу́дня.",
+    uaPron: "moYİ batKI sadJAyut maLENki çerVOni KVİtı u dvoRİ z poLUDnya",
+    correctIndex: 2,
+    options: [
+      {
+        en: "My parents are planting small red flowers in the yard since noon.",
+        pron: "may PErınts aar PLENting smool red FLAUırz in dı yaard sins nuun",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since noon' (öğleden beri) başlangıç zamanı verildiğinde 'are planting' yerine 'have been planting' kullanılır."
+      },
+      {
+        en: "My parents have planting small red flowers in the yard since noon.",
+        pron: "may PErınts hev PLENting smool red FLAUırz in dı yaard sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "My parents have been planting small red flowers in the yard since noon.",
+        pron: "may PErınts hev biin PLENting smool red FLAUırz in dı yaard sins nuun",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "My parents has been planting small red flowers in the yard since noon.",
+        pron: "may PErınts hez biin PLENting smool red FLAUırz in dı yaard sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'My parents' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "My parents have planted small red flowers in the yard since noon.",
+        pron: "may PErınts hev PLENtıd smool red FLAUırz in dı yaard sins nuun",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Dikilen çiçek sayısını değil, öğleden beri devam eden bahçe çalışması sürecini vurgularken Continuous ('have been planting') daha doğaldır."
+      }
+    ],
+    expTR: "'Since + zaman' ('since noon') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since noon', use 'have been + V-ing' with plural subjects.",
+    expUA: "Для тривалих дій, що почалися з полудня ('since noon'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Kütüphanede İngilizce Çalışma Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim elli dakikadır kütüphanede Lucas ile İngilizce çalışıyor?",
+    ua: "Хто вчить англі́йську з Лу́касом у бібліоте́ці вже п'ятдеся́т хвили́н?",
+    uaPron: "hto vçıt anhLİYsku z LUkasom u biblioTEtsi vje pyatdeSYAT hvıLIN",
+    correctIndex: 3,
+    options: [
+      {
+        en: "Who is studying English with Lucas at the library for fifty minutes?",
+        pron: "huu iz STAdiing İNGgliş viθ LUUkıs et dı LAYbreri for FİFti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for fifty minutes' (elli dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is studying' yerine 'has been studying' kullanılır."
+      },
+      {
+        en: "Who has studying English with Lucas at the library for fifty minutes?",
+        pron: "huu hez STAdiing İNGgliş viθ LUUkıs et dı LAYbreri for FİFti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been studying English with Lucas at the library for fifty minutes?",
+        pron: "huu hev biin STAdiing İNGgliş viθ LUUkıs et dı LAYbreri for FİFti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has been studying English with Lucas at the library for fifty minutes?",
+        pron: "huu hez biin STAdiing İNGgliş viθ LUUkıs et dı LAYbreri for FİFti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who has studied English with Lucas at the library for fifty minutes?",
+        pron: "huu hez STAdiid İNGgliş viθ LUUkıs et dı LAYbreri for FİFti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Elli dakikadır kesintisiz devam eden ders çalışma sürecini sorarken Continuous ('has been studying') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing study session lasting 'for fifty minutes'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого навчання вживається конструкція 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — PAKET (SORULAR: 95 - 99 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Küçük Mutfağı Temizleme (Perfect Continuous 'for')",
+    tr: "Sarah ve Olivia otuz dakikadır küçük mutfağı temizliyorlar.",
+    ua: "Са́ра та Олі́вія прибира́ють мале́ньку ку́хню вже три́дцять хвили́н.",
+    uaPron: "SAra ta oLİviya prıbıRAyut maLENku KUHnyu vje TRIDtsyat hvıLIN",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Sarah and Olivia are cleaning the small kitchen for thirty minutes.",
+        pron: "SEra end oLİviı aar KLİİning dı smool Kİçın for ΘÖRti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are cleaning' yerine 'have been cleaning' kullanılır."
+      },
+      {
+        en: "Sarah and Olivia have cleaning the small kitchen for thirty minutes.",
+        pron: "SEra end oLİviı hev KLİİning dı smool Kİçın for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Sarah and Olivia have been cleaning the small kitchen for thirty minutes.",
+        pron: "SEra end oLİviı hev biin KLİİning dı smool Kİçın for ΘÖRti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Sarah and Olivia has been cleaning the small kitchen for thirty minutes.",
+        pron: "SEra end oLİviı hez biin KLİİning dı smool Kİçın for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Sarah and Olivia' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Sarah and Olivia have cleaned the small kitchen for thirty minutes.",
+        pron: "SEra end oLİviı hev kliind dı smool Kİçın for ΘÖRti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin tamamlandığını değil, otuz dakikadır kesintisiz devam eden temizlik sürecini vurgularken Continuous ('have been cleaning') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for thirty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for thirty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for thirty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Otobüs Durağında Bekleme Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim saat dokuzdan beri otobüs durağında bekliyor?",
+    ua: "Хто чека́є на авто́бусній зупи́нці з дев'я́тої годи́ни?",
+    uaPron: "hto çeKAye na avTObusniy zuPINtsi z devYAtoyi hoDInı",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Who has been waiting at the bus stop since nine o'clock?",
+        pron: "huu hez biin VEYting et dı bas stap sins nayn ıKLAK",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who is waiting at the bus stop since nine o'clock?",
+        pron: "huu iz VEYting et dı bas stap sins nayn ıKLAK",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since nine o'clock' (saat dokuzdan beri) başlangıç zamanı verildiğinde 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has waiting at the bus stop since nine o'clock?",
+        pron: "huu hez VEYting et dı bas stap sins nayn ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting at the bus stop since nine o'clock?",
+        pron: "huu hev biin VEYting et dı bas stap sins nayn ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has waited at the bus stop since nine o'clock?",
+        pron: "huu hez VEYtıd et dı bas stap sins nayn ıKLAK",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing action that started 'since nine o'clock'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалої дії, що почалася о дев'ятій годині ('since nine o'clock'), вживається 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Yeni İngilizce Kitap Okuma (Perfect Continuous 'for')",
+    tr: "Daniel iki saattir yeni İngilizce kitabını okuyor.",
+    ua: "Де́ніел чита́є свою́ нову́ англі́йську кни́гу вже дві годи́ни.",
+    uaPron: "DEniel çıTAye svoYU noVU anhLİYsku KNIhu vje dvi hoDInı",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Daniel is reading his new English book for two hours.",
+        pron: "DENyıl iz Rİİding hiz nyuu İNGgliş buk for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'is reading' yerine 'has been reading' kullanılır."
+      },
+      {
+        en: "Daniel has reading his new English book for two hours.",
+        pron: "DENyıl hez Rİİding hiz nyuu İNGgliş buk for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Daniel have been reading his new English book for two hours.",
+        pron: "DENyıl hev biin Rİİding hiz nyuu İNGgliş buk for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Daniel' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Daniel has read his new English book for two hours.",
+        pron: "DENyıl hez red hiz nyuu İNGgliş buk for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Kitabın bittiğini değil, iki saattir kesintisiz devam eden okuma sürecini vurgularken Continuous ('has been reading') daha doğaldır."
+      },
+      {
+        en: "Daniel has been reading his new English book for two hours.",
+        pron: "DENyıl hez biin Rİİding hiz nyuu İNGgliş buk for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for two hours') of an ongoing activity with singular subjects, use 'has been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for two hours') незавершеної дії, в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Sabahtan Beri Parkta Futbol Oynama (Perfect Continuous 'since')",
+    tr: "Emily ve Kevin sabahtan beri parkta futbol oynuyorlar.",
+    ua: "Е́мілі та Ке́він гра́ють у футбо́л у па́рку з ра́нку.",
+    uaPron: "Emili ta KEvin HRAyut u futBOL u PARku z RANku",
+    correctIndex: 1,
+    options: [
+      {
+        en: "Emily and Kevin are playing football in the park since morning.",
+        pron: "Emıli end KEvın aar PLEYing FUTbool in dı paark sins MOORning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'are playing' yerine 'have been playing' kullanılır."
+      },
+      {
+        en: "Emily and Kevin have been playing football in the park since morning.",
+        pron: "Emıli end KEvın hev biin PLEYing FUTbool in dı paark sins MOORning",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Emily and Kevin have playing football in the park since morning.",
+        pron: "Emıli end KEvın hev PLEYing FUTbool in dı paark sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Emily and Kevin has been playing football in the park since morning.",
+        pron: "Emıli end KEvın hez biin PLEYing FUTbool in dı paark sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Emily and Kevin' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Emily and Kevin have played football in the park since morning.",
+        pron: "Emıli end KEvın hev pleyd FUTbool in dı paark sins MOORning",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Sabahtan beri kesintisiz devam eden oyun sürecini vurgularken Continuous ('have been playing') daha doğaldır."
+      }
+    ],
+    expTR: "'Since + zaman' ('since morning') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since morning', use 'have been + V-ing' with plural subjects.",
+    expUA: "Для тривалих дій, що почалися з ранку ('since morning'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Sıcak Akşam Yemeği Pişirme Süreci (Perfect Continuous 'Who has been')",
+    tr: "Kim kırk dakikadır Rachel ile sıcak akşam yemeği pişiriyor?",
+    ua: "Хто готу́є те́плу вече́рю з Ре́йчел уже со́рок хвили́н?",
+    uaPron: "hto hoTUye TEplu veÇEryu z REYçel uJE SOrok hvıLIN",
+    correctIndex: 3,
+    options: [
+      {
+        en: "Who is cooking warm dinner with Rachel for forty minutes?",
+        pron: "huu iz KUking voorm Dİnır viθ REYçıl for FOORti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is cooking' yerine 'has been cooking' kullanılır."
+      },
+      {
+        en: "Who has cooking warm dinner with Rachel for forty minutes?",
+        pron: "huu hez KUking voorm Dİnır viθ REYçıl for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been cooking warm dinner with Rachel for forty minutes?",
+        pron: "huu hev biin KUking voorm Dİnır viθ REYçıl for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has been cooking warm dinner with Rachel for forty minutes?",
+        pron: "huu hez biin KUking voorm Dİnır viθ REYçıl for FOORti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who has cooked warm dinner with Rachel for forty minutes?",
+        pron: "huu hez kukt voorm Dİnır viθ REYçıl for FOORti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Yemeğin bittiğini değil, kırk dakikadır kesintisiz devam eden pişirme sürecini sorarken Continuous ('has been cooking') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing cooking activity lasting 'for forty minutes'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого приготування їжі вживається конструкція 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — PAKET (SORULAR: 100 - 104 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Sessiz Kütüphanede İngilizce Çalışma (Perfect Continuous 'for')",
+    tr: "Liam ve Ava iki saattir sessiz kütüphanede İngilizce çalışıyorlar.",
+    ua: "Лі́ам і А́ва вчать англі́йську в ти́хій бібліоте́ці вже дві годи́ни.",
+    uaPron: "Lİam i Ava vçat anhLİYsku v TIhiy biblioTEtsi vje dvi hoDInı",
+    correctIndex: 1,
+    options: [
+      {
+        en: "Liam and Ava are studying English in the quiet library for two hours.",
+        pron: "Lİİım end EYvı aar STAdiing İNGgliş in dı KWAYıt LAYbreri for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are studying' yerine 'have been studying' kullanılır."
+      },
+      {
+        en: "Liam and Ava have been studying English in the quiet library for two hours.",
+        pron: "Lİİım end EYvı hev biin STAdiing İNGgliş in dı KWAYıt LAYbreri for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Liam and Ava have studying English in the quiet library for two hours.",
+        pron: "Lİİım end EYvı hev STAdiing İNGgliş in dı KWAYıt LAYbreri for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Liam and Ava has been studying English in the quiet library for two hours.",
+        pron: "Lİİım end EYvı hez biin STAdiing İNGgliş in dı KWAYıt LAYbreri for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Liam and Ava' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Liam and Ava have studied English in the quiet library for two hours.",
+        pron: "Lİİım end EYvı hev STAdiid İNGgliş in dı KWAYıt LAYbreri for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İki saattir kesintisiz devam eden ders çalışma sürecini vurgularken Continuous ('have been studying') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for two hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for two hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Kırmızı Otobüsü Bekleme Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim saat sekizden beri kırmızı otobüsü bekliyor?",
+    ua: "Хто чека́є на черво́ний авто́бус із восьмої годи́ни?",
+    uaPron: "hto çeKAye na çerVOnıy avTObus iz VOSmoyi hoDInı",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Who is waiting for the red bus since eight o'clock?",
+        pron: "huu iz VEYting for dı red bas sins eyt ıKLAK",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since eight o'clock' (saat sekizden beri) başlangıç zamanı verildiğinde 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has waiting for the red bus since eight o'clock?",
+        pron: "huu hez VEYting for dı red bas sins eyt ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting for the red bus since eight o'clock?",
+        pron: "huu hev biin VEYting for dı red bas sins eyt ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has waited for the red bus since eight o'clock?",
+        pron: "huu hez VEYtıd for dı red bas sins eyt ıKLAK",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      },
+      {
+        en: "Who has been waiting for the red bus since eight o'clock?",
+        pron: "huu hez biin VEYting for dı red bas sins eyt ıKLAK",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing action that started 'since eight o'clock'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалої дії, що почалася о восьмій годині ('since eight o'clock'), вживається 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Arkadaşına Uzun E-postalar Yazma (Perfect Continuous 'for')",
+    tr: "Chloe kırk dakikadır arkadaşına uzun e-postalar yazıyor.",
+    ua: "Хло́я пи́ше до́вгі електро́нні листи́ свої́й по́друзі вже со́рок хвили́н.",
+    uaPron: "HLOya PIşe DOVhi elekTRONni lısTI svoYİY POdruzi vje SOrok hvıLIN",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Chloe has been writing long emails to her friend for forty minutes.",
+        pron: "KLOUi hez biin RAYting long İİmeylz tu hör frend for FOORti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Chloe is writing long emails to her friend for forty minutes.",
+        pron: "KLOUi iz RAYting long İİmeylz tu hör frend for FOORti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'is writing' yerine 'has been writing' kullanılır."
+      },
+      {
+        en: "Chloe has writing long emails to her friend for forty minutes.",
+        pron: "KLOUi hez RAYting long İİmeylz tu hör frend for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Chloe have been writing long emails to her friend for forty minutes.",
+        pron: "KLOUi hev biin RAYting long İİmeylz tu hör frend for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Chloe' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Chloe has written long emails to her friend for forty minutes.",
+        pron: "KLOUi hez Rİtın long İİmeylz tu hör frend for FOORti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: E-posta sayısını değil, kırk dakikadır kesintisiz devam eden yazma sürecini vurgularken Continuous ('has been writing') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for forty minutes') of an ongoing activity with singular subjects, use 'has been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Sabahtan Beri Dışarıda Kirli Bisikletleri Yıkama (Perfect Continuous 'since')",
+    tr: "Ben ve Lucas sabahtan beri dışarıda kirli bisikletleri yıkıyorlar.",
+    ua: "Бен і Лу́кас ми́ють брудні́ велосипе́ди на вули́ці з ра́нку.",
+    uaPron: "ben i LUkas MIyut brudNİ velosıPEdı na VUlıtsi z RANku",
+    correctIndex: 3,
+    options: [
+      {
+        en: "Ben and Lucas are washing the dirty bikes outside since morning.",
+        pron: "ben end LUUkıs aar VAşing dı DÖRti bayks autSAYD sins MOORning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'are washing' yerine 'have been washing' kullanılır."
+      },
+      {
+        en: "Ben and Lucas have washing the dirty bikes outside since morning.",
+        pron: "ben end LUUkıs hev VAşing dı DÖRti bayks autSAYD sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Ben and Lucas has been washing the dirty bikes outside since morning.",
+        pron: "ben end LUUkıs hez biin VAşing dı DÖRti bayks autSAYD sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Ben and Lucas' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Ben and Lucas have been washing the dirty bikes outside since morning.",
+        pron: "ben end LUUkıs hev biin VAşing dı DÖRti bayks autSAYD sins MOORning",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Ben and Lucas have washed the dirty bikes outside since morning.",
+        pron: "ben end LUUkıs hev vaşt dı DÖRti bayks autSAYD sins MOORning",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin bittiğini değil, sabahtan beri devam eden yıkama sürecini vurgularken Continuous ('have been washing') daha doğaldır."
+      }
+    ],
+    expTR: "'Since + zaman' ('since morning') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since morning', use 'have been + V-ing' with plural subjects.",
+    expUA: "Для тривалих дій, що почалися з ранку ('since morning'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Yatak Odasında Yüksek Sesli Müzik Çalma Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim otuz dakikadır yatak odasında yüksek sesli müzik çalıyor?",
+    ua: "Хто гра́є гучну́ му́зику у спа́льні вже три́дцять хвили́н?",
+    uaPron: "hto HRAye huçNU MUzıku u SPALni vje TRIDtsyat hvıLIN",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Who is playing loud music in the bedroom for thirty minutes?",
+        pron: "huu iz PLEYing laud MYUUzik in dı BEDruum for ΘÖRti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is playing' yerine 'has been playing' kullanılır."
+      },
+      {
+        en: "Who has playing loud music in the bedroom for thirty minutes?",
+        pron: "huu hez PLEYing laud MYUUzik in dı BEDruum for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who has been playing loud music in the bedroom for thirty minutes?",
+        pron: "huu hez biin PLEYing laud MYUUzik in dı BEDruum for ΘÖRti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who have been playing loud music in the bedroom for thirty minutes?",
+        pron: "huu hev biin PLEYing laud MYUUzik in dı BEDruum for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has played loud music in the bedroom for thirty minutes?",
+        pron: "huu hez pleyd laud MYUUzik in dı BEDruum for ΘÖRti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Otuz dakikadır kesintisiz devam eden müzik çalma sürecini sorarken Continuous ('has been playing') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing activity lasting 'for thirty minutes'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалої дії вживається конструкція 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — PAKET (SORULAR: 105 - 109 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Parkta Küçük Ağaçlar Dikme (Perfect Continuous 'for')",
+    tr: "Hannah ve Oliver iki saattir parkta küçük ağaçlar dikiyorlar.",
+    ua: "Ха́нна та О́лівер саджа́ють мале́нькі дере́ва в па́рку вже дві годи́ни.",
+    uaPron: "HANna ta Oliver sadJAyut maLENki deREva v PARku vje dvi hoDInı",
+    correctIndex: 3,
+    options: [
+      {
+        en: "Hannah and Oliver are planting small trees in the park for two hours.",
+        pron: "HEnı end Alıvır aar PLENting smool triiz in dı paark for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are planting' yerine 'have been planting' kullanılır."
+      },
+      {
+        en: "Hannah and Oliver have planting small trees in the park for two hours.",
+        pron: "HEnı end Alıvır hev PLENting smool triiz in dı paark for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Hannah and Oliver has been planting small trees in the park for two hours.",
+        pron: "HEnı end Alıvır hez biin PLENting smool triiz in dı paark for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Hannah and Oliver' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Hannah and Oliver have been planting small trees in the park for two hours.",
+        pron: "HEnı end Alıvır hev biin PLENting smool triiz in dı paark for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Hannah and Oliver have planted small trees in the park for two hours.",
+        pron: "HEnı end Alıvır hev PLENtıd smool triiz in dı paark for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Dikilen ağaç sayısını değil, iki saattir kesintisiz devam eden çalışma sürecini vurgularken Continuous ('have been planting') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for two hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for two hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Büyük Ağacın Altında Kitap Okuma (Perfect Continuous 'Who has been')",
+    tr: "Kim öğleden beri büyük ağacın altında uzun bir kitap okuyor?",
+    ua: "Хто чита́є до́вгу кни́гу під вели́ким де́ревом із полу́дня?",
+    uaPron: "hto çıTAye DOVhu KNIhu pid veLIkım DErevom iz poLUDnya",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Who has been reading a long book under the big tree since noon?",
+        pron: "huu hez biin Rİİding ı long buk ANdır dı big trii sins nuun",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who is reading a long book under the big tree since noon?",
+        pron: "huu iz Rİİding ı long buk ANdır dı big trii sins nuun",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since noon' (öğleden beri) başlangıç zamanı verildiğinde 'is reading' yerine 'has been reading' kullanılır."
+      },
+      {
+        en: "Who has reading a long book under the big tree since noon?",
+        pron: "huu hez Rİİding ı long buk ANdır dı big trii sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been reading a long book under the big tree since noon?",
+        pron: "huu hev biin Rİİding ı long buk ANdır dı big trii sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has read a long book under the big tree since noon?",
+        pron: "huu hez red ı long buk ANdır dı big trii sins nuun",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Kitabın bittiğini değil, öğleden beri devam eden okuma sürecini sorarken Continuous ('has been reading') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing reading activity that started 'since noon'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалої дії, що почалася з полудня ('since noon'), вживається 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Mutfakta Sıcak Elmalı Kek Yapma (Perfect Continuous 'for')",
+    tr: "Sophia kırk dakikadır mutfakta sıcak elmalı kek yapıyor.",
+    ua: "Софі́я готу́є те́плий я́блучний пирі́г на ку́хні вже со́рок хвили́н.",
+    uaPron: "soFİya hoTUye TEplıy YAbluçnıy pıRİH na KUHni vje SOrok hvıLIN",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Sophia is making warm apple cake in the kitchen for forty minutes.",
+        pron: "soFİİı iz MEYking voorm Epıl keyk in dı Kİçın for FOORti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'is making' yerine 'has been making' kullanılır."
+      },
+      {
+        en: "Sophia has making warm apple cake in the kitchen for forty minutes.",
+        pron: "soFİİı hez MEYking voorm Epıl keyk in dı Kİçın for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Sophia have been making warm apple cake in the kitchen for forty minutes.",
+        pron: "soFİİı hev biin MEYking voorm Epıl keyk in dı Kİçın for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Sophia' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Sophia has made warm apple cake in the kitchen for forty minutes.",
+        pron: "soFİİı hez meyd voorm Epıl keyk in dı Kİçın for FOORti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Kekin bittiğini değil, kırk dakikadır kesintisiz devam eden pişirme sürecini vurgularken Continuous ('has been making') daha doğaldır."
+      },
+      {
+        en: "Sophia has been making warm apple cake in the kitchen for forty minutes.",
+        pron: "soFİİı hez biin MEYking voorm Epıl keyk in dı Kİçın for FOORti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for forty minutes') of an ongoing activity with singular subjects, use 'has been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Küçük Yatak Odasını Açık Maviye Boyama (Perfect Continuous 'since')",
+    tr: "Kız kardeşlerim sabahtan beri küçük yatak odalarını açık maviye boyuyorlar.",
+    ua: "Мої́ се́стри фа́рбують свою́ мале́ньку спа́льню у сві́тло-блаки́тний ко́лір із ра́нку.",
+    uaPron: "moYİ SEstrı FARbuyut svoYU maLENku SPALnyu u SVİTlo-blaKITnıy KOlir iz RANku",
+    correctIndex: 2,
+    options: [
+      {
+        en: "My sisters are painting their small bedroom light blue since morning.",
+        pron: "may SİStırz aar PEYNting deer smool BEDruum layt bluu sins MOORning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'are painting' yerine 'have been painting' kullanılır."
+      },
+      {
+        en: "My sisters have painting their small bedroom light blue since morning.",
+        pron: "may SİStırz hev PEYNting deer smool BEDruum layt bluu sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "My sisters have been painting their small bedroom light blue since morning.",
+        pron: "may SİStırz hev biin PEYNting deer smool BEDruum layt bluu sins MOORning",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "My sisters has been painting their small bedroom light blue since morning.",
+        pron: "may SİStırz hez biin PEYNting deer smool BEDruum layt bluu sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'My sisters' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "My sisters have painted their small bedroom light blue since morning.",
+        pron: "may SİStırz hev PEYNtıd deer smool BEDruum layt bluu sins MOORning",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin tamamlandığını değil, sabahtan beri devam eden boyama sürecini vurgularken Continuous ('have been painting') daha doğaldır."
+      }
+    ],
+    expTR: "'Since + zaman' ('since morning') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since morning', use 'have been + V-ing' with plural subjects.",
+    expUA: "Для тривалих дій, що почалися з ранку ('since morning'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Yeşil Treni Bekleme Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim otuz dakikadır Daniel ile yeşil treni bekliyor?",
+    ua: "Хто чека́є на зеле́ний по́тяг із Де́ніелом уже три́дцять хвили́н?",
+    uaPron: "hto çeKAye na zeLEnıy POtyah iz DEnielom uJE TRIDtsyat hvıLIN",
+    correctIndex: 1,
+    options: [
+      {
+        en: "Who is waiting for the green train with Daniel for thirty minutes?",
+        pron: "huu iz VEYting for dı griin treyn viθ DENyıl for ΘÖRti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has been waiting for the green train with Daniel for thirty minutes?",
+        pron: "huu hez biin VEYting for dı griin treyn viθ DENyıl for ΘÖRti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who has waiting for the green train with Daniel for thirty minutes?",
+        pron: "huu hez VEYting for dı griin treyn viθ DENyıl for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting for the green train with Daniel for thirty minutes?",
+        pron: "huu hev biin VEYting for dı griin treyn viθ DENyıl for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has waited for the green train with Daniel for thirty minutes?",
+        pron: "huu hez VEYtıd for dı griin treyn viθ DENyıl for ΘÖRti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing wait lasting 'for thirty minutes'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого очікування вживається конструкція 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — PAKET (SORULAR: 110 - 114 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Küçük Beyaz Duvarı Boyama (Perfect Continuous 'for')",
+    tr: "David ve Rachel iki saattir küçük beyaz duvarı boyuyorlar.",
+    ua: "Де́від і Ре́йчел фа́рбують мале́ньку бі́лу стіну́ вже дві годи́ни.",
+    uaPron: "DEvid i REYçel FARbuyut maLENku Bİlu stiNU vje dvi hoDInı",
+    correctIndex: 4,
+    options: [
+      {
+        en: "David and Rachel are painting the small white wall for two hours.",
+        pron: "DEYvıd end REYçıl aar PEYNting dı smool vayt vool for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are painting' yerine 'have been painting' kullanılır."
+      },
+      {
+        en: "David and Rachel have painting the small white wall for two hours.",
+        pron: "DEYvıd end REYçıl hev PEYNting dı smool vayt vool for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "David and Rachel has been painting the small white wall for two hours.",
+        pron: "DEYvıd end REYçıl hez biin PEYNting dı smool vayt vool for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'David and Rachel' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "David and Rachel have painted the small white wall for two hours.",
+        pron: "DEYvıd end REYçıl hev PEYNtıd dı smool vayt vool for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin tamamlandığını değil, iki saattir kesintisiz devam eden boyama sürecini vurgularken Continuous ('have been painting') daha doğaldır."
+      },
+      {
+        en: "David and Rachel have been painting the small white wall for two hours.",
+        pron: "DEYvıd end REYçıl hev biin PEYNting dı smool vayt vool for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for two hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for two hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Mavi Otobüsü Bekleme Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim saat sekizden beri mavi otobüsü bekliyor?",
+    ua: "Хто чека́є на си́ній авто́бус із восьмої годи́ни?",
+    uaPron: "hto çeKAye na Sİniy avTObus iz VOSmoyi hoDInı",
+    correctIndex: 1,
+    options: [
+      {
+        en: "Who is waiting for the blue bus since eight o'clock?",
+        pron: "huu iz VEYting for dı bluu bas sins eyt ıKLAK",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since eight o'clock' (saat sekizden beri) başlangıç zamanı verildiğinde 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has been waiting for the blue bus since eight o'clock?",
+        pron: "huu hez biin VEYting for dı bluu bas sins eyt ıKLAK",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who has waiting for the blue bus since eight o'clock?",
+        pron: "huu hez VEYting for dı bluu bas sins eyt ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting for the blue bus since eight o'clock?",
+        pron: "huu hev biin VEYting for dı bluu bas sins eyt ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has waited for the blue bus since eight o'clock?",
+        pron: "huu hez VEYtıd for dı bluu bas sins eyt ıKLAK",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing wait that started 'since eight o'clock'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого очікування, що почалося о восьмій годині ('since eight o'clock'), вживається 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Yatak Odasında Gitar Çalışma (Perfect Continuous 'for')",
+    tr: "Kevin kırk dakikadır yatak odasında gitar çalışıyor.",
+    ua: "Ке́він займа́ється на гіта́рі у свої́й спа́льні вже со́рок хвили́н.",
+    uaPron: "KEvin zayMAyetsya na hiTAri u svoYİY SPALni vje SOrok hvıLIN",
+    correctIndex: 3,
+    options: [
+      {
+        en: "Kevin is practicing the guitar in his bedroom for forty minutes.",
+        pron: "KEvın iz PREKtısing dı giTAAR in hiz BEDruum for FOORti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'is practicing' yerine 'has been practicing' kullanılır."
+      },
+      {
+        en: "Kevin has practicing the guitar in his bedroom for forty minutes.",
+        pron: "KEvın hez PREKtısing dı giTAAR in hiz BEDruum for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Kevin have been practicing the guitar in his bedroom for forty minutes.",
+        pron: "KEvın hev biin PREKtısing dı giTAAR in hiz BEDruum for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Kevin' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Kevin has been practicing the guitar in his bedroom for forty minutes.",
+        pron: "KEvın hez biin PREKtısing dı giTAAR in hiz BEDruum for FOORti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Kevin has practiced the guitar in his bedroom for forty minutes.",
+        pron: "KEvın hez PREKtıst dı giTAAR in hiz BEDruum for FOORti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Kırk dakikadır kesintisiz devam eden çalışma sürecini vurgularken Continuous ('has been practicing') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for forty minutes') of an ongoing activity with singular subjects, use 'has been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Öğleden Beri Sıcak Sebze Çorbası Pişirme (Perfect Continuous 'since')",
+    tr: "Ebeveynlerim öğleden beri sıcak sebze çorbası pişiriyorlar.",
+    ua: "Мої́ батьки́ готу́ють те́плий овоче́вий суп із полу́дня.",
+    uaPron: "moYİ batKI hoTUyut TEplıy ovoÇEvıy sup iz poLUDnya",
+    correctIndex: 0,
+    options: [
+      {
+        en: "My parents have been cooking warm vegetable soup since noon.",
+        pron: "may PErınts hev biin KUking voorm VECtıbıl suup sins nuun",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "My parents are cooking warm vegetable soup since noon.",
+        pron: "may PErınts aar KUking voorm VECtıbıl suup sins nuun",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since noon' (öğleden beri) başlangıç zamanı verildiğinde 'are cooking' yerine 'have been cooking' kullanılır."
+      },
+      {
+        en: "My parents have cooking warm vegetable soup since noon.",
+        pron: "may PErınts hev KUking voorm VECtıbıl suup sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "My parents has been cooking warm vegetable soup since noon.",
+        pron: "may PErınts hez biin KUking voorm VECtıbıl suup sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'My parents' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "My parents have cooked warm vegetable soup since noon.",
+        pron: "may PErınts hev kukt voorm VECtıbıl suup sins nuun",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Çorbanın bittiğini değil, öğleden beri devam eden pişirme sürecini vurgularken Continuous ('have been cooking') daha doğaldır."
+      }
+    ],
+    expTR: "'Since + zaman' ('since noon') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since noon', use 'have been + V-ing' with plural subjects.",
+    expUA: "Для тривалих дій, що почалися з полудня ('since noon'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Sarah ile Tenis Oynama Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim iki saattir Sarah ile tenis oynuyor?",
+    ua: "Хто гра́є в те́ніс із Са́рою вже дві годи́ни?",
+    uaPron: "hto HRAye v TEnis iz SAroyu vje dvi hoDInı",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Who is playing tennis with Sarah for two hours?",
+        pron: "huu iz PLEYing TEnıs viθ SEra for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten ana uzanan süreyi bildirdiği için 'is playing' yerine 'has been playing' kullanılır."
+      },
+      {
+        en: "Who has playing tennis with Sarah for two hours?",
+        pron: "huu hez PLEYing TEnıs viθ SEra for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who has been playing tennis with Sarah for two hours?",
+        pron: "huu hez biin PLEYing TEnıs viθ SEra for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who have been playing tennis with Sarah for two hours?",
+        pron: "huu hev biin PLEYing TEnıs viθ SEra for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has played tennis with Sarah for two hours?",
+        pron: "huu hez pleyd TEnıs viθ SEra for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İki saattir kesintisiz devam eden oyun sürecini sorarken Continuous ('has been playing') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing tennis match lasting 'for two hours'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалої гри в теніс вживається конструкція 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — PAKET (SORULAR: 115 - 119 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Küçük Oturma Odasını Temizleme (Perfect Continuous 'for')",
+    tr: "Elena ve Ryan kırk dakikadır küçük oturma odasını temizliyorlar.",
+    ua: "Еле́на та Ра́ян прибира́ють мале́ньку віта́льню вже со́рок хвили́н.",
+    uaPron: "eLEna ta RAyan prıbıRAyut maLENku viTALnyu vje SOrok hvıLIN",
+    correctIndex: 1,
+    options: [
+      {
+        en: "Elena and Ryan are cleaning the small living room for forty minutes.",
+        pron: "eLEYnı end RAYın aar KLİİning dı smool Lİving ruum for FOORti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are cleaning' yerine 'have been cleaning' kullanılır."
+      },
+      {
+        en: "Elena and Ryan have been cleaning the small living room for forty minutes.",
+        pron: "eLEYnı end RAYın hev biin KLİİning dı smool Lİving ruum for FOORti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Elena and Ryan have cleaning the small living room for forty minutes.",
+        pron: "eLEYnı end RAYın hev KLİİning dı smool Lİving ruum for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Elena and Ryan has been cleaning the small living room for forty minutes.",
+        pron: "eLEYnı end RAYın hez biin KLİİning dı smool Lİving ruum for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Elena and Ryan' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Elena and Ryan have cleaned the small living room for forty minutes.",
+        pron: "eLEYnı end RAYın hev kliind dı smool Lİving ruum for FOORti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin tamamlandığını değil, kırk dakikadır kesintisiz devam eden temizlik sürecini vurgularken Continuous ('have been cleaning') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for forty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Okul Kapısının Yakınında Bekleme Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim saat sekizden beri okul kapısının yakınında bekliyor?",
+    ua: "Хто чека́є бі́ля шкільни́х ворі́т із восьмої годи́ни?",
+    uaPron: "hto çeKAye Bİlya şkilNIH voRİT iz VOSmoyi hoDInı",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Who is waiting near the school gate since eight o'clock?",
+        pron: "huu iz VEYting niır dı skuul geyt sins eyt ıKLAK",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since eight o'clock' (saat sekizden beri) başlangıç zamanı verildiğinde 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has waiting near the school gate since eight o'clock?",
+        pron: "huu hez VEYting niır dı skuul geyt sins eyt ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting near the school gate since eight o'clock?",
+        pron: "huu hev biin VEYting niır dı skuul geyt sins eyt ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has waited near the school gate since eight o'clock?",
+        pron: "huu hez VEYtıd niır dı skuul geyt sins eyt ıKLAK",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      },
+      {
+        en: "Who has been waiting near the school gate since eight o'clock?",
+        pron: "huu hez biin VEYting niır dı skuul geyt sins eyt ıKLAK",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing wait that started 'since eight o'clock'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого очікування, що почалося о восьмій годині ('since eight o'clock'), вживається 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Yatak Odasında Kısa Hikayeler Yazma (Perfect Continuous 'since')",
+    tr: "Rachel sabahtan beri yatak odasında kısa hikayeler yazıyor.",
+    ua: "Ре́йчел пи́ше коро́ткі оповіда́ння у свої́й спа́льні з ра́нку.",
+    uaPron: "REYçel PIşe koROTki opoviDANnya u svoYİY SPALni z RANku",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Rachel has been writing short stories in her bedroom since morning.",
+        pron: "REYçıl hez biin RAYting şoort STOOriz in hör BEDruum sins MOORning",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Rachel is writing short stories in her bedroom since morning.",
+        pron: "REYçıl iz RAYting şoort STOOriz in hör BEDruum sins MOORning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'is writing' yerine 'has been writing' kullanılır."
+      },
+      {
+        en: "Rachel has writing short stories in her bedroom since morning.",
+        pron: "REYçıl hez RAYting şoort STOOriz in hör BEDruum sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Rachel have been writing short stories in her bedroom since morning.",
+        pron: "REYçıl hev biin RAYting şoort STOOriz in hör BEDruum sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Rachel' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Rachel has written short stories in her bedroom since morning.",
+        pron: "REYçıl hez Rİtın şoort STOOriz in hör BEDruum sins MOORning",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Tamamlanmış hikaye sayısını değil, sabahtan beri devam eden yazma sürecini vurgularken Continuous ('has been writing') daha doğaldır."
+      }
+    ],
+    expTR: "'Since + zaman' ('since morning') ile başlayıp hâlâ devam eden eylemlerde tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since morning', use 'has been + V-ing' with singular subjects.",
+    expUA: "Для тривалих дій, що почалися з ранку ('since morning'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Kirli Aile Arabasını Yıkama (Perfect Continuous 'for')",
+    tr: "Erkek kardeşlerim otuz dakikadır kirli aile arabasını yıkıyorlar.",
+    ua: "Мої́ брати́ ми́ють брудну́ сіме́йну маши́ну вже три́дцять хвили́н.",
+    uaPron: "moYİ braTI MIyut brudNU siMEYnu maŞInu vje TRIDtsyat hvıLIN",
+    correctIndex: 3,
+    options: [
+      {
+        en: "My brothers are washing the dirty family car for thirty minutes.",
+        pron: "may BRAdırz aar VAşing dı DÖRti FEmıli kaar for ΘÖRti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are washing' yerine 'have been washing' kullanılır."
+      },
+      {
+        en: "My brothers have washing the dirty family car for thirty minutes.",
+        pron: "may BRAdırz hev VAşing dı DÖRti FEmıli kaar for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "My brothers has been washing the dirty family car for thirty minutes.",
+        pron: "may BRAdırz hez biin VAşing dı DÖRti FEmıli kaar for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'My brothers' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "My brothers have been washing the dirty family car for thirty minutes.",
+        pron: "may BRAdırz hev biin VAşing dı DÖRti FEmıli kaar for ΘÖRti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "My brothers have washed the dirty family car for thirty minutes.",
+        pron: "may BRAdırz hev vaşt dı DÖRti FEmıli kaar for ΘÖRti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin bittiğini değil, otuz dakikadır devam eden yıkama sürecini vurgularken Continuous ('have been washing') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for thirty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for thirty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for thirty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Emily ile İngilizce Çalışma Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim iki saattir Emily ile İngilizce çalışıyor?",
+    ua: "Хто вчить англі́йську з Е́мілі вже дві годи́ни?",
+    uaPron: "hto vçıt anhLİYsku z Emili vje dvi hoDInı",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Who is studying English with Emily for two hours?",
+        pron: "huu iz STAdiing İNGgliş viθ Emıli for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten ana uzanan süreyi bildirdiği için 'is studying' yerine 'has been studying' kullanılır."
+      },
+      {
+        en: "Who has studying English with Emily for two hours?",
+        pron: "huu hez STAdiing İNGgliş viθ Emıli for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who has been studying English with Emily for two hours?",
+        pron: "huu hez biin STAdiing İNGgliş viθ Emıli for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who have been studying English with Emily for two hours?",
+        pron: "huu hev biin STAdiing İNGgliş viθ Emıli for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has studied English with Emily for two hours?",
+        pron: "huu hez STAdiid İNGgliş viθ Emıli for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İki saattir kesintisiz devam eden ders çalışma sürecini sorarken Continuous ('has been studying') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing study session lasting 'for two hours'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого навчання вживається конструкція 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — PAKET (SORULAR: 120 - 124 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Okul Bahçesinde Basketbol Çalışma (Perfect Continuous 'for')",
+    tr: "Noah ve Maya üç saattir okul bahçesinde basketbol çalışıyorlar.",
+    ua: "Но́а та Ма́я трену́ються в баскетбо́л на шкільно́му подві́р'ї вже три годи́ни.",
+    uaPron: "NOa ta MAya treNUyutsya v basketBOL na şkilNOmu podVİRyi vje trı hoDInı",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Noah and Maya have been practicing basketball in the school yard for three hours.",
+        pron: "NOUı end MAYı hev biin PREKtısing BEskıtbool in dı skuul yaard for θrii AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Noah and Maya are practicing basketball in the school yard for three hours.",
+        pron: "NOUı end MAYı aar PREKtısing BEskıtbool in dı skuul yaard for θrii AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for three hours' (üç saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are practicing' yerine 'have been practicing' kullanılır."
+      },
+      {
+        en: "Noah and Maya have practicing basketball in the school yard for three hours.",
+        pron: "NOUı end MAYı hev PREKtısing BEskıtbool in dı skuul yaard for θrii AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Noah and Maya has been practicing basketball in the school yard for three hours.",
+        pron: "NOUı end MAYı hez biin PREKtısing BEskıtbool in dı skuul yaard for θrii AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Noah and Maya' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Noah and Maya have practiced basketball in the school yard for three hours.",
+        pron: "NOUı end MAYı hev PREKtıst BEskıtbool in dı skuul yaard for θrii AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Üç saattir kesintisiz devam eden çalışma sürecini vurgularken Continuous ('have been practicing') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for three hours') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for three hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for three hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Bilet Ofisinin Yakınında Bekleme Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim saat ondan beri bilet ofisinin yakınında bekliyor?",
+    ua: "Хто чека́є бі́ля квитко́вого о́фісу з деся́тої годи́ни?",
+    uaPron: "hto çeKAye Bİlya kvıtKOvoho Ofisu z deSYAtoyi hoDInı",
+    correctIndex: 3,
+    options: [
+      {
+        en: "Who is waiting near the ticket office since ten o'clock?",
+        pron: "huu iz VEYting niır dı Tİkıt Afıs sins ten ıKLAK",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since ten o'clock' (saat ondan beri) başlangıç zamanı verildiğinde 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has waiting near the ticket office since ten o'clock?",
+        pron: "huu hez VEYting niır dı Tİkıt Afıs sins ten ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting near the ticket office since ten o'clock?",
+        pron: "huu hev biin VEYting niır dı Tİkıt Afıs sins ten ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has been waiting near the ticket office since ten o'clock?",
+        pron: "huu hez biin VEYting niır dı Tİkıt Afıs sins ten ıKLAK",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who has waited near the ticket office since ten o'clock?",
+        pron: "huu hez VEYtıd niır dı Tİkıt Afıs sins ten ıKLAK",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing wait that started 'since ten o'clock'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого очікування, що почалося о десятій годині ('since ten o'clock'), вживається 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Büyük Erkek Kardeşiyle Kirli Yatak Odasını Temizleme (Perfect Continuous 'for')",
+    tr: "Liam kırk dakikadır büyük erkek kardeşiyle kirli yatak odasını temizliyor.",
+    ua: "Лі́ам прибира́є свою́ брудну́ спа́льню зі свої́м ста́ршим бра́том уже со́рок хвили́н.",
+    uaPron: "Lİam prıbıRAye svoYU brudNU SPALnyu zi svoYİM STARşım BRAdom uJE SOrok hvıLIN",
+    correctIndex: 1,
+    options: [
+      {
+        en: "Liam is cleaning his dirty bedroom with his older brother for forty minutes.",
+        pron: "Lİİım iz KLİİning hiz DÖRti BEDruum viθ hiz OULdır BRAdır for FOORti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'is cleaning' yerine 'has been cleaning' kullanılır."
+      },
+      {
+        en: "Liam has been cleaning his dirty bedroom with his older brother for forty minutes.",
+        pron: "Lİİım hez biin KLİİning hiz DÖRti BEDruum viθ hiz OULdır BRAdır for FOORti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Liam has cleaning his dirty bedroom with his older brother for forty minutes.",
+        pron: "Lİİım hez KLİİning hiz DÖRti BEDruum viθ hiz OULdır BRAdır for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Liam have been cleaning his dirty bedroom with his older brother for forty minutes.",
+        pron: "Lİİım hev biin KLİİning hiz DÖRti BEDruum viθ hiz OULdır BRAdır for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Liam' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Liam has cleaned his dirty bedroom with his older brother for forty minutes.",
+        pron: "Lİİım hez kliind hiz DÖRti BEDruum viθ hiz OULdır BRAdır for FOORti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin bittiğini değil, kırk dakikadır kesintisiz devam eden temizlik sürecini vurgularken Continuous ('has been cleaning') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for forty minutes') of an ongoing activity with singular subjects, use 'has been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Öğleden Beri Mutfakta Taze Meyve Suyu Yapma (Perfect Continuous 'since')",
+    tr: "Ava ve Chloe öğleden beri mutfakta taze meyve suyu yapıyorlar.",
+    ua: "А́ва та Хло́я ро́блять сві́жий фрукто́вий сік на ку́хні з полу́дня.",
+    uaPron: "Ava ta HLOya ROblyat SVİjıy frukTOvıy sik na KUHni z poLUDnya",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Ava and Chloe are making fresh fruit juice in the kitchen since noon.",
+        pron: "EYvı end KLOUi aar MEYking freş fruut cuus in dı Kİçın sins nuun",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since noon' (öğleden beri) başlangıç zamanı verildiğinde 'are making' yerine 'have been making' kullanılır."
+      },
+      {
+        en: "Ava and Chloe have making fresh fruit juice in the kitchen since noon.",
+        pron: "EYvı end KLOUi hev MEYking freş fruut cuus in dı Kİçın sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Ava and Chloe has been making fresh fruit juice in the kitchen since noon.",
+        pron: "EYvı end KLOUi hez biin MEYking freş fruut cuus in dı Kİçın sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Ava and Chloe' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Ava and Chloe have made fresh fruit juice in the kitchen since noon.",
+        pron: "EYvı end KLOUi hev meyd freş fruut cuus in dı Kİçın sins nuun",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Hazırlanan bardak sayısını değil, öğleden beri devam eden yapım sürecini vurgularken Continuous ('have been making') daha doğaldır."
+      },
+      {
+        en: "Ava and Chloe have been making fresh fruit juice in the kitchen since noon.",
+        pron: "EYvı end KLOUi hev biin MEYking freş fruut cuus in dı Kİçın sins nuun",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "'Since + zaman' ('since noon') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since noon', use 'have been + V-ing' with plural subjects.",
+    expUA: "Для тривалих дій, що почалися з полудня ('since noon'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Evde Grace ile Renkli Resimler Çizme Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim iki saattir evde Grace ile renkli resimler çiziyor?",
+    ua: "Хто малю́є кольоро́ві малю́нки з Грейс удо́ма вже дві годи́ни?",
+    uaPron: "hto maLYUye kolyoROvi maLYUNkı z hreys uDOma vje dvi hoDInı",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Who is drawing colorful pictures with Grace at home for two hours?",
+        pron: "huu iz DRAAing KAlırfıl PİKçırz viθ greys et houm for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten ana uzanan süreyi bildirdiği için 'is drawing' yerine 'has been drawing' kullanılır."
+      },
+      {
+        en: "Who has drawing colorful pictures with Grace at home for two hours?",
+        pron: "huu hez DRAAing KAlırfıl PİKçırz viθ greys et houm for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who has been drawing colorful pictures with Grace at home for two hours?",
+        pron: "huu hez biin DRAAing KAlırfıl PİKçırz viθ greys et houm for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who have been drawing colorful pictures with Grace at home for two hours?",
+        pron: "huu hev biin DRAAing KAlırfıl PİKçırz viθ greys et houm for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has drawn colorful pictures with Grace at home for two hours?",
+        pron: "huu hez droon KAlırfıl PİKçırz viθ greys et houm for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İki saattir kesintisiz devam eden resim çizme sürecini sorarken Continuous ('has been drawing') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing drawing activity lasting 'for two hours'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого малювання вживається конструкція 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — PAKET (SORULAR: 125 - 129 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Eski Ahşap Masayı Boyama (Perfect Continuous 'for')",
+    tr: "Daniel ve Emily iki saattir eski ahşap masayı boyuyorlar.",
+    ua: "Де́ніел і Е́мілі фа́рбують стари́й дерев'я́ний стіл уже дві годи́ни.",
+    uaPron: "DEniel i Emili FARbuyut staRIY derevYAnıy stil uJE dvi hoDInı",
+    correctIndex: 3,
+    options: [
+      {
+        en: "Daniel and Emily are painting the old wooden table for two hours.",
+        pron: "DENyıl end Emıli aar PEYNting di ould VUdın TEYbıl for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are painting' yerine 'have been painting' kullanılır."
+      },
+      {
+        en: "Daniel and Emily have painting the old wooden table for two hours.",
+        pron: "DENyıl end Emıli hev PEYNting di ould VUdın TEYbıl for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Daniel and Emily has been painting the old wooden table for two hours.",
+        pron: "DENyıl end Emıli hez biin PEYNting di ould VUdın TEYbıl for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Daniel and Emily' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Daniel and Emily have been painting the old wooden table for two hours.",
+        pron: "DENyıl end Emıli hev biin PEYNting di ould VUdın TEYbıl for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Daniel and Emily have painted the old wooden table for two hours.",
+        pron: "DENyıl end Emıli hev PEYNtıd di ould VUdın TEYbıl for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Boyama işinin tamamlandığını değil, iki saattir kesintisiz devam eden süreci vurgularken Continuous ('have been painting') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for two hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for two hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Beyaz Hastane Kapısının Yakınında Bekleme (Perfect Continuous 'Who has been')",
+    tr: "Kim saat dokuzdan beri beyaz hastane kapısının yakınında bekliyor?",
+    ua: "Хто чека́є бі́ля бі́лих двере́й ліка́рні з дев'я́тої годи́ни?",
+    uaPron: "hto çeKAye Bİlya Bİlıh dveREY liKARni z devYAtoyi hoDInı",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Who has been waiting near the white hospital door since nine o'clock?",
+        pron: "huu hez biin VEYting niır dı vayt HASpıtıl door sins nayn ıKLAK",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who is waiting near the white hospital door since nine o'clock?",
+        pron: "huu iz VEYting niır dı vayt HASpıtıl door sins nayn ıKLAK",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since nine o'clock' (saat dokuzdan beri) başlangıç zamanı verildiğinde 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has waiting near the white hospital door since nine o'clock?",
+        pron: "huu hez VEYting niır dı vayt HASpıtıl door sins nayn ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting near the white hospital door since nine o'clock?",
+        pron: "huu hev biin VEYting niır dı vayt HASpıtıl door sins nayn ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has waited near the white hospital door since nine o'clock?",
+        pron: "huu hez VEYtıd niır dı vayt HASpıtıl door sins nayn ıKLAK",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing wait that started 'since nine o'clock'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого очікування, що почалося о дев'ятій годині ('since nine o'clock'), вживається 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Sessiz Mutfakta Taze Kahve Yapma (Perfect Continuous 'since')",
+    tr: "Sarah sabahtan beri sessiz mutfakta taze kahve yapıyor.",
+    ua: "Са́ра готу́є сві́жу ка́ву на ти́хій ку́хні з ра́нку.",
+    uaPron: "SAra hoTUye SVİju KAvu na TIhiy KUHni z RANku",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Sarah is making fresh coffee in the quiet kitchen since morning.",
+        pron: "SEra iz MEYking freş KAAfi in dı KWAYıt Kİçın sins MOORning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'is making' yerine 'has been making' kullanılır."
+      },
+      {
+        en: "Sarah has making fresh coffee in the quiet kitchen since morning.",
+        pron: "SEra hez MEYking freş KAAfi in dı KWAYıt Kİçın sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Sarah have been making fresh coffee in the quiet kitchen since morning.",
+        pron: "SEra hev biin MEYking freş KAAfi in dı KWAYıt Kİçın sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Sarah' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Sarah has made fresh coffee in the quiet kitchen since morning.",
+        pron: "SEra hez meyd freş KAAfi in dı KWAYıt Kİçın sins MOORning",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Hazırlanan fincan sayısını değil, sabahtan beri devam eden yapım sürecini vurgularken Continuous ('has been making') daha doğaldır."
+      },
+      {
+        en: "Sarah has been making fresh coffee in the quiet kitchen since morning.",
+        pron: "SEra hez biin MEYking freş KAAfi in dı KWAYıt Kİçın sins MOORning",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "'Since + zaman' ('since morning') ile başlayıp hâlâ devam eden eylemlerde tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since morning', use 'has been + V-ing' with singular subjects.",
+    expUA: "Для тривалих дій, що почалися з ранку ('since morning'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Küçük Oturma Odasında Klasik Müzik Dinleme (Perfect Continuous 'for')",
+    tr: "Büyükbabam ve büyükannem kırk dakikadır küçük oturma odasında klasik müzik dinliyorlar.",
+    ua: "Мої́ діду́сь і бабу́ся слу́хають класи́чну му́зику в мале́нькій віта́льні вже со́рок хвили́н.",
+    uaPron: "moYİ diDUS i baBUsya SLUhayut klaSIÇnu MUzıku v maLENkiy viTALni vje SOrok hvıLIN",
+    correctIndex: 1,
+    options: [
+      {
+        en: "My grandfather and grandmother are listening to classical music in the small living room for forty minutes.",
+        pron: "may GRENDfaadır end GRENDmadır aar Lİsıning tu KLESıkıl MYUUzik in dı smool Lİving ruum for FOORti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are listening' yerine 'have been listening' kullanılır."
+      },
+      {
+        en: "My grandfather and grandmother have been listening to classical music in the small living room for forty minutes.",
+        pron: "may GRENDfaadır end GRENDmadır hev biin Lİsıning tu KLESıkıl MYUUzik in dı smool Lİving ruum for FOORti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "My grandfather and grandmother have listening to classical music in the small living room for forty minutes.",
+        pron: "may GRENDfaadır end GRENDmadır hev Lİsıning tu KLESıkıl MYUUzik in dı smool Lİving ruum for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "My grandfather and grandmother has been listening to classical music in the small living room for forty minutes.",
+        pron: "may GRENDfaadır end GRENDmadır hez biin Lİsıning tu KLESıkıl MYUUzik in dı smool Lİving ruum for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'My grandfather and grandmother' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "My grandfather and grandmother have listened to classical music in the small living room for forty minutes.",
+        pron: "may GRENDfaadır end GRENDmadır hev Lİsınd tu KLESıkıl MYUUzik in dı smool Lİving ruum for FOORti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Kırk dakikadır kesintisiz devam eden müzik dinleme sürecini vurgularken Continuous ('have been listening') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for forty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Parkta Ryan ile Beyaz Köpeği Gezdirme (Perfect Continuous 'Who has been')",
+    tr: "Kim öğleden beri parkta Ryan ile beyaz köpeği gezdiriyor?",
+    ua: "Хто вигу́лює бі́лого соба́ку з Ра́яном у па́рку з полу́дня?",
+    uaPron: "hto vıHUlyuye Bİloho soBAku z RAyanom u PARku z poLUDnya",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Who is walking the white dog with Ryan in the park since noon?",
+        pron: "huu iz VAAking dı vayt dog viθ RAYın in dı paark sins nuun",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since noon' (öğleden beri) başlangıç zamanı verildiğinde 'is walking' yerine 'has been walking' kullanılır."
+      },
+      {
+        en: "Who has walking the white dog with Ryan in the park since noon?",
+        pron: "huu hez VAAking dı vayt dog viθ RAYın in dı paark sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who has been walking the white dog with Ryan in the park since noon?",
+        pron: "huu hez biin VAAking dı vayt dog viθ RAYın in dı paark sins nuun",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who have been walking the white dog with Ryan in the park since noon?",
+        pron: "huu hev biin VAAking dı vayt dog viθ RAYın in dı paark sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has walked the white dog with Ryan in the park since noon?",
+        pron: "huu hez vaakt dı vayt dog viθ RAYın in dı paark sins nuun",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Öğleden beri kesintisiz devam eden yürüyüş sürecini sorarken Continuous ('has been walking') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing walk that started 'since noon'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалої прогулянки, що почалася з полудня ('since noon'), вживається 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — SAF A1-A2 PAKET 1 (SORULAR: 131 - 135 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Büyük Mutfak Masasını Temizleme (Perfect Continuous 'for')",
+    tr: "Sarah ve David otuz dakikadır büyük mutfak masasını temizliyorlar.",
+    ua: "Са́ра та Де́від прибира́ють вели́кий ку́хонний стіл уже три́дцять хвили́н.",
+    uaPron: "SAra ta DEvid prıbıRAyut veLIkıy KUhonniy stil uJE TRIDtsyat hvıLIN",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Sarah and David are cleaning the big kitchen table for thirty minutes.",
+        pron: "SEra end DEYvıd aar KLİİning dı big Kİçın TEYbıl for ΘÖRti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are cleaning' yerine 'have been cleaning' kullanılır."
+      },
+      {
+        en: "Sarah and David have cleaning the big kitchen table for thirty minutes.",
+        pron: "SEra end DEYvıd hev KLİİning dı big Kİçın TEYbıl for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Sarah and David have been cleaning the big kitchen table for thirty minutes.",
+        pron: "SEra end DEYvıd hev biin KLİİning dı big Kİçın TEYbıl for ΘÖRti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Sarah and David has been cleaning the big kitchen table for thirty minutes.",
+        pron: "SEra end DEYvıd hez biin KLİİning dı big Kİçın TEYbıl for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Sarah and David' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Sarah and David have cleaned the big kitchen table for thirty minutes.",
+        pron: "SEra end DEYvıd hev kliind dı big Kİçın TEYbıl for ΘÖRti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin tamamlandığını değil, otuz dakikadır kesintisiz devam eden temizlik sürecini vurgularken Continuous ('have been cleaning') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for thirty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for thirty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for thirty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - İstasyonda Yeşil Otobüsü Bekleme (Perfect Continuous 'Who has been')",
+    tr: "Kim sabahtan beri istasyonda yeşil otobüsü bekliyor?",
+    ua: "Хто чека́є на зеле́ний авто́бус на ста́нції з ра́нку?",
+    uaPron: "hto çeKAye na zeLEnıy avTObus na STANtsiyi z RANku",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Who is waiting for the green bus at the station since morning?",
+        pron: "huu iz VEYting for dı griin bas et dı STEYşın sins MOORning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has waiting for the green bus at the station since morning?",
+        pron: "huu hez VEYting for dı griin bas et dı STEYşın sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting for the green bus at the station since morning?",
+        pron: "huu hev biin VEYting for dı griin bas et dı STEYşın sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has waited for the green bus at the station since morning?",
+        pron: "huu hez VEYtıd for dı griin bas et dı STEYşın sins MOORning",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      },
+      {
+        en: "Who has been waiting for the green bus at the station since morning?",
+        pron: "huu hez biin VEYting for dı griin bas et dı STEYşın sins MOORning",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing wait that started 'since morning'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого очікування, що почалося з ранку ('since morning'), вживається 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Sıcak Odada Yeni İngilizce Kitap Okuma (Perfect Continuous 'for')",
+    tr: "Emily iki saattir sıcak odada yeni bir İngilizce kitap okuyor.",
+    ua: "Е́мілі чита́є нову́ англі́йську кни́гу в те́плій кімна́ті вже дві годи́ни.",
+    uaPron: "Emili çıTAye noVU anhLİYsku KNIhu v TEpliy kimNAti vje dvi hoDInı",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Emily has been reading a new English book in the warm room for two hours.",
+        pron: "Emıli hez biin Rİİding ı nyuu İNGgliş buk in dı voorm ruum for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Emily is reading a new English book in the warm room for two hours.",
+        pron: "Emıli iz Rİİding ı nyuu İNGgliş buk in dı voorm ruum for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'is reading' yerine 'has been reading' kullanılır."
+      },
+      {
+        en: "Emily has reading a new English book in the warm room for two hours.",
+        pron: "Emıli hez Rİİding ı nyuu İNGgliş buk in dı voorm ruum for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Emily have been reading a new English book in the warm room for two hours.",
+        pron: "Emıli hev biin Rİİding ı nyuu İNGgliş buk in dı voorm ruum for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Emily' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Emily has read a new English book in the warm room for two hours.",
+        pron: "Emıli hez red ı nyuu İNGgliş buk in dı voorm ruum for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Kitabın bittiğini değil, iki saattir kesintisiz devam eden okuma sürecini vurgularken Continuous ('has been reading') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for two hours') of an ongoing activity with singular subjects, use 'has been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for two hours') незавершеної дії, в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Öğleden Beri Bahçede Eski Mavi Arabayı Yıkama (Perfect Continuous 'since')",
+    tr: "Kevin ve Ryan öğleden beri bahçede eski mavi arabalarını yıkıyorlar.",
+    ua: "Ке́він і Ра́ян ми́ють свою́ стару́ си́ню маши́ну в саду́ з полу́дня.",
+    uaPron: "KEvin i RAyan MIyut svoYU staRU Sİnyu maŞInu v saDU z poLUDnya",
+    correctIndex: 3,
+    options: [
+      {
+        en: "Kevin and Ryan are washing their old blue car in the garden since noon.",
+        pron: "KEvın end RAYın aar VAşing deer ould bluu kaar in dı GAARdın sins nuun",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since noon' (öğleden beri) başlangıç zamanı verildiğinde 'are washing' yerine 'have been washing' kullanılır."
+      },
+      {
+        en: "Kevin and Ryan have washing their old blue car in the garden since noon.",
+        pron: "KEvın end RAYın hev VAşing deer ould bluu kaar in dı GAARdın sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Kevin and Ryan has been washing their old blue car in the garden since noon.",
+        pron: "KEvın end RAYın hez biin VAşing deer ould bluu kaar in dı GAARdın sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Kevin and Ryan' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Kevin and Ryan have been washing their old blue car in the garden since noon.",
+        pron: "KEvın end RAYın hev biin VAşing deer ould bluu kaar in dı GAARdın sins nuun",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Kevin and Ryan have washed their old blue car in the garden since noon.",
+        pron: "KEvın end RAYın hev vaşt deer ould bluu kaar in dı GAARdın sins nuun",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin bittiğini değil, öğleden beri devam eden yıkama sürecini vurgularken Continuous ('have been washing') daha doğaldır."
+      }
+    ],
+    expTR: "'Since + zaman' ('since noon') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since noon', use 'have been + V-ing' with plural subjects.",
+    expUA: "Для тривалих дій, що почалися з полудня ('since noon'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Evde Elena ile Piyano Çalma Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim kırk dakikadır evde Elena ile piyano çalıyor?",
+    ua: "Хто гра́є на піані́но з Еле́ною вдо́ма вже со́рок хвили́н?",
+    uaPron: "hto HRAye na piaNİno z eLEnoyu VDOma vje SOrok hvıLIN",
+    correctIndex: 1,
+    options: [
+      {
+        en: "Who is playing the piano with Elena at home for forty minutes?",
+        pron: "huu iz PLEYing dı piEnou viθ eLEYnı et houm for FOORti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is playing' yerine 'has been playing' kullanılır."
+      },
+      {
+        en: "Who has been playing the piano with Elena at home for forty minutes?",
+        pron: "huu hez biin PLEYing dı piEnou viθ eLEYnı et houm for FOORti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who has playing the piano with Elena at home for forty minutes?",
+        pron: "huu hez PLEYing dı piEnou viθ eLEYnı et houm for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been playing the piano with Elena at home for forty minutes?",
+        pron: "huu hev biin PLEYing dı piEnou viθ eLEYnı et houm for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has played the piano with Elena at home for forty minutes?",
+        pron: "huu hez pleyd dı piEnou viθ eLEYnı et houm for FOORti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Kırk dakikadır kesintisiz devam eden piyano çalma sürecini sorarken Continuous ('has been playing') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing piano session lasting 'for forty minutes'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалої гри на піаніно вживається конструкція 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — SAF A1-A2 PAKET 2 (SORULAR: 136 - 140 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Sabahtan Beri Kütüphanede İngilizce Çalışma (Perfect Continuous 'since')",
+    tr: "Noah ve Chloe sabahtan beri kütüphanede İngilizce çalışıyorlar.",
+    ua: "Но́а та Хло́я вчать англі́йську в бібліоте́ці з ра́нку.",
+    uaPron: "NOa ta HLOya vçat anhLİYsku v biblioTEtsi z RANku",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Noah and Chloe are studying English in the library since morning.",
+        pron: "NOUı end KLOUi aar STAdiing İNGgliş in dı LAYbreri sins MOORning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'are studying' yerine 'have been studying' kullanılır."
+      },
+      {
+        en: "Noah and Chloe have studying English in the library since morning.",
+        pron: "NOUı end KLOUi hev STAdiing İNGgliş in dı LAYbreri sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Noah and Chloe has been studying English in the library since morning.",
+        pron: "NOUı end KLOUi hez biin STAdiing İNGgliş in dı LAYbreri sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Noah and Chloe' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Noah and Chloe have studied English in the library since morning.",
+        pron: "NOUı end KLOUi hev STAdiid İNGgliş in dı LAYbreri sins MOORning",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Sabahtan beri kesintisiz devam eden ders çalışma sürecini vurgularken Continuous ('have been studying') daha doğaldır."
+      },
+      {
+        en: "Noah and Chloe have been studying English in the library since morning.",
+        pron: "NOUı end KLOUi hev biin STAdiing İNGgliş in dı LAYbreri sins MOORning",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "'Since + zaman' ('since morning') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since morning', use 'have been + V-ing' with plural subjects.",
+    expUA: "Для тривалих дій, що почалися з ранку ('since morning'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - İstasyonda Kırmızı Treni Bekleme (Perfect Continuous 'Who has been')",
+    tr: "Kim kırk dakikadır istasyonda kırmızı treni bekliyor?",
+    ua: "Хто чека́є на черво́ний по́тяг на ста́нції вже со́рок хвили́н?",
+    uaPron: "hto çeKAye na çerVOnıy POtyah na STANtsiyi vje SOrok hvıLIN",
+    correctIndex: 1,
+    options: [
+      {
+        en: "Who is waiting for the red train at the station for forty minutes?",
+        pron: "huu iz VEYting for dı red treyn et dı STEYşın for FOORti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has been waiting for the red train at the station for forty minutes?",
+        pron: "huu hez biin VEYting for dı red treyn et dı STEYşın for FOORti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who has waiting for the red train at the station for forty minutes?",
+        pron: "huu hez VEYting for dı red treyn et dı STEYşın for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting for the red train at the station for forty minutes?",
+        pron: "huu hev biin VEYting for dı red treyn et dı STEYşın for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has waited for the red train at the station for forty minutes?",
+        pron: "huu hez VEYtıd for dı red treyn et dı STEYşın for FOORti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing wait lasting 'for forty minutes'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого очікування вживається конструкція 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Küçük Mutfakta Sıcak Çorba Pişirme (Perfect Continuous 'for')",
+    tr: "Lucas iki saattir küçük mutfakta sıcak çorba pişiriyor.",
+    ua: "Лу́кас готу́є те́плий суп на мале́нькій ку́хні вже дві годи́ни.",
+    uaPron: "LUkas hoTUye TEplıy sup na maLENkiy KUHni vje dvi hoDInı",
+    correctIndex: 3,
+    options: [
+      {
+        en: "Lucas is cooking warm soup in the small kitchen for two hours.",
+        pron: "LUUkıs iz KUking voorm suup in dı smool Kİçın for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'is cooking' yerine 'has been cooking' kullanılır."
+      },
+      {
+        en: "Lucas has cooking warm soup in the small kitchen for two hours.",
+        pron: "LUUkıs hez KUking voorm suup in dı smool Kİçın for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Lucas have been cooking warm soup in the small kitchen for two hours.",
+        pron: "LUUkıs hev biin KUking voorm suup in dı smool Kİçın for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Lucas' tekil özne ('he') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Lucas has been cooking warm soup in the small kitchen for two hours.",
+        pron: "LUUkıs hez biin KUking voorm suup in dı smool Kİçın for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Lucas has cooked warm soup in the small kitchen for two hours.",
+        pron: "LUUkıs hez kukt voorm suup in dı smool Kİçın for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Çorbanın bittiğini değil, iki saattir kesintisiz devam eden pişirme sürecini vurgularken Continuous ('has been cooking') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for two hours') of an ongoing activity with singular subjects, use 'has been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for two hours') незавершеної дії, в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Öğleden Beri Evde Sessiz Müzik Dinleme (Perfect Continuous 'since')",
+    tr: "Ava ve Mia öğleden beri evde sessiz müzik dinliyorlar.",
+    ua: "А́ва та Мі́а слу́хають ти́ху му́зику вдо́ма з полу́дня.",
+    uaPron: "Ava ta Mİa SLUhayut TIhu MUzıku VDOma z poLUDnya",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Ava and Mia have been listening to quiet music at home since noon.",
+        pron: "EYvı end Mİİı hev biin Lİsıning tu KWAYıt MYUUzik et houm sins nuun",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Ava and Mia are listening to quiet music at home since noon.",
+        pron: "EYvı end Mİİı aar Lİsıning tu KWAYıt MYUUzik et houm sins nuun",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since noon' (öğleden beri) başlangıç zamanı verildiğinde 'are listening' yerine 'have been listening' kullanılır."
+      },
+      {
+        en: "Ava and Mia have listening to quiet music at home since noon.",
+        pron: "EYvı end Mİİı hev Lİsıning tu KWAYıt MYUUzik et houm sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Ava and Mia has been listening to quiet music at home since noon.",
+        pron: "EYvı end Mİİı hez biin Lİsıning tu KWAYıt MYUUzik et houm sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Ava and Mia' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Ava and Mia have listened to quiet music at home since noon.",
+        pron: "EYvı end Mİİı hev Lİsınd tu KWAYıt MYUUzik et houm sins nuun",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Öğleden beri kesintisiz devam eden müzik dinleme sürecini vurgularken Continuous ('have been listening') daha doğaldır."
+      }
+    ],
+    expTR: "'Since + zaman' ('since noon') ile başlayıp hâlâ devam eden eylemlerde çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since noon', use 'have been + V-ing' with plural subjects.",
+    expUA: "Для тривалих дій, що почалися з полудня ('since noon'), у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Büyük Parkta Daniel ile Yürüme (Perfect Continuous 'Who has been')",
+    tr: "Kim otuz dakikadır Daniel ile büyük parkta yürüyor?",
+    ua: "Хто гуля́є у вели́кому па́рку з Де́ніелом уже три́дцять хвили́н?",
+    uaPron: "hto huLYAye u veLIkomu PARku z DEnielom uJE TRIDtsyat hvıLIN",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Who is walking in the big park with Daniel for thirty minutes?",
+        pron: "huu iz VAAking in dı big paark viθ DENyıl for ΘÖRti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is walking' yerine 'has been walking' kullanılır."
+      },
+      {
+        en: "Who has walking in the big park with Daniel for thirty minutes?",
+        pron: "huu hez VAAking in dı big paark viθ DENyıl for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who has been walking in the big park with Daniel for thirty minutes?",
+        pron: "huu hez biin VAAking in dı big paark viθ DENyıl for ΘÖRti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who have been walking in the big park with Daniel for thirty minutes?",
+        pron: "huu hev biin VAAking in dı big paark viθ DENyıl for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has walked in the big park with Daniel for thirty minutes?",
+        pron: "huu hez vaakt in dı big paark viθ DENyıl for ΘÖRti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Otuz dakikadır kesintisiz devam eden yürüyüş sürecini sorarken Continuous ('has been walking') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing walk lasting 'for thirty minutes'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалої прогулянки вживається конструкція 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — SAF A1-A2 PAKET 3 (SORULAR: 141 - 145 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Küçük Beyaz Sandalyeyi Boyama (Perfect Continuous 'for')",
+    tr: "Rachel ve Daniel iki saattir küçük beyaz sandalyeyi boyuyorlar.",
+    ua: "Ре́йчел і Де́ніел фа́рбують мале́нький бі́лий стіле́ць уже дві годи́ни.",
+    uaPron: "REYçel i DEniel FARbuyut maLENkıy Bİlıy stiLETS uJE dvi hoDInı",
+    correctIndex: 1,
+    options: [
+      {
+        en: "Rachel and Daniel are painting the small white chair for two hours.",
+        pron: "REYçıl end DENyıl aar PEYNting dı smool vayt çeır for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are painting' yerine 'have been painting' kullanılır."
+      },
+      {
+        en: "Rachel and Daniel have been painting the small white chair for two hours.",
+        pron: "REYçıl end DENyıl hev biin PEYNting dı smool vayt çeır for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Rachel and Daniel have painting the small white chair for two hours.",
+        pron: "REYçıl end DENyıl hev PEYNting dı smool vayt çeır for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Rachel and Daniel has been painting the small white chair for two hours.",
+        pron: "REYçıl end DENyıl hez biin PEYNting dı smool vayt çeır for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Rachel and Daniel' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Rachel and Daniel have painted the small white chair for two hours.",
+        pron: "REYçıl end DENyıl hev PEYNtıd dı smool vayt çeır for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin tamamlandığını değil, iki saattir kesintisiz devam eden boyama sürecini vurgularken Continuous ('have been painting') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for two hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for two hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Mavi Treni Bekleme Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim saat sekizden beri mavi treni bekliyor?",
+    ua: "Хто чека́є на си́ній по́тяг із восьмої годи́ни?",
+    uaPron: "hto çeKAye na Sİniy POtyah iz VOSmoyi hoDInı",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Who is waiting for the blue train since eight o'clock?",
+        pron: "huu iz VEYting for dı bluu treyn sins eyt ıKLAK",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since eight o'clock' (saat sekizden beri) başlangıç zamanı verildiğinde 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has waiting for the blue train since eight o'clock?",
+        pron: "huu hez VEYting for dı bluu treyn sins eyt ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting for the blue train since eight o'clock?",
+        pron: "huu hev biin VEYting for dı bluu treyn sins eyt ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has waited for the blue train since eight o'clock?",
+        pron: "huu hez VEYtıd for dı bluu treyn sins eyt ıKLAK",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      },
+      {
+        en: "Who has been waiting for the blue train since eight o'clock?",
+        pron: "huu hez biin VEYting for dı bluu treyn sins eyt ıKLAK",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing wait that started 'since eight o'clock'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого очікування, що почалося о восьмій годині ('since eight o'clock'), вживається 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Sabahtan Beri Kız Kardeşine Uzun Mektuplar Yazma (Perfect Continuous 'since')",
+    tr: "Hannah sabahtan beri kız kardeşine uzun mektuplar yazıyor.",
+    ua: "Ха́нна пи́ше до́вгі листи́ свої́й сестрі́ з ра́нку.",
+    uaPron: "HANna PIşe DOVhi lısTI svoYİY sesTRİ z RANku",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Hannah has been writing long letters to her sister since morning.",
+        pron: "HEnı hez biin RAYting long LEtırz tu hör SİStır sins MOORning",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Hannah is writing long letters to her sister since morning.",
+        pron: "HEnı iz RAYting long LEtırz tu hör SİStır sins MOORning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'is writing' yerine 'has been writing' kullanılır."
+      },
+      {
+        en: "Hannah has writing long letters to her sister since morning.",
+        pron: "HEnı hez RAYting long LEtırz tu hör SİStır sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Hannah have been writing long letters to her sister since morning.",
+        pron: "HEnı hev biin RAYting long LEtırz tu hör SİStır sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Hannah' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Hannah has written long letters to her sister since morning.",
+        pron: "HEnı hez Rİtın long LEtırz tu hör SİStır sins MOORning",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Tamamlanmış mektup sayısını değil, sabahtan beri devam eden yazma sürecini vurgularken Continuous ('has been writing') daha doğaldır."
+      }
+    ],
+    expTR: "'Since + zaman' ('since morning') ile başlayıp hâlâ devam eden eylemlerde tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since morning', use 'has been + V-ing' with singular subjects.",
+    expUA: "Для тривалих дій, що почалися з ранку ('since morning'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Mutfakta Sıcak Çay Yapma (Perfect Continuous 'for')",
+    tr: "Ebeveynlerim otuz dakikadır mutfakta sıcak çay yapıyorlar.",
+    ua: "Мої́ батьки́ ро́блять гаря́чий чай на ку́хні вже три́дцять хвили́н.",
+    uaPron: "moYİ batKI ROblyat haRYAçıy çay na KUHni vje TRIDtsyat hvıLIN",
+    correctIndex: 3,
+    options: [
+      {
+        en: "My parents are making hot tea in the kitchen for thirty minutes.",
+        pron: "may PErınts aar MEYking hat tii in dı Kİçın for ΘÖRti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for thirty minutes' (otuz dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are making' yerine 'have been making' kullanılır."
+      },
+      {
+        en: "My parents have making hot tea in the kitchen for thirty minutes.",
+        pron: "may PErınts hev MEYking hat tii in dı Kİçın for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "My parents has been making hot tea in the kitchen for thirty minutes.",
+        pron: "may PErınts hez biin MEYking hat tii in dı Kİçın for ΘÖRti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'My parents' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "My parents have been making hot tea in the kitchen for thirty minutes.",
+        pron: "may PErınts hev biin MEYking hat tii in dı Kİçın for ΘÖRti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "My parents have made hot tea in the kitchen for thirty minutes.",
+        pron: "may PErınts hev meyd hat tii in dı Kİçın for ΘÖRti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Hazırlanan bardak sayısını değil, otuz dakikadır devam eden yapım sürecini vurgularken Continuous ('have been making') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for thirty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for thirty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for thirty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - David ile Gitar Çalma Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim kırk dakikadır David ile gitar çalıyor?",
+    ua: "Хто гра́є на гіта́рі з Де́відом уже со́рок хвили́н?",
+    uaPron: "hto HRAye na hiTAri z DEvidom uJE SOrok hvıLIN",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Who is playing the guitar with David for forty minutes?",
+        pron: "huu iz PLEYing dı giTAAR viθ DEYvıd for FOORti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten ana uzanan süreyi bildirdiği için 'is playing' yerine 'has been playing' kullanılır."
+      },
+      {
+        en: "Who has playing the guitar with David for forty minutes?",
+        pron: "huu hez PLEYing dı giTAAR viθ DEYvıd for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who has been playing the guitar with David for forty minutes?",
+        pron: "huu hez biin PLEYing dı giTAAR viθ DEYvıd for FOORti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who have been playing the guitar with David for forty minutes?",
+        pron: "huu hev biin PLEYing dı giTAAR viθ DEYvıd for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has played the guitar with David for forty minutes?",
+        pron: "huu hez pleyd dı giTAAR viθ DEYvıd for FOORti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Kırk dakikadır kesintisiz devam eden gitar çalma sürecini sorarken Continuous ('has been playing') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing guitar session lasting 'for forty minutes'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалої гри на гітарі вживається конструкція 'Who + has been + V-ing?'."
+  },
+  /* ==========================================================================
+     A2 PERFECT_CONT — SAF A1-A2 FİNAL PAKETİ (SORULAR: 146 - 150 / 150) — 06-present-perfect-continuous-vs-simple-ques.js
+     ========================================================================== */
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Evde İyi Bir Film İzleme (Perfect Continuous 'for')",
+    tr: "Elena ve Kevin iki saattir evde iyi bir film izliyorlar.",
+    ua: "Еле́на та Ке́він ди́вляться хоро́ший фільм удо́ма вже дві годи́ни.",
+    uaPron: "eLEna ta KEvin DIvlyatsya hoROşıy film uDOma vje dvi hoDInı",
+    correctIndex: 3,
+    options: [
+      {
+        en: "Elena and Kevin are watching a good movie at home for two hours.",
+        pron: "eLEYnı end KEvın aar VAçing ı gud MUUvi et houm for tuu AUırz",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for two hours' (iki saattir) geçmişten bugüne süren bir süreyi bildirdiği için 'are watching' yerine 'have been watching' kullanılır."
+      },
+      {
+        en: "Elena and Kevin have watching a good movie at home for two hours.",
+        pron: "eLEYnı end KEvın hev VAçing ı gud MUUvi et houm for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Elena and Kevin has been watching a good movie at home for two hours.",
+        pron: "eLEYnı end KEvın hez biin VAçing ı gud MUUvi et houm for tuu AUırz",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Elena and Kevin' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Elena and Kevin have been watching a good movie at home for two hours.",
+        pron: "eLEYnı end KEvın hev biin VAçing ı gud MUUvi et houm for tuu AUırz",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Elena and Kevin have watched a good movie at home for two hours.",
+        pron: "eLEYnı end KEvın hev vaçt ı gud MUUvi et houm for tuu AUırz",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Filmin bittiğini değil, iki saattir kesintisiz devam eden izleme sürecini vurgularken Continuous ('have been watching') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for two hours') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for two hours') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for two hours') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Sarah ile Yeni İngilizce Kelimeler Öğrenme (Perfect Continuous 'Who has been')",
+    tr: "Kim sabahtan beri Sarah ile yeni İngilizce kelimeler öğreniyor?",
+    ua: "Хто вивча́є нові́ англі́йські слова́ із Са́рою з ра́нку?",
+    uaPron: "hto vıvÇAye noVİ anhLİYski sloVA iz SAroyu z RANku",
+    correctIndex: 0,
+    options: [
+      {
+        en: "Who has been learning new English words with Sarah since morning?",
+        pron: "huu hez biin LÖRning nyuu İNGgliş vördz viθ SEra sins MOORning",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who is learning new English words with Sarah since morning?",
+        pron: "huu iz LÖRning nyuu İNGgliş vördz viθ SEra sins MOORning",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since morning' (sabahtan beri) başlangıç zamanı verildiğinde 'is learning' yerine 'has been learning' kullanılır."
+      },
+      {
+        en: "Who has learning new English words with Sarah since morning?",
+        pron: "huu hez LÖRning nyuu İNGgliş vördz viθ SEra sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been learning new English words with Sarah since morning?",
+        pron: "huu hev biin LÖRning nyuu İNGgliş vördz viθ SEra sins MOORning",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has learned new English words with Sarah since morning?",
+        pron: "huu hez lörnd nyuu İNGgliş vördz viθ SEra sins MOORning",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Öğrenilen kelime sayısını değil, sabahtan beri devam eden öğrenme sürecini sorarken Continuous ('has been learning') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing learning activity that started 'since morning'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого навчання, що почалося з ранку ('since morning'), вживається 'Who + has been + V-ing?'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Öğleden Beri Küçük Mutfakta Anneye Yardım Etme (Perfect Continuous 'since')",
+    tr: "Emily öğleden beri küçük mutfakta annesine yardım ediyor.",
+    ua: "Е́мілі допомага́є свої́й ма́тері на мале́нькій ку́хні з полу́дня.",
+    uaPron: "Emili dopomaHAye svoYİY MAteri na maLENkiy KUHni z poLUDnya",
+    correctIndex: 4,
+    options: [
+      {
+        en: "Emily is helping her mother in the small kitchen since noon.",
+        pron: "Emıli iz HELping hör MAdır in dı smool Kİçın sins nuun",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since noon' (öğleden beri) başlangıç zamanı verildiğinde 'is helping' yerine 'has been helping' kullanılır."
+      },
+      {
+        en: "Emily has helping her mother in the small kitchen since noon.",
+        pron: "Emıli hez HELping hör MAdır in dı smool Kİçın sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Emily have been helping her mother in the small kitchen since noon.",
+        pron: "Emıli hev biin HELping hör MAdır in dı smool Kİçın sins nuun",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Emily' tekil özne ('she') olduğu için 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Emily has helped her mother in the small kitchen since noon.",
+        pron: "Emıli hez helpt hör MAdır in dı smool Kİçın sins nuun",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: İşin bittiğini değil, öğleden beri devam eden yardım sürecini vurgularken Continuous ('has been helping') daha doğaldır."
+      },
+      {
+        en: "Emily has been helping her mother in the small kitchen since noon.",
+        pron: "Emıli hez biin HELping hör MAdır in dı smool Kİçın sins nuun",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      }
+    ],
+    expTR: "'Since + zaman' ('since noon') ile başlayıp hâlâ devam eden eylemlerde tekil öznelerle 'has been + V-ing' kullanılır.",
+    expEN: "For ongoing activities that started 'since noon', use 'has been + V-ing' with singular subjects.",
+    expUA: "Для тривалих дій, що почалися з полудня ('since noon'), в однині вживається 'has been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Olumlu Süreç - Yeşil Parkta Futbol Oynama (Perfect Continuous 'for')",
+    tr: "Oliver ve Toby kırk dakikadır yeşil parkta futbol oynuyorlar.",
+    ua: "О́лівер і То́бі гра́ють у футбо́л у зеле́ному па́рку вже со́рок хвили́н.",
+    uaPron: "Oliver i TObi HRAyut u futBOL u zeLEnomu PARku vje SOrok hvıLIN",
+    correctIndex: 2,
+    options: [
+      {
+        en: "Oliver and Toby are playing football in the green park for forty minutes.",
+        pron: "Alıvır end TOUbi aar PLEYing FUTbool in dı griin paark for FOORti Mİnıts",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'for forty minutes' (kırk dakikadır) geçmişten bugüne süren bir süreyi bildirdiği için 'are playing' yerine 'have been playing' kullanılır."
+      },
+      {
+        en: "Oliver and Toby have playing football in the green park for forty minutes.",
+        pron: "Alıvır end TOUbi hev PLEYing FUTbool in dı griin paark for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'have' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Oliver and Toby have been playing football in the green park for forty minutes.",
+        pron: "Alıvır end TOUbi hev biin PLEYing FUTbool in dı griin paark for FOORti Mİnıts",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Oliver and Toby has been playing football in the green park for forty minutes.",
+        pron: "Alıvır end TOUbi hez biin PLEYing FUTbool in dı griin paark for FOORti Mİnıts",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Oliver and Toby' çoğul özne ('they') olduğu için 'has' değil 'have' kullanılır."
+      },
+      {
+        en: "Oliver and Toby have played football in the green park for forty minutes.",
+        pron: "Alıvır end TOUbi hev pleyd FUTbool in dı griin paark for FOORti Mİnıts",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: Kırk dakikadır kesintisiz devam eden oyun sürecini vurgularken Continuous ('have been playing') daha doğaldır."
+      }
+    ],
+    expTR: "Geçmişte başlayıp hâlâ devam eden eylemlerde süre ('for forty minutes') vurgulandığında çoğul öznelerle 'have been + V-ing' kullanılır.",
+    expEN: "When emphasizing the duration ('for forty minutes') of an ongoing activity with plural subjects, use 'have been + V-ing'.",
+    expUA: "Коли підкреслюється тривалість ('for forty minutes') незавершеної дії, у множині вживається 'have been + V-ing'."
+  },
+  {
+    level: "A2",
+    sentenceType: "PERFECT_CONT",
+    category: "Wh- Özne Sorusu - Eski İstasyonun Yakınında Bekleme Süresi (Perfect Continuous 'Who has been')",
+    tr: "Kim saat dokuzdan beri eski istasyonun yakınında bekliyor?",
+    ua: "Хто чека́є бі́ля старо́ї ста́нції з дев'я́тої годи́ни?",
+    uaPron: "hto çeKAye Bİlya staROyi STANtsiyi z devYAtoyi hoDInı",
+    correctIndex: 1,
+    options: [
+      {
+        en: "Who is waiting near the old station since nine o'clock?",
+        pron: "huu iz VEYting niır di ould STEYşın sins nayn ıKLAK",
+        tag: "Zaman Hatası",
+        tagClass: "kt-trap",
+        whyNotTR: "Şimdiki Zaman Tuzağı: 'since nine o'clock' (saat dokuzdan beri) başlangıç zamanı verildiğinde 'is waiting' yerine 'has been waiting' kullanılır."
+      },
+      {
+        en: "Who has been waiting near the old station since nine o'clock?",
+        pron: "huu hez biin VEYting niır di ould STEYşın sins nayn ıKLAK",
+        tag: "Continuous (Süren Eylem)",
+        tagClass: "kt-pcont",
+        whyNotTR: ""
+      },
+      {
+        en: "Who has waiting near the old station since nine o'clock?",
+        pron: "huu hez VEYting niır di ould STEYşın sins nayn ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Yardımcı Fiil Eksikliği: Present Perfect Continuous yapısında 'has' ile '-ing' arasına mutlaka 'been' eklenmelidir."
+      },
+      {
+        en: "Who have been waiting near the old station since nine o'clock?",
+        pron: "huu hev biin VEYting niır di ould STEYşın sins nayn ıKLAK",
+        tag: "Hatalı Kalıp",
+        tagClass: "kt-trap",
+        whyNotTR: "Özneye Göre Yardımcı Fiil Hatası: 'Who' özne sorusunda fiil tekil çekimlenir; 'have' değil 'has' kullanılır."
+      },
+      {
+        en: "Who has waited near the old station since nine o'clock?",
+        pron: "huu hez VEYtıd niır di ould STEYşın sins nayn ıKLAK",
+        tag: "Zıt Yapı (Simple)",
+        tagClass: "kt-psimple",
+        whyNotTR: "Zıt Yapı Çeldiricisi: 'wait' gibi süren hareket bildiren fiillerle devam eden bekleme sürecini sorarken Continuous ('has been waiting') daha doğaldır."
+      }
+    ],
+    expTR: "Özne soran 'Who' sorularında 'has' ve 'been' yan yana kullanılır: 'Who + has been + V-ing?' kalıbı tercih edilir.",
+    expEN: "In subject questions with 'Who', use 'Who + has been + V-ing?' to ask about an ongoing wait that started 'since nine o'clock'.",
+    expUA: "У питаннях до підмета зі словом 'Who' для тривалого очікування, що почалося о дев'ятій годині ('since nine o'clock'), вживається 'Who + has been + V-ing?'."
   }
+
 ];
